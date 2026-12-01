@@ -62,6 +62,10 @@ export function QuestionForm({
           defaultValue={initial?.body}
           className="w-full rounded-md border border-gray-300 px-3 py-2"
         />
+        <p className="mt-1 text-xs text-gray-500">
+          For a table, put each row on its own line with the cells separated by &ldquo; | &rdquo;.
+          The first row is the heading row.
+        </p>
       </div>
 
       <DiagramField initialUrl={initial?.diagramUrl ?? null} />
@@ -120,6 +124,10 @@ export function QuestionForm({
             </div>
           ))}
         </div>
+        <p className="mt-1 text-xs text-gray-500">
+          For options set out as a table, write each option as &ldquo;Column: value | Column:
+          value&rdquo;, with the same columns in every option.
+        </p>
       </div>
 
       <button

@@ -12,6 +12,7 @@ import { useUiLang } from "@/components/ui-language";
 import { setsText } from "@/lib/text/sets";
 import { AiNotice } from "@/lib/ai-notice";
 import { blockingHandlers } from "@/lib/integrity";
+import { ChoiceText, QuestionText } from "@/components/question-text";
 
 export type FlashcardChoice = { id: string; text: string };
 
@@ -286,14 +287,14 @@ export function FlashcardDeck({
             into a chatbot either - the hidden note would show in the paste
             box and simply be deleted. A screenshot still gets round this;
             it's a speed bump, like the blocking on the answer form. */}
-        <p
-          className="mb-3 select-none whitespace-pre-wrap font-medium text-gray-900"
+        <QuestionText
+          text={view.body}
+          className="mb-3 select-none font-medium text-gray-900"
           {...blockingHandlers()}
         >
-          {view.body}
           {/* Still here for AI agents, which read the page rather than the clipboard. */}
           <AiNotice />
-        </p>
+        </QuestionText>
         {q.diagramUrl && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
@@ -318,11 +319,11 @@ export function FlashcardDeck({
             </div>
             {submission.status !== "PENDING" && (
               <div className="mt-2 border-t border-sky-200 pt-2 text-sm text-sky-900/80">
-                <p>
+                <div>
                   <span className="font-medium text-sky-950">{t.correctAnswer}</span>{" "}
-                  {view.correctAnswerText ?? "—"}
-                </p>
-                {view.explanation && <p className="mt-1">{view.explanation}</p>}
+                  {view.correctAnswerText ? <ChoiceText text={view.correctAnswerText} /> : "—"}
+                </div>
+                {view.explanation && <QuestionText text={view.explanation} className="mt-1" />}
                 {!isCorrect(submission.status) && safeIndex < total - 1 && (
                   <p className="mt-2 text-xs font-medium text-sky-600">
                     {t.takeYourTime}

@@ -6,7 +6,9 @@
 // other Science papers.
 //
 // Answers are the ones marked in the answer PDFs. Options laid out as a
-// two-column table in the paper are written "Column: value; Column: value".
+// table in the paper are rows of "Column: value | Column: value", and the
+// table in Ear Q12 is rows of "cell | cell"; the portal draws both as tables
+// (src/lib/table-text.ts).
 // The sets go in unreleased, as new sets made in admin do; a teacher
 // releases them from the set's page.
 //
@@ -30,8 +32,7 @@ const GRADE = "Form 3";
 const POINTS = 10;
 const PUBLIC_SUBDIR = "science-f3-c1";
 
-// A semicolon, not a comma: some cells hold commas of their own.
-const col = (a, b) => (x, y) => `${a}: ${x}; ${b}: ${y}`;
+const col = (a, b) => (x, y) => `${a}: ${x} | ${b}: ${y}`;
 const rodCone = col("Rod cell", "Cone cell");
 const orientSize = col("Orientation of image", "Size of image");
 const defectLens = col("Defect of sight", "Lens used to correct it");
@@ -122,7 +123,7 @@ const EAR = [
     ["Optic nerve", "Auditory nerve", "Motor nerve", "Spinal nerve"], "B"],
   ["Which of the following sounds cannot be heard by humans?",
     ["15 Hz", "200 Hz", "5 000 Hz", "19 000 Hz"], "A"],
-  ["The table shows the hearing range of four animals.\n\nAnimal: Hearing range (Hz)\nHuman: 20 – 20 000\nElephant: 16 – 12 000\nDog: 67 – 45 000\nBat: 2 000 – 110 000\n\nA dog whistle produces a sound with a frequency of 30 000 Hz. Which animals can hear the sound?",
+  ["The table shows the hearing range of four animals.\n\nAnimal | Hearing range (Hz)\nHuman | 20 – 20 000\nElephant | 16 – 12 000\nDog | 67 – 45 000\nBat | 2 000 – 110 000\n\nA dog whistle produces a sound with a frequency of 30 000 Hz. Which animals can hear the sound?",
     ["Human and elephant", "Dog only", "Dog and bat", "Elephant, dog and bat"], "C"],
   ["A doctor wants to listen to the heartbeat of a patient. Which device should he use?",
     ["Stethoscope", "Loudspeaker", "Binoculars", "Microscope"], "A"],

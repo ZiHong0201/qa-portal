@@ -14,6 +14,7 @@ import { secondsUntil, useLiveState, useServerNow } from "@/lib/use-live-state";
 import { useUiLang } from "@/components/ui-language";
 import { dateLocale } from "@/lib/i18n";
 import { liveText } from "@/lib/text/live";
+import { ChoiceText, QuestionText } from "@/components/question-text";
 
 /**
  * A player's phone. No account: the name typed here and a token handed back
@@ -361,9 +362,11 @@ function Game({
             <span>{secondsUntil(state.endsAt, now)}s</span>
             <span>{t.answeredCount(state.answered, state.players)}</span>
           </div>
-          <p className="max-h-[45dvh] overflow-y-auto whitespace-pre-wrap text-gray-900">
-            {state.question.body}
-          </p>
+          <QuestionText
+            text={state.question.body}
+            className="max-h-[45dvh] overflow-y-auto text-gray-900"
+            tableClassName="text-sm"
+          />
           {state.question.diagramUrl && (
             // eslint-disable-next-line @next/next/no-img-element
             <img
@@ -390,7 +393,7 @@ function Game({
                 <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/25 font-bold">
                   {style.letter}
                 </span>
-                <span className="font-medium">{c.text}</span>
+                <ChoiceText text={c.text} className="font-medium" />
               </button>
             );
           })}
@@ -430,12 +433,13 @@ function Game({
             <p className="mt-1 text-3xl font-bold text-emerald-600">+{num(mine.gained)}</p>
           ) : null}
           {!right && correctText && (
-            <p className="mt-2 text-sm text-gray-600">
+            <div className="mt-2 text-sm text-gray-600">
               {t.answerWas}{" "}
               <span className="font-semibold">
-                {CHOICE_STYLES[correctIndex % CHOICE_STYLES.length].letter}. {correctText}
+                {CHOICE_STYLES[correctIndex % CHOICE_STYLES.length].letter}.{" "}
+                <ChoiceText text={correctText} className="inline-block align-middle" />
               </span>
-            </p>
+            </div>
           )}
           {mine && rank && (
             <p className="mt-5 rounded-xl bg-gray-50 px-3 py-2 text-gray-700">
