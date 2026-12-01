@@ -6,6 +6,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { requireStaff } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
+import { loginLimitCleared } from "@/lib/login-limit.server";
 import type { FormState } from "./auth";
 
 
@@ -106,7 +107,8 @@ export async function updateStudent(
   await prisma.$transaction([
     prisma.user.updateMany({
       where: { id: studentId, role: "STUDENT" },
-      data: { name, email, grade, ...(passwordHash ? { passwordHash } : {}) },
+      // A password set by staff also lifts any login lock.
+      data: { name, email, grade, ...(passwordHash ? { passwordHash, ...loginLimitCleared } : {}) },
     }),
     prisma.studentSubject.deleteMany({ where: { studentId } }),
     prisma.studentSubject.createMany({

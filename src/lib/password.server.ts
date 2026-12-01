@@ -2,6 +2,7 @@ import { createHash, randomBytes } from "crypto";
 import { headers } from "next/headers";
 import bcrypt from "bcryptjs";
 import { prisma } from "@/lib/prisma";
+import { loginLimitCleared } from "@/lib/login-limit.server";
 import { sendMail } from "@/lib/mailer";
 import { PORTAL_ORIGIN, isPaymentHost } from "@/lib/fees";
 import type { UiLang } from "@/lib/i18n";
@@ -173,7 +174,8 @@ export async function resetPassword(
       data: { usedAt: new Date() },
     });
     if (!count) return false;
-    await tx.user.update({ where: { id: row.userId }, data: { passwordHash } });
+    // A new password also lifts any login lock - the reset is the way out of one.
+    await tx.user.update({ where: { id: row.userId }, data: { passwordHash, ...loginLimitCleared } });
     await tx.passwordResetToken.updateMany({ where: { userId: row.userId, usedAt: null }, data: { usedAt: new Date() } });
     return true;
   });

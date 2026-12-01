@@ -75,6 +75,14 @@ model User {
   // kept on the account so it follows them to another device.
   questionLanguage String?
 
+  // Login throttling - see src/lib/login-limit.server.ts. loginAttempts
+  // counts recent attempts (reset on success or after a quiet spell);
+  // reaching the limit sets loginLockedUntil, and until then every password,
+  // the right one included, is refused without being checked.
+  loginAttempts    Int       @default(0)
+  loginAttemptAt   DateTime?
+  loginLockedUntil DateTime?
+
   createdQuestionSets QuestionSet[] @relation("QuestionSetCreator")
   createdSimulations  Simulation[]  @relation("SimulationCreator")
   createdQuestions    Question[]    @relation("QuestionCreator")

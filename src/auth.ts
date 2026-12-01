@@ -1,7 +1,7 @@
 import NextAuth from "next-auth";
 import Credentials from "next-auth/providers/credentials";
-import bcrypt from "bcryptjs";
 import { prisma } from "@/lib/prisma";
+import { checkPasswordThrottled } from "@/lib/login-limit.server";
 import type { Role } from "@/generated/prisma/client";
 
 export const { handlers, auth, signIn, signOut } = NextAuth({
@@ -21,8 +21,9 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
         const user = await prisma.user.findUnique({ where: { email } });
         if (!user) return null;
 
-        const valid = await bcrypt.compare(password, user.passwordHash);
-        if (!valid) return null;
+        // Counts the attempt, and refuses every password while the account
+        // is locked after too many wrong ones.
+        if (!(await checkPasswordThrottled(user, password))) return null;
 
         return {
           id: user.id,
