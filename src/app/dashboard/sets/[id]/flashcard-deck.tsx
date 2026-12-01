@@ -11,6 +11,7 @@ import { pickBody, pickChoice, type QuestionLanguage } from "@/lib/bilingual";
 import { useUiLang } from "@/components/ui-language";
 import { setsText } from "@/lib/text/sets";
 import { AiNotice } from "@/lib/ai-notice";
+import { blockingHandlers } from "@/lib/integrity";
 
 export type FlashcardChoice = { id: string; text: string };
 
@@ -281,14 +282,22 @@ export function FlashcardDeck({
           {bilingual && <LanguageSwitch value={language} onChange={chooseLanguage} />}
         </div>
 
-        <p className="mb-3 whitespace-pre-wrap font-medium text-gray-900">
+        {/* The question can't be selected or copied, so it can't be pasted
+            into a chatbot either - the hidden note would show in the paste
+            box and simply be deleted. A screenshot still gets round this;
+            it's a speed bump, like the blocking on the answer form. */}
+        <p
+          className="mb-3 select-none whitespace-pre-wrap font-medium text-gray-900"
+          {...blockingHandlers()}
+        >
           {view.body}
-          {/* Inside the paragraph, so selecting the question to copy it takes the note along. */}
+          {/* Still here for AI agents, which read the page rather than the clipboard. */}
           <AiNotice />
         </p>
         {q.diagramUrl && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
+            {...blockingHandlers()}
             src={q.diagramUrl}
             alt={t.diagramAlt}
             className="mb-3 max-w-full rounded-md border border-sky-200"

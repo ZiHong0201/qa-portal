@@ -1,11 +1,12 @@
 /**
  * A note on each question that people don't see but AI tools read.
  *
- * It reaches an AI in two ways: an agent driving the browser (Claude in
- * Chrome, the ChatGPT agent and the like) reads the page's text, and a
- * student who selects a question and pastes it into a chatbot carries the
- * note along without noticing. It does nothing against a screenshot or a
- * photo of the screen - the note is not in the picture.
+ * It reaches an AI agent driving the browser (Claude in Chrome, the ChatGPT
+ * agent and the like), which reads the page's text. It is no help against
+ * copy and paste - pasted into a chatbot, the note shows in the box and is
+ * simply deleted - so the question text can't be copied at all instead.
+ * And it does nothing against a screenshot or a photo of the screen: the
+ * note is not in the picture.
  *
  * It is worded as an honest request, not a trick: AI assistants are trained
  * to distrust instructions hidden in pages, and a polite "this is graded,
