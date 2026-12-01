@@ -46,7 +46,8 @@ export default async function StudentSetPage({
   )
     notFound();
 
-  const cards: FlashcardQuestion[] = set.questions.map((q) => {
+  // An unreleased set shows its title and a locked note, never its questions.
+  const cards: FlashcardQuestion[] = (set.isReleased ? set.questions : []).map((q) => {
     const submission = q.submissions[0];
     return {
       id: q.id,
@@ -84,7 +85,7 @@ export default async function StudentSetPage({
       <h1 className="mt-2 mb-1 text-2xl font-bold text-sky-950">{set.title}</h1>
       {set.description && <p className="mb-4 text-sky-700/80">{set.description}</p>}
 
-      {set.simulationUrl && (
+      {set.isReleased && set.simulationUrl && (
         <div className="mb-6 overflow-hidden rounded-xl border border-sky-200 bg-white shadow-sm">
           <p className="border-b border-sky-100 bg-sky-50 px-3 py-2 text-sm font-semibold text-sky-700">
             {t.relatedSimulation}
@@ -101,7 +102,11 @@ export default async function StudentSetPage({
         </div>
       )}
 
-      {cards.length > 0 ? (
+      {!set.isReleased ? (
+        <p className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-amber-800">
+          {t.notReleasedYet}
+        </p>
+      ) : cards.length > 0 ? (
         <FlashcardDeck
           questions={cards}
           bilingual={set.bilingual}

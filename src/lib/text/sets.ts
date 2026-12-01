@@ -36,11 +36,14 @@ export const setsText = defineText({
     answeredOf: (answered: number, total: number) => `${answered} / ${total} answered`,
     noSets: (grade: string, subjects: string) =>
       `No question sets yet for ${grade} ${subjects}. Check back soon.`,
+    notReleasedBadge: "🔒 Not released yet",
 
     // One set
     allSubjectSets: (subject: string) => `All ${subject} sets`,
     relatedSimulation: "Related simulation",
     noQuestions: "No questions in this set yet.",
+    notReleasedYet:
+      "Your teacher hasn't released this set yet. You can start on it once it is released.",
 
     // Flashcard deck
     resultMessages: {
@@ -93,6 +96,7 @@ export const setsText = defineText({
     // What submitting an answer can say back
     mustLogIn: "You must be logged in.",
     questionUnavailable: "This question is not available.",
+    setNotReleased: "This set hasn't been released yet.",
     selectAnswer: "Select an answer.",
     invalidChoice: "Invalid choice.",
     alreadyAnswered: "You have already answered this question.",
@@ -110,11 +114,13 @@ export const setsText = defineText({
     answeredOf: (answered: number, total: number) => `已答 ${answered} / ${total}`,
     noSets: (grade: string, subjects: string) =>
       `${grade} ${subjects} 暂时还没有练习，请迟些再来看看。`,
+    notReleasedBadge: "🔒 尚未开放",
 
     // One set
     allSubjectSets: (subject: string) => `所有 ${subject} 练习`,
     relatedSimulation: "相关模拟实验",
     noQuestions: "这份练习还没有题目。",
+    notReleasedYet: "老师还没有开放这份练习，开放后就可以开始作答。",
 
     // Flashcard deck
     resultMessages: {
@@ -163,6 +169,7 @@ export const setsText = defineText({
     // What submitting an answer can say back
     mustLogIn: "请先登录。",
     questionUnavailable: "这道题目目前无法作答。",
+    setNotReleased: "这份练习还没有开放。",
     selectAnswer: "请选择一个答案。",
     invalidChoice: "选项无效。",
     alreadyAnswered: "你已经回答过这一题了。",

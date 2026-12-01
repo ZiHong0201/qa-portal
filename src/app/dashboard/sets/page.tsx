@@ -110,6 +110,27 @@ export default async function StudentSetsPage({
           const complete = total > 0 && answered === total;
           const theme = themeFor(set.subject);
 
+          if (!set.isReleased) {
+            return (
+              <li
+                key={set.id}
+                className="rounded-lg border border-dashed border-gray-200 bg-gray-50 p-4"
+              >
+                <div className="flex items-center justify-between gap-4">
+                  <div className="min-w-0">
+                    <p className="font-medium text-gray-500">{set.title}</p>
+                    {set.description && (
+                      <p className="text-sm text-gray-400">{set.description}</p>
+                    )}
+                  </div>
+                  <span className="shrink-0 rounded-full bg-amber-100 px-3 py-1 text-xs font-medium text-amber-700">
+                    {t.notReleasedBadge}
+                  </span>
+                </div>
+              </li>
+            );
+          }
+
           return (
             <li key={set.id} className="rounded-lg border border-gray-200 bg-white p-4">
               <div className="flex items-center justify-between gap-4">

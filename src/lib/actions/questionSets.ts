@@ -64,6 +64,9 @@ export async function createQuestionSet(
       subject: parsed.data.subject,
       simulationUrl: parsed.data.simulationUrl || null,
       bilingual,
+      // Held back until a teacher releases it, so students cannot start on
+      // a set that is still being written.
+      isReleased: false,
       createdById: session.user.id,
       grades: { create: parsed.data.grades.map((grade) => ({ grade })) },
     },
@@ -125,6 +128,14 @@ export async function toggleQuestionSetActive(setId: string, isActive: boolean) 
   const { set } = await requireSetAccess(setId);
   if (!set) return;
   await prisma.questionSet.update({ where: { id: setId }, data: { isActive } });
+  revalidatePath("/admin/sets");
+  revalidatePath(`/admin/sets/${setId}`);
+}
+
+export async function toggleQuestionSetReleased(setId: string, isReleased: boolean) {
+  const { set } = await requireSetAccess(setId);
+  if (!set) return;
+  await prisma.questionSet.update({ where: { id: setId }, data: { isReleased } });
   revalidatePath("/admin/sets");
   revalidatePath(`/admin/sets/${setId}`);
 }

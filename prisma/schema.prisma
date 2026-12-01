@@ -295,6 +295,10 @@ model QuestionSet {
   subject       String   @default("General") // e.g. "Mathematics" - students only see their own subject's sets
   simulationUrl String? // optional embedded interactive simulation related to this set's topic (e.g. a PhET sim)
   isActive      Boolean  @default(true)
+  // Students see an unreleased set in their list, locked, but cannot open
+  // it or answer its questions until a teacher releases it. Sets made before
+  // this column existed count as released; new sets start unreleased.
+  isReleased    Boolean  @default(true)
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt
 

@@ -52,6 +52,9 @@ export default async function DashboardPage() {
     prisma.questionSet.findMany({
       where: {
         isActive: true,
+        // Locked sets wait on the sets page; home only counts and suggests
+        // what can be worked on now.
+        isReleased: true,
         grades: { some: { grade: student.grade } },
         subject: { in: subjectNames },
       },
