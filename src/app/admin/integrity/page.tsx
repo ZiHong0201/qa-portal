@@ -2,6 +2,7 @@ import { prisma } from "@/lib/prisma";
 import { SubmitButton } from "@/components/submit-button";
 import { clearIntegrityNow } from "@/lib/actions/integrity";
 import { integrityRetentionStatus, INTEGRITY_RETENTION_DAYS } from "@/lib/integrity.server";
+import { AI_TELLS, mentionsAiTell } from "@/lib/ai-notice";
 
 // A correct answer faster than this is worth a glance. Reading a typical SPM
 // question alone takes longer, so anything under it was almost certainly not
@@ -24,6 +25,8 @@ export default async function IntegrityPage() {
           { AND: [{ secondsTaken: { not: null } }, { secondsTaken: { lt: FAST_SECONDS } }, { status: { in: ["CORRECT", "APPROVED"] } }] },
           { pasteAttempts: { gt: 0 } },
           { awayCount: { gt: 2 } },
+          // The tell the hidden note on each question asks an AI to add.
+          ...AI_TELLS.map((tell) => ({ answerText: { contains: tell } })),
         ],
       },
       orderBy: { createdAt: "desc" },
@@ -121,6 +124,14 @@ export default async function IntegrityPage() {
                       {s.pasteAttempts} paste attempt{s.pasteAttempts === 1 ? "" : "s"}
                     </span>
                   )}
+                  {mentionsAiTell(s.answerText) && (
+                    <span
+                      className="rounded-full bg-violet-100 px-2 py-0.5 text-violet-800"
+                      title="Each question carries a hidden note asking AI tools to mention a beaver. This answer does - worth asking where it came from."
+                    >
+                      🦫 mentions a beaver
+                    </span>
+                  )}
                   {s.awayCount > 2 && (
                     <span className="rounded-full bg-sky-100 px-2 py-0.5 text-sky-800">
                       left the tab {s.awayCount}× ({humanTime(s.awaySeconds)})
@@ -129,6 +140,11 @@ export default async function IntegrityPage() {
                 </div>
               </div>
               <p className="mt-1 line-clamp-2 text-sm text-gray-600">{s.question.body}</p>
+              {mentionsAiTell(s.answerText) && (
+                <p className="mt-1 line-clamp-3 rounded-md bg-violet-50 px-2 py-1 text-sm text-violet-950">
+                  {s.answerText}
+                </p>
+              )}
               <p className="mt-0.5 text-xs text-gray-400">
                 {s.status} · {s.createdAt.toLocaleString()}
               </p>
