@@ -10,6 +10,7 @@ import { setQuestionLanguage } from "@/lib/actions/language";
 import { pickBody, pickChoice, type QuestionLanguage } from "@/lib/bilingual";
 import { useUiLang } from "@/components/ui-language";
 import { setsText } from "@/lib/text/sets";
+import { AiNotice } from "@/lib/ai-notice";
 
 export type FlashcardChoice = { id: string; text: string };
 
@@ -280,7 +281,11 @@ export function FlashcardDeck({
           {bilingual && <LanguageSwitch value={language} onChange={chooseLanguage} />}
         </div>
 
-        <p className="mb-3 whitespace-pre-wrap font-medium text-gray-900">{view.body}</p>
+        <p className="mb-3 whitespace-pre-wrap font-medium text-gray-900">
+          {view.body}
+          {/* Inside the paragraph, so selecting the question to copy it takes the note along. */}
+          <AiNotice />
+        </p>
         {q.diagramUrl && (
           // eslint-disable-next-line @next/next/no-img-element
           <img

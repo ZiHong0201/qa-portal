@@ -18,6 +18,8 @@ export const authText = defineText({
     logIn: "Log in",
     loggingIn: "Logging in…",
     invalidLogin: "Invalid email or password.",
+    loginLocked: (minutes: number) =>
+      `Too many wrong passwords. This account is locked for ${minutes} more minute${minutes === 1 ? "" : "s"} - try again then, or use "Forgot password?".`,
 
     changePasswordTitle: "Change password",
     // Ends in a space where the language wants one before the name.
@@ -88,6 +90,8 @@ export const authText = defineText({
     logIn: "登录",
     loggingIn: "正在登录…",
     invalidLogin: "电邮或密码不正确。",
+    loginLocked: (minutes: number) =>
+      `密码错误次数太多，此账号已锁定，请在 ${minutes} 分钟后再试，或使用“忘记密码？”。`,
 
     changePasswordTitle: "修改密码",
     loggedInAs: "已登录：",

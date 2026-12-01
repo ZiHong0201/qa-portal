@@ -86,10 +86,13 @@ export async function submitAnswer(
 
   const question = await prisma.question.findUnique({
     where: { id: questionId },
-    include: { choices: true },
+    include: { choices: true, questionSet: { select: { isActive: true, isReleased: true } } },
   });
-  if (!question || !question.isActive) {
+  if (!question || !question.isActive || !question.questionSet.isActive) {
     return { error: t.questionUnavailable };
+  }
+  if (!question.questionSet.isReleased) {
+    return { error: t.setNotReleased };
   }
 
   if (question.type === "MULTIPLE_CHOICE") {

@@ -2,7 +2,11 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { deleteQuestionSet, toggleQuestionSetActive } from "@/lib/actions/questionSets";
+import {
+  deleteQuestionSet,
+  toggleQuestionSetActive,
+  toggleQuestionSetReleased,
+} from "@/lib/actions/questionSets";
 import { SubmitButton } from "@/components/submit-button";
 import { canEditSubject } from "@/lib/subject-access";
 
@@ -11,6 +15,7 @@ export type BrowsableSet = {
   title: string;
   subject: string;
   isActive: boolean;
+  isReleased: boolean;
   grades: { grade: string }[];
   _count: { questions: number };
   questions: { _count: { submissions: number } }[];
@@ -154,6 +159,15 @@ export function SetsBrowser({
                   >
                     {set.isActive ? "Active" : "Inactive"}
                   </span>
+                  {set.isActive && (
+                    <span
+                      className={`rounded-full px-2 py-1 text-xs font-medium ${
+                        set.isReleased ? "bg-sky-100 text-sky-700" : "bg-amber-100 text-amber-700"
+                      }`}
+                    >
+                      {set.isReleased ? "Released" : "Not released"}
+                    </span>
+                  )}
                   {canEdit ? (
                     <>
                       <Link
@@ -162,6 +176,13 @@ export function SetsBrowser({
                       >
                         Edit
                       </Link>
+                      <form
+                        action={toggleQuestionSetReleased.bind(null, set.id, !set.isReleased)}
+                      >
+                        <SubmitButton pendingText="..." className="text-blue-600 hover:underline">
+                          {set.isReleased ? "Unrelease" : "Release"}
+                        </SubmitButton>
+                      </form>
                       <form action={toggleQuestionSetActive.bind(null, set.id, !set.isActive)}>
                         <SubmitButton pendingText="..." className="text-blue-600 hover:underline">
                           {set.isActive ? "Deactivate" : "Activate"}
