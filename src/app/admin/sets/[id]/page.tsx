@@ -129,7 +129,7 @@ export default async function AdminSetDetailPage({
                   <img
                     src={q.diagramUrl}
                     alt=""
-                    className="h-16 w-16 shrink-0 rounded-md border border-gray-200 object-cover"
+                    className="h-16 w-auto max-w-32 shrink-0 rounded-md border border-gray-200 object-contain"
                   />
                 )}
                 <div>
