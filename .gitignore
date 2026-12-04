@@ -54,3 +54,6 @@ next-env.d.ts
 
 # Scratch crops from scripts/import-english-k1.mjs
 .english-crops/
+
+# Old question text saved by the scripts/fix-table-*.mjs data fixes
+scripts/backups/

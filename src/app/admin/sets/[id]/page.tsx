@@ -6,6 +6,7 @@ import { deleteQuestion, toggleQuestionActive } from "@/lib/actions/questions";
 import { toggleQuestionSetReleased } from "@/lib/actions/questionSets";
 import { ExplanationEditor } from "./explanation-editor";
 import { SubmitButton } from "@/components/submit-button";
+import { ChoiceText, QuestionText } from "@/components/question-text";
 
 export default async function AdminSetDetailPage({
   params,
@@ -128,19 +129,19 @@ export default async function AdminSetDetailPage({
                   <img
                     src={q.diagramUrl}
                     alt=""
-                    className="h-16 w-16 shrink-0 rounded-md border border-gray-200 object-cover"
+                    className="h-16 w-auto max-w-32 shrink-0 rounded-md border border-gray-200 object-contain"
                   />
                 )}
                 <div>
                   <p className="text-xs font-medium text-gray-400">Question {i + 1}</p>
-                  <p className="font-medium">{q.body}</p>
+                  <QuestionText text={q.body} className="font-medium" tableClassName="text-sm" />
                   <p className="text-sm text-gray-500">
                     {q.points} marks · {q._count.submissions} submission
                     {q._count.submissions === 1 ? "" : "s"}
                   </p>
-                  <p className="mb-2 text-sm text-gray-500">
-                    Correct: {q.choices.find((c) => c.isCorrect)?.text ?? "—"}
-                  </p>
+                  <div className="mb-2 text-sm text-gray-500">
+                    Correct: <ChoiceText text={q.choices.find((c) => c.isCorrect)?.text ?? "—"} />
+                  </div>
                   {q.explanation && (
                     <p className="mb-1 text-sm text-gray-600">{q.explanation}</p>
                   )}

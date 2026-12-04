@@ -64,7 +64,19 @@ export function pickBody(text: string, lang: QuestionLanguage): string {
     .join("\n\n");
 }
 
-/** An option, or the correct answer quoted back after answering. */
+/**
+ * An option, or the correct answer quoted back after answering. An option
+ * that is a table row ("Vektor / Vector: Nyamuk / Mosquito | ...", see
+ * src/lib/table-text.ts) is split cell by cell, column name and value apart.
+ */
 export function pickChoice(text: string, lang: QuestionLanguage): string {
-  return lang === "both" ? text : pickPair(text, lang);
+  if (lang === "both") return text;
+  if (!text.includes(" | ")) return pickPair(text, lang);
+  return text
+    .split(" | ")
+    .map((cell) => {
+      const m = cell.match(/^(.+?): ([\s\S]*)$/);
+      return m ? `${pickPair(m[1], lang)}: ${pickPair(m[2], lang)}` : pickPair(cell, lang);
+    })
+    .join(" | ");
 }

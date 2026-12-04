@@ -11,6 +11,7 @@ import {
 import { ALL_ANSWERED_GRACE_MS, CHOICE_STYLES, HOST_POLL_MS, type LiveState, withRanks } from "@/lib/live";
 import { secondsUntil, useLiveState, useServerNow } from "@/lib/use-live-state";
 import { AnswerBreakdownPanel } from "./answer-breakdown";
+import { ChoiceText, QuestionText } from "@/components/question-text";
 
 /**
  * The projector view of a live game, and the host's controls for it.
@@ -256,7 +257,11 @@ function Stage({
           </div>
 
           <div className="max-h-[40vh] overflow-y-auto rounded-2xl bg-white p-6 text-indigo-950 shadow-xl">
-            <p className="text-2xl leading-snug font-semibold whitespace-pre-wrap">{state.question.body}</p>
+            <QuestionText
+              text={state.question.body}
+              className="text-2xl leading-snug font-semibold"
+              tableClassName="text-xl"
+            />
             {state.question.diagramUrl && (
               // eslint-disable-next-line @next/next/no-img-element
               <img
@@ -290,7 +295,7 @@ function Stage({
                     <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/25">
                       {isRight ? "✓" : style.letter}
                     </span>
-                    <span className="flex-1">{c.text}</span>
+                    <ChoiceText text={c.text} className="flex-1" />
                     {reveal && <span className="text-2xl font-black tabular-nums">{n}</span>}
                   </div>
                 </div>
