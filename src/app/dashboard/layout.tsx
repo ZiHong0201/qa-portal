@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { auth } from "@/auth";
 import { Nav } from "@/components/nav";
 import { PetCompanion } from "@/components/pet-companion";
@@ -16,6 +17,14 @@ import { SuspendedNotice } from "@/components/suspended-notice";
 import { getStudentNav } from "@/lib/points";
 import { getUiLang } from "@/lib/i18n.server";
 import { UiLangProvider } from "@/components/ui-language";
+import { viewerBrand } from "@/lib/brand.server";
+
+// The tab title (and an iPhone home-screen name) in the student's centre's
+// brand; staff and Mr Tan's own students get the root layout's.
+export async function generateMetadata(): Promise<Metadata> {
+  const brand = await viewerBrand();
+  return { title: brand.title, appleWebApp: { title: brand.name } };
+}
 
 export default async function DashboardLayout({
   children,

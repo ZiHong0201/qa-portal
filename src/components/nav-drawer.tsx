@@ -5,6 +5,8 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useUiLang } from "@/components/ui-language";
 import { shellText } from "@/lib/text/shell";
+import type { Brand } from "@/lib/brand";
+import { BrandLogo } from "@/components/brand-avatar";
 
 export type NavLink = { href: string; label: string };
 
@@ -141,16 +143,20 @@ export function NavDrawer({
   links,
   userName,
   balance,
+  brand,
   children,
 }: {
   links: NavLink[];
   userName: string;
   balance: number | null;
+  /** Mr Tan, or the student's centre's own name and logo. */
+  brand: Brand;
   children: React.ReactNode;
 }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
-  const t = shellText[useUiLang()];
+  const lang = useUiLang();
+  const t = shellText[lang];
 
   // Close on navigation. Compared during render rather than in an effect:
   // the drawer lives in the layout, so it survives the route change and would
@@ -212,16 +218,11 @@ export function NavDrawer({
             <div className="bg-gradient-to-br from-sky-600 to-indigo-600 px-5 pt-5 pb-4 text-white">
               <div className="flex items-start justify-between gap-2">
                 <div className="flex items-center gap-3">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src="/icons/icon-192.png"
-                    alt=""
-                    className="h-11 w-11 rounded-xl ring-2 ring-white/40"
-                  />
+                  <BrandLogo brand={brand} size={44} className="rounded-xl ring-2 ring-white/40" />
                   <div className="min-w-0">
                     <p className="truncate font-semibold">{userName}</p>
                     <p className="text-xs text-sky-100">
-                      {t.portalName}
+                      {brand.portalName[lang]}
                     </p>
                   </div>
                 </div>

@@ -142,7 +142,7 @@ export function RequestAccountForm({
   lang: UiLang;
   /** The tuition centres to choose from; none hides the question. */
   centres: { id: string; name: string }[];
-  /** Set on a centre's own page (/yhideal): sent as is, shown but not asked. */
+  /** Set on a centre's own page (/yhidealacademy): sent as is, shown but not asked. */
   centre?: { id: string; name: string };
   /** Where "back to login" goes: the centre's own page when there is one. */
   loginHref?: string;

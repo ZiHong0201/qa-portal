@@ -1,6 +1,7 @@
 import { unstable_cache } from "next/cache";
 import { prisma } from "@/lib/prisma";
 import { CACHE_TAGS } from "@/lib/cache-tags";
+import { BRANDS, type BrandKey } from "@/lib/brand";
 
 export type CentreOption = { id: string; name: string };
 
@@ -21,15 +22,16 @@ export const getCentres = unstable_cache(
 /**
  * A centre's own address on the portal, exercise-portal.app/<slug>: its
  * students log in and ask for an account there without being asked which
- * centre they attend. Keyed to the centre's name in master data, so renaming
- * the centre means renaming it here too; until then the page falls back to
- * asking, as the plain request page does.
+ * centre they attend, under the centre's brand. The brand names the centre as
+ * it is in master data, so renaming the centre means renaming it in
+ * lib/brand.ts too; until then the page falls back to asking, as the plain
+ * request page does.
  */
-export const CENTRE_LINKS = { yhideal: "YH Ideal Academy" } as const;
+export const CENTRE_LINKS = { yhidealacademy: "yhideal" } as const satisfies Record<string, BrandKey>;
 export type CentreSlug = keyof typeof CENTRE_LINKS;
 
 export async function centreForLink(slug: CentreSlug): Promise<CentreOption | null> {
-  const name = CENTRE_LINKS[slug].toLowerCase();
+  const name = BRANDS[CENTRE_LINKS[slug]].centreName?.toLowerCase();
   return (await getCentres()).find((c) => c.name.toLowerCase() === name) ?? null;
 }
 

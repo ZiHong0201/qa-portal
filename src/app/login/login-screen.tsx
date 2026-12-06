@@ -8,19 +8,21 @@ import { DevDisclaimerNote } from "@/components/dev-disclaimer";
 import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { authText } from "@/lib/text/auth";
+import { BRANDS, type Brand } from "@/lib/brand";
 
 /**
- * The login page, shared by /login and a centre's own page (/yhideal), which
- * names the centre and sends "request one" to its own request page.
+ * The login page, shared by /login and a centre's own page (/yhidealacademy),
+ * which wears the centre's brand and sends "request one" to its own request
+ * page.
  */
 export async function LoginScreen({
   callbackUrl,
   requestHref = "/request-account",
-  centreName,
+  brand = BRANDS.mrtan,
 }: {
   callbackUrl: string;
   requestHref?: string;
-  centreName?: string;
+  brand?: Brand;
 }) {
   // The payment site shares this login; it says which site it is signing in to.
   const onPaymentSite = isPaymentHost((await headers()).get("host"));
@@ -44,14 +46,11 @@ export async function LoginScreen({
       <div className="w-full max-w-sm">
         <div className="mb-6 flex flex-col items-center text-center short:mb-2">
           <div className="short:hidden">
-            <BrandAvatar size={80} />
+            <BrandAvatar brand={brand} size={80} />
           </div>
           <h1 className="mt-2 bg-gradient-to-r from-sky-600 via-indigo-600 to-violet-600 bg-clip-text text-3xl font-bold text-transparent short:mt-0">
-            {onPaymentSite ? PAYMENT_SITE_NAME : t.portalName}
+            {onPaymentSite ? PAYMENT_SITE_NAME : brand.portalName[lang]}
           </h1>
-          {centreName && !onPaymentSite && (
-            <p className="mt-1 text-base font-semibold text-indigo-700">{centreName}</p>
-          )}
           <p className="mt-1 text-sm text-slate-600 short:hidden">
             {onPaymentSite ? "Admin login, for tuition fees." : t.loginTagline}
           </p>
