@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { redirect } from "next/navigation";
+import { isAdmin, usersVisibleTo } from "@/lib/permissions";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { StaffRowActions } from "./staff-row-actions";
@@ -8,11 +10,13 @@ export default async function AdminStaffPage({
 }: {
   searchParams: Promise<{ created?: string; saved?: string }>;
 }) {
-  const [{ created, saved }, session, staff] = await Promise.all([
+  const session = await auth();
+  if (!isAdmin(session)) redirect("/admin");
+  const [{ created, saved }, staff] = await Promise.all([
     searchParams,
-    auth(),
     prisma.user.findMany({
-      where: { role: { in: ["ADMIN", "TEACHER"] } },
+      // Never the super admin, unless it is the one looking.
+      where: { role: { in: ["ADMIN", "TEACHER"] }, ...(await usersVisibleTo(session)) },
       // Admins first, then newest teachers: the list is read to answer "who
       // can do what here", and the answer starts with who can do everything.
       orderBy: [{ role: "asc" }, { createdAt: "desc" }],
@@ -22,6 +26,7 @@ export default async function AdminStaffPage({
         email: true,
         role: true,
         createdAt: true,
+        isSuperAdmin: true,
         teachingSubjects: { select: { subject: true }, orderBy: { subject: "asc" } },
         teachingCentres: { select: { centre: { select: { name: true } } } },
       },
@@ -71,14 +76,14 @@ export default async function AdminStaffPage({
       <StaffList
         title="Admins"
         people={admins}
-        currentUserId={session?.user.id}
+        currentUserId={session.user.id}
         empty="No admin accounts."
       />
       <div className="mt-8">
         <StaffList
           title="Teachers"
           people={teachers}
-          currentUserId={session?.user.id}
+          currentUserId={session.user.id}
           empty="No teacher accounts yet. Everything is being run from the admin accounts above."
           showSubjects
         />
@@ -100,6 +105,7 @@ function StaffList({
     name: string;
     email: string;
     createdAt: Date;
+    isSuperAdmin: boolean;
     teachingSubjects: { subject: string }[];
     teachingCentres: { centre: { name: string } }[];
   }[];
@@ -128,6 +134,14 @@ function StaffList({
                   {p.id === currentUserId && (
                     <span className="ml-2 rounded-full bg-sky-50 px-2 py-0.5 text-xs font-normal text-sky-700">
                       you
+                    </span>
+                  )}
+                  {p.isSuperAdmin && (
+                    <span
+                      className="ml-2 rounded-full bg-violet-50 px-2 py-0.5 text-xs font-normal text-violet-700"
+                      title="Only you can see this account. The centres' admins and teachers cannot."
+                    >
+                      super admin · hidden
                     </span>
                   )}
                 </p>

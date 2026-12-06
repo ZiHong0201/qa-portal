@@ -117,6 +117,13 @@ model User {
   // staff page sends them to /account to do so. A reset link clears it too.
   mustChangePassword Boolean @default(false)
 
+  // The portal owner's own account: an ADMIN that can do everything any admin
+  // can, in every centre, but that the centres' own staff never see - not in
+  // the staff list, not by id, not as the name on something it did - and so
+  // cannot edit, demote or delete. Set by migration, never from a page. See
+  // "The super admin" in src/lib/permissions.ts.
+  isSuperAdmin Boolean @default(false)
+
   createdQuestionSets QuestionSet[] @relation("QuestionSetCreator")
   createdSimulations  Simulation[]  @relation("SimulationCreator")
   createdQuestions    Question[]    @relation("QuestionCreator")
