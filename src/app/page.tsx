@@ -1,8 +1,7 @@
 import { notFound, redirect } from "next/navigation";
 import { auth } from "@/auth";
-import { isStaff } from "@/lib/permissions";
 import { FRONT_DOORS } from "@/lib/front-door";
-import { rememberedFrontDoor } from "@/lib/front-door.server";
+import { rememberedFrontDoor, viewerHome } from "@/lib/front-door.server";
 
 // The bare address leads nowhere: students come in through their centre's own
 // door (/mrtan, /yhidealacademy). It is still where logging in lands, so a
@@ -11,7 +10,7 @@ import { rememberedFrontDoor } from "@/lib/front-door.server";
 // (The payment site's front page is rewritten to /payment before reaching this.)
 export default async function Home() {
   const session = await auth();
-  if (session) redirect(isStaff(session) ? "/admin" : "/dashboard");
+  if (session) redirect(await viewerHome());
   const door = await rememberedFrontDoor();
   if (door) redirect(FRONT_DOORS[door].path);
   notFound();

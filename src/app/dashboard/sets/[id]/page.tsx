@@ -6,6 +6,7 @@ import { isQuestionLanguage } from "@/lib/bilingual";
 import { getUiLang } from "@/lib/i18n.server";
 import { setsText } from "@/lib/text/sets";
 import { FlashcardDeck, type FlashcardQuestion } from "./flashcard-deck";
+import { viewerBase } from "@/lib/front-door.server";
 
 export default async function StudentSetPage({
   params,
@@ -14,6 +15,7 @@ export default async function StudentSetPage({
 }) {
   const { id } = await params;
   const session = await auth();
+  const base = await viewerBase();
   const userId = session!.user.id;
   const t = setsText[await getUiLang()];
 
@@ -77,7 +79,7 @@ export default async function StudentSetPage({
   return (
     <div className="mx-auto max-w-2xl rounded-2xl border border-sky-100 bg-gradient-to-b from-sky-50 to-white p-6 shadow-sm">
       <Link
-        href={`/dashboard/sets?subject=${encodeURIComponent(set.subject)}`}
+        href={`${base}/dashboard/sets?subject=${encodeURIComponent(set.subject)}`}
         className="text-sm font-medium text-sky-600 hover:text-sky-800 hover:underline"
       >
         &larr; {t.allSubjectSets(set.subject)}

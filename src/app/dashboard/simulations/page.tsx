@@ -7,6 +7,7 @@ import { groupByChapter, phetThumbnail } from "@/lib/simulations";
 import { studentSimulationScope } from "@/lib/simulations.server";
 import { simulationsText } from "@/lib/text/simulations";
 import { SimThumbnail } from "@/components/sim-thumbnail";
+import { viewerBase } from "@/lib/front-door.server";
 
 export default async function StudentSimulationsPage({
   searchParams,
@@ -15,6 +16,7 @@ export default async function StudentSimulationsPage({
 }) {
   const { subject: subjectFilter } = await searchParams;
   const session = await auth();
+  const base = await viewerBase();
   const t = simulationsText[await getUiLang()];
 
   const scope = await studentSimulationScope(session!.user.id);
@@ -56,7 +58,7 @@ export default async function StudentSimulationsPage({
   return (
     <div>
       <Link
-        href="/dashboard"
+        href={`${base}/dashboard`}
         className="text-sm font-medium text-sky-600 hover:text-sky-800 hover:underline"
       >
         &larr; {t.backHome}
@@ -72,7 +74,7 @@ export default async function StudentSimulationsPage({
       {scope.subjects.length > 1 && (
         <div className="mb-6 flex flex-wrap gap-2">
           <Link
-            href="/dashboard/simulations"
+            href={`${base}/dashboard/simulations`}
             className={`rounded-full border px-3 py-1 text-sm font-medium ${
               activeSubject
                 ? "border-gray-200 bg-white text-gray-600 hover:bg-gray-50"
@@ -86,7 +88,7 @@ export default async function StudentSimulationsPage({
             return (
               <Link
                 key={name}
-                href={`/dashboard/simulations?subject=${encodeURIComponent(name)}`}
+                href={`${base}/dashboard/simulations?subject=${encodeURIComponent(name)}`}
                 className={`rounded-full border px-3 py-1 text-sm font-medium ${
                   activeSubject === name
                     ? `border-transparent ${theme.band} ${theme.text}`
@@ -131,7 +133,7 @@ export default async function StudentSimulationsPage({
                           return (
                             <li key={sim.id}>
                               <Link
-                                href={`/dashboard/simulations/${sim.id}`}
+                                href={`${base}/dashboard/simulations/${sim.id}`}
                                 className={`subject-tile group flex h-full flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lg focus-visible:-translate-y-1 focus-visible:shadow-lg ${theme.ring}`}
                               >
                                 <div className={`relative aspect-video ${theme.band}`}>

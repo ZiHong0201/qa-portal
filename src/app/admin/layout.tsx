@@ -4,6 +4,7 @@ import { auth } from "@/auth";
 import { isStaff, visibleCentreIds } from "@/lib/permissions";
 import { brandMetadata } from "@/lib/brand";
 import { viewerBrand } from "@/lib/brand.server";
+import { viewerHome } from "@/lib/front-door.server";
 import { prisma } from "@/lib/prisma";
 import { Nav } from "@/components/nav";
 import { InstallBanner } from "@/components/pwa";
@@ -24,7 +25,7 @@ export default async function AdminLayout({
   children: React.ReactNode;
 }) {
   const session = await auth();
-  if (!isStaff(session)) redirect("/dashboard");
+  if (!isStaff(session)) redirect(await viewerHome());
 
   // Staff on a password the admin chose set their own before anything else.
   const me = await prisma.user.findUnique({ where: { id: session.user.id }, select: { mustChangePassword: true } });

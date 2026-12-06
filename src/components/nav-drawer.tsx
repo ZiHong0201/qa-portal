@@ -141,12 +141,15 @@ function LinkIcon({ href }: { href: string }) {
  */
 export function NavDrawer({
   links,
+  base,
   userName,
   balance,
   brand,
   children,
 }: {
   links: NavLink[];
+  /** The student's centre's address their links start with; "" for staff. */
+  base: string;
   userName: string;
   balance: number | null;
   /** Mr Tan, or the student's centre's own name and logo. */
@@ -257,10 +260,12 @@ export function NavDrawer({
 
             <nav className="flex-1 overflow-y-auto p-3">
               {links.map((link) => {
+                // The page the link is for, without the centre's address.
+                const page = base && link.href.startsWith(`${base}/`) ? link.href.slice(base.length) : link.href;
                 const active =
                   pathname === link.href ||
-                  (link.href !== "/dashboard" &&
-                    link.href !== "/admin" &&
+                  (page !== "/dashboard" &&
+                    page !== "/admin" &&
                     pathname.startsWith(link.href));
                 return (
                   <Link
@@ -276,7 +281,7 @@ export function NavDrawer({
                     <span
                       className={active ? "text-sky-600" : "text-slate-400"}
                     >
-                      <LinkIcon href={link.href} />
+                      <LinkIcon href={page} />
                     </span>
                     {link.label}
                   </Link>

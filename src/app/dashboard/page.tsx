@@ -10,6 +10,7 @@ import { CelebratingPet } from "@/components/pet-decor";
 import { getUiLang } from "@/lib/i18n.server";
 import { dateLocale } from "@/lib/i18n";
 import { homeText } from "@/lib/text/home";
+import { viewerBase } from "@/lib/front-door.server";
 
 type SubjectSummary = {
   subject: string;
@@ -20,7 +21,7 @@ type SubjectSummary = {
 };
 
 export default async function DashboardPage() {
-  const [session, lang] = await Promise.all([auth(), getUiLang()]);
+  const [session, lang, base] = await Promise.all([auth(), getUiLang(), viewerBase()]);
   const t = homeText[lang];
   const userId = session!.user.id;
   const firstName = session!.user.name?.split(" ")[0] ?? t.fallbackName;
@@ -33,7 +34,7 @@ export default async function DashboardPage() {
     // Already fetched by the layout this request, so the switch costs nothing.
     getStudentNav(userId),
   ]);
-  const banner = nav.feedbackEnabled && <FeedbackBanner text={t.feedbackBanner} />;
+  const banner = nav.feedbackEnabled && <FeedbackBanner text={t.feedbackBanner} base={base} />;
   const subjectNames = (student?.subjects.map((s) => s.subject) ?? []).sort();
 
   if (!student?.grade || subjectNames.length === 0) {
@@ -131,13 +132,13 @@ export default async function DashboardPage() {
 
             <div className="mt-4 flex flex-wrap items-center gap-3">
               <Link
-                href={nextUp ? `/dashboard/sets/${nextUp.id}` : "/dashboard/sets"}
+                href={nextUp ? `${base}/dashboard/sets/${nextUp.id}` : `${base}/dashboard/sets`}
                 className="rounded-xl bg-sky-600 px-5 py-2.5 font-semibold text-white shadow-sm hover:bg-sky-700 active:scale-[0.98]"
               >
                 {nextUp && nextUp.answered > 0 ? t.continueJourney : t.startJourney}
               </Link>
               <Link
-                href="/dashboard/sets"
+                href={`${base}/dashboard/sets`}
                 className="rounded-xl border border-sky-200 bg-white px-4 py-2.5 font-medium text-sky-700 hover:bg-sky-50"
               >
                 {t.allSets}
@@ -162,7 +163,7 @@ export default async function DashboardPage() {
         <Stat
           label={t.scoreboard}
           value={me ? `#${me.rank}` : "—"}
-          href="/dashboard/leaderboard"
+          href={`${base}/dashboard/leaderboard`}
         />
         <Stat label={t.checkInStreak} value={t.days(checkIn.currentStreak)} />
       </section>
@@ -179,7 +180,7 @@ export default async function DashboardPage() {
             return (
               <Link
                 key={name}
-                href={`/dashboard/sets?subject=${encodeURIComponent(name)}`}
+                href={`${base}/dashboard/sets?subject=${encodeURIComponent(name)}`}
                 className={`subject-tile group block overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lg focus-visible:-translate-y-1 focus-visible:shadow-lg ${theme.ring}`}
               >
                 <div className={`h-28 ${theme.band} p-2`}>
@@ -211,7 +212,7 @@ export default async function DashboardPage() {
       {/* Quick links */}
       <section className="grid grid-cols-1 gap-3 sm:grid-cols-2">
         <Link
-          href="/dashboard/leaderboard"
+          href={`${base}/dashboard/leaderboard`}
           className="flex items-center gap-3 rounded-2xl border border-amber-200 bg-amber-50 p-4 transition-colors hover:bg-amber-100"
         >
           <span className="text-2xl">🏆</span>
@@ -221,7 +222,7 @@ export default async function DashboardPage() {
           </span>
         </Link>
         <Link
-          href="/dashboard/catalogue"
+          href={`${base}/dashboard/catalogue`}
           className="flex items-center gap-3 rounded-2xl border border-rose-200 bg-rose-50 p-4 transition-colors hover:bg-rose-100"
         >
           <span className="text-2xl">🎁</span>
@@ -236,10 +237,10 @@ export default async function DashboardPage() {
 }
 
 /** The way in to /dashboard/feedback, first thing on the home page. */
-function FeedbackBanner({ text }: { text: string }) {
+function FeedbackBanner({ text, base }: { text: string; base: string }) {
   return (
     <Link
-      href="/dashboard/feedback"
+      href={`${base}/dashboard/feedback`}
       className="flex items-center gap-3 rounded-2xl border border-violet-200 bg-violet-50 px-4 py-3 transition-colors hover:bg-violet-100"
     >
       <span className="text-2xl">💬</span>

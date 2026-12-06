@@ -25,3 +25,20 @@ export function frontDoorOfPath(pathname: string): FrontDoorSlug | null {
   const first = pathname.split("/")[1];
   return isFrontDoorSlug(first) ? first : null;
 }
+
+// A student's own pages are served under their centre's address too:
+// /yhidealacademy/dashboard/sets is /dashboard/sets for a YH Ideal student, so
+// a bookmark or a typed address keeps them inside their centre's portal and,
+// logged out, brings them to its login page rather than another's. The proxy
+// rewrites the prefixed address to the page itself; staff keep the bare one.
+const DOOR_APP_PATHS = ["/dashboard", "/account"];
+
+/** A page that lives under a centre's address: /dashboard..., /account. */
+export function isDoorAppPath(pathname: string): boolean {
+  return DOOR_APP_PATHS.some((p) => pathname === p || pathname.startsWith(`${p}/`));
+}
+
+/** Set by the proxy on those pages: the door the address came through, if any. */
+export const DOOR_HEADER = "x-front-door";
+/** ...and the page's own path and query, without the door. */
+export const PAGE_PATH_HEADER = "x-page-path";
