@@ -20,11 +20,14 @@ export function PopupForm({
   action,
   initial,
   centres,
+  mustPick,
   submitLabel,
 }: {
   action: (prevState: FormState, formData: FormData) => Promise<FormState>;
   initial?: Initial;
   centres: CentreOption[];
+  /** A centre's admin: their own centres only, at least one ticked. */
+  mustPick?: boolean;
   submitLabel: string;
 }) {
   const [state, formAction, pending] = useActionState(action, {});
@@ -79,7 +82,7 @@ export function PopupForm({
 
       <WindowFields initial={initial} />
 
-      <CentreCheckboxes centres={centres} selected={initial?.centreIds} what="pop-up" />
+      <CentreCheckboxes centres={centres} selected={initial?.centreIds} what="pop-up" mustPick={mustPick} />
 
       <button
         type="submit"

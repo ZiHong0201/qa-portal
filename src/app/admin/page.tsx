@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { auth } from "@/auth";
-import { isAdmin, visibleStudentsWhere } from "@/lib/permissions";
+import { centreKeptWithin, feedbackWithin, isAdmin, studentsIn, visibleCentreIds } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { unreadFeedbackCount } from "@/lib/feedback.server";
 
@@ -10,8 +10,10 @@ export default async function AdminHome() {
   // back to the page you clicked it from is worse than no card.
   const session = await auth();
   const admin = isAdmin(session);
-  // A teacher's figures are for their own centres' students.
-  const students = session ? await visibleStudentsWhere(session) : { id: { in: [] } };
+  // Everyone's figures are for their own centres - the super admin's, for all.
+  const visible = session ? await visibleCentreIds(session) : [];
+  const students = studentsIn(visible);
+  const shown = centreKeptWithin(visible);
 
   const now = new Date();
   // Switched on and inside its window - the same test the ticker and pop-ups
@@ -37,13 +39,13 @@ export default async function AdminHome() {
     prisma.questionSet.count(),
     prisma.question.count(),
     prisma.submission.count({ where: { status: "PENDING", student: students } }),
-    prisma.catalogueItem.count(),
+    prisma.catalogueItem.count({ where: shown }),
     Promise.all([
-      prisma.announcement.count({ where: liveWindow }),
-      prisma.popupAd.count({ where: liveWindow }),
+      prisma.announcement.count({ where: { ...liveWindow, ...shown } }),
+      prisma.popupAd.count({ where: { ...liveWindow, ...shown } }),
     ]).then(([a, p]) => a + p),
     // Not counted for a teacher, who has no card to show it on.
-    admin ? unreadFeedbackCount() : 0,
+    admin ? unreadFeedbackCount(feedbackWithin(visible)) : 0,
   ]);
 
   return (

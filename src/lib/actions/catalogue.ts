@@ -3,7 +3,14 @@
 import { z } from "zod";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { requireAdmin } from "@/lib/permissions";
+import {
+  canManageCentreKept,
+  CENTRE_KEPT_ERROR,
+  requireAdmin,
+  visibleCentreIds,
+  visibleStudentsWhere,
+} from "@/lib/permissions";
+import type { Session } from "next-auth";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { isSuspended, suspendedError } from "@/lib/suspension";
@@ -57,6 +64,18 @@ async function parseImage(formData: FormData): Promise<{ url?: string; error?: s
   }
 }
 
+/**
+ * The gift, if this admin may change it: a centre's admin only those kept to
+ * their own centres, the super admin any. Null for one that does not exist
+ * or is not theirs - the same answer, so neither is confirmed.
+ */
+async function manageableItem(session: Session, itemId: string) {
+  const item = await prisma.catalogueItem.findUnique({ where: { id: itemId }, include: { centres: true } });
+  if (!item) return null;
+  const visible = await visibleCentreIds(session);
+  return canManageCentreKept(visible, item.centres.map((c) => c.centreId)) ? item : null;
+}
+
 export async function createCatalogueItem(
   _prevState: FormState,
   formData: FormData
@@ -70,6 +89,9 @@ export async function createCatalogueItem(
   // Before the image, so a refused form does not leave an upload behind.
   const centres = await parseCentreIds(formData);
   if ("error" in centres) return { error: centres.error };
+  if (!canManageCentreKept(await visibleCentreIds(session), centres.centreIds)) {
+    return { error: CENTRE_KEPT_ERROR };
+  }
 
   const image = await parseImage(formData);
   if (image.error) return { error: image.error };
@@ -96,9 +118,9 @@ export async function updateCatalogueItem(
   _prevState: FormState,
   formData: FormData
 ): Promise<FormState> {
-  await requireAdmin();
+  const session = await requireAdmin();
 
-  const existing = await prisma.catalogueItem.findUnique({ where: { id: itemId } });
+  const existing = await manageableItem(session, itemId);
   if (!existing) return { error: "Item not found." };
 
   const parsed = readItemForm(formData);
@@ -107,6 +129,9 @@ export async function updateCatalogueItem(
   }
   const centres = await parseCentreIds(formData);
   if ("error" in centres) return { error: centres.error };
+  if (!canManageCentreKept(await visibleCentreIds(session), centres.centreIds)) {
+    return { error: CENTRE_KEPT_ERROR };
+  }
 
   const image = await parseImage(formData);
   if (image.error) return { error: image.error };
@@ -136,15 +161,16 @@ export async function updateCatalogueItem(
 }
 
 export async function toggleCatalogueItemActive(itemId: string, isActive: boolean) {
-  await requireAdmin();
+  const session = await requireAdmin();
+  if (!(await manageableItem(session, itemId))) return;
   await prisma.catalogueItem.update({ where: { id: itemId }, data: { isActive } });
   revalidatePath("/admin/catalogue");
 }
 
 export async function deleteCatalogueItem(itemId: string) {
-  await requireAdmin();
+  const session = await requireAdmin();
 
-  const item = await prisma.catalogueItem.findUnique({ where: { id: itemId } });
+  const item = await manageableItem(session, itemId);
   if (!item) return;
 
   const count = await prisma.redemption.count({ where: { catalogueItemId: itemId } });
@@ -196,7 +222,8 @@ export async function redeemCatalogueItem(
  * from the amount added.
  */
 export async function addStock(itemId: string, formData: FormData): Promise<{ error?: string }> {
-  await requireAdmin();
+  const session = await requireAdmin();
+  if (!(await manageableItem(session, itemId))) return { error: "Gift not found." };
   const amount = z.coerce.number().int().min(1).max(100_000).safeParse(formData.get("amount"));
   if (!amount.success) return { error: "Enter how many to add." };
 
@@ -219,7 +246,13 @@ export async function markGiftsDelivered(redemptionIds: string[]): Promise<void>
   await prisma.redemption.updateMany({
     // Only ones still pending, so marking twice never moves the date - and
     // never a rejected one, which was refunded and is not being handed over.
-    where: { id: { in: redemptionIds }, deliveredAt: null, rejectedAt: null },
+    // And only their own centres' students' gifts.
+    where: {
+      id: { in: redemptionIds },
+      deliveredAt: null,
+      rejectedAt: null,
+      student: await visibleStudentsWhere(session),
+    },
     data: { deliveredAt: new Date(), deliveredById: session.user.id },
   });
   revalidatePath("/admin/catalogue");
@@ -228,9 +261,9 @@ export async function markGiftsDelivered(redemptionIds: string[]): Promise<void>
 
 /** Puts a gift back on the to-prepare list - for one marked by mistake. */
 export async function undoGiftDelivered(redemptionId: string): Promise<void> {
-  await requireAdmin();
-  await prisma.redemption.update({
-    where: { id: redemptionId },
+  const session = await requireAdmin();
+  await prisma.redemption.updateMany({
+    where: { id: redemptionId, student: await visibleStudentsWhere(session) },
     data: { deliveredAt: null, deliveredById: null },
   });
   revalidatePath("/admin/catalogue");
@@ -246,6 +279,10 @@ export async function rejectGiftExchange(
   reason: string
 ): Promise<{ error?: string }> {
   const session = await requireAdmin();
+  const mine = await prisma.redemption.count({
+    where: { id: redemptionId, student: await visibleStudentsWhere(session) },
+  });
+  if (mine === 0) return { error: "Exchange not found." };
   const result = await rejectExchange(redemptionId, reason, session.user.id);
   if (result.error) return result;
 

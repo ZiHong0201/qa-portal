@@ -1,11 +1,13 @@
 import { listFeeSubjects } from "@/lib/fees.server";
 import { AddSubjectForm, RemoveSubjectButton } from "../subject-forms";
+import { guardFeesPage } from "@/app/payment/guard";
 
 /**
  * The subjects a receipt can be ticked for. Kept here, apart from the exercise
  * portal's subjects - adding or removing one changes nothing on the portal.
  */
 export default async function SubjectsPage() {
+  await guardFeesPage();
   const subjects = await listFeeSubjects();
   return (
     <div className="max-w-2xl">

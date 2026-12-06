@@ -3,7 +3,7 @@
 import { auth } from "@/auth";
 
 import { revalidatePath } from "next/cache";
-import { isAdmin } from "@/lib/permissions";
+import { isSuperAdmin } from "@/lib/permissions";
 import { runReset } from "@/lib/reset.server";
 
 /**
@@ -20,7 +20,7 @@ export async function resetPortalNow(
   // Returns the refusal rather than throwing, unlike requireAdmin: this is a
   // form action, and the message belongs in the form next to the button.
   const session = await auth();
-  if (!isAdmin(session)) return { error: "Forbidden" };
+  if (!session || !(await isSuperAdmin(session))) return { error: "Forbidden" };
 
   if (String(formData.get("confirm") ?? "").trim().toUpperCase() !== "RESET") {
     return { error: 'Type RESET in the box to confirm.' };

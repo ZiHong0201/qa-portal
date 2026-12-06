@@ -16,6 +16,7 @@ import {
 import { PetLookProvider } from "@/components/pet-look";
 import { SuspendedNotice } from "@/components/suspended-notice";
 import { getStudentNav } from "@/lib/points";
+import { isStaff, visibleCentreIds } from "@/lib/permissions";
 import { getUiLang } from "@/lib/i18n.server";
 import { UiLangProvider } from "@/components/ui-language";
 import { brandMetadata } from "@/lib/brand";
@@ -47,7 +48,9 @@ export default async function DashboardLayout({
   const nav = session && isStudent ? await getStudentNav(session.user.id) : null;
   // The notices come from the data cache, so waiting for the centre first
   // costs no round trip.
-  const viewer = nav ? { centreId: nav.centreId } : "all";
+  // Staff see their own centres' notices; the super admin, all of them.
+  const staffCentres = session && !isStudent && isStaff(session) ? await visibleCentreIds(session) : null;
+  const viewer = nav ? { centreId: nav.centreId } : staffCentres ? { centreIds: staffCentres } : "all";
   const [announcements, popupAds] = await Promise.all([getLiveAnnouncements(viewer), getLivePopupAds(viewer)]);
 
   // A student still on the password they were given sets their own before

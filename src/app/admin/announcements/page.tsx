@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { SubmitButton } from "@/components/submit-button";
 import { formatWindow, isLive } from "@/lib/announcements";
 import { centreLabel, getCentres } from "@/lib/centres";
+import { canManageCentreKept, centreKeptWithin, currentVisibleCentreIds } from "@/lib/permissions";
 import {
   deleteAnnouncement,
   toggleAnnouncementActive,
@@ -40,12 +41,22 @@ function StatusBadge({
   );
 }
 
-const forCentres = { centres: { select: { centre: { select: { name: true } } } } };
+const forCentres = { centres: { select: { centreId: true, centre: { select: { name: true } } } } };
+
+/** What a centre's admin may not change: shown, but the super admin's. */
+function SetBySuperAdmin() {
+  return <span className="text-xs text-gray-400">Set by the super admin</span>;
+}
 
 export default async function AdminAnnouncementsPage() {
+  // A centre's admin sees what their students see, and changes only what is
+  // kept to their own centres.
+  const visible = await currentVisibleCentreIds();
+  const mayChange = (item: { centres: { centreId: string }[] }) =>
+    canManageCentreKept(visible, item.centres.map((c) => c.centreId));
   const [announcements, popups, centres] = await Promise.all([
-    prisma.announcement.findMany({ orderBy: { createdAt: "desc" }, include: forCentres }),
-    prisma.popupAd.findMany({ orderBy: { createdAt: "desc" }, include: forCentres }),
+    prisma.announcement.findMany({ where: centreKeptWithin(visible), orderBy: { createdAt: "desc" }, include: forCentres }),
+    prisma.popupAd.findMany({ where: centreKeptWithin(visible), orderBy: { createdAt: "desc" }, include: forCentres }),
     getCentres(),
   ]);
 
@@ -79,6 +90,7 @@ export default async function AdminAnnouncementsPage() {
                 </div>
                 <div className="flex shrink-0 items-center gap-2 text-sm">
                   <StatusBadge item={item} />
+                  {!mayChange(item) ? <SetBySuperAdmin /> : (<>
                   <Link
                     href={`/admin/announcements/${item.id}/edit`}
                     className="text-blue-600 hover:underline"
@@ -95,6 +107,7 @@ export default async function AdminAnnouncementsPage() {
                       Delete
                     </SubmitButton>
                   </form>
+                  </>)}
                 </div>
               </div>
             </li>
@@ -144,6 +157,7 @@ export default async function AdminAnnouncementsPage() {
                 </div>
                 <div className="flex shrink-0 items-center gap-2 text-sm">
                   <StatusBadge item={ad} />
+                  {!mayChange(ad) ? <SetBySuperAdmin /> : (<>
                   <Link
                     href={`/admin/announcements/popups/${ad.id}/edit`}
                     className="text-blue-600 hover:underline"
@@ -160,6 +174,7 @@ export default async function AdminAnnouncementsPage() {
                       Delete
                     </SubmitButton>
                   </form>
+                  </>)}
                 </div>
               </div>
             </li>

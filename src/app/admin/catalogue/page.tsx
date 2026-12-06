@@ -5,14 +5,25 @@ import { SubmitButton } from "@/components/submit-button";
 import { AddStockForm } from "./add-stock-form";
 import { PendingGifts } from "./pending-gifts";
 import { centreLabel, getCentres } from "@/lib/centres";
+import {
+  canManageCentreKept,
+  centreKeptWithin,
+  currentVisibleCentreIds,
+  studentsIn,
+} from "@/lib/permissions";
 
 const day = (d: Date) =>
   d.toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "Asia/Kuala_Lumpur" });
 
 export default async function AdminGiftExchangePage() {
   const student = { select: { name: true, grade: true, centre: { select: { name: true } } } };
+  // A centre's admin sees the gifts their students see, and handles only
+  // their own students' exchanges.
+  const visible = await currentVisibleCentreIds();
+  const mine = { student: studentsIn(visible) };
   const [items, pending, delivered, rejected, centres] = await Promise.all([
     prisma.catalogueItem.findMany({
+      where: centreKeptWithin(visible),
       orderBy: { createdAt: "desc" },
       include: {
         _count: {
@@ -23,11 +34,11 @@ export default async function AdminGiftExchangePage() {
           },
         },
         redemptions: { where: { rejectedAt: null }, select: { id: true } },
-        centres: { select: { centre: { select: { name: true } } } },
+        centres: { select: { centreId: true, centre: { select: { name: true } } } },
       },
     }),
     prisma.redemption.findMany({
-      where: { deliveredAt: null, rejectedAt: null },
+      where: { deliveredAt: null, rejectedAt: null, ...mine },
       orderBy: { createdAt: "asc" },
       select: {
         id: true,
@@ -37,7 +48,7 @@ export default async function AdminGiftExchangePage() {
       },
     }),
     prisma.redemption.findMany({
-      where: { deliveredAt: { not: null } },
+      where: { deliveredAt: { not: null }, ...mine },
       orderBy: { deliveredAt: "desc" },
       take: 10,
       select: {
@@ -49,7 +60,7 @@ export default async function AdminGiftExchangePage() {
       },
     }),
     prisma.redemption.findMany({
-      where: { rejectedAt: { not: null } },
+      where: { rejectedAt: { not: null }, ...mine },
       orderBy: { rejectedAt: "desc" },
       take: 10,
       select: {
@@ -167,6 +178,8 @@ export default async function AdminGiftExchangePage() {
                   >
                     {item.isActive ? "Active" : "Inactive"}
                   </span>
+                  {canManageCentreKept(visible, item.centres.map((c) => c.centreId)) ? (
+                    <>
                   <Link
                     href={`/admin/catalogue/${item.id}/edit`}
                     className="text-blue-600 hover:underline"
@@ -178,7 +191,13 @@ export default async function AdminGiftExchangePage() {
                       {item.isActive ? "Deactivate" : "Activate"}
                     </SubmitButton>
                   </form>
-                  {item._count.redemptions === 0 && (
+                    </>
+                  ) : (
+                    // Goes to every centre, or to another one too: the super
+                    // admin's to change.
+                    <span className="text-xs text-gray-400">Set by the super admin</span>
+                  )}
+                  {item._count.redemptions === 0 && canManageCentreKept(visible, item.centres.map((c) => c.centreId)) && (
                     <form action={deleteCatalogueItem.bind(null, item.id)}>
                       <SubmitButton pendingText="Deleting…" className="text-red-600 hover:underline">
                         Delete
@@ -186,7 +205,9 @@ export default async function AdminGiftExchangePage() {
                     </form>
                   )}
                 </div>
-                <AddStockForm itemId={item.id} />
+                {canManageCentreKept(visible, item.centres.map((c) => c.centreId)) && (
+                  <AddStockForm itemId={item.id} />
+                )}
               </div>
             </div>
           </li>

@@ -3,7 +3,8 @@ import { prisma } from "@/lib/prisma";
 import { AnnouncementForm } from "../../announcement-form";
 import { updateAnnouncement } from "@/lib/actions/announcements";
 import { dateToLocalInput } from "@/lib/announcements";
-import { getCentres } from "@/lib/centres";
+import { centresWithin, getCentres } from "@/lib/centres";
+import { canManageCentreKept, currentVisibleCentreIds } from "@/lib/permissions";
 
 export default async function EditAnnouncementPage({
   params,
@@ -11,11 +12,14 @@ export default async function EditAnnouncementPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const [item, centres] = await Promise.all([
+  const [item, allCentres, visible] = await Promise.all([
     prisma.announcement.findUnique({ where: { id }, include: { centres: true } }),
     getCentres(),
+    currentVisibleCentreIds(),
   ]);
-  if (!item) notFound();
+  const centres = centresWithin(allCentres, visible);
+  // Not theirs to change: the same 404 as no such thing.
+  if (!item || !canManageCentreKept(visible, item.centres.map((c) => c.centreId))) notFound();
 
   return (
     <div className="mx-auto max-w-xl">
@@ -24,6 +28,7 @@ export default async function EditAnnouncementPage({
         action={updateAnnouncement.bind(null, item.id)}
         submitLabel="Save changes"
         centres={centres}
+        mustPick={visible !== null}
         initial={{
           message: item.message,
           // Formatted server-side so the form stays free of timezone maths.

@@ -7,7 +7,8 @@ import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { shellText } from "@/lib/text/shell";
 import { BRANDS } from "@/lib/brand";
-import { brandForCentreId } from "@/lib/brand.server";
+import { brandForCentreId, brandForStaff, staffLoginPath } from "@/lib/brand.server";
+import { isSuperAdmin } from "@/lib/permissions";
 
 // Students read the bar in the language they picked; staff always in English,
 // since their pages are not translated.
@@ -50,6 +51,9 @@ const ADMIN_LINKS: NavLink[] = [
   { href: "/dashboard/leaderboard", label: "Scoreboard" },
 ];
 
+// Change every centre at once, so the super admin's alone.
+const SUPER_ADMIN_HREFS = ["/admin/master-data", "/admin/reset"];
+
 export async function Nav() {
   const session = await auth();
   if (!session) return null;
@@ -62,9 +66,15 @@ export async function Nav() {
   const t = shellText[lang];
 
   let balance: number | null = null;
-  // Staff see Mr Tan; a student, their centre's brand.
-  let brand = BRANDS.mrtan;
-  let links = isAdmin ? ADMIN_LINKS : isStaff ? STAFF_LINKS : studentLinks(t);
+  // Staff and students alike see their centre's brand.
+  let brand = isStaff ? await brandForStaff(session) : BRANDS.mrtan;
+  let links = isAdmin
+    ? (await isSuperAdmin(session))
+      ? ADMIN_LINKS
+      : ADMIN_LINKS.filter((l) => !SUPER_ADMIN_HREFS.includes(l.href))
+    : isStaff
+      ? STAFF_LINKS
+      : studentLinks(t);
   if (!isStaff) {
     // One round trip for the marks total and everything else the bar needs.
     // The nav renders on every page, so anything extra is paid everywhere.
@@ -90,8 +100,8 @@ export async function Nav() {
     <form
       action={async () => {
         "use server";
-        // Back to the student's own brand's front door.
-        await signOut({ redirectTo: brand.signedOutHome });
+        // Back to their own brand's front door - its admin login for staff.
+        await signOut({ redirectTo: isStaff ? staffLoginPath(brand) : brand.signedOutHome });
       }}
     >
       <SubmitButton

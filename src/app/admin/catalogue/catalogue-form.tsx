@@ -19,11 +19,14 @@ export function CatalogueForm({
   action,
   initial,
   centres,
+  mustPick,
   submitLabel,
 }: {
   action: (prevState: FormState, formData: FormData) => Promise<FormState>;
   initial?: InitialItem;
   centres: CentreOption[];
+  /** A centre's admin: their own centres only, at least one ticked. */
+  mustPick?: boolean;
   submitLabel: string;
 }) {
   const [state, formAction, pending] = useActionState(action, {});
@@ -125,7 +128,7 @@ export function CatalogueForm({
         </div>
       </div>
 
-      <CentreCheckboxes centres={centres} selected={initial?.centreIds} what="gift" />
+      <CentreCheckboxes centres={centres} selected={initial?.centreIds} what="gift" mustPick={mustPick} />
       {centres.length > 1 && (
         <p className="-mt-2 text-xs text-gray-500">
           Stock is one count across the ticked centres. To keep a separate count at each centre,

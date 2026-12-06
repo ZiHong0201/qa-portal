@@ -1,3 +1,6 @@
+import { redirect } from "next/navigation";
+import { auth } from "@/auth";
+import { isSuperAdmin } from "@/lib/permissions";
 import Link from "next/link";
 import { SubmitButton } from "@/components/submit-button";
 import { hideFeedbackQuestion, moveFeedbackQuestion } from "@/lib/actions/feedback";
@@ -42,6 +45,8 @@ export default async function FeedbackQuestionsPage({
 }: {
   searchParams: Promise<{ edit?: string }>;
 }) {
+  // The same form for every centre: the super admin's to change.
+  if (!(await isSuperAdmin(await auth()))) redirect("/admin/feedback");
   const { edit } = await searchParams;
   const questions = await allQuestions();
   const canRate = !questions.some((q) => q.role === "RATING");

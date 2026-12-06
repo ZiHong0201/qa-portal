@@ -4,7 +4,8 @@ import { z } from "zod";
 import { revalidatePath, updateTag } from "next/cache";
 import { CACHE_TAGS } from "@/lib/cache-tags";
 import { redirect } from "next/navigation";
-import { requireAdmin } from "@/lib/permissions";
+import type { Session } from "next-auth";
+import { canManageCentreKept, CENTRE_KEPT_ERROR, requireAdmin, visibleCentreIds } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { savePopupImage, deletePopupImage } from "@/lib/uploads";
 import { localInputToDate, ANNOUNCEMENT_MAX_LENGTH } from "@/lib/announcements";
@@ -54,6 +55,20 @@ const messageSchema = z
   .min(1, "Message is required")
   .max(ANNOUNCEMENT_MAX_LENGTH, `Message must be ${ANNOUNCEMENT_MAX_LENGTH} characters or fewer`);
 
+/**
+ * Whether this admin may change the notice or pop-up: a centre's admin only
+ * those kept to their own centres, the super admin any. False for one that
+ * does not exist.
+ */
+async function mayChange(session: Session, kind: "announcement" | "popup", id: string): Promise<boolean> {
+  const rows =
+    kind === "announcement"
+      ? await prisma.announcement.findUnique({ where: { id }, select: { centres: { select: { centreId: true } } } })
+      : await prisma.popupAd.findUnique({ where: { id }, select: { centres: { select: { centreId: true } } } });
+  if (!rows) return false;
+  return canManageCentreKept(await visibleCentreIds(session), rows.centres.map((c) => c.centreId));
+}
+
 export async function createAnnouncement(
   _prevState: FormState,
   formData: FormData
@@ -69,6 +84,9 @@ export async function createAnnouncement(
   if ("error" in parsed) return { error: parsed.error };
   const centres = await parseCentreIds(formData);
   if ("error" in centres) return { error: centres.error };
+  if (!canManageCentreKept(await visibleCentreIds(session), centres.centreIds)) {
+    return { error: CENTRE_KEPT_ERROR };
+  }
 
   await prisma.announcement.create({
     data: {
@@ -91,7 +109,8 @@ export async function updateAnnouncement(
   _prevState: FormState,
   formData: FormData
 ): Promise<FormState> {
-  await requireAdmin();
+  const session = await requireAdmin();
+  if (!(await mayChange(session, "announcement", id))) return { error: "Announcement not found." };
 
   const message = messageSchema.safeParse(formData.get("message"));
   if (!message.success) return { error: message.error.issues[0].message };
@@ -102,6 +121,9 @@ export async function updateAnnouncement(
   if ("error" in parsed) return { error: parsed.error };
   const centres = await parseCentreIds(formData);
   if ("error" in centres) return { error: centres.error };
+  if (!canManageCentreKept(await visibleCentreIds(session), centres.centreIds)) {
+    return { error: CENTRE_KEPT_ERROR };
+  }
 
   await prisma.announcement.update({
     where: { id },
@@ -120,14 +142,16 @@ export async function updateAnnouncement(
 }
 
 export async function toggleAnnouncementActive(id: string, isActive: boolean) {
-  await requireAdmin();
+  const session = await requireAdmin();
+  if (!(await mayChange(session, "announcement", id))) return;
   await prisma.announcement.update({ where: { id }, data: { isActive } });
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
 }
 
 export async function deleteAnnouncement(id: string) {
-  await requireAdmin();
+  const session = await requireAdmin();
+  if (!(await mayChange(session, "announcement", id))) return;
   await prisma.announcement.delete({ where: { id } });
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
@@ -174,6 +198,9 @@ export async function createPopupAd(
   if ("error" in parsed) return { error: parsed.error };
   const centres = await parseCentreIds(formData);
   if ("error" in centres) return { error: centres.error };
+  if (!canManageCentreKept(await visibleCentreIds(session), centres.centreIds)) {
+    return { error: CENTRE_KEPT_ERROR };
+  }
 
   // The image is the whole point of a pop-up, so unlike the catalogue this one
   // is required rather than optional.
@@ -204,10 +231,10 @@ export async function updatePopupAd(
   _prevState: FormState,
   formData: FormData
 ): Promise<FormState> {
-  await requireAdmin();
+  const session = await requireAdmin();
 
   const existing = await prisma.popupAd.findUnique({ where: { id } });
-  if (!existing) return { error: "Pop-up not found." };
+  if (!existing || !(await mayChange(session, "popup", id))) return { error: "Pop-up not found." };
 
   const fields = popupSchema.safeParse({
     title: formData.get("title") || undefined,
@@ -221,6 +248,9 @@ export async function updatePopupAd(
   if ("error" in parsed) return { error: parsed.error };
   const centres = await parseCentreIds(formData);
   if ("error" in centres) return { error: centres.error };
+  if (!canManageCentreKept(await visibleCentreIds(session), centres.centreIds)) {
+    return { error: CENTRE_KEPT_ERROR };
+  }
 
   const image = await parseImage(formData);
   if (image.error) return { error: image.error };
@@ -246,17 +276,18 @@ export async function updatePopupAd(
 }
 
 export async function togglePopupAdActive(id: string, isActive: boolean) {
-  await requireAdmin();
+  const session = await requireAdmin();
+  if (!(await mayChange(session, "popup", id))) return;
   await prisma.popupAd.update({ where: { id }, data: { isActive } });
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
 }
 
 export async function deletePopupAd(id: string) {
-  await requireAdmin();
+  const session = await requireAdmin();
 
   const ad = await prisma.popupAd.findUnique({ where: { id } });
-  if (!ad) return;
+  if (!ad || !(await mayChange(session, "popup", id))) return;
 
   await prisma.popupAd.delete({ where: { id } });
   await deletePopupImage(ad.imageUrl);

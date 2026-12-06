@@ -4,6 +4,7 @@ import { GRADES } from "@/lib/fee-plans";
 import { monthKey } from "@/lib/fees";
 import { listExtraCharges, listFeeSubjects, loadFeePlans, loadTaxRateBp } from "@/lib/fees.server";
 import { ReceiptBuilder } from "../../receipt-forms";
+import { guardFeesPage } from "@/app/payment/guard";
 
 /**
  * A new receipt, for anyone: the name and email are typed in, not taken from
@@ -11,6 +12,7 @@ import { ReceiptBuilder } from "../../receipt-forms";
  * site's own Subjects page, so nothing here depends on the portal.
  */
 export default async function NewReceiptPage() {
+  await guardFeesPage();
   const [subjects, plans, extras, taxRateBp] = await Promise.all([
     listFeeSubjects(),
     loadFeePlans(),

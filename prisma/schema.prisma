@@ -139,9 +139,10 @@ model User {
   // Teachers only - the subjects whose question sets they may edit. Admins
   // edit every subject and have none here. See src/lib/permissions.ts.
   teachingSubjects TeacherSubject[]
-  // Teachers only - the centres whose students they see, mark and manage.
-  // Admins see every centre and have none here. A teacher with no rows sees
-  // no students at all, failing closed like TeacherSubject.
+  // Teachers and admins - the centres whose students they see, mark and
+  // manage (and, for an admin, whose gifts, notices, feedback and staff they
+  // run). The super admin sees every centre and has none here. Anyone else
+  // with no rows sees no students at all, failing closed like TeacherSubject.
   teachingCentres  TeacherCentre[]
   checkIns         CheckIn[]        @relation("StudentCheckIns")
 
@@ -266,7 +267,7 @@ model TeacherSubject {
   @@unique([teacherId, subject])
 }
 
-// A centre a teacher works at - see User.teachingCentres.
+// A centre a teacher or admin works at - see User.teachingCentres.
 model TeacherCentre {
   id        String   @id @default(cuid())
   teacher   User     @relation(fields: [teacherId], references: [id], onDelete: Cascade)

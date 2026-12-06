@@ -3,6 +3,7 @@ import Form from "next/form";
 import { isMonthKey, monthKey, monthLabel, periodLabel, rm, shiftMonth } from "@/lib/fees";
 import { getReceipts } from "@/lib/fees.server";
 import { mailConfigured } from "@/lib/mailer";
+import { guardFeesPage } from "@/app/payment/guard";
 
 /** Receipts made in a month, newest first, with what was received. */
 export default async function ReceiptsPage({
@@ -10,6 +11,7 @@ export default async function ReceiptsPage({
 }: {
   searchParams: Promise<{ month?: string; q?: string }>;
 }) {
+  await guardFeesPage();
   const params = await searchParams;
   const month = isMonthKey(params.month) ? params.month : monthKey();
   const q = (params.q ?? "").trim();
