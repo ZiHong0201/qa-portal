@@ -1,9 +1,10 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { StaffForm } from "../../staff-form";
 import { updateStaff } from "@/lib/actions/staff";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
+import { isAdmin, usersVisibleTo } from "@/lib/permissions";
 import { getSubjectNames } from "@/lib/subjects";
 import { getCentres } from "@/lib/centres";
 
@@ -13,10 +14,16 @@ export default async function EditStaffPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const [session, staff, adminCount, subjects, centres] = await Promise.all([
-    auth(),
-    prisma.user.findUnique({ where: { id }, include: { teachingSubjects: true, teachingCentres: true } }),
-    prisma.user.count({ where: { role: "ADMIN" } }),
+  const session = await auth();
+  if (!isAdmin(session)) redirect("/admin");
+  // The super admin is not found by anyone else: same 404 as a wrong id.
+  const visible = await usersVisibleTo(session);
+  const [staff, adminCount, subjects, centres] = await Promise.all([
+    prisma.user.findFirst({
+      where: { AND: [{ id }, visible] },
+      include: { teachingSubjects: true, teachingCentres: true },
+    }),
+    prisma.user.count({ where: { role: "ADMIN", ...visible } }),
     getSubjectNames(),
     getCentres(),
   ]);
@@ -26,7 +33,7 @@ export default async function EditStaffPage({
   // not offered and then refused. The action still checks - this is the
   // courtesy, not the guard.
   const roleLocked =
-    staff.role === "ADMIN" && session?.user.id === staff.id
+    staff.role === "ADMIN" && session.user.id === staff.id
       ? "You cannot change your own role. Another admin can do it for you."
       : staff.role === "ADMIN" && adminCount <= 1
         ? "This is the only admin account, so its role cannot be changed. Create a second admin first."

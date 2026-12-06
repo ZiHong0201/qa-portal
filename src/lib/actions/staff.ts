@@ -4,7 +4,8 @@ import { z } from "zod";
 import bcrypt from "bcryptjs";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { requireAdmin } from "@/lib/permissions";
+import type { Session } from "next-auth";
+import { requireAdmin, usersVisibleTo } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { loginLimitCleared } from "@/lib/login-limit.server";
 import type { FormState } from "./auth";
@@ -31,6 +32,11 @@ import { parseCentreIds } from "@/lib/centres";
  *     because an admin is the only account that can create another one; and
  *   - nobody can do any of those things to themselves, which is the same
  *     mistake made by hand instead of by arithmetic.
+ *
+ * And one more: the super admin (see src/lib/permissions.ts) does not exist as
+ * far as any other admin is concerned. staffOrNull will not find it for them,
+ * so every action here answers "not found", and it is left out of their count
+ * of admins, so the last-admin rule reads the same as the list they see.
  */
 
 const ROLES = ["TEACHER", "ADMIN"] as const;
@@ -140,13 +146,13 @@ export async function updateStaff(
   const centres = await parseTeachingCentres(formData, role);
   if ("error" in centres) return { error: centres.error };
 
-  const staff = await staffOrNull(staffId);
+  const staff = await staffOrNull(staffId, session);
   // Guarding the role as well as the id: this must not become a way to rename
   // a student, or to quietly reset their password.
   if (!staff) return { error: "Staff account not found." };
 
   if (staff.role === "ADMIN" && role !== "ADMIN") {
-    const blocked = await blockedFromLosingAdmin(staffId, session.user.id);
+    const blocked = await blockedFromLosingAdmin(staffId, session);
     if (blocked) return { error: blocked };
   }
 
@@ -198,14 +204,14 @@ export async function updateStaff(
 export async function deleteStaff(staffId: string): Promise<{ error?: string }> {
   const session = await requireAdmin();
 
-  const staff = await staffOrNull(staffId);
+  const staff = await staffOrNull(staffId, session);
   if (!staff) return { error: "Staff account not found." };
 
   if (staffId === session.user.id) {
     return { error: "You cannot delete your own account." };
   }
   if (staff.role === "ADMIN") {
-    const blocked = await blockedFromLosingAdmin(staffId, session.user.id);
+    const blocked = await blockedFromLosingAdmin(staffId, session);
     if (blocked) return { error: blocked };
   }
 
@@ -235,11 +241,11 @@ export async function deleteStaff(staffId: string): Promise<{ error?: string }> 
 export async function revokeStaff(staffId: string): Promise<{ error?: string }> {
   const session = await requireAdmin();
 
-  const staff = await staffOrNull(staffId);
+  const staff = await staffOrNull(staffId, session);
   if (!staff) return { error: "Staff account not found." };
 
   if (staff.role === "ADMIN") {
-    const blocked = await blockedFromLosingAdmin(staffId, session.user.id);
+    const blocked = await blockedFromLosingAdmin(staffId, session);
     if (blocked) return { error: blocked };
   }
 
@@ -255,8 +261,12 @@ export async function revokeStaff(staffId: string): Promise<{ error?: string }> 
   return {};
 }
 
-async function staffOrNull(id: string) {
-  const user = await prisma.user.findUnique({ where: { id }, select: { id: true, role: true } });
+/** A staff account the acting admin may see, or null - for a student too. */
+async function staffOrNull(id: string, session: Session) {
+  const user = await prisma.user.findFirst({
+    where: { AND: [{ id }, await usersVisibleTo(session)] },
+    select: { id: true, role: true },
+  });
   if (!user || (user.role !== "TEACHER" && user.role !== "ADMIN")) return null;
   return user;
 }
@@ -273,12 +283,12 @@ async function staffOrNull(id: string) {
  */
 async function blockedFromLosingAdmin(
   targetId: string,
-  actingId: string
+  session: Session
 ): Promise<string | null> {
-  if (targetId === actingId) {
+  if (targetId === session.user.id) {
     return "You cannot remove your own admin access. Ask the other admin to do it.";
   }
-  const admins = await prisma.user.count({ where: { role: "ADMIN" } });
+  const admins = await prisma.user.count({ where: { role: "ADMIN", ...(await usersVisibleTo(session)) } });
   if (admins <= 1) {
     return "This is the only admin account. Create another admin first - otherwise nobody would be left who can.";
   }

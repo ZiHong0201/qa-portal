@@ -1,3 +1,4 @@
+import { cache } from "react";
 import type { Session } from "next-auth";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
@@ -234,3 +235,42 @@ export async function requireStudentAccess(studentId: string) {
   });
   return { session, student };
 }
+
+// ---------------------------------------------------------------------------
+// The super admin. One account (User.isSuperAdmin, set by migration) belongs
+// to whoever runs the portal for both centres. It is an ordinary ADMIN to
+// everything above - every subject, every centre, every admin-only page - and
+// invisible to everyone else: the centres' admins and teachers do not see it
+// in the staff list, cannot open it by id, cannot edit, demote or delete it
+// (staff actions treat it as not existing), and see "Admin" where its name
+// would be on something it did to a student.
+// ---------------------------------------------------------------------------
+
+/** Whether this account is the super admin. Read once per request. */
+export const isSuperAdminId = cache(async (userId: string): Promise<boolean> => {
+  const user = await prisma.user.findUnique({ where: { id: userId }, select: { isSuperAdmin: true } });
+  return user?.isSuperAdmin === true;
+});
+
+/**
+ * The accounts this person may see, as a filter on User: everyone for the
+ * super admin, everyone but the super admin for anyone else. AND it into any
+ * staff query that a centre's admin can reach, by list or by id.
+ */
+export async function usersVisibleTo(session: Session): Promise<Prisma.UserWhereInput> {
+  return (await isSuperAdminId(session.user.id)) ? {} : { isSuperAdmin: false };
+}
+
+/**
+ * The ids whose names this person should not see on a record of who did
+ * what - empty for the super admin, its own id for everyone else. Show
+ * HIDDEN_ACTOR_NAME in their place.
+ */
+export async function hiddenActorIds(session: Session): Promise<Set<string>> {
+  if (await isSuperAdminId(session.user.id)) return new Set();
+  const rows = await prisma.user.findMany({ where: { isSuperAdmin: true }, select: { id: true } });
+  return new Set(rows.map((r) => r.id));
+}
+
+/** What a centre's staff see in place of the super admin's name. */
+export const HIDDEN_ACTOR_NAME = "Admin";
