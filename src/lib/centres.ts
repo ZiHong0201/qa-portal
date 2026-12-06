@@ -18,6 +18,21 @@ export const getCentres = unstable_cache(
   { tags: [CACHE_TAGS.masterData], revalidate: 3600 }
 );
 
+/**
+ * A centre's own address on the portal, exercise-portal.app/<slug>: its
+ * students log in and ask for an account there without being asked which
+ * centre they attend. Keyed to the centre's name in master data, so renaming
+ * the centre means renaming it here too; until then the page falls back to
+ * asking, as the plain request page does.
+ */
+export const CENTRE_LINKS = { yhideal: "YH Ideal Academy" } as const;
+export type CentreSlug = keyof typeof CENTRE_LINKS;
+
+export async function centreForLink(slug: CentreSlug): Promise<CentreOption | null> {
+  const name = CENTRE_LINKS[slug].toLowerCase();
+  return (await getCentres()).find((c) => c.name.toLowerCase() === name) ?? null;
+}
+
 /** The centres a teacher may use, or all of them when `visible` is null. */
 export function centresWithin(centres: CentreOption[], visible: string[] | null): CentreOption[] {
   return visible === null ? centres : centres.filter((c) => visible.includes(c.id));
