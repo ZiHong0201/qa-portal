@@ -3,7 +3,7 @@ import Link from "next/link";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { auth } from "@/auth";
-import { isStaff } from "@/lib/permissions";
+import { viewerHome } from "@/lib/front-door.server";
 import { isPaymentHost } from "@/lib/fees";
 import { getUiLang } from "@/lib/i18n.server";
 import { authText } from "@/lib/text/auth";
@@ -25,7 +25,7 @@ export default async function YhIdealAcademyPage({
 }) {
   if (isPaymentHost((await headers()).get("host"))) redirect("/login");
   const session = await auth();
-  if (session) redirect(isStaff(session) ? "/admin" : "/dashboard");
+  if (session) redirect(await viewerHome());
   const { callbackUrl } = await searchParams;
   const lang = await getUiLang();
   const t = authText[lang];

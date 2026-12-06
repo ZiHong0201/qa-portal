@@ -10,6 +10,7 @@ import { authText } from "@/lib/text/auth";
 import { shellText } from "@/lib/text/shell";
 import { brandMetadata } from "@/lib/brand";
 import { viewerBrand } from "@/lib/brand.server";
+import { keepToOwnAddress, viewerHome } from "@/lib/front-door.server";
 import { AuthCard } from "@/components/auth-card";
 import { ChangePasswordForm } from "@/components/password-forms";
 import { SubmitButton } from "@/components/submit-button";
@@ -28,9 +29,10 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function AccountPage() {
   const session = await auth();
   if (!session) redirect("/login?callbackUrl=/account");
+  await keepToOwnAddress();
 
   const onPaymentSite = isPaymentHost((await headers()).get("host"));
-  const back = onPaymentSite ? "/payment" : session.user.role === "STUDENT" ? "/dashboard" : "/admin";
+  const back = onPaymentSite ? "/payment" : await viewerHome();
   // Staff use this page too; it follows the toggle on it, except on the
   // payment site, which stays in English.
   const lang = onPaymentSite ? "en" : await getUiLang();

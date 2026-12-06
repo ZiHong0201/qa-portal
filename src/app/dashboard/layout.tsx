@@ -21,6 +21,7 @@ import { getUiLang } from "@/lib/i18n.server";
 import { UiLangProvider } from "@/components/ui-language";
 import { brandMetadata } from "@/lib/brand";
 import { viewerBrand } from "@/lib/brand.server";
+import { keepToOwnAddress, viewerBase } from "@/lib/front-door.server";
 
 // The tab title and icon (and an iPhone home-screen name and icon) in the
 // student's centre's brand; staff and Mr Tan's own students get the root layout's.
@@ -36,6 +37,10 @@ export default async function DashboardLayout({
   // auth() reads the JWT and touches no database, so resolving it first costs
   // nothing and lets the queries below go out together.
   const [session, picked] = await Promise.all([auth(), getUiLang()]);
+  // A YH Ideal student at /dashboard (typed, or an old bookmark) moves to
+  // /yhidealacademy/dashboard, and so on: the address bar always names the
+  // student's own centre.
+  await keepToOwnAddress();
 
   const isStudent = session?.user.role === "STUDENT";
   // Staff reach the scoreboard through here and read it in English, as they
@@ -57,7 +62,7 @@ export default async function DashboardLayout({
   // anything else. Read in the same cached query as the nav, so it costs
   // nothing; checked before the suspension, which the account page does not
   // show, so a suspended student can still replace a password they were given.
-  if (nav?.mustChangePassword) redirect("/account");
+  if (nav?.mustChangePassword) redirect(`${await viewerBase()}/account`);
 
   // A suspended student sees only the notice, on every page under /dashboard.
   // Checked here rather than in the middleware because a suspension has to

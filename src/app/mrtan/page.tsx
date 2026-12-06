@@ -1,7 +1,7 @@
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { auth } from "@/auth";
-import { isStaff } from "@/lib/permissions";
+import { viewerHome } from "@/lib/front-door.server";
 import { isPaymentHost } from "@/lib/fees";
 import { LoginScreen } from "@/app/login/login-screen";
 
@@ -11,7 +11,7 @@ import { LoginScreen } from "@/app/login/login-screen";
 export default async function MrTanPage({ searchParams }: { searchParams: Promise<{ callbackUrl?: string }> }) {
   if (isPaymentHost((await headers()).get("host"))) redirect("/login");
   const session = await auth();
-  if (session) redirect(isStaff(session) ? "/admin" : "/dashboard");
+  if (session) redirect(await viewerHome());
   const { callbackUrl } = await searchParams;
   return <LoginScreen callbackUrl={callbackUrl || "/"} requestHref="/mrtan/request-account" />;
 }
