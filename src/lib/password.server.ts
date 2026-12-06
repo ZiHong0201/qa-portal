@@ -70,6 +70,8 @@ export async function changePassword(
 export function resetLinkOrigin(host: string | null, proto: string | null): string {
   const name = (host ?? "").split(":")[0];
   const ours =
+    name === "exercise-portal.app" ||
+    name === "www.exercise-portal.app" ||
     /^qa-portal[a-z0-9-]*\.vercel\.app$/.test(name) ||
     isPaymentHost(host) ||
     name === "localhost" ||

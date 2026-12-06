@@ -136,10 +136,16 @@ export function ForgotPasswordForm({ lang }: { lang: UiLang }) {
 export function RequestAccountForm({
   lang,
   centres,
+  centre,
+  loginHref = "/login",
 }: {
   lang: UiLang;
   /** The tuition centres to choose from; none hides the question. */
   centres: { id: string; name: string }[];
+  /** Set on a centre's own page (/yhideal): sent as is, shown but not asked. */
+  centre?: { id: string; name: string };
+  /** Where "back to login" goes: the centre's own page when there is one. */
+  loginHref?: string;
 }) {
   const t = authText[lang];
   const [state, action, pending] = useActionState(requestStudentAccount, {});
@@ -150,7 +156,7 @@ export function RequestAccountForm({
     return (
       <div className="flex flex-col gap-4">
         <Notice state={state} />
-        <Link href="/login" className="text-center text-sm font-medium text-sky-700 hover:underline">
+        <Link href={loginHref} className="text-center text-sm font-medium text-sky-700 hover:underline">
           {t.backToLogin}
         </Link>
       </div>
@@ -162,7 +168,13 @@ export function RequestAccountForm({
       <p className="text-sm text-slate-600">{t.requestHelp}</p>
       <Field label={t.yourName} name="name" type="text" value={name} onChange={setName} autoComplete="name" />
       <Field label={t.email} name="email" type="email" value={email} onChange={setEmail} autoComplete="email" />
-      {centres.length > 0 && (
+      {centre ? (
+        <div>
+          <input type="hidden" name="centreId" value={centre.id} />
+          <p className="mb-1 text-sm font-semibold text-slate-700">{t.yourCentre}</p>
+          <p className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-slate-700">{centre.name}</p>
+        </div>
+      ) : centres.length > 0 && (
         <div>
           <label className="mb-1 block text-sm font-semibold text-slate-700" htmlFor="centreId">
             {t.yourCentre}
@@ -189,7 +201,7 @@ export function RequestAccountForm({
       <button disabled={pending} className={BUTTON}>
         {pending ? t.sending : t.requestAccount}
       </button>
-      <Link href="/login" className="text-center text-sm font-medium text-sky-700 hover:underline">
+      <Link href={loginHref}className="text-center text-sm font-medium text-sky-700 hover:underline">
         {t.backToLogin}
       </Link>
     </form>
