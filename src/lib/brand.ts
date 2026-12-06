@@ -30,6 +30,8 @@ export type Brand = {
    * draws a round badge of `initials` until a logo is supplied. */
   logo: { small: string; large: string } | null;
   initials: string;
+  /** The badge's colours, while there is no logo. */
+  badge: string;
   /** The centre (by its name in master data) whose students see this brand. */
   centreName: string | null;
 };
@@ -47,6 +49,7 @@ export const BRANDS: Record<BrandKey, Brand> = {
     signedOutHome: "/",
     logo: { small: "/icons/icon-192.png", large: "/icons/icon-512.png" },
     initials: "MT",
+    badge: "bg-gradient-to-br from-sky-600 to-indigo-600 text-white",
     centreName: null,
   },
   yhideal: {
@@ -63,6 +66,8 @@ export const BRANDS: Record<BrandKey, Brand> = {
     // point these at it.
     logo: null,
     initials: "YH",
+    // yhidealacademy.com's slate-blue, on white.
+    badge: "bg-white text-[#5168A6]",
     centreName: "YH Ideal Academy",
   },
 };

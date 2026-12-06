@@ -2,7 +2,7 @@ import { BRANDS, type Brand } from "@/lib/brand";
 
 /**
  * A brand's logo: Mr Tan's portrait, or a centre's own. A centre with no logo
- * yet gets a round badge of its initials in the portal's colours. Shape and
+ * yet gets a badge of its initials in its own colours. Shape and
  * ring come from `className`, so the same mark serves the login page's circle
  * and the phone menu's rounded square.
  *
@@ -25,7 +25,7 @@ export function BrandLogo({
         role="img"
         aria-label={brand.name}
         style={{ width: size, height: size, fontSize: Math.round(size * 0.36) }}
-        className={`flex shrink-0 items-center justify-center bg-gradient-to-br from-sky-600 to-indigo-600 font-bold tracking-tight text-white select-none ${className}`}
+        className={`flex shrink-0 items-center justify-center font-bold tracking-tight select-none ${brand.badge} ${className}`}
       >
         {brand.initials}
       </span>

@@ -8,22 +8,19 @@ import { DevDisclaimerNote } from "@/components/dev-disclaimer";
 import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { authText } from "@/lib/text/auth";
-import { BRANDS, type Brand } from "@/lib/brand";
+import { BRANDS } from "@/lib/brand";
 
 /**
- * The login page, shared by /login and a centre's own page (/yhidealacademy),
- * which wears the centre's brand and sends "request one" to its own request
- * page.
+ * Mr Tan's login page. (YH Ideal's, at /yhidealacademy, is its own design.)
  */
 export async function LoginScreen({
   callbackUrl,
   requestHref = "/request-account",
-  brand = BRANDS.mrtan,
 }: {
   callbackUrl: string;
   requestHref?: string;
-  brand?: Brand;
 }) {
+  const brand = BRANDS.mrtan;
   // The payment site shares this login; it says which site it is signing in to.
   const onPaymentSite = isPaymentHost((await headers()).get("host"));
   // The payment site is the admin's alone and stays in English.
