@@ -16,7 +16,7 @@ export const metadata: Metadata = { title: BRANDS.yhideal.title, appleWebApp: { 
 // out from under lib/brand.ts, it falls back to asking, rather than sending a
 // request with no centre.
 export default async function YhIdealAcademyRequestAccountPage() {
-  if (isPaymentHost((await headers()).get("host"))) redirect("/request-account");
+  if (isPaymentHost((await headers()).get("host"))) redirect("/login");
   const lang = await getUiLang();
   const centre = await centreForLink("yhidealacademy");
   return (

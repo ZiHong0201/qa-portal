@@ -11,11 +11,12 @@ import { authText } from "@/lib/text/auth";
 import { BRANDS } from "@/lib/brand";
 
 /**
- * Mr Tan's login page. (YH Ideal's, at /yhidealacademy, is its own design.)
+ * Mr Tan's login page, at /mrtan, and the payment site's at /login. (YH
+ * Ideal's, at /yhidealacademy, is its own design.)
  */
 export async function LoginScreen({
   callbackUrl,
-  requestHref = "/request-account",
+  requestHref = "/mrtan/request-account",
 }: {
   callbackUrl: string;
   requestHref?: string;
