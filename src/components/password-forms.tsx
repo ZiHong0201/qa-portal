@@ -192,7 +192,7 @@ export function RequestAccountForm({
           <p
             className={
               theme === "yhideal"
-                ? "rounded-xl border border-[#C9D1E8] bg-[#EEF1F9] px-3.5 py-2.5 font-semibold text-[#2E3D66]"
+                ? "rounded-xl border border-[#C9CFD8] bg-[#EEF0F3] px-3.5 py-2.5 font-semibold text-[#1B2B4B]"
                 : "rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-slate-700"
             }
           >
