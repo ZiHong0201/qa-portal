@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { isAdmin, usersVisibleTo } from "@/lib/permissions";
+import { isAdmin, staffVisibleTo } from "@/lib/permissions";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { StaffRowActions } from "./staff-row-actions";
@@ -16,7 +16,7 @@ export default async function AdminStaffPage({
     searchParams,
     prisma.user.findMany({
       // Never the super admin, unless it is the one looking.
-      where: { role: { in: ["ADMIN", "TEACHER"] }, ...(await usersVisibleTo(session)) },
+      where: { role: { in: ["ADMIN", "TEACHER"] }, ...(await staffVisibleTo(session)) },
       // Admins first, then newest teachers: the list is read to answer "who
       // can do what here", and the answer starts with who can do everything.
       orderBy: [{ role: "asc" }, { createdAt: "desc" }],
@@ -49,10 +49,9 @@ export default async function AdminStaffPage({
       </div>
       <p className="mb-6 max-w-2xl text-sm text-gray-600">
         Teachers write and mark question sets, manage students and their points, and see
-        integrity signals. Each teacher changes only the sets in the subjects you give them, and
-        sees only the students of the centres you give them. Admins do all of that in every subject
-        and centre, and also hold the gift exchange, announcements, master data, these staff
-        accounts, and the portal reset.
+        integrity signals. Each teacher changes only the sets in the subjects you give them. Admins
+        do that in every subject, and also run the gift exchange, announcements, feedback and these
+        staff accounts. Both see and manage only the students of the centres they are given.
       </p>
 
       {created && (
@@ -156,14 +155,18 @@ function StaffList({
                       No subjects - cannot change any question set
                     </p>
                   ))}
-                {showSubjects &&
-                  (p.teachingCentres.length > 0 ? (
-                    <p className="text-xs text-gray-500">
-                      Teaches at {p.teachingCentres.map((t) => t.centre.name).join(", ")}
-                    </p>
-                  ) : (
-                    <p className="text-xs text-amber-700">No centres - sees no students</p>
-                  ))}
+                {/* Teachers and admins alike work at centres; the super
+                    admin alone has none and sees them all. */}
+                {p.isSuperAdmin ? (
+                  <p className="text-xs text-gray-500">Every centre</p>
+                ) : p.teachingCentres.length > 0 ? (
+                  <p className="text-xs text-gray-500">
+                    {showSubjects ? "Teaches at" : "Runs"}{" "}
+                    {p.teachingCentres.map((t) => t.centre.name).join(", ")}
+                  </p>
+                ) : (
+                  <p className="text-xs text-amber-700">No centres - sees no students</p>
+                )}
               </div>
               <span className="text-xs text-gray-400">
                 since{" "}

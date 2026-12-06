@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { auth } from "@/auth";
-import { isAdmin } from "@/lib/permissions";
+import { currentFeedbackScope, isAdmin } from "@/lib/permissions";
 import { dayKey } from "@/lib/check-in";
 import { testimonialsCsv } from "@/lib/feedback";
 import { starredTestimonials } from "@/lib/feedback.server";
@@ -18,7 +18,8 @@ export async function GET(request: Request) {
     return NextResponse.json({ error: "Forbidden" }, { status: 403 });
   }
 
-  const rows = await starredTestimonials();
+  // A centre's admin exports their own students' testimonials.
+  const rows = await starredTestimonials(await currentFeedbackScope());
   const csv = new URL(request.url).searchParams.get("format") === "csv";
   const filename = `testimonials-${dayKey()}.${csv ? "csv" : "json"}`;
 

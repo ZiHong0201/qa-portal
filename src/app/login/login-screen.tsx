@@ -11,21 +11,25 @@ import { authText } from "@/lib/text/auth";
 import { BRANDS } from "@/lib/brand";
 
 /**
- * Mr Tan's login page, at /mrtan, and the payment site's at /login. (YH
- * Ideal's, at /yhidealacademy, is its own design.)
+ * Mr Tan's login page, at /mrtan, its staff login at /mrtan/admin, and the
+ * payment site's at /login. (YH Ideal's, at /yhidealacademy, is its own
+ * design.)
  */
 export async function LoginScreen({
   callbackUrl,
   requestHref = "/mrtan/request-account",
+  staff = false,
 }: {
   callbackUrl: string;
   requestHref?: string;
+  /** The staff login: in English, and no "request an account". */
+  staff?: boolean;
 }) {
   const brand = BRANDS.mrtan;
   // The payment site shares this login; it says which site it is signing in to.
   const onPaymentSite = isPaymentHost((await headers()).get("host"));
   // The payment site is the admin's alone and stays in English.
-  const lang = onPaymentSite ? "en" : await getUiLang();
+  const lang = onPaymentSite || staff ? "en" : await getUiLang();
   const t = authText[lang];
 
   return (
@@ -39,7 +43,7 @@ export async function LoginScreen({
     // the type so the form and its button stay on screen.
     <main className="relative flex h-dvh flex-col items-center justify-center overflow-hidden overscroll-none px-4 py-10 short:py-4 touch-manipulation select-none">
       <InteractiveBackdrop />
-      {!onPaymentSite && <LanguageToggle className="absolute top-4 right-4 z-10" />}
+      {!onPaymentSite && !staff && <LanguageToggle className="absolute top-4 right-4 z-10" />}
 
       <div className="w-full max-w-sm">
         <div className="mb-6 flex flex-col items-center text-center short:mb-2">
@@ -50,14 +54,14 @@ export async function LoginScreen({
             {onPaymentSite ? PAYMENT_SITE_NAME : brand.portalName[lang]}
           </h1>
           <p className="mt-1 text-sm text-slate-600 short:hidden">
-            {onPaymentSite ? "Admin login, for tuition fees." : t.loginTagline}
+            {onPaymentSite ? "Admin login, for tuition fees." : staff ? "Staff login, for admins and teachers." : t.loginTagline}
           </p>
         </div>
 
         <div className="rounded-2xl border border-white/70 bg-white/70 p-6 shadow-xl backdrop-blur-md select-text short:p-4">
           <LoginForm callbackUrl={callbackUrl} lang={lang} />
           {/* Student accounts only - the payment site's login is for the admin. */}
-          {!onPaymentSite && (
+          {!onPaymentSite && !staff && (
             <p className="mt-4 text-center text-sm text-slate-600 short:mt-2">
               {t.noAccount}{" "}
               <Link href={requestHref} className="font-medium text-sky-700 hover:underline">

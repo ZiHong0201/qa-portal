@@ -17,6 +17,8 @@ import {
   type FeedbackView,
 } from "@/lib/feedback.server";
 import { allQuestions } from "@/lib/feedback-questions.server";
+import { auth } from "@/auth";
+import { currentFeedbackScope, isSuperAdmin } from "@/lib/permissions";
 import { parseChoices, stars } from "@/lib/feedback";
 
 const VIEWS: { value: FeedbackView; label: string }[] = [
@@ -66,12 +68,15 @@ export default async function FeedbackAdminPage({
     quote: params.quote === "yes" ? true : params.quote === "no" ? false : null,
   };
 
+  // A centre's admin reads their own students' messages. The switch and the
+  // questions are shared by every centre, so only the super admin changes them.
+  const [scope, superAdmin] = await Promise.all([currentFeedbackScope(), auth().then(isSuperAdmin)]);
   const [items, unread, starredCount, open, summary] = await Promise.all([
-    listFeedback(filter),
-    unreadFeedbackCount(),
-    testimonialCount(),
+    listFeedback(filter, scope),
+    unreadFeedbackCount(scope),
+    testimonialCount(scope),
     isFeedbackEnabled(),
-    ratingSummary(),
+    ratingSummary(scope),
   ]);
 
   // Each filter link keeps the other filters as they are.
@@ -121,9 +126,11 @@ export default async function FeedbackAdminPage({
               .join(" · ")}
           </p>
         </div>
-        <Link href="/admin/feedback/questions" className={SMALL_BUTTON}>
-          Edit questions
-        </Link>
+        {superAdmin && (
+          <Link href="/admin/feedback/questions" className={SMALL_BUTTON}>
+            Edit questions
+          </Link>
+        )}
       </div>
 
       {(summary.ratings > 0 || summary.recommendAnswered > 0) && (
@@ -167,6 +174,7 @@ export default async function FeedbackAdminPage({
               : "The link, banner and form are hidden, and nothing new can be sent. Students can still see what they sent and stop it being quoted."}
           </p>
         </div>
+        {superAdmin && (
         <form action={switchFeedback.bind(null, !open)}>
           <SubmitButton
             pendingText="Saving…"
@@ -179,6 +187,7 @@ export default async function FeedbackAdminPage({
             {open ? "Turn off" : "Turn on"}
           </SubmitButton>
         </form>
+        )}
       </div>
 
       <div className="mb-6 rounded-xl border border-gray-200 bg-white p-4">

@@ -4,9 +4,9 @@ import { StaffForm } from "../../staff-form";
 import { updateStaff } from "@/lib/actions/staff";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
-import { isAdmin, usersVisibleTo } from "@/lib/permissions";
+import { isAdmin, staffVisibleTo, visibleCentreIds } from "@/lib/permissions";
 import { getSubjectNames } from "@/lib/subjects";
-import { getCentres } from "@/lib/centres";
+import { centresWithin, getCentres } from "@/lib/centres";
 
 export default async function EditStaffPage({
   params,
@@ -17,8 +17,8 @@ export default async function EditStaffPage({
   const session = await auth();
   if (!isAdmin(session)) redirect("/admin");
   // The super admin is not found by anyone else: same 404 as a wrong id.
-  const visible = await usersVisibleTo(session);
-  const [staff, adminCount, subjects, centres] = await Promise.all([
+  const [visible, myCentres] = await Promise.all([staffVisibleTo(session), visibleCentreIds(session)]);
+  const [staff, adminCount, subjects, allCentres] = await Promise.all([
     prisma.user.findFirst({
       where: { AND: [{ id }, visible] },
       include: { teachingSubjects: true, teachingCentres: true },
@@ -52,9 +52,15 @@ export default async function EditStaffPage({
           centreIds: staff.teachingCentres.map((t) => t.centreId),
         }}
         subjects={subjects}
-        centres={centres}
+        centres={centresWithin(allCentres, myCentres)}
+        allowNoCentre={myCentres === null}
         submitLabel="Save changes"
         roleLocked={roleLocked}
+        centresLocked={
+          staff.id === session.user.id && myCentres !== null
+            ? "You cannot change your own centres. Ask the super admin."
+            : undefined
+        }
       />
       <Link href="/admin/staff" className="mt-4 inline-block text-sm text-sky-700 hover:underline">
         ← Back to staff

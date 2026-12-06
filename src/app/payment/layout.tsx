@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { redirect } from "next/navigation";
 import { auth, signOut } from "@/auth";
-import { isAdmin } from "@/lib/permissions";
+import { guardFeesPage } from "./guard";
 import { SubmitButton } from "@/components/submit-button";
 import { PAYMENT_SITE_NAME, portalHref } from "@/lib/fees";
 
@@ -21,12 +20,13 @@ const NAV = [
 /**
  * YH-ideal-payment: tuition fee receipts. It runs on the same app and database
  * as the exercise portal but shares nothing with it - receipts are for a typed
- * name and email, and its subjects are its own. Admin only - the proxy turns
- * everyone else away before this renders; this is the backstop.
+ * name and email, and its subjects are its own. YH Ideal Academy's admins and
+ * the super admin only - the proxy turns away everyone but admins before this
+ * renders; this backstop also turns away another centre's admins.
  */
 export default async function PaymentLayout({ children }: { children: React.ReactNode }) {
-  const session = await auth();
-  if (!isAdmin(session)) redirect("/login");
+  await guardFeesPage();
+  const session = (await auth())!;
 
   return (
     <div className="min-h-screen bg-stone-50 print:bg-white">
