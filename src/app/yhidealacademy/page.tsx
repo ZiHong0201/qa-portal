@@ -18,15 +18,20 @@ export const metadata: Metadata = { title: BRANDS.yhideal.title, appleWebApp: { 
 // students, with its own login page in the academy's look (see YhShell);
 // "request one" asks no centre question. (/yhideal, its first address,
 // redirects here: next.config.)
-export default async function YhIdealAcademyPage() {
+export default async function YhIdealAcademyPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ callbackUrl?: string }>;
+}) {
   if (isPaymentHost((await headers()).get("host"))) redirect("/login");
   const session = await auth();
   if (session) redirect(isStaff(session) ? "/admin" : "/dashboard");
+  const { callbackUrl } = await searchParams;
   const lang = await getUiLang();
   const t = authText[lang];
   return (
     <YhShell lang={lang} heading={t.logIn} intro={t.loginTagline}>
-      <LoginForm callbackUrl="/" lang={lang} theme="yhideal" />
+      <LoginForm callbackUrl={callbackUrl || "/"} lang={lang} theme="yhideal" />
       <p className="mt-5 text-center text-sm text-slate-600">
         {t.noAccount}{" "}
         <Link href="/yhidealacademy/request-account" className={FORM_THEMES.yhideal.link}>

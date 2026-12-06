@@ -2,11 +2,28 @@ import { NextResponse } from "next/server";
 import { auth } from "@/auth";
 import { isAdminOnlyPath } from "@/lib/permissions";
 import { PORTAL_ORIGIN, isPaymentHost } from "@/lib/fees";
+import { FRONT_DOOR_COOKIE, frontDoorOfPath } from "@/lib/front-door";
 
 export default auth((req) => {
   const { nextUrl } = req;
   const isLoggedIn = !!req.auth;
   const role = req.auth?.user?.role;
+
+  // A centre's front door (/mrtan, /yhidealacademy and their request pages):
+  // remembered for a year, so the places that need a login page - /, /login,
+  // the installed app's start page - send this browser back to its own.
+  const door = frontDoorOfPath(nextUrl.pathname);
+  if (door && !isPaymentHost(req.headers.get("host"))) {
+    const res = NextResponse.next();
+    res.cookies.set(FRONT_DOOR_COOKIE, door, {
+      path: "/",
+      maxAge: 60 * 60 * 24 * 365,
+      sameSite: "lax",
+      httpOnly: true,
+      secure: nextUrl.protocol === "https:",
+    });
+    return res;
+  }
 
   const isAdminRoute = nextUrl.pathname.startsWith("/admin");
   const isDashboardRoute = nextUrl.pathname.startsWith("/dashboard");
@@ -61,5 +78,6 @@ export default auth((req) => {
 
 export const config = {
   // "/" for the payment site's front page; on the portal it passes straight through.
-  matcher: ["/", "/dashboard/:path*", "/admin/:path*", "/payment/:path*"],
+  // The front doors, to remember which one a browser came through.
+  matcher: ["/", "/dashboard/:path*", "/admin/:path*", "/payment/:path*", "/mrtan/:path*", "/yhidealacademy/:path*"],
 };
