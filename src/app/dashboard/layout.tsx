@@ -18,13 +18,13 @@ import { SuspendedNotice } from "@/components/suspended-notice";
 import { getStudentNav } from "@/lib/points";
 import { getUiLang } from "@/lib/i18n.server";
 import { UiLangProvider } from "@/components/ui-language";
+import { brandMetadata } from "@/lib/brand";
 import { viewerBrand } from "@/lib/brand.server";
 
-// The tab title (and an iPhone home-screen name) in the student's centre's
-// brand; staff and Mr Tan's own students get the root layout's.
+// The tab title and icon (and an iPhone home-screen name and icon) in the
+// student's centre's brand; staff and Mr Tan's own students get the root layout's.
 export async function generateMetadata(): Promise<Metadata> {
-  const brand = await viewerBrand();
-  return { title: brand.title, appleWebApp: { title: brand.name } };
+  return brandMetadata(await viewerBrand());
 }
 
 export default async function DashboardLayout({
