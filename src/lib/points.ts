@@ -52,6 +52,7 @@ type BalanceRow = {
   suspendedAt?: string | null;
   feedbackSetting?: string | null;
   centreId?: string | null;
+  mustChangePassword?: number | bigint | boolean | null;
 };
 
 const n = (v: number | bigint | null | undefined) => Number(v ?? 0);
@@ -76,6 +77,7 @@ async function balanceRow(
       (SELECT suspensionReason FROM User WHERE id = ${studentId}) AS suspensionReason,
       (SELECT suspendedAt FROM User WHERE id = ${studentId}) AS suspendedAt,
       (SELECT centreId FROM User WHERE id = ${studentId}) AS centreId,
+      (SELECT mustChangePassword FROM User WHERE id = ${studentId}) AS mustChangePassword,
       (SELECT value FROM PortalSetting WHERE key = ${FEEDBACK_ENABLED_KEY}) AS feedbackSetting,
       p.element AS petElement,
       p.name AS petName,
@@ -155,11 +157,14 @@ export const getStudentNav = cache(
     suspension: Suspension | null;
     /** Decides the student's scoreboard, gifts and notices. */
     centreId: string | null;
+    /** Still on a password someone else chose: sent to /account first. */
+    mustChangePassword: boolean;
   }> => {
     const row = await balanceRow(studentId);
     return {
       balance: toBalance(row),
       centreId: row.centreId ?? null,
+      mustChangePassword: !!Number(row.mustChangePassword ?? 0),
       pet: petLookOf(row),
       // Open unless an admin closed it, as isFeedbackEnabled reads it.
       feedbackEnabled: row.feedbackSetting !== "false",

@@ -100,6 +100,8 @@ export async function createStaff(
       name,
       email,
       passwordHash: await bcrypt.hash(password, 10),
+      // The admin chose this password; the new staff member sets their own.
+      mustChangePassword: true,
       role,
       teachingSubjects: { create: teaching.subjects.map((subject) => ({ subject })) },
       teachingCentres: { create: centres.centreIds.map((centreId) => ({ centreId })) },
@@ -157,8 +159,17 @@ export async function updateStaff(
   await prisma.$transaction([
     prisma.user.update({
       where: { id: staffId },
-      // A password set by the admin also lifts any login lock.
-      data: { name, email, role, ...(passwordHash ? { passwordHash, ...loginLimitCleared } : {}) },
+      // A password set by the admin also lifts any login lock. It is the
+      // admin's choice, so the account holder sets their own on next login -
+      // unless the admin is setting their own here.
+      data: {
+        name,
+        email,
+        role,
+        ...(passwordHash
+          ? { passwordHash, ...loginLimitCleared, mustChangePassword: staffId !== session.user.id }
+          : {}),
+      },
     }),
     prisma.teacherSubject.deleteMany({ where: { teacherId: staffId } }),
     prisma.teacherSubject.createMany({

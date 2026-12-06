@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { redirect } from "next/navigation";
 import { auth } from "@/auth";
 import { Nav } from "@/components/nav";
 import { PetCompanion } from "@/components/pet-companion";
@@ -48,6 +49,12 @@ export default async function DashboardLayout({
   // costs no round trip.
   const viewer = nav ? { centreId: nav.centreId } : "all";
   const [announcements, popupAds] = await Promise.all([getLiveAnnouncements(viewer), getLivePopupAds(viewer)]);
+
+  // A student still on the password they were given sets their own before
+  // anything else. Read in the same cached query as the nav, so it costs
+  // nothing; checked before the suspension, which the account page does not
+  // show, so a suspended student can still replace a password they were given.
+  if (nav?.mustChangePassword) redirect("/account");
 
   // A suspended student sees only the notice, on every page under /dashboard.
   // Checked here rather than in the middleware because a suspension has to

@@ -1,6 +1,7 @@
 import { redirect } from "next/navigation";
 import { auth } from "@/auth";
 import { isStaff } from "@/lib/permissions";
+import { prisma } from "@/lib/prisma";
 import { Nav } from "@/components/nav";
 import { InstallBanner } from "@/components/pwa";
 import { DevDisclaimerBar } from "@/components/dev-disclaimer";
@@ -16,6 +17,10 @@ export default async function AdminLayout({
 }) {
   const session = await auth();
   if (!isStaff(session)) redirect("/dashboard");
+
+  // Staff on a password the admin chose set their own before anything else.
+  const me = await prisma.user.findUnique({ where: { id: session.user.id }, select: { mustChangePassword: true } });
+  if (me?.mustChangePassword) redirect("/account");
 
   // The ticker shows here too, so an admin can see what students are seeing.
   // Pop-ups deliberately do not - they are aimed at students, and an admin

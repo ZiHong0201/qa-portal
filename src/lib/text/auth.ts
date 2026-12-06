@@ -21,6 +21,11 @@ export const authText = defineText({
       `Too many wrong passwords. This account is locked for ${minutes} more minute${minutes === 1 ? "" : "s"} - try again then, or use "Forgot password?".`,
 
     changePasswordTitle: "Change password",
+    // On first login with a password someone else chose (see /account).
+    firstLoginTitle: "Set your own password",
+    firstLoginHelp:
+      "You logged in with a password you were given. Choose your own to carry on - it can't be the one you were given.",
+    givenPassword: "Password you were given",
     // Ends in a space where the language wants one before the name.
     loggedInAs: "Logged in as ",
     withEmail: (email: string) => ` (${email})`,
@@ -92,6 +97,9 @@ export const authText = defineText({
       `密码错误次数太多，此账号已锁定，请在 ${minutes} 分钟后再试，或使用“忘记密码？”。`,
 
     changePasswordTitle: "修改密码",
+    firstLoginTitle: "设定你自己的密码",
+    firstLoginHelp: "你是用别人给你的密码登录的。请设定你自己的密码才能继续，不能和原来给你的密码一样。",
+    givenPassword: "别人给你的密码",
     loggedInAs: "已登录：",
     withEmail: (email: string) => `（${email}）`,
     fullStop: "",
