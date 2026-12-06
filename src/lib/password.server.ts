@@ -54,7 +54,11 @@ export async function changePassword(
   if (await bcrypt.compare(password, user.passwordHash)) {
     return { error: t.samePassword };
   }
-  await prisma.user.update({ where: { id: userId }, data: { passwordHash: await bcrypt.hash(password, 10) } });
+  // Their own choice now, so no longer one they were given.
+  await prisma.user.update({
+    where: { id: userId },
+    data: { passwordHash: await bcrypt.hash(password, 10), mustChangePassword: false },
+  });
   // A reset link asked for earlier should not still work afterwards.
   await prisma.passwordResetToken.updateMany({ where: { userId, usedAt: null }, data: { usedAt: new Date() } });
   return { success: t.passwordChanged };
@@ -178,7 +182,10 @@ export async function resetPassword(
     });
     if (!count) return false;
     // A new password also lifts any login lock - the reset is the way out of one.
-    await tx.user.update({ where: { id: row.userId }, data: { passwordHash, ...loginLimitCleared } });
+    await tx.user.update({
+      where: { id: row.userId },
+      data: { passwordHash, ...loginLimitCleared, mustChangePassword: false },
+    });
     await tx.passwordResetToken.updateMany({ where: { userId: row.userId, usedAt: null }, data: { usedAt: new Date() } });
     return true;
   });

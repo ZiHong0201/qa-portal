@@ -2,6 +2,7 @@
 
 import { useActionState, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { changeMyPassword, forgotPassword, resetForgottenPassword } from "@/lib/actions/password";
 import { requestStudentAccount } from "@/lib/actions/account-requests";
 import type { UiLang } from "@/lib/i18n";
@@ -70,8 +71,17 @@ function Field({
   );
 }
 
-export function ChangePasswordForm({ lang }: { lang: UiLang }) {
+export function ChangePasswordForm({
+  lang,
+  firstLogin = false,
+}: {
+  lang: UiLang;
+  /** Replacing a password someone else chose: on success, on to their home
+   * page, which the server renders afresh and so sees the account cleared. */
+  firstLogin?: boolean;
+}) {
   const t = authText[lang];
+  const router = useRouter();
   // Held in state: React resets an uncontrolled form once its action returns,
   // which would wipe what was typed when the answer is an error.
   const [current, setCurrent] = useState("");
@@ -80,6 +90,7 @@ export function ChangePasswordForm({ lang }: { lang: UiLang }) {
   const [state, action, pending] = useActionState(async (prev: { error?: string; success?: string }, f: FormData) => {
     const r = await changeMyPassword(prev, f);
     if (r.success) {
+      if (firstLogin) router.replace("/");
       setCurrent("");
       setPassword("");
       setConfirm("");
@@ -90,7 +101,7 @@ export function ChangePasswordForm({ lang }: { lang: UiLang }) {
     <form action={action} className="flex flex-col gap-4">
       <Notice state={state} />
       <Field
-        label={t.currentPassword}
+        label={firstLogin ? t.givenPassword : t.currentPassword}
         name="current"
         value={current}
         onChange={setCurrent}

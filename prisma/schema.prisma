@@ -111,6 +111,12 @@ model User {
   loginAttemptAt   DateTime?
   loginLockedUntil DateTime?
 
+  // Set when someone else chose the password: the one generated for the
+  // account-approval email, or one typed in by staff. Until the account
+  // holder sets their own (which may not be that one), every student and
+  // staff page sends them to /account to do so. A reset link clears it too.
+  mustChangePassword Boolean @default(false)
+
   createdQuestionSets QuestionSet[] @relation("QuestionSetCreator")
   createdSimulations  Simulation[]  @relation("SimulationCreator")
   createdQuestions    Question[]    @relation("QuestionCreator")

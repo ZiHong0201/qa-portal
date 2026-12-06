@@ -115,6 +115,8 @@ export async function approveAccountRequest(
           name,
           email: request.email,
           passwordHash,
+          // Generated here and emailed: the student sets their own on first login.
+          mustChangePassword: true,
           role: "STUDENT",
           grade,
           centreId,
@@ -168,7 +170,6 @@ async function sendAccountEmail(
 ) {
   const brand = await brandForCentreId(centreId);
   const link = `${origin}${brand.loginPath}`;
-  const changeLink = `${origin}/account`;
   const asked = askedAt.toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "Asia/Kuala_Lumpur" });
   const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   const p = (html: string) => `<p style="margin:0 0 14px">${html}</p>`;
@@ -185,7 +186,7 @@ async function sendAccountEmail(
       `Email: ${to}`,
       `Password: ${password}`,
       "",
-      `Please change this password to one of your own after you log in: click your name at the top of the page, or go to ${changeLink}`,
+      "The first time you log in, you will be asked to choose a password of your own in place of this one.",
       "",
       "If you did not ask for this account, you can ignore this email.",
       "",
@@ -195,7 +196,7 @@ async function sendAccountEmail(
 ${p(`Hi ${esc(name)},`)}
 ${p(`You asked for an account on ${brand.siteName} on ${esc(asked)}. ${brand.setUpBy} has set it up for you.`)}
 ${p(`Log in at: <a href="${esc(link)}">${esc(link)}</a><br>Email: ${esc(to)}<br>Password: <span style="font-family:Consolas,Menlo,monospace">${esc(password)}</span>`)}
-${p(`Please change this password to one of your own after you log in: click your name at the top of the page, or go to <a href="${esc(changeLink)}">${esc(changeLink)}</a>`)}
+${p("The first time you log in, you will be asked to choose a password of your own in place of this one.")}
 ${p("If you did not ask for this account, you can ignore this email.")}
 <p style="margin:0">${brand.siteName}</p>
 </body></html>`,
