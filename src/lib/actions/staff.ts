@@ -4,7 +4,8 @@ import { z } from "zod";
 import bcrypt from "bcryptjs";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { requireAdmin } from "@/lib/permissions";
+import type { Session } from "next-auth";
+import { canManageCentreKept, requireAdmin, staffVisibleTo, visibleCentreIds } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { loginLimitCleared } from "@/lib/login-limit.server";
 import type { FormState } from "./auth";
@@ -22,7 +23,11 @@ import { parseCentreIds } from "@/lib/centres";
  * the StudentSubject rows that say what a student studies. A teacher instead
  * has TeacherSubject rows: the subjects whose sets they may edit (see
  * src/lib/permissions.ts). Admins edit every subject, so an admin keeps none -
- * a stale list would only mislead whoever reads it after a demotion.
+ * a stale list would only mislead whoever reads it after a demotion. Both
+ * roles have TeacherCentre rows: the centres whose students they see. A
+ * centre's admin gives out only their own centres, and at least one, so
+ * nobody they create falls out of their sight; only the super admin may
+ * leave someone with none.
  *
  * Two rules run through every function here, and both exist to stop the portal
  * being locked away from its owner:
@@ -31,6 +36,11 @@ import { parseCentreIds } from "@/lib/centres";
  *     because an admin is the only account that can create another one; and
  *   - nobody can do any of those things to themselves, which is the same
  *     mistake made by hand instead of by arithmetic.
+ *
+ * And one more: the super admin (see src/lib/permissions.ts) does not exist as
+ * far as any other admin is concerned. staffOrNull will not find it for them,
+ * so every action here answers "not found", and it is left out of their count
+ * of admins, so the last-admin rule reads the same as the list they see.
  */
 
 const ROLES = ["TEACHER", "ADMIN"] as const;
@@ -61,22 +71,27 @@ async function parseTeachingSubjects(
 }
 
 /**
- * The centres ticked on the form - whose students a teacher sees. Like the
- * subjects, only a teacher keeps any: an admin sees every centre.
+ * The centres ticked on the form - whose students this teacher or admin sees.
+ * Someone who is not the super admin may give out only their own centres,
+ * and at least one of them.
  */
-async function parseTeachingCentres(
+async function parseStaffCentres(
   formData: FormData,
-  role: (typeof ROLES)[number]
+  session: Session
 ): Promise<{ centreIds: string[] } | { error: string }> {
-  if (role !== "TEACHER") return { centreIds: [] };
-  return parseCentreIds(formData);
+  const parsed = await parseCentreIds(formData);
+  if ("error" in parsed) return parsed;
+  if (!canManageCentreKept(await visibleCentreIds(session), parsed.centreIds)) {
+    return { error: "Tick at least one centre, and only your own." };
+  }
+  return parsed;
 }
 
 export async function createStaff(
   _prevState: FormState,
   formData: FormData
 ): Promise<FormState> {
-  await requireAdmin();
+  const session = await requireAdmin();
 
   const parsed = staffSchema.safeParse({
     name: formData.get("name"),
@@ -89,7 +104,7 @@ export async function createStaff(
 
   const teaching = await parseTeachingSubjects(formData, role);
   if ("error" in teaching) return { error: teaching.error };
-  const centres = await parseTeachingCentres(formData, role);
+  const centres = await parseStaffCentres(formData, session);
   if ("error" in centres) return { error: centres.error };
 
   const existing = await prisma.user.findUnique({ where: { email } });
@@ -100,6 +115,8 @@ export async function createStaff(
       name,
       email,
       passwordHash: await bcrypt.hash(password, 10),
+      // The admin chose this password; the new staff member sets their own.
+      mustChangePassword: true,
       role,
       teachingSubjects: { create: teaching.subjects.map((subject) => ({ subject })) },
       teachingCentres: { create: centres.centreIds.map((centreId) => ({ centreId })) },
@@ -135,16 +152,22 @@ export async function updateStaff(
 
   const teaching = await parseTeachingSubjects(formData, role);
   if ("error" in teaching) return { error: teaching.error };
-  const centres = await parseTeachingCentres(formData, role);
-  if ("error" in centres) return { error: centres.error };
-
-  const staff = await staffOrNull(staffId);
+  const staff = await staffOrNull(staffId, session);
   // Guarding the role as well as the id: this must not become a way to rename
   // a student, or to quietly reset their password.
   if (!staff) return { error: "Staff account not found." };
 
+  // Your own centres are not yours to change - untick the last and you would
+  // see nothing, tick another and you would reach past your own centre. The
+  // form does not offer them; this keeps what is there.
+  const isSelf = staffId === session.user.id;
+  const centres = isSelf
+    ? { centreIds: (await prisma.teacherCentre.findMany({ where: { teacherId: staffId } })).map((t) => t.centreId) }
+    : await parseStaffCentres(formData, session);
+  if ("error" in centres) return { error: centres.error };
+
   if (staff.role === "ADMIN" && role !== "ADMIN") {
-    const blocked = await blockedFromLosingAdmin(staffId, session.user.id);
+    const blocked = await blockedFromLosingAdmin(staffId, session);
     if (blocked) return { error: blocked };
   }
 
@@ -157,8 +180,17 @@ export async function updateStaff(
   await prisma.$transaction([
     prisma.user.update({
       where: { id: staffId },
-      // A password set by the admin also lifts any login lock.
-      data: { name, email, role, ...(passwordHash ? { passwordHash, ...loginLimitCleared } : {}) },
+      // A password set by the admin also lifts any login lock. It is the
+      // admin's choice, so the account holder sets their own on next login -
+      // unless the admin is setting their own here.
+      data: {
+        name,
+        email,
+        role,
+        ...(passwordHash
+          ? { passwordHash, ...loginLimitCleared, mustChangePassword: staffId !== session.user.id }
+          : {}),
+      },
     }),
     prisma.teacherSubject.deleteMany({ where: { teacherId: staffId } }),
     prisma.teacherSubject.createMany({
@@ -187,14 +219,14 @@ export async function updateStaff(
 export async function deleteStaff(staffId: string): Promise<{ error?: string }> {
   const session = await requireAdmin();
 
-  const staff = await staffOrNull(staffId);
+  const staff = await staffOrNull(staffId, session);
   if (!staff) return { error: "Staff account not found." };
 
   if (staffId === session.user.id) {
     return { error: "You cannot delete your own account." };
   }
   if (staff.role === "ADMIN") {
-    const blocked = await blockedFromLosingAdmin(staffId, session.user.id);
+    const blocked = await blockedFromLosingAdmin(staffId, session);
     if (blocked) return { error: blocked };
   }
 
@@ -224,11 +256,11 @@ export async function deleteStaff(staffId: string): Promise<{ error?: string }> 
 export async function revokeStaff(staffId: string): Promise<{ error?: string }> {
   const session = await requireAdmin();
 
-  const staff = await staffOrNull(staffId);
+  const staff = await staffOrNull(staffId, session);
   if (!staff) return { error: "Staff account not found." };
 
   if (staff.role === "ADMIN") {
-    const blocked = await blockedFromLosingAdmin(staffId, session.user.id);
+    const blocked = await blockedFromLosingAdmin(staffId, session);
     if (blocked) return { error: blocked };
   }
 
@@ -244,8 +276,12 @@ export async function revokeStaff(staffId: string): Promise<{ error?: string }> 
   return {};
 }
 
-async function staffOrNull(id: string) {
-  const user = await prisma.user.findUnique({ where: { id }, select: { id: true, role: true } });
+/** A staff account the acting admin may see, or null - for a student too. */
+async function staffOrNull(id: string, session: Session) {
+  const user = await prisma.user.findFirst({
+    where: { AND: [{ id }, await staffVisibleTo(session)] },
+    select: { id: true, role: true },
+  });
   if (!user || (user.role !== "TEACHER" && user.role !== "ADMIN")) return null;
   return user;
 }
@@ -262,12 +298,12 @@ async function staffOrNull(id: string) {
  */
 async function blockedFromLosingAdmin(
   targetId: string,
-  actingId: string
+  session: Session
 ): Promise<string | null> {
-  if (targetId === actingId) {
+  if (targetId === session.user.id) {
     return "You cannot remove your own admin access. Ask the other admin to do it.";
   }
-  const admins = await prisma.user.count({ where: { role: "ADMIN" } });
+  const admins = await prisma.user.count({ where: { role: "ADMIN", ...(await staffVisibleTo(session)) } });
   if (admins <= 1) {
     return "This is the only admin account. Create another admin first - otherwise nobody would be left who can.";
   }

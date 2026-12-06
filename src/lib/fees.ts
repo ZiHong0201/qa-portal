@@ -8,12 +8,12 @@ export const PAYMENT_SITE_NAME = "YH Ideal Payment";
 // its address is "<project name>.vercel.app" - yh-ideal-payment, or with a
 // suffix Vercel adds when the name is taken. Each site keeps its own login, as
 // browsers keep sign-ins per address.
-export const PORTAL_ORIGIN = process.env.PORTAL_ORIGIN || "https://qa-portal-beta.vercel.app";
+export const PORTAL_ORIGIN = process.env.PORTAL_ORIGIN || "https://exercise-portal.app";
 
 export function isPaymentHost(host: string | null | undefined): boolean {
   // "yh-ideal-payment.vercel.app", "yh-ideal-payment-abc123.vercel.app" (a
   // suffixed name or a preview build), and "yh-ideal-payment.localhost:3000"
-  // on a dev machine. The portal's addresses all start "qa-portal".
+  // on a dev machine. The portal's are exercise-portal.app and "qa-portal...".
   return !!host && /^yh-ideal-payment[.-]/.test(host.split(":")[0]);
 }
 

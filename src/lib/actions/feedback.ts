@@ -4,7 +4,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { deleteQuestion, moveQuestion, saveQuestion, setQuestionHidden } from "@/lib/feedback-questions.server";
 import { auth } from "@/auth";
-import { requireAdmin } from "@/lib/permissions";
+import { currentFeedbackScope, requireAdmin, requireSuperAdmin } from "@/lib/permissions";
 import { isSuspended, suspendedError } from "@/lib/suspension";
 import { getUiLang } from "@/lib/i18n.server";
 import { feedbackText } from "@/lib/text/feedback";
@@ -70,7 +70,7 @@ export async function stopQuotingMine(feedbackId: string) {
 
 export async function markFeedbackRead(id: string, read: boolean) {
   await requireAdmin();
-  await setFeedbackRead(id, read);
+  await setFeedbackRead(id, read, await currentFeedbackScope());
   revalidatePath("/admin/feedback");
   revalidatePath("/admin");
   revalidatePath("/dashboard/feedback");
@@ -78,7 +78,7 @@ export async function markFeedbackRead(id: string, read: boolean) {
 
 export async function markEveryFeedbackRead() {
   await requireAdmin();
-  await markAllFeedbackRead();
+  await markAllFeedbackRead(await currentFeedbackScope());
   revalidatePath("/admin/feedback");
   revalidatePath("/admin");
   revalidatePath("/dashboard/feedback");
@@ -88,13 +88,15 @@ export async function starFeedback(id: string, starred: boolean) {
   await requireAdmin();
   // A refused star (the student withdrew a moment ago) needs no message: the
   // refreshed row simply comes back without a star button.
-  await setFeedbackStarred(id, starred);
+  await setFeedbackStarred(id, starred, await currentFeedbackScope());
   revalidatePath("/admin/feedback");
   revalidatePath("/admin");
 }
 
+// The switch and the form's questions are the same for every centre, so they
+// are the super admin's.
 export async function switchFeedback(enabled: boolean) {
-  await requireAdmin();
+  await requireSuperAdmin();
   await setFeedbackEnabled(enabled);
   // The nav link and the home page banner sit on every student page.
   revalidatePath("/dashboard", "layout");
@@ -103,7 +105,7 @@ export async function switchFeedback(enabled: boolean) {
 
 export async function archiveFeedback(id: string, archived: boolean) {
   await requireAdmin();
-  await setFeedbackArchived(id, archived);
+  await setFeedbackArchived(id, archived, await currentFeedbackScope());
   revalidatePath("/admin/feedback");
   revalidatePath("/admin");
 }
@@ -116,7 +118,7 @@ function questionsChanged() {
 }
 
 export async function saveFeedbackQuestion(id: string | null, _prev: Result, formData: FormData): Promise<Result> {
-  await requireAdmin();
+  await requireSuperAdmin();
   const result = await saveQuestion(id, {
     labelEn: formData.get("labelEn"),
     labelZh: formData.get("labelZh"),
@@ -134,19 +136,19 @@ export async function saveFeedbackQuestion(id: string | null, _prev: Result, for
 }
 
 export async function moveFeedbackQuestion(id: string, direction: -1 | 1) {
-  await requireAdmin();
+  await requireSuperAdmin();
   await moveQuestion(id, direction);
   questionsChanged();
 }
 
 export async function hideFeedbackQuestion(id: string, hidden: boolean) {
-  await requireAdmin();
+  await requireSuperAdmin();
   await setQuestionHidden(id, hidden);
   questionsChanged();
 }
 
 export async function deleteFeedbackQuestion(id: string) {
-  await requireAdmin();
+  await requireSuperAdmin();
   await deleteQuestion(id);
   questionsChanged();
 }

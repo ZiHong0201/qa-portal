@@ -1,18 +1,8 @@
-import { headers } from "next/headers";
-import { AuthCard } from "@/components/auth-card";
-import { RequestAccountForm } from "@/components/password-forms";
-import { isPaymentHost } from "@/lib/fees";
-import { getUiLang } from "@/lib/i18n.server";
-import { authText } from "@/lib/text/auth";
-import { getCentres } from "@/lib/centres";
+import { redirect } from "next/navigation";
+import { frontDoorPath } from "@/lib/front-door.server";
 
+// Requests come in through a centre's own front door, which fills in the
+// centre; an old link here is passed on to this browser's.
 export default async function RequestAccountPage() {
-  // Not linked from the payment site, but reachable there; English if so.
-  const onPaymentSite = isPaymentHost((await headers()).get("host"));
-  const lang = onPaymentSite ? "en" : await getUiLang();
-  return (
-    <AuthCard title={authText[lang].requestTitle} showLanguage={!onPaymentSite}>
-      <RequestAccountForm lang={lang} centres={await getCentres()} />
-    </AuthCard>
-  );
+  redirect(`${await frontDoorPath()}/request-account`);
 }

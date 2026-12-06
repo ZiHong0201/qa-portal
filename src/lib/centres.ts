@@ -1,6 +1,7 @@
 import { unstable_cache } from "next/cache";
 import { prisma } from "@/lib/prisma";
 import { CACHE_TAGS } from "@/lib/cache-tags";
+import { FRONT_DOORS, type FrontDoorSlug } from "@/lib/front-door";
 
 export type CentreOption = { id: string; name: string };
 
@@ -17,6 +18,17 @@ export const getCentres = unstable_cache(
   ["centres"],
   { tags: [CACHE_TAGS.masterData], revalidate: 3600 }
 );
+
+/**
+ * The centre a front door (lib/front-door.ts) fills in on its request page,
+ * found by its name in master data. Renaming the centre means renaming it
+ * there too; until then the page falls back to asking, as a plain request
+ * page would.
+ */
+export async function centreForLink(slug: FrontDoorSlug): Promise<CentreOption | null> {
+  const name = FRONT_DOORS[slug].centreName.toLowerCase();
+  return (await getCentres()).find((c) => c.name.toLowerCase() === name) ?? null;
+}
 
 /** The centres a teacher may use, or all of them when `visible` is null. */
 export function centresWithin(centres: CentreOption[], visible: string[] | null): CentreOption[] {

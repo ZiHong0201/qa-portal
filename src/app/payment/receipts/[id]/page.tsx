@@ -6,6 +6,7 @@ import { RECEIPT_COPY_TO, mailSettingsCheck } from "@/lib/mailer";
 import { ReceiptCard } from "../../receipt-card";
 import { ResendReceiptButton, VoidReceiptButton } from "../../receipt-forms";
 import { PrintButton } from "./print-button";
+import { guardFeesPage } from "@/app/payment/guard";
 
 export default async function ReceiptPage({
   params,
@@ -14,6 +15,7 @@ export default async function ReceiptPage({
   params: Promise<{ id: string }>;
   searchParams: Promise<{ sent?: string; unsent?: string }>;
 }) {
+  await guardFeesPage();
   const [{ id }, flags] = await Promise.all([params, searchParams]);
   const receipt = await getReceipt(id);
   if (!receipt) notFound();

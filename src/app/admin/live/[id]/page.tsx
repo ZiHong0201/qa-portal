@@ -38,6 +38,7 @@ export default async function LiveHostPage({ params }: PageProps<"/admin/live/[i
       quizId={quiz.id}
       code={quiz.code}
       joinHost={`${host}/play`}
+      joinUrl={joinUrl}
       qrSvg={qrSvg}
     />
   );

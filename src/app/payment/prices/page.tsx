@@ -2,9 +2,11 @@ import { prisma } from "@/lib/prisma";
 import { BANDS } from "@/lib/fee-plans";
 import { listExtraCharges, loadTaxRateBp } from "@/lib/fees.server";
 import { AddExtraChargeForm, AddPriceRowForm, ExtraChargeRow, PriceRowForm, TaxRateForm } from "../price-forms";
+import { guardFeesPage } from "@/app/payment/guard";
 
 /** The price list receipts are worked out from, edited here. */
 export default async function PricesPage() {
+  await guardFeesPage();
   const [rows, extras, taxRateBp] = await Promise.all([
     prisma.feePrice.findMany({ orderBy: [{ band: "asc" }, { subjects: "asc" }] }),
     listExtraCharges(),

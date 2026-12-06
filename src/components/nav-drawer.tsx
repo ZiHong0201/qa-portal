@@ -5,6 +5,8 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useUiLang } from "@/components/ui-language";
 import { shellText } from "@/lib/text/shell";
+import type { Brand } from "@/lib/brand";
+import { BrandLogo } from "@/components/brand-avatar";
 
 export type NavLink = { href: string; label: string };
 
@@ -139,18 +141,25 @@ function LinkIcon({ href }: { href: string }) {
  */
 export function NavDrawer({
   links,
+  base,
   userName,
   balance,
+  brand,
   children,
 }: {
   links: NavLink[];
+  /** The student's centre's address their links start with; "" for staff. */
+  base: string;
   userName: string;
   balance: number | null;
+  /** Mr Tan, or the student's centre's own name and logo. */
+  brand: Brand;
   children: React.ReactNode;
 }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
-  const t = shellText[useUiLang()];
+  const lang = useUiLang();
+  const t = shellText[lang];
 
   // Close on navigation. Compared during render rather than in an effect:
   // the drawer lives in the layout, so it survives the route change and would
@@ -212,16 +221,11 @@ export function NavDrawer({
             <div className="bg-gradient-to-br from-sky-600 to-indigo-600 px-5 pt-5 pb-4 text-white">
               <div className="flex items-start justify-between gap-2">
                 <div className="flex items-center gap-3">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src="/icons/icon-192.png"
-                    alt=""
-                    className="h-11 w-11 rounded-xl ring-2 ring-white/40"
-                  />
+                  <BrandLogo brand={brand} size={44} className="rounded-xl ring-2 ring-white/40" />
                   <div className="min-w-0">
                     <p className="truncate font-semibold">{userName}</p>
                     <p className="text-xs text-sky-100">
-                      {t.portalName}
+                      {brand.portalName[lang]}
                     </p>
                   </div>
                 </div>
@@ -256,10 +260,12 @@ export function NavDrawer({
 
             <nav className="flex-1 overflow-y-auto p-3">
               {links.map((link) => {
+                // The page the link is for, without the centre's address.
+                const page = base && link.href.startsWith(`${base}/`) ? link.href.slice(base.length) : link.href;
                 const active =
                   pathname === link.href ||
-                  (link.href !== "/dashboard" &&
-                    link.href !== "/admin" &&
+                  (page !== "/dashboard" &&
+                    page !== "/admin" &&
                     pathname.startsWith(link.href));
                 return (
                   <Link
@@ -275,7 +281,7 @@ export function NavDrawer({
                     <span
                       className={active ? "text-sky-600" : "text-slate-400"}
                     >
-                      <LinkIcon href={link.href} />
+                      <LinkIcon href={page} />
                     </span>
                     {link.label}
                   </Link>

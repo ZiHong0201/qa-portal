@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { requireAdmin } from "@/lib/permissions";
+import { requireFeesAccess } from "@/lib/permissions";
 import { dayKey } from "@/lib/check-in";
 import { isPaymentMethod, parseRinggit } from "@/lib/fees";
 import { parsePercent } from "@/lib/fee-plans";
@@ -41,7 +41,7 @@ function amountOf(v: FormDataEntryValue | null): number | null {
 }
 
 export async function savePriceRow(band: string, _prev: Result, formData: FormData): Promise<Result> {
-  await requireAdmin();
+  await requireFeesAccess();
   const monthlySen = amountOf(formData.get("monthly"));
   const promoSen = amountOf(formData.get("promoPrice"));
   if (Number.isNaN(monthlySen) || Number.isNaN(promoSen)) return { error: "Enter amounts such as 80 or 80.50." };
@@ -58,7 +58,7 @@ export async function savePriceRow(band: string, _prev: Result, formData: FormDa
 }
 
 export async function saveExtra(id: string, _prev: Result, formData: FormData): Promise<Result> {
-  await requireAdmin();
+  await requireFeesAccess();
   const amount = amountOf(formData.get("amount"));
   if (Number.isNaN(amount)) return { error: "Enter an amount such as 30." };
   const r = await saveExtraCharge(id, text(formData.get("label")), amount);
@@ -67,7 +67,7 @@ export async function saveExtra(id: string, _prev: Result, formData: FormData): 
 }
 
 export async function addExtra(_prev: Result, formData: FormData): Promise<Result> {
-  await requireAdmin();
+  await requireFeesAccess();
   const amount = amountOf(formData.get("amount"));
   if (Number.isNaN(amount)) return { error: "Enter an amount such as 30." };
   const r = await addExtraCharge(text(formData.get("label")), amount);
@@ -76,21 +76,21 @@ export async function addExtra(_prev: Result, formData: FormData): Promise<Resul
 }
 
 export async function removeExtra(id: string): Promise<Result> {
-  await requireAdmin();
+  await requireFeesAccess();
   const r = await deleteExtraCharge(id);
   refresh();
   return r;
 }
 
 export async function saveTaxRate(_prev: Result, formData: FormData): Promise<Result> {
-  await requireAdmin();
+  await requireFeesAccess();
   const r = await saveTaxRateBp(parsePercent(text(formData.get("rate"))));
   refresh();
   return r;
 }
 
 export async function removePriceRow(band: string, subjects: number): Promise<Result> {
-  await requireAdmin();
+  await requireFeesAccess();
   const r = await deletePrice(band, subjects);
   refresh();
   return r;
@@ -99,14 +99,14 @@ export async function removePriceRow(band: string, subjects: number): Promise<Re
 // ---- subjects ---------------------------------------------------------------
 
 export async function addSubject(_prev: Result, formData: FormData): Promise<Result> {
-  await requireAdmin();
+  await requireFeesAccess();
   const r = await addFeeSubject(text(formData.get("name")));
   refresh();
   return r;
 }
 
 export async function removeSubject(id: string): Promise<Result> {
-  await requireAdmin();
+  await requireFeesAccess();
   const r = await deleteFeeSubject(id);
   refresh();
   return r;
@@ -145,14 +145,14 @@ function receiptInput(formData: FormData): ReceiptInput | { error: string } {
 
 /** The receipt as it will be sent, priced on the server, for the admin to check. */
 export async function previewReceipt(formData: FormData): Promise<{ error: string } | { data: ReceiptData }> {
-  await requireAdmin();
+  await requireFeesAccess();
   const input = receiptInput(formData);
   if ("error" in input) return input;
   return priceReceipt(input);
 }
 
 export async function sendNewReceipt(formData: FormData): Promise<{ error: string }> {
-  const session = await requireAdmin();
+  const session = await requireFeesAccess();
   const input = receiptInput(formData);
   if ("error" in input) return input;
   const r = await createReceipt(input, session.user.id);
@@ -162,14 +162,14 @@ export async function sendNewReceipt(formData: FormData): Promise<{ error: strin
 }
 
 export async function resendReceipt(id: string): Promise<Result> {
-  await requireAdmin();
+  await requireFeesAccess();
   const r = await sendReceipt(id);
   refresh();
   return r;
 }
 
 export async function cancelReceipt(id: string, reason: string): Promise<Result> {
-  const session = await requireAdmin();
+  const session = await requireFeesAccess();
   const r = await voidReceipt(id, reason, session.user.id);
   refresh();
   return r;

@@ -111,6 +111,19 @@ model User {
   loginAttemptAt   DateTime?
   loginLockedUntil DateTime?
 
+  // Set when someone else chose the password: the one generated for the
+  // account-approval email, or one typed in by staff. Until the account
+  // holder sets their own (which may not be that one), every student and
+  // staff page sends them to /account to do so. A reset link clears it too.
+  mustChangePassword Boolean @default(false)
+
+  // The portal owner's own account: an ADMIN that can do everything any admin
+  // can, in every centre, but that the centres' own staff never see - not in
+  // the staff list, not by id, not as the name on something it did - and so
+  // cannot edit, demote or delete. Set by migration, never from a page. See
+  // "The super admin" in src/lib/permissions.ts.
+  isSuperAdmin Boolean @default(false)
+
   createdQuestionSets QuestionSet[] @relation("QuestionSetCreator")
   createdSimulations  Simulation[]  @relation("SimulationCreator")
   createdQuestions    Question[]    @relation("QuestionCreator")
@@ -126,9 +139,10 @@ model User {
   // Teachers only - the subjects whose question sets they may edit. Admins
   // edit every subject and have none here. See src/lib/permissions.ts.
   teachingSubjects TeacherSubject[]
-  // Teachers only - the centres whose students they see, mark and manage.
-  // Admins see every centre and have none here. A teacher with no rows sees
-  // no students at all, failing closed like TeacherSubject.
+  // Teachers and admins - the centres whose students they see, mark and
+  // manage (and, for an admin, whose gifts, notices, feedback and staff they
+  // run). The super admin sees every centre and has none here. Anyone else
+  // with no rows sees no students at all, failing closed like TeacherSubject.
   teachingCentres  TeacherCentre[]
   checkIns         CheckIn[]        @relation("StudentCheckIns")
 
@@ -253,7 +267,7 @@ model TeacherSubject {
   @@unique([teacherId, subject])
 }
 
-// A centre a teacher works at - see User.teachingCentres.
+// A centre a teacher or admin works at - see User.teachingCentres.
 model TeacherCentre {
   id        String   @id @default(cuid())
   teacher   User     @relation(fields: [teacherId], references: [id], onDelete: Cascade)

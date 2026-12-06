@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 import { LIVE_RETENTION_DAYS, phaseOf } from "@/lib/live";
+import { getGradeNames } from "@/lib/grades";
 import { NewLiveQuizForm } from "./new-live-quiz-form";
 import { DeleteGameButton } from "./delete-game-button";
 
@@ -13,7 +14,7 @@ const PHASE_LABEL = {
 } as const;
 
 export default async function LiveQuizzesPage() {
-  const [sets, games] = await Promise.all([
+  const [sets, games, gradeOrder] = await Promise.all([
     prisma.questionSet.findMany({
       where: { isActive: true },
       orderBy: [{ subject: "asc" }, { title: "asc" }],
@@ -21,6 +22,7 @@ export default async function LiveQuizzesPage() {
         id: true,
         title: true,
         subject: true,
+        grades: { select: { grade: true } },
         _count: { select: { questions: { where: { isActive: true, type: "MULTIPLE_CHOICE" } } } },
       },
     }),
@@ -39,11 +41,18 @@ export default async function LiveQuizzesPage() {
         _count: { select: { participants: { where: { removed: false } } } },
       },
     }),
+    getGradeNames(),
   ]);
 
   const playable = sets
     .filter((s) => s._count.questions > 0)
-    .map((s) => ({ id: s.id, title: s.title, subject: s.subject, count: s._count.questions }));
+    .map((s) => ({
+      id: s.id,
+      title: s.title,
+      subject: s.subject,
+      grades: s.grades.map((g) => g.grade),
+      count: s._count.questions,
+    }));
   // A server component renders once per request, so "now" is simply the request time.
   const now = new Date().getTime();
 
@@ -58,7 +67,7 @@ export default async function LiveQuizzesPage() {
 
       <section className="mb-10 rounded-2xl border border-gray-200 bg-white p-5">
         <h2 className="mb-4 font-semibold">New game</h2>
-        <NewLiveQuizForm sets={playable} />
+        <NewLiveQuizForm sets={playable} gradeOrder={gradeOrder} />
       </section>
 
       <section>

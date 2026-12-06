@@ -2,7 +2,8 @@ import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { CatalogueForm } from "../../catalogue-form";
 import { updateCatalogueItem } from "@/lib/actions/catalogue";
-import { getCentres } from "@/lib/centres";
+import { centresWithin, getCentres } from "@/lib/centres";
+import { canManageCentreKept, currentVisibleCentreIds } from "@/lib/permissions";
 
 export default async function EditCatalogueItemPage({
   params,
@@ -10,11 +11,14 @@ export default async function EditCatalogueItemPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const [item, centres] = await Promise.all([
+  const [item, allCentres, visible] = await Promise.all([
     prisma.catalogueItem.findUnique({ where: { id }, include: { centres: true } }),
     getCentres(),
+    currentVisibleCentreIds(),
   ]);
-  if (!item) notFound();
+  // Not theirs to change: the same 404 as no such gift.
+  if (!item || !canManageCentreKept(visible, item.centres.map((c) => c.centreId))) notFound();
+  const centres = centresWithin(allCentres, visible);
 
   const action = updateCatalogueItem.bind(null, item.id);
 
@@ -25,6 +29,7 @@ export default async function EditCatalogueItemPage({
         action={action}
         submitLabel="Save changes"
         centres={centres}
+        mustPick={visible !== null}
         initial={{
           name: item.name,
           description: item.description,

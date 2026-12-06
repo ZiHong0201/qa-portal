@@ -6,8 +6,8 @@ import { mailConfigured, sendMail } from "@/lib/mailer";
 import type { Result } from "@/lib/password.server";
 import type { UiLang } from "@/lib/i18n";
 import { authText } from "@/lib/text/auth";
+import { brandForCentreId } from "@/lib/brand.server";
 
-const SITE_NAME = "Mr Tan Exercise Portal";
 /** Waiting requests at once; past this the form quietly stops taking more. */
 const MAX_PENDING = 100;
 // No 0/O, 1/l/I: the password is read off an email and typed in by hand.
@@ -115,6 +115,8 @@ export async function approveAccountRequest(
           name,
           email: request.email,
           passwordHash,
+          // Generated here and emailed: the student sets their own on first login.
+          mustChangePassword: true,
           role: "STUDENT",
           grade,
           centreId,
@@ -129,7 +131,7 @@ export async function approveAccountRequest(
   }
 
   try {
-    await sendAccountEmail(request.email, name, password, portalOrigin, request.createdAt);
+    await sendAccountEmail(request.email, name, password, portalOrigin, request.createdAt, centreId);
   } catch (e) {
     const why = e instanceof Error ? e.message : String(e);
     console.error("account approval email failed:", why);
@@ -157,38 +159,46 @@ export async function rejectAccountRequest(requestId: string): Promise<void> {
  * the layout is plain paragraphs, the student's name is in the subject, the
  * link is shown as the address it goes to, and it says when they asked.
  */
-async function sendAccountEmail(to: string, name: string, password: string, origin: string, askedAt: Date) {
-  const link = `${origin}/login`;
-  const changeLink = `${origin}/account`;
+async function sendAccountEmail(
+  to: string,
+  name: string,
+  password: string,
+  origin: string,
+  askedAt: Date,
+  /** The student's centre, whose brand the email is sent under. */
+  centreId: string | null
+) {
+  const brand = await brandForCentreId(centreId);
+  const link = `${origin}${brand.loginPath}`;
   const asked = askedAt.toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "Asia/Kuala_Lumpur" });
   const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   const p = (html: string) => `<p style="margin:0 0 14px">${html}</p>`;
   await sendMail({
     to,
-    fromName: SITE_NAME,
-    subject: `${name}, your ${SITE_NAME} account`,
+    fromName: brand.siteName,
+    subject: `${name}, your ${brand.siteName} account`,
     text: [
       `Hi ${name},`,
       "",
-      `You asked for an account on ${SITE_NAME} on ${asked}. Mr Tan has set it up for you.`,
+      `You asked for an account on ${brand.siteName} on ${asked}. ${brand.setUpBy} has set it up for you.`,
       "",
       `Log in at: ${link}`,
       `Email: ${to}`,
       `Password: ${password}`,
       "",
-      `Please change this password to one of your own after you log in: click your name at the top of the page, or go to ${changeLink}`,
+      "The first time you log in, you will be asked to choose a password of your own in place of this one.",
       "",
       "If you did not ask for this account, you can ignore this email.",
       "",
-      SITE_NAME,
+      brand.siteName,
     ].join("\n"),
     html: `<!doctype html><html><body style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#111">
 ${p(`Hi ${esc(name)},`)}
-${p(`You asked for an account on ${SITE_NAME} on ${esc(asked)}. Mr Tan has set it up for you.`)}
+${p(`You asked for an account on ${brand.siteName} on ${esc(asked)}. ${brand.setUpBy} has set it up for you.`)}
 ${p(`Log in at: <a href="${esc(link)}">${esc(link)}</a><br>Email: ${esc(to)}<br>Password: <span style="font-family:Consolas,Menlo,monospace">${esc(password)}</span>`)}
-${p(`Please change this password to one of your own after you log in: click your name at the top of the page, or go to <a href="${esc(changeLink)}">${esc(changeLink)}</a>`)}
+${p("The first time you log in, you will be asked to choose a password of your own in place of this one.")}
 ${p("If you did not ask for this account, you can ignore this email.")}
-<p style="margin:0">${SITE_NAME}</p>
+<p style="margin:0">${brand.siteName}</p>
 </body></html>`,
   });
 }

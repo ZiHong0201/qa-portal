@@ -2,7 +2,7 @@
 
 import { z } from "zod";
 import { revalidatePath } from "next/cache";
-import { requireAdmin } from "@/lib/permissions";
+import { requireAdmin, visibleStudentsWhere } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { SUSPENSION_REASON_MAX } from "@/lib/suspension-rules";
 
@@ -35,8 +35,9 @@ export async function suspendStudent(
   const reason = reasonSchema.safeParse(formData.get("reason"));
   if (!reason.success) return { error: reason.error.issues[0].message };
 
+  // Only a student of this admin's own centres.
   const student = await prisma.user.findFirst({
-    where: { id: studentId, role: "STUDENT" },
+    where: { AND: [{ id: studentId }, await visibleStudentsWhere(session)] },
     select: { suspendedAt: true },
   });
   if (!student) return { error: "Student not found." };
@@ -58,9 +59,9 @@ export async function suspendStudent(
 }
 
 export async function liftSuspension(studentId: string): Promise<void> {
-  await requireAdmin();
+  const session = await requireAdmin();
   await prisma.user.updateMany({
-    where: { id: studentId, role: "STUDENT" },
+    where: { AND: [{ id: studentId }, await visibleStudentsWhere(session)] },
     data: { suspendedAt: null, suspensionReason: null, suspendedById: null },
   });
   revalidatePath(`/admin/students/${studentId}`);

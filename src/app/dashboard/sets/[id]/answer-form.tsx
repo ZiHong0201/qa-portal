@@ -5,6 +5,7 @@ import { submitAnswer, type SubmitAnswerState } from "@/lib/actions/submissions"
 import { useIntegrityTracker, blockingHandlers } from "@/lib/integrity";
 import { useUiLang } from "@/components/ui-language";
 import { setsText } from "@/lib/text/sets";
+import { parseChoiceTable } from "@/lib/table-text";
 
 type Choice = { id: string; text: string };
 
@@ -36,6 +37,7 @@ export function AnswerForm({
   const [state, formAction, pending] = useActionState(action, {});
   const { read, countPaste } = useIntegrityTracker(questionId);
   const t = setsText[useUiLang()];
+  const table = type === "MULTIPLE_CHOICE" ? parseChoiceTable(choices.map((c) => c.text)) : null;
 
   useEffect(() => {
     if (state.result) onSubmitted(state.result);
@@ -80,6 +82,43 @@ export function AnswerForm({
           {/* Pasting is blocked across the whole card, so saying so here saves
               a student wondering why nothing happened. */}
           <p className="text-xs text-gray-500">{t.writtenHelp}</p>
+        </div>
+      ) : table ? (
+        // Options printed as a table in the paper: one row per option, with
+        // the columns lined up under a heading row. Each row is still a
+        // label, so the whole row picks the option.
+        <div className="overflow-x-auto">
+          <div
+            role="radiogroup"
+            className="grid gap-y-2"
+            style={{ gridTemplateColumns: `auto repeat(${table.rows[0].length}, minmax(6rem, 1fr))` }}
+          >
+            {table.headers && (
+              <div className="col-span-full grid grid-cols-subgrid border-b border-sky-200 text-sm font-semibold text-sky-900">
+                <span className="w-9" />
+                {table.headers.map((h, j) => (
+                  <span key={j} className="border-l border-sky-100 px-3 pb-1.5">
+                    {h}
+                  </span>
+                ))}
+              </div>
+            )}
+            {choices.map((c, i) => (
+              <label
+                key={c.id}
+                className="col-span-full grid grid-cols-subgrid items-center rounded-lg border border-sky-100 py-2.5 transition-colors hover:border-sky-300 hover:bg-sky-50"
+              >
+                <span className="flex items-center justify-center px-3">
+                  <input type="radio" name="choiceId" value={c.id} required className="accent-sky-600" />
+                </span>
+                {table.rows[i].map((cell, j) => (
+                  <span key={j} className="border-l border-sky-100 px-3">
+                    {cell}
+                  </span>
+                ))}
+              </label>
+            ))}
+          </div>
         </div>
       ) : (
         <div className="flex flex-col gap-2">

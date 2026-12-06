@@ -20,11 +20,14 @@ export function AnnouncementForm({
   action,
   initial,
   centres,
+  mustPick,
   submitLabel,
 }: {
   action: (prevState: FormState, formData: FormData) => Promise<FormState>;
   initial?: Initial;
   centres: CentreOption[];
+  /** A centre's admin: their own centres only, at least one ticked. */
+  mustPick?: boolean;
   submitLabel: string;
 }) {
   const [state, formAction, pending] = useActionState(action, {});
@@ -70,7 +73,7 @@ export function AnnouncementForm({
 
       <WindowFields initial={initial} />
 
-      <CentreCheckboxes centres={centres} selected={initial?.centreIds} what="notice" />
+      <CentreCheckboxes centres={centres} selected={initial?.centreIds} what="notice" mustPick={mustPick} />
 
       <button
         type="submit"

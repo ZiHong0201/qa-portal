@@ -62,6 +62,10 @@ export function QuestionForm({
           defaultValue={initial?.body}
           className="w-full rounded-md border border-gray-300 px-3 py-2"
         />
+        <p className="mt-1 text-xs text-gray-500">
+          For a table, put each row on its own line with the cells separated by &ldquo; | &rdquo;.
+          The first row is the heading row.
+        </p>
       </div>
 
       <DiagramField initialUrl={initial?.diagramUrl ?? null} />
@@ -120,6 +124,10 @@ export function QuestionForm({
             </div>
           ))}
         </div>
+        <p className="mt-1 text-xs text-gray-500">
+          For options set out as a table, write each option as &ldquo;Column: value | Column:
+          value&rdquo;, with the same columns in every option.
+        </p>
       </div>
 
       <button
@@ -138,6 +146,7 @@ function DiagramField({ initialUrl }: { initialUrl: string | null }) {
   const [previewUrl, setPreviewUrl] = useState<string | null>(initialUrl);
   const [fileName, setFileName] = useState<string | null>(null);
   const [isDragOver, setIsDragOver] = useState(false);
+  const [size, setSize] = useState<string | null>(null);
 
   function applyFile(file: File | undefined | null) {
     if (!file) return;
@@ -189,7 +198,9 @@ function DiagramField({ initialUrl }: { initialUrl: string | null }) {
           <img
             src={previewUrl}
             alt="Diagram preview"
-            className="h-32 w-32 rounded-md border border-gray-200 object-cover"
+            onLoad={(e) => setSize(`${e.currentTarget.naturalWidth} × ${e.currentTarget.naturalHeight} px`)}
+            // Shown whole, at the size students see it (never larger than the box).
+            className="h-auto max-h-80 w-auto max-w-full rounded-md border border-gray-200 object-contain"
           />
         ) : (
           <p className="text-sm text-gray-500">
@@ -197,7 +208,9 @@ function DiagramField({ initialUrl }: { initialUrl: string | null }) {
           </p>
         )}
         <p className="text-xs text-gray-500">
-          {fileName ?? (previewUrl ? "Drop, paste, or click to replace" : "PNG, JPEG, or WebP · up to 5MB")}
+          {[fileName ?? (previewUrl ? "Drop, paste, or click to replace" : "PNG, JPEG, or WebP · up to 5MB"), previewUrl && size]
+            .filter(Boolean)
+            .join(" · ")}
         </p>
         <input
           ref={inputRef}

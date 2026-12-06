@@ -52,7 +52,8 @@ export async function createLiveQuiz(_prev: FormState, formData: FormData): Prom
   const session = await requireStaff();
 
   const parsed = createSchema.safeParse({
-    questionSetId: formData.get("questionSetId"),
+    // No radio picked means no field at all, not an empty one.
+    questionSetId: formData.get("questionSetId") ?? "",
     seconds: formData.get("seconds"),
     count: formData.get("count"),
     shuffle: formData.get("shuffle") ?? false,

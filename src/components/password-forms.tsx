@@ -2,19 +2,20 @@
 
 import { useActionState, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { changeMyPassword, forgotPassword, resetForgottenPassword } from "@/lib/actions/password";
 import { requestStudentAccount } from "@/lib/actions/account-requests";
 import type { UiLang } from "@/lib/i18n";
 import { authText } from "@/lib/text/auth";
+import type { BrandKey } from "@/lib/brand";
+import { FORM_THEMES } from "@/components/form-theme";
 
 // Each form takes its language from the page rather than useUiLang(): the
 // pages pin English on the payment site whatever the cookie says.
 
-// As on the login form: solid white, since globals.css pins input backgrounds.
-const FIELD =
-  "w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-slate-900 shadow-sm outline-none transition-all placeholder:text-slate-400 focus:border-sky-400 focus:ring-4 focus:ring-sky-100";
-const BUTTON =
-  "mt-1 rounded-xl bg-gradient-to-r from-sky-600 to-indigo-600 px-4 py-2.5 font-semibold text-white shadow-md transition-all hover:from-sky-500 hover:to-indigo-500 hover:shadow-lg active:scale-[0.98] disabled:opacity-60";
+// Mr Tan's colours, for the forms that only his pages show.
+const FIELD = FORM_THEMES.mrtan.field;
+const BUTTON = FORM_THEMES.mrtan.button;
 
 function Notice({ state }: { state: { error?: string; success?: string } }) {
   if (state.error) {
@@ -41,6 +42,7 @@ function Field({
   onChange,
   autoComplete,
   type = "password",
+  className = FIELD,
 }: {
   label: string;
   name: string;
@@ -48,6 +50,7 @@ function Field({
   onChange: (v: string) => void;
   autoComplete: string;
   type?: string;
+  className?: string;
 }) {
   return (
     <div>
@@ -62,14 +65,23 @@ function Field({
         onChange={(e) => onChange(e.target.value)}
         autoComplete={autoComplete}
         required
-        className={FIELD}
+        className={className}
       />
     </div>
   );
 }
 
-export function ChangePasswordForm({ lang }: { lang: UiLang }) {
+export function ChangePasswordForm({
+  lang,
+  firstLogin = false,
+}: {
+  lang: UiLang;
+  /** Replacing a password someone else chose: on success, on to their home
+   * page, which the server renders afresh and so sees the account cleared. */
+  firstLogin?: boolean;
+}) {
   const t = authText[lang];
+  const router = useRouter();
   // Held in state: React resets an uncontrolled form once its action returns,
   // which would wipe what was typed when the answer is an error.
   const [current, setCurrent] = useState("");
@@ -78,6 +90,7 @@ export function ChangePasswordForm({ lang }: { lang: UiLang }) {
   const [state, action, pending] = useActionState(async (prev: { error?: string; success?: string }, f: FormData) => {
     const r = await changeMyPassword(prev, f);
     if (r.success) {
+      if (firstLogin) router.replace("/");
       setCurrent("");
       setPassword("");
       setConfirm("");
@@ -88,7 +101,7 @@ export function ChangePasswordForm({ lang }: { lang: UiLang }) {
     <form action={action} className="flex flex-col gap-4">
       <Notice state={state} />
       <Field
-        label={t.currentPassword}
+        label={firstLogin ? t.givenPassword : t.currentPassword}
         name="current"
         value={current}
         onChange={setCurrent}
@@ -136,12 +149,22 @@ export function ForgotPasswordForm({ lang }: { lang: UiLang }) {
 export function RequestAccountForm({
   lang,
   centres,
+  centre,
+  loginHref = "/login",
+  theme = "mrtan",
 }: {
   lang: UiLang;
   /** The tuition centres to choose from; none hides the question. */
   centres: { id: string; name: string }[];
+  /** Set on a centre's own page (/yhidealacademy): sent as is, shown but not asked. */
+  centre?: { id: string; name: string };
+  /** Where "back to login" goes: the centre's own page when there is one. */
+  loginHref?: string;
+  /** Whose colours: YH Ideal's page draws the form in its slate-blue. */
+  theme?: BrandKey;
 }) {
   const t = authText[lang];
+  const th = FORM_THEMES[theme];
   const [state, action, pending] = useActionState(requestStudentAccount, {});
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -150,7 +173,7 @@ export function RequestAccountForm({
     return (
       <div className="flex flex-col gap-4">
         <Notice state={state} />
-        <Link href="/login" className="text-center text-sm font-medium text-sky-700 hover:underline">
+        <Link href={loginHref} className={`text-center text-sm ${th.link}`}>
           {t.backToLogin}
         </Link>
       </div>
@@ -160,9 +183,23 @@ export function RequestAccountForm({
     <form action={action} className="flex flex-col gap-4">
       <Notice state={state} />
       <p className="text-sm text-slate-600">{t.requestHelp}</p>
-      <Field label={t.yourName} name="name" type="text" value={name} onChange={setName} autoComplete="name" />
-      <Field label={t.email} name="email" type="email" value={email} onChange={setEmail} autoComplete="email" />
-      {centres.length > 0 && (
+      <Field label={t.yourName} name="name" type="text" value={name} onChange={setName} autoComplete="name" className={th.field} />
+      <Field label={t.email} name="email" type="email" value={email} onChange={setEmail} autoComplete="email" className={th.field} />
+      {centre ? (
+        <div>
+          <input type="hidden" name="centreId" value={centre.id} />
+          <p className="mb-1 text-sm font-semibold text-slate-700">{t.yourCentre}</p>
+          <p
+            className={
+              theme === "yhideal"
+                ? "rounded-xl border border-[#C9CFD8] bg-[#EEF0F3] px-3.5 py-2.5 font-semibold text-[#1B2B4B]"
+                : "rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-slate-700"
+            }
+          >
+            {centre.name}
+          </p>
+        </div>
+      ) : centres.length > 0 && (
         <div>
           <label className="mb-1 block text-sm font-semibold text-slate-700" htmlFor="centreId">
             {t.yourCentre}
@@ -173,7 +210,7 @@ export function RequestAccountForm({
             value={centreId}
             onChange={(e) => setCentreId(e.target.value)}
             required
-            className={FIELD}
+            className={th.field}
           >
             <option value="" disabled>
               {t.chooseCentre}
@@ -186,10 +223,10 @@ export function RequestAccountForm({
           </select>
         </div>
       )}
-      <button disabled={pending} className={BUTTON}>
+      <button disabled={pending} className={th.button}>
         {pending ? t.sending : t.requestAccount}
       </button>
-      <Link href="/login" className="text-center text-sm font-medium text-sky-700 hover:underline">
+      <Link href={loginHref} className={`text-center text-sm ${th.link}`}>
         {t.backToLogin}
       </Link>
     </form>

@@ -7,7 +7,8 @@ import { DeleteStudentButton } from "./delete-student-button";
 import { ClearAnswersButton } from "./clear-answers-button";
 import { SuspensionPanel } from "./suspension-panel";
 import { auth } from "@/auth";
-import { currentVisibleStudentsWhere, isAdmin } from "@/lib/permissions";
+import type { Session } from "next-auth";
+import { currentVisibleStudentsWhere, hiddenActorIds, HIDDEN_ACTOR_NAME, isAdmin } from "@/lib/permissions";
 
 export default async function AdminStudentDetailPage({
   params,
@@ -25,11 +26,16 @@ export default async function AdminStudentDetailPage({
   if (!student) notFound();
 
   const [session, suspendedBy] = await Promise.all([
-    auth(),
+    auth() as Promise<Session>,
     student.suspendedById
       ? prisma.user.findUnique({ where: { id: student.suspendedById }, select: { name: true } })
       : null,
   ]);
+  // Who did what to this student, by name - except the super admin's, which
+  // the centres' staff see only as "Admin".
+  const hidden = await hiddenActorIds(session);
+  const actorName = (id: string | null, name: string | null) =>
+    id !== null && hidden.has(id) ? HIDDEN_ACTOR_NAME : name;
 
   const [balance, adjustments, redemptions, submissions, answerResets] = await Promise.all([
     getStudentBalance(id),
@@ -145,7 +151,7 @@ export default async function AdminStudentDetailPage({
                   year: "numeric",
                   timeZone: "Asia/Kuala_Lumpur",
                 }),
-                by: suspendedBy?.name ?? null,
+                by: actorName(student.suspendedById, suspendedBy?.name ?? null),
               }
             : null
         }
@@ -226,7 +232,7 @@ export default async function AdminStudentDetailPage({
                 {a.reason && <span className="ml-2 text-gray-500">{a.reason}</span>}
               </div>
               <span className="text-xs text-gray-400">
-                {a.createdBy.name} · {a.createdAt.toLocaleDateString()}
+                {actorName(a.createdById, a.createdBy.name)} · {a.createdAt.toLocaleDateString()}
               </span>
             </li>
           ))}
@@ -253,7 +259,7 @@ export default async function AdminStudentDetailPage({
                   </span>
                 </div>
                 <span className="text-xs text-gray-400">
-                  {r.clearedByName ?? "Unknown"} · {r.ranAt.toLocaleDateString()}
+                  {actorName(r.clearedById, r.clearedByName) ?? "Unknown"} · {r.ranAt.toLocaleDateString()}
                 </span>
               </li>
             ))}

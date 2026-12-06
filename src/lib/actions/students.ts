@@ -84,6 +84,8 @@ export async function createStudent(
       name,
       email,
       passwordHash,
+      // Staff chose this password; the student sets their own on first login.
+      mustChangePassword: true,
       role: "STUDENT",
       grade,
       centreId: centre.centreId,
@@ -142,13 +144,14 @@ export async function updateStudent(
   await prisma.$transaction([
     prisma.user.updateMany({
       where: { id: studentId, role: "STUDENT" },
-      // A password set by staff also lifts any login lock.
+      // A password set by staff also lifts any login lock, and is theirs
+      // until the student sets their own.
       data: {
         name,
         email,
         grade,
         centreId: centre.centreId,
-        ...(passwordHash ? { passwordHash, ...loginLimitCleared } : {}),
+        ...(passwordHash ? { passwordHash, ...loginLimitCleared, mustChangePassword: true } : {}),
       },
     }),
     prisma.studentSubject.deleteMany({ where: { studentId } }),

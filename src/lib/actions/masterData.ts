@@ -3,7 +3,7 @@
 import { z } from "zod";
 import { revalidatePath, updateTag } from "next/cache";
 import { CACHE_TAGS } from "@/lib/cache-tags";
-import { requireAdmin } from "@/lib/permissions";
+import { requireSuperAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import type { FormState } from "./auth";
 
@@ -11,7 +11,7 @@ import type { FormState } from "./auth";
 const nameSchema = z.string().trim().min(1, "Name is required").max(100);
 
 export async function createGrade(_prevState: FormState, formData: FormData): Promise<FormState> {
-  await requireAdmin();
+  await requireSuperAdmin();
 
   const parsed = nameSchema.safeParse(formData.get("name"));
   if (!parsed.success) {
@@ -32,7 +32,7 @@ export async function createGrade(_prevState: FormState, formData: FormData): Pr
 }
 
 export async function deleteGrade(gradeId: string) {
-  await requireAdmin();
+  await requireSuperAdmin();
 
   const grade = await prisma.grade.findUnique({ where: { id: gradeId } });
   if (!grade) return;
@@ -56,7 +56,7 @@ export async function createSubject(
   _prevState: FormState,
   formData: FormData
 ): Promise<FormState> {
-  await requireAdmin();
+  await requireSuperAdmin();
 
   const parsed = nameSchema.safeParse(formData.get("name"));
   if (!parsed.success) {
@@ -76,7 +76,7 @@ export async function createSubject(
 }
 
 export async function deleteSubject(subjectId: string) {
-  await requireAdmin();
+  await requireSuperAdmin();
 
   const subject = await prisma.subject.findUnique({ where: { id: subjectId } });
   if (!subject) return;
@@ -102,7 +102,7 @@ export async function deleteSubject(subjectId: string) {
 }
 
 export async function createCentre(_prevState: FormState, formData: FormData): Promise<FormState> {
-  await requireAdmin();
+  await requireSuperAdmin();
 
   const parsed = nameSchema.safeParse(formData.get("name"));
   if (!parsed.success) {
@@ -129,7 +129,7 @@ export async function renameCentre(
   _prevState: FormState,
   formData: FormData
 ): Promise<FormState> {
-  await requireAdmin();
+  await requireSuperAdmin();
 
   const parsed = nameSchema.safeParse(formData.get("name"));
   if (!parsed.success) {
@@ -155,7 +155,7 @@ export async function renameCentre(
  * turn up at the other one.
  */
 export async function deleteCentre(centreId: string) {
-  await requireAdmin();
+  await requireSuperAdmin();
 
   const centre = await prisma.centre.findUnique({
     where: { id: centreId },

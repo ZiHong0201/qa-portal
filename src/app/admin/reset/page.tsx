@@ -1,8 +1,14 @@
+import { redirect } from "next/navigation";
+import { auth } from "@/auth";
+import { isSuperAdmin } from "@/lib/permissions";
 import { previewReset, lastReset } from "@/lib/reset.server";
 import { formatResetDate, daysUntilReset, resetPhase, WARNING_DAYS } from "@/lib/reset";
 import { ResetForm } from "./reset-form";
 
 export default async function AdminResetPage() {
+  // Checked here as well as in the layout: Next renders the two side by side,
+  // so the layout's redirect alone would still send this page's data along.
+  if (!(await isSuperAdmin(await auth()))) redirect("/admin");
   const [counts, previous] = await Promise.all([previewReset(), lastReset()]);
   const phase = resetPhase();
 

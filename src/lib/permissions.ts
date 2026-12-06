@@ -1,7 +1,9 @@
+import { cache } from "react";
 import type { Session } from "next-auth";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { canEditSubject } from "@/lib/subject-access";
+import { centreForLink } from "@/lib/centres";
 import type { Prisma } from "@/generated/prisma/client";
 
 export { canEditSubject };
@@ -27,10 +29,13 @@ export { canEditSubject };
  * A teacher with no subjects assigned edits nothing until an admin gives them
  * some - failing closed, rather than handing a new account the whole bank.
  *
- * A teacher is tied to centres the same way, but for students rather than
- * sets: they see, mark and manage only the students of the centres an admin
- * has given them (see visibleCentreIds below). A student with no centre yet
- * is seen by admins alone, and a teacher with no centres sees no students.
+ * Teachers and admins alike are tied to centres, for students rather than
+ * sets: they see, mark and manage only the students of the centres they have
+ * been given (see visibleCentreIds below), and an admin runs only their own
+ * centres' gifts, notices, feedback and staff. Only the super admin (the
+ * bottom of this file) sees every centre, the students with no centre yet,
+ * and the parts that change every centre at once: master data and the reset.
+ * Staff with no centres see no students - failing closed, like subjects.
  */
 
 /**
@@ -166,19 +171,21 @@ export async function requireSimulationAccess(simulationId: string) {
 }
 
 // ---------------------------------------------------------------------------
-// Centres. Students belong to one (or none yet); a teacher works at some.
+// Centres. Students belong to one (or none yet); staff work at some.
 // ---------------------------------------------------------------------------
 
 /**
  * The centres whose students this person may see, or null for every student,
- * including those with no centre yet (admins). Anyone else gets an empty list.
+ * including those with no centre yet (the super admin). Other staff get the
+ * centres they have been given (TeacherCentre, for admins too); anyone else
+ * an empty list.
  *
  * Read from the database on each call, like editableSubjects, so taking a
- * centre away from a teacher takes effect on their next click.
+ * centre away from someone takes effect on their next click.
  */
 export async function visibleCentreIds(session: Session): Promise<string[] | null> {
-  if (session.user.role === "ADMIN") return null;
-  if (session.user.role !== "TEACHER") return [];
+  if (!isStaff(session)) return [];
+  if (await isSuperAdmin(session)) return null;
   const rows = await prisma.teacherCentre.findMany({
     where: { teacherId: session.user.id },
     select: { centreId: true },
@@ -214,8 +221,9 @@ export async function currentVisibleStudentsWhere(): Promise<Prisma.UserWhereInp
 
 /**
  * Whether a student may be put in this centre (null: no centre) by someone who
- * sees `visible`. An admin may choose any centre or none; a teacher only one
- * of their own, since anywhere else would take the student out of their sight.
+ * sees `visible`. The super admin may choose any centre or none; other staff
+ * only one of their own, since anywhere else would take the student out of
+ * their sight.
  */
 export function canAssignCentre(visible: string[] | null, centreId: string | null): boolean {
   if (visible === null) return true;
@@ -224,13 +232,137 @@ export function canAssignCentre(visible: string[] | null, centreId: string | nul
 
 /**
  * Guards a staff action on one student. Returns the student, or null when
- * there is no such student - or none this person may see, which a teacher
- * cannot tell apart, so a hidden student is not even confirmed to exist.
+ * there is no such student - or none this person may see, which they cannot
+ * tell apart, so a hidden student is not even confirmed to exist.
  */
-export async function requireStudentAccess(studentId: string) {
-  const session = await requireStaff();
+export async function requireStudentAccess(studentId: string, who: () => Promise<Session> = requireStaff) {
+  const session = await who();
   const student = await prisma.user.findFirst({
     where: { AND: [{ id: studentId }, await visibleStudentsWhere(session)] },
   });
   return { session, student };
 }
+
+// ---------------------------------------------------------------------------
+// The super admin. One account (User.isSuperAdmin, set by migration) belongs
+// to whoever runs the portal for both centres. It is an ordinary ADMIN to
+// everything above - every subject, every centre, every admin-only page - and
+// invisible to everyone else: the centres' admins and teachers do not see it
+// in the staff list, cannot open it by id, cannot edit, demote or delete it
+// (staff actions treat it as not existing), and see "Admin" where its name
+// would be on something it did to a student.
+// ---------------------------------------------------------------------------
+
+/**
+ * Gifts, notices and pop-ups are each kept to some centres, or none for every
+ * centre. Staff see those for every centre and those kept to one of theirs;
+ * as a filter on anything with a `centres` relation.
+ */
+export function centreKeptWithin(visible: string[] | null) {
+  return visible === null
+    ? {}
+    : { OR: [{ centres: { none: {} } }, { centres: { some: { centreId: { in: visible } } } }] };
+}
+
+/**
+ * Whether someone who sees `visible` may make or change something kept to
+ * `centreIds`. Only the super admin may touch what goes to every centre (none
+ * ticked) or to a centre not theirs: a centre's admin must not change what
+ * another centre's students see.
+ */
+export function canManageCentreKept(visible: string[] | null, centreIds: string[]): boolean {
+  if (visible === null) return true;
+  return centreIds.length > 0 && centreIds.every((id) => visible.includes(id));
+}
+
+/**
+ * The student feedback this person may read and act on: their own centres'
+ * students', or every message - those of deleted students too - for the
+ * super admin. As a filter on Feedback.
+ */
+export function feedbackWithin(visible: string[] | null): Prisma.FeedbackWhereInput {
+  return visible === null ? {} : { student: studentsIn(visible) };
+}
+
+/** feedbackWithin for whoever is signed in. */
+export async function currentFeedbackScope(): Promise<Prisma.FeedbackWhereInput> {
+  const session = (await auth()) as Session | null;
+  if (!isAdmin(session)) return { id: { in: [] } };
+  return feedbackWithin(await visibleCentreIds(session));
+}
+
+/** The error for a form whose ticked centres canManageCentreKept refuses. */
+export const CENTRE_KEPT_ERROR = "Tick your own centre: only the super admin can post to every centre or to another centre.";
+
+/**
+ * The YH-ideal-payment receipts site belongs to YH Ideal Academy: its admins
+ * and the super admin use it, an admin of any other centre does not.
+ */
+export async function canUseFees(session: Session | null): Promise<boolean> {
+  if (!isAdmin(session)) return false;
+  const visible = await visibleCentreIds(session);
+  if (visible === null) return true;
+  const yh = await centreForLink("yhidealacademy");
+  return yh !== null && visible.includes(yh.id);
+}
+
+/** Guards a fees action. */
+export async function requireFeesAccess(): Promise<Session> {
+  const session = (await auth()) as Session | null;
+  if (!(await canUseFees(session))) throw new Error("Forbidden");
+  return session as Session;
+}
+
+/** Whether this account is the super admin. Read once per request. */
+export const isSuperAdminId = cache(async (userId: string): Promise<boolean> => {
+  const user = await prisma.user.findUnique({ where: { id: userId }, select: { isSuperAdmin: true } });
+  return user?.isSuperAdmin === true;
+});
+
+/** Whether this session is the super admin's. */
+export async function isSuperAdmin(session: Session | null): Promise<boolean> {
+  return isAdmin(session) && (await isSuperAdminId(session.user.id));
+}
+
+/** Guards a super-admin-only action: master data, the reset. */
+export async function requireSuperAdmin(): Promise<Session> {
+  const session = (await auth()) as Session | null;
+  if (!(await isSuperAdmin(session))) throw new Error("Forbidden");
+  return session as Session;
+}
+
+/**
+ * The staff accounts this person may see and manage, as a filter on User:
+ * everyone for the super admin. A centre's admin sees themself, and the
+ * staff who work only at their centres - not the super admin, not another
+ * centre's staff, not anyone with no centre yet (only the super admin can
+ * place them). AND it into any staff query, by list or by id.
+ */
+export async function staffVisibleTo(session: Session): Promise<Prisma.UserWhereInput> {
+  const visible = await visibleCentreIds(session);
+  if (visible === null) return {};
+  return {
+    isSuperAdmin: false,
+    OR: [
+      { id: session.user.id },
+      {
+        teachingCentres: { some: {} },
+        NOT: { teachingCentres: { some: { centreId: { notIn: visible } } } },
+      },
+    ],
+  };
+}
+
+/**
+ * The ids whose names this person should not see on a record of who did
+ * what - empty for the super admin, its own id for everyone else. Show
+ * HIDDEN_ACTOR_NAME in their place.
+ */
+export async function hiddenActorIds(session: Session): Promise<Set<string>> {
+  if (await isSuperAdminId(session.user.id)) return new Set();
+  const rows = await prisma.user.findMany({ where: { isSuperAdmin: true }, select: { id: true } });
+  return new Set(rows.map((r) => r.id));
+}
+
+/** What a centre's staff see in place of the super admin's name. */
+export const HIDDEN_ACTOR_NAME = "Admin";

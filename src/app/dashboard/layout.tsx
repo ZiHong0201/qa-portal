@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { redirect } from "next/navigation";
 import { auth } from "@/auth";
 import { Nav } from "@/components/nav";
 import { PetCompanion } from "@/components/pet-companion";
@@ -14,8 +16,18 @@ import {
 import { PetLookProvider } from "@/components/pet-look";
 import { SuspendedNotice } from "@/components/suspended-notice";
 import { getStudentNav } from "@/lib/points";
+import { isStaff, visibleCentreIds } from "@/lib/permissions";
 import { getUiLang } from "@/lib/i18n.server";
 import { UiLangProvider } from "@/components/ui-language";
+import { brandMetadata } from "@/lib/brand";
+import { viewerBrand } from "@/lib/brand.server";
+import { keepToOwnAddress, viewerBase } from "@/lib/front-door.server";
+
+// The tab title and icon (and an iPhone home-screen name and icon) in the
+// student's centre's brand; staff and Mr Tan's own students get the root layout's.
+export async function generateMetadata(): Promise<Metadata> {
+  return brandMetadata(await viewerBrand());
+}
 
 export default async function DashboardLayout({
   children,
@@ -25,6 +37,10 @@ export default async function DashboardLayout({
   // auth() reads the JWT and touches no database, so resolving it first costs
   // nothing and lets the queries below go out together.
   const [session, picked] = await Promise.all([auth(), getUiLang()]);
+  // A YH Ideal student at /dashboard (typed, or an old bookmark) moves to
+  // /yhidealacademy/dashboard, and so on: the address bar always names the
+  // student's own centre.
+  await keepToOwnAddress();
 
   const isStudent = session?.user.role === "STUDENT";
   // Staff reach the scoreboard through here and read it in English, as they
@@ -37,8 +53,16 @@ export default async function DashboardLayout({
   const nav = session && isStudent ? await getStudentNav(session.user.id) : null;
   // The notices come from the data cache, so waiting for the centre first
   // costs no round trip.
-  const viewer = nav ? { centreId: nav.centreId } : "all";
+  // Staff see their own centres' notices; the super admin, all of them.
+  const staffCentres = session && !isStudent && isStaff(session) ? await visibleCentreIds(session) : null;
+  const viewer = nav ? { centreId: nav.centreId } : staffCentres ? { centreIds: staffCentres } : "all";
   const [announcements, popupAds] = await Promise.all([getLiveAnnouncements(viewer), getLivePopupAds(viewer)]);
+
+  // A student still on the password they were given sets their own before
+  // anything else. Read in the same cached query as the nav, so it costs
+  // nothing; checked before the suspension, which the account page does not
+  // show, so a suspended student can still replace a password they were given.
+  if (nav?.mustChangePassword) redirect(`${await viewerBase()}/account`);
 
   // A suspended student sees only the notice, on every page under /dashboard.
   // Checked here rather than in the middleware because a suspension has to

@@ -1,3 +1,6 @@
+import { redirect } from "next/navigation";
+import { auth } from "@/auth";
+import { isSuperAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import {
   createCentre,
@@ -12,6 +15,9 @@ import { CentreName } from "./centre-row";
 import { SubmitButton } from "@/components/submit-button";
 
 export default async function MasterDataPage() {
+  // Checked here as well as in the layout: Next renders the two side by side,
+  // so the layout's redirect alone would still send this page's data along.
+  if (!(await isSuperAdmin(await auth()))) redirect("/admin");
   const [grades, subjects, centres] = await Promise.all([
     prisma.grade.findMany({ orderBy: [{ order: "asc" }, { name: "asc" }] }),
     prisma.subject.findMany({ orderBy: { name: "asc" } }),

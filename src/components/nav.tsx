@@ -6,16 +6,21 @@ import { NavDrawer, type NavLink } from "@/components/nav-drawer";
 import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { shellText } from "@/lib/text/shell";
+import { BRANDS } from "@/lib/brand";
+import { brandForCentreId, brandForStaff, staffLoginPath } from "@/lib/brand.server";
+import { isSuperAdmin } from "@/lib/permissions";
+import { viewerBase } from "@/lib/front-door.server";
 
 // Students read the bar in the language they picked; staff always in English,
 // since their pages are not translated.
 type ShellText = (typeof shellText)["en"];
-const studentLinks = (t: ShellText): NavLink[] => [
-  { href: "/dashboard", label: t.home },
-  { href: "/dashboard/sets", label: t.mySets },
-  { href: "/dashboard/simulations", label: t.simulations },
-  { href: "/dashboard/catalogue", label: t.giftExchange },
-  { href: "/dashboard/leaderboard", label: t.scoreboard },
+// Under the student's centre's address (base): /yhidealacademy/dashboard...
+const studentLinks = (t: ShellText, base: string): NavLink[] => [
+  { href: `${base}/dashboard`, label: t.home },
+  { href: `${base}/dashboard/sets`, label: t.mySets },
+  { href: `${base}/dashboard/simulations`, label: t.simulations },
+  { href: `${base}/dashboard/catalogue`, label: t.giftExchange },
+  { href: `${base}/dashboard/leaderboard`, label: t.scoreboard },
 ];
 
 // The teaching half of /admin: everything a teacher and an admin both use.
@@ -48,6 +53,9 @@ const ADMIN_LINKS: NavLink[] = [
   { href: "/dashboard/leaderboard", label: "Scoreboard" },
 ];
 
+// Change every centre at once, so the super admin's alone.
+const SUPER_ADMIN_HREFS = ["/admin/master-data", "/admin/reset"];
+
 export async function Nav() {
   const session = await auth();
   if (!session) return null;
@@ -56,25 +64,36 @@ export async function Nav() {
   const isAdmin = role === "ADMIN";
   const isStaff = isAdmin || role === "TEACHER";
 
-  const t = shellText[isStaff ? "en" : await getUiLang()];
+  const lang = isStaff ? "en" : await getUiLang();
+  const base = await viewerBase();
+  const t = shellText[lang];
 
   let balance: number | null = null;
-  let links = isAdmin ? ADMIN_LINKS : isStaff ? STAFF_LINKS : studentLinks(t);
+  // Staff and students alike see their centre's brand.
+  let brand = isStaff ? await brandForStaff(session) : BRANDS.mrtan;
+  let links = isAdmin
+    ? (await isSuperAdmin(session))
+      ? ADMIN_LINKS
+      : ADMIN_LINKS.filter((l) => !SUPER_ADMIN_HREFS.includes(l.href))
+    : isStaff
+      ? STAFF_LINKS
+      : studentLinks(t, base);
   if (!isStaff) {
     // One round trip for the marks total and everything else the bar needs.
     // The nav renders on every page, so anything extra is paid everywhere.
     const nav = await getStudentNav(session.user.id);
     balance = nav.balance.balance;
+    brand = await brandForCentreId(nav.centreId);
     // Feedback shows only while the admin has it switched on.
     if (nav.feedbackEnabled) {
-      links = [...links, { href: "/dashboard/feedback", label: t.feedback }];
+      links = [...links, { href: `${base}/dashboard/feedback`, label: t.feedback }];
     }
     // Every student has a pet, so the link is always there.
-    links = [...links, { href: "/dashboard/pet", label: t.myPet }];
+    links = [...links, { href: `${base}/dashboard/pet`, label: t.myPet }];
   }
 
   // Everyone can change their own password; on a phone it is in the menu.
-  const drawerLinks = [...links, { href: "/account", label: t.changePassword }];
+  const drawerLinks = [...links, { href: `${base}/account`, label: t.changePassword }];
 
   // The admin pages are laid out wider than the student ones, so the bar
   // matches whichever it sits above instead of ending short of the content.
@@ -84,7 +103,8 @@ export async function Nav() {
     <form
       action={async () => {
         "use server";
-        await signOut({ redirectTo: "/" });
+        // Back to their own brand's front door - its admin login for staff.
+        await signOut({ redirectTo: isStaff ? staffLoginPath(brand) : brand.signedOutHome });
       }}
     >
       <SubmitButton
@@ -105,20 +125,22 @@ export async function Nav() {
         {/* Phone: hamburger + drawer. Hidden from md up. */}
         <NavDrawer
           links={drawerLinks}
+          base={base}
           userName={session.user.name ?? ""}
           balance={balance}
+          brand={brand}
         >
           {logOut}
         </NavDrawer>
 
         <Link
-          href={isStaff ? "/admin" : "/dashboard"}
+          href={isStaff ? "/admin" : `${base}/dashboard`}
           className="leading-tight font-semibold text-sky-950"
         >
-          {t.brand}
+          {brand.name}
           <br />
           <span className="text-xs font-normal text-gray-500">
-            {t.brandSub}
+            {brand.sub[lang]}
           </span>
         </Link>
 
@@ -144,7 +166,7 @@ export async function Nav() {
               {balance.toLocaleString()} {t.points}
             </span>
           )}
-          <Link href="/account" className="text-gray-500 hover:underline" title={t.changePassword}>
+          <Link href={`${base}/account`} className="text-gray-500 hover:underline" title={t.changePassword}>
             {session.user.name}
           </Link>
           {logOut}
