@@ -32,6 +32,11 @@ export default async function AdminStudentsPage({
   const visible = await visibleCentreIds(session);
   const isAdminView = visible === null;
   const centres = centresWithin(await getCentres(), visible);
+  // The Centre filter and column only where there is a choice to make: for
+  // the super admin, and for staff with more than one centre. A centre's own
+  // admin sees only that centre's students, so the column would say the same
+  // thing on every row.
+  const showCentre = isAdminView ? centres.length > 0 : centres.length > 1;
 
   const where: Prisma.UserWhereInput = studentsIn(visible);
   const filters: Prisma.UserWhereInput[] = [where];
@@ -177,7 +182,7 @@ export default async function AdminStudentsPage({
             ))}
           </select>
         </div>
-        {(centres.length > 1 || (isAdminView && centres.length > 0)) && (
+        {showCentre && (
           <div>
             <label className="mb-1 block text-xs font-medium text-gray-500" htmlFor="centre">
               Centre
@@ -235,7 +240,7 @@ export default async function AdminStudentsPage({
             <tr className="border-b border-gray-200 bg-gray-50 text-xs font-medium text-gray-500">
               <th className="px-4 py-2">Name</th>
               <th className="px-4 py-2">Email</th>
-              {centres.length > 0 && <th className="px-4 py-2">Centre</th>}
+              {showCentre && <th className="px-4 py-2">Centre</th>}
               <th className="px-4 py-2">Grade</th>
               <th className="px-4 py-2">Subject</th>
               <th className="px-4 py-2">Balance</th>
@@ -259,7 +264,7 @@ export default async function AdminStudentsPage({
                   )}
                 </td>
                 <td className="px-4 py-2 text-gray-500">{s.email}</td>
-                {centres.length > 0 && (
+                {showCentre && (
                   <td className="px-4 py-2">
                     <CentreEditor
                       studentId={s.id}
