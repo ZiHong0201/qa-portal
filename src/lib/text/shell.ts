@@ -6,7 +6,6 @@ export const shellText = defineText({
   en: {
     brand: "Mr Tan",
     brandSub: "Exercise Portal",
-    portalName: "Mr Tan Exercise Portal",
     home: "Home",
     mySets: "My Sets",
     simulations: "Simulations",
@@ -34,7 +33,6 @@ export const shellText = defineText({
   zh: {
     brand: "Mr Tan",
     brandSub: "练习平台",
-    portalName: "Mr Tan 练习平台",
     home: "首页",
     mySets: "我的练习",
     simulations: "模拟实验",

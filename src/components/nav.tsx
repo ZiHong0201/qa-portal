@@ -6,6 +6,8 @@ import { NavDrawer, type NavLink } from "@/components/nav-drawer";
 import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { shellText } from "@/lib/text/shell";
+import { BRANDS } from "@/lib/brand";
+import { brandForCentreId } from "@/lib/brand.server";
 
 // Students read the bar in the language they picked; staff always in English,
 // since their pages are not translated.
@@ -56,15 +58,19 @@ export async function Nav() {
   const isAdmin = role === "ADMIN";
   const isStaff = isAdmin || role === "TEACHER";
 
-  const t = shellText[isStaff ? "en" : await getUiLang()];
+  const lang = isStaff ? "en" : await getUiLang();
+  const t = shellText[lang];
 
   let balance: number | null = null;
+  // Staff see Mr Tan; a student, their centre's brand.
+  let brand = BRANDS.mrtan;
   let links = isAdmin ? ADMIN_LINKS : isStaff ? STAFF_LINKS : studentLinks(t);
   if (!isStaff) {
     // One round trip for the marks total and everything else the bar needs.
     // The nav renders on every page, so anything extra is paid everywhere.
     const nav = await getStudentNav(session.user.id);
     balance = nav.balance.balance;
+    brand = await brandForCentreId(nav.centreId);
     // Feedback shows only while the admin has it switched on.
     if (nav.feedbackEnabled) {
       links = [...links, { href: "/dashboard/feedback", label: t.feedback }];
@@ -84,7 +90,8 @@ export async function Nav() {
     <form
       action={async () => {
         "use server";
-        await signOut({ redirectTo: "/" });
+        // Back to the student's own brand's front door.
+        await signOut({ redirectTo: brand.signedOutHome });
       }}
     >
       <SubmitButton
@@ -107,6 +114,7 @@ export async function Nav() {
           links={drawerLinks}
           userName={session.user.name ?? ""}
           balance={balance}
+          brand={brand}
         >
           {logOut}
         </NavDrawer>
@@ -115,10 +123,10 @@ export async function Nav() {
           href={isStaff ? "/admin" : "/dashboard"}
           className="leading-tight font-semibold text-sky-950"
         >
-          {t.brand}
+          {brand.name}
           <br />
           <span className="text-xs font-normal text-gray-500">
-            {t.brandSub}
+            {brand.sub[lang]}
           </span>
         </Link>
 

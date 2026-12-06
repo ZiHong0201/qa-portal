@@ -8,7 +8,6 @@ import { defineText } from "@/lib/i18n";
 
 export const authText = defineText({
   en: {
-    portalName: "Mr Tan Exercise Portal",
     loginTagline: "Log in to pick up where you left off.",
     noAccount: "No account yet?",
     requestOne: "Request one",
@@ -80,7 +79,6 @@ export const authText = defineText({
       "Request sent. Once your teacher approves it, your password will be emailed to you - check the spam folder too.",
   },
   zh: {
-    portalName: "Mr Tan 练习平台",
     loginTagline: "登录，继续上次的进度。",
     noAccount: "还没有账号？",
     requestOne: "申请账号",

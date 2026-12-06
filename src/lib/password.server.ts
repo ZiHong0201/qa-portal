@@ -4,6 +4,7 @@ import bcrypt from "bcryptjs";
 import { prisma } from "@/lib/prisma";
 import { loginLimitCleared } from "@/lib/login-limit.server";
 import { sendMail } from "@/lib/mailer";
+import { brandForCentreId } from "@/lib/brand.server";
 import { PORTAL_ORIGIN, isPaymentHost } from "@/lib/fees";
 import type { UiLang } from "@/lib/i18n";
 import { getUiLang } from "@/lib/i18n.server";
@@ -15,7 +16,6 @@ export const MIN_PASSWORD = 8;
 const RESET_LINK_MINUTES = 60;
 /** Requests per account per hour; more are quietly not sent. */
 const RESETS_PER_HOUR = 3;
-const SITE_NAME = "Mr Tan Exercise Portal";
 
 const hashToken = (token: string) => createHash("sha256").update(token).digest("hex");
 
@@ -89,7 +89,7 @@ export function resetLinkOrigin(host: string | null, proto: string | null): stri
 export async function requestPasswordReset(emailInput: string, origin: string): Promise<void> {
   const email = emailInput.trim().toLowerCase();
   if (!email) return;
-  const user = await prisma.user.findUnique({ where: { email }, select: { id: true, name: true, email: true } });
+  const user = await prisma.user.findUnique({ where: { email }, select: { id: true, name: true, email: true, centreId: true } });
   if (!user) return;
 
   const recent = await prisma.passwordResetToken.count({
@@ -115,7 +115,8 @@ export async function requestPasswordReset(emailInput: string, origin: string): 
   try {
     await sendMail({
       to: user.email,
-      fromName: SITE_NAME,
+      // Sent under the student's centre's brand, as the approval email was.
+      fromName: (await brandForCentreId(user.centreId)).siteName,
       subject: "Reset your password",
       text: [
         `Hi ${user.name},`,
