@@ -14,13 +14,13 @@ export const FORM_THEMES: Record<BrandKey, FormTheme> = {
       "mt-1 rounded-xl bg-gradient-to-r from-sky-600 to-indigo-600 px-4 py-2.5 font-semibold text-white shadow-md transition-all hover:from-sky-500 hover:to-indigo-500 hover:shadow-lg active:scale-[0.98] disabled:opacity-60",
     link: "font-medium text-sky-700 hover:underline",
   },
-  // After yhidealacademy.com: its slate-blue #5168A6, pill buttons, and soft
-  // rounded fields.
+  // After yhidealacademy.com's pill buttons and soft rounded fields, in the
+  // navy and silver of the centre's logo.
   yhideal: {
     field:
-      "w-full rounded-xl border border-[#C9D1E8] bg-white px-3.5 py-2.5 text-slate-900 shadow-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#5168A6] focus:ring-4 focus:ring-[#5168A6]/15",
+      "w-full rounded-xl border border-[#C9CFD8] bg-white px-3.5 py-2.5 text-slate-900 shadow-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#1B2B4B] focus:ring-4 focus:ring-[#1B2B4B]/12",
     button:
-      "mt-1 rounded-full bg-[#5168A6] px-4 py-2.5 font-semibold text-white shadow-md shadow-[#5168A6]/25 transition-all hover:bg-[#3F5288] active:scale-[0.98] disabled:opacity-60",
-    link: "font-semibold text-[#5168A6] hover:underline",
+      "mt-1 rounded-full bg-[#1B2B4B] px-4 py-2.5 font-semibold text-white shadow-md shadow-[#1B2B4B]/25 transition-all hover:bg-[#2A3E66] active:scale-[0.98] disabled:opacity-60",
+    link: "font-semibold text-[#1B2B4B] hover:underline",
   },
 };

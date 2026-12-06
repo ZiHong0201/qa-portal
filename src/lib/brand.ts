@@ -66,8 +66,8 @@ export const BRANDS: Record<BrandKey, Brand> = {
     // point these at it.
     logo: null,
     initials: "YH",
-    // yhidealacademy.com's slate-blue, on white.
-    badge: "bg-white text-[#5168A6]",
+    // The logo's silver on its navy.
+    badge: "bg-[#1B2B4B] text-[#C3CAD5]",
     centreName: "YH Ideal Academy",
   },
 };
