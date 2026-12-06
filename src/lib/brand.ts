@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import type { UiLang } from "@/lib/i18n";
 
 // Who the portal says it is. Mr Tan's own students, and everyone without a
@@ -32,6 +33,8 @@ export type Brand = {
   initials: string;
   /** The badge's colours, while there is no logo. */
   badge: string;
+  /** The browser tab's icon, and the one a phone puts on its home screen. */
+  icons: { tab: string; apple: string };
   /** The centre (by its name in master data) whose students see this brand. */
   centreName: string | null;
 };
@@ -50,6 +53,7 @@ export const BRANDS: Record<BrandKey, Brand> = {
     logo: { small: "/icons/icon-192.png", large: "/icons/icon-512.png" },
     initials: "MT",
     badge: "bg-gradient-to-br from-sky-600 to-indigo-600 text-white",
+    icons: { tab: "/icons/icon-192.png", apple: "/icons/apple-touch-icon.png" },
     centreName: null,
   },
   yhideal: {
@@ -68,9 +72,21 @@ export const BRANDS: Record<BrandKey, Brand> = {
     initials: "YH",
     // The logo's silver on its navy.
     badge: "bg-[#1B2B4B] text-[#C3CAD5]",
+    // The badge's "YH" in the logo's navy and silver, until the logo itself
+    // replaces these two files.
+    icons: { tab: "/brands/yhideal-icon-192.png", apple: "/brands/yhideal-apple-touch-icon.png" },
     centreName: "YH Ideal Academy",
   },
 };
+
+/** A page's tab title, tab icon and home-screen name in this brand. */
+export function brandMetadata(brand: Brand): Metadata {
+  return {
+    title: brand.title,
+    appleWebApp: { title: brand.name },
+    icons: { icon: [{ url: brand.icons.tab, type: "image/png" }], apple: brand.icons.apple },
+  };
+}
 
 /** The brand for a student at the centre with this name; Mr Tan if none. */
 export function brandForCentreName(name: string | null | undefined): Brand {

@@ -8,15 +8,15 @@ import { getUiLang } from "@/lib/i18n.server";
 import { prisma } from "@/lib/prisma";
 import { authText } from "@/lib/text/auth";
 import { shellText } from "@/lib/text/shell";
+import { brandMetadata } from "@/lib/brand";
 import { viewerBrand } from "@/lib/brand.server";
 import { AuthCard } from "@/components/auth-card";
 import { ChangePasswordForm } from "@/components/password-forms";
 import { SubmitButton } from "@/components/submit-button";
 
-// The tab title in the viewer's brand, as on the dashboard.
+// The tab title and icon in the viewer's brand, as on the dashboard.
 export async function generateMetadata(): Promise<Metadata> {
-  const brand = await viewerBrand();
-  return { title: brand.title, appleWebApp: { title: brand.name } };
+  return brandMetadata(await viewerBrand());
 }
 
 /**

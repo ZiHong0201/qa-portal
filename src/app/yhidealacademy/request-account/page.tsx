@@ -6,10 +6,10 @@ import { isPaymentHost } from "@/lib/fees";
 import { getUiLang } from "@/lib/i18n.server";
 import { authText } from "@/lib/text/auth";
 import { centreForLink, getCentres } from "@/lib/centres";
-import { BRANDS } from "@/lib/brand";
+import { BRANDS, brandMetadata } from "@/lib/brand";
 import { YhShell } from "../yh-shell";
 
-export const metadata: Metadata = { title: BRANDS.yhideal.title, appleWebApp: { title: BRANDS.yhideal.name } };
+export const metadata: Metadata = brandMetadata(BRANDS.yhideal);
 
 // The request page for YH Ideal's students, in the same frame as their login
 // page: the centre is filled in for them. Should the centre have been renamed

@@ -7,12 +7,12 @@ import { isStaff } from "@/lib/permissions";
 import { isPaymentHost } from "@/lib/fees";
 import { getUiLang } from "@/lib/i18n.server";
 import { authText } from "@/lib/text/auth";
-import { BRANDS } from "@/lib/brand";
+import { BRANDS, brandMetadata } from "@/lib/brand";
 import { FORM_THEMES } from "@/components/form-theme";
 import { LoginForm } from "@/app/login/login-form";
 import { YhShell } from "./yh-shell";
 
-export const metadata: Metadata = { title: BRANDS.yhideal.title, appleWebApp: { title: BRANDS.yhideal.name } };
+export const metadata: Metadata = brandMetadata(BRANDS.yhideal);
 
 // exercise-portal.app/yhidealacademy: the address given to YH Ideal's
 // students, with its own login page in the academy's look (see YhShell);
