@@ -1,18 +1,21 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { isAdmin, staffVisibleTo } from "@/lib/permissions";
+import { isAdmin, staffVisibleTo, visibleCentreIds } from "@/lib/permissions";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
+import { getCentres } from "@/lib/centres";
+import { inviteDetails, inviteVisibleTo } from "@/lib/staff-invite.server";
 import { StaffRowActions } from "./staff-row-actions";
+import { InviteRowActions } from "./invite-row-actions";
 
 export default async function AdminStaffPage({
   searchParams,
 }: {
-  searchParams: Promise<{ created?: string; saved?: string }>;
+  searchParams: Promise<{ invited?: string; saved?: string }>;
 }) {
   const session = await auth();
   if (!isAdmin(session)) redirect("/admin");
-  const [{ created, saved }, staff] = await Promise.all([
+  const [{ invited, saved }, staff, allInvites, visible, centres] = await Promise.all([
     searchParams,
     prisma.user.findMany({
       // Never the super admin, unless it is the one looking.
@@ -31,7 +34,14 @@ export default async function AdminStaffPage({
         teachingCentres: { select: { centre: { select: { name: true } } } },
       },
     }),
+    prisma.staffInvite.findMany({ orderBy: { sentAt: "desc" } }),
+    visibleCentreIds(session),
+    getCentres(),
   ]);
+  // Invitations giving out only this admin's own centres; every one for the
+  // super admin.
+  const invites = allInvites.filter((i) => inviteVisibleTo(visible, i));
+  const centreName = new Map(centres.map((c) => [c.id, c.name]));
 
   const admins = staff.filter((s) => s.role === "ADMIN");
   const teachers = staff.filter((s) => s.role === "TEACHER");
@@ -44,7 +54,7 @@ export default async function AdminStaffPage({
           href="/admin/staff/new"
           className="rounded-md bg-sky-600 px-4 py-2 text-white hover:bg-sky-700"
         >
-          + New staff account
+          + Invite staff
         </Link>
       </div>
       <p className="mb-6 max-w-2xl text-sm text-gray-600">
@@ -54,9 +64,10 @@ export default async function AdminStaffPage({
         staff accounts. Both see and manage only the students of the centres they are given.
       </p>
 
-      {created && (
+      {invited && (
         <p className="mb-4 rounded-md bg-green-50 px-3 py-2 text-sm text-green-800">
-          Account created. Pass them the password yourself.
+          Invitation sent to {invited}. Their account is created when they open the link and choose
+          a password.
         </p>
       )}
       {saved && (
@@ -70,6 +81,47 @@ export default async function AdminStaffPage({
           There is only one admin account. If its password is lost there is no way back in through
           the portal, so it is worth creating a second one.
         </p>
+      )}
+
+      {invites.length > 0 && (
+        <div className="mb-8">
+          <h2 className="mb-2 font-medium text-sky-950">
+            Invited, not yet set up
+            <span className="ml-2 text-sm font-normal text-gray-400">{invites.length}</span>
+          </h2>
+          <ul className="divide-y divide-gray-100 rounded-2xl border border-amber-200 bg-amber-50/40">
+            {invites.map((invite) => {
+              const d = inviteDetails(invite);
+              const expired = invite.expiresAt <= new Date();
+              const day = (date: Date) =>
+                date.toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "Asia/Kuala_Lumpur" });
+              return (
+                <li key={invite.id} className="flex flex-wrap items-center gap-3 px-4 py-3">
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate font-medium text-sky-950">
+                      {d.name}
+                      <span className="ml-2 rounded-full bg-white px-2 py-0.5 text-xs font-normal text-gray-600">
+                        {d.role === "ADMIN" ? "admin" : "teacher"}
+                      </span>
+                    </p>
+                    <p className="truncate text-sm text-gray-500">{d.email}</p>
+                    <p className="text-xs text-gray-500">
+                      {d.centreIds.length > 0
+                        ? d.centreIds.map((id) => centreName.get(id) ?? "a removed centre").join(", ")
+                        : "No centres"}
+                      {d.role === "TEACHER" && d.subjects.length > 0 && <> · Edits {d.subjects.join(", ")}</>}
+                    </p>
+                  </div>
+                  <span className={`text-xs ${expired ? "text-red-600" : "text-gray-400"}`}>
+                    sent {day(invite.sentAt)} ·{" "}
+                    {expired ? "link expired - resend it" : `link works until ${day(invite.expiresAt)}`}
+                  </span>
+                  <InviteRowActions inviteId={invite.id} email={d.email} />
+                </li>
+              );
+            })}
+          </ul>
+        </div>
       )}
 
       <StaffList
