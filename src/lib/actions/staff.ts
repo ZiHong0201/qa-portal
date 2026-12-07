@@ -2,6 +2,7 @@
 
 import { z } from "zod";
 import bcrypt from "bcryptjs";
+import { headers } from "next/headers";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import type { Session } from "next-auth";
@@ -10,6 +11,8 @@ import { prisma } from "@/lib/prisma";
 import { loginLimitCleared } from "@/lib/login-limit.server";
 import type { FormState } from "./auth";
 import { parseCentreIds } from "@/lib/centres";
+import { resetLinkOrigin } from "@/lib/password.server";
+import { inviteStaff, inviteVisibleTo, resendInvite } from "@/lib/staff-invite.server";
 
 /**
  * Staff accounts - teachers and admins.
@@ -18,6 +21,10 @@ import { parseCentreIds } from "@/lib/centres";
  * and adjust points is a lever on every student's marks, so who holds one is
  * the admin's business rather than a teacher's. An account that can make more
  * admins, doubly so.
+ *
+ * A new staff account starts as an invitation (see src/lib/staff-invite.server.ts):
+ * the admin says who and what, the person is emailed a link, and the account
+ * is created when they open it and choose their own password.
  *
  * Staff are plain users with role TEACHER or ADMIN - no grade, and none of
  * the StudentSubject rows that say what a student studies. A teacher instead
@@ -45,10 +52,9 @@ import { parseCentreIds } from "@/lib/centres";
 
 const ROLES = ["TEACHER", "ADMIN"] as const;
 
-const staffSchema = z.object({
+const inviteSchema = z.object({
   name: z.string().trim().min(1, "Name is required").max(100),
   email: z.string().trim().toLowerCase().email("Enter a valid email"),
-  password: z.string().min(8, "Password must be at least 8 characters"),
   role: z.enum(ROLES, { message: "Choose teacher or admin." }),
 });
 
@@ -87,50 +93,73 @@ async function parseStaffCentres(
   return parsed;
 }
 
+/**
+ * Invites someone to be staff: nothing is created yet but the invitation and
+ * the email with its link. The account appears when they open it and choose
+ * a password.
+ */
 export async function createStaff(
   _prevState: FormState,
   formData: FormData
 ): Promise<FormState> {
   const session = await requireAdmin();
 
-  const parsed = staffSchema.safeParse({
+  const parsed = inviteSchema.safeParse({
     name: formData.get("name"),
     email: formData.get("email"),
-    password: formData.get("password"),
     role: formData.get("role"),
   });
   if (!parsed.success) return { error: parsed.error.issues[0].message };
-  const { name, email, password, role } = parsed.data;
+  const { name, email, role } = parsed.data;
 
   const teaching = await parseTeachingSubjects(formData, role);
   if ("error" in teaching) return { error: teaching.error };
   const centres = await parseStaffCentres(formData, session);
   if ("error" in centres) return { error: centres.error };
 
-  const existing = await prisma.user.findUnique({ where: { email } });
-  if (existing) return { error: "An account with that email already exists." };
-
-  await prisma.user.create({
-    data: {
-      name,
-      email,
-      passwordHash: await bcrypt.hash(password, 10),
-      // The admin chose this password; the new staff member sets their own.
-      mustChangePassword: true,
-      role,
-      teachingSubjects: { create: teaching.subjects.map((subject) => ({ subject })) },
-      teachingCentres: { create: centres.centreIds.map((centreId) => ({ centreId })) },
-    },
-  });
-
+  const h = await headers();
+  const result = await inviteStaff(
+    { name, email, role, subjects: teaching.subjects, centreIds: centres.centreIds },
+    session.user.id,
+    resetLinkOrigin(h.get("host"), h.get("x-forwarded-proto"))
+  );
+  // Even when the email fails the invitation may be saved, and belongs on the
+  // Staff page with its Resend button.
   revalidatePath("/admin/staff");
-  redirect("/admin/staff?created=1");
+  if (result.error) return { error: result.error };
+  redirect(`/admin/staff?invited=${encodeURIComponent(email)}`);
+}
+
+/** Emails a waiting invitation again, with a new link. */
+export async function resendStaffInvite(inviteId: string): Promise<{ error?: string; success?: string }> {
+  const session = await requireAdmin();
+  if (!(await inviteOrNull(inviteId, session))) return { error: "Invitation not found." };
+  const h = await headers();
+  const result = await resendInvite(inviteId, resetLinkOrigin(h.get("host"), h.get("x-forwarded-proto")));
+  revalidatePath("/admin/staff");
+  return result;
+}
+
+/** Withdraws a waiting invitation: its link stops working and no account is made. */
+export async function cancelStaffInvite(inviteId: string): Promise<{ error?: string }> {
+  const session = await requireAdmin();
+  if (!(await inviteOrNull(inviteId, session))) return { error: "Invitation not found." };
+  await prisma.staffInvite.deleteMany({ where: { id: inviteId } });
+  revalidatePath("/admin/staff");
+  return {};
+}
+
+/** An invitation this admin may act on, or null. */
+async function inviteOrNull(id: string, session: Session) {
+  const invite = await prisma.staffInvite.findUnique({ where: { id } });
+  if (!invite || !inviteVisibleTo(await visibleCentreIds(session), invite)) return null;
+  return invite;
 }
 
 // Same fields, except that leaving the password blank keeps the current one -
 // editing a name should not force the admin to invent a new password and go
 // and tell someone about it.
-const updateSchema = staffSchema.extend({
+const updateSchema = inviteSchema.extend({
   password: z.union([z.string().min(8, "Password must be at least 8 characters"), z.literal("")]),
 });
 

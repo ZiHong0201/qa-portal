@@ -31,8 +31,13 @@ export async function viewerBrand(): Promise<Brand> {
  */
 export async function brandForStaff(session: Session): Promise<Brand> {
   const visible = await visibleCentreIds(session);
-  if (visible === null || visible.length === 0) return BRANDS.mrtan;
-  const brands = await Promise.all(visible.map((id) => brandForCentreId(id)));
+  return visible === null ? BRANDS.mrtan : brandForCentreIds(visible);
+}
+
+/** The brand shared by all these centres; Mr Tan for none, or a mix. */
+export async function brandForCentreIds(centreIds: string[]): Promise<Brand> {
+  if (centreIds.length === 0) return BRANDS.mrtan;
+  const brands = await Promise.all(centreIds.map((id) => brandForCentreId(id)));
   return brands.every((b) => b.key === brands[0].key) ? brands[0] : BRANDS.mrtan;
 }
 

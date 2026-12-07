@@ -82,24 +82,33 @@ export function StaffForm({
           defaultValue={initial?.email}
           className="w-full rounded-md border border-gray-300 px-3 py-2"
         />
-        <p className="mt-1 text-xs text-gray-500">This is what they log in with.</p>
-      </div>
-      <div>
-        <label className="mb-1 block text-sm font-medium" htmlFor="password">
-          {isEdit ? "New password (leave blank to keep current)" : "Password"}
-        </label>
-        <input
-          id="password"
-          name="password"
-          type="password"
-          required={!isEdit}
-          minLength={8}
-          className="w-full rounded-md border border-gray-300 px-3 py-2"
-        />
         <p className="mt-1 text-xs text-gray-500">
-          At least 8 characters. Give it to them yourself and ask them to change it.
+          {isEdit
+            ? "This is what they log in with."
+            : "This is what they log in with. The invitation goes here, so check it is right."}
         </p>
       </div>
+      {/* A new account has no password field: its owner chooses one from
+          the invitation link. Editing keeps the way to set one, for when they
+          are locked out and cannot reach their email. */}
+      {isEdit && (
+        <div>
+          <label className="mb-1 block text-sm font-medium" htmlFor="password">
+            New password (leave blank to keep current)
+          </label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            minLength={8}
+            className="w-full rounded-md border border-gray-300 px-3 py-2"
+          />
+          <p className="mt-1 text-xs text-gray-500">
+            At least 8 characters. Give it to them yourself; they will be asked to choose their own
+            when they next log in.
+          </p>
+        </div>
+      )}
 
       <fieldset>
         <legend className="mb-1 block text-sm font-medium">Role</legend>
@@ -208,7 +217,7 @@ export function StaffForm({
         disabled={pending}
         className="self-start rounded-md bg-sky-600 px-4 py-2 text-white hover:bg-sky-700 disabled:opacity-50"
       >
-        {pending ? (isEdit ? "Saving..." : "Creating...") : submitLabel}
+        {pending ? (isEdit ? "Saving..." : "Sending...") : submitLabel}
       </button>
     </form>
   );
