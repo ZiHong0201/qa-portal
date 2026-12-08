@@ -5,7 +5,7 @@ import { auth } from "@/auth";
 import { isSuspended, suspendedError } from "@/lib/suspension";
 import { getUiLang } from "@/lib/i18n.server";
 import { rewardsText } from "@/lib/text/rewards";
-import { canManageRecordings, exchangeRecording, syncRecordings } from "@/lib/recordings.server";
+import { canManageRecordings, exchangeRecording, importRecordingsCsv } from "@/lib/recordings.server";
 
 export type RecordingExchangeState = { error?: string; success?: string; link?: string };
 
@@ -39,15 +39,40 @@ export async function exchangeForRecording(
   return { success: t.recordingExchanged(result.lesson, result.cost) };
 }
 
-/** The admin page's "Sync now": the same sync the hourly cron runs. */
-export async function syncRecordingsNow(): Promise<{ error?: string; success?: string }> {
+/** Biggest CSV the upload form takes - years of classes, far past any real file. */
+const MAX_CSV_BYTES = 1_000_000;
+
+/**
+ * The admin page's upload: recordings.csv as a file, or its rows pasted in.
+ * The same import the API runs.
+ */
+export async function uploadRecordingsCsv(
+  _prev: { error?: string; success?: string },
+  formData: FormData
+): Promise<{ error?: string; success?: string }> {
   const session = await auth();
-  if (!(await canManageRecordings(session))) return { error: "Only the YH Ideal Academy admins can sync recordings." };
-  const result = await syncRecordings();
+  if (!(await canManageRecordings(session))) {
+    return { error: "Only the YH Ideal Academy admins can add recordings." };
+  }
+
+  const file = formData.get("file");
+  const pasted = formData.get("csv");
+  let csv = "";
+  if (file instanceof File && file.size > 0) {
+    if (file.size > MAX_CSV_BYTES) return { error: "That file is too big to be recordings.csv." };
+    csv = await file.text();
+  } else if (typeof pasted === "string") {
+    csv = pasted;
+  }
+  if (!csv.trim()) return { error: "Choose recordings.csv, or paste its rows - header line included." };
+  if (csv.length > MAX_CSV_BYTES) return { error: "That is too much text to be recordings.csv." };
+
+  const result = await importRecordingsCsv(csv, "upload");
   revalidatePath("/admin/recordings");
-  if (!result.ok) return { error: result.error ?? "The sync failed." };
+  revalidatePath("/dashboard", "layout");
+  if (!result.ok) return { error: result.error ?? "The import failed." };
   return {
-    success: `Synced: ${result.added} new, ${result.updated} updated${
+    success: `Imported: ${result.added} new, ${result.updated} updated${
       result.skipped.length ? `, ${result.skipped.length} skipped` : ""
     }.`,
   };

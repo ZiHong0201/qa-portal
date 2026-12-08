@@ -134,24 +134,27 @@ test uploads locally — image upload features will error without it.
 
 YH Ideal Academy students can exchange points to watch a class's Zoom
 recording: 50 points for the latest recording of their form and subject, 100
-for older ones, watchable until Zoom deletes it. The list comes from
-`recordings.csv` in Google Drive, copied in every hour by the
-`/api/cron/sync-recordings` job (and on demand with **Sync now** at
-`/admin/recordings`). Every row belongs to the YH Ideal Academy centre.
+for older ones, watchable until Zoom deletes it. Every recording belongs to
+the YH Ideal Academy centre.
 
-The portal reads the CSV as a Google **service account**, so the file never
-has to be public. To set it up once:
+Recordings come in as `recordings.csv`, either way:
 
-1. In Google Cloud Console, create a project (or reuse one), enable the
-   **Google Drive API**, create a service account, and download a JSON key
-   for it.
-2. Share `recordings.csv` in Drive with the service account's email
-   (`...@...iam.gserviceaccount.com`) as **Viewer**.
-3. In Vercel, set `GOOGLE_SERVICE_ACCOUNT_JSON` to the whole key file's
-   contents and `RECORDINGS_CSV_FILE_ID` to the file's id (the part after
-   `/d/` in its Drive address). `CRON_SECRET` must be set too, as for the
-   other cron jobs.
+- **Upload** it, or paste its rows, at `/admin/recordings` (YH Ideal admins
+  and the super admin).
+- **Send it to the import API** from another program. Set
+  `RECORDINGS_IMPORT_TOKEN` in Vercel to a long random secret, then:
 
+  ```bash
+  curl -X POST https://<portal>/api/recordings/import \
+    -H "Authorization: Bearer <token>" -H "Content-Type: text/csv" \
+    --data-binary @recordings.csv
+  ```
+
+  The reply is JSON: how many were added, updated and skipped (with why).
+  Without the token set, the API refuses every request.
+
+Rows are matched on the Zoom link: new ones are added, existing ones updated,
+and none are removed, so the whole file or only the newest rows both work.
 The CSV needs the columns `date, start, class, form, subject, lesson,
 minutes, zoom_share_link, zoom_deletes_on` (any order; extra columns are
 ignored). `subject` must match a subject in Master Data, ignoring case.

@@ -11,10 +11,6 @@
     {
       "path": "/api/cron/annual-reset",
       "schedule": "30 16 * * *"
-    },
-    {
-      "path": "/api/cron/sync-recordings",
-      "schedule": "20 * * * *"
     }
   ]
 }

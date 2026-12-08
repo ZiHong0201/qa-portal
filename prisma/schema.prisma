@@ -614,8 +614,9 @@ model StudyPet {
 
 // ---------------------------------------------------------------------------
 // Class recordings: Zoom recordings of a centre's lessons, which its students
-// exchange points to watch. The rows come from recordings.csv in Google Drive
-// (see src/lib/recordings.server.ts), synced on a schedule; nobody types them.
+// exchange points to watch. The rows come from recordings.csv, uploaded on
+// /admin/recordings or sent to /api/recordings/import - see
+// src/lib/recordings.server.ts.
 // ---------------------------------------------------------------------------
 
 model ClassRecording {

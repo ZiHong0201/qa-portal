@@ -1,4 +1,4 @@
-import { createSign } from "crypto";
+import { timingSafeEqual } from "crypto";
 import { prisma } from "@/lib/prisma";
 import { Prisma } from "@/generated/prisma/client";
 import type { Session } from "next-auth";
@@ -15,46 +15,28 @@ import {
 } from "@/lib/recordings";
 
 // ---------------------------------------------------------------------------
-// Reading recordings.csv from Google Drive.
+// Bringing recordings in.
 //
-// The portal signs in to Google as a service account - a robot Google account
-// that sees only the files shared with it - and downloads the CSV. Nobody
-// else can reach the file through the portal, and nothing has to be made
-// public: a public CSV of share links would let anyone skip the exchange.
-//
-// Set in Vercel:
-//   GOOGLE_SERVICE_ACCOUNT_JSON  the key file Google gives you, pasted whole
-//   RECORDINGS_CSV_FILE_ID       the file's id, from its Drive address
+// recordings.csv arrives one of two ways, both ending in importRecordingsCsv:
+// an admin uploads or pastes it on /admin/recordings, or another program
+// (the session that builds the CSV) posts it to /api/recordings/import with
+// the token in RECORDINGS_IMPORT_TOKEN.
 // ---------------------------------------------------------------------------
 
-/** Every recording in the Drive file belongs to this centre: YH Ideal Academy. */
+/** Every recording imported belongs to this centre: YH Ideal Academy. */
 const RECORDINGS_CENTRE_NAME = FRONT_DOORS.yhidealacademy.centreName;
 
 /**
  * The recordings' centre, found by its name in master data as the front door
  * finds it. Read straight from the table rather than the cached centre list,
- * which needs a page request around it - the hourly cron has none.
+ * which needs a page request around it - the import API has none.
  */
 export async function recordingsCentre(): Promise<{ id: string; name: string } | null> {
   const centres = await prisma.centre.findMany({ select: { id: true, name: true } });
   return centres.find((c) => c.name.toLowerCase() === RECORDINGS_CENTRE_NAME.toLowerCase()) ?? null;
 }
 
-export const LAST_SYNC_KEY = "recordings.lastSync";
-
-type ServiceAccount = { client_email: string; private_key: string };
-
-function serviceAccount(): ServiceAccount | null {
-  const raw = process.env.GOOGLE_SERVICE_ACCOUNT_JSON;
-  if (!raw) return null;
-  try {
-    const parsed = JSON.parse(raw) as Partial<ServiceAccount>;
-    if (!parsed.client_email || !parsed.private_key) return null;
-    return { client_email: parsed.client_email, private_key: parsed.private_key };
-  } catch {
-    return null;
-  }
-}
+const LAST_IMPORT_KEY = "recordings.lastImport";
 
 /**
  * Whether this person runs the recordings: an admin of the centre they belong
@@ -68,73 +50,28 @@ export async function canManageRecordings(session: Session | null): Promise<bool
   return !!centre && visible.includes(centre.id);
 }
 
-/** What is missing before the sync can run, for the admin page; empty when ready. */
-export function syncSetupProblems(): string[] {
-  const problems: string[] = [];
-  if (!process.env.GOOGLE_SERVICE_ACCOUNT_JSON) problems.push("GOOGLE_SERVICE_ACCOUNT_JSON is not set.");
-  else if (!serviceAccount()) problems.push("GOOGLE_SERVICE_ACCOUNT_JSON is not a valid service account key.");
-  if (!process.env.RECORDINGS_CSV_FILE_ID) problems.push("RECORDINGS_CSV_FILE_ID is not set.");
-  return problems;
+/** Whether the import API has a token to check against. */
+export function importApiEnabled(): boolean {
+  return !!process.env.RECORDINGS_IMPORT_TOKEN;
 }
 
-/** The service account's email, which the CSV has to be shared with. */
-export function serviceAccountEmail(): string | null {
-  return serviceAccount()?.client_email ?? null;
+/**
+ * Whether a request carries the import token, as `Authorization: Bearer ...`.
+ * Compared in constant time, so the answer's timing gives nothing away.
+ */
+export function hasImportToken(authorization: string | null): boolean {
+  const token = process.env.RECORDINGS_IMPORT_TOKEN;
+  if (!token || !authorization) return false;
+  const given = Buffer.from(authorization);
+  const wanted = Buffer.from(`Bearer ${token}`);
+  return given.length === wanted.length && timingSafeEqual(given, wanted);
 }
 
-const b64url = (data: string | Buffer) => Buffer.from(data).toString("base64url");
+export type ImportSource = "upload" | "api";
 
-/** A short-lived Drive access token, by Google's signed-JWT exchange. */
-async function driveAccessToken(account: ServiceAccount): Promise<string> {
-  const now = Math.floor(Date.now() / 1000);
-  const header = b64url(JSON.stringify({ alg: "RS256", typ: "JWT" }));
-  const claims = b64url(
-    JSON.stringify({
-      iss: account.client_email,
-      scope: "https://www.googleapis.com/auth/drive.readonly",
-      aud: "https://oauth2.googleapis.com/token",
-      iat: now,
-      exp: now + 600,
-    })
-  );
-  const signer = createSign("RSA-SHA256");
-  signer.update(`${header}.${claims}`);
-  const signature = signer.sign(account.private_key.replace(/\\n/g, "\n")).toString("base64url");
-
-  const res = await fetch("https://oauth2.googleapis.com/token", {
-    method: "POST",
-    headers: { "content-type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams({
-      grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer",
-      assertion: `${header}.${claims}.${signature}`,
-    }),
-    cache: "no-store",
-  });
-  if (!res.ok) throw new Error(`Google sign-in failed (${res.status}). Check the service account key.`);
-  const body = (await res.json()) as { access_token?: string };
-  if (!body.access_token) throw new Error("Google sign-in returned no token.");
-  return body.access_token;
-}
-
-async function downloadCsv(): Promise<string> {
-  const account = serviceAccount();
-  const fileId = process.env.RECORDINGS_CSV_FILE_ID;
-  if (!account || !fileId) throw new Error(syncSetupProblems().join(" "));
-
-  const token = await driveAccessToken(account);
-  const res = await fetch(
-    `https://www.googleapis.com/drive/v3/files/${encodeURIComponent(fileId)}?alt=media&supportsAllDrives=true`,
-    { headers: { authorization: `Bearer ${token}` }, cache: "no-store" }
-  );
-  if (res.status === 404) {
-    throw new Error(`Drive cannot find the CSV. Share it with ${account.client_email} (Viewer).`);
-  }
-  if (!res.ok) throw new Error(`Drive refused the download (${res.status}).`);
-  return res.text();
-}
-
-export type SyncResult = {
+export type ImportResult = {
   at: string;
+  source: ImportSource;
   ok: boolean;
   added: number;
   updated: number;
@@ -143,33 +80,33 @@ export type SyncResult = {
 };
 
 /**
- * Brings the portal's recordings in line with the CSV, adding new rows and
- * updating changed ones, matched on the Zoom link. A row that later drops out
- * of the CSV is kept: students may have paid for it, and it stops showing by
- * itself once Zoom deletes it.
- *
- * `csv` is for tests; the cron and the admin button download the real file.
+ * Brings the portal's recordings in line with a recordings.csv, adding new
+ * rows and updating changed ones, matched on the Zoom link. A recording that
+ * is not in the file is left alone: students may have paid for it, and it
+ * stops showing by itself once Zoom deletes it. So the file can hold just the
+ * new classes, or every class so far - either way works.
  */
-export async function syncRecordings(csv?: string): Promise<SyncResult> {
+export async function importRecordingsCsv(csv: string, source: ImportSource): Promise<ImportResult> {
   const at = new Date().toISOString();
-  let result: SyncResult;
+  let result: ImportResult;
   try {
     const centre = await recordingsCentre();
     if (!centre) throw new Error(`There is no "${RECORDINGS_CENTRE_NAME}" centre in Master Data.`);
 
-    const parsed = parseRecordingsCsv(csv ?? (await downloadCsv()));
+    const parsed = parseRecordingsCsv(csv);
     const subjects = await prisma.subject.findMany({ select: { name: true } });
     const subjectNamed = new Map(subjects.map((s) => [s.name.toLowerCase(), s.name]));
 
     const skipped = [...parsed.skipped];
-    const rows = parsed.rows.flatMap((row, i) => {
+    const rows = parsed.rows.flatMap(({ line, ...row }) => {
       const subject = subjectNamed.get(row.subject.toLowerCase());
       if (!subject) {
-        skipped.push({ line: i + 2, reason: `No subject called "${row.subject}" in Master Data.` });
+        skipped.push({ line, reason: `No subject called "${row.subject}" in Master Data.` });
         return [];
       }
       return [{ ...row, subject, centreId: centre.id }];
     });
+    skipped.sort((a, b) => a.line - b.line);
 
     const existing = new Set(
       (
@@ -193,24 +130,32 @@ export async function syncRecordings(csv?: string): Promise<SyncResult> {
     }
 
     const added = rows.filter((r) => !existing.has(r.shareLink)).length;
-    result = { at, ok: true, added, updated: rows.length - added, skipped };
+    result = { at, source, ok: true, added, updated: rows.length - added, skipped };
   } catch (e) {
-    result = { at, ok: false, added: 0, updated: 0, skipped: [], error: e instanceof Error ? e.message : String(e) };
+    result = {
+      at,
+      source,
+      ok: false,
+      added: 0,
+      updated: 0,
+      skipped: [],
+      error: e instanceof Error ? e.message : String(e),
+    };
   }
 
   await prisma.portalSetting.upsert({
-    where: { key: LAST_SYNC_KEY },
-    create: { key: LAST_SYNC_KEY, value: JSON.stringify(result) },
+    where: { key: LAST_IMPORT_KEY },
+    create: { key: LAST_IMPORT_KEY, value: JSON.stringify(result) },
     update: { value: JSON.stringify(result) },
   });
   return result;
 }
 
-export async function lastSync(): Promise<SyncResult | null> {
-  const row = await prisma.portalSetting.findUnique({ where: { key: LAST_SYNC_KEY } });
+export async function lastImport(): Promise<ImportResult | null> {
+  const row = await prisma.portalSetting.findUnique({ where: { key: LAST_IMPORT_KEY } });
   if (!row) return null;
   try {
-    return JSON.parse(row.value) as SyncResult;
+    return JSON.parse(row.value) as ImportResult;
   } catch {
     return null;
   }

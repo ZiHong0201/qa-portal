@@ -1,6 +1,6 @@
 // Pure class-recording rules: prices, who may watch what and until when, and
 // reading recordings.csv. No Prisma, so client components can import the
-// numbers. Queries and the Drive sync live in recordings.server.ts.
+// numbers. Queries and the import live in recordings.server.ts.
 
 /** Points for the newest recording of a class - the one a student most likely missed. */
 export const LATEST_RECORDING_COST = 50;
@@ -38,6 +38,8 @@ export function gradeForForm(form: number): string {
 
 /** One usable row of recordings.csv, in the portal's terms. */
 export type CsvRecording = {
+  /** Where it sits in the file, counting the header as line 1. */
+  line: number;
   shareLink: string;
   grade: string;
   /** As written in the CSV ("SCIENCE"); matched to a master-data subject by the sync. */
@@ -155,6 +157,7 @@ export function parseRecordingsCsv(text: string): ParsedCsv {
     }
 
     rows.push({
+      line,
       shareLink,
       grade: gradeForForm(form),
       subject,

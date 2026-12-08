@@ -3,14 +3,14 @@ import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { dayKey } from "@/lib/check-in";
 import { isWatchable, newerFirst, LATEST_RECORDING_COST, OLDER_RECORDING_COST } from "@/lib/recordings";
+import { headers } from "next/headers";
 import {
   canManageRecordings,
-  lastSync,
+  importApiEnabled,
+  lastImport,
   recordingsCentre,
-  serviceAccountEmail,
-  syncSetupProblems,
 } from "@/lib/recordings.server";
-import { SyncButton } from "./sync-button";
+import { UploadForm } from "./upload-form";
 
 const when = (iso: string) =>
   new Date(iso).toLocaleString("en-GB", {
@@ -29,7 +29,7 @@ export default async function RecordingsAdminPage() {
   if (!(await canManageRecordings(session))) redirect("/admin");
 
   const centre = await recordingsCentre();
-  const [recordings, sync] = await Promise.all([
+  const [recordings, last] = await Promise.all([
     prisma.classRecording.findMany({
       select: {
         id: true,
@@ -45,66 +45,82 @@ export default async function RecordingsAdminPage() {
         purchases: { select: { cost: true } },
       },
     }),
-    lastSync(),
+    lastImport(),
   ]);
   recordings.sort(newerFirst);
 
-  const problems = syncSetupProblems();
-  const robot = serviceAccountEmail();
   const today = dayKey();
+  const host = (await headers()).get("host") ?? "<portal address>";
+  const apiUrl = `https://${host}/api/recordings/import`;
 
   return (
     <div className="max-w-5xl">
       <h1 className="mb-1 text-2xl font-bold">Class recordings</h1>
       <p className="mb-6 max-w-2xl text-sm text-gray-600">
-        Zoom recordings from <span className="font-medium">recordings.csv</span> in Google Drive, for{" "}
-        {centre?.name ?? "YH Ideal Academy"} students. They are copied in every hour. A student sees
-        the recordings of their own form and subject: the latest costs {LATEST_RECORDING_COST} points,
-        older ones {OLDER_RECORDING_COST}, and each can be watched until Zoom deletes it.
+        Zoom recordings for {centre?.name ?? "YH Ideal Academy"} students, from{" "}
+        <span className="font-medium">recordings.csv</span>. A student sees the recordings of their
+        own form and subject: the latest costs {LATEST_RECORDING_COST} points, older ones{" "}
+        {OLDER_RECORDING_COST}, and each can be watched until Zoom deletes it.
       </p>
 
-      {problems.length > 0 && (
-        <div className="mb-6 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
-          <p className="mb-1 font-medium">The Drive sync is not set up yet</p>
-          <ul className="list-disc pl-5">
-            {problems.map((p) => (
-              <li key={p}>{p}</li>
-            ))}
-          </ul>
-        </div>
-      )}
-      {robot && (
-        <p className="mb-4 text-sm text-gray-600">
-          The CSV must be shared (Viewer) with <span className="font-mono text-gray-900">{robot}</span>.
-        </p>
-      )}
+      <div className="mb-6 grid gap-4 md:grid-cols-2">
+        <section className="rounded-lg border border-gray-200 bg-white p-4">
+          <h2 className="mb-1 font-medium">Add recordings</h2>
+          <p className="mb-3 text-xs text-gray-500">
+            Upload recordings.csv, or paste its rows with the header line. New classes are added,
+            ones already here are updated, and none are ever removed - so the whole file or just
+            the newest rows both work.
+          </p>
+          <UploadForm />
+        </section>
 
-      <div className="mb-8 flex flex-wrap items-start justify-between gap-4 rounded-lg border border-gray-200 bg-white p-4">
-        <div className="text-sm">
-          <p className="font-medium">Last sync</p>
-          {!sync ? (
-            <p className="text-gray-500">Not synced yet.</p>
-          ) : sync.ok ? (
+        <section className="rounded-lg border border-gray-200 bg-white p-4 text-sm">
+          <h2 className="mb-1 font-medium">Last import</h2>
+          {!last ? (
+            <p className="text-gray-500">Nothing imported yet.</p>
+          ) : last.ok ? (
             <p className="text-gray-700">
-              {when(sync.at)} · {sync.added} new, {sync.updated} updated
-              {sync.skipped.length > 0 && `, ${sync.skipped.length} skipped`}
+              {when(last.at)} · {last.source === "api" ? "by API" : "uploaded"} · {last.added} new,{" "}
+              {last.updated} updated
+              {last.skipped.length > 0 && `, ${last.skipped.length} skipped`}
             </p>
           ) : (
             <p className="text-rose-700">
-              {when(sync.at)} · failed: {sync.error}
+              {when(last.at)} · failed: {last.error}
             </p>
           )}
-          {sync && sync.skipped.length > 0 && (
+          {last && last.skipped.length > 0 && (
             <ul className="mt-2 list-disc pl-5 text-xs text-amber-800">
-              {sync.skipped.map((s) => (
+              {last.skipped.map((s) => (
                 <li key={`${s.line}-${s.reason}`}>
                   Row {s.line}: {s.reason}
                 </li>
               ))}
             </ul>
           )}
-        </div>
-        <SyncButton />
+
+          <h2 className="mt-5 mb-1 font-medium">Import API</h2>
+          {importApiEnabled() ? (
+            <>
+              <p className="mb-2 text-xs text-gray-500">
+                On. Another program can send the CSV with the token in RECORDINGS_IMPORT_TOKEN:
+              </p>
+              <pre className="overflow-x-auto rounded bg-gray-50 p-2 text-xs text-gray-800">
+                {[
+                  `curl -X POST ${apiUrl} \\`,
+                  `  -H "Authorization: Bearer <token>" \\`,
+                  `  -H "Content-Type: text/csv" \\`,
+                  `  --data-binary @recordings.csv`,
+                ].join("\n")}
+              </pre>
+            </>
+          ) : (
+            <p className="text-xs text-gray-500">
+              Off. Set RECORDINGS_IMPORT_TOKEN in Vercel to a long random secret to let another
+              program send the CSV to {apiUrl}.
+            </p>
+          )}
+        </section>
       </div>
 
       <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
@@ -145,7 +161,7 @@ export default async function RecordingsAdminPage() {
             {recordings.length === 0 && (
               <tr>
                 <td colSpan={7} className="px-3 py-6 text-center text-gray-500">
-                  No recordings yet. They appear here after the first sync.
+                  No recordings yet. They appear here after the first last.
                 </td>
               </tr>
             )}
