@@ -157,11 +157,12 @@ export default async function AdminStudentDetailPage({
         }
       />
 
-      <div className="mb-6 grid grid-cols-5 gap-3">
+      <div className={`mb-6 grid gap-3 ${balance.recordings > 0 ? "grid-cols-6" : "grid-cols-5"}`}>
         <StatCard label="Earned" value={balance.earned} />
         <StatCard label="Check-in bonus" value={balance.checkInBonus} />
         <StatCard label="Adjustments" value={balance.adjustments} />
         <StatCard label="Redeemed" value={-balance.redeemed} />
+        {balance.recordings > 0 && <StatCard label="Recordings" value={-balance.recordings} />}
         <StatCard label="Balance" value={balance.balance} highlight />
       </div>
 
