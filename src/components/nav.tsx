@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { auth, signOut } from "@/auth";
 import { getStudentNav } from "@/lib/points";
+import { canManageRecordings } from "@/lib/recordings.server";
 import { SubmitButton } from "@/components/submit-button";
 import { NavDrawer, type NavLink } from "@/components/nav-drawer";
 import { LanguageToggle } from "@/components/ui-language";
@@ -78,6 +79,12 @@ export async function Nav() {
     : isStaff
       ? STAFF_LINKS
       : studentLinks(t, base);
+  // Class recordings are YH Ideal's alone, so only its admins (and the super
+  // admin) have the page; it sits beside the gift exchange it feeds.
+  if (isAdmin && (await canManageRecordings(session))) {
+    const at = links.findIndex((l) => l.href === "/admin/catalogue") + 1;
+    links = [...links.slice(0, at), { href: "/admin/recordings", label: "Recordings" }, ...links.slice(at)];
+  }
   if (!isStaff) {
     // One round trip for the marks total and everything else the bar needs.
     // The nav renders on every page, so anything extra is paid everywhere.

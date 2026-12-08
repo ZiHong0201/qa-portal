@@ -10,13 +10,16 @@ export type StudentBalance = {
   checkInBonus: number;
   adjustments: number;
   redeemed: number;
+  /** Spent on watching class recordings. */
+  recordings: number;
   balance: number;
 };
 
 // A student's spendable points balance: marks earned from quizzes, plus daily
 // check-in bonuses and any manual admin adjustments, minus whatever they've
-// redeemed from the catalogue. Computed from the underlying records rather
-// than stored, same approach as the nav's marks total already used.
+// redeemed from the catalogue and spent on class recordings. Computed from the
+// underlying records rather than stored, same approach as the nav's marks
+// total already used.
 //
 // The study pet never costs points: it grows from correct answers alone, so
 // looking after it never competes with saving up for a real reward.
@@ -38,6 +41,7 @@ type BalanceRow = {
   checkInBonus: number | bigint;
   adjustments: number | bigint;
   redeemed: number | bigint;
+  recordings?: number | bigint;
   // The study pet, from a LEFT JOIN - all null when the student has no row.
   petElement?: string | null;
   petName?: string | null;
@@ -74,6 +78,8 @@ async function balanceRow(
       -- A rejected exchange is refunded by simply not counting here.
       (SELECT COALESCE(SUM(cost), 0) FROM Redemption
         WHERE studentId = ${studentId} AND rejectedAt IS NULL) AS redeemed,
+      (SELECT COALESCE(SUM(cost), 0) FROM RecordingPurchase
+        WHERE studentId = ${studentId}) AS recordings,
       (SELECT suspensionReason FROM User WHERE id = ${studentId}) AS suspensionReason,
       (SELECT suspendedAt FROM User WHERE id = ${studentId}) AS suspendedAt,
       (SELECT centreId FROM User WHERE id = ${studentId}) AS centreId,
@@ -98,12 +104,14 @@ function toBalance(r: BalanceRow): StudentBalance {
   const checkInBonus = n(r.checkInBonus);
   const adjustments = n(r.adjustments);
   const redeemed = n(r.redeemed);
+  const recordings = n(r.recordings);
   return {
     earned,
     checkInBonus,
     adjustments,
     redeemed,
-    balance: earned + checkInBonus + adjustments - redeemed,
+    recordings,
+    balance: earned + checkInBonus + adjustments - redeemed - recordings,
   };
 }
 

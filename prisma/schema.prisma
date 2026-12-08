@@ -71,6 +71,7 @@ model Centre {
   announcements   AnnouncementCentre[]
   popupAds        PopupAdCentre[]
   accountRequests AccountRequest[]
+  recordings      ClassRecording[]
 }
 
 model User {
@@ -149,7 +150,8 @@ model User {
   createdAnnouncements Announcement[] @relation("AnnouncementCreator")
   createdPopupAds      PopupAd[]      @relation("PopupAdCreator")
 
-  studyPet StudyPet? @relation("StudentStudyPet")
+  studyPet           StudyPet?           @relation("StudentStudyPet")
+  recordingPurchases RecordingPurchase[] @relation("StudentRecordingPurchases")
 
   feedback Feedback[] @relation("StudentFeedback")
 
@@ -610,6 +612,65 @@ model StudyPet {
   createdAt DateTime @default(now())
 }
 
+// ---------------------------------------------------------------------------
+// Class recordings: Zoom recordings of a centre's lessons, which its students
+// exchange points to watch. The rows come from recordings.csv in Google Drive
+// (see src/lib/recordings.server.ts), synced on a schedule; nobody types them.
+// ---------------------------------------------------------------------------
+
+model ClassRecording {
+  id String @id @default(cuid())
+
+  // The Zoom share link: unique per recording, so it is what the sync matches
+  // rows on. Shown only to a student who exchanged for it, and only until
+  // Zoom deletes the recording.
+  shareLink String @unique
+
+  centre   Centre @relation(fields: [centreId], references: [id])
+  centreId String
+
+  // Who it is for, in the portal's own terms: the student's grade
+  // ("Form 2") and a master-data subject name ("Science").
+  grade   String
+  subject String
+
+  className String // as the CSV names it, e.g. "F2 SC"
+  lesson    String // e.g. "F2 SC DEC L1"
+  day       String // the lesson's Malaysian date, "YYYY-MM-DD"
+  startTime String // "19:38"
+  minutes   Int
+
+  // The first day Zoom no longer has it, "YYYY-MM-DD". It cannot be
+  // exchanged, and an exchange for it stops showing the link, from then on.
+  deletesOn String
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  purchases RecordingPurchase[]
+
+  @@index([centreId, grade, subject])
+}
+
+// A student exchanging points to watch a recording. Subtracted from the same
+// balance as gifts - see getStudentBalance. cost is snapshotted, since what a
+// recording costs changes once a newer one for the class arrives.
+model RecordingPurchase {
+  id String @id @default(cuid())
+
+  student   User   @relation("StudentRecordingPurchases", fields: [studentId], references: [id], onDelete: Cascade)
+  studentId String
+
+  recording   ClassRecording @relation(fields: [recordingId], references: [id])
+  recordingId String
+
+  cost      Int
+  createdAt DateTime @default(now())
+
+  @@unique([studentId, recordingId]) // paying twice for one recording is refused
+  @@index([studentId])
+}
+
 // A record of each time the portal was reset back to zero. Exists mainly so
 // the scheduled reset can tell whether it has already run - without it, a
 // daily job would wipe the portal again every single day after the date
@@ -665,10 +726,11 @@ model PortalReset {
   // and an admin chose to continue anyway.
   snapshotUrl String?
 
-  submissionsCleared Int @default(0)
-  checkInsCleared    Int @default(0)
-  adjustmentsCleared Int @default(0)
-  redemptionsCleared Int @default(0)
+  submissionsCleared        Int @default(0)
+  checkInsCleared           Int @default(0)
+  adjustmentsCleared        Int @default(0)
+  redemptionsCleared        Int @default(0)
+  recordingPurchasesCleared Int @default(0)
 
   @@index([scheduledFor])
 }

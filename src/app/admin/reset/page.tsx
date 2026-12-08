@@ -17,6 +17,7 @@ export default async function AdminResetPage() {
     ["Daily check-ins", counts.checkIns],
     ["Point adjustments", counts.adjustments],
     ["Gift exchanges", counts.redemptions],
+    ["Recording exchanges", counts.recordingPurchases],
   ];
 
   return (

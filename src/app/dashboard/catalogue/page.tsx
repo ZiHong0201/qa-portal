@@ -6,6 +6,10 @@ import { getUiLang } from "@/lib/i18n.server";
 import { dateLocale } from "@/lib/i18n";
 import { rewardsText } from "@/lib/text/rewards";
 import { shownAtCentre } from "@/lib/centres";
+import { previousDayKey } from "@/lib/check-in";
+import { LATEST_RECORDING_COST, OLDER_RECORDING_COST } from "@/lib/recordings";
+import { recordingsForStudent } from "@/lib/recordings.server";
+import { RecordingButton } from "./recording-button";
 
 export default async function GiftExchangePage() {
   const session = await auth();
@@ -16,7 +20,7 @@ export default async function GiftExchangePage() {
   // The gifts offered at the student's own centre, and those for every centre.
   // The layout has already read the student's nav, so this costs nothing.
   const { centreId } = await getStudentNav(userId);
-  const [balance, items, redemptions] = await Promise.all([
+  const [balance, items, redemptions, recordings] = await Promise.all([
     getStudentBalance(userId),
     prisma.catalogueItem.findMany({
       where: { isActive: true, ...shownAtCentre(centreId) },
@@ -27,7 +31,15 @@ export default async function GiftExchangePage() {
       orderBy: { createdAt: "desc" },
       include: { catalogueItem: { select: { name: true } } },
     }),
+    // Empty for anyone whose centre has no recordings for their classes.
+    recordingsForStudent(userId),
   ]);
+  const shortDay = (day: string) =>
+    new Date(`${day}T00:00:00Z`).toLocaleDateString(dateLocale(lang), {
+      day: "numeric",
+      month: "short",
+      timeZone: "UTC",
+    });
 
   // Rejected exchanges were refunded and do not use up a limit.
   const mine = new Map<string, number>();
@@ -42,6 +54,44 @@ export default async function GiftExchangePage() {
       <p className="mb-6 rounded-lg border border-sky-100 bg-sky-50 px-3 py-2 text-sm text-sky-900">
         {t.deliveryNote}
       </p>
+
+      {recordings.length > 0 && (
+        <section className="mb-8">
+          <h2 className="mb-1 font-medium">{t.recordingsTitle}</h2>
+          <p className="mb-3 text-sm text-gray-500">
+            {t.recordingsNote(LATEST_RECORDING_COST, OLDER_RECORDING_COST)}
+          </p>
+          <ul className="flex flex-col gap-2">
+            {recordings.map((r) => (
+              <li
+                key={r.id}
+                className={`flex flex-wrap items-center justify-between gap-3 rounded-lg border bg-white p-3 ${
+                  r.purchased ? "border-emerald-200" : "border-gray-200"
+                }`}
+              >
+                <div>
+                  <p className="font-medium">
+                    🎥 {r.lesson}
+                    {r.isLatest && (
+                      <span className="ml-2 rounded-full bg-sky-100 px-2 py-0.5 text-xs font-medium text-sky-700">
+                        {t.latestBadge}
+                      </span>
+                    )}
+                  </p>
+                  <p className="text-sm text-gray-500">{t.recordingWhen(shortDay(r.day), r.startTime, r.minutes)}</p>
+                  <p className="text-xs text-gray-400">{t.watchUntil(shortDay(previousDayKey(r.deletesOn)))}</p>
+                </div>
+                <RecordingButton
+                  recordingId={r.id}
+                  cost={r.cost}
+                  canAfford={balance.balance >= r.cost}
+                  shareLink={r.shareLink}
+                />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <ul className="mb-8 flex flex-col gap-3">
         {items.map((item) => {
