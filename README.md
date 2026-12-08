@@ -67,7 +67,9 @@ builds skip it.
 `scripts/migrate-turso.mjs` reads `prisma/migrations/*/migration.sql` in
 order and applies whatever hasn't been applied yet (tracked in a
 `_prisma_migrations` table on Turso, same format Prisma itself uses), so
-it's safe to run repeatedly.
+it's safe to run repeatedly. It also holds a lock while it runs, so the two Vercel
+projects that build from this repo (qa-portal and yh-ideal-payment) can deploy
+at the same moment: the second waits, then finds the migrations already applied.
 
 ## How it works
 
