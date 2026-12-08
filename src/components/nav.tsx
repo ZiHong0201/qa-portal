@@ -20,6 +20,7 @@ const studentLinks = (t: ShellText, base: string): NavLink[] => [
   { href: `${base}/dashboard`, label: t.home },
   { href: `${base}/dashboard/sets`, label: t.mySets },
   { href: `${base}/dashboard/simulations`, label: t.simulations },
+  { href: `${base}/dashboard/papers`, label: t.pastPapers },
   { href: `${base}/dashboard/catalogue`, label: t.giftExchange },
   { href: `${base}/dashboard/leaderboard`, label: t.scoreboard },
 ];
@@ -28,6 +29,7 @@ const studentLinks = (t: ShellText, base: string): NavLink[] => [
 const STAFF_LINKS: NavLink[] = [
   { href: "/admin/sets", label: "Sets" },
   { href: "/admin/simulations", label: "Simulations" },
+  { href: "/admin/papers", label: "Past Papers" },
   { href: "/admin/students", label: "Students" },
   { href: "/admin/review", label: "Review" },
   { href: "/admin/integrity", label: "Integrity" },
@@ -41,6 +43,7 @@ const STAFF_LINKS: NavLink[] = [
 const ADMIN_LINKS: NavLink[] = [
   { href: "/admin/sets", label: "Sets" },
   { href: "/admin/simulations", label: "Simulations" },
+  { href: "/admin/papers", label: "Past Papers" },
   { href: "/admin/students", label: "Students" },
   { href: "/admin/catalogue", label: "Gift Exchange" },
   { href: "/admin/announcements", label: "Announcements" },

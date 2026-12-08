@@ -51,6 +51,15 @@ function LinkIcon({ href }: { href: string }) {
           <path d="M7.5 15h9" />
         </svg>
       );
+    case "/dashboard/papers":
+    case "/admin/papers":
+      return (
+        <svg {...common}>
+          {/* a page with its corner folded and lines of text */}
+          <path d="M6 3h8l4 4v14H6z" />
+          <path d="M14 3v4h4M9 12h6M9 16h6" />
+        </svg>
+      );
     case "/dashboard/catalogue":
     case "/admin/catalogue":
       return (
