@@ -126,6 +126,7 @@ model User {
 
   createdQuestionSets QuestionSet[] @relation("QuestionSetCreator")
   createdSimulations  Simulation[]  @relation("SimulationCreator")
+  createdPastPapers   PastPaper[]   @relation("PastPaperCreator")
   createdQuestions    Question[]    @relation("QuestionCreator")
   submissions         Submission[]  @relation("SubmissionStudent")
   reviewedSubmissions Submission[]  @relation("SubmissionReviewer")
@@ -472,6 +473,61 @@ model SimulationGrade {
   createdAt    DateTime   @default(now())
 
   @@unique([simulationId, grade])
+}
+
+// A past-year exam paper in the library: a PDF, plus its answer scheme if
+// staff have one. Both files live in Vercel Blob as PRIVATE blobs, so the
+// stored URLs open nothing on their own - every view goes through
+// /api/papers/[id]/[file], which checks who is asking.
+//
+// Staff always see every paper. A student sees one only once it has been
+// released, and only if it is tagged with their grade and one of their
+// subjects - the same rule as question sets. The answer scheme has its own
+// release switch, so a paper can go out before its answers do.
+model PastPaper {
+  id    String @id @default(cuid())
+  title String
+
+  subject String // matches Subject master data, like QuestionSet.subject
+  year    Int
+  // Where it came from: "SPM", "Trial (Johor)", a school's final exam...
+  // Free text, with the values already in use offered as suggestions.
+  source  String
+  paper   String? // "Kertas 1", "Paper 2"...
+  notes   String?
+
+  // The paper itself. Name and size are kept so a link can say what it opens.
+  fileUrl  String
+  fileName String
+  fileSize Int
+
+  // The answer scheme, when there is one.
+  answersUrl  String?
+  answersName String?
+  answersSize Int?
+
+  released        Boolean @default(false)
+  answersReleased Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  createdBy   User   @relation("PastPaperCreator", fields: [createdById], references: [id])
+  createdById String
+
+  grades PastPaperGrade[]
+
+  @@index([subject, year])
+}
+
+model PastPaperGrade {
+  id          String    @id @default(cuid())
+  pastPaper   PastPaper @relation(fields: [pastPaperId], references: [id], onDelete: Cascade)
+  pastPaperId String
+  grade       String
+  createdAt   DateTime  @default(now())
+
+  @@unique([pastPaperId, grade])
 }
 
 model Question {
