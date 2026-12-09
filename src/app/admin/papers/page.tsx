@@ -36,7 +36,7 @@ export default async function AdminPapersPage({
   return (
     <div>
       <div className="mb-6 flex items-center justify-between">
-        <h1 className="text-2xl font-bold">Past Papers</h1>
+        <h1 className="text-2xl font-bold">Library</h1>
         {(editable === null || editable.length > 0) && (
           <Link href="/admin/papers/new" className="rounded-md bg-sky-600 px-4 py-2 text-white hover:bg-sky-700">
             + New paper

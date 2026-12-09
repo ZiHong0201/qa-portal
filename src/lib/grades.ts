@@ -13,6 +13,8 @@ export const getGradeNames = unstable_cache(
     const grades = await prisma.grade.findMany({ orderBy: [{ order: "asc" }, { name: "asc" }] });
     return grades.map((g) => g.name);
   },
-  ["grade-names"],
+  // Bumped when a grade is renamed by migration rather than through the
+  // master-data page, so the old list is not served for up to an hour.
+  ["grade-names-v2"],
   { tags: [CACHE_TAGS.masterData], revalidate: 3600 }
 );
