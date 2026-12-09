@@ -45,11 +45,11 @@ export const authText = defineText({
     backToLogin: "Back to log in",
 
     resetTitle: "Choose a new password",
-    welcomeTitle: "Choose your password",
-    welcomeIntro: (name: string) => `Hi ${name}! Your account is approved. Choose the password you will log in with.`,
+    welcomeTitle: "Verify your account",
+    welcomeIntro: (name: string) => `Hi ${name}! Your account is approved. Set the password you will log in with to verify it.`,
     passwordAgain: "Password again",
-    setMyPassword: "Set my password",
-    welcomeDone: "All set. Log in with your email and the password you just chose.",
+    setMyPassword: "Verify my account",
+    welcomeDone: "Your account is verified. Log in with your email and the password you just set.",
     linkWhy: {
       invalid: "This link is not valid. It may have been copied only in part.",
       expired: "This link has expired.",
@@ -60,7 +60,7 @@ export const authText = defineText({
 
     requestTitle: "Request an account",
     requestHelp:
-      "Tell us who you are. Once your teacher approves the request, we will email you a link to choose your password.",
+      "Tell us who you are. Once your teacher approves the request, we will email you a link to verify your account.",
     yourName: "Your name",
     yourCentre: "Your tuition centre",
     chooseCentre: "Choose your centre",
@@ -89,7 +89,7 @@ export const authText = defineText({
     nameTooLong: "That name is too long.",
     validEmail: "Enter a valid email.",
     requestSent:
-      "Request sent. Once your teacher approves it, you will get an email with a link to choose your password - check the spam folder too.",
+      "Request sent. Once your teacher approves it, you will get an email with a link to verify your account - check the spam folder too.",
   },
   zh: {
     loginTagline: "登录，继续上次的进度。",
@@ -126,11 +126,11 @@ export const authText = defineText({
     backToLogin: "返回登录",
 
     resetTitle: "设定新密码",
-    welcomeTitle: "设定你的密码",
-    welcomeIntro: (name: string) => `${name}，你好！你的账号已获批准，请设定登录用的密码。`,
+    welcomeTitle: "验证你的账号",
+    welcomeIntro: (name: string) => `${name}，你好！你的账号已获批准，请设定登录用的密码来完成验证。`,
     passwordAgain: "再次输入密码",
-    setMyPassword: "设定密码",
-    welcomeDone: "设定完成。请用你的电邮和刚设定的密码登录。",
+    setMyPassword: "验证账号",
+    welcomeDone: "账号已验证。请用你的电邮和刚设定的密码登录。",
     linkWhy: {
       invalid: "这个链接无效，可能只复制了一部分。",
       expired: "这个链接已过期。",
@@ -140,7 +140,7 @@ export const authText = defineText({
     setNewPassword: "设定新密码",
 
     requestTitle: "申请账号",
-    requestHelp: "告诉我们你是谁。老师批准申请后，我们会寄一个链接到这个电邮，让你设定自己的密码。",
+    requestHelp: "告诉我们你是谁。老师批准申请后，我们会寄一个验证账号的链接到这个电邮。",
     yourName: "你的名字",
     yourCentre: "你的补习中心",
     chooseCentre: "选择你的补习中心",
@@ -166,6 +166,6 @@ export const authText = defineText({
     enterName: "请输入你的名字。",
     nameTooLong: "这个名字太长了。",
     validEmail: "请输入有效的电邮。",
-    requestSent: "申请已送出。老师批准后，你会收到一封电邮，里面有设定密码的链接，也记得查看垃圾邮件。",
+    requestSent: "申请已送出。老师批准后，你会收到一封电邮，里面有验证账号的链接，也记得查看垃圾邮件。",
   },
 });

@@ -46,14 +46,14 @@ export default async function AccountRequestsPage({
       </div>
       {approved && (
         <p className="mb-4 rounded-md bg-green-50 px-3 py-2 text-sm text-green-700">
-          Student account created. A link to choose their password has been emailed to them.
+          Student account created. A link to verify their account (and set their password) has been emailed to them.
           <br />
           <b>Tell the student to check their Spam folder</b> if the email is not in their inbox, and to mark it
           &ldquo;Not spam&rdquo; - that teaches their mail to let the next one through.
         </p>
       )}
       <p className="mb-4 text-sm text-gray-600">
-        Approving makes the student account and emails the student a link to choose their own password. The
+        Approving makes the student account and emails the student a link to verify it by setting their own password. The
         link works for 7 days; after that they can use &ldquo;Forgot password?&rdquo; on the login page.
       </p>
 

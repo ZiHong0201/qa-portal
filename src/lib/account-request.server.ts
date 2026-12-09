@@ -143,7 +143,6 @@ export async function approveAccountRequest(
     const brand = await brandForCentreId(centreId);
     const mail = studentWelcomeEmail(brand, PORTAL_ORIGIN, {
       name,
-      email: request.email,
       link: `${portalOrigin}/welcome?token=${token}`,
       expiresAt,
       askedAt: request.createdAt,
@@ -170,7 +169,7 @@ export async function approveAccountRequest(
     return { error: `The email could not be sent, so no account was made: ${why}` };
   }
 
-  return { success: `Account created for ${name}. A link to choose their password has been emailed to ${request.email}.` };
+  return { success: `Account created for ${name}. A link to verify their account has been emailed to ${request.email}.` };
 }
 
 export async function rejectAccountRequest(requestId: string): Promise<void> {
