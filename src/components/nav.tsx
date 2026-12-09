@@ -108,7 +108,7 @@ export async function Nav() {
     }
     // Class recordings are YH Ideal's alone, so only its students have the
     // page; it sits beside the gift exchange, since both spend points.
-    if (brand.key === "yhideal") {
+    if (brand.key === "yhideal" && nav.recordingsEnabled) {
       const at = links.findIndex((l) => l.href === `${base}/dashboard/catalogue`) + 1;
       links = [
         ...links.slice(0, at),

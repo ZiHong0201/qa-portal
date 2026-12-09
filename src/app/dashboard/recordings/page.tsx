@@ -11,7 +11,8 @@ import { RecordingButton } from "./recording-button";
  * Class recordings: the Zoom recordings of the student's own classes, paid for
  * with the same points as the gift exchange. Only YH Ideal Academy has them,
  * so only its students have the link here; anyone else reaching the page
- * finds it empty.
+ * finds it empty. With the feature switched off on /admin/recordings, the
+ * link goes and the page says so.
  */
 export default async function RecordingsPage() {
   const session = await auth();
@@ -19,7 +20,7 @@ export default async function RecordingsPage() {
   const lang = await getUiLang();
   const t = rewardsText[lang].gift;
 
-  const [balance, { recordings, prices }] = await Promise.all([
+  const [balance, { recordings, prices, open }] = await Promise.all([
     getStudentBalance(userId),
     recordingsForStudent(userId),
   ]);
@@ -34,9 +35,11 @@ export default async function RecordingsPage() {
     <div className="mx-auto max-w-2xl">
       <h1 className="mb-1 text-2xl font-bold">{t.recordingsTitle}</h1>
       <p className="mb-3 text-sm text-gray-500">{t.youHave(balance.balance)}</p>
-      <p className="mb-6 rounded-lg border border-sky-100 bg-sky-50 px-3 py-2 text-sm text-sky-900">
-        {t.recordingsNote(prices.latest, prices.older)}
-      </p>
+      {open && (
+        <p className="mb-6 rounded-lg border border-sky-100 bg-sky-50 px-3 py-2 text-sm text-sky-900">
+          {t.recordingsNote(prices.latest, prices.older)}
+        </p>
+      )}
 
       <ul className="flex flex-col gap-2">
         {recordings.map((r) => (
@@ -66,7 +69,7 @@ export default async function RecordingsPage() {
             />
           </li>
         ))}
-        {recordings.length === 0 && <p className="text-gray-500">{t.noRecordings}</p>}
+        {recordings.length === 0 && <p className="text-gray-500">{open ? t.noRecordings : t.recordingsClosed}</p>}
       </ul>
     </div>
   );

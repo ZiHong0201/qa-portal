@@ -2,6 +2,7 @@ import { cache } from "react";
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@/generated/prisma/client";
 import { FEEDBACK_ENABLED_KEY } from "@/lib/feedback";
+import { RECORDINGS_ENABLED_KEY, recordingsSwitchedOn } from "@/lib/recordings";
 import { dayKey } from "@/lib/check-in";
 import { lookOf, type PetLook } from "@/lib/study-pet";
 
@@ -55,6 +56,7 @@ type BalanceRow = {
   suspensionReason?: string | null;
   suspendedAt?: string | null;
   feedbackSetting?: string | null;
+  recordingsSetting?: string | null;
   centreId?: string | null;
   mustChangePassword?: number | bigint | boolean | null;
 };
@@ -85,6 +87,7 @@ async function balanceRow(
       (SELECT centreId FROM User WHERE id = ${studentId}) AS centreId,
       (SELECT mustChangePassword FROM User WHERE id = ${studentId}) AS mustChangePassword,
       (SELECT value FROM PortalSetting WHERE key = ${FEEDBACK_ENABLED_KEY}) AS feedbackSetting,
+      (SELECT value FROM PortalSetting WHERE key = ${RECORDINGS_ENABLED_KEY}) AS recordingsSetting,
       p.element AS petElement,
       p.name AS petName,
       p.rare AS petRare,
@@ -162,6 +165,8 @@ export const getStudentNav = cache(
     /** How to draw the student's pet; null until they have picked an egg. */
     pet: PetLook | null;
     feedbackEnabled: boolean;
+    /** Whether an admin has class recordings switched on for students. */
+    recordingsEnabled: boolean;
     suspension: Suspension | null;
     /** Decides the student's scoreboard, gifts and notices. */
     centreId: string | null;
@@ -176,6 +181,7 @@ export const getStudentNav = cache(
       pet: petLookOf(row),
       // Open unless an admin closed it, as isFeedbackEnabled reads it.
       feedbackEnabled: row.feedbackSetting !== "false",
+      recordingsEnabled: recordingsSwitchedOn(row.recordingsSetting),
       suspension: row.suspendedAt
         ? { reason: row.suspensionReason ?? "", since: new Date(row.suspendedAt) }
         : null,

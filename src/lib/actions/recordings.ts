@@ -10,6 +10,8 @@ import {
   exchangeRecording,
   importRecordingsCsv,
   saveRecordingPrices,
+  setRecordingEnabled,
+  setRecordingsEnabled,
 } from "@/lib/recordings.server";
 import { MAX_RECORDING_PRICE } from "@/lib/recordings";
 
@@ -33,6 +35,7 @@ export async function exchangeForRecording(
   if (!result.ok) {
     const why = {
       unavailable: t.recordingUnavailable,
+      closed: t.recordingClosed,
       deleted: t.recordingDeleted,
       already: t.recordingAlready,
       cannotAfford: t.recordingCannotAfford,
@@ -109,4 +112,25 @@ export async function updateRecordingPrices(
   revalidatePath("/admin/recordings");
   revalidatePath("/dashboard", "layout");
   return { success: `Saved: latest ${latest} points, older ${older}.` };
+}
+
+/**
+ * The admin page's switch for the whole feature. Off hides the Recordings
+ * page and link from every student until it is switched back on.
+ */
+export async function switchRecordings(on: boolean): Promise<void> {
+  const session = await auth();
+  if (!(await canManageRecordings(session))) throw new Error("Forbidden");
+  await setRecordingsEnabled(on);
+  revalidatePath("/admin/recordings");
+  revalidatePath("/dashboard", "layout");
+}
+
+/** The switch on one recording: off hides it from every student. */
+export async function switchRecording(recordingId: string, on: boolean): Promise<void> {
+  const session = await auth();
+  if (!(await canManageRecordings(session))) throw new Error("Forbidden");
+  await setRecordingEnabled(recordingId, on);
+  revalidatePath("/admin/recordings");
+  revalidatePath("/dashboard", "layout");
 }

@@ -13,6 +13,8 @@ import {
   recordingCost,
   DEFAULT_RECORDING_PRICES,
   MAX_RECORDING_PRICE,
+  RECORDINGS_ENABLED_KEY,
+  recordingsSwitchedOn,
   type ParsedCsv,
   type RecordingPrices,
 } from "@/lib/recordings";
@@ -223,6 +225,34 @@ export async function saveRecordingPrices(prices: RecordingPrices): Promise<void
 }
 
 // ---------------------------------------------------------------------------
+// On/off switches, set by an admin on /admin/recordings: one for the whole
+// feature, and one on each recording. Off hides from every student, paid or
+// not; nothing is deleted, so switching back on restores it exactly.
+// ---------------------------------------------------------------------------
+
+export async function getRecordingsEnabled(): Promise<boolean> {
+  const row = await prisma.portalSetting.findUnique({ where: { key: RECORDINGS_ENABLED_KEY } });
+  return recordingsSwitchedOn(row?.value);
+}
+
+export async function setRecordingsEnabled(on: boolean): Promise<void> {
+  await prisma.portalSetting.upsert({
+    where: { key: RECORDINGS_ENABLED_KEY },
+    create: { key: RECORDINGS_ENABLED_KEY, value: String(on) },
+    update: { value: String(on) },
+  });
+}
+
+/** Switches one recording on or off. False if there is no such recording. */
+export async function setRecordingEnabled(recordingId: string, on: boolean): Promise<boolean> {
+  const { count } = await prisma.classRecording.updateMany({
+    where: { id: recordingId },
+    data: { enabled: on },
+  });
+  return count === 1;
+}
+
+// ---------------------------------------------------------------------------
 // What a student sees and buys.
 // ---------------------------------------------------------------------------
 
@@ -271,17 +301,22 @@ function latestIds(all: { id: string; subject: string; day: string; startTime: s
 /**
  * The recordings a student can exchange for or watch today, newest first.
  * Ones Zoom has deleted are left out altogether: there is nothing to watch.
+ * So are ones an admin switched off, and with the whole feature switched off
+ * there are none - `open` says which, so the page can say so.
  */
 export async function recordingsForStudent(
   studentId: string
-): Promise<{ recordings: StudentRecording[]; prices: RecordingPrices }> {
+): Promise<{ recordings: StudentRecording[]; prices: RecordingPrices; open: boolean }> {
   const student = await loadStudent(studentId);
   const classes = student && classesOf(student);
-  if (!classes) return { recordings: [], prices: DEFAULT_RECORDING_PRICES };
+  if (!classes) return { recordings: [], prices: DEFAULT_RECORDING_PRICES, open: true };
+  if (!(await getRecordingsEnabled())) return { recordings: [], prices: DEFAULT_RECORDING_PRICES, open: false };
 
   const [all, prices] = await Promise.all([
     prisma.classRecording.findMany({
-      where: classes,
+      // A recording switched off is as if it did not exist, so the latest of
+      // a class is the newest one still on.
+      where: { ...classes, enabled: true },
       select: {
         id: true,
         lesson: true,
@@ -319,13 +354,13 @@ export async function recordingsForStudent(
         purchased,
       };
     });
-  return { recordings, prices };
+  return { recordings, prices, open: true };
 }
 
 /** An exchange turned down for a reason the student should be told. */
 export class RecordingRefused extends Error {}
 
-export type RecordingRefusal = "unavailable" | "deleted" | "already" | "cannotAfford";
+export type RecordingRefusal = "unavailable" | "closed" | "deleted" | "already" | "cannotAfford";
 
 /**
  * One student exchanging points for one recording. The price is worked out
@@ -352,11 +387,12 @@ export async function exchangeRecording(
   ) {
     return { ok: false, reason: "unavailable" };
   }
+  if (!recording.enabled || !(await getRecordingsEnabled())) return { ok: false, reason: "closed" };
   if (!isWatchable(recording.deletesOn, dayKey())) return { ok: false, reason: "deleted" };
 
   const [siblings, prices] = await Promise.all([
     prisma.classRecording.findMany({
-      where: { centreId: recording.centreId, grade: recording.grade, subject: recording.subject },
+      where: { centreId: recording.centreId, grade: recording.grade, subject: recording.subject, enabled: true },
       select: { id: true, subject: true, day: true, startTime: true },
     }),
     getRecordingPrices(),
