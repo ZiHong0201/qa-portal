@@ -5,14 +5,15 @@ import { RESET_AT } from "@/lib/reset";
 /**
  * Wipes every student's progress and spending back to zero.
  *
- * What goes: submissions, check-ins, admin adjustments and catalogue
- * redemptions. Those four move together by necessity rather than choice - the
+ * What goes: submissions, check-ins, admin adjustments, catalogue redemptions
+ * and recording exchanges. Those five move together by necessity rather than
+ * choice - the
  * points balance is derived from all of them, so clearing what a student
  * earned without clearing what they spent would leave them owing points they
  * can never repay.
  *
- * What stays: accounts, enrolments, question sets, questions, catalogue items
- * - and the study pets. A pet is a companion rather than a score, so nobody
+ * What stays: accounts, enrolments, question sets, questions, catalogue items,
+ * the class recordings themselves - and the study pets. A pet is a companion rather than a score, so nobody
  * loses the pet they raised because the term ended. Its growth is stored on
  * the pet itself rather than worked out from submissions, so clearing the
  * answers does not shrink it.
@@ -23,17 +24,19 @@ export type ResetCounts = {
   checkIns: number;
   adjustments: number;
   redemptions: number;
+  recordingPurchases: number;
 };
 
 /** What a reset would destroy right now, without destroying it. */
 export async function previewReset(): Promise<ResetCounts> {
-  const [submissions, checkIns, adjustments, redemptions] = await Promise.all([
+  const [submissions, checkIns, adjustments, redemptions, recordingPurchases] = await Promise.all([
     prisma.submission.count(),
     prisma.checkIn.count(),
     prisma.pointAdjustment.count(),
     prisma.redemption.count(),
+    prisma.recordingPurchase.count(),
   ]);
-  return { submissions, checkIns, adjustments, redemptions };
+  return { submissions, checkIns, adjustments, redemptions, recordingPurchases };
 }
 
 /**
@@ -44,12 +47,13 @@ export async function previewReset(): Promise<ResetCounts> {
  * were that the database itself went wrong.
  */
 export async function exportSnapshot(): Promise<string> {
-  const [submissions, checkIns, adjustments, redemptions, students] =
+  const [submissions, checkIns, adjustments, redemptions, recordingPurchases, students] =
     await Promise.all([
       prisma.submission.findMany(),
       prisma.checkIn.findMany(),
       prisma.pointAdjustment.findMany(),
       prisma.redemption.findMany(),
+      prisma.recordingPurchase.findMany(),
       // Names and forms, so a restored snapshot is readable without having to
       // cross-reference ids against a database that has since changed.
       //
@@ -71,6 +75,7 @@ export async function exportSnapshot(): Promise<string> {
     checkIns,
     adjustments,
     redemptions,
+    recordingPurchases,
   };
 
   const stamp = new Date().toISOString().replace(/[:.]/g, "-");
@@ -107,6 +112,7 @@ export async function runReset(options: {
     prisma.checkIn.deleteMany({}),
     prisma.pointAdjustment.deleteMany({}),
     prisma.redemption.deleteMany({}),
+    prisma.recordingPurchase.deleteMany({}),
     prisma.portalReset.create({
       data: {
         scheduledFor: options.scheduledFor ?? null,
@@ -116,6 +122,7 @@ export async function runReset(options: {
         checkInsCleared: counts.checkIns,
         adjustmentsCleared: counts.adjustments,
         redemptionsCleared: counts.redemptions,
+        recordingPurchasesCleared: counts.recordingPurchases,
       },
     }),
   ]);

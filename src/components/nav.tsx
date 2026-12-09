@@ -1,13 +1,14 @@
 import Link from "next/link";
 import { auth, signOut } from "@/auth";
 import { getStudentNav } from "@/lib/points";
+import { canManageRecordings } from "@/lib/recordings.server";
 import { SubmitButton } from "@/components/submit-button";
 import { NavDrawer, type NavLink } from "@/components/nav-drawer";
 import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { shellText } from "@/lib/text/shell";
 import { BRANDS } from "@/lib/brand";
-import { brandForCentreId, brandForStaff, staffLoginPath } from "@/lib/brand.server";
+import { brandForCentreId, brandForParent, brandForStaff, staffLoginPath } from "@/lib/brand.server";
 import { isSuperAdmin } from "@/lib/permissions";
 import { viewerBase } from "@/lib/front-door.server";
 
@@ -19,6 +20,7 @@ const studentLinks = (t: ShellText, base: string): NavLink[] => [
   { href: `${base}/dashboard`, label: t.home },
   { href: `${base}/dashboard/sets`, label: t.mySets },
   { href: `${base}/dashboard/simulations`, label: t.simulations },
+  { href: `${base}/dashboard/papers`, label: t.pastPapers },
   { href: `${base}/dashboard/catalogue`, label: t.giftExchange },
   { href: `${base}/dashboard/leaderboard`, label: t.scoreboard },
 ];
@@ -27,6 +29,7 @@ const studentLinks = (t: ShellText, base: string): NavLink[] => [
 const STAFF_LINKS: NavLink[] = [
   { href: "/admin/sets", label: "Sets" },
   { href: "/admin/simulations", label: "Simulations" },
+  { href: "/admin/papers", label: "Library" },
   { href: "/admin/students", label: "Students" },
   { href: "/admin/review", label: "Review" },
   { href: "/admin/integrity", label: "Integrity" },
@@ -40,6 +43,7 @@ const STAFF_LINKS: NavLink[] = [
 const ADMIN_LINKS: NavLink[] = [
   { href: "/admin/sets", label: "Sets" },
   { href: "/admin/simulations", label: "Simulations" },
+  { href: "/admin/papers", label: "Library" },
   { href: "/admin/students", label: "Students" },
   { href: "/admin/catalogue", label: "Gift Exchange" },
   { href: "/admin/announcements", label: "Announcements" },
@@ -63,6 +67,7 @@ export async function Nav() {
   const role = session.user.role;
   const isAdmin = role === "ADMIN";
   const isStaff = isAdmin || role === "TEACHER";
+  const isParent = role === "PARENT";
 
   const lang = isStaff ? "en" : await getUiLang();
   const base = await viewerBase();
@@ -78,7 +83,20 @@ export async function Nav() {
     : isStaff
       ? STAFF_LINKS
       : studentLinks(t, base);
-  if (!isStaff) {
+  // Class recordings are YH Ideal's alone, so only its admins (and the super
+  // admin) have the page; it sits beside the gift exchange it feeds.
+  if (isAdmin && (await canManageRecordings(session))) {
+    const at = links.findIndex((l) => l.href === "/admin/catalogue") + 1;
+    links = [...links.slice(0, at), { href: "/admin/recordings", label: "Recordings" }, ...links.slice(at)];
+  }
+  if (isParent) {
+    // A parent only reads: their children, and (soon) the fees.
+    brand = await brandForParent(session.user.id);
+    links = [
+      { href: "/parent", label: t.myChildren },
+      { href: "/parent/fees", label: t.fees },
+    ];
+  } else if (!isStaff) {
     // One round trip for the marks total and everything else the bar needs.
     // The nav renders on every page, so anything extra is paid everywhere.
     const nav = await getStudentNav(session.user.id);
@@ -88,12 +106,24 @@ export async function Nav() {
     if (nav.feedbackEnabled) {
       links = [...links, { href: `${base}/dashboard/feedback`, label: t.feedback }];
     }
+    // Class recordings are YH Ideal's alone, so only its students have the
+    // page; it sits beside the gift exchange, since both spend points.
+    if (brand.key === "yhideal") {
+      const at = links.findIndex((l) => l.href === `${base}/dashboard/catalogue`) + 1;
+      links = [
+        ...links.slice(0, at),
+        { href: `${base}/dashboard/recordings`, label: t.recordings },
+        ...links.slice(at),
+      ];
+    }
     // Every student has a pet, so the link is always there.
     links = [...links, { href: `${base}/dashboard/pet`, label: t.myPet }];
   }
 
   // Everyone can change their own password; on a phone it is in the menu.
-  const drawerLinks = [...links, { href: `${base}/account`, label: t.changePassword }];
+  // For a parent it is also where they set their name: "My account".
+  const accountLabel = isParent ? t.myAccount : t.changePassword;
+  const drawerLinks = [...links, { href: `${base}/account`, label: accountLabel }];
 
   // The admin pages are laid out wider than the student ones, so the bar
   // matches whichever it sits above instead of ending short of the content.
@@ -134,7 +164,7 @@ export async function Nav() {
         </NavDrawer>
 
         <Link
-          href={isStaff ? "/admin" : `${base}/dashboard`}
+          href={isStaff ? "/admin" : isParent ? "/parent" : `${base}/dashboard`}
           className="leading-tight font-semibold text-sky-950"
         >
           {brand.name}
@@ -166,8 +196,8 @@ export async function Nav() {
               {balance.toLocaleString()} {t.points}
             </span>
           )}
-          <Link href={`${base}/account`} className="text-gray-500 hover:underline" title={t.changePassword}>
-            {session.user.name}
+          <Link href={`${base}/account`} className="text-gray-500 hover:underline" title={accountLabel}>
+            {session.user.name || accountLabel}
           </Link>
           {logOut}
           {!isStaff && <LanguageToggle />}

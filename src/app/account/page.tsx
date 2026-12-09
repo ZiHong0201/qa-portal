@@ -13,6 +13,7 @@ import { viewerBrand } from "@/lib/brand.server";
 import { keepToOwnAddress, viewerHome } from "@/lib/front-door.server";
 import { AuthCard } from "@/components/auth-card";
 import { ChangePasswordForm } from "@/components/password-forms";
+import { NameForm } from "./name-form";
 import { SubmitButton } from "@/components/submit-button";
 
 // The tab title and icon in the viewer's brand, as on the dashboard.
@@ -21,8 +22,8 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 /**
- * Anyone logged in - student, teacher or admin - changes their own password
- * here. It is also where an account on a password someone else chose (the
+ * Anyone logged in - student, teacher, admin or parent - changes their own
+ * password here, and a parent the name we address them by. It is also where an account on a password someone else chose (the
  * approval email's, or one staff typed in) is sent on login, by the dashboard
  * and admin layouts, to set its own before going anywhere else.
  */
@@ -37,23 +38,35 @@ export default async function AccountPage() {
   // payment site, which stays in English.
   const lang = onPaymentSite ? "en" : await getUiLang();
   const t = authText[lang];
-  const me = await prisma.user.findUnique({ where: { id: session.user.id }, select: { mustChangePassword: true } });
+  const me = await prisma.user.findUnique({ where: { id: session.user.id }, select: { mustChangePassword: true, name: true } });
   const firstLogin = !!me?.mustChangePassword;
+  const isParent = session.user.role === "PARENT" && !firstLogin;
   // Logging out from here lands where the nav bar's log-out would.
   const signedOutHome = (await viewerBrand()).signedOutHome;
 
   return (
-    <AuthCard title={firstLogin ? t.firstLoginTitle : t.changePasswordTitle} showLanguage={!onPaymentSite}>
+    <AuthCard
+      title={firstLogin ? t.firstLoginTitle : isParent ? t.myAccountTitle : t.changePasswordTitle}
+      showLanguage={!onPaymentSite}
+    >
       {firstLogin && (
         <p className="mb-4 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-900">
           {t.firstLoginHelp}
         </p>
       )}
       <p className="mb-4 text-sm text-slate-600">
-        {t.loggedInAs}<span className="font-medium text-slate-800">{session.user.name}</span>
+        {t.loggedInAs}<span className="font-medium text-slate-800">{me?.name ?? session.user.name}</span>
         {session.user.email && t.withEmail(session.user.email)}
         {t.fullStop}
       </p>
+      {isParent && (
+        <>
+          <NameForm name={me?.name ?? ""} lang={lang} />
+          <h2 className="mb-3 mt-6 border-t border-slate-200 pt-5 text-base font-bold text-slate-800">
+            {t.changePasswordTitle}
+          </h2>
+        </>
+      )}
       <ChangePasswordForm lang={lang} firstLogin={firstLogin} />
       {firstLogin ? (
         // Nowhere to go back to until the password is theirs: only out.

@@ -39,6 +39,7 @@ export async function viewerBase(): Promise<string> {
 export async function viewerHome(): Promise<string> {
   const session = await auth();
   if (!session) return await frontDoorPath();
+  if (session.user.role === "PARENT") return "/parent";
   if (session.user.role !== "STUDENT") return "/admin";
   return `${await viewerBase()}/dashboard`;
 }

@@ -51,6 +51,15 @@ function LinkIcon({ href }: { href: string }) {
           <path d="M7.5 15h9" />
         </svg>
       );
+    case "/dashboard/papers":
+    case "/admin/papers":
+      return (
+        <svg {...common}>
+          {/* a page with its corner folded and lines of text */}
+          <path d="M6 3h8l4 4v14H6z" />
+          <path d="M14 3v4h4M9 12h6M9 16h6" />
+        </svg>
+      );
     case "/dashboard/catalogue":
     case "/admin/catalogue":
       return (
@@ -58,6 +67,14 @@ function LinkIcon({ href }: { href: string }) {
           <path d="M3 8h18v12H3z" />
           <path d="M3 8l2-4h14l2 4M12 8v12" />
         </svg>
+      );
+    case "/dashboard/recordings":
+      // The 🎥 the recordings themselves are listed with, rather than a line
+      // icon, so the menu entry and the page match. Sized to the 18px icons.
+      return (
+        <span aria-hidden className="inline-flex h-[18px] w-[18px] items-center justify-center text-[15px] leading-none">
+          🎥
+        </span>
       );
     case "/dashboard/leaderboard":
       return (

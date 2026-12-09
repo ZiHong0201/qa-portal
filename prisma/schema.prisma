@@ -17,6 +17,10 @@ enum Role {
   // portal's own configuration. See src/lib/permissions.ts for the split.
   TEACHER
   ADMIN
+  // A student's parent: reads their children's progress at /parent and
+  // changes nothing. Linked to students through ParentChild; made when a
+  // request naming their email is approved, or by staff on a student's page.
+  PARENT
 }
 
 enum QuestionType {
@@ -71,6 +75,7 @@ model Centre {
   announcements   AnnouncementCentre[]
   popupAds        PopupAdCentre[]
   accountRequests AccountRequest[]
+  recordings      ClassRecording[]
 }
 
 model User {
@@ -124,8 +129,15 @@ model User {
   // "The super admin" in src/lib/permissions.ts.
   isSuperAdmin Boolean @default(false)
 
+  // When the account holder first chose their own password - through the
+  // emailed link, or by changing one staff gave them - which shows the email
+  // reaches them. Null until then: a parent sees "not verified yet" on a
+  // child like that, and staff can send the link again.
+  verifiedAt DateTime?
+
   createdQuestionSets QuestionSet[] @relation("QuestionSetCreator")
   createdSimulations  Simulation[]  @relation("SimulationCreator")
+  createdPastPapers   PastPaper[]   @relation("PastPaperCreator")
   createdQuestions    Question[]    @relation("QuestionCreator")
   submissions         Submission[]  @relation("SubmissionStudent")
   reviewedSubmissions Submission[]  @relation("SubmissionReviewer")
@@ -149,9 +161,15 @@ model User {
   createdAnnouncements Announcement[] @relation("AnnouncementCreator")
   createdPopupAds      PopupAd[]      @relation("PopupAdCreator")
 
-  studyPet StudyPet? @relation("StudentStudyPet")
+  studyPet           StudyPet?           @relation("StudentStudyPet")
+  recordingPurchases RecordingPurchase[] @relation("StudentRecordingPurchases")
 
   feedback Feedback[] @relation("StudentFeedback")
+
+  // Parents only - the students they see at /parent.
+  children ParentChild[] @relation("ParentChildren")
+  // Students only - their parents' accounts.
+  parents  ParentChild[] @relation("ChildParents")
 
   // The scoreboard and the staff pages read students by centre.
   @@index([centreId])
@@ -474,6 +492,61 @@ model SimulationGrade {
   @@unique([simulationId, grade])
 }
 
+// A past-year exam paper in the library: a PDF, plus its answer scheme if
+// staff have one. Both files live in Vercel Blob as PRIVATE blobs, so the
+// stored URLs open nothing on their own - every view goes through
+// /api/papers/[id]/[file], which checks who is asking.
+//
+// Staff always see every paper. A student sees one only once it has been
+// released, and only if it is tagged with their grade and one of their
+// subjects - the same rule as question sets. The answer scheme has its own
+// release switch, so a paper can go out before its answers do.
+model PastPaper {
+  id    String @id @default(cuid())
+  title String
+
+  subject String // matches Subject master data, like QuestionSet.subject
+  year    Int
+  // Where it came from: "SPM", "Trial (Johor)", a school's final exam...
+  // Free text, with the values already in use offered as suggestions.
+  source  String
+  paper   String? // "Kertas 1", "Paper 2"...
+  notes   String?
+
+  // The paper itself. Name and size are kept so a link can say what it opens.
+  fileUrl  String
+  fileName String
+  fileSize Int
+
+  // The answer scheme, when there is one.
+  answersUrl  String?
+  answersName String?
+  answersSize Int?
+
+  released        Boolean @default(false)
+  answersReleased Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  createdBy   User   @relation("PastPaperCreator", fields: [createdById], references: [id])
+  createdById String
+
+  grades PastPaperGrade[]
+
+  @@index([subject, year])
+}
+
+model PastPaperGrade {
+  id          String    @id @default(cuid())
+  pastPaper   PastPaper @relation(fields: [pastPaperId], references: [id], onDelete: Cascade)
+  pastPaperId String
+  grade       String
+  createdAt   DateTime  @default(now())
+
+  @@unique([pastPaperId, grade])
+}
+
 model Question {
   id          String       @id @default(cuid())
   body        String
@@ -610,6 +683,66 @@ model StudyPet {
   createdAt DateTime @default(now())
 }
 
+// ---------------------------------------------------------------------------
+// Class recordings: Zoom recordings of a centre's lessons, which its students
+// exchange points to watch. The rows come from recordings.csv, uploaded on
+// /admin/recordings or sent to /api/recordings/import - see
+// src/lib/recordings.server.ts.
+// ---------------------------------------------------------------------------
+
+model ClassRecording {
+  id String @id @default(cuid())
+
+  // The Zoom share link: unique per recording, so it is what the sync matches
+  // rows on. Shown only to a student who exchanged for it, and only until
+  // Zoom deletes the recording.
+  shareLink String @unique
+
+  centre   Centre @relation(fields: [centreId], references: [id])
+  centreId String
+
+  // Who it is for, in the portal's own terms: the student's grade
+  // ("Form 2") and a master-data subject name ("Science").
+  grade   String
+  subject String
+
+  className String // as the CSV names it, e.g. "F2 SC"
+  lesson    String // e.g. "F2 SC DEC L1"
+  day       String // the lesson's Malaysian date, "YYYY-MM-DD"
+  startTime String // "19:38"
+  minutes   Int
+
+  // The first day Zoom no longer has it, "YYYY-MM-DD". It cannot be
+  // exchanged, and an exchange for it stops showing the link, from then on.
+  deletesOn String
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  purchases RecordingPurchase[]
+
+  @@index([centreId, grade, subject])
+}
+
+// A student exchanging points to watch a recording. Subtracted from the same
+// balance as gifts - see getStudentBalance. cost is snapshotted, since what a
+// recording costs changes once a newer one for the class arrives.
+model RecordingPurchase {
+  id String @id @default(cuid())
+
+  student   User   @relation("StudentRecordingPurchases", fields: [studentId], references: [id], onDelete: Cascade)
+  studentId String
+
+  recording   ClassRecording @relation(fields: [recordingId], references: [id])
+  recordingId String
+
+  cost      Int
+  createdAt DateTime @default(now())
+
+  @@unique([studentId, recordingId]) // paying twice for one recording is refused
+  @@index([studentId])
+}
+
 // A record of each time the portal was reset back to zero. Exists mainly so
 // the scheduled reset can tell whether it has already run - without it, a
 // daily job would wipe the portal again every single day after the date
@@ -665,10 +798,11 @@ model PortalReset {
   // and an admin chose to continue anyway.
   snapshotUrl String?
 
-  submissionsCleared Int @default(0)
-  checkInsCleared    Int @default(0)
-  adjustmentsCleared Int @default(0)
-  redemptionsCleared Int @default(0)
+  submissionsCleared        Int @default(0)
+  checkInsCleared           Int @default(0)
+  adjustmentsCleared        Int @default(0)
+  redemptionsCleared        Int @default(0)
+  recordingPurchasesCleared Int @default(0)
 
   @@index([scheduledFor])
 }
@@ -894,10 +1028,33 @@ model PasswordResetToken {
   @@index([userId])
 }
 
+// A staff account an admin has set up, waiting for its owner. They are
+// emailed a link; opening it and choosing a password creates the account, so
+// the password is never anyone's but theirs, and an address that was typed
+// wrong never becomes an account. What the account will be - role, subjects,
+// centres - waits here until then. The link is stored only as a hash.
+model StaffInvite {
+  id          String   @id @default(cuid())
+  name        String
+  email       String   @unique
+  role        Role
+  // JSON array of subject names: a teacher's; empty for an admin.
+  subjects    String
+  // JSON array of centre ids: whose students they will see.
+  centreIds   String
+  tokenHash   String   @unique
+  expiresAt   DateTime
+  // Who set it up; not a relation, so it never stands in the way of deleting them.
+  invitedById String?
+  // When the link was last emailed; a resend replaces it.
+  sentAt      DateTime @default(now())
+  createdAt   DateTime @default(now())
+}
+
 // Someone asking for a student account from the login page, waiting for staff
 // at /admin/students/requests. No password is kept here: approving creates
-// the account with a freshly generated one and emails it, so the password
-// only ever exists as a hash and in that email. Approving or rejecting
+// the account and emails the student a link to choose their own, so no
+// password is ever sent or known to anyone else. Approving or rejecting
 // deletes the row.
 model AccountRequest {
   id        String   @id @default(cuid())
@@ -909,6 +1066,31 @@ model AccountRequest {
   // approves it. Null for requests made before centres existed.
   centre   Centre? @relation(fields: [centreId], references: [id], onDelete: SetNull)
   centreId String?
+
+  // The grade they said they are in, by name (as User.grade), likewise only
+  // a starting point. Null for requests made before the form asked.
+  grade String?
+
+  // Their parent, who on approval gets a parent account linked to the
+  // student - or, already having one, the student added to it. Null for
+  // requests made before the form asked.
+  parentName  String?
+  parentEmail String?
+}
+
+// A parent's link to one of their children. A parent may have several
+// children, and a child more than one parent. Deleting either account removes
+// the link, never the other account.
+model ParentChild {
+  id        String   @id @default(cuid())
+  parent    User     @relation("ParentChildren", fields: [parentId], references: [id], onDelete: Cascade)
+  parentId  String
+  student   User     @relation("ChildParents", fields: [studentId], references: [id], onDelete: Cascade)
+  studentId String
+  createdAt DateTime @default(now())
+
+  @@unique([parentId, studentId])
+  @@index([studentId])
 }
 
 enum FeedbackQuestionType {
