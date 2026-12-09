@@ -7,7 +7,6 @@ import { dateLocale } from "@/lib/i18n";
 import { rewardsText } from "@/lib/text/rewards";
 import { shownAtCentre } from "@/lib/centres";
 import { previousDayKey } from "@/lib/check-in";
-import { LATEST_RECORDING_COST, OLDER_RECORDING_COST } from "@/lib/recordings";
 import { recordingsForStudent } from "@/lib/recordings.server";
 import { RecordingButton } from "./recording-button";
 
@@ -20,7 +19,7 @@ export default async function GiftExchangePage() {
   // The gifts offered at the student's own centre, and those for every centre.
   // The layout has already read the student's nav, so this costs nothing.
   const { centreId } = await getStudentNav(userId);
-  const [balance, items, redemptions, recordings] = await Promise.all([
+  const [balance, items, redemptions, { recordings, prices }] = await Promise.all([
     getStudentBalance(userId),
     prisma.catalogueItem.findMany({
       where: { isActive: true, ...shownAtCentre(centreId) },
@@ -59,7 +58,7 @@ export default async function GiftExchangePage() {
         <section className="mb-8">
           <h2 className="mb-1 font-medium">{t.recordingsTitle}</h2>
           <p className="mb-3 text-sm text-gray-500">
-            {t.recordingsNote(LATEST_RECORDING_COST, OLDER_RECORDING_COST)}
+            {t.recordingsNote(prices.latest, prices.older)}
           </p>
           <ul className="flex flex-col gap-2">
             {recordings.map((r) => (

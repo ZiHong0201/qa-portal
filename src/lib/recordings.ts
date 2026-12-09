@@ -2,10 +2,21 @@
 // reading recordings.csv. No Prisma, so client components can import the
 // numbers. Queries and the import live in recordings.server.ts.
 
-/** Points for the newest recording of a class - the one a student most likely missed. */
-export const LATEST_RECORDING_COST = 50;
-/** Points for any older recording of the class. */
-export const OLDER_RECORDING_COST = 100;
+/**
+ * What recordings cost, in points. Set by an admin on /admin/recordings and
+ * stored in PortalSetting; these are the prices until they first do.
+ */
+export type RecordingPrices = {
+  /** The newest recording of a class - the one a student most likely missed. */
+  latest: number;
+  /** Any older recording of the class. */
+  older: number;
+};
+
+export const DEFAULT_RECORDING_PRICES: RecordingPrices = { latest: 50, older: 100 };
+
+/** The most a recording can be set to cost - far past any sensible price. */
+export const MAX_RECORDING_PRICE = 100_000;
 
 /** Where a recording sits among its class's recordings, newest first. */
 export type RecordingOrder = { day: string; startTime: string };
@@ -17,9 +28,9 @@ export function newerFirst(a: RecordingOrder, b: RecordingOrder): number {
   return 0;
 }
 
-/** What a recording costs: less for the class's latest, more for older ones. */
-export function recordingCost(isLatest: boolean): number {
-  return isLatest ? LATEST_RECORDING_COST : OLDER_RECORDING_COST;
+/** What a recording costs at these prices: the latest of its class, or older. */
+export function recordingCost(isLatest: boolean, prices: RecordingPrices): number {
+  return isLatest ? prices.latest : prices.older;
 }
 
 /**
