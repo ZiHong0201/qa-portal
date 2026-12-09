@@ -9,6 +9,7 @@ import type { UiLang } from "@/lib/i18n";
 import { authText } from "@/lib/text/auth";
 import type { BrandKey } from "@/lib/brand";
 import { FORM_THEMES } from "@/components/form-theme";
+import { LockedEmail } from "@/components/locked-email";
 
 // Each form takes its language from the page rather than useUiLang(): the
 // pages pin English on the payment site whatever the cookie says.
@@ -43,7 +44,6 @@ function Field({
   autoComplete,
   type = "password",
   className = FIELD,
-  readOnly,
 }: {
   label: string;
   name: string;
@@ -52,7 +52,6 @@ function Field({
   autoComplete: string;
   type?: string;
   className?: string;
-  readOnly?: boolean;
 }) {
   return (
     <div>
@@ -67,7 +66,6 @@ function Field({
         onChange={(e) => onChange(e.target.value)}
         autoComplete={autoComplete}
         required
-        readOnly={readOnly}
         className={className}
       />
     </div>
@@ -315,7 +313,7 @@ export function WelcomeForm({
           <p className="mt-1 text-xs text-slate-500">{t.addressHint}</p>
         </div>
       )}
-      <Field label={t.email} name="email" type="email" value={email} onChange={() => {}} readOnly autoComplete="username" className={`${th.field} bg-slate-50 text-slate-600`} />
+      <LockedEmail label={t.email} email={email} theme={theme} />
       <Field label={t.password} name="password" value={password} onChange={setPassword} autoComplete="new-password" className={th.field} />
       <Field label={t.passwordAgain} name="confirm" value={confirm} onChange={setConfirm} autoComplete="new-password" className={th.field} />
       <p className="-mt-2 text-xs text-slate-500">{t.minLength}</p>
