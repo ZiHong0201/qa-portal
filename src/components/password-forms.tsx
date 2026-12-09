@@ -196,7 +196,7 @@ export function RequestAccountForm({
       <Notice state={state} />
       <p className="text-sm text-slate-600">{t.requestHelp}</p>
       <Field label={t.yourName} name="name" type="text" value={name} onChange={setName} autoComplete="name" className={th.field} />
-      <Field label={t.email} name="email" type="email" value={email} onChange={setEmail} autoComplete="email" className={th.field} />
+      <Field label={t.studentEmail} name="email" type="email" value={email} onChange={setEmail} autoComplete="email" className={th.field} />
       {centre ? (
         <input type="hidden" name="centreId" value={centre.id} />
       ) : centres.length > 0 && (
