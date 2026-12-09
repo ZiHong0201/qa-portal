@@ -2,7 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { headers } from "next/headers";
 import { auth } from "@/auth";
-import { isAdmin } from "@/lib/permissions";
+import { canEditSubject, editableSubjects, isAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { dayKey } from "@/lib/check-in";
 import { isWatchable, newerFirst } from "@/lib/recordings";
@@ -94,6 +94,10 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
   recordings.sort(newerFirst);
 
   const today = dayKey();
+  // A teacher adds links in their own subjects, as with question sets; an
+  // admin in any.
+  const mySubjects = await editableSubjects(session!);
+  const linkSubjects = subjects.map((s) => s.name).filter((s) => canEditSubject(mySubjects, s));
   const statusOf = (r: (typeof recordings)[number]): RecordingStatus =>
     !isWatchable(r.deletesOn, today) ? "gone" : r.enabled ? "live" : "off";
 
@@ -266,12 +270,13 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
           Paste a Zoom share link and say which class it was. It goes on {centre.name} students&apos;
           Recordings page straight away, marked as yours.
         </p>
-        <AddLinkForm
-          centreId={centre.id}
-          grades={grades}
-          subjects={subjects.map((s) => s.name)}
-          today={today}
-        />
+        {linkSubjects.length === 0 ? (
+          <p className="text-sm text-gray-500">
+            You have no subjects yet. An admin can give you yours on the Staff page.
+          </p>
+        ) : (
+          <AddLinkForm centreId={centre.id} grades={grades} subjects={linkSubjects} today={today} />
+        )}
       </section>
 
       <div className="mb-6 grid gap-4 md:grid-cols-2">

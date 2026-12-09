@@ -221,6 +221,7 @@ const SUBJECT_SHORT: Record<string, string> = {
   biology: "BIO",
   mathematics: "MATH",
   "additional mathematics": "AM",
+  "add math": "AM",
   english: "ENG",
   sejarah: "SEJ",
   geography: "GEO",
@@ -234,7 +235,7 @@ const SUBJECT_SHORT: Record<string, string> = {
  */
 export function classNameFor(grade: string, subject: string): string {
   const number = grade.match(/\d+/)?.[0];
-  const short = SUBJECT_SHORT[subject.trim().toLowerCase()] ?? subject.trim().slice(0, 4).toUpperCase();
+  const short = SUBJECT_SHORT[subject.trim().toLowerCase()] ?? subject.replace(/s+/g, "").slice(0, 4).toUpperCase();
   // "Form 4" -> "F4", "Year 6" -> "Y6": the grade's first letter and number.
   const letter = grade.trim()[0]?.toUpperCase() ?? "";
   return number && letter ? `${letter}${number} ${short}` : `${grade} ${short}`;

@@ -6,7 +6,7 @@ import { isSuspended, suspendedError } from "@/lib/suspension";
 import { getUiLang } from "@/lib/i18n.server";
 import { rewardsText } from "@/lib/text/rewards";
 import { prisma } from "@/lib/prisma";
-import { isAdmin } from "@/lib/permissions";
+import { canEditSubject, editableSubjects, isAdmin, isStaff } from "@/lib/permissions";
 import {
   createUploadKey,
   exchangeRecording,
@@ -261,6 +261,10 @@ export async function addRecordingLink(
   ]);
   if (!gradeRow) return { error: "Choose a form from the list." };
   if (!subjectRow) return { error: "Choose a subject from the list." };
+  // A teacher adds recordings in their own subjects only, as with question sets.
+  if (!isStaff(session) || !canEditSubject(await editableSubjects(session), subjectRow.name)) {
+    return { error: `${subjectRow.name} is not one of your subjects. Ask an admin to add it on the Staff page.` };
+  }
   if (existing && existing.centreId !== centre.id) {
     return { error: "This Zoom link is already filed under another centre." };
   }
