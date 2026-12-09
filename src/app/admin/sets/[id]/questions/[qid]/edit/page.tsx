@@ -34,6 +34,7 @@ export default async function EditQuestionPage({
         submitLabel="Save changes"
         submissionCount={question._count.submissions}
         initial={{
+          type: question.type,
           body: question.body,
           points: question.points,
           explanation: question.explanation,

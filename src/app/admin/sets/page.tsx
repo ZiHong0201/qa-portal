@@ -7,7 +7,7 @@ import { SubjectAccessNote } from "./subject-access-note";
 export default async function AdminSetsPage() {
   const [sets, editable] = await Promise.all([
     prisma.questionSet.findMany({
-      orderBy: { createdAt: "desc" },
+      orderBy: [{ position: "asc" }, { createdAt: "desc" }],
       include: {
         _count: { select: { questions: true } },
         questions: { select: { _count: { select: { submissions: true } } } },

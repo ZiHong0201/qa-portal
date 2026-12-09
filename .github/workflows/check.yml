@@ -1,0 +1,43 @@
+# Checks every pull request: lint, type-check and a full production build.
+#
+# This used to be done by Vercel preview builds, twice over (both projects
+# build from this repo), and build minutes were most of the Vercel bill.
+# GitHub runs this for free on a public repository. Vercel now builds
+# production only - see scripts/vercel-ignore.mjs.
+name: Check
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      # A throwaway local database, so the build never touches the live one.
+      TURSO_DATABASE_URL: file:./ci.db
+      TURSO_AUTH_TOKEN: ci
+      AUTH_SECRET: ci-only-not-a-real-secret
+      NEXT_TELEMETRY_DISABLED: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24  # matches the Vercel projects
+          cache: npm
+      - run: npm ci
+      - name: Database schema (local file)
+        run: node scripts/migrate-turso.mjs
+      - name: Route types
+        run: npx next typegen
+      - name: Type-check
+        run: npx tsc --noEmit -p .
+      - name: Lint
+        run: npm run lint
+      - name: Build
+        run: npm run build

@@ -139,9 +139,15 @@ export default async function AdminSetDetailPage({
                     {q.points} marks · {q._count.submissions} submission
                     {q._count.submissions === 1 ? "" : "s"}
                   </p>
-                  <div className="mb-2 text-sm text-gray-500">
-                    Correct: <ChoiceText text={q.choices.find((c) => c.isCorrect)?.text ?? "—"} />
-                  </div>
+                  {q.type === "FREE_RESPONSE" ? (
+                    <p className="mb-2 text-sm text-gray-500">
+                      Subjective · written answer, marked under Review
+                    </p>
+                  ) : (
+                    <div className="mb-2 text-sm text-gray-500">
+                      Correct: <ChoiceText text={q.choices.find((c) => c.isCorrect)?.text ?? "—"} />
+                    </div>
+                  )}
                   {q.explanation && (
                     <p className="mb-1 text-sm text-gray-600">{q.explanation}</p>
                   )}

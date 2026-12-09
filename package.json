@@ -51,5 +51,11 @@
     "@auth/core": {
       "nodemailer": "$nodemailer"
     }
+  },
+  "allowScripts": {
+    "@prisma/engines": true,
+    "esbuild": true,
+    "prisma": true,
+    "unrs-resolver": true
   }
 }
