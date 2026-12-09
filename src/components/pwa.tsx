@@ -167,7 +167,7 @@ function ShareIcon({
  * add itself to the home screen - so the only thing left is to show exactly
  * which buttons to press.
  */
-function IosInstructions({ onClose }: { onClose: () => void }) {
+function IosInstructions({ onClose, icon = "/icons/icon-192.png" }: { onClose: () => void; icon?: string }) {
   const t = homeText[useUiLang()];
   return (
     <div className="animate-fade-in fixed inset-0 z-50 flex items-end justify-center p-4 sm:items-center">
@@ -180,11 +180,7 @@ function IosInstructions({ onClose }: { onClose: () => void }) {
       <div className="animate-pop-in relative w-full max-w-sm rounded-2xl bg-white p-6 shadow-2xl">
         <div className="flex items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/icons/icon-192.png"
-            alt=""
-            className="h-12 w-12 rounded-xl"
-          />
+          <img src={icon} alt="" className="h-12 w-12 rounded-xl" />
           <div>
             <p className="font-bold text-slate-900">{t.iosTitle}</p>
             <p className="text-xs text-slate-500">{t.iosSub}</p>
@@ -276,9 +272,13 @@ export function InstallButton({ className }: { className?: string }) {
 
 /**
  * The dismissable banner shown inside the app, for anyone who didn't install
- * from the front page.
+ * from the front page. A parent's pages pass their centre's icon and their
+ * own heading.
  */
-export function InstallBanner() {
+export function InstallBanner({
+  icon = "/icons/icon-192.png",
+  title,
+}: { icon?: string; title?: string } = {}) {
   const t = homeText[useUiLang()];
   const { promptEvent, iosNeedsHint, installed, handheld, install } =
     useInstallState();
@@ -310,13 +310,9 @@ export function InstallBanner() {
     <>
       <div className="mb-4 flex items-start gap-3 rounded-xl border border-sky-200 bg-sky-50 px-4 py-3">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/icons/icon-192.png"
-          alt=""
-          className="h-10 w-10 shrink-0 rounded-lg"
-        />
+        <img src={icon} alt="" className="h-10 w-10 shrink-0 rounded-lg" />
         <div className="min-w-0 flex-1 text-sm">
-          <p className="font-semibold text-sky-900">{t.bannerTitle}</p>
+          <p className="font-semibold text-sky-900">{title ?? t.bannerTitle}</p>
           <p className="mt-0.5 text-sky-800/80">
             {promptEvent ? t.bannerOneTap : t.bannerIos}
           </p>
@@ -339,7 +335,7 @@ export function InstallBanner() {
           </button>
         </div>
       </div>
-      {showIos && <IosInstructions onClose={() => setShowIos(false)} />}
+      {showIos && <IosInstructions icon={icon} onClose={() => setShowIos(false)} />}
     </>
   );
 }

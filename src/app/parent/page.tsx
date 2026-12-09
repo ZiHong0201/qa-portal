@@ -1,65 +1,83 @@
 import Link from "next/link";
 import { auth } from "@/auth";
 import { getUiLang } from "@/lib/i18n.server";
+import { dateLocale } from "@/lib/i18n";
 import { parentText } from "@/lib/text/parent";
 import { childIdsOf, getChildProgress } from "@/lib/parent-view.server";
-import { AccountNotices, ChildStats, StatusBadge } from "./child-parts";
+import { Avatar, Bar, CARD, Stat, StatusLine, WeekStrip, childLine } from "./child-parts";
 
-/** A parent's home: a card for each of their children. */
+/**
+ * A parent's home: a greeting, then one card per child with the few things
+ * worth a glance - this week's days on the portal, sets finished, accuracy.
+ * The whole card opens the child's page, where the rest is.
+ */
 export default async function ParentHomePage() {
   const [session, lang] = await Promise.all([auth(), getUiLang()]);
   const t = parentText[lang];
+  const n = (v: number) => v.toLocaleString(dateLocale(lang));
   const ids = await childIdsOf(session!.user.id);
   const children = (await Promise.all(ids.map((id) => getChildProgress(id, 0)))).filter((c) => c !== null);
 
   return (
-    <div className="flex flex-col gap-6">
+    <div className="flex flex-col gap-5">
       <div>
-        <h1 className="text-2xl font-bold text-sky-950">{t.title}</h1>
-        <p className="mt-1 text-sm text-gray-500">{t.intro}</p>
+        <h1 className="text-2xl font-bold text-(--pa-ink)">{t.hello(session?.user.name ?? "")}</h1>
+        <p className="mt-1 text-sm text-gray-500">{children.length ? t.homeIntro : t.noChildren}</p>
       </div>
 
-      {children.length === 0 ? (
-        <p className="rounded-2xl border border-sky-100 bg-white p-6 text-gray-600">{t.noChildren}</p>
-      ) : (
-        children.map((child) => (
-          <section key={child.id} className="flex flex-col gap-4 rounded-2xl border border-sky-100 bg-white p-5 shadow-sm">
-            <div className="flex flex-wrap items-start justify-between gap-3">
-              <div className="min-w-0">
-                <div className="flex flex-wrap items-center gap-2">
-                  <h2 className="text-xl font-bold text-sky-950">{child.name}</h2>
-                  <StatusBadge child={child} t={t} />
-                </div>
-                <p className="text-sm text-gray-500">
-                  {[child.grade ?? t.noGrade, child.centre].filter(Boolean).join(" · ")}
-                </p>
+      {children.map((child) => {
+        const active = child.verified && !child.suspension;
+        return (
+          <Link
+            key={child.id}
+            href={`/parent/children/${child.id}`}
+            className={`${CARD} group flex flex-col gap-4 transition-all hover:shadow-md active:scale-[0.99]`}
+          >
+            <div className="flex items-center gap-3">
+              <Avatar child={child} />
+              <div className="min-w-0 flex-1">
+                <h2 className="truncate text-lg font-bold text-gray-900">{child.name}</h2>
+                <p className="truncate text-sm text-gray-500">{childLine(child, t)}</p>
               </div>
-              <Link
-                href={`/parent/children/${child.id}`}
-                className="rounded-xl bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-700"
+              <svg
+                viewBox="0 0 20 20"
+                className="h-5 w-5 shrink-0 text-gray-300 transition-transform group-hover:translate-x-0.5"
+                fill="none"
+                aria-hidden
               >
-                {t.seeProgress}
-              </Link>
+                <path d="M7.5 4.5l5.5 5.5-5.5 5.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
             </div>
-            <div>
-              <p className="mb-1 text-xs font-semibold tracking-wide text-gray-500 uppercase">{t.subjects}</p>
-              {child.subjects.length ? (
-                <div className="flex flex-wrap gap-2">
-                  {child.subjects.map((s) => (
-                    <span key={s.subject} className="rounded-full bg-sky-50 px-3 py-1 text-sm text-sky-800">
-                      {s.subject}
+
+            <StatusLine child={child} t={t} />
+
+            {active && (
+              <>
+                <div>
+                  <div className="mb-2 flex items-baseline justify-between gap-2 text-xs">
+                    <span className="font-semibold text-gray-700">{t.thisWeek}</span>
+                    <span className="text-gray-500">
+                      {child.currentStreak > 1 ? t.streak(child.currentStreak) : t.onPortal(child.daysThisWeek)}
                     </span>
-                  ))}
+                  </div>
+                  <WeekStrip week={child.week} t={t} />
                 </div>
-              ) : (
-                <p className="text-sm text-gray-500">{t.noSubjects}</p>
-              )}
-            </div>
-            <AccountNotices child={child} t={t} lang={lang} />
-            <ChildStats child={child} t={t} lang={lang} />
-          </section>
-        ))
-      )}
+                <div className="grid grid-cols-2 gap-4 border-t border-gray-100 pt-4">
+                  <div className="flex flex-col gap-2">
+                    <Stat label={t.setsFinished} value={`${n(child.setsComplete)} / ${n(child.setCount)}`} />
+                    <Bar done={child.setsComplete} of={child.setCount} />
+                  </div>
+                  <Stat
+                    label={t.accuracy}
+                    value={child.accuracy === null ? "—" : `${child.accuracy}%`}
+                    note={child.accuracy === null ? t.noAccuracy : t.accuracyNote(child.marked)}
+                  />
+                </div>
+              </>
+            )}
+          </Link>
+        );
+      })}
     </div>
   );
 }
