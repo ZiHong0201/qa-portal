@@ -194,3 +194,49 @@ export function parseRecordingsCsv(text: string): ParsedCsv {
   });
   return { rows, skipped };
 }
+
+// ---------------------------------------------------------------------------
+// One recording added by hand: a teacher pasting a Zoom link on
+// /admin/recordings, rather than sending recordings.csv.
+// ---------------------------------------------------------------------------
+
+/**
+ * Days Zoom keeps a recording after the class, for the "Zoom deletes it on"
+ * date a teacher's link is given unless they change it. Every recording
+ * imported so far has been deleted 12 days after its class.
+ */
+export const RECORDING_KEEP_DAYS = 12;
+
+/** A "YYYY-MM-DD" day key moved on by whole days. */
+export function addDays(day: string, days: number): string {
+  const d = new Date(`${day}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + days);
+  return d.toISOString().slice(0, 10);
+}
+
+const SUBJECT_SHORT: Record<string, string> = {
+  science: "SC",
+  physics: "PHY",
+  chemistry: "CHEM",
+  biology: "BIO",
+  mathematics: "MATH",
+  "additional mathematics": "AM",
+  "add math": "AM",
+  english: "ENG",
+  sejarah: "SEJ",
+  geography: "GEO",
+  economy: "ECO",
+};
+
+/**
+ * The class name the CSV would give a form and subject: "Form 4" and
+ * "Physics" make "F4 PHY". A recording's class decides which is the latest
+ * of it, so a link added by hand has to land in the same class as the CSV's.
+ */
+export function classNameFor(grade: string, subject: string): string {
+  const number = grade.match(/\d+/)?.[0];
+  const short = SUBJECT_SHORT[subject.trim().toLowerCase()] ?? subject.replace(/s+/g, "").slice(0, 4).toUpperCase();
+  // "Form 4" -> "F4", "Year 6" -> "Y6": the grade's first letter and number.
+  const letter = grade.trim()[0]?.toUpperCase() ?? "";
+  return number && letter ? `${letter}${number} ${short}` : `${grade} ${short}`;
+}

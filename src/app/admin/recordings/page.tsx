@@ -2,7 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { headers } from "next/headers";
 import { auth } from "@/auth";
-import { isAdmin } from "@/lib/permissions";
+import { canEditSubject, editableSubjects, isAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { dayKey } from "@/lib/check-in";
 import { isWatchable, newerFirst } from "@/lib/recordings";
@@ -16,6 +16,8 @@ import {
 import { SubmitButton } from "@/components/submit-button";
 import { revokeKey, switchRecording, switchRecordings } from "@/lib/actions/recordings";
 import { UploadForm } from "./upload-form";
+import { AddLinkForm } from "./add-link-form";
+import { getGradeNames } from "@/lib/grades";
 import { PriceForm } from "./price-form";
 import { MakeKeyForm } from "./make-key-form";
 import { RecordingFilters, type RecordingStatus } from "./recording-filters";
@@ -46,7 +48,7 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
   const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v) ?? "";
   const centre = centres.find((c) => c.id === one(params.centre)) ?? centres[0];
 
-  const [recordings, last, prices, featureOn, teachers, subjects] = await Promise.all([
+  const [recordings, last, prices, featureOn, teachers, subjects, grades] = await Promise.all([
     prisma.classRecording.findMany({
       where: { centreId: centre.id },
       select: {
@@ -87,10 +89,15 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
     }),
     // For the prompt a teacher's AI works from: the exact names the import matches.
     prisma.subject.findMany({ orderBy: { name: "asc" }, select: { name: true } }),
+    getGradeNames(),
   ]);
   recordings.sort(newerFirst);
 
   const today = dayKey();
+  // A teacher adds links in their own subjects, as with question sets; an
+  // admin in any.
+  const mySubjects = await editableSubjects(session!);
+  const linkSubjects = subjects.map((s) => s.name).filter((s) => canEditSubject(mySubjects, s));
   const statusOf = (r: (typeof recordings)[number]): RecordingStatus =>
     !isWatchable(r.deletesOn, today) ? "gone" : r.enabled ? "live" : "off";
 
@@ -254,6 +261,21 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
             The shared RECORDINGS_IMPORT_TOKEN also still works, and files what it sends under YH
             Ideal Academy.
           </p>
+        )}
+      </section>
+
+      <section className="mb-6 rounded-lg border border-sky-200 bg-white p-4">
+        <h2 className="mb-1 font-medium">Add a recording link</h2>
+        <p className="mb-3 text-xs text-gray-500">
+          Paste a Zoom share link and say which class it was. It goes on {centre.name} students&apos;
+          Recordings page straight away, marked as yours.
+        </p>
+        {linkSubjects.length === 0 ? (
+          <p className="text-sm text-gray-500">
+            You have no subjects yet. An admin can give you yours on the Staff page.
+          </p>
+        ) : (
+          <AddLinkForm centreId={centre.id} grades={grades} subjects={linkSubjects} today={today} />
         )}
       </section>
 
