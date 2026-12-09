@@ -1,4 +1,4 @@
-import { createHash, timingSafeEqual } from "crypto";
+import { createHash, randomBytes, timingSafeEqual } from "crypto";
 import { prisma } from "@/lib/prisma";
 import { Prisma } from "@/generated/prisma/client";
 import type { Session } from "next-auth";
@@ -22,37 +22,48 @@ import {
 // ---------------------------------------------------------------------------
 // Bringing recordings in.
 //
-// recordings.csv arrives one of two ways, both ending in importRecordingsCsv:
-// an admin uploads or pastes it on /admin/recordings, or another program
-// (the session that builds the CSV) posts it to /api/recordings/import with
-// the token in RECORDINGS_IMPORT_TOKEN.
+// recordings.csv arrives one of three ways, all ending in importRecordingsCsv:
+//   - an admin uploads or pastes it on /admin/recordings, choosing the centre;
+//   - a teacher's program posts it to /api/recordings/import with that
+//     teacher's upload key, which files it under the key's centre;
+//   - the original sender posts it with the shared RECORDINGS_IMPORT_TOKEN,
+//     which files it under YH Ideal Academy, as before there were keys.
+// Each teacher in a partnership records on their own Zoom account, so the key
+// is what ties a recording to a teacher and a centre.
 // ---------------------------------------------------------------------------
 
-/** Every recording imported belongs to this centre: YH Ideal Academy. */
-const RECORDINGS_CENTRE_NAME = FRONT_DOORS.yhidealacademy.centreName;
+/** Where the shared token's recordings go: YH Ideal Academy. */
+const SHARED_TOKEN_CENTRE_NAME = FRONT_DOORS.yhidealacademy.centreName;
 
 /**
- * The recordings' centre, found by its name in master data as the front door
- * finds it. Read straight from the table rather than the cached centre list,
- * which needs a page request around it - the import API has none.
+ * The shared token's centre, found by its name in master data as the front
+ * door finds it. Read straight from the table rather than the cached centre
+ * list, which needs a page request around it - the import API has none.
  */
-export async function recordingsCentre(): Promise<{ id: string; name: string } | null> {
+async function sharedTokenCentre(): Promise<{ id: string; name: string } | null> {
   const centres = await prisma.centre.findMany({ select: { id: true, name: true } });
-  return centres.find((c) => c.name.toLowerCase() === RECORDINGS_CENTRE_NAME.toLowerCase()) ?? null;
+  return centres.find((c) => c.name.toLowerCase() === SHARED_TOKEN_CENTRE_NAME.toLowerCase()) ?? null;
 }
 
 const LAST_IMPORT_KEY = "recordings.lastImport";
 
 /**
- * Whether this person runs the recordings: an admin of the centre they belong
- * to, or the super admin. Another centre's admin has no recordings to run.
+ * The centres whose recordings this person runs: every centre for the super
+ * admin, their own for a centre's admin, none for anyone else.
  */
-export async function canManageRecordings(session: Session | null): Promise<boolean> {
-  if (!isAdmin(session)) return false;
+export async function recordingCentresFor(session: Session | null): Promise<{ id: string; name: string }[]> {
+  if (!isAdmin(session)) return [];
   const visible = await visibleCentreIds(session);
-  if (visible === null) return true;
-  const centre = await recordingsCentre();
-  return !!centre && visible.includes(centre.id);
+  return prisma.centre.findMany({
+    where: visible === null ? {} : { id: { in: visible } },
+    orderBy: [{ order: "asc" }, { name: "asc" }],
+    select: { id: true, name: true },
+  });
+}
+
+/** Whether this person runs recordings for any centre at all. */
+export async function canManageRecordings(session: Session | null): Promise<boolean> {
+  return (await recordingCentresFor(session)).length > 0;
 }
 
 /**
@@ -63,30 +74,57 @@ function cleanToken(raw: string | undefined | null): string {
   return (raw ?? "").trim().replace(/^(["'])(.*)\1$/, "$2").trim();
 }
 
-/** Whether the import API has a token to check against. */
-export function importApiEnabled(): boolean {
+const sha256 = (v: string) => createHash("sha256").update(v).digest();
+
+/** Whether the shared RECORDINGS_IMPORT_TOKEN is set. Teachers' keys work either way. */
+export function sharedTokenEnabled(): boolean {
   return cleanToken(process.env.RECORDINGS_IMPORT_TOKEN) !== "";
 }
 
-export type TokenCheck = "ok" | "missing" | "malformed" | "wrong";
+/** Who sent an import, and so where its recordings go. */
+export type ImportSender = {
+  centreId: string;
+  /** The teacher whose key it was; null for the shared token or an admin upload. */
+  uploaderId: string | null;
+  /** For the last-import line on the admin page. */
+  by: string;
+};
 
 /**
- * Whether a request carries the import token - and if not, what was wrong, so
- * the sender's error says whether the token never arrived (typically the
- * redirect from the address without www, which drops the header) or arrived
- * and did not match.
+ * Who a request to the import API is from - a teacher's key or the shared
+ * token - or what was wrong, so the sender's error says whether the token
+ * never arrived (typically the redirect from the address without www, which
+ * drops the header) or arrived and matched nothing.
  *
- * Expects `Authorization: Bearer <token>`, "Bearer" in any case. Compared as
- * hashes in constant time, so the answer's timing gives nothing away.
+ * Expects `Authorization: Bearer <key>`, "Bearer" in any case. Keys are
+ * looked up by their hash; the shared token is compared as a hash in
+ * constant time, so the answer's timing gives nothing away.
  */
-export function checkImportToken(authorization: string | null): TokenCheck {
+export async function importSenderFor(
+  authorization: string | null
+): Promise<{ ok: true; sender: ImportSender } | { ok: false; why: "missing" | "malformed" | "wrong" | "noCentre" }> {
   const header = (authorization ?? "").trim();
-  if (!header) return "missing";
+  if (!header) return { ok: false, why: "missing" };
   const match = /^bearer\s+(.+)$/i.exec(header);
-  if (!match) return "malformed";
-  const wanted = cleanToken(process.env.RECORDINGS_IMPORT_TOKEN);
-  const hash = (v: string) => createHash("sha256").update(v).digest();
-  return wanted !== "" && timingSafeEqual(hash(cleanToken(match[1])), hash(wanted)) ? "ok" : "wrong";
+  if (!match) return { ok: false, why: "malformed" };
+  const given = cleanToken(match[1]);
+
+  const key = await prisma.recordingUploadKey.findUnique({
+    where: { tokenHash: sha256(given).toString("hex") },
+    select: { id: true, revokedAt: true, centreId: true, teacher: { select: { id: true, name: true } } },
+  });
+  if (key && !key.revokedAt) {
+    await prisma.recordingUploadKey.update({ where: { id: key.id }, data: { lastUsedAt: new Date() } });
+    return { ok: true, sender: { centreId: key.centreId, uploaderId: key.teacher.id, by: key.teacher.name } };
+  }
+
+  const shared = cleanToken(process.env.RECORDINGS_IMPORT_TOKEN);
+  if (shared !== "" && timingSafeEqual(sha256(given), sha256(shared))) {
+    const centre = await sharedTokenCentre();
+    if (!centre) return { ok: false, why: "noCentre" };
+    return { ok: true, sender: { centreId: centre.id, uploaderId: null, by: "shared token" } };
+  }
+  return { ok: false, why: "wrong" };
 }
 
 export type ImportSource = "upload" | "api";
@@ -94,6 +132,9 @@ export type ImportSource = "upload" | "api";
 export type ImportResult = {
   at: string;
   source: ImportSource;
+  /** Who sent it, and the centre it went to. */
+  by?: string;
+  centre?: string;
   ok: boolean;
   added: number;
   updated: number;
@@ -102,22 +143,39 @@ export type ImportResult = {
 };
 
 /**
- * Brings the portal's recordings in line with a recordings.csv, adding new
- * rows and updating changed ones, matched on the Zoom link. A recording that
- * is not in the file is left alone: students may have paid for it, and it
- * stops showing by itself once Zoom deletes it. So the file can hold just the
- * new classes, or every class so far - either way works.
+ * Brings the portal's recordings in line with a recordings.csv for one
+ * centre, adding new rows and updating changed ones, matched on the Zoom
+ * link. A recording that is not in the file is left alone: students may have
+ * paid for it, and it stops showing by itself once Zoom deletes it. So the
+ * file can hold just the new classes, or every class so far.
+ *
+ * A row whose link is already filed under a different centre is skipped
+ * rather than moved, so one centre's sender can never take over another's.
  */
-export async function importRecordingsCsv(csv: string, source: ImportSource): Promise<ImportResult> {
+export async function importRecordingsCsv(
+  csv: string,
+  source: ImportSource,
+  sender: ImportSender
+): Promise<ImportResult> {
   const at = new Date().toISOString();
   let result: ImportResult;
+  let centreName: string | undefined;
   try {
-    const centre = await recordingsCentre();
-    if (!centre) throw new Error(`There is no "${RECORDINGS_CENTRE_NAME}" centre in Master Data.`);
+    const centre = await prisma.centre.findUnique({ where: { id: sender.centreId }, select: { id: true, name: true } });
+    if (!centre) throw new Error("That centre no longer exists.");
+    centreName = centre.name;
 
     const parsed = parseRecordingsCsv(csv);
     const subjects = await prisma.subject.findMany({ select: { name: true } });
     const subjectNamed = new Map(subjects.map((s) => [s.name.toLowerCase(), s.name]));
+    const existing = new Map(
+      (
+        await prisma.classRecording.findMany({
+          where: { shareLink: { in: parsed.rows.map((r) => r.shareLink) } },
+          select: { shareLink: true, centreId: true },
+        })
+      ).map((r) => [r.shareLink, r.centreId])
+    );
 
     const skipped = [...parsed.skipped];
     const rows = parsed.rows.flatMap(({ line, ...row }) => {
@@ -126,25 +184,23 @@ export async function importRecordingsCsv(csv: string, source: ImportSource): Pr
         skipped.push({ line, reason: `No subject called "${row.subject}" in Master Data.` });
         return [];
       }
+      const owner = existing.get(row.shareLink);
+      if (owner && owner !== centre.id) {
+        skipped.push({ line, reason: "This Zoom link is already filed under another centre." });
+        return [];
+      }
       return [{ ...row, subject, centreId: centre.id }];
     });
     skipped.sort((a, b) => a.line - b.line);
-
-    const existing = new Set(
-      (
-        await prisma.classRecording.findMany({
-          where: { shareLink: { in: rows.map((r) => r.shareLink) } },
-          select: { shareLink: true },
-        })
-      ).map((r) => r.shareLink)
-    );
 
     if (rows.length > 0) {
       await prisma.$transaction(
         rows.map(({ shareLink, ...data }) =>
           prisma.classRecording.upsert({
             where: { shareLink },
-            create: { shareLink, ...data },
+            // Only a new recording records its sender: a later re-send by the
+            // shared token or an admin does not wipe out who first sent it.
+            create: { shareLink, ...data, uploadedById: sender.uploaderId },
             update: data,
           })
         )
@@ -152,11 +208,13 @@ export async function importRecordingsCsv(csv: string, source: ImportSource): Pr
     }
 
     const added = rows.filter((r) => !existing.has(r.shareLink)).length;
-    result = { at, source, ok: true, added, updated: rows.length - added, skipped };
+    result = { at, source, by: sender.by, centre: centreName, ok: true, added, updated: rows.length - added, skipped };
   } catch (e) {
     result = {
       at,
       source,
+      by: sender.by,
+      centre: centreName,
       ok: false,
       added: 0,
       updated: 0,
@@ -184,10 +242,75 @@ export async function lastImport(): Promise<ImportResult | null> {
 }
 
 // ---------------------------------------------------------------------------
-// Prices, set by an admin on /admin/recordings.
+// Teachers' upload keys, made and revoked by an admin on /admin/recordings.
+// ---------------------------------------------------------------------------
+
+/**
+ * A new key for a teacher, for recordings at one centre. Any key they already
+ * had is revoked, so a teacher holds one working key and a lost one is
+ * replaced by simply making another. Returns the key itself - the only time
+ * it exists outside the sender: only its hash is stored.
+ */
+export async function createUploadKey(teacherId: string, centreId: string): Promise<string> {
+  const key = `rec_${randomBytes(24).toString("base64url")}`;
+  await prisma.$transaction([
+    prisma.recordingUploadKey.updateMany({
+      where: { teacherId, revokedAt: null },
+      data: { revokedAt: new Date() },
+    }),
+    prisma.recordingUploadKey.create({
+      data: { teacherId, centreId, tokenHash: sha256(key).toString("hex"), hint: key.slice(-4) },
+    }),
+  ]);
+  return key;
+}
+
+/** Revokes one key. False if there is no such key still working. */
+export async function revokeUploadKey(keyId: string): Promise<boolean> {
+  const { count } = await prisma.recordingUploadKey.updateMany({
+    where: { id: keyId, revokedAt: null },
+    data: { revokedAt: new Date() },
+  });
+  return count === 1;
+}
+
+// ---------------------------------------------------------------------------
+// Each centre's settings, set by its admin on /admin/recordings: what
+// recordings cost, and whether students see them at all. Kept per centre, so
+// one centre's admin never changes another's. Each falls back to the value
+// saved before settings were per centre, then to the default.
 // ---------------------------------------------------------------------------
 
 const PRICE_KEYS = { latest: "recordings.priceLatest", older: "recordings.priceOlder" } as const;
+
+/** A setting's own key for one centre. */
+const forCentre = (key: string, centreId: string) => `${key}:${centreId}`;
+
+/** The centre's value for each key, or the old portal-wide one, in one query. */
+async function centreSettings(centreId: string, keys: string[]): Promise<Map<string, string>> {
+  const rows = await prisma.portalSetting.findMany({
+    where: { key: { in: keys.flatMap((k) => [k, forCentre(k, centreId)]) } },
+  });
+  const stored = new Map(rows.map((r) => [r.key, r.value]));
+  return new Map(
+    keys.flatMap((k) => {
+      const value = stored.get(forCentre(k, centreId)) ?? stored.get(k);
+      return value === undefined ? [] : [[k, value] as [string, string]];
+    })
+  );
+}
+
+async function saveCentreSettings(centreId: string, values: Record<string, string>): Promise<void> {
+  await prisma.$transaction(
+    Object.entries(values).map(([k, value]) =>
+      prisma.portalSetting.upsert({
+        where: { key: forCentre(k, centreId) },
+        create: { key: forCentre(k, centreId), value },
+        update: { value },
+      })
+    )
+  );
+}
 
 /** A stored price, or null if it is missing or not a whole number in range. */
 function readPrice(value: string | undefined): number | null {
@@ -196,12 +319,9 @@ function readPrice(value: string | undefined): number | null {
   return Number.isInteger(n) && n >= 0 && n <= MAX_RECORDING_PRICE ? n : null;
 }
 
-/** What recordings cost right now: the admin's prices, or the defaults. */
-export async function getRecordingPrices(): Promise<RecordingPrices> {
-  const rows = await prisma.portalSetting.findMany({
-    where: { key: { in: [PRICE_KEYS.latest, PRICE_KEYS.older] } },
-  });
-  const stored = new Map(rows.map((r) => [r.key, r.value]));
+/** What a centre's recordings cost right now: its admin's prices, or the defaults. */
+export async function getRecordingPrices(centreId: string): Promise<RecordingPrices> {
+  const stored = await centreSettings(centreId, [PRICE_KEYS.latest, PRICE_KEYS.older]);
   return {
     latest: readPrice(stored.get(PRICE_KEYS.latest)) ?? DEFAULT_RECORDING_PRICES.latest,
     older: readPrice(stored.get(PRICE_KEYS.older)) ?? DEFAULT_RECORDING_PRICES.older,
@@ -209,44 +329,36 @@ export async function getRecordingPrices(): Promise<RecordingPrices> {
 }
 
 /**
- * Sets both prices. Only exchanges made from now on pay them: each past
- * exchange kept the price it was made at.
+ * Sets both of a centre's prices. Only exchanges made from now on pay them:
+ * each past exchange kept the price it was made at.
  */
-export async function saveRecordingPrices(prices: RecordingPrices): Promise<void> {
-  await prisma.$transaction(
-    (Object.keys(PRICE_KEYS) as (keyof RecordingPrices)[]).map((which) =>
-      prisma.portalSetting.upsert({
-        where: { key: PRICE_KEYS[which] },
-        create: { key: PRICE_KEYS[which], value: String(prices[which]) },
-        update: { value: String(prices[which]) },
-      })
-    )
-  );
-}
-
-// ---------------------------------------------------------------------------
-// On/off switches, set by an admin on /admin/recordings: one for the whole
-// feature, and one on each recording. Off hides from every student, paid or
-// not; nothing is deleted, so switching back on restores it exactly.
-// ---------------------------------------------------------------------------
-
-export async function getRecordingsEnabled(): Promise<boolean> {
-  const row = await prisma.portalSetting.findUnique({ where: { key: RECORDINGS_ENABLED_KEY } });
-  return recordingsSwitchedOn(row?.value);
-}
-
-export async function setRecordingsEnabled(on: boolean): Promise<void> {
-  await prisma.portalSetting.upsert({
-    where: { key: RECORDINGS_ENABLED_KEY },
-    create: { key: RECORDINGS_ENABLED_KEY, value: String(on) },
-    update: { value: String(on) },
+export async function saveRecordingPrices(centreId: string, prices: RecordingPrices): Promise<void> {
+  await saveCentreSettings(centreId, {
+    [PRICE_KEYS.latest]: String(prices.latest),
+    [PRICE_KEYS.older]: String(prices.older),
   });
 }
 
-/** Switches one recording on or off. False if there is no such recording. */
-export async function setRecordingEnabled(recordingId: string, on: boolean): Promise<boolean> {
+// On/off: one switch for a centre's whole feature, and one on each recording.
+// Off hides from every student, paid or not; nothing is deleted, so switching
+// back on restores it exactly.
+
+export async function getRecordingsEnabled(centreId: string): Promise<boolean> {
+  const stored = await centreSettings(centreId, [RECORDINGS_ENABLED_KEY]);
+  return recordingsSwitchedOn(stored.get(RECORDINGS_ENABLED_KEY));
+}
+
+export async function setRecordingsEnabled(centreId: string, on: boolean): Promise<void> {
+  await saveCentreSettings(centreId, { [RECORDINGS_ENABLED_KEY]: String(on) });
+}
+
+/**
+ * Switches one recording on or off, if it belongs to one of `centreIds`.
+ * False if there is no such recording there.
+ */
+export async function setRecordingEnabled(recordingId: string, on: boolean, centreIds: string[]): Promise<boolean> {
   const { count } = await prisma.classRecording.updateMany({
-    where: { id: recordingId },
+    where: { id: recordingId, centreId: { in: centreIds } },
     data: { enabled: on },
   });
   return count === 1;
@@ -310,7 +422,9 @@ export async function recordingsForStudent(
   const student = await loadStudent(studentId);
   const classes = student && classesOf(student);
   if (!classes) return { recordings: [], prices: DEFAULT_RECORDING_PRICES, open: true };
-  if (!(await getRecordingsEnabled())) return { recordings: [], prices: DEFAULT_RECORDING_PRICES, open: false };
+  if (!(await getRecordingsEnabled(classes.centreId))) {
+    return { recordings: [], prices: DEFAULT_RECORDING_PRICES, open: false };
+  }
 
   const [all, prices] = await Promise.all([
     prisma.classRecording.findMany({
@@ -329,7 +443,7 @@ export async function recordingsForStudent(
         purchases: { where: { studentId }, select: { id: true } },
       },
     }),
-    getRecordingPrices(),
+    getRecordingPrices(classes.centreId),
   ]);
   const latest = latestIds(all);
   const today = dayKey();
@@ -387,7 +501,7 @@ export async function exchangeRecording(
   ) {
     return { ok: false, reason: "unavailable" };
   }
-  if (!recording.enabled || !(await getRecordingsEnabled())) return { ok: false, reason: "closed" };
+  if (!recording.enabled || !(await getRecordingsEnabled(recording.centreId))) return { ok: false, reason: "closed" };
   if (!isWatchable(recording.deletesOn, dayKey())) return { ok: false, reason: "deleted" };
 
   const [siblings, prices] = await Promise.all([
@@ -395,7 +509,7 @@ export async function exchangeRecording(
       where: { centreId: recording.centreId, grade: recording.grade, subject: recording.subject, enabled: true },
       select: { id: true, subject: true, day: true, startTime: true },
     }),
-    getRecordingPrices(),
+    getRecordingPrices(recording.centreId),
   ]);
   const cost = recordingCost(latestIds(siblings).has(recording.id), prices);
 

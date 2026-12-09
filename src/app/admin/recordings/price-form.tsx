@@ -5,7 +5,7 @@ import { updateRecordingPrices } from "@/lib/actions/recordings";
 import { MAX_RECORDING_PRICE, type RecordingPrices } from "@/lib/recordings";
 
 /** What the latest and older recordings cost, in points. */
-export function PriceForm({ prices }: { prices: RecordingPrices }) {
+export function PriceForm({ prices, centreId }: { prices: RecordingPrices; centreId: string }) {
   const [state, formAction, pending] = useActionState(updateRecordingPrices, {});
   const field = (name: keyof RecordingPrices, label: string, hint: string) => (
     <label className="flex flex-col gap-1 text-sm">
@@ -29,6 +29,7 @@ export function PriceForm({ prices }: { prices: RecordingPrices }) {
 
   return (
     <form action={formAction} className="flex flex-col gap-3">
+      <input type="hidden" name="centreId" value={centreId} />
       <div className="flex flex-wrap gap-6">
         {field("latest", "Latest recording", "The newest class of each form and subject.")}
         {field("older", "Older recordings", "Every earlier class.")}

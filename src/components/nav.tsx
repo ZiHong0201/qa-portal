@@ -83,8 +83,8 @@ export async function Nav() {
     : isStaff
       ? STAFF_LINKS
       : studentLinks(t, base);
-  // Class recordings are YH Ideal's alone, so only its admins (and the super
-  // admin) have the page; it sits beside the gift exchange it feeds.
+  // The admins of any centre run its recordings (the super admin, every
+  // centre's); the page sits beside the gift exchange.
   if (isAdmin && (await canManageRecordings(session))) {
     const at = links.findIndex((l) => l.href === "/admin/catalogue") + 1;
     links = [...links.slice(0, at), { href: "/admin/recordings", label: "Recordings" }, ...links.slice(at)];
@@ -106,9 +106,9 @@ export async function Nav() {
     if (nav.feedbackEnabled) {
       links = [...links, { href: `${base}/dashboard/feedback`, label: t.feedback }];
     }
-    // Class recordings are YH Ideal's alone, so only its students have the
-    // page; it sits beside the gift exchange, since both spend points.
-    if (brand.key === "yhideal" && nav.recordingsEnabled) {
+    // Class recordings, for students whose centre has some and has not
+    // switched them off; beside the gift exchange, since both spend points.
+    if (nav.recordingsEnabled) {
       const at = links.findIndex((l) => l.href === `${base}/dashboard/catalogue`) + 1;
       links = [
         ...links.slice(0, at),
