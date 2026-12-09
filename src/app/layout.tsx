@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { ServiceWorkerRegistrar } from "@/components/pwa";
 import { NavigationProgress } from "@/components/navigation-progress";
@@ -49,6 +50,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
           <NavigationProgress />
         </Suspense>
         <UiLangProvider lang={lang}>{children}</UiLangProvider>
+        <Analytics />
       </body>
     </html>
   );
