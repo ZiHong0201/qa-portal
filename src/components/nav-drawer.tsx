@@ -68,6 +68,14 @@ function LinkIcon({ href }: { href: string }) {
           <path d="M3 8l2-4h14l2 4M12 8v12" />
         </svg>
       );
+    case "/dashboard/recordings":
+      return (
+        <svg {...common}>
+          {/* a video camera */}
+          <rect x="3" y="7" width="12" height="10" rx="2" />
+          <path d="M15 11l6-3v8l-6-3z" />
+        </svg>
+      );
     case "/dashboard/leaderboard":
       return (
         <svg {...common}>

@@ -106,6 +106,16 @@ export async function Nav() {
     if (nav.feedbackEnabled) {
       links = [...links, { href: `${base}/dashboard/feedback`, label: t.feedback }];
     }
+    // Class recordings are YH Ideal's alone, so only its students have the
+    // page; it sits beside the gift exchange, since both spend points.
+    if (brand.key === "yhideal") {
+      const at = links.findIndex((l) => l.href === `${base}/dashboard/catalogue`) + 1;
+      links = [
+        ...links.slice(0, at),
+        { href: `${base}/dashboard/recordings`, label: t.recordings },
+        ...links.slice(at),
+      ];
+    }
     // Every student has a pet, so the link is always there.
     links = [...links, { href: `${base}/dashboard/pet`, label: t.myPet }];
   }
