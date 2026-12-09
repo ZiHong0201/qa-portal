@@ -19,9 +19,10 @@ const asked = (d: Date) =>
 export default async function AccountRequestsPage({
   searchParams,
 }: {
-  searchParams: Promise<{ approved?: string }>;
+  searchParams: Promise<{ approved?: string; unsent?: string }>;
 }) {
-  const { approved } = await searchParams;
+  const { approved, unsent = "" } = await searchParams;
+  const unsentList = unsent.split(",").filter((u) => u === "student" || u === "parent");
   // A teacher sees the requests naming one of their centres; everything else
   // waits for an admin, who sees them all.
   const visible = await currentVisibleCentreIds();
@@ -44,9 +45,19 @@ export default async function AccountRequestsPage({
           Back to students
         </Link>
       </div>
-      {approved && (
+      {approved && unsentList.length > 0 && (
+        <p className="mb-4 rounded-md bg-amber-50 px-3 py-2 text-sm text-amber-900">
+          The account was made, but the email to the {unsentList.join(" and the ")} could not be sent.{" "}
+          <Link href={`/admin/students/${encodeURIComponent(approved)}`} className="font-medium underline">
+            Open the student
+          </Link>{" "}
+          to send it again. Until then the parent sees that the account is not verified yet.
+        </p>
+      )}
+      {approved && unsentList.length === 0 && (
         <p className="mb-4 rounded-md bg-green-50 px-3 py-2 text-sm text-green-700">
-          Student account created. A link to verify their account (and set their password) has been emailed to them.
+          Student account created. A link to verify their account (and set their password) has been emailed to them,
+          and their parent, if one was given, has been emailed too.
           <br />
           <b>Tell the student to check their Spam folder</b> if the email is not in their inbox, and to mark it
           &ldquo;Not spam&rdquo; - that teaches their mail to let the next one through.
@@ -54,7 +65,9 @@ export default async function AccountRequestsPage({
       )}
       <p className="mb-4 text-sm text-gray-600">
         Approving makes the student account and emails the student a link to verify it by setting their own password. The
-        link works for 7 days; after that they can use &ldquo;Forgot password?&rdquo; on the login page.
+        link works for 7 days; after that they can use &ldquo;Forgot password?&rdquo; on the login page. With a parent&apos;s
+        email, the parent gets a parent account too (or, already having one, the student is added to it) and an email
+        about it.
       </p>
 
       {grades.length === 0 || subjects.length === 0 ? (
@@ -72,7 +85,16 @@ export default async function AccountRequestsPage({
           {requests.map((r) => (
             <RequestRow
               key={r.id}
-              request={{ id: r.id, name: r.name, email: r.email, createdAt: asked(r.createdAt), centreId: r.centreId, grade: r.grade }}
+              request={{
+                id: r.id,
+                name: r.name,
+                email: r.email,
+                createdAt: asked(r.createdAt),
+                centreId: r.centreId,
+                grade: r.grade,
+                parentName: r.parentName,
+                parentEmail: r.parentEmail,
+              }}
               grades={grades}
               subjects={subjects}
               centres={centres}

@@ -10,6 +10,7 @@ import { PORTAL_ORIGIN, isPaymentHost } from "@/lib/fees";
 import type { UiLang } from "@/lib/i18n";
 import { getUiLang } from "@/lib/i18n.server";
 import { authText } from "@/lib/text/auth";
+import { mailCentreId, markVerified } from "@/lib/parents.server";
 
 export type Result = { error?: string; success?: string };
 
@@ -60,6 +61,8 @@ export async function changePassword(
     where: { id: userId },
     data: { passwordHash: await bcrypt.hash(password, 10), mustChangePassword: false },
   });
+  // Their own password at last: the account is theirs (see User.verifiedAt).
+  await markVerified(prisma, userId);
   // A reset link asked for earlier should not still work afterwards.
   await prisma.passwordResetToken.updateMany({ where: { userId, usedAt: null }, data: { usedAt: new Date() } });
   return { success: t.passwordChanged };
@@ -94,7 +97,7 @@ export function resetLinkOrigin(host: string | null, proto: string | null): stri
 export async function requestPasswordReset(emailInput: string, origin: string): Promise<void> {
   const email = emailInput.trim().toLowerCase();
   if (!email) return;
-  const user = await prisma.user.findUnique({ where: { email }, select: { id: true, name: true, email: true, centreId: true } });
+  const user = await prisma.user.findUnique({ where: { email }, select: { id: true, name: true, email: true, centreId: true, role: true } });
   if (!user) return;
 
   const recent = await prisma.passwordResetToken.count({
@@ -118,7 +121,7 @@ export async function requestPasswordReset(emailInput: string, origin: string): 
   const link = `${origin}/reset-password?token=${token}`;
   try {
     // Sent under the student's centre's brand, as the approval email was.
-    const brand = await brandForCentreId(user.centreId);
+    const brand = await brandForCentreId(await mailCentreId(user));
     const mail = passwordResetEmail(brand, PORTAL_ORIGIN, { name: user.name, link, minutes: RESET_LINK_MINUTES });
     await sendMail({ to: user.email, fromName: brand.siteName, ...mail });
   } catch (e) {
@@ -130,11 +133,16 @@ export async function requestPasswordReset(emailInput: string, origin: string): 
 /** Whose account a link is for - used or not, so its page wears their centre's look. */
 export async function resetTokenOwner(
   token: string
-): Promise<{ name: string; email: string; centreId: string | null } | null> {
+): Promise<{ name: string; email: string; role: string; centreId: string | null } | null> {
   if (!token) return null;
   const row = await prisma.passwordResetToken.findUnique({ where: { tokenHash: hashToken(token) } });
   if (!row) return null;
-  return prisma.user.findUnique({ where: { id: row.userId }, select: { name: true, email: true, centreId: true } });
+  const user = await prisma.user.findUnique({
+    where: { id: row.userId },
+    select: { id: true, name: true, email: true, role: true, centreId: true },
+  });
+  // A parent has no centre of their own: their first child's look.
+  return user && { name: user.name, email: user.email, role: user.role, centreId: await mailCentreId(user) };
 }
 
 /** Whether a link can still be used - to show the form, or say why not. */
@@ -177,6 +185,7 @@ export async function resetPassword(
       where: { id: row.userId },
       data: { passwordHash, ...loginLimitCleared, mustChangePassword: false },
     });
+    await markVerified(tx, row.userId);
     await tx.passwordResetToken.updateMany({ where: { userId: row.userId, usedAt: null }, data: { usedAt: new Date() } });
     return true;
   });

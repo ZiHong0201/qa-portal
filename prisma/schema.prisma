@@ -17,6 +17,10 @@ enum Role {
   // portal's own configuration. See src/lib/permissions.ts for the split.
   TEACHER
   ADMIN
+  // A student's parent: reads their children's progress at /parent and
+  // changes nothing. Linked to students through ParentChild; made when a
+  // request naming their email is approved, or by staff on a student's page.
+  PARENT
 }
 
 enum QuestionType {
@@ -125,6 +129,12 @@ model User {
   // "The super admin" in src/lib/permissions.ts.
   isSuperAdmin Boolean @default(false)
 
+  // When the account holder first chose their own password - through the
+  // emailed link, or by changing one staff gave them - which shows the email
+  // reaches them. Null until then: a parent sees "not verified yet" on a
+  // child like that, and staff can send the link again.
+  verifiedAt DateTime?
+
   createdQuestionSets QuestionSet[] @relation("QuestionSetCreator")
   createdSimulations  Simulation[]  @relation("SimulationCreator")
   createdPastPapers   PastPaper[]   @relation("PastPaperCreator")
@@ -155,6 +165,11 @@ model User {
   recordingPurchases RecordingPurchase[] @relation("StudentRecordingPurchases")
 
   feedback Feedback[] @relation("StudentFeedback")
+
+  // Parents only - the students they see at /parent.
+  children ParentChild[] @relation("ParentChildren")
+  // Students only - their parents' accounts.
+  parents  ParentChild[] @relation("ChildParents")
 
   // The scoreboard and the staff pages read students by centre.
   @@index([centreId])
@@ -1055,6 +1070,27 @@ model AccountRequest {
   // The grade they said they are in, by name (as User.grade), likewise only
   // a starting point. Null for requests made before the form asked.
   grade String?
+
+  // Their parent, who on approval gets a parent account linked to the
+  // student - or, already having one, the student added to it. Null for
+  // requests made before the form asked.
+  parentName  String?
+  parentEmail String?
+}
+
+// A parent's link to one of their children. A parent may have several
+// children, and a child more than one parent. Deleting either account removes
+// the link, never the other account.
+model ParentChild {
+  id        String   @id @default(cuid())
+  parent    User     @relation("ParentChildren", fields: [parentId], references: [id], onDelete: Cascade)
+  parentId  String
+  student   User     @relation("ChildParents", fields: [studentId], references: [id], onDelete: Cascade)
+  studentId String
+  createdAt DateTime @default(now())
+
+  @@unique([parentId, studentId])
+  @@index([studentId])
 }
 
 enum FeedbackQuestionType {

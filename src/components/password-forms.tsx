@@ -176,6 +176,8 @@ export function RequestAccountForm({
   const [email, setEmail] = useState("");
   const [centreId, setCentreId] = useState("");
   const [grade, setGrade] = useState("");
+  const [parentName, setParentName] = useState("");
+  const [parentEmail, setParentEmail] = useState("");
   if (state.success) {
     return (
       <div className="flex flex-col gap-4">
@@ -254,6 +256,28 @@ export function RequestAccountForm({
           </select>
         </div>
       )}
+      <fieldset className="flex flex-col gap-4 border-t border-slate-200 pt-4">
+        <legend className="pr-2 text-sm font-bold text-slate-800">{t.parentSection}</legend>
+        <p className="-mt-2 text-xs text-slate-500">{t.parentHelp}</p>
+        <Field
+          label={t.parentName}
+          name="parentName"
+          type="text"
+          value={parentName}
+          onChange={setParentName}
+          autoComplete="off"
+          className={th.field}
+        />
+        <Field
+          label={t.parentEmail}
+          name="parentEmail"
+          type="email"
+          value={parentEmail}
+          onChange={setParentEmail}
+          autoComplete="off"
+          className={th.field}
+        />
+      </fieldset>
       <button disabled={pending} className={th.button}>
         {pending ? t.sending : t.requestAccount}
       </button>

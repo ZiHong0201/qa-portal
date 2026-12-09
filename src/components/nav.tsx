@@ -8,7 +8,7 @@ import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { shellText } from "@/lib/text/shell";
 import { BRANDS } from "@/lib/brand";
-import { brandForCentreId, brandForStaff, staffLoginPath } from "@/lib/brand.server";
+import { brandForCentreId, brandForParent, brandForStaff, staffLoginPath } from "@/lib/brand.server";
 import { isSuperAdmin } from "@/lib/permissions";
 import { viewerBase } from "@/lib/front-door.server";
 
@@ -67,6 +67,7 @@ export async function Nav() {
   const role = session.user.role;
   const isAdmin = role === "ADMIN";
   const isStaff = isAdmin || role === "TEACHER";
+  const isParent = role === "PARENT";
 
   const lang = isStaff ? "en" : await getUiLang();
   const base = await viewerBase();
@@ -88,7 +89,14 @@ export async function Nav() {
     const at = links.findIndex((l) => l.href === "/admin/catalogue") + 1;
     links = [...links.slice(0, at), { href: "/admin/recordings", label: "Recordings" }, ...links.slice(at)];
   }
-  if (!isStaff) {
+  if (isParent) {
+    // A parent only reads: their children, and (soon) the fees.
+    brand = await brandForParent(session.user.id);
+    links = [
+      { href: "/parent", label: t.myChildren },
+      { href: "/parent/fees", label: t.fees },
+    ];
+  } else if (!isStaff) {
     // One round trip for the marks total and everything else the bar needs.
     // The nav renders on every page, so anything extra is paid everywhere.
     const nav = await getStudentNav(session.user.id);
@@ -144,7 +152,7 @@ export async function Nav() {
         </NavDrawer>
 
         <Link
-          href={isStaff ? "/admin" : `${base}/dashboard`}
+          href={isStaff ? "/admin" : isParent ? "/parent" : `${base}/dashboard`}
           className="leading-tight font-semibold text-sky-950"
         >
           {brand.name}

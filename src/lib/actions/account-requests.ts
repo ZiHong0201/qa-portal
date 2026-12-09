@@ -12,11 +12,15 @@ const text = (v: FormDataEntryValue | null) => (typeof v === "string" ? v : "");
 
 export async function requestStudentAccount(_prev: Result, formData: FormData): Promise<Result> {
   return requestAccount(
-    text(formData.get("name")),
-    text(formData.get("email")),
-    await authLang(),
-    text(formData.get("centreId")),
-    text(formData.get("grade"))
+    {
+      name: text(formData.get("name")),
+      email: text(formData.get("email")),
+      centreId: text(formData.get("centreId")),
+      grade: text(formData.get("grade")),
+      parentName: text(formData.get("parentName")),
+      parentEmail: text(formData.get("parentEmail")),
+    },
+    await authLang()
   );
 }
 
@@ -48,15 +52,19 @@ export async function approveRequest(requestId: string, _prev: Result, formData:
       grade: formData.get("grade"),
       subjects: formData.getAll("subjects"),
       centreId,
+      parentName: formData.get("parentName"),
+      parentEmail: formData.get("parentEmail"),
     },
     // The same rule as reset links: only ever one of our own sites.
     resetLinkOrigin(h.get("host"), h.get("x-forwarded-proto"))
   );
-  if (result.error) return result;
+  if ("error" in result) return result;
   // The approved row leaves the list, taking its form with it, so the
   // confirmation has to be the page's rather than the form's.
   revalidatePath("/admin/students");
-  redirect("/admin/students/requests?approved=1");
+  const params = new URLSearchParams({ approved: result.studentId });
+  if (result.unsent.length) params.set("unsent", result.unsent.join(","));
+  redirect(`/admin/students/requests?${params}`);
 }
 
 export async function rejectRequest(requestId: string) {

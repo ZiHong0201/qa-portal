@@ -47,7 +47,10 @@ export default async function WelcomePage({ searchParams }: Props) {
         </Link>
       </div>
     );
-  const intro = state === "ok" && owner ? t.welcomeIntro(owner.name) : undefined;
+  const intro =
+    state === "ok" && owner
+      ? (owner.role === "PARENT" ? t.welcomeIntroParent : t.welcomeIntro)(owner.name)
+      : undefined;
 
   if (brand.key === "yhideal") {
     return (
