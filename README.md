@@ -152,6 +152,8 @@ Recordings come in as `recordings.csv`, either way:
 
   The reply is JSON: how many were added, updated and skipped (with why).
   Without the token set, the API refuses every request.
+  Use the `www.` address: the bare domain redirects, and the redirect drops
+  the `Authorization` header, which reads as "no token arrived".
 
 Rows are matched on the Zoom link: new ones are added, existing ones updated,
 and none are removed, so the whole file or only the newest rows both work.
