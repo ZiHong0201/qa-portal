@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { auth } from "@/auth";
 import { getStudentBalance } from "@/lib/points";
 import { getUiLang } from "@/lib/i18n.server";
@@ -13,8 +14,11 @@ import { RecordingButton } from "./recording-button";
  * so only its students have the link here; anyone else reaching the page
  * finds it empty. With the feature switched off on /admin/recordings, the
  * link goes and the page says so.
+ *
+ * A student who takes more than one subject can narrow the list to one with
+ * the chips at the top (?subject=Physics).
  */
-export default async function RecordingsPage() {
+export default async function RecordingsPage(props: PageProps<"/dashboard/recordings">) {
   const session = await auth();
   const userId = session!.user.id;
   const lang = await getUiLang();
@@ -24,6 +28,15 @@ export default async function RecordingsPage() {
     getStudentBalance(userId),
     recordingsForStudent(userId),
   ]);
+  const subjects = [...new Set(recordings.map((r) => r.subject))].sort();
+  const asked = (await props.searchParams).subject;
+  const subject = typeof asked === "string" && subjects.includes(asked) ? asked : null;
+  const shown = subject ? recordings.filter((r) => r.subject === subject) : recordings;
+  const chip = (active: boolean) =>
+    `rounded-full border px-3 py-1 text-sm ${
+      active ? "border-sky-600 bg-sky-600 text-white" : "border-gray-300 bg-white text-gray-700 hover:bg-gray-50"
+    }`;
+
   const shortDay = (day: string) =>
     new Date(`${day}T00:00:00Z`).toLocaleDateString(dateLocale(lang), {
       day: "numeric",
@@ -41,8 +54,22 @@ export default async function RecordingsPage() {
         </p>
       )}
 
+      {subjects.length > 1 && (
+        <nav className="mb-4 flex flex-wrap gap-2" aria-label={t.recordingsTitle}>
+          {/* Relative links, so the centre's address (/yhidealacademy/...) is kept. */}
+          <Link href="?" className={chip(!subject)}>
+            {t.allSubjects}
+          </Link>
+          {subjects.map((s) => (
+            <Link key={s} href={`?subject=${encodeURIComponent(s)}`} className={chip(subject === s)}>
+              {s}
+            </Link>
+          ))}
+        </nav>
+      )}
+
       <ul className="flex flex-col gap-2">
-        {recordings.map((r) => (
+        {shown.map((r) => (
           <li
             key={r.id}
             className={`flex flex-wrap items-center justify-between gap-3 rounded-lg border bg-white p-3 ${
