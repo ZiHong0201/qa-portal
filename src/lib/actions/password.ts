@@ -35,6 +35,13 @@ export async function forgotPassword(_prev: Result, formData: FormData): Promise
   return { success: authText[await authLang()].resetSent };
 }
 
+/** /welcome: a newly approved student choosing their first password. */
+export async function setWelcomePassword(token: string, _prev: Result, formData: FormData): Promise<Result> {
+  const lang = await authLang();
+  const result = await resetPassword(token, text(formData.get("password")), text(formData.get("confirm")), lang);
+  return result.success ? { success: authText[lang].welcomeDone } : result;
+}
+
 export async function resetForgottenPassword(token: string, _prev: Result, formData: FormData): Promise<Result> {
   return resetPassword(token, text(formData.get("password")), text(formData.get("confirm")), await authLang());
 }

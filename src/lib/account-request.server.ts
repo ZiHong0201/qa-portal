@@ -1,4 +1,4 @@
-import { randomInt } from "crypto";
+import { createHash, randomBytes } from "crypto";
 import bcrypt from "bcryptjs";
 import { z } from "zod";
 import { prisma } from "@/lib/prisma";
@@ -7,12 +7,14 @@ import type { Result } from "@/lib/password.server";
 import type { UiLang } from "@/lib/i18n";
 import { authText } from "@/lib/text/auth";
 import { brandForCentreId } from "@/lib/brand.server";
+import { studentWelcomeEmail } from "@/lib/account-emails";
+import { PORTAL_ORIGIN } from "@/lib/fees";
+
+/** How long the link to choose a password works; "Forgot password?" makes a new one. */
+const WELCOME_LINK_DAYS = 7;
 
 /** Waiting requests at once; past this the form quietly stops taking more. */
 const MAX_PENDING = 100;
-// No 0/O, 1/l/I: the password is read off an email and typed in by hand.
-const PASSWORD_ALPHABET = "abcdefghijkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-const PASSWORD_LENGTH = 10;
 
 // One schema per language, so its messages come back in the visitor's.
 const requestSchemaIn = (t: (typeof authText)[UiLang]) =>
@@ -54,11 +56,6 @@ export async function requestAccount(
   return { success: authText[lang].requestSent };
 }
 
-export function generatePassword(): string {
-  let out = "";
-  for (let i = 0; i < PASSWORD_LENGTH; i++) out += PASSWORD_ALPHABET[randomInt(PASSWORD_ALPHABET.length)];
-  return out;
-}
 
 const approveSchema = z.object({
   name: z.string().trim().min(1, "Name is required").max(100),
@@ -67,10 +64,11 @@ const approveSchema = z.object({
 });
 
 /**
- * Turns a request into a student account with a random password, and emails
- * that password with a link to the portal. If the email cannot be sent the
- * account is taken back out and the request left waiting - an account whose
- * password nobody knows is no use to anyone.
+ * Turns a request into a student account and emails the student a link to
+ * choose their password (/welcome) - the same kind of link "Forgot password?"
+ * sends, lasting a week. No password is ever sent or known to anyone else.
+ * If the email cannot be sent the account is taken back out and the request
+ * left waiting - an account nobody can reach is no use to anyone.
  */
 export async function approveAccountRequest(
   requestId: string,
@@ -84,7 +82,7 @@ export async function approveAccountRequest(
   const { centreId } = input;
 
   if (!mailConfigured()) {
-    return { error: "Email is not set up on the server (GMAIL_USER and GMAIL_APP_PASSWORD), so the password cannot be sent." };
+    return { error: "Email is not set up on the server (GMAIL_USER and GMAIL_APP_PASSWORD), so the link to choose a password cannot be sent." };
   }
 
   const request = await prisma.accountRequest.findUnique({ where: { id: requestId } });
@@ -101,8 +99,11 @@ export async function approveAccountRequest(
   if (!gradeExists) return { error: "Select a valid grade." };
   if (subjectCount !== subjects.length) return { error: "Select valid subjects." };
 
-  const password = generatePassword();
-  const passwordHash = await bcrypt.hash(password, 10);
+  // Nobody is told this password, so nobody can log in with it: the student
+  // chooses their own through the link emailed below.
+  const passwordHash = await bcrypt.hash(randomBytes(32).toString("base64url"), 10);
+  const token = randomBytes(32).toString("base64url");
+  const expiresAt = new Date(Date.now() + WELCOME_LINK_DAYS * 24 * 60 * 60 * 1000);
 
   let studentId: string;
   try {
@@ -115,14 +116,16 @@ export async function approveAccountRequest(
           name,
           email: request.email,
           passwordHash,
-          // Generated here and emailed: the student sets their own on first login.
-          mustChangePassword: true,
           role: "STUDENT",
           grade,
           centreId,
           subjects: { create: subjects.map((subject) => ({ subject })) },
         },
         select: { id: true },
+      });
+      // The same kind of link as "Forgot password?", lasting a week.
+      await tx.passwordResetToken.create({
+        data: { userId: student.id, tokenHash: createHash("sha256").update(token).digest("hex"), expiresAt },
       });
       return student.id;
     });
@@ -131,74 +134,32 @@ export async function approveAccountRequest(
   }
 
   try {
-    await sendAccountEmail(request.email, name, password, portalOrigin, request.createdAt, centreId);
+    const brand = await brandForCentreId(centreId);
+    const mail = studentWelcomeEmail(brand, PORTAL_ORIGIN, {
+      name,
+      email: request.email,
+      link: `${portalOrigin}/welcome?token=${token}`,
+      expiresAt,
+      askedAt: request.createdAt,
+    });
+    await sendMail({ to: request.email, fromName: brand.siteName, ...mail });
   } catch (e) {
     const why = e instanceof Error ? e.message : String(e);
     console.error("account approval email failed:", why);
     await prisma.$transaction([
+      prisma.passwordResetToken.deleteMany({ where: { userId: studentId } }),
       prisma.studentSubject.deleteMany({ where: { studentId } }),
       prisma.user.delete({ where: { id: studentId } }),
       prisma.accountRequest.create({
-        data: { name: request.name, email: request.email, createdAt: request.createdAt, centreId: request.centreId },
+        data: { id: request.id, name: request.name, email: request.email, createdAt: request.createdAt, centreId: request.centreId },
       }),
     ]);
     return { error: `The email could not be sent, so no account was made: ${why}` };
   }
 
-  return { success: `Account created for ${name}. Their password has been emailed to ${request.email}.` };
+  return { success: `Account created for ${name}. A link to choose their password has been emailed to ${request.email}.` };
 }
 
 export async function rejectAccountRequest(requestId: string): Promise<void> {
   await prisma.accountRequest.deleteMany({ where: { id: requestId } });
-}
-
-/**
- * The email with the new password. Written to look like a note from a person
- * rather than a sign-up template: a password plus a big "log in" button in a
- * styled card is what phishing looks like, and spam filters treat it so. So
- * the layout is plain paragraphs, the student's name is in the subject, the
- * link is shown as the address it goes to, and it says when they asked.
- */
-async function sendAccountEmail(
-  to: string,
-  name: string,
-  password: string,
-  origin: string,
-  askedAt: Date,
-  /** The student's centre, whose brand the email is sent under. */
-  centreId: string | null
-) {
-  const brand = await brandForCentreId(centreId);
-  const link = `${origin}${brand.loginPath}`;
-  const asked = askedAt.toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "Asia/Kuala_Lumpur" });
-  const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-  const p = (html: string) => `<p style="margin:0 0 14px">${html}</p>`;
-  await sendMail({
-    to,
-    fromName: brand.siteName,
-    subject: `${name}, your ${brand.siteName} account`,
-    text: [
-      `Hi ${name},`,
-      "",
-      `You asked for an account on ${brand.siteName} on ${asked}. ${brand.setUpBy} has set it up for you.`,
-      "",
-      `Log in at: ${link}`,
-      `Email: ${to}`,
-      `Password: ${password}`,
-      "",
-      "The first time you log in, you will be asked to choose a password of your own in place of this one.",
-      "",
-      "If you did not ask for this account, you can ignore this email.",
-      "",
-      brand.siteName,
-    ].join("\n"),
-    html: `<!doctype html><html><body style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#111">
-${p(`Hi ${esc(name)},`)}
-${p(`You asked for an account on ${brand.siteName} on ${esc(asked)}. ${brand.setUpBy} has set it up for you.`)}
-${p(`Log in at: <a href="${esc(link)}">${esc(link)}</a><br>Email: ${esc(to)}<br>Password: <span style="font-family:Consolas,Menlo,monospace">${esc(password)}</span>`)}
-${p("The first time you log in, you will be asked to choose a password of your own in place of this one.")}
-${p("If you did not ask for this account, you can ignore this email.")}
-<p style="margin:0">${brand.siteName}</p>
-</body></html>`,
-  });
 }

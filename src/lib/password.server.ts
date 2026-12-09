@@ -5,6 +5,7 @@ import { prisma } from "@/lib/prisma";
 import { loginLimitCleared } from "@/lib/login-limit.server";
 import { sendMail } from "@/lib/mailer";
 import { brandForCentreId } from "@/lib/brand.server";
+import { passwordResetEmail } from "@/lib/account-emails";
 import { PORTAL_ORIGIN, isPaymentHost } from "@/lib/fees";
 import type { UiLang } from "@/lib/i18n";
 import { getUiLang } from "@/lib/i18n.server";
@@ -115,35 +116,25 @@ export async function requestPasswordReset(emailInput: string, origin: string): 
   ]);
 
   const link = `${origin}/reset-password?token=${token}`;
-  const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   try {
-    await sendMail({
-      to: user.email,
-      // Sent under the student's centre's brand, as the approval email was.
-      fromName: (await brandForCentreId(user.centreId)).siteName,
-      subject: "Reset your password",
-      text: [
-        `Hi ${user.name},`,
-        "",
-        "Someone asked to reset the password for your account. To choose a new one, open this link:",
-        link,
-        "",
-        `The link works once and expires in ${RESET_LINK_MINUTES} minutes. If you did not ask for this, ignore this email - your password stays as it is.`,
-      ].join("\n"),
-      html: `<!doctype html><html><body style="margin:0;padding:24px;background:#f5f5f4;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#111">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;margin:0 auto;background:#fff;border:1px solid #e7e5e4;border-radius:12px">
-<tr><td style="padding:24px">
-  <p style="margin:0 0 12px">Hi ${esc(user.name)},</p>
-  <p style="margin:0 0 16px">Someone asked to reset the password for your account. To choose a new one:</p>
-  <p style="margin:0 0 16px"><a href="${link}" style="display:inline-block;background:#0284c7;color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;font-weight:bold">Reset my password</a></p>
-  <p style="margin:0 0 16px;font-size:12px;color:#555">Or copy this link into your browser:<br><span style="word-break:break-all">${link}</span></p>
-  <p style="margin:0;font-size:12px;color:#555">The link works once and expires in ${RESET_LINK_MINUTES} minutes. If you did not ask for this, ignore this email - your password stays as it is.</p>
-</td></tr></table></body></html>`,
-    });
+    // Sent under the student's centre's brand, as the approval email was.
+    const brand = await brandForCentreId(user.centreId);
+    const mail = passwordResetEmail(brand, PORTAL_ORIGIN, { name: user.name, link, minutes: RESET_LINK_MINUTES });
+    await sendMail({ to: user.email, fromName: brand.siteName, ...mail });
   } catch (e) {
     // Logged for the admin, not shown: the page says the same thing regardless.
     console.error("password reset email failed:", e instanceof Error ? e.message : e);
   }
+}
+
+/** Whose account a link is for - used or not, so its page wears their centre's look. */
+export async function resetTokenOwner(
+  token: string
+): Promise<{ name: string; email: string; centreId: string | null } | null> {
+  if (!token) return null;
+  const row = await prisma.passwordResetToken.findUnique({ where: { tokenHash: hashToken(token) } });
+  if (!row) return null;
+  return prisma.user.findUnique({ where: { id: row.userId }, select: { name: true, email: true, centreId: true } });
 }
 
 /** Whether a link can still be used - to show the form, or say why not. */

@@ -3,7 +3,7 @@
 import { useActionState, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { changeMyPassword, forgotPassword, resetForgottenPassword } from "@/lib/actions/password";
+import { changeMyPassword, forgotPassword, resetForgottenPassword, setWelcomePassword } from "@/lib/actions/password";
 import { requestStudentAccount } from "@/lib/actions/account-requests";
 import type { UiLang } from "@/lib/i18n";
 import { authText } from "@/lib/text/auth";
@@ -43,6 +43,7 @@ function Field({
   autoComplete,
   type = "password",
   className = FIELD,
+  readOnly,
 }: {
   label: string;
   name: string;
@@ -51,6 +52,7 @@ function Field({
   autoComplete: string;
   type?: string;
   className?: string;
+  readOnly?: boolean;
 }) {
   return (
     <div>
@@ -65,6 +67,7 @@ function Field({
         onChange={(e) => onChange(e.target.value)}
         autoComplete={autoComplete}
         required
+        readOnly={readOnly}
         className={className}
       />
     </div>
@@ -229,6 +232,52 @@ export function RequestAccountForm({
       <Link href={loginHref} className={`text-center text-sm ${th.link}`}>
         {t.backToLogin}
       </Link>
+    </form>
+  );
+}
+
+/**
+ * /welcome: a newly approved student choosing their first password, in their
+ * centre's look. Done, it points them at their centre's login page.
+ */
+export function WelcomeForm({
+  token,
+  email,
+  lang,
+  loginHref,
+  theme = "mrtan",
+}: {
+  token: string;
+  email: string;
+  lang: UiLang;
+  loginHref: string;
+  theme?: BrandKey;
+}) {
+  const t = authText[lang];
+  const th = FORM_THEMES[theme];
+  const [state, action, pending] = useActionState(setWelcomePassword.bind(null, token), {});
+  const [password, setPassword] = useState("");
+  const [confirm, setConfirm] = useState("");
+  if (state.success) {
+    return (
+      <div className="flex flex-col gap-4">
+        <Notice state={state} />
+        <Link href={loginHref} className={`${th.button} text-center`}>
+          {t.logIn}
+        </Link>
+      </div>
+    );
+  }
+  return (
+    <form action={action} className="flex flex-col gap-4">
+      <Notice state={state} />
+      <Field label={t.email} name="email" type="email" value={email} onChange={() => {}} readOnly autoComplete="username" className={`${th.field} bg-slate-50 text-slate-600`} />
+      <Field label={t.password} name="password" value={password} onChange={setPassword} autoComplete="new-password" className={th.field} />
+      <Field label={t.passwordAgain} name="confirm" value={confirm} onChange={setConfirm} autoComplete="new-password" className={th.field} />
+      <p className="-mt-2 text-xs text-slate-500">{t.minLength}</p>
+      <button disabled={pending} className={th.button}>
+        {pending ? t.saving : t.setMyPassword}
+      </button>
     </form>
   );
 }
