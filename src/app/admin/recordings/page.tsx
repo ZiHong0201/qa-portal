@@ -2,6 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { headers } from "next/headers";
 import { auth } from "@/auth";
+import { isAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { dayKey } from "@/lib/check-in";
 import { isWatchable, newerFirst } from "@/lib/recordings";
@@ -33,6 +34,9 @@ const shortDay = (day: string) =>
 export default async function RecordingsAdminPage(props: PageProps<"/admin/recordings">) {
   const session = await auth();
   const centres = await recordingCentresFor(session);
+  // Teachers see and add recordings, switch single ones, and keep their own
+  // key. Prices, the centre's switch and other teachers' keys are an admin's.
+  const admin = isAdmin(session);
   if (centres.length === 0) redirect("/admin");
 
   // Everything here is one centre's: its switch, prices, recordings and keys.
@@ -63,7 +67,11 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
     getRecordingsEnabled(centre.id),
     // Anyone who teaches at this centre can be given a key.
     prisma.user.findMany({
-      where: { role: { in: ["TEACHER", "ADMIN"] }, teachingCentres: { some: { centreId: centre.id } } },
+      where: {
+        role: { in: ["TEACHER", "ADMIN"] },
+        teachingCentres: { some: { centreId: centre.id } },
+        ...(admin ? {} : { id: session!.user.id }),
+      },
       orderBy: { name: "asc" },
       select: {
         id: true,
@@ -126,30 +134,35 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
               : "Students do not see the Recordings page at all - not even recordings they already paid for. Nothing is lost: switching back on restores everything."}
           </p>
         </div>
-        <form action={switchRecordings.bind(null, centre.id, !featureOn)}>
-          <SubmitButton
-            pendingText="Switching…"
-            className={`rounded-md px-4 py-2 text-sm font-medium text-white ${
-              featureOn ? "bg-rose-600 hover:bg-rose-700" : "bg-emerald-600 hover:bg-emerald-700"
-            }`}
-          >
-            {featureOn ? "Turn off for all students" : "Turn on for students"}
-          </SubmitButton>
-        </form>
+        {admin ? (
+          <form action={switchRecordings.bind(null, centre.id, !featureOn)}>
+            <SubmitButton
+              pendingText="Switching…"
+              className={`rounded-md px-4 py-2 text-sm font-medium text-white ${
+                featureOn ? "bg-rose-600 hover:bg-rose-700" : "bg-emerald-600 hover:bg-emerald-700"
+              }`}
+            >
+              {featureOn ? "Turn off for all students" : "Turn on for students"}
+            </SubmitButton>
+          </form>
+        ) : (
+          <p className="text-xs text-gray-500">Only an admin can switch this.</p>
+        )}
       </section>
 
-      <section className="mb-6 rounded-lg border border-gray-200 bg-white p-4">
-        <h2 className="mb-3 font-medium">Points per recording</h2>
-        <PriceForm prices={prices} centreId={centre.id} />
-      </section>
+      {admin && (
+        <section className="mb-6 rounded-lg border border-gray-200 bg-white p-4">
+          <h2 className="mb-3 font-medium">Points per recording</h2>
+          <PriceForm prices={prices} centreId={centre.id} />
+        </section>
+      )}
 
       <section className="mb-6 rounded-lg border border-gray-200 bg-white p-4 text-sm">
-        <h2 className="mb-1 font-medium">Teachers&apos; upload keys</h2>
+        <h2 className="mb-1 font-medium">{admin ? "Teachers' upload keys" : "Your upload key"}</h2>
         <p className="mb-3 text-xs text-gray-500">
-          Each teacher records on their own Zoom account and sends their recordings.csv to the
-          import address with their own key. What a key sends goes to {centre.name}&apos;s students,
-          marked as that teacher&apos;s. Making a new key replaces the teacher&apos;s old one; revoking
-          stops it at once.
+          {admin
+            ? `Each teacher records on their own Zoom account and sends their recordings.csv to the import address with their own key. What a key sends goes to ${centre.name}'s students, marked as that teacher's. Making a new key replaces the teacher's old one; revoking stops it at once.`
+            : `Make your key here and paste the AI prompt into your own AI. It then sends each Zoom recording you give it to ${centre.name}'s students, marked as yours. Making a new key replaces your old one; revoking stops it at once.`}
         </p>
         <ul className="mb-4 divide-y divide-gray-100 rounded-md border border-gray-200">
           {teachers.map((t) => {
@@ -187,6 +200,7 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
             teachers={teachers.map((t) => ({ id: t.id, name: t.name }))}
             apiUrl={apiUrl}
             subjects={subjects.map((s) => s.name)}
+            own={!admin}
           />
         )}
         <p className="mt-4 mb-1 text-xs text-gray-500">How a teacher sends their file:</p>

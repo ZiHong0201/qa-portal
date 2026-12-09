@@ -83,11 +83,12 @@ export async function Nav() {
     : isStaff
       ? STAFF_LINKS
       : studentLinks(t, base);
-  // The admins of any centre run its recordings (the super admin, every
-  // centre's); the page sits beside the gift exchange.
-  if (isAdmin && (await canManageRecordings(session))) {
-    const at = links.findIndex((l) => l.href === "/admin/catalogue") + 1;
-    links = [...links.slice(0, at), { href: "/admin/recordings", label: "Recordings" }, ...links.slice(at)];
+  // Staff at a centre - its admins and teachers, and the super admin - work
+  // with its recordings. Beside the gift exchange for an admin; for a
+  // teacher, who has no gift exchange, after the live quiz.
+  if (isStaff && (await canManageRecordings(session))) {
+    const after = links.findIndex((l) => l.href === (isAdmin ? "/admin/catalogue" : "/admin/live")) + 1;
+    links = [...links.slice(0, after), { href: "/admin/recordings", label: "Recordings" }, ...links.slice(after)];
   }
   if (isParent) {
     // A parent only reads: their children, and (soon) the fees.

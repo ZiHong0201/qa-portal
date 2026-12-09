@@ -15,11 +15,14 @@ export function MakeKeyForm({
   teachers,
   apiUrl,
   subjects,
+  own = false,
 }: {
   centreId: string;
   teachers: { id: string; name: string }[];
   apiUrl: string;
   subjects: string[];
+  /** A teacher making their own key: the box speaks to them, not about them. */
+  own?: boolean;
 }) {
   const [state, formAction, pending] = useActionState(makeUploadKey, {});
   const [copied, setCopied] = useState<"key" | "prompt" | null>(null);
@@ -32,23 +35,28 @@ export function MakeKeyForm({
     <div className="flex flex-col gap-2">
       <form action={formAction} className="flex flex-wrap items-center gap-2">
         <input type="hidden" name="centreId" value={centreId} />
-        <select name="teacherId" required className="rounded-md border border-gray-300 px-2 py-1.5 text-sm" defaultValue="">
-          <option value="" disabled>
-            Choose a teacher…
-          </option>
-          {teachers.map((t) => (
-            <option key={t.id} value={t.id}>
-              {t.name}
+        {/* A teacher makes only their own key, so there is nothing to choose. */}
+        {teachers.length === 1 ? (
+          <input type="hidden" name="teacherId" value={teachers[0].id} />
+        ) : (
+          <select name="teacherId" required className="rounded-md border border-gray-300 px-2 py-1.5 text-sm" defaultValue="">
+            <option value="" disabled>
+              Choose a teacher…
             </option>
-          ))}
-        </select>
+            {teachers.map((t) => (
+              <option key={t.id} value={t.id}>
+                {t.name}
+              </option>
+            ))}
+          </select>
+        )}
         <button
           type="submit"
           disabled={pending}
           onClick={() => setCopied(null)}
           className="rounded-md bg-sky-600 px-3 py-1.5 text-sm text-white hover:bg-sky-700 disabled:opacity-50"
         >
-          {pending ? "Making…" : "Make new key"}
+          {pending ? "Making…" : teachers.length === 1 ? `Make a new key for ${teachers[0].name}` : "Make new key"}
         </button>
         {state.error && <span className="text-xs text-rose-700">{state.error}</span>}
       </form>
@@ -56,7 +64,9 @@ export function MakeKeyForm({
       {state.key && (
         <div className="rounded-md border border-amber-300 bg-amber-50 p-3">
           <p className="mb-1 text-xs font-medium text-amber-900">
-            {state.teacher}&apos;s new key - copy it now and send it to them. It won&apos;t be shown again.
+            {own
+              ? "Your new key - copy it now. It won't be shown again."
+              : `${state.teacher}'s new key - copy it now and send it to them. It won't be shown again.`}
           </p>
           <div className="flex flex-wrap items-center gap-2">
             <code className="rounded bg-white px-2 py-1 text-xs break-all text-gray-900">{state.key}</code>
@@ -70,9 +80,9 @@ export function MakeKeyForm({
           </div>
 
           <p className="mt-3 mb-1 text-xs font-medium text-amber-900">
-            Or send {state.teacher} this prompt for their own AI (ChatGPT, Claude, Gemini…), with the key
-            already in it. They paste it in once, then paste each Zoom link: the AI asks for the form,
-            subject and lesson, sends the recording here, and writes the WhatsApp notice.
+            {own
+              ? "Easier: paste this prompt into your own AI (ChatGPT, Claude, Gemini…) - your key is already in it. Paste it in once, then paste each Zoom link: the AI asks for the form, subject and lesson, sends the recording here, and writes the WhatsApp notice."
+              : `Or send ${state.teacher} this prompt for their own AI (ChatGPT, Claude, Gemini…), with the key already in it. They paste it in once, then paste each Zoom link: the AI asks for the form, subject and lesson, sends the recording here, and writes the WhatsApp notice.`}
           </p>
           <textarea
             readOnly
@@ -86,7 +96,7 @@ export function MakeKeyForm({
             onClick={() => copy("prompt", prompt)}
             className="mt-1 rounded-md bg-amber-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-amber-700"
           >
-            {copied === "prompt" ? "Copied" : "Copy prompt for their AI"}
+            {copied === "prompt" ? "Copied" : own ? "Copy prompt for your AI" : "Copy prompt for their AI"}
           </button>
         </div>
       )}

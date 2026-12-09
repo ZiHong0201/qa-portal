@@ -3,7 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { Prisma } from "@/generated/prisma/client";
 import type { Session } from "next-auth";
 import { FRONT_DOORS } from "@/lib/front-door";
-import { isAdmin, visibleCentreIds } from "@/lib/permissions";
+import { isStaff, visibleCentreIds } from "@/lib/permissions";
 import { dayKey } from "@/lib/check-in";
 import { getStudentBalance } from "@/lib/points";
 import {
@@ -48,11 +48,13 @@ async function sharedTokenCentre(): Promise<{ id: string; name: string } | null>
 const LAST_IMPORT_KEY = "recordings.lastImport";
 
 /**
- * The centres whose recordings this person runs: every centre for the super
- * admin, their own for a centre's admin, none for anyone else.
+ * The centres whose recordings this person works with: every centre for the
+ * super admin, their own for a centre's admin or teacher, none for anyone
+ * else. Teachers see and add recordings there; what only an admin may change
+ * - prices, the centre's switch, other teachers' keys - is checked on top.
  */
 export async function recordingCentresFor(session: Session | null): Promise<{ id: string; name: string }[]> {
-  if (!isAdmin(session)) return [];
+  if (!isStaff(session)) return [];
   const visible = await visibleCentreIds(session);
   return prisma.centre.findMany({
     where: visible === null ? {} : { id: { in: visible } },
@@ -61,7 +63,7 @@ export async function recordingCentresFor(session: Session | null): Promise<{ id
   });
 }
 
-/** Whether this person runs recordings for any centre at all. */
+/** Whether this person works with recordings at any centre at all. */
 export async function canManageRecordings(session: Session | null): Promise<boolean> {
   return (await recordingCentresFor(session)).length > 0;
 }
