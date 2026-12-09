@@ -179,7 +179,6 @@ export function RequestAccountForm({
   const [email, setEmail] = useState("");
   const [centreId, setCentreId] = useState("");
   const [grade, setGrade] = useState("");
-  const [parentName, setParentName] = useState("");
   const [parentEmail, setParentEmail] = useState("");
   if (state.success) {
     return (
@@ -251,15 +250,6 @@ export function RequestAccountForm({
         <legend className="pr-2 text-sm font-bold text-slate-800">{t.parentSection}</legend>
         <p className="-mt-2 text-xs text-slate-500">{t.parentHelp}</p>
         <Field
-          label={t.parentName}
-          name="parentName"
-          type="text"
-          value={parentName}
-          onChange={setParentName}
-          autoComplete="off"
-          className={th.field}
-        />
-        <Field
           label={t.parentEmail}
           name="parentEmail"
           type="email"
@@ -289,16 +279,21 @@ export function WelcomeForm({
   lang,
   loginHref,
   theme = "mrtan",
+  askName,
 }: {
   token: string;
   email: string;
   lang: UiLang;
   loginHref: string;
   theme?: BrandKey;
+  /** A parent's link: ask how to address them, starting from the name we
+   * have ("" when nobody gave one). Left out for a student. */
+  askName?: string;
 }) {
   const t = authText[lang];
   const th = FORM_THEMES[theme];
   const [state, action, pending] = useActionState(setWelcomePassword.bind(null, token), {});
+  const [name, setName] = useState(askName ?? "");
   const [password, setPassword] = useState("");
   const [confirm, setConfirm] = useState("");
   if (state.success) {
@@ -314,6 +309,12 @@ export function WelcomeForm({
   return (
     <form action={action} className="flex flex-col gap-4">
       <Notice state={state} />
+      {askName !== undefined && (
+        <div>
+          <Field label={t.yourNameTitle} name="name" type="text" value={name} onChange={setName} autoComplete="name" className={th.field} />
+          <p className="mt-1 text-xs text-slate-500">{t.addressHint}</p>
+        </div>
+      )}
       <Field label={t.email} name="email" type="email" value={email} onChange={() => {}} readOnly autoComplete="username" className={`${th.field} bg-slate-50 text-slate-600`} />
       <Field label={t.password} name="password" value={password} onChange={setPassword} autoComplete="new-password" className={th.field} />
       <Field label={t.passwordAgain} name="confirm" value={confirm} onChange={setConfirm} autoComplete="new-password" className={th.field} />

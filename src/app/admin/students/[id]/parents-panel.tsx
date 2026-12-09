@@ -72,9 +72,9 @@ export function ParentsPanel({
         <div className="flex flex-wrap items-end gap-2">
           <div className="min-w-40 flex-1">
             <label className="mb-1 block text-sm font-medium" htmlFor="parentName">
-              Parent&apos;s name
+              Parent&apos;s name <span className="font-normal text-gray-500">(optional: they give it when they verify)</span>
             </label>
-            <input id="parentName" name="parentName" required className="w-full rounded-md border border-gray-300 px-3 py-2" />
+            <input id="parentName" name="parentName" className="w-full rounded-md border border-gray-300 px-3 py-2" />
           </div>
           <div className="min-w-48 flex-1">
             <label className="mb-1 block text-sm font-medium" htmlFor="parentEmail">
@@ -111,7 +111,7 @@ function ParentItem({ studentId, studentName, parent }: { studentId: string; stu
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="min-w-0 text-sm">
           <p className="font-medium">
-            {parent.name}{" "}
+            {parent.name || <span className="italic text-gray-500">Name not given yet</span>}{" "}
             {parent.verified ? (
               <span className="text-xs font-normal text-green-700">verified</span>
             ) : (

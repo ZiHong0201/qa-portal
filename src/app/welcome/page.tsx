@@ -36,7 +36,14 @@ export default async function WelcomePage({ searchParams }: Props) {
 
   const body =
     state === "ok" && owner ? (
-      <WelcomeForm token={token} email={owner.email} lang={lang} loginHref={brand.loginPath} theme={brand.key} />
+      <WelcomeForm
+        token={token}
+        email={owner.email}
+        lang={lang}
+        loginHref={brand.loginPath}
+        theme={brand.key}
+        askName={owner.role === "PARENT" ? owner.name : undefined}
+      />
     ) : (
       <div className="flex flex-col gap-4">
         <p className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-900">
