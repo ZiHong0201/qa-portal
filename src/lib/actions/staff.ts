@@ -340,7 +340,7 @@ async function blockedFromLosingAdmin(
 }
 
 async function authoredCount(userId: string): Promise<number> {
-  const [sets, simulations, questions, items, adjustments, notices, popups, reviews] = await Promise.all([
+  const [sets, simulations, questions, items, adjustments, notices, popups, reviews, quests] = await Promise.all([
     prisma.questionSet.count({ where: { createdById: userId } }),
     prisma.simulation.count({ where: { createdById: userId } }),
     prisma.question.count({ where: { createdById: userId } }),
@@ -352,6 +352,7 @@ async function authoredCount(userId: string): Promise<number> {
     // it would quietly null the field and lose the record of who marked the
     // work. Counted with the rest so that never happens silently.
     prisma.submission.count({ where: { reviewerId: userId } }),
+    prisma.classQuest.count({ where: { createdById: userId } }),
   ]);
-  return sets + simulations + questions + items + adjustments + notices + popups + reviews;
+  return sets + simulations + questions + items + adjustments + notices + popups + reviews + quests;
 }

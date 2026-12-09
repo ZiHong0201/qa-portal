@@ -5,6 +5,8 @@ import { getCheckInState } from "@/lib/check-in.server";
 import { getRankedStudents } from "@/lib/leaderboard";
 import { getStudentNav } from "@/lib/points";
 import { CheckInCard } from "@/components/check-in-card";
+import { ClassQuestCard } from "@/components/class-quest-card";
+import { getStudentQuests } from "@/lib/class-quests.server";
 import { SubjectArt, themeFor } from "@/components/subject-art";
 import { CelebratingPet } from "@/components/pet-decor";
 import { getUiLang } from "@/lib/i18n.server";
@@ -49,7 +51,7 @@ export default async function DashboardPage() {
     );
   }
 
-  const [sets, checkIn, ranked] = await Promise.all([
+  const [sets, checkIn, ranked, quests] = await Promise.all([
     prisma.questionSet.findMany({
       where: {
         isActive: true,
@@ -75,6 +77,7 @@ export default async function DashboardPage() {
     }),
     getCheckInState(userId),
     getRankedStudents(),
+    getStudentQuests(userId),
   ]);
 
   const setProgress = sets.map((set) => {
@@ -156,6 +159,8 @@ export default async function DashboardPage() {
       </section>
 
       <CheckInCard state={checkIn} />
+
+      <ClassQuestCard quests={quests} />
 
       {/* Stats */}
       <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">

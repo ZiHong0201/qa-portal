@@ -34,6 +34,7 @@ const STAFF_LINKS: NavLink[] = [
   { href: "/admin/review", label: "Review" },
   { href: "/admin/integrity", label: "Integrity" },
   { href: "/admin/live", label: "Live Quiz" },
+  { href: "/admin/quests", label: "Quests" },
   { href: "/dashboard/leaderboard", label: "Scoreboard" },
 ];
 
@@ -50,6 +51,7 @@ const ADMIN_LINKS: NavLink[] = [
   { href: "/admin/review", label: "Review" },
   { href: "/admin/integrity", label: "Integrity" },
   { href: "/admin/live", label: "Live Quiz" },
+  { href: "/admin/quests", label: "Quests" },
   { href: "/admin/master-data", label: "Master Data" },
   { href: "/admin/staff", label: "Staff" },
   { href: "/admin/feedback", label: "Feedback" },
