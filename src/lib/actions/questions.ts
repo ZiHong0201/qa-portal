@@ -23,6 +23,26 @@ function parseChoices(formData: FormData) {
     .filter((c) => c.text.length > 0);
 }
 
+/**
+ * The question's type, and for a multiple-choice question its options. A
+ * subjective (FREE_RESPONSE) question has no options: the student writes an
+ * answer and a teacher marks it under /admin/review.
+ */
+function parseTypeAndChoices(formData: FormData):
+  | { type: "MULTIPLE_CHOICE" | "FREE_RESPONSE"; choices: ReturnType<typeof parseChoices> }
+  | { error: string } {
+  if (formData.get("type") === "FREE_RESPONSE") return { type: "FREE_RESPONSE", choices: [] };
+
+  const choices = parseChoices(formData);
+  if (choices.length < 2) {
+    return { error: "Questions need at least 2 options." };
+  }
+  if (!choices.some((c) => c.isCorrect)) {
+    return { error: "Select which option is correct." };
+  }
+  return { type: "MULTIPLE_CHOICE", choices };
+}
+
 async function parseDiagram(formData: FormData): Promise<{ url?: string; error?: string }> {
   const file = formData.get("diagram");
   if (!(file instanceof File) || file.size === 0) return {};
@@ -53,13 +73,9 @@ export async function createQuestion(
   }
   const { body, points, explanation } = parsed.data;
 
-  const choices = parseChoices(formData);
-  if (choices.length < 2) {
-    return { error: "Questions need at least 2 options." };
-  }
-  if (!choices.some((c) => c.isCorrect)) {
-    return { error: "Select which option is correct." };
-  }
+  const kind = parseTypeAndChoices(formData);
+  if ("error" in kind) return { error: kind.error };
+  const { type, choices } = kind;
 
   const diagram = await parseDiagram(formData);
   if (diagram.error) return { error: diagram.error };
@@ -69,7 +85,7 @@ export async function createQuestion(
       body,
       points,
       explanation: explanation || null,
-      type: "MULTIPLE_CHOICE",
+      type,
       diagramUrl: diagram.url,
       questionSetId: setId,
       createdById: session.user.id,
@@ -101,12 +117,16 @@ export async function updateQuestion(
   }
   const { body, points, explanation } = parsed.data;
 
-  const choices = parseChoices(formData);
-  if (choices.length < 2) {
-    return { error: "Questions need at least 2 options." };
-  }
-  if (!choices.some((c) => c.isCorrect)) {
-    return { error: "Select which option is correct." };
+  const kind = parseTypeAndChoices(formData);
+  if ("error" in kind) return { error: kind.error };
+  const { type, choices } = kind;
+  // Answers already given were marked as the old type: a written answer has
+  // no option to be right or wrong against, and the other way round.
+  if (type !== existing.type) {
+    const answered = await prisma.submission.count({ where: { questionId } });
+    if (answered > 0) {
+      return { error: "Students have already answered this question, so its type can't change." };
+    }
   }
 
   const diagram = await parseDiagram(formData);
@@ -125,6 +145,7 @@ export async function updateQuestion(
           body,
           points,
           explanation: explanation || null,
+          type,
           diagramUrl: diagram.url ?? existing.diagramUrl,
           choices: {
             create: choices.map((c, i) => ({ text: c.text, isCorrect: c.isCorrect, order: i })),

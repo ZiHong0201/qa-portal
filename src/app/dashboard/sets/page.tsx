@@ -43,7 +43,7 @@ export default async function StudentSetsPage({
       grades: { some: { grade: student.grade } },
       subject: activeSubject ? activeSubject : { in: subjectNames },
     },
-    orderBy: { createdAt: "desc" },
+    orderBy: [{ position: "asc" }, { createdAt: "desc" }],
     include: {
       questions: {
         where: { isActive: true },

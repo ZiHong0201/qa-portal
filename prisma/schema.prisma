@@ -426,6 +426,11 @@ model QuestionSet {
   // it or answer its questions until a teacher releases it. Sets made before
   // this column existed count as released; new sets start unreleased.
   isReleased    Boolean  @default(true)
+  // Where the set sits among its subject's sets, lowest first. Teachers
+  // arrange it with the up/down buttons in /admin/sets; students' lists
+  // follow it. Ties (e.g. a set a script created with the default) fall
+  // back to newest first.
+  position      Int      @default(0)
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt
 

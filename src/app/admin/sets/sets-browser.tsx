@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import {
   deleteQuestionSet,
+  moveQuestionSet,
   toggleQuestionSetActive,
   toggleQuestionSetReleased,
 } from "@/lib/actions/questionSets";
@@ -20,6 +21,9 @@ export type BrowsableSet = {
   _count: { questions: number };
   questions: { _count: { submissions: number } }[];
 };
+
+// Sets arrive sorted by position (see /admin/sets/page.tsx), the order
+// students see them in, so each folder lists them in that order too.
 
 const NO_GRADE = "No grade assigned";
 
@@ -135,13 +139,42 @@ export function SetsBrowser({
         ]}
       />
       <ul className="flex flex-col gap-3">
-        {setsInGrade.map((set) => {
+        {setsInGrade.map((set, index) => {
+          const folderGrade = grade === NO_GRADE ? null : grade;
           const submissionCount = set.questions.reduce((n, q) => n + q._count.submissions, 0);
           const canEdit = canEditSubject(editable, set.subject);
           return (
             <li key={set.id} className="rounded-lg border border-gray-200 bg-white p-4">
               <div className="flex items-start justify-between gap-4">
-                <div>
+                {canEdit && setsInGrade.length > 1 && (
+                  <div className="flex shrink-0 flex-col">
+                    <form action={moveQuestionSet.bind(null, set.id, folderGrade, "up")}>
+                      <SubmitButton
+                        pendingText="…"
+                        aria-label={`Move ${set.title} up`}
+                        title="Move up"
+                        className={`rounded px-1.5 text-gray-500 hover:bg-gray-100 hover:text-sky-700 ${
+                          index === 0 ? "invisible" : ""
+                        }`}
+                      >
+                        ↑
+                      </SubmitButton>
+                    </form>
+                    <form action={moveQuestionSet.bind(null, set.id, folderGrade, "down")}>
+                      <SubmitButton
+                        pendingText="…"
+                        aria-label={`Move ${set.title} down`}
+                        title="Move down"
+                        className={`rounded px-1.5 text-gray-500 hover:bg-gray-100 hover:text-sky-700 ${
+                          index === setsInGrade.length - 1 ? "invisible" : ""
+                        }`}
+                      >
+                        ↓
+                      </SubmitButton>
+                    </form>
+                  </div>
+                )}
+                <div className="min-w-0 flex-1">
                   <Link href={`/admin/sets/${set.id}`} className="font-medium hover:underline">
                     {set.title}
                   </Link>

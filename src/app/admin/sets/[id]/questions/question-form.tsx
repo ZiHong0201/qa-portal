@@ -5,7 +5,10 @@ import type { FormState } from "@/lib/actions/auth";
 
 const MAX_CHOICES = 6;
 
+export type QuestionKind = "MULTIPLE_CHOICE" | "FREE_RESPONSE";
+
 type InitialQuestion = {
+  type: QuestionKind;
   body: string;
   points: number;
   explanation: string | null;
@@ -25,6 +28,10 @@ export function QuestionForm({
   submissionCount?: number;
 }) {
   const [state, formAction, pending] = useActionState(action, {});
+  const [type, setType] = useState<QuestionKind>(initial?.type ?? "MULTIPLE_CHOICE");
+  // Answers already given were marked as this type, so it stays fixed.
+  const typeLocked = !!submissionCount;
+  const subjective = type === "FREE_RESPONSE";
 
   const initialChoices = initial?.choices?.length
     ? initial.choices
@@ -45,10 +52,49 @@ export function QuestionForm({
       {!!submissionCount && (
         <p className="rounded-md bg-amber-50 px-3 py-2 text-sm text-amber-800">
           {submissionCount} student{submissionCount === 1 ? " has" : "s have"} already answered
-          this question. Their marks won&apos;t change, but the correct answer shown to them will
-          update to match your edit.
+          this question. Their marks won&apos;t change, but the{" "}
+          {subjective ? "marking scheme" : "correct answer"} shown to them will update to match
+          your edit.
         </p>
       )}
+
+      <fieldset>
+        <legend className="mb-1 block text-sm font-medium">Question type</legend>
+        <div className="flex flex-wrap gap-2">
+          {(
+            [
+              ["MULTIPLE_CHOICE", "Multiple choice", "Marked automatically"],
+              ["FREE_RESPONSE", "Subjective", "Written answer, marked by a teacher"],
+            ] as const
+          ).map(([value, label, note]) => (
+            <label
+              key={value}
+              className={`flex cursor-pointer items-start gap-2 rounded-md border px-3 py-2 text-sm ${
+                type === value ? "border-sky-400 bg-sky-50" : "border-gray-300"
+              } ${typeLocked && type !== value ? "cursor-not-allowed opacity-50" : ""}`}
+            >
+              <input
+                type="radio"
+                name="type"
+                value={value}
+                checked={type === value}
+                disabled={typeLocked && type !== value}
+                onChange={() => setType(value)}
+                className="mt-1"
+              />
+              <span>
+                <span className="block font-medium">{label}</span>
+                <span className="block text-xs text-gray-500">{note}</span>
+              </span>
+            </label>
+          ))}
+        </div>
+        {typeLocked && (
+          <p className="mt-1 text-xs text-gray-500">
+            The type can&apos;t change once students have answered.
+          </p>
+        )}
+      </fieldset>
 
       <div>
         <label className="mb-1 block text-sm font-medium" htmlFor="body">
@@ -88,47 +134,53 @@ export function QuestionForm({
 
       <div>
         <label className="mb-1 block text-sm font-medium" htmlFor="explanation">
-          Explanation (optional)
+          {subjective ? "Marking scheme / model answer (optional)" : "Explanation (optional)"}
         </label>
         <textarea
           id="explanation"
           name="explanation"
-          rows={3}
+          rows={subjective ? 5 : 3}
           defaultValue={initial?.explanation ?? ""}
-          placeholder="Shown to students if they answer incorrectly, along with the correct answer."
+          placeholder={
+            subjective
+              ? "Shown to the teacher when marking, and to the student once their answer is marked."
+              : "Shown to students if they answer incorrectly, along with the correct answer."
+          }
           className="w-full rounded-md border border-gray-300 px-3 py-2"
         />
       </div>
 
-      <div>
-        <label className="mb-2 block text-sm font-medium">
-          Options (select the correct one)
-        </label>
-        <div className="flex flex-col gap-2">
-          {Array.from({ length: MAX_CHOICES }).map((_, i) => (
-            <div key={i} className="flex items-center gap-2">
-              <input
-                type="radio"
-                name="correctChoice"
-                value={String(i)}
-                defaultChecked={i === correctDefaultIndex}
-                required={i === 0}
-              />
-              <input
-                type="text"
-                name="choiceText"
-                defaultValue={initialChoices[i]?.text ?? ""}
-                placeholder={i < 2 ? `Option ${i + 1} (required)` : `Option ${i + 1} (optional)`}
-                className="flex-1 rounded-md border border-gray-300 px-3 py-2"
-              />
-            </div>
-          ))}
+      {!subjective && (
+        <div>
+          <label className="mb-2 block text-sm font-medium">
+            Options (select the correct one)
+          </label>
+          <div className="flex flex-col gap-2">
+            {Array.from({ length: MAX_CHOICES }).map((_, i) => (
+              <div key={i} className="flex items-center gap-2">
+                <input
+                  type="radio"
+                  name="correctChoice"
+                  value={String(i)}
+                  defaultChecked={i === correctDefaultIndex}
+                  required={i === 0}
+                />
+                <input
+                  type="text"
+                  name="choiceText"
+                  defaultValue={initialChoices[i]?.text ?? ""}
+                  placeholder={i < 2 ? `Option ${i + 1} (required)` : `Option ${i + 1} (optional)`}
+                  className="flex-1 rounded-md border border-gray-300 px-3 py-2"
+                />
+              </div>
+            ))}
+          </div>
+          <p className="mt-1 text-xs text-gray-500">
+            For options set out as a table, write each option as &ldquo;Column: value | Column:
+            value&rdquo;, with the same columns in every option.
+          </p>
         </div>
-        <p className="mt-1 text-xs text-gray-500">
-          For options set out as a table, write each option as &ldquo;Column: value | Column:
-          value&rdquo;, with the same columns in every option.
-        </p>
-      </div>
+      )}
 
       <button
         type="submit"
