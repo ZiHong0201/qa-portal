@@ -12,7 +12,7 @@ export function RequestRow({
   centres,
   allowNoCentre,
 }: {
-  request: { id: string; name: string; email: string; createdAt: string; centreId: string | null };
+  request: { id: string; name: string; email: string; createdAt: string; centreId: string | null; grade: string | null };
   grades: string[];
   subjects: string[];
   centres: CentreOption[];
@@ -76,7 +76,8 @@ export function RequestRow({
               id={`grade-${request.id}`}
               name="grade"
               required
-              defaultValue={grades[0]}
+              // The grade the student chose, while it is still on the list.
+              defaultValue={request.grade && grades.includes(request.grade) ? request.grade : grades[0]}
               className="w-full rounded-md border border-gray-300 px-3 py-2"
             >
               {grades.map((g) => (

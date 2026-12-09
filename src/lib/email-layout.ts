@@ -78,7 +78,7 @@ const esc = (s: string) =>
  * from - the live site, since a mail app fetches it long after sending.
  */
 export function brandedEmail(
-  brand: Pick<Brand, "key" | "name" | "siteName" | "sub" | "icons">,
+  brand: Pick<Brand, "key" | "name" | "siteName" | "sub" | "icons" | "logo" | "initials">,
   assetOrigin: string,
   c: EmailContent
 ): { html: string; text: string } {
@@ -99,6 +99,12 @@ ${c.details
 </table>`
     : "";
 
+  // A brand with a logo shows it; one without draws its initials as text,
+  // which - unlike a picture - every mail app shows straight away.
+  const badge = brand.logo
+    ? `<td style="vertical-align:middle"><img src="${esc(icon)}" width="48" height="48" alt="${esc(brand.initials)}" style="display:block;border:2px solid ${t.rule};border-radius:12px"></td>`
+    : `<td width="44" height="44" align="center" style="vertical-align:middle;width:44px;height:44px;border:2px solid ${t.rule};border-radius:12px;${font};font-size:17px;font-weight:bold;color:${t.headerSub};letter-spacing:.5px">${esc(brand.initials)}</td>`;
+
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>${esc(c.heading)}</title></head>
 <body style="margin:0;padding:0;background:${t.page}">
@@ -109,7 +115,7 @@ ${c.details
 
 <tr><td style="background:${t.header};background-image:${t.headerImage};border-radius:16px 16px 0 0;padding:22px 28px">
   <table role="presentation" cellpadding="0" cellspacing="0"><tr>
-    <td style="vertical-align:middle"><img src="${esc(icon)}" width="48" height="48" alt="" style="display:block;border:2px solid ${t.rule};border-radius:12px"></td>
+    ${badge}
     <td style="vertical-align:middle;padding-left:14px">
       <div style="${font};font-size:20px;font-weight:bold;color:${t.headerText};letter-spacing:.3px">${esc(brand.name)}</div>
       <div style="${font};font-size:13px;color:${t.headerSub}">${esc(brand.sub.en)}</div>

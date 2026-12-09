@@ -6,6 +6,7 @@ import { isPaymentHost } from "@/lib/fees";
 import { getUiLang } from "@/lib/i18n.server";
 import { authText } from "@/lib/text/auth";
 import { centreForLink, getCentres } from "@/lib/centres";
+import { getGradeNames } from "@/lib/grades";
 import { BRANDS, brandMetadata } from "@/lib/brand";
 import { YhShell } from "../yh-shell";
 
@@ -18,6 +19,7 @@ export const metadata: Metadata = brandMetadata(BRANDS.yhideal);
 export default async function YhIdealAcademyRequestAccountPage() {
   if (isPaymentHost((await headers()).get("host"))) redirect("/login");
   const lang = await getUiLang();
+  const grades = await getGradeNames();
   const centre = await centreForLink("yhidealacademy");
   return (
     <YhShell lang={lang} heading={authText[lang].requestTitle}>
@@ -25,6 +27,7 @@ export default async function YhIdealAcademyRequestAccountPage() {
         lang={lang}
         centres={centre ? [centre] : await getCentres()}
         centre={centre ?? undefined}
+        grades={grades}
         loginHref="/yhidealacademy"
         theme="yhideal"
       />

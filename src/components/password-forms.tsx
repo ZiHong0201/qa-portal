@@ -153,12 +153,15 @@ export function RequestAccountForm({
   lang,
   centres,
   centre,
+  grades,
   loginHref = "/login",
   theme = "mrtan",
 }: {
   lang: UiLang;
   /** The tuition centres to choose from; none hides the question. */
   centres: { id: string; name: string }[];
+  /** The grades to choose from (master data); none hides the question. */
+  grades: string[];
   /** Set on a centre's own page (/yhidealacademy): sent as is, shown but not asked. */
   centre?: { id: string; name: string };
   /** Where "back to login" goes: the centre's own page when there is one. */
@@ -172,6 +175,7 @@ export function RequestAccountForm({
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [centreId, setCentreId] = useState("");
+  const [grade, setGrade] = useState("");
   if (state.success) {
     return (
       <div className="flex flex-col gap-4">
@@ -221,6 +225,30 @@ export function RequestAccountForm({
             {centres.map((c) => (
               <option key={c.id} value={c.id}>
                 {c.name}
+              </option>
+            ))}
+          </select>
+        </div>
+      )}
+      {grades.length > 0 && (
+        <div>
+          <label className="mb-1 block text-sm font-semibold text-slate-700" htmlFor="grade">
+            {t.yourGrade}
+          </label>
+          <select
+            id="grade"
+            name="grade"
+            value={grade}
+            onChange={(e) => setGrade(e.target.value)}
+            required
+            className={th.field}
+          >
+            <option value="" disabled>
+              {t.chooseGrade}
+            </option>
+            {grades.map((g) => (
+              <option key={g} value={g}>
+                {g}
               </option>
             ))}
           </select>

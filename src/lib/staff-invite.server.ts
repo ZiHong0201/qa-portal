@@ -199,7 +199,6 @@ async function sendInviteEmail(invite: StaffInvite, link: string) {
   const [brand, centres] = await Promise.all([brandForCentreIds(details.centreIds), getCentres()]);
   const mail = staffInviteEmail(brand, PORTAL_ORIGIN, {
     name: details.name,
-    email: details.email,
     role: details.role,
     centres: centres.filter((c) => details.centreIds.includes(c.id)).map((c) => c.name),
     link,
