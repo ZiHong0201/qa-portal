@@ -57,6 +57,7 @@ type BalanceRow = {
   suspendedAt?: string | null;
   feedbackSetting?: string | null;
   recordingsSetting?: string | null;
+  hasRecordings?: number | bigint | null;
   centreId?: string | null;
   mustChangePassword?: number | bigint | boolean | null;
 };
@@ -87,7 +88,15 @@ async function balanceRow(
       (SELECT centreId FROM User WHERE id = ${studentId}) AS centreId,
       (SELECT mustChangePassword FROM User WHERE id = ${studentId}) AS mustChangePassword,
       (SELECT value FROM PortalSetting WHERE key = ${FEEDBACK_ENABLED_KEY}) AS feedbackSetting,
-      (SELECT value FROM PortalSetting WHERE key = ${RECORDINGS_ENABLED_KEY}) AS recordingsSetting,
+      -- The centre's own switch, else the portal-wide one saved before
+      -- switches were per centre (see recordings.server.ts).
+      COALESCE(
+        (SELECT value FROM PortalSetting
+          WHERE key = ${RECORDINGS_ENABLED_KEY} || ':' || (SELECT centreId FROM User WHERE id = ${studentId})),
+        (SELECT value FROM PortalSetting WHERE key = ${RECORDINGS_ENABLED_KEY})
+      ) AS recordingsSetting,
+      EXISTS (SELECT 1 FROM ClassRecording
+        WHERE centreId = (SELECT centreId FROM User WHERE id = ${studentId}) AND enabled = 1) AS hasRecordings,
       p.element AS petElement,
       p.name AS petName,
       p.rare AS petRare,
@@ -165,7 +174,7 @@ export const getStudentNav = cache(
     /** How to draw the student's pet; null until they have picked an egg. */
     pet: PetLook | null;
     feedbackEnabled: boolean;
-    /** Whether an admin has class recordings switched on for students. */
+    /** Whether the student's centre has class recordings, switched on, to show. */
     recordingsEnabled: boolean;
     suspension: Suspension | null;
     /** Decides the student's scoreboard, gifts and notices. */
@@ -181,7 +190,7 @@ export const getStudentNav = cache(
       pet: petLookOf(row),
       // Open unless an admin closed it, as isFeedbackEnabled reads it.
       feedbackEnabled: row.feedbackSetting !== "false",
-      recordingsEnabled: recordingsSwitchedOn(row.recordingsSetting),
+      recordingsEnabled: !!n(row.hasRecordings) && recordingsSwitchedOn(row.recordingsSetting),
       suspension: row.suspendedAt
         ? { reason: row.suspensionReason ?? "", since: new Date(row.suspendedAt) }
         : null,

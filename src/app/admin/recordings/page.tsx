@@ -1,24 +1,25 @@
+import Link from "next/link";
 import { redirect } from "next/navigation";
+import { headers } from "next/headers";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { dayKey } from "@/lib/check-in";
 import { isWatchable, newerFirst } from "@/lib/recordings";
-import { headers } from "next/headers";
 import {
-  canManageRecordings,
   getRecordingsEnabled,
   getRecordingPrices,
-  importApiEnabled,
   lastImport,
-  recordingsCentre,
+  recordingCentresFor,
+  sharedTokenEnabled,
 } from "@/lib/recordings.server";
-import { UploadForm } from "./upload-form";
 import { SubmitButton } from "@/components/submit-button";
-import { switchRecording, switchRecordings } from "@/lib/actions/recordings";
+import { revokeKey, switchRecording, switchRecordings } from "@/lib/actions/recordings";
+import { UploadForm } from "./upload-form";
 import { PriceForm } from "./price-form";
+import { MakeKeyForm } from "./make-key-form";
 
-const when = (iso: string) =>
-  new Date(iso).toLocaleString("en-GB", {
+const when = (d: string | Date) =>
+  new Date(d).toLocaleString("en-GB", {
     day: "numeric",
     month: "short",
     hour: "2-digit",
@@ -29,31 +30,50 @@ const when = (iso: string) =>
 const shortDay = (day: string) =>
   new Date(`${day}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
 
-export default async function RecordingsAdminPage() {
+export default async function RecordingsAdminPage(props: PageProps<"/admin/recordings">) {
   const session = await auth();
-  if (!(await canManageRecordings(session))) redirect("/admin");
+  const centres = await recordingCentresFor(session);
+  if (centres.length === 0) redirect("/admin");
 
-  const centre = await recordingsCentre();
-  const [recordings, last, prices, featureOn] = await Promise.all([
+  // Everything here is one centre's: its switch, prices, recordings and keys.
+  // An admin of one centre only ever sees theirs; the super admin picks.
+  const asked = (await props.searchParams).centre;
+  const centre = centres.find((c) => c.id === asked) ?? centres[0];
+
+  const [recordings, last, prices, featureOn, teachers] = await Promise.all([
     prisma.classRecording.findMany({
+      where: { centreId: centre.id },
       select: {
         id: true,
         grade: true,
         subject: true,
-        className: true,
         lesson: true,
         day: true,
         startTime: true,
         minutes: true,
         deletesOn: true,
         enabled: true,
+        uploadedBy: { select: { name: true } },
         _count: { select: { purchases: true } },
         purchases: { select: { cost: true } },
       },
     }),
     lastImport(),
-    getRecordingPrices(),
-    getRecordingsEnabled(),
+    getRecordingPrices(centre.id),
+    getRecordingsEnabled(centre.id),
+    // Anyone who teaches at this centre can be given a key.
+    prisma.user.findMany({
+      where: { role: { in: ["TEACHER", "ADMIN"] }, teachingCentres: { some: { centreId: centre.id } } },
+      orderBy: { name: "asc" },
+      select: {
+        id: true,
+        name: true,
+        recordingUploadKeys: {
+          where: { centreId: centre.id, revokedAt: null },
+          select: { id: true, hint: true, createdAt: true, lastUsedAt: true },
+        },
+      },
+    }),
   ]);
   recordings.sort(newerFirst);
 
@@ -64,12 +84,29 @@ export default async function RecordingsAdminPage() {
   return (
     <div className="max-w-5xl">
       <h1 className="mb-1 text-2xl font-bold">Class recordings</h1>
-      <p className="mb-6 max-w-2xl text-sm text-gray-600">
-        Zoom recordings for {centre?.name ?? "YH Ideal Academy"} students, from{" "}
-        <span className="font-medium">recordings.csv</span>. A student sees the recordings of their
-        own form and subject: the latest costs {prices.latest} points, older ones {prices.older}, and
-        each can be watched until Zoom deletes it.
+      <p className="mb-4 max-w-2xl text-sm text-gray-600">
+        Zoom recordings for {centre.name} students. A student sees the recordings of their own form
+        and subject: the latest costs {prices.latest} points, older ones {prices.older}, and each can
+        be watched until Zoom deletes it.
       </p>
+
+      {centres.length > 1 && (
+        <nav className="mb-6 flex flex-wrap gap-2 text-sm" aria-label="Centre">
+          {centres.map((c) => (
+            <Link
+              key={c.id}
+              href={`/admin/recordings?centre=${c.id}`}
+              className={`rounded-full border px-3 py-1 ${
+                c.id === centre.id
+                  ? "border-sky-600 bg-sky-600 text-white"
+                  : "border-gray-300 bg-white text-gray-700 hover:bg-gray-50"
+              }`}
+            >
+              {c.name}
+            </Link>
+          ))}
+        </nav>
+      )}
 
       <section
         className={`mb-6 flex flex-wrap items-center justify-between gap-4 rounded-lg border p-4 ${
@@ -78,16 +115,16 @@ export default async function RecordingsAdminPage() {
       >
         <div>
           <h2 className="font-medium">
-            Recording exchange is{" "}
+            Recording exchange at {centre.name} is{" "}
             <span className={featureOn ? "text-emerald-700" : "text-rose-700"}>{featureOn ? "ON" : "OFF"}</span>
           </h2>
           <p className="text-sm text-gray-600">
             {featureOn
-              ? "Students see the Recordings page and can exchange points to watch."
+              ? "Students see the Recordings page (once there are recordings) and can exchange points to watch."
               : "Students do not see the Recordings page at all - not even recordings they already paid for. Nothing is lost: switching back on restores everything."}
           </p>
         </div>
-        <form action={switchRecordings.bind(null, !featureOn)}>
+        <form action={switchRecordings.bind(null, centre.id, !featureOn)}>
           <SubmitButton
             pendingText="Switching…"
             className={`rounded-md px-4 py-2 text-sm font-medium text-white ${
@@ -101,33 +138,93 @@ export default async function RecordingsAdminPage() {
 
       <section className="mb-6 rounded-lg border border-gray-200 bg-white p-4">
         <h2 className="mb-3 font-medium">Points per recording</h2>
-        <PriceForm prices={prices} />
+        <PriceForm prices={prices} centreId={centre.id} />
+      </section>
+
+      <section className="mb-6 rounded-lg border border-gray-200 bg-white p-4 text-sm">
+        <h2 className="mb-1 font-medium">Teachers&apos; upload keys</h2>
+        <p className="mb-3 text-xs text-gray-500">
+          Each teacher records on their own Zoom account and sends their recordings.csv to the
+          import address with their own key. What a key sends goes to {centre.name}&apos;s students,
+          marked as that teacher&apos;s. Making a new key replaces the teacher&apos;s old one; revoking
+          stops it at once.
+        </p>
+        <ul className="mb-4 divide-y divide-gray-100 rounded-md border border-gray-200">
+          {teachers.map((t) => {
+            const key = t.recordingUploadKeys[0];
+            return (
+              <li key={t.id} className="flex flex-wrap items-center justify-between gap-2 px-3 py-2">
+                <span className="font-medium">{t.name}</span>
+                {key ? (
+                  <span className="flex items-center gap-3 text-xs text-gray-600">
+                    <span>
+                      Key …{key.hint} · made {when(key.createdAt)} ·{" "}
+                      {key.lastUsedAt ? `last used ${when(key.lastUsedAt)}` : "not used yet"}
+                    </span>
+                    <form action={revokeKey.bind(null, key.id)}>
+                      <SubmitButton pendingText="Revoking…" className="text-rose-700 hover:underline">
+                        Revoke
+                      </SubmitButton>
+                    </form>
+                  </span>
+                ) : (
+                  <span className="text-xs text-gray-400">No key</span>
+                )}
+              </li>
+            );
+          })}
+          {teachers.length === 0 && (
+            <li className="px-3 py-2 text-xs text-gray-500">
+              No staff work at {centre.name} yet. Give a teacher this centre on the Staff page first.
+            </li>
+          )}
+        </ul>
+        {teachers.length > 0 && (
+          <MakeKeyForm centreId={centre.id} teachers={teachers.map((t) => ({ id: t.id, name: t.name }))} />
+        )}
+        <p className="mt-4 mb-1 text-xs text-gray-500">How a teacher sends their file:</p>
+        <pre className="overflow-x-auto rounded bg-gray-50 p-2 text-xs text-gray-800">
+          {[
+            `curl -X POST ${apiUrl} \\`,
+            `  -H "Authorization: Bearer <their key>" \\`,
+            `  -H "Content-Type: text/csv" \\`,
+            `  --data-binary @recordings.csv`,
+          ].join("\n")}
+        </pre>
+        {sharedTokenEnabled() && (
+          <p className="mt-2 text-xs text-gray-500">
+            The shared RECORDINGS_IMPORT_TOKEN also still works, and files what it sends under YH
+            Ideal Academy.
+          </p>
+        )}
       </section>
 
       <div className="mb-6 grid gap-4 md:grid-cols-2">
         <section className="rounded-lg border border-gray-200 bg-white p-4">
-          <h2 className="mb-1 font-medium">Add recordings</h2>
+          <h2 className="mb-1 font-medium">Add recordings by hand</h2>
           <p className="mb-3 text-xs text-gray-500">
-            Upload recordings.csv, or paste its rows with the header line. New classes are added,
-            ones already here are updated, and none are ever removed - so the whole file or just
-            the newest rows both work.
+            Upload recordings.csv, or paste its rows with the header line, for {centre.name}. New
+            classes are added, ones already here are updated, and none are ever removed - so the
+            whole file or just the newest rows both work.
           </p>
-          <UploadForm />
+          <UploadForm centreId={centre.id} />
         </section>
 
         <section className="rounded-lg border border-gray-200 bg-white p-4 text-sm">
-          <h2 className="mb-1 font-medium">Last import</h2>
+          <h2 className="mb-1 font-medium">Last import, any centre</h2>
           {!last ? (
             <p className="text-gray-500">Nothing imported yet.</p>
           ) : last.ok ? (
             <p className="text-gray-700">
-              {when(last.at)} · {last.source === "api" ? "by API" : "uploaded"} · {last.added} new,{" "}
-              {last.updated} updated
+              {when(last.at)} · {last.source === "api" ? "by API" : "uploaded"}
+              {last.by && ` by ${last.by}`}
+              {last.centre && ` for ${last.centre}`} · {last.added} new, {last.updated} updated
               {last.skipped.length > 0 && `, ${last.skipped.length} skipped`}
             </p>
           ) : (
             <p className="text-rose-700">
-              {when(last.at)} · failed: {last.error}
+              {when(last.at)}
+              {last.by && ` by ${last.by}`} · failed: {last.error}
             </p>
           )}
           {last && last.skipped.length > 0 && (
@@ -138,28 +235,6 @@ export default async function RecordingsAdminPage() {
                 </li>
               ))}
             </ul>
-          )}
-
-          <h2 className="mt-5 mb-1 font-medium">Import API</h2>
-          {importApiEnabled() ? (
-            <>
-              <p className="mb-2 text-xs text-gray-500">
-                On. Another program can send the CSV with the token in RECORDINGS_IMPORT_TOKEN:
-              </p>
-              <pre className="overflow-x-auto rounded bg-gray-50 p-2 text-xs text-gray-800">
-                {[
-                  `curl -X POST ${apiUrl} \\`,
-                  `  -H "Authorization: Bearer <token>" \\`,
-                  `  -H "Content-Type: text/csv" \\`,
-                  `  --data-binary @recordings.csv`,
-                ].join("\n")}
-              </pre>
-            </>
-          ) : (
-            <p className="text-xs text-gray-500">
-              Off. Set RECORDINGS_IMPORT_TOKEN in Vercel to a long random secret to let another
-              program send the CSV to {apiUrl}.
-            </p>
           )}
         </section>
       </div>
@@ -173,6 +248,7 @@ export default async function RecordingsAdminPage() {
               <th className="px-3 py-2">Date</th>
               <th className="px-3 py-2">Length</th>
               <th className="px-3 py-2">Zoom deletes</th>
+              <th className="px-3 py-2">Sent by</th>
               <th className="px-3 py-2 text-right">Exchanges</th>
               <th className="px-3 py-2 text-right">Points</th>
               <th className="px-3 py-2 text-right">Students see it</th>
@@ -198,6 +274,7 @@ export default async function RecordingsAdminPage() {
                     {shortDay(r.deletesOn)}
                     {!live && " (gone)"}
                   </td>
+                  <td className="px-3 py-2 text-gray-600">{r.uploadedBy?.name ?? "—"}</td>
                   <td className="px-3 py-2 text-right">{r._count.purchases}</td>
                   <td className="px-3 py-2 text-right">{r.purchases.reduce((sum, p) => sum + p.cost, 0)}</td>
                   <td className="px-3 py-2 text-right">
@@ -220,8 +297,9 @@ export default async function RecordingsAdminPage() {
             })}
             {recordings.length === 0 && (
               <tr>
-                <td colSpan={8} className="px-3 py-6 text-center text-gray-500">
-                  No recordings yet. They appear here after the first last.
+                <td colSpan={9} className="px-3 py-6 text-center text-gray-500">
+                  No recordings for {centre.name} yet. They appear here once a teacher sends some,
+                  or you add them above.
                 </td>
               </tr>
             )}

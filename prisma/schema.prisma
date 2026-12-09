@@ -76,6 +76,7 @@ model Centre {
   popupAds        PopupAdCentre[]
   accountRequests AccountRequest[]
   recordings      ClassRecording[]
+  uploadKeys      RecordingUploadKey[]
 }
 
 model User {
@@ -161,8 +162,11 @@ model User {
   createdAnnouncements Announcement[] @relation("AnnouncementCreator")
   createdPopupAds      PopupAd[]      @relation("PopupAdCreator")
 
-  studyPet           StudyPet?           @relation("StudentStudyPet")
-  recordingPurchases RecordingPurchase[] @relation("StudentRecordingPurchases")
+  studyPet            StudyPet?            @relation("StudentStudyPet")
+  recordingPurchases  RecordingPurchase[]  @relation("StudentRecordingPurchases")
+  // Staff only - keys for sending recordings in, and what they sent.
+  recordingUploadKeys RecordingUploadKey[] @relation("TeacherUploadKeys")
+  uploadedRecordings  ClassRecording[]     @relation("RecordingUploader")
 
   feedback Feedback[] @relation("StudentFeedback")
 
@@ -721,12 +725,42 @@ model ClassRecording {
   // also a switch for the whole feature, in PortalSetting.
   enabled Boolean @default(true)
 
+  // The teacher whose upload key sent it in, if one did - not set for an
+  // admin's upload or the shared RECORDINGS_IMPORT_TOKEN.
+  uploadedBy   User?   @relation("RecordingUploader", fields: [uploadedById], references: [id], onDelete: SetNull)
+  uploadedById String?
+
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
   purchases RecordingPurchase[]
 
   @@index([centreId, grade, subject])
+}
+
+// A teacher's key for sending their recordings.csv to the import API. Each
+// teacher in a partnership records on their own Zoom account; the key ties
+// what they send to them and to the centre their recordings are for. Only a
+// hash is kept: the key itself is shown once, when it is made.
+model RecordingUploadKey {
+  id String @id @default(cuid())
+
+  teacher   User   @relation("TeacherUploadKeys", fields: [teacherId], references: [id], onDelete: Cascade)
+  teacherId String
+
+  // The centre whose students see what this key sends.
+  centre   Centre @relation(fields: [centreId], references: [id], onDelete: Cascade)
+  centreId String
+
+  tokenHash String @unique // sha256 of the key, hex
+  hint      String // its last four characters, to tell keys apart
+
+  createdAt  DateTime  @default(now())
+  lastUsedAt DateTime?
+  // Revoked keys are kept, so the admin page can still say whose they were.
+  revokedAt  DateTime?
+
+  @@index([teacherId])
 }
 
 // A student exchanging points to watch a recording. Subtracted from the same

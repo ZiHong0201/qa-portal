@@ -3,10 +3,11 @@
 import { useActionState } from "react";
 import { uploadRecordingsCsv } from "@/lib/actions/recordings";
 
-export function UploadForm() {
+export function UploadForm({ centreId }: { centreId: string }) {
   const [state, formAction, pending] = useActionState(uploadRecordingsCsv, {});
   return (
     <form action={formAction} className="flex flex-col gap-2">
+      <input type="hidden" name="centreId" value={centreId} />
       <input
         type="file"
         name="file"

@@ -132,35 +132,41 @@ test uploads locally — image upload features will error without it.
 
 ## Class recordings
 
-YH Ideal Academy students can exchange points to watch a class's Zoom
-recording, watchable until Zoom deletes it. The latest recording of their form
-and subject costs less than older ones; an admin sets both prices on
-`/admin/recordings` (50 and 100 until they do). Every recording belongs to
-the YH Ideal Academy centre.
+Students can exchange points to watch a class's Zoom recording, watchable
+until Zoom deletes it. Each centre's admin runs its recordings on
+`/admin/recordings` (the super admin picks the centre): what the latest and
+older recordings cost (50 and 100 until set), an ON/OFF switch for the whole
+feature, and an On/Off switch on each recording. Off hides from every
+student, including any who already paid, until switched back on. Students
+get a Recordings link once their centre has recordings switched on.
 
-Recordings come in as `recordings.csv`, either way:
+Recordings come in as `recordings.csv`:
 
-- **Upload** it, or paste its rows, at `/admin/recordings` (YH Ideal admins
-  and the super admin).
-- **Send it to the import API** from another program. Set
-  `RECORDINGS_IMPORT_TOKEN` in Vercel to a long random secret, then:
+- **A teacher's upload key.** Teachers record on their own Zoom accounts. An
+  admin makes each teacher a key on `/admin/recordings` (shown once; making
+  another replaces it, revoking stops it at once), and the teacher's program
+  sends the CSV with it:
 
   ```bash
-  curl -X POST https://<portal>/api/recordings/import \
-    -H "Authorization: Bearer <token>" -H "Content-Type: text/csv" \
+  curl -X POST https://www.<portal>/api/recordings/import \
+    -H "Authorization: Bearer <key>" -H "Content-Type: text/csv" \
     --data-binary @recordings.csv
   ```
 
-  The reply is JSON: how many were added, updated and skipped (with why).
-  Without the token set, the API refuses every request.
-  Use the `www.` address: the bare domain redirects, and the redirect drops
-  the `Authorization` header, which reads as "no token arrived".
+  What a key sends goes to the key's centre, marked as that teacher's. The
+  reply is JSON: how many were added, updated and skipped (with why). Use
+  the `www.` address: the bare domain redirects, and the redirect drops the
+  `Authorization` header.
+- **The shared token**, `RECORDINGS_IMPORT_TOKEN` in Vercel, works the same
+  way and files what it sends under YH Ideal Academy.
+- **By hand**: upload or paste the CSV on `/admin/recordings`.
 
 Rows are matched on the Zoom link: new ones are added, existing ones updated,
-and none are removed, so the whole file or only the newest rows both work.
-The CSV needs the columns `date, start, class, form, subject, lesson,
-minutes, zoom_share_link, zoom_deletes_on` (any order; extra columns are
-ignored). `subject` must match a subject in Master Data, ignoring case.
+and none are removed, so the whole file or only the newest rows both work. A
+link already filed under another centre is skipped, never moved. The CSV
+needs the columns `date, start, class, form, subject, lesson, minutes,
+zoom_share_link, zoom_deletes_on` (any order; extra columns are ignored).
+`subject` must match a subject in Master Data, ignoring case.
 
 ## Project layout
 
