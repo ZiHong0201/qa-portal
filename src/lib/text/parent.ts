@@ -57,6 +57,7 @@ export const parentText = defineText({
     tabFees: "Fees",
     tabAccount: "Account",
     installTitle: "Add to your home screen",
+    accountRemoved: "This parent account has been removed by the centre. If you think this is a mistake, please speak to the centre.",
   },
   zh: {
     hello: (name: string) => (name ? `${name}，你好` : "你好"),
@@ -109,5 +110,6 @@ export const parentText = defineText({
     tabFees: "学费",
     tabAccount: "账号",
     installTitle: "添加到主屏幕",
+    accountRemoved: "这个家长账号已被补习中心移除。如果你认为这是错误，请联系补习中心。",
   },
 });

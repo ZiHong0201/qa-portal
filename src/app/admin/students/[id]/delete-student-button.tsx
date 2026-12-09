@@ -16,7 +16,7 @@ export function DeleteStudentButton({
       onSubmit={(e) => {
         if (
           !confirm(
-            `Delete ${studentName}'s account? This permanently removes their login, answer history, and points. This can't be undone.`
+            `Delete ${studentName}'s account? This permanently removes their login, answer history, and points, and the account of any parent who has no other child here. This can't be undone.`
           )
         ) {
           e.preventDefault();
