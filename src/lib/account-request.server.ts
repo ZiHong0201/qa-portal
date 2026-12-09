@@ -2,7 +2,7 @@ import { createHash, randomBytes } from "crypto";
 import bcrypt from "bcryptjs";
 import { z } from "zod";
 import { prisma } from "@/lib/prisma";
-import { mailConfigured, sendMail } from "@/lib/mailer";
+import { MAIL_SETUP_HINT, mailConfigured, sendMail } from "@/lib/mailer";
 import type { Result } from "@/lib/password.server";
 import type { UiLang } from "@/lib/i18n";
 import { authText } from "@/lib/text/auth";
@@ -88,7 +88,7 @@ export async function approveAccountRequest(
   const { centreId } = input;
 
   if (!mailConfigured()) {
-    return { error: "Email is not set up on the server (GMAIL_USER and GMAIL_APP_PASSWORD), so the link to choose a password cannot be sent." };
+    return { error: `Email is not set up on the server (${MAIL_SETUP_HINT}), so the link cannot be sent.` };
   }
 
   const request = await prisma.accountRequest.findUnique({ where: { id: requestId } });

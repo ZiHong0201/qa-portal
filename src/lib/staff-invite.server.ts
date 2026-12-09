@@ -2,7 +2,7 @@ import { createHash, randomBytes } from "crypto";
 import bcrypt from "bcryptjs";
 import type { Role, StaffInvite } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
-import { mailConfigured, sendMail } from "@/lib/mailer";
+import { MAIL_SETUP_HINT, mailConfigured, sendMail } from "@/lib/mailer";
 import { brandForCentreIds, staffLoginPath } from "@/lib/brand.server";
 import { MIN_PASSWORD, type Result } from "@/lib/password.server";
 import { staffInviteEmail } from "@/lib/account-emails";
@@ -68,7 +68,7 @@ export function inviteVisibleTo(visible: string[] | null, invite: StaffInvite): 
  */
 export async function inviteStaff(details: InviteDetails, invitedById: string, origin: string): Promise<Result> {
   if (!mailConfigured()) {
-    return { error: "Email is not set up on the server (GMAIL_USER and GMAIL_APP_PASSWORD), so the invitation cannot be sent." };
+    return { error: `Email is not set up on the server (${MAIL_SETUP_HINT}), so the invitation cannot be sent.` };
   }
   if (await prisma.user.findUnique({ where: { email: details.email }, select: { id: true } })) {
     return { error: "An account with that email already exists." };
@@ -93,7 +93,7 @@ export async function inviteStaff(details: InviteDetails, invitedById: string, o
 /** A fresh link for a waiting invitation, emailed again; the old one stops working. */
 export async function resendInvite(inviteId: string, origin: string): Promise<Result> {
   if (!mailConfigured()) {
-    return { error: "Email is not set up on the server (GMAIL_USER and GMAIL_APP_PASSWORD), so the invitation cannot be sent." };
+    return { error: `Email is not set up on the server (${MAIL_SETUP_HINT}), so the invitation cannot be sent.` };
   }
   const token = randomBytes(32).toString("base64url");
   const invite = await prisma.staffInvite
