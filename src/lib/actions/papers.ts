@@ -63,16 +63,39 @@ async function readUploaded(
   const url = formData.get(`${prefix}Url`);
   const name = formData.get(`${prefix}Name`);
   if (typeof url !== "string" || url === "") return null;
-  if (!isPaperBlobUrl(url)) return `The ${label} upload didn't go through. Choose the file again.`;
-  try {
-    const blob = await head(url, { token: papersBlobToken() });
-    if (blob.contentType !== "application/pdf") return `The ${label} must be a PDF.`;
-    if (blob.size > MAX_PDF_BYTES) return `The ${label} is too big.`;
-    const fileName = typeof name === "string" && name.trim() ? name.trim().slice(0, 200) : "paper.pdf";
-    return { url, name: fileName, size: blob.size };
-  } catch {
-    return `The ${label} upload didn't go through. Choose the file again.`;
+  if (!isPaperBlobUrl(url)) {
+    let where = "an unexpected address";
+    try {
+      where = new URL(url).hostname;
+    } catch {}
+    console.error(`Past paper ${label}: refused an upload stored at ${where}`);
+    return `The ${label} upload didn't go through (it was stored at ${where}). Choose the file again.`;
   }
+
+  // A file can take a moment to be readable after the browser finishes
+  // sending it, so a failed check is tried again before giving up.
+  let lastError: unknown;
+  for (const wait of [0, 800, 2000]) {
+    if (wait) await new Promise((resolve) => setTimeout(resolve, wait));
+    try {
+      const blob = await head(url, { token: papersBlobToken() });
+      if (blob.contentType !== "application/pdf") return `The ${label} must be a PDF.`;
+      if (blob.size > MAX_PDF_BYTES) return `The ${label} is too big.`;
+      const fileName = typeof name === "string" && name.trim() ? name.trim().slice(0, 200) : "paper.pdf";
+      return { url, name: fileName, size: blob.size };
+    } catch (error) {
+      lastError = error;
+    }
+  }
+
+  // Staff are the only ones who see this, so it carries the real reason:
+  // without it a failed upload cannot be told apart from a missing setting.
+  console.error(`Past paper ${label}: could not read back ${new URL(url).pathname}`, lastError);
+  const reason =
+    lastError instanceof Error
+      ? lastError.message.replace(/^Vercel Blob: /, "").slice(0, 200)
+      : "unknown error";
+  return `The ${label} upload didn't go through (${reason}). Choose the file again.`;
 }
 
 /** Removes stored files, quietly: a file already gone is not a failure. */
