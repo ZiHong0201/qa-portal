@@ -18,6 +18,7 @@ import { revokeKey, switchRecording, switchRecordings } from "@/lib/actions/reco
 import { UploadForm } from "./upload-form";
 import { PriceForm } from "./price-form";
 import { MakeKeyForm } from "./make-key-form";
+import { RecordingFilters, type RecordingStatus } from "./recording-filters";
 
 const when = (d: string | Date) =>
   new Date(d).toLocaleString("en-GB", {
@@ -41,8 +42,9 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
 
   // Everything here is one centre's: its switch, prices, recordings and keys.
   // An admin of one centre only ever sees theirs; the super admin picks.
-  const asked = (await props.searchParams).centre;
-  const centre = centres.find((c) => c.id === asked) ?? centres[0];
+  const params = await props.searchParams;
+  const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v) ?? "";
+  const centre = centres.find((c) => c.id === one(params.centre)) ?? centres[0];
 
   const [recordings, last, prices, featureOn, teachers, subjects] = await Promise.all([
     prisma.classRecording.findMany({
@@ -57,6 +59,7 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
         minutes: true,
         deletesOn: true,
         enabled: true,
+        uploadedById: true,
         uploadedBy: { select: { name: true } },
         _count: { select: { purchases: true } },
         purchases: { select: { cost: true } },
@@ -88,6 +91,40 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
   recordings.sort(newerFirst);
 
   const today = dayKey();
+  const statusOf = (r: (typeof recordings)[number]): RecordingStatus =>
+    !isWatchable(r.deletesOn, today) ? "gone" : r.enabled ? "live" : "off";
+
+  // The list's filters, read from the address so a filtered view can be
+  // bookmarked or shared. Each is offered only with values that occur.
+  const filters = {
+    form: one(params.form),
+    subject: one(params.subject),
+    by: one(params.by),
+    status: one(params.status),
+    q: one(params.q).trim(),
+  };
+  const sorted = (values: string[]) => [...new Set(values)].sort((a, b) => a.localeCompare(b, "en", { numeric: true }));
+  const filterOptions = {
+    forms: sorted(recordings.map((r) => r.grade)),
+    subjects: sorted(recordings.map((r) => r.subject)),
+    senders: [
+      ...new Map(
+        recordings.flatMap((r) => (r.uploadedById && r.uploadedBy ? [[r.uploadedById, r.uploadedBy.name] as const] : []))
+      ),
+    ]
+      .map(([id, name]) => ({ id, name }))
+      .sort((a, b) => a.name.localeCompare(b.name)),
+    anyUnsent: recordings.some((r) => !r.uploadedById),
+  };
+  const words = filters.q.toLowerCase().split(/s+/).filter(Boolean);
+  const shown = recordings.filter(
+    (r) =>
+      (!filters.form || r.grade === filters.form) &&
+      (!filters.subject || r.subject === filters.subject) &&
+      (!filters.by || (filters.by === "none" ? !r.uploadedById : r.uploadedById === filters.by)) &&
+      (!filters.status || statusOf(r) === filters.status) &&
+      words.every((w) => `${r.lesson} ${r.day}`.toLowerCase().includes(w))
+  );
   const host = (await headers()).get("host") ?? "<portal address>";
   const apiUrl = `https://${host}/api/recordings/import`;
 
@@ -260,6 +297,14 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
         </section>
       </div>
 
+      <RecordingFilters
+        centreId={centre.id}
+        values={filters}
+        options={filterOptions}
+        shown={shown.length}
+        total={recordings.length}
+      />
+
       <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
         <table className="w-full text-sm">
           <thead className="bg-gray-50 text-left text-xs text-gray-500 uppercase">
@@ -276,7 +321,7 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
             </tr>
           </thead>
           <tbody>
-            {recordings.map((r) => {
+            {shown.map((r) => {
               const live = isWatchable(r.deletesOn, today);
               return (
                 <tr
@@ -316,6 +361,13 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
                 </tr>
               );
             })}
+            {recordings.length > 0 && shown.length === 0 && (
+              <tr>
+                <td colSpan={9} className="px-3 py-6 text-center text-gray-500">
+                  No recordings match these filters.
+                </td>
+              </tr>
+            )}
             {recordings.length === 0 && (
               <tr>
                 <td colSpan={9} className="px-3 py-6 text-center text-gray-500">
