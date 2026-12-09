@@ -1051,6 +1051,10 @@ model AccountRequest {
   // approves it. Null for requests made before centres existed.
   centre   Centre? @relation(fields: [centreId], references: [id], onDelete: SetNull)
   centreId String?
+
+  // The grade they said they are in, by name (as User.grade), likewise only
+  // a starting point. Null for requests made before the form asked.
+  grade String?
 }
 
 enum FeedbackQuestionType {

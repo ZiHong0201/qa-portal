@@ -15,7 +15,8 @@ export async function requestStudentAccount(_prev: Result, formData: FormData): 
     text(formData.get("name")),
     text(formData.get("email")),
     await authLang(),
-    text(formData.get("centreId"))
+    text(formData.get("centreId")),
+    text(formData.get("grade"))
   );
 }
 

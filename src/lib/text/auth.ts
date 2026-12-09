@@ -65,6 +65,9 @@ export const authText = defineText({
     yourCentre: "Your tuition centre",
     chooseCentre: "Choose your centre",
     selectCentre: "Choose the centre you attend.",
+    yourGrade: "Your grade",
+    chooseGrade: "Choose your grade",
+    selectGrade: "Choose your grade.",
     requestAccount: "Request an account",
 
     // From the actions.
@@ -142,6 +145,9 @@ export const authText = defineText({
     yourCentre: "你的补习中心",
     chooseCentre: "选择你的补习中心",
     selectCentre: "请选择你上课的补习中心。",
+    yourGrade: "你的年级",
+    chooseGrade: "选择你的年级",
+    selectGrade: "请选择你的年级。",
     requestAccount: "申请账号",
 
     logInAgain: "请重新登录，再修改密码。",

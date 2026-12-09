@@ -7,6 +7,7 @@ import type { Result } from "@/lib/password.server";
 import type { UiLang } from "@/lib/i18n";
 import { authText } from "@/lib/text/auth";
 import { brandForCentreId } from "@/lib/brand.server";
+import { getGradeNames } from "@/lib/grades";
 import { studentWelcomeEmail } from "@/lib/account-emails";
 import { PORTAL_ORIGIN } from "@/lib/fees";
 
@@ -35,23 +36,28 @@ export async function requestAccount(
   emailInput: string,
   lang: UiLang = "en",
   /** The centre they attend. Required once any centre exists. */
-  centreInput = ""
+  centreInput = "",
+  /** The grade they are in, by name. Required once any grade exists. */
+  gradeInput = ""
 ): Promise<Result> {
   const parsed = requestSchemas[lang].safeParse({ name: nameInput, email: emailInput });
   if (!parsed.success) return { error: parsed.error.issues[0].message };
   const { name, email } = parsed.data;
 
-  const [user, pending, centre, centreCount] = await Promise.all([
+  const [user, pending, centre, centreCount, grades] = await Promise.all([
     prisma.user.findUnique({ where: { email }, select: { id: true } }),
     prisma.accountRequest.count(),
     centreInput ? prisma.centre.findUnique({ where: { id: centreInput }, select: { id: true } }) : null,
     prisma.centre.count(),
+    getGradeNames(),
   ]);
   if (centreCount > 0 && !centre) return { error: authText[lang].selectCentre };
+  if (grades.length > 0 && !grades.includes(gradeInput)) return { error: authText[lang].selectGrade };
   const centreId = centre?.id ?? null;
+  const grade = gradeInput || null;
   if (!user && pending < MAX_PENDING) {
     // Asking twice keeps the first request rather than failing on the unique email.
-    await prisma.accountRequest.upsert({ where: { email }, create: { name, email, centreId }, update: {} });
+    await prisma.accountRequest.upsert({ where: { email }, create: { name, email, centreId, grade }, update: {} });
   }
   return { success: authText[lang].requestSent };
 }
@@ -151,7 +157,14 @@ export async function approveAccountRequest(
       prisma.studentSubject.deleteMany({ where: { studentId } }),
       prisma.user.delete({ where: { id: studentId } }),
       prisma.accountRequest.create({
-        data: { id: request.id, name: request.name, email: request.email, createdAt: request.createdAt, centreId: request.centreId },
+        data: {
+          id: request.id,
+          name: request.name,
+          email: request.email,
+          createdAt: request.createdAt,
+          centreId: request.centreId,
+          grade: request.grade,
+        },
       }),
     ]);
     return { error: `The email could not be sent, so no account was made: ${why}` };

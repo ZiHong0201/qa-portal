@@ -72,7 +72,7 @@ export default async function AccountRequestsPage({
           {requests.map((r) => (
             <RequestRow
               key={r.id}
-              request={{ id: r.id, name: r.name, email: r.email, createdAt: asked(r.createdAt), centreId: r.centreId }}
+              request={{ id: r.id, name: r.name, email: r.email, createdAt: asked(r.createdAt), centreId: r.centreId, grade: r.grade }}
               grades={grades}
               subjects={subjects}
               centres={centres}
