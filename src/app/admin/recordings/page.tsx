@@ -40,7 +40,7 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
   const asked = (await props.searchParams).centre;
   const centre = centres.find((c) => c.id === asked) ?? centres[0];
 
-  const [recordings, last, prices, featureOn, teachers] = await Promise.all([
+  const [recordings, last, prices, featureOn, teachers, subjects] = await Promise.all([
     prisma.classRecording.findMany({
       where: { centreId: centre.id },
       select: {
@@ -74,6 +74,8 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
         },
       },
     }),
+    // For the prompt a teacher's AI works from: the exact names the import matches.
+    prisma.subject.findMany({ orderBy: { name: "asc" }, select: { name: true } }),
   ]);
   recordings.sort(newerFirst);
 
@@ -180,7 +182,12 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
           )}
         </ul>
         {teachers.length > 0 && (
-          <MakeKeyForm centreId={centre.id} teachers={teachers.map((t) => ({ id: t.id, name: t.name }))} />
+          <MakeKeyForm
+            centreId={centre.id}
+            teachers={teachers.map((t) => ({ id: t.id, name: t.name }))}
+            apiUrl={apiUrl}
+            subjects={subjects.map((s) => s.name)}
+          />
         )}
         <p className="mt-4 mb-1 text-xs text-gray-500">How a teacher sends their file:</p>
         <pre className="overflow-x-auto rounded bg-gray-50 p-2 text-xs text-gray-800">
