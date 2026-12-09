@@ -4,6 +4,7 @@ import { useActionState } from "react";
 import Link from "next/link";
 import { acceptStaffInvite } from "@/lib/actions/staff-invite";
 import { FORM_THEMES } from "@/components/form-theme";
+import { LockedEmail } from "@/components/locked-email";
 
 const { field: FIELD, button: BUTTON } = FORM_THEMES.mrtan;
 
@@ -31,10 +32,7 @@ export function StaffInviteForm({ token, email }: { token: string; email: string
           {state.error}
         </p>
       )}
-      <label className="flex flex-col gap-1.5 text-sm font-medium text-slate-700">
-        Email
-        <input value={email} readOnly autoComplete="username" className={`${FIELD} bg-slate-50 text-slate-600`} />
-      </label>
+      <LockedEmail label="Email" email={email} />
       <label className="flex flex-col gap-1.5 text-sm font-medium text-slate-700">
         Choose a password
         <input name="password" type="password" required minLength={8} autoComplete="new-password" className={FIELD} />
