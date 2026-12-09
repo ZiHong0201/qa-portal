@@ -12,7 +12,7 @@ export type Promotion = { months: number; priceSen: number };
 export type Band = { key: string; label: string; grades: string[] };
 
 export const BANDS: Band[] = [
-  { key: "G6", label: "Grade 6", grades: ["Grade 6"] },
+  { key: "G6", label: "Year 6", grades: ["Year 6"] },
   { key: "F13", label: "Form 1 - Form 3", grades: ["Form 1", "Form 2", "Form 3"] },
   { key: "F45", label: "Form 4 - Form 5", grades: ["Form 4", "Form 5"] },
 ];

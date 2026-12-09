@@ -5,7 +5,7 @@ import { defineText } from "@/lib/i18n";
 export const papersText = defineText({
   en: {
     backHome: "Home",
-    papers: "Past Papers",
+    papers: "Library",
     intro: "Past-year exam papers your teacher has shared. Try one under exam conditions, then check your answers.",
     notSetUp:
       "Your grade and subjects haven't been set yet. Ask your teacher to set them before you can see your papers.",
@@ -20,7 +20,7 @@ export const papersText = defineText({
   },
   zh: {
     backHome: "首页",
-    papers: "历年试卷",
+    papers: "资料库",
     intro: "老师分享的历年考试试卷。先在考试的状态下做一份，再对答案。",
     notSetUp: "你的年级和科目还没有设定。请先让老师帮你设定，才能看到你的试卷。",
     all: "全部",
