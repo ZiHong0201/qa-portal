@@ -133,8 +133,9 @@ test uploads locally — image upload features will error without it.
 ## Class recordings
 
 YH Ideal Academy students can exchange points to watch a class's Zoom
-recording: 50 points for the latest recording of their form and subject, 100
-for older ones, watchable until Zoom deletes it. Every recording belongs to
+recording, watchable until Zoom deletes it. The latest recording of their form
+and subject costs less than older ones; an admin sets both prices on
+`/admin/recordings` (50 and 100 until they do). Every recording belongs to
 the YH Ideal Academy centre.
 
 Recordings come in as `recordings.csv`, either way:

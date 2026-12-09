@@ -2,15 +2,17 @@ import { redirect } from "next/navigation";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { dayKey } from "@/lib/check-in";
-import { isWatchable, newerFirst, LATEST_RECORDING_COST, OLDER_RECORDING_COST } from "@/lib/recordings";
+import { isWatchable, newerFirst } from "@/lib/recordings";
 import { headers } from "next/headers";
 import {
   canManageRecordings,
+  getRecordingPrices,
   importApiEnabled,
   lastImport,
   recordingsCentre,
 } from "@/lib/recordings.server";
 import { UploadForm } from "./upload-form";
+import { PriceForm } from "./price-form";
 
 const when = (iso: string) =>
   new Date(iso).toLocaleString("en-GB", {
@@ -29,7 +31,7 @@ export default async function RecordingsAdminPage() {
   if (!(await canManageRecordings(session))) redirect("/admin");
 
   const centre = await recordingsCentre();
-  const [recordings, last] = await Promise.all([
+  const [recordings, last, prices] = await Promise.all([
     prisma.classRecording.findMany({
       select: {
         id: true,
@@ -46,6 +48,7 @@ export default async function RecordingsAdminPage() {
       },
     }),
     lastImport(),
+    getRecordingPrices(),
   ]);
   recordings.sort(newerFirst);
 
@@ -59,9 +62,14 @@ export default async function RecordingsAdminPage() {
       <p className="mb-6 max-w-2xl text-sm text-gray-600">
         Zoom recordings for {centre?.name ?? "YH Ideal Academy"} students, from{" "}
         <span className="font-medium">recordings.csv</span>. A student sees the recordings of their
-        own form and subject: the latest costs {LATEST_RECORDING_COST} points, older ones{" "}
-        {OLDER_RECORDING_COST}, and each can be watched until Zoom deletes it.
+        own form and subject: the latest costs {prices.latest} points, older ones {prices.older}, and
+        each can be watched until Zoom deletes it.
       </p>
+
+      <section className="mb-6 rounded-lg border border-gray-200 bg-white p-4">
+        <h2 className="mb-3 font-medium">Points per recording</h2>
+        <PriceForm prices={prices} />
+      </section>
 
       <div className="mb-6 grid gap-4 md:grid-cols-2">
         <section className="rounded-lg border border-gray-200 bg-white p-4">

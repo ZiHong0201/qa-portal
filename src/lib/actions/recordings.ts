@@ -5,7 +5,13 @@ import { auth } from "@/auth";
 import { isSuspended, suspendedError } from "@/lib/suspension";
 import { getUiLang } from "@/lib/i18n.server";
 import { rewardsText } from "@/lib/text/rewards";
-import { canManageRecordings, exchangeRecording, importRecordingsCsv } from "@/lib/recordings.server";
+import {
+  canManageRecordings,
+  exchangeRecording,
+  importRecordingsCsv,
+  saveRecordingPrices,
+} from "@/lib/recordings.server";
+import { MAX_RECORDING_PRICE } from "@/lib/recordings";
 
 export type RecordingExchangeState = { error?: string; success?: string; link?: string };
 
@@ -76,4 +82,31 @@ export async function uploadRecordingsCsv(
       result.skipped.length ? `, ${result.skipped.length} skipped` : ""
     }.`,
   };
+}
+
+/** The admin page's price form: what the latest and older recordings cost. */
+export async function updateRecordingPrices(
+  _prev: { error?: string; success?: string },
+  formData: FormData
+): Promise<{ error?: string; success?: string }> {
+  const session = await auth();
+  if (!(await canManageRecordings(session))) {
+    return { error: "Only the YH Ideal Academy admins can change recording prices." };
+  }
+
+  const read = (key: string) => {
+    const raw = formData.get(key);
+    const n = typeof raw === "string" && raw.trim() !== "" ? Number(raw) : NaN;
+    return Number.isInteger(n) && n >= 0 && n <= MAX_RECORDING_PRICE ? n : null;
+  };
+  const latest = read("latest");
+  const older = read("older");
+  if (latest === null || older === null) {
+    return { error: `Enter whole numbers of points from 0 to ${MAX_RECORDING_PRICE.toLocaleString("en")}.` };
+  }
+
+  await saveRecordingPrices({ latest, older });
+  revalidatePath("/admin/recordings");
+  revalidatePath("/dashboard", "layout");
+  return { success: `Saved: latest ${latest} points, older ${older}.` };
 }

@@ -11,7 +11,10 @@ import {
   newerFirst,
   parseRecordingsCsv,
   recordingCost,
+  DEFAULT_RECORDING_PRICES,
+  MAX_RECORDING_PRICE,
   type ParsedCsv,
+  type RecordingPrices,
 } from "@/lib/recordings";
 
 // ---------------------------------------------------------------------------
@@ -179,6 +182,47 @@ export async function lastImport(): Promise<ImportResult | null> {
 }
 
 // ---------------------------------------------------------------------------
+// Prices, set by an admin on /admin/recordings.
+// ---------------------------------------------------------------------------
+
+const PRICE_KEYS = { latest: "recordings.priceLatest", older: "recordings.priceOlder" } as const;
+
+/** A stored price, or null if it is missing or not a whole number in range. */
+function readPrice(value: string | undefined): number | null {
+  if (value === undefined) return null;
+  const n = Number(value);
+  return Number.isInteger(n) && n >= 0 && n <= MAX_RECORDING_PRICE ? n : null;
+}
+
+/** What recordings cost right now: the admin's prices, or the defaults. */
+export async function getRecordingPrices(): Promise<RecordingPrices> {
+  const rows = await prisma.portalSetting.findMany({
+    where: { key: { in: [PRICE_KEYS.latest, PRICE_KEYS.older] } },
+  });
+  const stored = new Map(rows.map((r) => [r.key, r.value]));
+  return {
+    latest: readPrice(stored.get(PRICE_KEYS.latest)) ?? DEFAULT_RECORDING_PRICES.latest,
+    older: readPrice(stored.get(PRICE_KEYS.older)) ?? DEFAULT_RECORDING_PRICES.older,
+  };
+}
+
+/**
+ * Sets both prices. Only exchanges made from now on pay them: each past
+ * exchange kept the price it was made at.
+ */
+export async function saveRecordingPrices(prices: RecordingPrices): Promise<void> {
+  await prisma.$transaction(
+    (Object.keys(PRICE_KEYS) as (keyof RecordingPrices)[]).map((which) =>
+      prisma.portalSetting.upsert({
+        where: { key: PRICE_KEYS[which] },
+        create: { key: PRICE_KEYS[which], value: String(prices[which]) },
+        update: { value: String(prices[which]) },
+      })
+    )
+  );
+}
+
+// ---------------------------------------------------------------------------
 // What a student sees and buys.
 // ---------------------------------------------------------------------------
 
@@ -228,29 +272,34 @@ function latestIds(all: { id: string; subject: string; day: string; startTime: s
  * The recordings a student can exchange for or watch today, newest first.
  * Ones Zoom has deleted are left out altogether: there is nothing to watch.
  */
-export async function recordingsForStudent(studentId: string): Promise<StudentRecording[]> {
+export async function recordingsForStudent(
+  studentId: string
+): Promise<{ recordings: StudentRecording[]; prices: RecordingPrices }> {
   const student = await loadStudent(studentId);
   const classes = student && classesOf(student);
-  if (!classes) return [];
+  if (!classes) return { recordings: [], prices: DEFAULT_RECORDING_PRICES };
 
-  const all = await prisma.classRecording.findMany({
-    where: classes,
-    select: {
-      id: true,
-      lesson: true,
-      subject: true,
-      day: true,
-      startTime: true,
-      minutes: true,
-      deletesOn: true,
-      shareLink: true,
-      purchases: { where: { studentId }, select: { id: true } },
-    },
-  });
+  const [all, prices] = await Promise.all([
+    prisma.classRecording.findMany({
+      where: classes,
+      select: {
+        id: true,
+        lesson: true,
+        subject: true,
+        day: true,
+        startTime: true,
+        minutes: true,
+        deletesOn: true,
+        shareLink: true,
+        purchases: { where: { studentId }, select: { id: true } },
+      },
+    }),
+    getRecordingPrices(),
+  ]);
   const latest = latestIds(all);
   const today = dayKey();
 
-  return all
+  const recordings = all
     .filter((r) => isWatchable(r.deletesOn, today))
     .sort(newerFirst)
     .map((r) => {
@@ -265,11 +314,12 @@ export async function recordingsForStudent(studentId: string): Promise<StudentRe
         minutes: r.minutes,
         deletesOn: r.deletesOn,
         isLatest,
-        cost: recordingCost(isLatest),
+        cost: recordingCost(isLatest, prices),
         shareLink: purchased ? r.shareLink : null,
         purchased,
       };
     });
+  return { recordings, prices };
 }
 
 /** An exchange turned down for a reason the student should be told. */
@@ -304,11 +354,14 @@ export async function exchangeRecording(
   }
   if (!isWatchable(recording.deletesOn, dayKey())) return { ok: false, reason: "deleted" };
 
-  const siblings = await prisma.classRecording.findMany({
-    where: { centreId: recording.centreId, grade: recording.grade, subject: recording.subject },
-    select: { id: true, subject: true, day: true, startTime: true },
-  });
-  const cost = recordingCost(latestIds(siblings).has(recording.id));
+  const [siblings, prices] = await Promise.all([
+    prisma.classRecording.findMany({
+      where: { centreId: recording.centreId, grade: recording.grade, subject: recording.subject },
+      select: { id: true, subject: true, day: true, startTime: true },
+    }),
+    getRecordingPrices(),
+  ]);
+  const cost = recordingCost(latestIds(siblings).has(recording.id), prices);
 
   try {
     await prisma.$transaction(async (tx) => {
