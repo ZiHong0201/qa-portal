@@ -103,6 +103,12 @@ export default async function AdminStudentsPage({
         <h1 className="text-2xl font-bold">Students</h1>
         <div className="flex items-center gap-2">
           <Link
+            href="/admin/parents"
+            className="rounded-md border border-gray-300 bg-white px-4 py-2 hover:bg-gray-50"
+          >
+            Parents
+          </Link>
+          <Link
             href="/admin/students/requests"
             className="rounded-md border border-gray-300 bg-white px-4 py-2 hover:bg-gray-50"
           >

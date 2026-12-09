@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState } from "react";
 import { addParent, resendParentEmail, resendStudentVerification, unlinkParent } from "@/lib/actions/parents";
 import type { Result } from "@/lib/password.server";
@@ -111,7 +112,9 @@ function ParentItem({ studentId, studentName, parent }: { studentId: string; stu
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="min-w-0 text-sm">
           <p className="font-medium">
-            {parent.name || <span className="italic text-gray-500">Name not given yet</span>}{" "}
+            <Link href={`/admin/parents/${parent.id}`} className="text-sky-700 hover:underline">
+              {parent.name || <span className="italic text-gray-500">Name not given yet</span>}
+            </Link>{" "}
             {parent.verified ? (
               <span className="text-xs font-normal text-green-700">verified</span>
             ) : (

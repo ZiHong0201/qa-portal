@@ -195,7 +195,20 @@ export async function deleteStudent(studentId: string) {
   const { student } = await requireStudentAccess(studentId);
   if (!student) return;
 
+  // A parent whose only child this is has nothing left to see: their account
+  // goes with the student's. Parents with other children keep theirs.
+  const onlyChildOf = (
+    await prisma.parentChild.findMany({
+      where: { studentId },
+      select: { parentId: true, parent: { select: { _count: { select: { children: true } } } } },
+    })
+  )
+    .filter((p) => p.parent._count.children === 1)
+    .map((p) => p.parentId);
+
   await prisma.$transaction([
+    prisma.passwordResetToken.deleteMany({ where: { userId: { in: onlyChildOf } } }),
+    prisma.user.deleteMany({ where: { id: { in: onlyChildOf }, role: "PARENT" } }),
     prisma.submission.deleteMany({ where: { studentId } }),
     prisma.redemption.deleteMany({ where: { studentId } }),
     prisma.pointAdjustment.deleteMany({ where: { studentId } }),
