@@ -4,7 +4,7 @@ import { prisma } from "@/lib/prisma";
 import { checkPasswordThrottled } from "@/lib/login-limit.server";
 import type { Role } from "@/generated/prisma/client";
 
-export const { handlers, auth, signIn, signOut } = NextAuth({
+export const { handlers, auth, signIn, signOut, unstable_update: updateSession } = NextAuth({
   session: { strategy: "jwt" },
   pages: { signIn: "/login" },
   providers: [
@@ -35,11 +35,15 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
     }),
   ],
   callbacks: {
-    jwt({ token, user }) {
+    jwt({ token, user, trigger, session }) {
       if (user) {
         token.id = user.id;
         token.role = user.role;
       }
+      // A renamed account (see /account) carries its new name into the
+      // cookie, so the top bar shows it without logging in again.
+      const name = (session as { user?: { name?: unknown } } | undefined)?.user?.name;
+      if (trigger === "update" && typeof name === "string") token.name = name;
       return token;
     },
     session({ session, token }) {

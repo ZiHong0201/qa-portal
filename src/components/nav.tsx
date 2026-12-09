@@ -111,7 +111,9 @@ export async function Nav() {
   }
 
   // Everyone can change their own password; on a phone it is in the menu.
-  const drawerLinks = [...links, { href: `${base}/account`, label: t.changePassword }];
+  // For a parent it is also where they set their name: "My account".
+  const accountLabel = isParent ? t.myAccount : t.changePassword;
+  const drawerLinks = [...links, { href: `${base}/account`, label: accountLabel }];
 
   // The admin pages are laid out wider than the student ones, so the bar
   // matches whichever it sits above instead of ending short of the content.
@@ -184,7 +186,7 @@ export async function Nav() {
               {balance.toLocaleString()} {t.points}
             </span>
           )}
-          <Link href={`${base}/account`} className="text-gray-500 hover:underline" title={t.changePassword}>
+          <Link href={`${base}/account`} className="text-gray-500 hover:underline" title={accountLabel}>
             {session.user.name}
           </Link>
           {logOut}

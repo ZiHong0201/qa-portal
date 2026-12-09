@@ -21,6 +21,15 @@ export const authText = defineText({
       `Too many wrong passwords. This account is locked for ${minutes} more minute${minutes === 1 ? "" : "s"} - try again then, or use "Forgot password?".`,
 
     changePasswordTitle: "Change password",
+    // A parent's /account: the name we address them by, then the password.
+    myAccountTitle: "My account",
+    yourNameTitle: "How should we address you?",
+    yourNameHelp: "We use this name in emails and messages to you.",
+    name: "Name",
+    saveName: "Save name",
+    nameSaved: "Your name is updated.",
+    enterYourName: "Enter your name.",
+    logInToRename: "Log in again, then try once more.",
     // On first login with a password someone else chose (see /account).
     firstLoginTitle: "Set your own password",
     firstLoginHelp:
@@ -115,6 +124,14 @@ export const authText = defineText({
       `密码错误次数太多，此账号已锁定，请在 ${minutes} 分钟后再试，或使用“忘记密码？”。`,
 
     changePasswordTitle: "修改密码",
+    myAccountTitle: "我的账号",
+    yourNameTitle: "我们该怎么称呼你？",
+    yourNameHelp: "我们会在电邮和讯息中用这个名字称呼你。",
+    name: "姓名",
+    saveName: "保存姓名",
+    nameSaved: "你的姓名已更新。",
+    enterYourName: "请输入你的姓名。",
+    logInToRename: "请重新登录后再试一次。",
     firstLoginTitle: "设定你自己的密码",
     firstLoginHelp: "你是用别人给你的密码登录的。请设定你自己的密码才能继续，不能和原来给你的密码一样。",
     givenPassword: "别人给你的密码",
