@@ -1,9 +1,7 @@
 import Link from "next/link";
 import Form from "next/form";
 import { prisma } from "@/lib/prisma";
-import { GradeEditor } from "./grade-editor";
-import { SubjectEditor } from "./subject-editor";
-import { CentreEditor } from "./centre-editor";
+import { CentreEditor, GradeEditor, StudentListEdits, SubjectEditor } from "./student-list-edits";
 import { auth } from "@/auth";
 import { studentsIn, visibleCentreIds } from "@/lib/permissions";
 import { centresWithin, getCentres } from "@/lib/centres";
@@ -32,6 +30,11 @@ export default async function AdminStudentsPage({
   const visible = await visibleCentreIds(session);
   const isAdminView = visible === null;
   const centres = centresWithin(await getCentres(), visible);
+  // The Centre filter and column only where there is a choice to make: for
+  // the super admin, and for staff with more than one centre. A centre's own
+  // admin sees only that centre's students, so the column would say the same
+  // thing on every row.
+  const showCentre = isAdminView ? centres.length > 0 : centres.length > 1;
 
   const where: Prisma.UserWhereInput = studentsIn(visible);
   const filters: Prisma.UserWhereInput[] = [where];
@@ -99,6 +102,12 @@ export default async function AdminStudentsPage({
       <div className="mb-6 flex items-center justify-between">
         <h1 className="text-2xl font-bold">Students</h1>
         <div className="flex items-center gap-2">
+          <Link
+            href="/admin/parents"
+            className="rounded-md border border-gray-300 bg-white px-4 py-2 hover:bg-gray-50"
+          >
+            Parents
+          </Link>
           <Link
             href="/admin/students/requests"
             className="rounded-md border border-gray-300 bg-white px-4 py-2 hover:bg-gray-50"
@@ -177,7 +186,7 @@ export default async function AdminStudentsPage({
             ))}
           </select>
         </div>
-        {(centres.length > 1 || (isAdminView && centres.length > 0)) && (
+        {showCentre && (
           <div>
             <label className="mb-1 block text-xs font-medium text-gray-500" htmlFor="centre">
               Centre
@@ -229,77 +238,79 @@ export default async function AdminStudentsPage({
         )}
       </Form>
 
-      <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
-        <table className="w-full min-w-max text-left text-sm">
-          <thead>
-            <tr className="border-b border-gray-200 bg-gray-50 text-xs font-medium text-gray-500">
-              <th className="px-4 py-2">Name</th>
-              <th className="px-4 py-2">Email</th>
-              {centres.length > 0 && <th className="px-4 py-2">Centre</th>}
-              <th className="px-4 py-2">Grade</th>
-              <th className="px-4 py-2">Subject</th>
-              <th className="px-4 py-2">Balance</th>
-              <th className="px-4 py-2"></th>
-            </tr>
-          </thead>
-          <tbody>
-            {students.map((s) => (
-              <tr key={s.id} className="border-b border-gray-100 last:border-0">
-                <td className="px-4 py-2 font-medium">
-                  <Link href={`/admin/students/${s.id}`} className="hover:underline">
-                    {s.name}
-                  </Link>
-                  {s.suspendedAt && (
-                    <span
-                      className="ml-2 rounded-full bg-rose-100 px-2 py-0.5 text-xs font-medium text-rose-700"
-                      title={s.suspensionReason ?? undefined}
-                    >
-                      Suspended
-                    </span>
+      <StudentListEdits>
+        <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
+          <table className="w-full min-w-max text-left text-sm">
+            <thead>
+              <tr className="border-b border-gray-200 bg-gray-50 text-xs font-medium text-gray-500">
+                <th className="px-4 py-2">Name</th>
+                <th className="px-4 py-2">Email</th>
+                {showCentre && <th className="px-4 py-2">Centre</th>}
+                <th className="px-4 py-2">Grade</th>
+                <th className="px-4 py-2">Subject</th>
+                <th className="px-4 py-2">Balance</th>
+                <th className="px-4 py-2"></th>
+              </tr>
+            </thead>
+            <tbody>
+              {students.map((s) => (
+                <tr key={s.id} className="border-b border-gray-100 last:border-0">
+                  <td className="px-4 py-2 font-medium">
+                    <Link href={`/admin/students/${s.id}`} className="hover:underline">
+                      {s.name}
+                    </Link>
+                    {s.suspendedAt && (
+                      <span
+                        className="ml-2 rounded-full bg-rose-100 px-2 py-0.5 text-xs font-medium text-rose-700"
+                        title={s.suspensionReason ?? undefined}
+                      >
+                        Suspended
+                      </span>
+                    )}
+                  </td>
+                  <td className="px-4 py-2 text-gray-500">{s.email}</td>
+                  {showCentre && (
+                    <td className="px-4 py-2">
+                      <CentreEditor
+                        studentId={s.id}
+                        centreId={s.centreId}
+                        centres={centres}
+                        allowNone={isAdminView}
+                      />
+                    </td>
                   )}
-                </td>
-                <td className="px-4 py-2 text-gray-500">{s.email}</td>
-                {centres.length > 0 && (
                   <td className="px-4 py-2">
-                    <CentreEditor
+                    <GradeEditor studentId={s.id} grade={s.grade} grades={grades} />
+                  </td>
+                  <td className="px-4 py-2">
+                    <SubjectEditor
                       studentId={s.id}
-                      centreId={s.centreId}
-                      centres={centres}
-                      allowNone={isAdminView}
+                      studentSubjects={s.subjects.map((x) => x.subject)}
+                      subjects={subjects}
                     />
                   </td>
-                )}
-                <td className="px-4 py-2">
-                  <GradeEditor studentId={s.id} grade={s.grade} grades={grades} />
-                </td>
-                <td className="px-4 py-2">
-                  <SubjectEditor
-                    studentId={s.id}
-                    studentSubjects={s.subjects.map((x) => x.subject)}
-                    subjects={subjects}
-                  />
-                </td>
-                <td className="px-4 py-2">{balanceByStudent.get(s.id) ?? 0} pts</td>
-                <td className="px-4 py-2 whitespace-nowrap">
-                  <Link href={`/admin/students/${s.id}`} className="text-blue-600 hover:underline">
-                    View
-                  </Link>{" "}
-                  ·{" "}
-                  <Link
-                    href={`/admin/students/${s.id}/edit`}
-                    className="text-blue-600 hover:underline"
-                  >
-                    Edit
-                  </Link>
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-        {students.length === 0 && (
-          <p className="p-4 text-sm text-gray-500">No students match these filters.</p>
-        )}
-      </div>
+                  <td className="px-4 py-2">{balanceByStudent.get(s.id) ?? 0} pts</td>
+                  <td className="px-4 py-2 whitespace-nowrap">
+                    <Link href={`/admin/students/${s.id}`} className="text-blue-600 hover:underline">
+                      View
+                    </Link>{" "}
+                    ·{" "}
+                    <Link
+                      href={`/admin/students/${s.id}/edit`}
+                      className="text-blue-600 hover:underline"
+                    >
+                      Edit
+                    </Link>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {students.length === 0 && (
+            <p className="p-4 text-sm text-gray-500">No students match these filters.</p>
+          )}
+        </div>
+      </StudentListEdits>
     </div>
   );
 }

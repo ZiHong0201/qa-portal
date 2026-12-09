@@ -4,6 +4,7 @@ import { prisma } from "@/lib/prisma";
 import { themeFor } from "@/components/subject-art";
 import { getUiLang } from "@/lib/i18n.server";
 import { setsText } from "@/lib/text/sets";
+import { viewerBase } from "@/lib/front-door.server";
 
 export default async function StudentSetsPage({
   searchParams,
@@ -12,6 +13,7 @@ export default async function StudentSetsPage({
 }) {
   const { subject: subjectFilter } = await searchParams;
   const session = await auth();
+  const base = await viewerBase();
   const userId = session!.user.id;
   const t = setsText[await getUiLang()];
 
@@ -55,7 +57,7 @@ export default async function StudentSetsPage({
   return (
     <div>
       <Link
-        href="/dashboard"
+        href={`${base}/dashboard`}
         className="text-sm font-medium text-sky-600 hover:text-sky-800 hover:underline"
       >
         &larr; {t.backHome}
@@ -70,7 +72,7 @@ export default async function StudentSetsPage({
       {subjectNames.length > 1 && (
         <div className="mb-6 flex flex-wrap gap-2">
           <Link
-            href="/dashboard/sets"
+            href={`${base}/dashboard/sets`}
             className={`rounded-full border px-3 py-1 text-sm font-medium ${
               activeSubject
                 ? "border-gray-200 bg-white text-gray-600 hover:bg-gray-50"
@@ -84,7 +86,7 @@ export default async function StudentSetsPage({
             return (
               <Link
                 key={name}
-                href={`/dashboard/sets?subject=${encodeURIComponent(name)}`}
+                href={`${base}/dashboard/sets?subject=${encodeURIComponent(name)}`}
                 className={`rounded-full border px-3 py-1 text-sm font-medium ${
                   activeSubject === name
                     ? `border-transparent ${theme.band} ${theme.text}`
@@ -135,7 +137,7 @@ export default async function StudentSetsPage({
             <li key={set.id} className="rounded-lg border border-gray-200 bg-white p-4">
               <div className="flex items-center justify-between gap-4">
                 <div className="min-w-0">
-                  <Link href={`/dashboard/sets/${set.id}`} className="font-medium hover:underline">
+                  <Link href={`${base}/dashboard/sets/${set.id}`} className="font-medium hover:underline">
                     {set.title}
                   </Link>
                   {set.description && <p className="text-sm text-gray-500">{set.description}</p>}

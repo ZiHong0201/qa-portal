@@ -10,18 +10,26 @@ import type { CentreOption } from "@/lib/centres";
  *
  * Held in state, like the other fields on these forms: React resets a form
  * once its action returns, and a refused save should not untick everything.
+ *
+ * A centre's admin is given only their own centres (`mustPick`): they must
+ * tick one, since going to every centre is the super admin's call. With a
+ * single centre it starts ticked.
  */
 export function CentreCheckboxes({
   centres,
   selected = [],
   what,
+  mustPick = false,
 }: {
   centres: CentreOption[];
   selected?: string[];
   /** "gift", "notice" - for the help line. */
   what: string;
+  mustPick?: boolean;
 }) {
-  const [ticked, setTicked] = useState<string[]>(selected);
+  const [ticked, setTicked] = useState<string[]>(
+    selected.length === 0 && mustPick && centres.length === 1 ? [centres[0].id] : selected
+  );
   if (centres.length === 0) return null;
   const toggle = (id: string) =>
     setTicked((now) => (now.includes(id) ? now.filter((x) => x !== id) : [...now, id]));
@@ -43,10 +51,12 @@ export function CentreCheckboxes({
         ))}
       </div>
       <p className="mt-1 text-xs text-gray-500">
-        {ticked.length === 0
-          ? `Shown at every centre. Tick centres to keep this ${what} to them.`
-          : `Shown at the ticked centres only.`}{" "}
-        Students with no centre yet see only what goes to every centre.
+        {mustPick
+          ? `Shown at the ticked centres only. Tick at least one.`
+          : ticked.length === 0
+            ? `Shown at every centre. Tick centres to keep this ${what} to them.`
+            : `Shown at the ticked centres only.`}{" "}
+        {!mustPick && "Students with no centre yet see only what goes to every centre."}
       </p>
     </fieldset>
   );

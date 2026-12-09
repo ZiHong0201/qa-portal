@@ -6,6 +6,7 @@ import { getUiLang } from "@/lib/i18n.server";
 import { studentSimulationScope } from "@/lib/simulations.server";
 import { simulationsText } from "@/lib/text/simulations";
 import { SimulationPlayer } from "./simulation-player";
+import { viewerBase } from "@/lib/front-door.server";
 
 export default async function StudentSimulationPage({
   params,
@@ -14,6 +15,7 @@ export default async function StudentSimulationPage({
 }) {
   const { id } = await params;
   const session = await auth();
+  const base = await viewerBase();
   const t = simulationsText[await getUiLang()];
 
   const scope = await studentSimulationScope(session!.user.id);
@@ -41,7 +43,7 @@ export default async function StudentSimulationPage({
   return (
     <div>
       <Link
-        href={`/dashboard/simulations?subject=${encodeURIComponent(simulation.subject)}`}
+        href={`${base}/dashboard/simulations?subject=${encodeURIComponent(simulation.subject)}`}
         className="text-sm font-medium text-sky-600 hover:text-sky-800 hover:underline"
       >
         &larr; {t.allSubjectSims(simulation.subject)}
@@ -72,7 +74,7 @@ export default async function StudentSimulationPage({
             {more.map((m) => (
               <li key={m.id}>
                 <Link
-                  href={`/dashboard/simulations/${m.id}`}
+                  href={`${base}/dashboard/simulations/${m.id}`}
                   className="block rounded-full border border-sky-200 bg-white px-3 py-1.5 text-sm font-medium text-sky-700 hover:bg-sky-50"
                 >
                   {m.topicCode && <span className="text-gray-500">{m.topicCode} · </span>}

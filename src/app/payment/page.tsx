@@ -3,6 +3,7 @@ import Form from "next/form";
 import { isMonthKey, monthKey, monthLabel, periodLabel, rm, shiftMonth } from "@/lib/fees";
 import { getReceipts } from "@/lib/fees.server";
 import { mailConfigured } from "@/lib/mailer";
+import { guardFeesPage } from "@/app/payment/guard";
 
 /** Receipts made in a month, newest first, with what was received. */
 export default async function ReceiptsPage({
@@ -10,6 +11,7 @@ export default async function ReceiptsPage({
 }: {
   searchParams: Promise<{ month?: string; q?: string }>;
 }) {
+  await guardFeesPage();
   const params = await searchParams;
   const month = isMonthKey(params.month) ? params.month : monthKey();
   const q = (params.q ?? "").trim();
@@ -39,8 +41,8 @@ export default async function ReceiptsPage({
     <div>
       {!mailConfigured() && (
         <p className="mb-4 rounded-md border border-amber-300 bg-amber-50 px-3 py-2 text-sm text-amber-900">
-          Email is not set up on this server yet, so receipts are saved but not sent. Add GMAIL_USER and
-          GMAIL_APP_PASSWORD to the Vercel project, then use &ldquo;Send again&rdquo; on each receipt.
+          Email is not set up on this server yet, so receipts are saved but not sent. Add RESEND_API_KEY (or
+          GMAIL_USER and GMAIL_APP_PASSWORD) to the Vercel project, then use &ldquo;Send again&rdquo; on each receipt.
         </p>
       )}
 

@@ -1,0 +1,196 @@
+// Pure class-recording rules: prices, who may watch what and until when, and
+// reading recordings.csv. No Prisma, so client components can import the
+// numbers. Queries and the import live in recordings.server.ts.
+
+/**
+ * What recordings cost, in points. Set by an admin on /admin/recordings and
+ * stored in PortalSetting; these are the prices until they first do.
+ */
+export type RecordingPrices = {
+  /** The newest recording of a class - the one a student most likely missed. */
+  latest: number;
+  /** Any older recording of the class. */
+  older: number;
+};
+
+export const DEFAULT_RECORDING_PRICES: RecordingPrices = { latest: 50, older: 100 };
+
+/** The most a recording can be set to cost - far past any sensible price. */
+export const MAX_RECORDING_PRICE = 100_000;
+
+/**
+ * The switch for the whole feature, in PortalSetting. Off hides the
+ * Recordings page and link from every student, including recordings they
+ * already paid for, until it is switched back on. On unless set to "false".
+ * Here rather than in recordings.server.ts so the nav's query can read it.
+ */
+export const RECORDINGS_ENABLED_KEY = "recordings.enabled";
+
+export function recordingsSwitchedOn(stored: string | null | undefined): boolean {
+  return stored !== "false";
+}
+
+/** Where a recording sits among its class's recordings, newest first. */
+export type RecordingOrder = { day: string; startTime: string };
+
+/** Newer first: by day, then by start time on the same day. */
+export function newerFirst(a: RecordingOrder, b: RecordingOrder): number {
+  if (a.day !== b.day) return a.day < b.day ? 1 : -1;
+  if (a.startTime !== b.startTime) return a.startTime < b.startTime ? 1 : -1;
+  return 0;
+}
+
+/** What a recording costs at these prices: the latest of its class, or older. */
+export function recordingCost(isLatest: boolean, prices: RecordingPrices): number {
+  return isLatest ? prices.latest : prices.older;
+}
+
+/**
+ * Whether Zoom still has it. `deletesOn` is the first day it is gone, so a
+ * recording is watchable up to and including the day before. Both are
+ * Malaysian "YYYY-MM-DD" day keys, which compare as plain strings.
+ */
+export function isWatchable(deletesOn: string, today: string): boolean {
+  return today < deletesOn;
+}
+
+/** The portal's grade name for a CSV "form" number: 2 -> "Form 2". */
+export function gradeForForm(form: number): string {
+  return `Form ${form}`;
+}
+
+/** One usable row of recordings.csv, in the portal's terms. */
+export type CsvRecording = {
+  /** Where it sits in the file, counting the header as line 1. */
+  line: number;
+  shareLink: string;
+  grade: string;
+  /** As written in the CSV ("SCIENCE"); matched to a master-data subject by the sync. */
+  subject: string;
+  className: string;
+  lesson: string;
+  day: string;
+  startTime: string;
+  minutes: number;
+  deletesOn: string;
+};
+
+export type ParsedCsv = {
+  rows: CsvRecording[];
+  /** Rows that could not be read, with why, for the admin page. */
+  skipped: { line: number; reason: string }[];
+};
+
+const REQUIRED_COLUMNS = [
+  "date",
+  "start",
+  "class",
+  "form",
+  "subject",
+  "lesson",
+  "minutes",
+  "zoom_share_link",
+  "zoom_deletes_on",
+] as const;
+
+/** Splits CSV text into rows of fields, honouring double-quoted fields. */
+function splitCsv(text: string): string[][] {
+  const rows: string[][] = [];
+  let row: string[] = [];
+  let field = "";
+  let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"' && text[i + 1] === '"') {
+        field += '"';
+        i++;
+      } else if (c === '"') {
+        quoted = false;
+      } else {
+        field += c;
+      }
+    } else if (c === '"') {
+      quoted = true;
+    } else if (c === ",") {
+      row.push(field);
+      field = "";
+    } else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[i + 1] === "\n") i++;
+      row.push(field);
+      rows.push(row);
+      row = [];
+      field = "";
+    } else {
+      field += c;
+    }
+  }
+  if (field !== "" || row.length > 0) {
+    row.push(field);
+    rows.push(row);
+  }
+  return rows.filter((r) => r.some((f) => f.trim() !== ""));
+}
+
+const DAY = /^\d{4}-\d{2}-\d{2}$/;
+const TIME = /^\d{1,2}:\d{2}$/;
+
+/**
+ * Reads recordings.csv. Columns are found by their header names, so adding or
+ * reordering columns in the sheet does not break the sync. A bad row is
+ * skipped and reported rather than failing the whole file.
+ */
+export function parseRecordingsCsv(text: string): ParsedCsv {
+  const [header, ...body] = splitCsv(text.replace(/^﻿/, ""));
+  if (!header) return { rows: [], skipped: [{ line: 1, reason: "The file is empty." }] };
+
+  const names = header.map((h) => h.trim().toLowerCase());
+  const missing = REQUIRED_COLUMNS.filter((c) => !names.includes(c));
+  if (missing.length > 0) {
+    return { rows: [], skipped: [{ line: 1, reason: `Missing column(s): ${missing.join(", ")}.` }] };
+  }
+  const col = (row: string[], name: (typeof REQUIRED_COLUMNS)[number]) =>
+    (row[names.indexOf(name)] ?? "").trim();
+
+  const rows: CsvRecording[] = [];
+  const skipped: ParsedCsv["skipped"] = [];
+  body.forEach((row, i) => {
+    const line = i + 2; // 1-based, after the header
+    const shareLink = col(row, "zoom_share_link");
+    const day = col(row, "date");
+    const startTime = col(row, "start");
+    const deletesOn = col(row, "zoom_deletes_on");
+    const form = Number(col(row, "form"));
+    const minutes = Number(col(row, "minutes"));
+    const subject = col(row, "subject");
+    const lesson = col(row, "lesson");
+    const className = col(row, "class");
+
+    let reason: string | null = null;
+    if (!/^https:\/\/[^\s]+$/.test(shareLink)) reason = "No valid Zoom link.";
+    else if (!DAY.test(day)) reason = "Date is not YYYY-MM-DD.";
+    else if (!TIME.test(startTime)) reason = "Start time is not HH:MM.";
+    else if (!DAY.test(deletesOn)) reason = "Zoom delete date is not YYYY-MM-DD.";
+    else if (!Number.isInteger(form) || form < 1 || form > 6) reason = "Form is not a number from 1 to 6.";
+    else if (!subject) reason = "No subject.";
+    else if (!lesson) reason = "No lesson name.";
+    if (reason) {
+      skipped.push({ line, reason });
+      return;
+    }
+
+    rows.push({
+      line,
+      shareLink,
+      grade: gradeForForm(form),
+      subject,
+      className: className || lesson,
+      lesson,
+      day,
+      startTime: startTime.padStart(5, "0"),
+      minutes: Number.isFinite(minutes) && minutes > 0 ? Math.round(minutes) : 0,
+      deletesOn,
+    });
+  });
+  return { rows, skipped };
+}

@@ -6,14 +6,16 @@ export type LiveAnnouncement = { id: string; message: string };
 
 /**
  * Whose notices to show: one centre's students (null: a student with no
- * centre yet, who sees only what goes to every centre), or "all" for staff,
- * who see everything that is running anywhere.
+ * centre yet, who sees only what goes to every centre), staff of some centres
+ * (what those centres' students see), or "all" for the super admin, who sees
+ * everything that is running anywhere.
  */
-export type NoticeViewer = { centreId: string | null } | "all";
+export type NoticeViewer = { centreId: string | null } | { centreIds: string[] } | "all";
 
 // A notice with no centre rows goes to every centre.
 function shownTo(viewer: NoticeViewer, centreIds: string[]) {
   if (viewer === "all" || centreIds.length === 0) return true;
+  if ("centreIds" in viewer) return centreIds.some((id) => viewer.centreIds.includes(id));
   return viewer.centreId !== null && centreIds.includes(viewer.centreId);
 }
 

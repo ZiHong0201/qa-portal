@@ -1,25 +1,33 @@
-import { randomInt } from "crypto";
-import bcrypt from "bcryptjs";
 import { z } from "zod";
 import { prisma } from "@/lib/prisma";
-import { mailConfigured, sendMail } from "@/lib/mailer";
+import { MAIL_SETUP_HINT, mailConfigured } from "@/lib/mailer";
 import type { Result } from "@/lib/password.server";
 import type { UiLang } from "@/lib/i18n";
 import { authText } from "@/lib/text/auth";
+import { getGradeNames } from "@/lib/grades";
+import {
+  ParentEmailTaken,
+  issueWelcomeLink,
+  linkParentTx,
+  parentEmailProblem,
+  parseParentInput,
+  sendParentEmail,
+  sendStudentWelcome,
+  unknownPasswordHash,
+} from "@/lib/parents.server";
 
-const SITE_NAME = "Mr Tan Exercise Portal";
 /** Waiting requests at once; past this the form quietly stops taking more. */
 const MAX_PENDING = 100;
-// No 0/O, 1/l/I: the password is read off an email and typed in by hand.
-const PASSWORD_ALPHABET = "abcdefghijkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-const PASSWORD_LENGTH = 10;
 
 // One schema per language, so its messages come back in the visitor's.
 const requestSchemaIn = (t: (typeof authText)[UiLang]) =>
-  z.object({
-    name: z.string().trim().min(1, t.enterName).max(100, t.nameTooLong),
-    email: z.string().trim().toLowerCase().email(t.validEmail),
-  });
+  z
+    .object({
+      name: z.string().trim().min(1, t.enterName).max(100, t.nameTooLong),
+      email: z.string().trim().toLowerCase().email(t.validEmail),
+      parentEmail: z.string().trim().toLowerCase().email(t.validParentEmail),
+    })
+    .refine((d) => d.email !== d.parentEmail, { message: t.parentEmailSame });
 const requestSchemas = { en: requestSchemaIn(authText.en), zh: requestSchemaIn(authText.zh) };
 
 /**
@@ -29,36 +37,44 @@ const requestSchemas = { en: requestSchemaIn(authText.en), zh: requestSchemaIn(a
  * English unless told otherwise.
  */
 export async function requestAccount(
-  nameInput: string,
-  emailInput: string,
-  lang: UiLang = "en",
-  /** The centre they attend. Required once any centre exists. */
-  centreInput = ""
+  input: {
+    name: string;
+    email: string;
+    /** The centre they attend. Required once any centre exists. */
+    centreId: string;
+    /** The grade they are in, by name. Required once any grade exists. */
+    grade: string;
+    /** The parent gives their own name when they verify (see /welcome). */
+    parentEmail: string;
+  },
+  lang: UiLang = "en"
 ): Promise<Result> {
-  const parsed = requestSchemas[lang].safeParse({ name: nameInput, email: emailInput });
+  const parsed = requestSchemas[lang].safeParse(input);
   if (!parsed.success) return { error: parsed.error.issues[0].message };
-  const { name, email } = parsed.data;
+  const { name, email, parentEmail } = parsed.data;
 
-  const [user, pending, centre, centreCount] = await Promise.all([
+  const [user, pending, centre, centreCount, grades] = await Promise.all([
     prisma.user.findUnique({ where: { email }, select: { id: true } }),
     prisma.accountRequest.count(),
-    centreInput ? prisma.centre.findUnique({ where: { id: centreInput }, select: { id: true } }) : null,
+    input.centreId ? prisma.centre.findUnique({ where: { id: input.centreId }, select: { id: true } }) : null,
     prisma.centre.count(),
+    getGradeNames(),
   ]);
   if (centreCount > 0 && !centre) return { error: authText[lang].selectCentre };
+  if (grades.length > 0 && !grades.includes(input.grade)) return { error: authText[lang].selectGrade };
   const centreId = centre?.id ?? null;
+  const grade = input.grade || null;
   if (!user && pending < MAX_PENDING) {
     // Asking twice keeps the first request rather than failing on the unique email.
-    await prisma.accountRequest.upsert({ where: { email }, create: { name, email, centreId }, update: {} });
+    await prisma.accountRequest.upsert({
+      where: { email },
+      create: { name, email, centreId, grade, parentEmail },
+      update: {},
+    });
   }
   return { success: authText[lang].requestSent };
 }
 
-export function generatePassword(): string {
-  let out = "";
-  for (let i = 0; i < PASSWORD_LENGTH; i++) out += PASSWORD_ALPHABET[randomInt(PASSWORD_ALPHABET.length)];
-  return out;
-}
 
 const approveSchema = z.object({
   name: z.string().trim().min(1, "Name is required").max(100),
@@ -66,47 +82,73 @@ const approveSchema = z.object({
   subjects: z.array(z.string().trim().min(1)).min(1, "Select at least one subject."),
 });
 
+/** Which emails could not be sent on approval: the accounts are made either way. */
+export type Unsent = "student" | "parent";
+
+export type ApproveResult = { error: string } | { studentId: string; unsent: Unsent[] };
+
 /**
- * Turns a request into a student account with a random password, and emails
- * that password with a link to the portal. If the email cannot be sent the
- * account is taken back out and the request left waiting - an account whose
- * password nobody knows is no use to anyone.
+ * Turns a request into a student account and emails the student a link to
+ * choose their password (/welcome) - the same kind of link "Forgot password?"
+ * sends, lasting a week. No password is ever sent or known to anyone else.
+ *
+ * With a parent, the parent is found by email or their account made, the
+ * student linked to it, and the parent emailed too: the link to verify their
+ * new account, or word that the child has been added to it.
+ *
+ * The accounts are made even when an email cannot be sent: the approver is
+ * told which, and can send it again from the student's page; meanwhile the
+ * parent sees that the child has not verified their account yet.
  */
 export async function approveAccountRequest(
   requestId: string,
   /** centreId is checked against the approver's own centres by the caller. */
-  input: { name: unknown; grade: unknown; subjects: unknown[]; centreId: string | null },
+  input: {
+    name: unknown;
+    grade: unknown;
+    subjects: unknown[];
+    centreId: string | null;
+    parentName: unknown;
+    parentEmail: unknown;
+  },
   portalOrigin: string
-): Promise<Result> {
+): Promise<ApproveResult> {
   const parsed = approveSchema.safeParse(input);
   if (!parsed.success) return { error: parsed.error.issues[0].message };
   const { name, grade, subjects } = parsed.data;
   const { centreId } = input;
 
   if (!mailConfigured()) {
-    return { error: "Email is not set up on the server (GMAIL_USER and GMAIL_APP_PASSWORD), so the password cannot be sent." };
+    return { error: `Email is not set up on the server (${MAIL_SETUP_HINT}), so the link cannot be sent.` };
   }
 
   const request = await prisma.accountRequest.findUnique({ where: { id: requestId } });
   if (!request) return { error: "This request has already been dealt with." };
 
-  const [existing, gradeExists, subjectCount, centreExists] = await Promise.all([
+  const parentInput = parseParentInput(input.parentName, input.parentEmail, request.email);
+  if ("error" in parentInput) return parentInput;
+  const { parent } = parentInput;
+
+  const [existing, gradeExists, subjectCount, centreExists, parentProblem] = await Promise.all([
     prisma.user.findUnique({ where: { email: request.email }, select: { id: true } }),
     prisma.grade.findUnique({ where: { name: grade } }),
     prisma.subject.count({ where: { name: { in: subjects } } }),
     centreId ? prisma.centre.findUnique({ where: { id: centreId }, select: { id: true } }) : true,
+    parent ? parentEmailProblem(parent.email) : null,
   ]);
   if (existing) return { error: "An account with this email already exists. Reject the request instead." };
   if (!centreExists) return { error: "Select a valid centre." };
   if (!gradeExists) return { error: "Select a valid grade." };
   if (subjectCount !== subjects.length) return { error: "Select valid subjects." };
+  if (parentProblem) return { error: parentProblem };
 
-  const password = generatePassword();
-  const passwordHash = await bcrypt.hash(password, 10);
+  // Nobody is told this password, so nobody can log in with it: the student
+  // chooses their own through the link emailed below.
+  const passwordHash = await unknownPasswordHash();
 
-  let studentId: string;
+  let made: { studentId: string; link: { token: string; expiresAt: Date }; parentId: string | null };
   try {
-    studentId = await prisma.$transaction(async (tx) => {
+    made = await prisma.$transaction(async (tx) => {
       // Deleting first means two approvals at once cannot both get through.
       const { count } = await tx.accountRequest.deleteMany({ where: { id: request.id } });
       if (!count) throw new Error("gone");
@@ -122,73 +164,40 @@ export async function approveAccountRequest(
         },
         select: { id: true },
       });
-      return student.id;
+      // The same kind of link as "Forgot password?", lasting a week.
+      const link = await issueWelcomeLink(tx, student.id);
+      const linked = parent ? await linkParentTx(tx, student.id, parent) : null;
+      return { studentId: student.id, link, parentId: linked?.parentId ?? null };
     });
-  } catch {
+  } catch (e) {
+    // Someone made that email a student's or staff's login a moment ago.
+    if (e instanceof ParentEmailTaken && parent) return { error: (await parentEmailProblem(parent.email)) ?? "Try again." };
     return { error: "This request has already been dealt with." };
   }
 
+  const unsent: Unsent[] = [];
   try {
-    await sendAccountEmail(request.email, name, password, portalOrigin, request.createdAt);
+    await sendStudentWelcome(
+      { id: made.studentId, name, email: request.email, centreId },
+      request.createdAt,
+      portalOrigin,
+      made.link
+    );
   } catch (e) {
-    const why = e instanceof Error ? e.message : String(e);
-    console.error("account approval email failed:", why);
-    await prisma.$transaction([
-      prisma.studentSubject.deleteMany({ where: { studentId } }),
-      prisma.user.delete({ where: { id: studentId } }),
-      prisma.accountRequest.create({
-        data: { name: request.name, email: request.email, createdAt: request.createdAt, centreId: request.centreId },
-      }),
-    ]);
-    return { error: `The email could not be sent, so no account was made: ${why}` };
+    console.error("account approval email failed:", e instanceof Error ? e.message : e);
+    unsent.push("student");
   }
-
-  return { success: `Account created for ${name}. Their password has been emailed to ${request.email}.` };
+  if (made.parentId) {
+    try {
+      await sendParentEmail(made.parentId, made.studentId, portalOrigin);
+    } catch (e) {
+      console.error("parent email failed:", e instanceof Error ? e.message : e);
+      unsent.push("parent");
+    }
+  }
+  return { studentId: made.studentId, unsent };
 }
 
 export async function rejectAccountRequest(requestId: string): Promise<void> {
   await prisma.accountRequest.deleteMany({ where: { id: requestId } });
-}
-
-/**
- * The email with the new password. Written to look like a note from a person
- * rather than a sign-up template: a password plus a big "log in" button in a
- * styled card is what phishing looks like, and spam filters treat it so. So
- * the layout is plain paragraphs, the student's name is in the subject, the
- * link is shown as the address it goes to, and it says when they asked.
- */
-async function sendAccountEmail(to: string, name: string, password: string, origin: string, askedAt: Date) {
-  const link = `${origin}/login`;
-  const changeLink = `${origin}/account`;
-  const asked = askedAt.toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "Asia/Kuala_Lumpur" });
-  const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-  const p = (html: string) => `<p style="margin:0 0 14px">${html}</p>`;
-  await sendMail({
-    to,
-    fromName: SITE_NAME,
-    subject: `${name}, your ${SITE_NAME} account`,
-    text: [
-      `Hi ${name},`,
-      "",
-      `You asked for an account on ${SITE_NAME} on ${asked}. Mr Tan has set it up for you.`,
-      "",
-      `Log in at: ${link}`,
-      `Email: ${to}`,
-      `Password: ${password}`,
-      "",
-      `Please change this password to one of your own after you log in: click your name at the top of the page, or go to ${changeLink}`,
-      "",
-      "If you did not ask for this account, you can ignore this email.",
-      "",
-      SITE_NAME,
-    ].join("\n"),
-    html: `<!doctype html><html><body style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#111">
-${p(`Hi ${esc(name)},`)}
-${p(`You asked for an account on ${SITE_NAME} on ${esc(asked)}. Mr Tan has set it up for you.`)}
-${p(`Log in at: <a href="${esc(link)}">${esc(link)}</a><br>Email: ${esc(to)}<br>Password: <span style="font-family:Consolas,Menlo,monospace">${esc(password)}</span>`)}
-${p(`Please change this password to one of your own after you log in: click your name at the top of the page, or go to <a href="${esc(changeLink)}">${esc(changeLink)}</a>`)}
-${p("If you did not ask for this account, you can ignore this email.")}
-<p style="margin:0">${SITE_NAME}</p>
-</body></html>`,
-  });
 }

@@ -6,30 +6,50 @@ import { AdjustmentForm } from "./adjustment-form";
 import { DeleteStudentButton } from "./delete-student-button";
 import { ClearAnswersButton } from "./clear-answers-button";
 import { SuspensionPanel } from "./suspension-panel";
+import { ParentsPanel } from "./parents-panel";
 import { auth } from "@/auth";
-import { currentVisibleStudentsWhere, isAdmin } from "@/lib/permissions";
+import type { Session } from "next-auth";
+import { currentVisibleStudentsWhere, hiddenActorIds, HIDDEN_ACTOR_NAME, isAdmin } from "@/lib/permissions";
 
 export default async function AdminStudentDetailPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ id: string }>;
+  searchParams: Promise<{ parentUnsent?: string }>;
 }) {
-  const { id } = await params;
+  const [{ id }, { parentUnsent }] = await Promise.all([params, searchParams]);
 
   // A teacher opening a student of another centre gets the same 404 as a
   // student who does not exist.
   const student = await prisma.user.findFirst({
     where: { AND: [{ id }, await currentVisibleStudentsWhere()] },
-    include: { subjects: true, centre: { select: { name: true } } },
+    include: {
+      subjects: true,
+      centre: { select: { name: true } },
+      parents: {
+        orderBy: { createdAt: "asc" },
+        select: {
+          parent: {
+            select: { id: true, name: true, email: true, verifiedAt: true, _count: { select: { children: true } } },
+          },
+        },
+      },
+    },
   });
   if (!student) notFound();
 
   const [session, suspendedBy] = await Promise.all([
-    auth(),
+    auth() as Promise<Session>,
     student.suspendedById
       ? prisma.user.findUnique({ where: { id: student.suspendedById }, select: { name: true } })
       : null,
   ]);
+  // Who did what to this student, by name - except the super admin's, which
+  // the centres' staff see only as "Admin".
+  const hidden = await hiddenActorIds(session);
+  const actorName = (id: string | null, name: string | null) =>
+    id !== null && hidden.has(id) ? HIDDEN_ACTOR_NAME : name;
 
   const [balance, adjustments, redemptions, submissions, answerResets] = await Promise.all([
     getStudentBalance(id),
@@ -145,17 +165,36 @@ export default async function AdminStudentDetailPage({
                   year: "numeric",
                   timeZone: "Asia/Kuala_Lumpur",
                 }),
-                by: suspendedBy?.name ?? null,
+                by: actorName(student.suspendedById, suspendedBy?.name ?? null),
               }
             : null
         }
       />
 
-      <div className="mb-6 grid grid-cols-5 gap-3">
+      {parentUnsent && (
+        <p className="mb-4 rounded-md bg-amber-50 px-3 py-2 text-sm text-amber-900">
+          Student account created, but the email to the parent could not be sent. Use &ldquo;Send again&rdquo; below.
+        </p>
+      )}
+      <ParentsPanel
+        studentId={student.id}
+        studentName={student.name}
+        verified={!!student.verifiedAt}
+        parents={student.parents.map(({ parent: p }) => ({
+          id: p.id,
+          name: p.name,
+          email: p.email,
+          verified: !!p.verifiedAt,
+          otherChildren: p._count.children - 1,
+        }))}
+      />
+
+      <div className={`mb-6 grid gap-3 ${balance.recordings > 0 ? "grid-cols-6" : "grid-cols-5"}`}>
         <StatCard label="Earned" value={balance.earned} />
         <StatCard label="Check-in bonus" value={balance.checkInBonus} />
         <StatCard label="Adjustments" value={balance.adjustments} />
         <StatCard label="Redeemed" value={-balance.redeemed} />
+        {balance.recordings > 0 && <StatCard label="Recordings" value={-balance.recordings} />}
         <StatCard label="Balance" value={balance.balance} highlight />
       </div>
 
@@ -226,7 +265,7 @@ export default async function AdminStudentDetailPage({
                 {a.reason && <span className="ml-2 text-gray-500">{a.reason}</span>}
               </div>
               <span className="text-xs text-gray-400">
-                {a.createdBy.name} · {a.createdAt.toLocaleDateString()}
+                {actorName(a.createdById, a.createdBy.name)} · {a.createdAt.toLocaleDateString()}
               </span>
             </li>
           ))}
@@ -253,7 +292,7 @@ export default async function AdminStudentDetailPage({
                   </span>
                 </div>
                 <span className="text-xs text-gray-400">
-                  {r.clearedByName ?? "Unknown"} · {r.ranAt.toLocaleDateString()}
+                  {actorName(r.clearedById, r.clearedByName) ?? "Unknown"} · {r.ranAt.toLocaleDateString()}
                 </span>
               </li>
             ))}

@@ -67,7 +67,9 @@ builds skip it.
 `scripts/migrate-turso.mjs` reads `prisma/migrations/*/migration.sql` in
 order and applies whatever hasn't been applied yet (tracked in a
 `_prisma_migrations` table on Turso, same format Prisma itself uses), so
-it's safe to run repeatedly.
+it's safe to run repeatedly. It also holds a lock while it runs, so the two Vercel
+projects that build from this repo (qa-portal and yh-ideal-payment) can deploy
+at the same moment: the second waits, then finds the migrations already applied.
 
 ## How it works
 
@@ -129,6 +131,44 @@ by Vercel when a Blob store is linked to the project; no manual env var
 setup is needed there. For local dev, pull it with `vercel env pull` (or
 copy it from the Vercel dashboard's Storage tab into `.env`) if you want to
 test uploads locally — image upload features will error without it.
+
+## Class recordings
+
+Students can exchange points to watch a class's Zoom recording, watchable
+until Zoom deletes it. Each centre's admin runs its recordings on
+`/admin/recordings` (the super admin picks the centre): what the latest and
+older recordings cost (50 and 100 until set), an ON/OFF switch for the whole
+feature, and an On/Off switch on each recording. Off hides from every
+student, including any who already paid, until switched back on. Students
+get a Recordings link once their centre has recordings switched on.
+
+Recordings come in as `recordings.csv`:
+
+- **A teacher's upload key.** Teachers record on their own Zoom accounts. An
+  admin makes each teacher a key on `/admin/recordings` (shown once; making
+  another replaces it, revoking stops it at once), and the teacher's program
+  sends the CSV with it:
+
+  ```bash
+  curl -X POST https://www.<portal>/api/recordings/import \
+    -H "Authorization: Bearer <key>" -H "Content-Type: text/csv" \
+    --data-binary @recordings.csv
+  ```
+
+  What a key sends goes to the key's centre, marked as that teacher's. The
+  reply is JSON: how many were added, updated and skipped (with why). Use
+  the `www.` address: the bare domain redirects, and the redirect drops the
+  `Authorization` header.
+- **The shared token**, `RECORDINGS_IMPORT_TOKEN` in Vercel, works the same
+  way and files what it sends under YH Ideal Academy.
+- **By hand**: upload or paste the CSV on `/admin/recordings`.
+
+Rows are matched on the Zoom link: new ones are added, existing ones updated,
+and none are removed, so the whole file or only the newest rows both work. A
+link already filed under another centre is skipped, never moved. The CSV
+needs the columns `date, start, class, form, subject, lesson, minutes,
+zoom_share_link, zoom_deletes_on` (any order; extra columns are ignored).
+`subject` must match a subject in Master Data, ignoring case.
 
 ## Project layout
 

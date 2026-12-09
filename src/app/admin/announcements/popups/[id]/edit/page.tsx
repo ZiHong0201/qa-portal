@@ -3,7 +3,8 @@ import { prisma } from "@/lib/prisma";
 import { PopupForm } from "../../../popup-form";
 import { updatePopupAd } from "@/lib/actions/announcements";
 import { dateToLocalInput } from "@/lib/announcements";
-import { getCentres } from "@/lib/centres";
+import { centresWithin, getCentres } from "@/lib/centres";
+import { canManageCentreKept, currentVisibleCentreIds } from "@/lib/permissions";
 
 export default async function EditPopupAdPage({
   params,
@@ -11,11 +12,14 @@ export default async function EditPopupAdPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const [ad, centres] = await Promise.all([
+  const [ad, allCentres, visible] = await Promise.all([
     prisma.popupAd.findUnique({ where: { id }, include: { centres: true } }),
     getCentres(),
+    currentVisibleCentreIds(),
   ]);
-  if (!ad) notFound();
+  const centres = centresWithin(allCentres, visible);
+  // Not theirs to change: the same 404 as no such thing.
+  if (!ad || !canManageCentreKept(visible, ad.centres.map((c) => c.centreId))) notFound();
 
   return (
     <div className="mx-auto max-w-xl">
@@ -24,6 +28,7 @@ export default async function EditPopupAdPage({
         action={updatePopupAd.bind(null, ad.id)}
         submitLabel="Save changes"
         centres={centres}
+        mustPick={visible !== null}
         initial={{
           title: ad.title ?? "",
           linkUrl: ad.linkUrl ?? "",

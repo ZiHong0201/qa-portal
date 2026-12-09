@@ -8,7 +8,6 @@ import { defineText } from "@/lib/i18n";
 
 export const authText = defineText({
   en: {
-    portalName: "Mr Tan Exercise Portal",
     loginTagline: "Log in to pick up where you left off.",
     noAccount: "No account yet?",
     requestOne: "Request one",
@@ -22,6 +21,21 @@ export const authText = defineText({
       `Too many wrong passwords. This account is locked for ${minutes} more minute${minutes === 1 ? "" : "s"} - try again then, or use "Forgot password?".`,
 
     changePasswordTitle: "Change password",
+    // A parent's /account: the name we address them by, then the password.
+    myAccountTitle: "My account",
+    yourNameTitle: "How should we address you?",
+    yourNameHelp: "We use this name in emails and messages to you.",
+    addressHint: "For example: Mrs Lim, or Madam Tan Mei Ling. You can change it later.",
+    name: "Name",
+    saveName: "Save name",
+    nameSaved: "Your name is updated.",
+    enterYourName: "Enter your name.",
+    logInToRename: "Log in again, then try once more.",
+    // On first login with a password someone else chose (see /account).
+    firstLoginTitle: "Set your own password",
+    firstLoginHelp:
+      "You logged in with a password you were given. Choose your own to carry on - it can't be the one you were given.",
+    givenPassword: "Password you were given",
     // Ends in a space where the language wants one before the name.
     loggedInAs: "Logged in as ",
     withEmail: (email: string) => ` (${email})`,
@@ -41,22 +55,37 @@ export const authText = defineText({
     backToLogin: "Back to log in",
 
     resetTitle: "Choose a new password",
+    welcomeTitle: "Verify your account",
+    welcomeIntro: (name: string) => `Hi ${name}! Your account is approved. Set the password you will log in with to verify it.`,
+    // No name yet: the parent gives it on this page.
+    welcomeIntroParent: (name: string) =>
+      `${name ? `Hi ${name}! ` : ""}Your parent account is ready. Tell us how to address you, and set the password you will log in with to verify it.`,
+    passwordAgain: "Password again",
+    setMyPassword: "Verify my account",
+    welcomeDone: "Your account is verified. Log in with your email and the password you just set.",
     linkWhy: {
-      invalid: "This reset link is not valid. It may have been copied only in part.",
-      expired: "This reset link has expired - links last an hour.",
-      used: "This reset link has already been used, or a newer one has been sent since.",
+      invalid: "This link is not valid. It may have been copied only in part.",
+      expired: "This link has expired.",
+      used: "This link has already been used, or a newer one has been sent since.",
     } as Record<"invalid" | "expired" | "used", string>,
     askNewLink: "Ask for a new link",
     setNewPassword: "Set new password",
 
     requestTitle: "Request an account",
     requestHelp:
-      "Tell us who you are. Once your teacher approves the request, a password is made for you and emailed to this address.",
-    yourName: "Your name",
+      "Tell us who you are. Once your teacher approves the request, we will email you a link to verify your account.",
+    yourName: "Student's name",
+    studentEmail: "Student's email",
     yourCentre: "Your tuition centre",
     chooseCentre: "Choose your centre",
     selectCentre: "Choose the centre you attend.",
+    yourGrade: "Year / Form",
+    chooseGrade: "Choose year / form",
+    selectGrade: "Choose the year / form.",
     requestAccount: "Request an account",
+    parentSection: "Parent's details",
+    parentHelp: "We email your parent too, so they can follow your progress, and they tell us their name when they set up their account. Use their own email, not yours.",
+    parentEmail: "Parent's email",
 
     // From the actions.
     logInAgain: "Log in again, then change your password.",
@@ -76,11 +105,12 @@ export const authText = defineText({
     enterName: "Enter your name.",
     nameTooLong: "That name is too long.",
     validEmail: "Enter a valid email.",
+    validParentEmail: "Enter a valid email for your parent.",
+    parentEmailSame: "Your parent's email must be different from yours.",
     requestSent:
-      "Request sent. Once your teacher approves it, your password will be emailed to you - check the spam folder too.",
+      "Request sent. Once your teacher approves it, you will get an email with a link to verify your account - check the spam folder too.",
   },
   zh: {
-    portalName: "Mr Tan 练习平台",
     loginTagline: "登录，继续上次的进度。",
     noAccount: "还没有账号？",
     requestOne: "申请账号",
@@ -94,6 +124,18 @@ export const authText = defineText({
       `密码错误次数太多，此账号已锁定，请在 ${minutes} 分钟后再试，或使用“忘记密码？”。`,
 
     changePasswordTitle: "修改密码",
+    myAccountTitle: "我的账号",
+    yourNameTitle: "我们该怎么称呼你？",
+    yourNameHelp: "我们会在电邮和讯息中用这个名字称呼你。",
+    addressHint: "例如：林太太、陈美玲女士。以后可以再修改。",
+    name: "姓名",
+    saveName: "保存姓名",
+    nameSaved: "你的姓名已更新。",
+    enterYourName: "请输入你的姓名。",
+    logInToRename: "请重新登录后再试一次。",
+    firstLoginTitle: "设定你自己的密码",
+    firstLoginHelp: "你是用别人给你的密码登录的。请设定你自己的密码才能继续，不能和原来给你的密码一样。",
+    givenPassword: "别人给你的密码",
     loggedInAs: "已登录：",
     withEmail: (email: string) => `（${email}）`,
     fullStop: "",
@@ -112,21 +154,34 @@ export const authText = defineText({
     backToLogin: "返回登录",
 
     resetTitle: "设定新密码",
+    welcomeTitle: "验证你的账号",
+    welcomeIntro: (name: string) => `${name}，你好！你的账号已获批准，请设定登录用的密码来完成验证。`,
+    welcomeIntroParent: (name: string) => `${name ? `${name}，你好！` : ""}你的家长账号已开通。请告诉我们怎么称呼你，并设定登录用的密码来完成验证。`,
+    passwordAgain: "再次输入密码",
+    setMyPassword: "验证账号",
+    welcomeDone: "账号已验证。请用你的电邮和刚设定的密码登录。",
     linkWhy: {
-      invalid: "这个重设链接无效，可能只复制了一部分。",
-      expired: "这个重设链接已过期，链接只有一个小时有效。",
-      used: "这个重设链接已经用过了，或者之后又寄出了新的链接。",
+      invalid: "这个链接无效，可能只复制了一部分。",
+      expired: "这个链接已过期。",
+      used: "这个链接已经用过了，或者之后又寄出了新的链接。",
     },
     askNewLink: "重新申请链接",
     setNewPassword: "设定新密码",
 
     requestTitle: "申请账号",
-    requestHelp: "告诉我们你是谁。老师批准申请后，系统会为你设定密码，并寄到这个电邮。",
-    yourName: "你的名字",
+    requestHelp: "告诉我们你是谁。老师批准申请后，我们会寄一个验证账号的链接到这个电邮。",
+    yourName: "学生姓名",
+    studentEmail: "学生电邮",
     yourCentre: "你的补习中心",
     chooseCentre: "选择你的补习中心",
     selectCentre: "请选择你上课的补习中心。",
+    yourGrade: "年级（Year / Form）",
+    chooseGrade: "选择年级",
+    selectGrade: "请选择年级。",
     requestAccount: "申请账号",
+    parentSection: "家长资料",
+    parentHelp: "我们也会寄电邮给你的家长，让他们可以关注你的进度；家长设定账号时会告诉我们怎么称呼他们。请填家长自己的电邮，不是你的。",
+    parentEmail: "家长电邮",
 
     logInAgain: "请重新登录，再修改密码。",
     resetSent: "如果这个电邮有对应的账号，重设密码的链接已经寄出。请查看收件箱，也别忘了看看垃圾邮件。",
@@ -144,6 +199,8 @@ export const authText = defineText({
     enterName: "请输入你的名字。",
     nameTooLong: "这个名字太长了。",
     validEmail: "请输入有效的电邮。",
-    requestSent: "申请已送出。老师批准后，密码会寄到你的电邮，也记得查看垃圾邮件。",
+    validParentEmail: "请输入家长的有效电邮。",
+    parentEmailSame: "家长的电邮不能和你的一样。",
+    requestSent: "申请已送出。老师批准后，你会收到一封电邮，里面有验证账号的链接，也记得查看垃圾邮件。",
   },
 });

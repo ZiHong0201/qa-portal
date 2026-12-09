@@ -226,8 +226,15 @@ export type FeedbackFilter = {
   quote: boolean | null;
 };
 
-export function listFeedback(filter: FeedbackFilter) {
+/*
+ * The admin-side functions below take a `scope`: the messages this admin may
+ * see (feedbackWithin in src/lib/permissions.ts) - their own centres'
+ * students', or every message for the super admin.
+ */
+
+export function listFeedback(filter: FeedbackFilter, scope: Prisma.FeedbackWhereInput = {}) {
   const where: Prisma.FeedbackWhereInput = {
+    ...scope,
     archivedAt: filter.view === "archived" ? { not: null } : null,
     ...(filter.view === "starred" ? { starredAt: { not: null } } : {}),
     ...(filter.answer ? { answers: { some: filter.answer } } : {}),
@@ -252,26 +259,26 @@ export function listFeedback(filter: FeedbackFilter) {
  * Counted per message, not per student, so one student's three messages
  * count three times.
  */
-export async function ratingSummary() {
+export async function ratingSummary(scope: Prisma.FeedbackWhereInput = {}) {
   const [stars, yes, answered] = await Promise.all([
-    prisma.feedback.aggregate({ _avg: { rating: true }, _count: { rating: true } }),
-    prisma.feedback.count({ where: { wouldRecommend: true } }),
-    prisma.feedback.count({ where: { wouldRecommend: { not: null } } }),
+    prisma.feedback.aggregate({ where: scope, _avg: { rating: true }, _count: { rating: true } }),
+    prisma.feedback.count({ where: { ...scope, wouldRecommend: true } }),
+    prisma.feedback.count({ where: { ...scope, wouldRecommend: { not: null } } }),
   ]);
   return { average: stars._avg.rating, ratings: stars._count.rating, recommendYes: yes, recommendAnswered: answered };
 }
 
 /** Unread and not archived: what the overview card counts. */
-export function unreadFeedbackCount() {
-  return prisma.feedback.count({ where: { readAt: null, archivedAt: null } });
+export function unreadFeedbackCount(scope: Prisma.FeedbackWhereInput = {}) {
+  return prisma.feedback.count({ where: { ...scope, readAt: null, archivedAt: null } });
 }
 
-export async function setFeedbackRead(id: string, read: boolean): Promise<void> {
-  await prisma.feedback.updateMany({ where: { id }, data: { readAt: read ? new Date() : null } });
+export async function setFeedbackRead(id: string, read: boolean, scope: Prisma.FeedbackWhereInput = {}): Promise<void> {
+  await prisma.feedback.updateMany({ where: { ...scope, id }, data: { readAt: read ? new Date() : null } });
 }
 
-export async function markAllFeedbackRead(): Promise<void> {
-  await prisma.feedback.updateMany({ where: { readAt: null }, data: { readAt: new Date() } });
+export async function markAllFeedbackRead(scope: Prisma.FeedbackWhereInput = {}): Promise<void> {
+  await prisma.feedback.updateMany({ where: { ...scope, readAt: null }, data: { readAt: new Date() } });
 }
 
 /**
@@ -279,13 +286,13 @@ export async function markAllFeedbackRead(): Promise<void> {
  * own where clause, not a read beforehand, so a student withdrawing at the
  * same moment cannot be overtaken by the star.
  */
-export async function setFeedbackStarred(id: string, starred: boolean): Promise<Result> {
+export async function setFeedbackStarred(id: string, starred: boolean, scope: Prisma.FeedbackWhereInput = {}): Promise<Result> {
   if (!starred) {
-    await prisma.feedback.updateMany({ where: { id }, data: { starredAt: null } });
+    await prisma.feedback.updateMany({ where: { ...scope, id }, data: { starredAt: null } });
     return {};
   }
   const { count } = await prisma.feedback.updateMany({
-    where: { id, mayQuote: true, archivedAt: null },
+    where: { ...scope, id, mayQuote: true, archivedAt: null },
     data: { starredAt: new Date(), readAt: new Date() },
   });
   if (!count) return { error: "Only messages the student allowed us to quote can be starred." };
@@ -297,15 +304,15 @@ export async function setFeedbackStarred(id: string, starred: boolean): Promise<
  * the export will contain. It also counts as read: an archived message is
  * one the admin has dealt with.
  */
-export async function setFeedbackArchived(id: string, archived: boolean): Promise<void> {
+export async function setFeedbackArchived(id: string, archived: boolean, scope: Prisma.FeedbackWhereInput = {}): Promise<void> {
   if (archived) {
     const now = new Date();
     await prisma.$transaction([
-      prisma.feedback.updateMany({ where: { id }, data: { archivedAt: now, starredAt: null } }),
-      prisma.feedback.updateMany({ where: { id, readAt: null }, data: { readAt: now } }),
+      prisma.feedback.updateMany({ where: { ...scope, id }, data: { archivedAt: now, starredAt: null } }),
+      prisma.feedback.updateMany({ where: { ...scope, id, readAt: null }, data: { readAt: now } }),
     ]);
   } else {
-    await prisma.feedback.updateMany({ where: { id }, data: { archivedAt: null } });
+    await prisma.feedback.updateMany({ where: { ...scope, id }, data: { archivedAt: null } });
   }
 }
 
@@ -317,8 +324,8 @@ const TESTIMONIAL_WHERE: Prisma.FeedbackWhereInput = {
 };
 
 /** How many testimonials the export would hold. */
-export function testimonialCount() {
-  return prisma.feedback.count({ where: TESTIMONIAL_WHERE });
+export function testimonialCount(scope: Prisma.FeedbackWhereInput = {}) {
+  return prisma.feedback.count({ where: { ...scope, ...TESTIMONIAL_WHERE } });
 }
 
 /**
@@ -328,9 +335,9 @@ export function testimonialCount() {
  * name as the credit. mayQuote is checked again here rather than trusted to
  * the star, as the last gate before anything leaves the portal.
  */
-export async function starredTestimonials(): Promise<Testimonial[]> {
+export async function starredTestimonials(scope: Prisma.FeedbackWhereInput = {}): Promise<Testimonial[]> {
   const rows = await prisma.feedback.findMany({
-    where: TESTIMONIAL_WHERE,
+    where: { ...scope, ...TESTIMONIAL_WHERE },
     orderBy: { createdAt: "desc" },
     select: { message: true, creditLine: true, createdAt: true, rating: true },
   });

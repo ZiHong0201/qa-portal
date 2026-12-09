@@ -12,7 +12,16 @@ export function RequestRow({
   centres,
   allowNoCentre,
 }: {
-  request: { id: string; name: string; email: string; createdAt: string; centreId: string | null };
+  request: {
+    id: string;
+    name: string;
+    email: string;
+    createdAt: string;
+    centreId: string | null;
+    grade: string | null;
+    parentName: string | null;
+    parentEmail: string | null;
+  };
   grades: string[];
   subjects: string[];
   centres: CentreOption[];
@@ -76,7 +85,8 @@ export function RequestRow({
               id={`grade-${request.id}`}
               name="grade"
               required
-              defaultValue={grades[0]}
+              // The grade the student chose, while it is still on the list.
+              defaultValue={request.grade && grades.includes(request.grade) ? request.grade : grades[0]}
               className="w-full rounded-md border border-gray-300 px-3 py-2"
             >
               {grades.map((g) => (
@@ -127,12 +137,40 @@ export function RequestRow({
             ))}
           </div>
         </div>
+        {/* The parent's email the student gave, to correct before approving.
+            The name is optional: the parent gives it when they verify. Both
+            left empty: no parent (older requests never asked). */}
+        <div className="flex flex-wrap gap-3">
+          <div className="min-w-48 flex-1">
+            <label className="mb-1 block text-sm font-medium" htmlFor={`parent-name-${request.id}`}>
+              Parent&apos;s name <span className="font-normal text-gray-500">(optional: they give it when they verify)</span>
+            </label>
+            <input
+              id={`parent-name-${request.id}`}
+              name="parentName"
+              defaultValue={request.parentName ?? ""}
+              className="w-full rounded-md border border-gray-300 px-3 py-2"
+            />
+          </div>
+          <div className="min-w-48 flex-1">
+            <label className="mb-1 block text-sm font-medium" htmlFor={`parent-email-${request.id}`}>
+              Parent&apos;s email
+            </label>
+            <input
+              id={`parent-email-${request.id}`}
+              name="parentEmail"
+              type="email"
+              defaultValue={request.parentEmail ?? ""}
+              className="w-full rounded-md border border-gray-300 px-3 py-2"
+            />
+          </div>
+        </div>
         <button
           type="submit"
           disabled={pending}
           className="self-start rounded-md bg-sky-600 px-4 py-2 text-white hover:bg-sky-700 disabled:opacity-50"
         >
-          {pending ? "Approving…" : "Approve and email password"}
+          {pending ? "Approving…" : "Approve and email link"}
         </button>
       </form>
     </div>

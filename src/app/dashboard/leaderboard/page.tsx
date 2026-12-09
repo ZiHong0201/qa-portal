@@ -16,6 +16,7 @@ import { centresWithin, getCentres } from "@/lib/centres";
 import { getUiLang } from "@/lib/i18n.server";
 import { dateLocale, type UiLang } from "@/lib/i18n";
 import { rewardsText } from "@/lib/text/rewards";
+import { viewerBase } from "@/lib/front-door.server";
 
 type BoardText = (typeof rewardsText)["en"]["board"];
 
@@ -42,6 +43,7 @@ function accuracyColor(accuracy: number) {
 // `centre` is for staff, who can look at each centre's board; a student only
 // ever sees their own, whatever the address says.
 function boardHref(
+  base: string,
   form: string | null,
   metric: LeaderboardMetric,
   period: LeaderboardPeriod,
@@ -52,7 +54,7 @@ function boardHref(
   if (metric !== "points") params.set("by", metric);
   // The weekly board is the default, so only the all-time one needs saying.
   if (period === "all") params.set("period", "all");
-  return `/dashboard/leaderboard?${params.toString()}`;
+  return `${base}/dashboard/leaderboard?${params.toString()}`;
 }
 
 /** "Mon 28 Sep" - the day the current week began, for the description. */
@@ -177,6 +179,7 @@ export default async function LeaderboardPage({
   const session = await auth();
   const userId = session!.user.id;
   const staff = isStaff(session);
+  const base = await viewerBase();
   // Staff reach this board from their own nav, and staff pages stay English.
   const lang: UiLang = isStaff(session) ? "en" : await getUiLang();
   const t = rewardsText[lang].board;
@@ -210,7 +213,7 @@ export default async function LeaderboardPage({
   // in one, or a teacher not yet given one.
   const noCentre = allCentres.length > 0 && centreId === null;
   const boardCentre = staff ? centreId : null;
-  const href = (f: string | null, m: LeaderboardMetric, p: LeaderboardPeriod) => boardHref(f, m, p, boardCentre);
+  const href = (f: string | null, m: LeaderboardMetric, p: LeaderboardPeriod) => boardHref(base, f, m, p, boardCentre);
 
   const all = noCentre ? [] : await getStudentStats(period, centreId ?? undefined);
 
@@ -280,7 +283,7 @@ export default async function LeaderboardPage({
         <div className="mb-3 flex flex-wrap items-center gap-2">
           <span className="text-xs font-semibold tracking-wide text-gray-400 uppercase">{t.centre}</span>
           {staffCentres.map((c) => (
-            <Chip key={c.id} href={boardHref(form, metric, period, c.id)} active={centreId === c.id}>
+            <Chip key={c.id} href={boardHref(base, form, metric, period, c.id)} active={centreId === c.id}>
               {c.name}
             </Chip>
           ))}
@@ -411,7 +414,7 @@ export default async function LeaderboardPage({
       {excludedForStreak && (
         <p className="mt-4 rounded-xl border border-gray-200 bg-white p-4 text-sm text-gray-500">
           {t.checkInBefore}
-          <Link href="/dashboard" className="font-medium text-sky-700 hover:underline">
+          <Link href={`${base}/dashboard`} className="font-medium text-sky-700 hover:underline">
             {t.homePage}
           </Link>
           {period === "week" ? t.checkInAfterWeek : t.checkInAfterAll}

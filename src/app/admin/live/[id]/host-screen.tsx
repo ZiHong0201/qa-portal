@@ -23,11 +23,14 @@ export function HostScreen({
   quizId,
   code,
   joinHost,
+  joinUrl,
   qrSvg,
 }: {
   quizId: string;
   code: string;
   joinHost: string;
+  /** The full link players open, code included. */
+  joinUrl: string;
   qrSvg: string;
 }) {
   const { state, offset, refresh } = useLiveState(code, HOST_POLL_MS);
@@ -87,6 +90,7 @@ export function HostScreen({
           </span>
         )}
         <span className="ml-auto flex items-center gap-3 text-sm">
+          <CopyLinkButton url={joinUrl} />
           <button onClick={fullscreen} className="rounded-lg bg-white/10 px-3 py-1.5 hover:bg-white/20">
             Full screen
           </button>
@@ -128,6 +132,68 @@ export function HostScreen({
       </div>
     </div>
   );
+}
+
+/**
+ * Copies the join link, code included, for sending to a class chat when not
+ * everyone is in the room. Some browsers (in-app ones on phones especially)
+ * refuse the clipboard API, so the older copy command is tried next, and
+ * failing both the link is shown in a prompt to copy by hand.
+ */
+function CopyLinkButton({ url }: { url: string }) {
+  const [copied, setCopied] = useState(false);
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  useEffect(() => () => clearTimeout(timer.current), []);
+
+  const copy = async () => {
+    let ok = false;
+    try {
+      await navigator.clipboard.writeText(url);
+      ok = true;
+    } catch {
+      ok = copyWithCommand(url);
+    }
+    if (!ok) {
+      // Some embedded browsers have no prompt either; the link is still in
+      // the button's tooltip and the join details on screen.
+      try {
+        window.prompt("Copy the join link:", url);
+      } catch {}
+      return;
+    }
+    setCopied(true);
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => setCopied(false), 2000);
+  };
+
+  return (
+    <button
+      onClick={() => void copy()}
+      title={url}
+      aria-live="polite"
+      className="rounded-lg bg-white/10 px-3 py-1.5 hover:bg-white/20"
+    >
+      {copied ? "Link copied" : "Copy link"}
+    </button>
+  );
+}
+
+/** The pre-clipboard-API way to copy: select text in a hidden box and copy it. */
+function copyWithCommand(text: string): boolean {
+  const box = document.createElement("textarea");
+  box.value = text;
+  box.setAttribute("readonly", "");
+  box.style.position = "fixed";
+  box.style.opacity = "0";
+  document.body.appendChild(box);
+  box.select();
+  try {
+    return document.execCommand("copy");
+  } catch {
+    return false;
+  } finally {
+    box.remove();
+  }
 }
 
 function Stage({

@@ -21,7 +21,7 @@ const ROLE_OPTIONS = [
     value: "ADMIN",
     label: "Admin",
     blurb:
-      "Everything a teacher can do, plus the gift exchange, announcements, master data, staff accounts, and resetting the portal.",
+      "Everything a teacher can do, in every subject, plus their centres' gift exchange, announcements, feedback and staff accounts.",
   },
 ] as const;
 
@@ -32,16 +32,22 @@ export function StaffForm({
   centres,
   submitLabel,
   roleLocked,
+  centresLocked,
+  allowNoCentre,
 }: {
   action: (prevState: FormState, formData: FormData) => Promise<FormState>;
   initial?: { name: string; email: string; role: string; subjects: string[]; centreIds: string[] };
   /** Every subject in master data, to choose a teacher's from. */
   subjects: string[];
-  /** Every centre in master data, likewise. */
+  /** The centres the person filling this in may give out. */
   centres: CentreOption[];
   submitLabel: string;
   /** Set when the role must not change - the last admin, or yourself. */
   roleLocked?: string;
+  /** Set when the centres must not change - your own account. */
+  centresLocked?: string;
+  /** Whether "no centre" is allowed - the super admin's choice alone. */
+  allowNoCentre?: boolean;
 }) {
   const [state, formAction, pending] = useActionState(action, {});
   const [role, setRole] = useState(initial?.role ?? "TEACHER");
@@ -76,24 +82,33 @@ export function StaffForm({
           defaultValue={initial?.email}
           className="w-full rounded-md border border-gray-300 px-3 py-2"
         />
-        <p className="mt-1 text-xs text-gray-500">This is what they log in with.</p>
-      </div>
-      <div>
-        <label className="mb-1 block text-sm font-medium" htmlFor="password">
-          {isEdit ? "New password (leave blank to keep current)" : "Password"}
-        </label>
-        <input
-          id="password"
-          name="password"
-          type="password"
-          required={!isEdit}
-          minLength={8}
-          className="w-full rounded-md border border-gray-300 px-3 py-2"
-        />
         <p className="mt-1 text-xs text-gray-500">
-          At least 8 characters. Give it to them yourself and ask them to change it.
+          {isEdit
+            ? "This is what they log in with."
+            : "This is what they log in with. The invitation goes here, so check it is right."}
         </p>
       </div>
+      {/* A new account has no password field: its owner chooses one from
+          the invitation link. Editing keeps the way to set one, for when they
+          are locked out and cannot reach their email. */}
+      {isEdit && (
+        <div>
+          <label className="mb-1 block text-sm font-medium" htmlFor="password">
+            New password (leave blank to keep current)
+          </label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            minLength={8}
+            className="w-full rounded-md border border-gray-300 px-3 py-2"
+          />
+          <p className="mt-1 text-xs text-gray-500">
+            At least 8 characters. Give it to them yourself; they will be asked to choose their own
+            when they next log in.
+          </p>
+        </div>
+      )}
 
       <fieldset>
         <legend className="mb-1 block text-sm font-medium">Role</legend>
@@ -160,9 +175,10 @@ export function StaffForm({
         </fieldset>
       )}
 
-      {role === "TEACHER" && (
-        <fieldset>
-          <legend className="mb-1 block text-sm font-medium">Centres they teach at</legend>
+      <fieldset disabled={!!centresLocked}>
+          <legend className="mb-1 block text-sm font-medium">
+            {role === "TEACHER" ? "Centres they teach at" : "Centres they run"}
+          </legend>
           {centres.length === 0 ? (
             <p className="text-sm text-gray-500">No centres in master data yet.</p>
           ) : (
@@ -173,26 +189,35 @@ export function StaffForm({
                     type="checkbox"
                     name="centres"
                     value={c.id}
-                    defaultChecked={initial?.centreIds.includes(c.id)}
+                    // A new account for someone with one centre starts in it.
+                    defaultChecked={
+                      initial ? initial.centreIds.includes(c.id) : !allowNoCentre && centres.length === 1
+                    }
                   />
                   {c.name}
                 </label>
               ))}
             </div>
           )}
-          <p className="mt-1 text-xs text-gray-500">
-            They see, mark and manage only the students of these centres. With none ticked they see
-            no students at all. Students with no centre yet are seen by admins only.
-          </p>
+          {centresLocked ? (
+            <p className="mt-1 text-xs text-amber-700">{centresLocked}</p>
+          ) : (
+            <p className="mt-1 text-xs text-gray-500">
+              They see, mark and manage only the students of these centres
+              {role === "ADMIN" ? ", and run only these centres' gifts, notices, feedback and staff" : ""}.{" "}
+              {allowNoCentre
+                ? "With none ticked they see no students at all. Students with no centre yet are seen by you only."
+                : "Tick at least one."}
+            </p>
+          )}
         </fieldset>
-      )}
 
       <button
         type="submit"
         disabled={pending}
         className="self-start rounded-md bg-sky-600 px-4 py-2 text-white hover:bg-sky-700 disabled:opacity-50"
       >
-        {pending ? (isEdit ? "Saving..." : "Creating...") : submitLabel}
+        {pending ? (isEdit ? "Saving..." : "Sending...") : submitLabel}
       </button>
     </form>
   );

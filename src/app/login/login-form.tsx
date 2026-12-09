@@ -5,19 +5,25 @@ import Link from "next/link";
 import { loginAction } from "@/lib/actions/auth";
 import type { UiLang } from "@/lib/i18n";
 import { authText } from "@/lib/text/auth";
-
-// Solid white rather than translucent: globals.css pins input backgrounds
-// with an unlayered rule, which outranks a Tailwind utility, so a bg-white/80
-// here would silently render opaque anyway.
-const FIELD_CLASS =
-  "w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-slate-900 shadow-sm outline-none transition-all placeholder:text-slate-400 focus:border-sky-400 focus:ring-4 focus:ring-sky-100";
+import type { BrandKey } from "@/lib/brand";
+import { FORM_THEMES } from "@/components/form-theme";
 
 /**
  * The language comes from the page rather than useUiLang(), because the page
  * pins English on the payment site whatever the cookie says.
  */
-export function LoginForm({ callbackUrl, lang }: { callbackUrl: string; lang: UiLang }) {
+export function LoginForm({
+  callbackUrl,
+  lang,
+  theme = "mrtan",
+}: {
+  callbackUrl: string;
+  lang: UiLang;
+  /** Whose colours: YH Ideal's page draws the form in its slate-blue. */
+  theme?: BrandKey;
+}) {
   const t = authText[lang];
+  const th = FORM_THEMES[theme];
   const [state, formAction, pending] = useActionState(loginAction, {});
 
   return (
@@ -39,7 +45,7 @@ export function LoginForm({ callbackUrl, lang }: { callbackUrl: string; lang: Ui
           autoComplete="email"
           placeholder="you@example.com"
           required
-          className={FIELD_CLASS}
+          className={th.field}
         />
       </div>
       <div>
@@ -47,7 +53,7 @@ export function LoginForm({ callbackUrl, lang }: { callbackUrl: string; lang: Ui
           <label className="block text-sm font-semibold text-slate-700" htmlFor="password">
             {t.password}
           </label>
-          <Link href="/forgot-password" className="text-xs font-medium text-sky-700 hover:underline">
+          <Link href="/forgot-password" className={`text-xs ${th.link}`}>
             {t.forgotPassword}
           </Link>
         </div>
@@ -58,13 +64,13 @@ export function LoginForm({ callbackUrl, lang }: { callbackUrl: string; lang: Ui
           autoComplete="current-password"
           placeholder="••••••••"
           required
-          className={FIELD_CLASS}
+          className={th.field}
         />
       </div>
       <button
         type="submit"
         disabled={pending}
-        className="mt-1 rounded-xl bg-gradient-to-r from-sky-600 to-indigo-600 px-4 py-2.5 font-semibold text-white shadow-md transition-all hover:from-sky-500 hover:to-indigo-500 hover:shadow-lg active:scale-[0.98] disabled:opacity-60"
+        className={th.button}
       >
         {pending ? t.loggingIn : t.logIn}
       </button>

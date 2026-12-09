@@ -1,1 +1,1 @@
-export { default } from "../admin-only-layout";
+export { default } from "../super-admin-only-layout";

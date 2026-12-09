@@ -4,7 +4,7 @@ import { prisma } from "@/lib/prisma";
 import { checkPasswordThrottled } from "@/lib/login-limit.server";
 import type { Role } from "@/generated/prisma/client";
 
-export const { handlers, auth, signIn, signOut } = NextAuth({
+export const { handlers, auth, signIn, signOut, unstable_update: updateSession } = NextAuth({
   session: { strategy: "jwt" },
   pages: { signIn: "/login" },
   providers: [
@@ -46,6 +46,8 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       // role until the cookie expires, and a deleted account stays signed in -
       // as the very account that was deleted, even after its email has been
       // given to a new one. No account behind the token means signed out.
+      // The name comes along too, so a rename at /account (saved before
+      // updateSession is called) shows in the top bar straight away.
       const current = await prisma.user.findUnique({
         where: { id: token.id as string },
         select: { role: true, name: true, email: true },

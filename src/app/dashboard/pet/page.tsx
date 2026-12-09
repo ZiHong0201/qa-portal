@@ -19,6 +19,7 @@ import { petText as t } from "@/lib/text/pet";
 import { PetArt } from "@/components/pet-art";
 import { EggPicker } from "./egg-picker";
 import { HatchForm } from "./hatch-form";
+import { viewerBase } from "@/lib/front-door.server";
 
 // How long after hatching the pet page still plays the hatching animation -
 // long enough to survive the page re-rendering after the form, short enough
@@ -32,6 +33,7 @@ function hatchedRecently(hatchedAt: Date | null): boolean {
 export default async function PetPage() {
   const session = await auth();
   if (session?.user.role !== "STUDENT") redirect("/dashboard");
+  const base = await viewerBase();
 
   const today = dayKey();
   const row = await getPetRow(session.user.id);
@@ -60,7 +62,7 @@ export default async function PetPage() {
               <p className="mt-1 text-sm text-gray-500">{t.eggHow}</p>
               <ProgressBar fraction={row.growth / STAGE_GROWTH.hatchling} />
               <Link
-                href="/dashboard/sets"
+                href={`${base}/dashboard/sets`}
                 className="mt-5 inline-block rounded-xl bg-sky-600 px-5 py-2.5 font-semibold text-white hover:bg-sky-700"
               >
                 {t.practise}
@@ -146,7 +148,7 @@ export default async function PetPage() {
       <div className="flex flex-wrap items-center justify-between gap-3 px-1">
         <p className="max-w-xs text-xs text-gray-500">{t.howItWorks}</p>
         <Link
-          href="/dashboard/sets"
+          href={`${base}/dashboard/sets`}
           className="rounded-xl bg-sky-600 px-5 py-2.5 font-semibold text-white hover:bg-sky-700"
         >
           {t.practise}
