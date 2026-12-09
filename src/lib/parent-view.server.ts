@@ -1,7 +1,7 @@
 import { prisma } from "@/lib/prisma";
 import { getStudentBalance } from "@/lib/points";
 import { getCheckInState } from "@/lib/check-in.server";
-import { weekStartKey } from "@/lib/check-in";
+import { dayKey, weekStartKey } from "@/lib/check-in";
 
 // What a parent sees of each child at /parent. Read-only, and only ever for
 // a child linked to the parent asking (see childOf): the same figures the
@@ -47,8 +47,24 @@ export type ChildProgress = {
   currentStreak: number;
   longestStreak: number;
   daysThisWeek: number;
+  /** Monday to Sunday of this week, Malaysian time: which days they checked in. */
+  week: WeekDay[];
   recent: RecentAnswer[];
 };
+
+export type WeekDay = { day: string; checkedIn: boolean; today: boolean; future: boolean };
+
+/** This week's seven days, Monday first, marked with the days in `checkedIn`. */
+function weekOf(checkedIn: Set<string>): WeekDay[] {
+  const today = dayKey();
+  const monday = new Date(`${weekStartKey(today)}T00:00:00Z`);
+  return Array.from({ length: 7 }, (_, i) => {
+    const d = new Date(monday);
+    d.setUTCDate(d.getUTCDate() + i);
+    const day = d.toISOString().slice(0, 10);
+    return { day, checkedIn: checkedIn.has(day), today: day === today, future: day > today };
+  });
+}
 
 /** The children linked to this parent, oldest link first. */
 export async function childIdsOf(parentId: string): Promise<string[]> {
@@ -113,7 +129,7 @@ export async function getChildProgress(studentId: string, recentCount = 10): Pro
     getStudentBalance(studentId),
     getCheckInState(studentId),
     prisma.checkIn.aggregate({ where: { studentId }, _max: { streak: true } }),
-    prisma.checkIn.count({ where: { studentId, day: { gte: weekStartKey() } } }),
+    prisma.checkIn.findMany({ where: { studentId, day: { gte: weekStartKey() } }, select: { day: true } }),
     prisma.submission.findMany({
       where: { studentId },
       orderBy: { createdAt: "desc" },
@@ -174,7 +190,8 @@ export async function getChildProgress(studentId: string, recentCount = 10): Pro
     awaitingMarking: pending,
     currentStreak: checkIn.currentStreak,
     longestStreak: longest._max.streak ?? 0,
-    daysThisWeek: week,
+    daysThisWeek: week.length,
+    week: weekOf(new Set(week.map((w) => w.day))),
     recent: recent.map((r) => ({
       setId: r.question.questionSet.id,
       setTitle: r.question.questionSet.title,
