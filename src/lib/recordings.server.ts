@@ -1,4 +1,4 @@
-import { timingSafeEqual } from "crypto";
+import { createHash, timingSafeEqual } from "crypto";
 import { prisma } from "@/lib/prisma";
 import { Prisma } from "@/generated/prisma/client";
 import type { Session } from "next-auth";
@@ -50,21 +50,38 @@ export async function canManageRecordings(session: Session | null): Promise<bool
   return !!centre && visible.includes(centre.id);
 }
 
-/** Whether the import API has a token to check against. */
-export function importApiEnabled(): boolean {
-  return !!process.env.RECORDINGS_IMPORT_TOKEN;
+/**
+ * A token as typed, without what tends to come along when it is copied: spaces
+ * and line breaks at either end, and quotes around it.
+ */
+function cleanToken(raw: string | undefined | null): string {
+  return (raw ?? "").trim().replace(/^(["'])(.*)\1$/, "$2").trim();
 }
 
+/** Whether the import API has a token to check against. */
+export function importApiEnabled(): boolean {
+  return cleanToken(process.env.RECORDINGS_IMPORT_TOKEN) !== "";
+}
+
+export type TokenCheck = "ok" | "missing" | "malformed" | "wrong";
+
 /**
- * Whether a request carries the import token, as `Authorization: Bearer ...`.
- * Compared in constant time, so the answer's timing gives nothing away.
+ * Whether a request carries the import token - and if not, what was wrong, so
+ * the sender's error says whether the token never arrived (typically the
+ * redirect from the address without www, which drops the header) or arrived
+ * and did not match.
+ *
+ * Expects `Authorization: Bearer <token>`, "Bearer" in any case. Compared as
+ * hashes in constant time, so the answer's timing gives nothing away.
  */
-export function hasImportToken(authorization: string | null): boolean {
-  const token = process.env.RECORDINGS_IMPORT_TOKEN;
-  if (!token || !authorization) return false;
-  const given = Buffer.from(authorization);
-  const wanted = Buffer.from(`Bearer ${token}`);
-  return given.length === wanted.length && timingSafeEqual(given, wanted);
+export function checkImportToken(authorization: string | null): TokenCheck {
+  const header = (authorization ?? "").trim();
+  if (!header) return "missing";
+  const match = /^bearer\s+(.+)$/i.exec(header);
+  if (!match) return "malformed";
+  const wanted = cleanToken(process.env.RECORDINGS_IMPORT_TOKEN);
+  const hash = (v: string) => createHash("sha256").update(v).digest();
+  return wanted !== "" && timingSafeEqual(hash(cleanToken(match[1])), hash(wanted)) ? "ok" : "wrong";
 }
 
 export type ImportSource = "upload" | "api";

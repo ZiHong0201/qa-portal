@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { hasImportToken, importApiEnabled, importRecordingsCsv } from "@/lib/recordings.server";
+import { checkImportToken, importApiEnabled, importRecordingsCsv } from "@/lib/recordings.server";
 
 /** Biggest body taken - far past any real recordings.csv. */
 const MAX_CSV_BYTES = 1_000_000;
@@ -19,8 +19,17 @@ export async function POST(request: Request) {
   if (!importApiEnabled()) {
     return NextResponse.json({ error: "RECORDINGS_IMPORT_TOKEN is not configured; refusing." }, { status: 503 });
   }
-  if (!hasImportToken(request.headers.get("authorization"))) {
-    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  // Each refusal says what went wrong, so whoever is sending can fix it. None
+  // of them says anything about the token itself.
+  const check = checkImportToken(request.headers.get("authorization"));
+  if (check !== "ok") {
+    const why = {
+      missing:
+        "no token arrived. Send it as 'Authorization: Bearer <token>' to the www. address - the address without www redirects, and the redirect drops the token.",
+      malformed: "the Authorization header must be 'Bearer <token>'.",
+      wrong: "the token does not match RECORDINGS_IMPORT_TOKEN. Check both copies for a missing or extra character.",
+    }[check];
+    return NextResponse.json({ error: `Unauthorized: ${why}` }, { status: 401 });
   }
 
   const csv = await request.text();
