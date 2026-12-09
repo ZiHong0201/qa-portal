@@ -39,7 +39,10 @@ export async function studentPaperScope(userId: string) {
 const TOKEN_NAMES = ["PAPERS_READ_WRITE_TOKEN", "PAPERS_READ_WRITE_TOKEN_READ_WRITE_TOKEN"];
 
 export function papersBlobToken(): string {
-  const token = TOKEN_NAMES.map((name) => process.env[name]).find(Boolean);
+  // Pasted into a dashboard, a value easily picks up its quotes from a .env
+  // line, or a trailing newline; either one breaks the token.
+  const token = TOKEN_NAMES.map((name) => process.env[name]?.trim().replace(/^"(.*)"$/, "$1"))
+    .find(Boolean);
   if (!token) {
     throw new Error(`The past paper store is not connected: set ${TOKEN_NAMES.join(" or ")}.`);
   }
