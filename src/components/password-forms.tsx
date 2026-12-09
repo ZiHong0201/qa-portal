@@ -162,7 +162,10 @@ export function RequestAccountForm({
   centres: { id: string; name: string }[];
   /** The grades to choose from (master data); none hides the question. */
   grades: string[];
-  /** Set on a centre's own page (/yhidealacademy): sent as is, shown but not asked. */
+  /**
+   * Set on a centre's own page (/yhidealacademy): sent as is, neither asked
+   * nor shown - the page itself already says which centre it is.
+   */
   centre?: { id: string; name: string };
   /** Where "back to login" goes: the centre's own page when there is one. */
   loginHref?: string;
@@ -195,19 +198,7 @@ export function RequestAccountForm({
       <Field label={t.yourName} name="name" type="text" value={name} onChange={setName} autoComplete="name" className={th.field} />
       <Field label={t.email} name="email" type="email" value={email} onChange={setEmail} autoComplete="email" className={th.field} />
       {centre ? (
-        <div>
-          <input type="hidden" name="centreId" value={centre.id} />
-          <p className="mb-1 text-sm font-semibold text-slate-700">{t.yourCentre}</p>
-          <p
-            className={
-              theme === "yhideal"
-                ? "rounded-xl border border-[#C9CFD8] bg-[#EEF0F3] px-3.5 py-2.5 font-semibold text-[#1B2B4B]"
-                : "rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-slate-700"
-            }
-          >
-            {centre.name}
-          </p>
-        </div>
+        <input type="hidden" name="centreId" value={centre.id} />
       ) : centres.length > 0 && (
         <div>
           <label className="mb-1 block text-sm font-semibold text-slate-700" htmlFor="centreId">
