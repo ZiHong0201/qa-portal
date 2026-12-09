@@ -58,7 +58,7 @@ export default async function DashboardPage() {
         grades: { some: { grade: student.grade } },
         subject: { in: subjectNames },
       },
-      orderBy: { createdAt: "desc" },
+      orderBy: [{ position: "asc" }, { createdAt: "desc" }],
       select: {
         id: true,
         title: true,
@@ -82,7 +82,8 @@ export default async function DashboardPage() {
     return { ...set, total, answered, complete: total > 0 && answered === total };
   });
 
-  // Prefer the set they're partway through; otherwise the newest untouched one.
+  // Prefer the set they're partway through; otherwise the first untouched one
+  // in the order teachers arranged.
   const inProgress = setProgress.filter((s) => s.answered > 0 && !s.complete);
   const nextUp =
     inProgress.sort((a, b) => b.answered / b.total - a.answered / a.total)[0] ??

@@ -25,6 +25,20 @@ const setSchema = z.object({
 // Grade/subject are admin-managed master data (see /admin/master-data),
 // not a fixed enum, so membership is checked against the DB at write time
 // instead of via z.enum.
+/**
+ * A position above every set already in the subject, so a new set (or one
+ * moved in from another subject) shows first, as sets did when they were
+ * listed newest first.
+ */
+async function topPosition(subject: string): Promise<number> {
+  const first = await prisma.questionSet.findFirst({
+    where: { subject },
+    orderBy: { position: "asc" },
+    select: { position: true },
+  });
+  return first ? first.position - 1 : 0;
+}
+
 async function validateGradesAndSubject(grades: string[], subject: string): Promise<string | null> {
   const [gradeCount, subjectExists] = await Promise.all([
     prisma.grade.count({ where: { name: { in: grades } } }),
@@ -64,6 +78,7 @@ export async function createQuestionSet(
       subject: parsed.data.subject,
       simulationUrl: parsed.data.simulationUrl || null,
       bilingual,
+      position: await topPosition(parsed.data.subject),
       // Held back until a teacher releases it, so students cannot start on
       // a set that is still being written.
       isReleased: false,
@@ -111,6 +126,9 @@ export async function updateQuestionSet(
         subject: parsed.data.subject,
         simulationUrl: parsed.data.simulationUrl || null,
         bilingual,
+        ...(parsed.data.subject !== existing.subject && {
+          position: await topPosition(parsed.data.subject),
+        }),
       },
     }),
     prisma.questionSetGrade.deleteMany({ where: { questionSetId: setId } }),
@@ -138,6 +156,52 @@ export async function toggleQuestionSetReleased(setId: string, isReleased: boole
   await prisma.questionSet.update({ where: { id: setId }, data: { isReleased } });
   revalidatePath("/admin/sets");
   revalidatePath(`/admin/sets/${setId}`);
+}
+
+/**
+ * Moves a set one place up or down among the sets in one folder of
+ * /admin/sets: its subject and `grade` (null for sets with no grade). The
+ * position is kept across the whole subject, since a set can sit in several
+ * grade folders, so the set moves to just past its neighbour in the folder
+ * and the subject's sets are renumbered 0, 1, 2... in that order.
+ */
+export async function moveQuestionSet(
+  setId: string,
+  grade: string | null,
+  direction: "up" | "down"
+) {
+  const { set } = await requireSetAccess(setId);
+  if (!set) return;
+
+  const subjectSets = await prisma.questionSet.findMany({
+    where: { subject: set.subject },
+    orderBy: [{ position: "asc" }, { createdAt: "desc" }, { id: "desc" }],
+    select: { id: true, position: true, grades: { select: { grade: true } } },
+  });
+  const folder = subjectSets.filter((s) =>
+    grade === null ? s.grades.length === 0 : s.grades.some((g) => g.grade === grade)
+  );
+  const from = folder.findIndex((s) => s.id === setId);
+  const to = direction === "up" ? from - 1 : from + 1;
+  if (from < 0 || to < 0 || to >= folder.length) return;
+
+  const order = subjectSets.map((s) => s.id).filter((id) => id !== setId);
+  const neighbourAt = order.indexOf(folder[to].id);
+  order.splice(direction === "up" ? neighbourAt : neighbourAt + 1, 0, setId);
+
+  const oldPosition = new Map(subjectSets.map((s) => [s.id, s.position]));
+  await prisma.$transaction(
+    order
+      .map((id, position) => ({ id, position }))
+      .filter(({ id, position }) => oldPosition.get(id) !== position)
+      .map(({ id, position }) =>
+        prisma.questionSet.update({ where: { id }, data: { position } })
+      )
+  );
+
+  revalidatePath("/admin/sets");
+  revalidatePath("/dashboard");
+  revalidatePath("/dashboard/sets");
 }
 
 export async function deleteQuestionSet(setId: string) {
