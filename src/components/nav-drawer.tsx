@@ -69,12 +69,12 @@ function LinkIcon({ href }: { href: string }) {
         </svg>
       );
     case "/dashboard/recordings":
+      // The 🎥 the recordings themselves are listed with, rather than a line
+      // icon, so the menu entry and the page match. Sized to the 18px icons.
       return (
-        <svg {...common}>
-          {/* a video camera */}
-          <rect x="3" y="7" width="12" height="10" rx="2" />
-          <path d="M15 11l6-3v8l-6-3z" />
-        </svg>
+        <span aria-hidden className="inline-flex h-[18px] w-[18px] items-center justify-center text-[15px] leading-none">
+          🎥
+        </span>
       );
     case "/dashboard/leaderboard":
       return (
