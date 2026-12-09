@@ -5,6 +5,9 @@ import { prisma } from "@/lib/prisma";
 import { mailConfigured, sendMail } from "@/lib/mailer";
 import { brandForCentreIds, staffLoginPath } from "@/lib/brand.server";
 import { MIN_PASSWORD, type Result } from "@/lib/password.server";
+import { staffInviteEmail } from "@/lib/account-emails";
+import { getCentres } from "@/lib/centres";
+import { PORTAL_ORIGIN } from "@/lib/fees";
 
 /**
  * Staff accounts are made by invitation. An admin fills in who the person is
@@ -190,45 +193,17 @@ export const INVITE_PROBLEM: Record<"invalid" | "expired" | "taken", string> = {
   taken: "An account with this email already exists. Log in with it, or use \"Forgot password?\" on the login page.",
 };
 
-/**
- * The invitation email: plain paragraphs and the link written out, as the
- * student account email is, so it reads as a note rather than a template.
- */
+/** The invitation email, in the branded layout and the centres' brand. */
 async function sendInviteEmail(invite: StaffInvite, link: string) {
   const details = inviteDetails(invite);
-  const brand = await brandForCentreIds(details.centreIds);
-  const what = details.role === "ADMIN" ? "an admin" : "a teacher";
-  const until = invite.expiresAt.toLocaleDateString("en-GB", {
-    day: "numeric",
-    month: "long",
-    timeZone: "Asia/Kuala_Lumpur",
+  const [brand, centres] = await Promise.all([brandForCentreIds(details.centreIds), getCentres()]);
+  const mail = staffInviteEmail(brand, PORTAL_ORIGIN, {
+    name: details.name,
+    email: details.email,
+    role: details.role,
+    centres: centres.filter((c) => details.centreIds.includes(c.id)).map((c) => c.name),
+    link,
+    expiresAt: invite.expiresAt,
   });
-  const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-  const p = (html: string) => `<p style="margin:0 0 14px">${html}</p>`;
-  const intro = `You have been invited to ${brand.siteName} as ${what}. To finish setting up your account, open this link and choose your password:`;
-  const after = `Your account is created when you do. The link works until ${until}, and only once.`;
-  await sendMail({
-    to: details.email,
-    fromName: brand.siteName,
-    subject: `${details.name}, set up your ${brand.siteName} staff account`,
-    text: [
-      `Hi ${details.name},`,
-      "",
-      intro,
-      link,
-      "",
-      after,
-      "",
-      "If you were not expecting this, you can ignore this email and no account will be made.",
-      "",
-      brand.siteName,
-    ].join("\n"),
-    html: `<!doctype html><html><body style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#111">
-${p(`Hi ${esc(details.name)},`)}
-${p(`${esc(intro)}<br><a href="${esc(link)}">${esc(link)}</a>`)}
-${p(esc(after))}
-${p("If you were not expecting this, you can ignore this email and no account will be made.")}
-<p style="margin:0">${esc(brand.siteName)}</p>
-</body></html>`,
-  });
+  await sendMail({ to: details.email, fromName: brand.siteName, ...mail });
 }

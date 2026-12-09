@@ -132,7 +132,7 @@ export function RequestRow({
           disabled={pending}
           className="self-start rounded-md bg-sky-600 px-4 py-2 text-white hover:bg-sky-700 disabled:opacity-50"
         >
-          {pending ? "Approving…" : "Approve and email password"}
+          {pending ? "Approving…" : "Approve and email link"}
         </button>
       </form>
     </div>
