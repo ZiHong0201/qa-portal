@@ -2,9 +2,9 @@
 
 import { startTransition, useActionState, useState } from "react";
 import Link from "next/link";
-import { upload } from "@vercel/blob/client";
 import type { FormState } from "@/lib/actions/auth";
-import { formatBytes, MAX_PDF_BYTES, PAPER_BLOB_FOLDER, SOURCE_SUGGESTIONS } from "@/lib/papers";
+import { formatBytes, SOURCE_SUGGESTIONS } from "@/lib/papers";
+import { checkPdf, uploadPaperPdf } from "@/lib/papers-upload";
 
 type Initial = {
   title: string;
@@ -19,22 +19,6 @@ type Initial = {
   answersName: string | null;
   answersSize: number | null;
 };
-
-/** A Blob pathname for an uploaded PDF: the papers folder, a tidy filename. */
-function blobPathFor(file: File): string {
-  const base = file.name.replace(/\.pdf$/i, "").replace(/[^A-Za-z0-9._-]+/g, "-").slice(0, 80) || "paper";
-  return `${PAPER_BLOB_FOLDER}/${base}.pdf`;
-}
-
-function checkPdf(file: File, label: string): string | null {
-  if (file.type !== "application/pdf" && !file.name.toLowerCase().endsWith(".pdf")) {
-    return `The ${label} must be a PDF.`;
-  }
-  if (file.size > MAX_PDF_BYTES) {
-    return `The ${label} is ${formatBytes(file.size)}; the limit is ${formatBytes(MAX_PDF_BYTES)}.`;
-  }
-  return null;
-}
 
 /**
  * Adds or edits a past paper.
@@ -82,15 +66,7 @@ export function PaperForm({
 
   async function uploadOne(file: File, label: string): Promise<string> {
     setProgress({ label, pct: 0 });
-    const blob = await upload(blobPathFor(file), file, {
-      access: "private",
-      handleUploadUrl: "/api/papers/upload",
-      contentType: "application/pdf",
-      // Big scans go up in parallel parts, each retried on its own.
-      multipart: file.size > 8 * 1024 * 1024,
-      onUploadProgress: ({ percentage }) => setProgress({ label, pct: Math.round(percentage) }),
-    });
-    return blob.url;
+    return uploadPaperPdf(file, (pct) => setProgress({ label, pct }));
   }
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
