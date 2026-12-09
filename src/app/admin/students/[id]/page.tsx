@@ -6,22 +6,36 @@ import { AdjustmentForm } from "./adjustment-form";
 import { DeleteStudentButton } from "./delete-student-button";
 import { ClearAnswersButton } from "./clear-answers-button";
 import { SuspensionPanel } from "./suspension-panel";
+import { ParentsPanel } from "./parents-panel";
 import { auth } from "@/auth";
 import type { Session } from "next-auth";
 import { currentVisibleStudentsWhere, hiddenActorIds, HIDDEN_ACTOR_NAME, isAdmin } from "@/lib/permissions";
 
 export default async function AdminStudentDetailPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ id: string }>;
+  searchParams: Promise<{ parentUnsent?: string }>;
 }) {
-  const { id } = await params;
+  const [{ id }, { parentUnsent }] = await Promise.all([params, searchParams]);
 
   // A teacher opening a student of another centre gets the same 404 as a
   // student who does not exist.
   const student = await prisma.user.findFirst({
     where: { AND: [{ id }, await currentVisibleStudentsWhere()] },
-    include: { subjects: true, centre: { select: { name: true } } },
+    include: {
+      subjects: true,
+      centre: { select: { name: true } },
+      parents: {
+        orderBy: { createdAt: "asc" },
+        select: {
+          parent: {
+            select: { id: true, name: true, email: true, verifiedAt: true, _count: { select: { children: true } } },
+          },
+        },
+      },
+    },
   });
   if (!student) notFound();
 
@@ -155,6 +169,24 @@ export default async function AdminStudentDetailPage({
               }
             : null
         }
+      />
+
+      {parentUnsent && (
+        <p className="mb-4 rounded-md bg-amber-50 px-3 py-2 text-sm text-amber-900">
+          Student account created, but the email to the parent could not be sent. Use &ldquo;Send again&rdquo; below.
+        </p>
+      )}
+      <ParentsPanel
+        studentId={student.id}
+        studentName={student.name}
+        verified={!!student.verifiedAt}
+        parents={student.parents.map(({ parent: p }) => ({
+          id: p.id,
+          name: p.name,
+          email: p.email,
+          verified: !!p.verifiedAt,
+          otherChildren: p._count.children - 1,
+        }))}
       />
 
       <div className={`mb-6 grid gap-3 ${balance.recordings > 0 ? "grid-cols-6" : "grid-cols-5"}`}>

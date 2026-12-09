@@ -172,6 +172,8 @@ export async function acceptInvite(
           email: details.email,
           passwordHash,
           role: details.role,
+          // They chose the password through the emailed link just now.
+          verifiedAt: new Date(),
           // Admins edit every subject and keep none (see actions/staff.ts).
           teachingSubjects:
             details.role === "TEACHER" ? { create: subjects.map((s) => ({ subject: s.name })) } : undefined,

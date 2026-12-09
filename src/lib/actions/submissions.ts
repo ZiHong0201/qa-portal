@@ -80,6 +80,8 @@ export async function submitAnswer(
   const t = setsText[lang];
   const session = await auth();
   if (!session) return { error: t.mustLogIn };
+  // Parents only read their children's progress; they never answer.
+  if (session.user.role === "PARENT") return { error: t.mustLogIn };
   if (await isSuspended(session.user.id)) return { error: suspendedError(lang) };
 
   const signals = readSignals(formData);

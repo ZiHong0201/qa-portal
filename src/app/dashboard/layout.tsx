@@ -41,6 +41,8 @@ export default async function DashboardLayout({
   // /yhidealacademy/dashboard, and so on: the address bar always names the
   // student's own centre.
   await keepToOwnAddress();
+  // A parent's pages are their own; the student side is not for them.
+  if (session?.user.role === "PARENT") redirect("/parent");
 
   const isStudent = session?.user.role === "STUDENT";
   // Staff reach the scoreboard through here and read it in English, as they

@@ -12,7 +12,16 @@ export function RequestRow({
   centres,
   allowNoCentre,
 }: {
-  request: { id: string; name: string; email: string; createdAt: string; centreId: string | null; grade: string | null };
+  request: {
+    id: string;
+    name: string;
+    email: string;
+    createdAt: string;
+    centreId: string | null;
+    grade: string | null;
+    parentName: string | null;
+    parentEmail: string | null;
+  };
   grades: string[];
   subjects: string[];
   centres: CentreOption[];
@@ -126,6 +135,33 @@ export function RequestRow({
                 {s}
               </label>
             ))}
+          </div>
+        </div>
+        {/* The parent the student named, to correct before approving. Both
+            left empty: no parent (older requests never asked). */}
+        <div className="flex flex-wrap gap-3">
+          <div className="min-w-48 flex-1">
+            <label className="mb-1 block text-sm font-medium" htmlFor={`parent-name-${request.id}`}>
+              Parent&apos;s name
+            </label>
+            <input
+              id={`parent-name-${request.id}`}
+              name="parentName"
+              defaultValue={request.parentName ?? ""}
+              className="w-full rounded-md border border-gray-300 px-3 py-2"
+            />
+          </div>
+          <div className="min-w-48 flex-1">
+            <label className="mb-1 block text-sm font-medium" htmlFor={`parent-email-${request.id}`}>
+              Parent&apos;s email
+            </label>
+            <input
+              id={`parent-email-${request.id}`}
+              name="parentEmail"
+              type="email"
+              defaultValue={request.parentEmail ?? ""}
+              className="w-full rounded-md border border-gray-300 px-3 py-2"
+            />
           </div>
         </div>
         <button

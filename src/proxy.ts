@@ -56,8 +56,9 @@ export default auth((req) => {
 
   const isAdminRoute = nextUrl.pathname.startsWith("/admin");
   const isDashboardRoute = nextUrl.pathname.startsWith("/dashboard");
+  const isParentRoute = nextUrl.pathname === "/parent" || nextUrl.pathname.startsWith("/parent/");
 
-  if (onPaymentSite && (isAdminRoute || isDashboardRoute)) {
+  if (onPaymentSite && (isAdminRoute || isDashboardRoute || isParentRoute)) {
     return NextResponse.redirect(new URL(nextUrl.pathname + nextUrl.search, PORTAL_ORIGIN));
   }
   const isPaymentRoute =
@@ -73,7 +74,7 @@ export default auth((req) => {
       return NextResponse.redirect(loginUrl);
     }
     if (role !== "ADMIN") {
-      const home = role === "TEACHER" ? "/admin" : "/dashboard";
+      const home = role === "TEACHER" ? "/admin" : role === "PARENT" ? "/parent" : "/dashboard";
       return NextResponse.redirect(new URL(home, onPaymentSite ? PORTAL_ORIGIN : nextUrl));
     }
     if (onPaymentSite && nextUrl.pathname === "/") {
@@ -82,15 +83,20 @@ export default auth((req) => {
     return;
   }
 
-  if ((isAdminRoute || isDashboardRoute) && !isLoggedIn) {
+  if ((isAdminRoute || isDashboardRoute || isParentRoute) && !isLoggedIn) {
     const loginUrl = new URL("/login", nextUrl);
     loginUrl.searchParams.set("callbackUrl", nextUrl.pathname);
     return NextResponse.redirect(loginUrl);
   }
 
-  // Students never reach /admin at all.
+  // Students and parents never reach /admin at all.
   if (isAdminRoute && role !== "ADMIN" && role !== "TEACHER") {
-    return NextResponse.redirect(new URL("/dashboard", nextUrl));
+    return NextResponse.redirect(new URL(role === "PARENT" ? "/parent" : "/dashboard", nextUrl));
+  }
+
+  // A parent's pages are theirs alone; anyone else goes to their own home.
+  if (isParentRoute && role !== "PARENT") {
+    return NextResponse.redirect(new URL(role === "ADMIN" || role === "TEACHER" ? "/admin" : "/dashboard", nextUrl));
   }
 
   // Teachers reach /admin but not the parts that configure the portal. This
@@ -129,6 +135,7 @@ export const config = {
     "/dashboard/:path*",
     "/account",
     "/admin/:path*",
+    "/parent/:path*",
     "/payment/:path*",
     "/mrtan/:path*",
     "/yhidealacademy/:path*",

@@ -139,6 +139,34 @@ export function StudentForm({
           </div>
         </div>
       </div>
+      {/* Parents of an existing student are managed on the student's page. */}
+      {!isEdit && (
+        <fieldset className="flex flex-col gap-2 rounded-md border border-gray-200 p-3">
+          <legend className="px-1 text-sm font-medium">Parent (optional)</legend>
+          <div className="flex flex-wrap gap-3">
+            <div className="min-w-40 flex-1">
+              <label className="mb-1 block text-sm" htmlFor="parentName">
+                Parent&apos;s name
+              </label>
+              <input id="parentName" name="parentName" className="w-full rounded-md border border-gray-300 px-3 py-2" />
+            </div>
+            <div className="min-w-48 flex-1">
+              <label className="mb-1 block text-sm" htmlFor="parentEmail">
+                Parent&apos;s email
+              </label>
+              <input
+                id="parentEmail"
+                name="parentEmail"
+                type="email"
+                className="w-full rounded-md border border-gray-300 px-3 py-2"
+              />
+            </div>
+          </div>
+          <p className="text-xs text-gray-500">
+            The parent gets a parent account (or, already having one, this student is added to it) and an email about it.
+          </p>
+        </fieldset>
+      )}
       <button
         type="submit"
         disabled={pending}

@@ -36,6 +36,82 @@ export function studentWelcomeEmail(
   };
 }
 
+/**
+ * A parent's account made for them, as their first child's request is
+ * approved (or staff add them): the link to verify it by setting its password.
+ */
+export function parentWelcomeEmail(
+  brand: MailBrand,
+  assetOrigin: string,
+  m: { name: string; email: string; child: string; link: string; expiresAt: Date }
+): Mail {
+  return {
+    subject: `Your parent account on ${brand.siteName}`,
+    ...brandedEmail(brand, assetOrigin, {
+      preheader: `See ${m.child}'s progress on ${brand.siteName}.`,
+      heading: "Your parent account is ready",
+      greeting: `Hi ${m.name},`,
+      intro: [
+        `${m.child} now has an account on ${brand.siteName}, and we have made a parent account for you alongside it.`,
+        `With it you can see ${m.child}'s progress and the subjects they are signed up for. Verify your account to start: you will set the password you log in with.`,
+      ],
+      button: { label: "Verify your account", url: m.link },
+      details: [
+        ["Your login email", m.email],
+        ["Child", m.child],
+      ],
+      after: [
+        `The link works until ${day(m.expiresAt)}, and only once. If it runs out, use "Forgot password?" on the login page to get a new one.`,
+        "If you do not know this child, you can ignore this email.",
+      ],
+    }),
+  };
+}
+
+/**
+ * Another child added to a parent's account. Carries a fresh link to set the
+ * password when the parent has not verified the account yet; otherwise just
+ * the way to log in.
+ */
+export function childAddedEmail(
+  brand: MailBrand,
+  assetOrigin: string,
+  m: {
+    name: string;
+    email: string;
+    child: string;
+    children: string[];
+    loginUrl: string;
+    verify: { link: string; expiresAt: Date } | null;
+  }
+): Mail {
+  return {
+    subject: `${m.child} has been added to your parent account`,
+    ...brandedEmail(brand, assetOrigin, {
+      preheader: `You can now see ${m.child}'s progress too.`,
+      heading: "Child added to your account",
+      greeting: `Hi ${m.name},`,
+      intro: [
+        `${m.child} now has an account on ${brand.siteName}, and has been added to your parent account.`,
+        m.verify
+          ? "You have not verified your parent account yet. Verify it now to see your children's progress: you will set the password you log in with."
+          : `Log in as usual to see ${m.child}'s progress alongside your other children's.`,
+      ],
+      button: m.verify ? { label: "Verify your account", url: m.verify.link } : { label: "Log in", url: m.loginUrl },
+      details: [
+        ["Your login email", m.email],
+        [m.children.length > 1 ? "Children" : "Child", m.children.join(", ")],
+      ],
+      after: [
+        ...(m.verify
+          ? [`The link works until ${day(m.verify.expiresAt)}, and only once. If it runs out, use "Forgot password?" on the login page to get a new one.`]
+          : []),
+        "If you do not know this child, reply to this email and let us know.",
+      ],
+    }),
+  };
+}
+
 /** A staff invitation: the link that creates the account. */
 export function staffInviteEmail(
   brand: MailBrand,
