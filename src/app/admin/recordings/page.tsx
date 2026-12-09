@@ -16,6 +16,8 @@ import {
 import { SubmitButton } from "@/components/submit-button";
 import { revokeKey, switchRecording, switchRecordings } from "@/lib/actions/recordings";
 import { UploadForm } from "./upload-form";
+import { AddLinkForm } from "./add-link-form";
+import { getGradeNames } from "@/lib/grades";
 import { PriceForm } from "./price-form";
 import { MakeKeyForm } from "./make-key-form";
 import { RecordingFilters, type RecordingStatus } from "./recording-filters";
@@ -46,7 +48,7 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
   const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v) ?? "";
   const centre = centres.find((c) => c.id === one(params.centre)) ?? centres[0];
 
-  const [recordings, last, prices, featureOn, teachers, subjects] = await Promise.all([
+  const [recordings, last, prices, featureOn, teachers, subjects, grades] = await Promise.all([
     prisma.classRecording.findMany({
       where: { centreId: centre.id },
       select: {
@@ -87,6 +89,7 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
     }),
     // For the prompt a teacher's AI works from: the exact names the import matches.
     prisma.subject.findMany({ orderBy: { name: "asc" }, select: { name: true } }),
+    getGradeNames(),
   ]);
   recordings.sort(newerFirst);
 
@@ -255,6 +258,20 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
             Ideal Academy.
           </p>
         )}
+      </section>
+
+      <section className="mb-6 rounded-lg border border-sky-200 bg-white p-4">
+        <h2 className="mb-1 font-medium">Add a recording link</h2>
+        <p className="mb-3 text-xs text-gray-500">
+          Paste a Zoom share link and say which class it was. It goes on {centre.name} students&apos;
+          Recordings page straight away, marked as yours.
+        </p>
+        <AddLinkForm
+          centreId={centre.id}
+          grades={grades}
+          subjects={subjects.map((s) => s.name)}
+          today={today}
+        />
       </section>
 
       <div className="mb-6 grid gap-4 md:grid-cols-2">

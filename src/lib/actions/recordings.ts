@@ -17,7 +17,7 @@ import {
   setRecordingEnabled,
   setRecordingsEnabled,
 } from "@/lib/recordings.server";
-import { MAX_RECORDING_PRICE } from "@/lib/recordings";
+import { MAX_RECORDING_PRICE, classNameFor } from "@/lib/recordings";
 
 export type RecordingExchangeState = { error?: string; success?: string; link?: string };
 
@@ -208,4 +208,92 @@ export async function revokeKey(keyId: string): Promise<void> {
   if (!isAdmin(session) && key.teacherId !== me) throw new Error("You can only revoke your own key.");
   await revokeUploadKey(keyId);
   revalidatePath("/admin/recordings");
+}
+
+const DAY = /^\d{4}-\d{2}-\d{2}$/;
+const TIME = /^([01]\d|2[0-3]):[0-5]\d$/;
+
+/**
+ * One recording from its Zoom link, typed in on /admin/recordings - for a
+ * teacher with a link and no recordings.csv. It goes live at once, filed
+ * under the teacher who added it, exactly as if the CSV had brought it.
+ * The same link again updates that recording rather than adding a second.
+ */
+export async function addRecordingLink(
+  _prev: { error?: string; success?: string },
+  formData: FormData
+): Promise<{ error?: string; success?: string }> {
+  const centre = await managedCentre(formData.get("centreId"));
+  if (!centre) return { error: NOT_YOURS };
+  const session = await auth();
+
+  const text = (key: string) => {
+    const v = formData.get(key);
+    return typeof v === "string" ? v.trim() : "";
+  };
+  const shareLink = text("shareLink");
+  const grade = text("grade");
+  const subjectTyped = text("subject");
+  const lesson = text("lesson");
+  const day = text("day");
+  const startTime = text("startTime");
+  const minutes = Number(text("minutes"));
+  const deletesOn = text("deletesOn");
+
+  let url: URL | null = null;
+  try {
+    url = new URL(shareLink);
+  } catch {}
+  if (!url || url.protocol !== "https:") return { error: "Paste the recording's full share link, starting https://." };
+  if (shareLink.length > 2000) return { error: "That link is too long." };
+  if (!grade) return { error: "Choose the form." };
+  if (!lesson || lesson.length > 100) return { error: "Give the lesson a name, e.g. F4 PHY DEC L2." };
+  if (!DAY.test(day)) return { error: "Choose the class date." };
+  if (!TIME.test(startTime)) return { error: "Enter the start time, e.g. 19:30." };
+  if (!Number.isInteger(minutes) || minutes < 1 || minutes > 600) return { error: "Enter how many minutes it lasts." };
+  if (!DAY.test(deletesOn)) return { error: "Choose the day Zoom deletes it." };
+  if (deletesOn <= day) return { error: "Zoom deletes it after the class, so pick a later day." };
+
+  const [gradeRow, subjectRow, existing] = await Promise.all([
+    prisma.grade.findUnique({ where: { name: grade }, select: { name: true } }),
+    prisma.subject.findUnique({ where: { name: subjectTyped }, select: { name: true } }),
+    prisma.classRecording.findUnique({ where: { shareLink }, select: { centreId: true } }),
+  ]);
+  if (!gradeRow) return { error: "Choose a form from the list." };
+  if (!subjectRow) return { error: "Choose a subject from the list." };
+  if (existing && existing.centreId !== centre.id) {
+    return { error: "This Zoom link is already filed under another centre." };
+  }
+
+  // Same class as the CSV would make it, so "latest of its class" pricing
+  // counts both. An existing recording of this form and subject decides the
+  // name if there is one; otherwise it is worked out the CSV's way.
+  const sameClass = await prisma.classRecording.findFirst({
+    where: { centreId: centre.id, grade: gradeRow.name, subject: subjectRow.name },
+    orderBy: { day: "desc" },
+    select: { className: true },
+  });
+  const data = {
+    centreId: centre.id,
+    grade: gradeRow.name,
+    subject: subjectRow.name,
+    className: sameClass?.className ?? classNameFor(gradeRow.name, subjectRow.name),
+    lesson,
+    day,
+    startTime,
+    minutes,
+    deletesOn,
+  };
+  await prisma.classRecording.upsert({
+    where: { shareLink },
+    create: { shareLink, ...data, uploadedById: session?.user.id ?? null },
+    update: data,
+  });
+
+  refresh();
+  return {
+    success: existing
+      ? `Updated "${lesson}" - it was already here.`
+      : `Added "${lesson}". ${gradeRow.name} ${subjectRow.name} students at ${centre.name} can exchange for it now.`,
+  };
 }
