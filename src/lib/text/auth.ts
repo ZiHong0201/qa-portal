@@ -63,7 +63,7 @@ export const authText = defineText({
     requestTitle: "Request an account",
     requestHelp:
       "Tell us who you are. Once your teacher approves the request, we will email you a link to verify your account.",
-    yourName: "Student name",
+    yourName: "Student's name",
     studentEmail: "Student's email",
     yourCentre: "Your tuition centre",
     chooseCentre: "Choose your centre",
