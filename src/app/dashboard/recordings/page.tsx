@@ -1,0 +1,73 @@
+import { auth } from "@/auth";
+import { getStudentBalance } from "@/lib/points";
+import { getUiLang } from "@/lib/i18n.server";
+import { dateLocale } from "@/lib/i18n";
+import { rewardsText } from "@/lib/text/rewards";
+import { previousDayKey } from "@/lib/check-in";
+import { recordingsForStudent } from "@/lib/recordings.server";
+import { RecordingButton } from "./recording-button";
+
+/**
+ * Class recordings: the Zoom recordings of the student's own classes, paid for
+ * with the same points as the gift exchange. Only YH Ideal Academy has them,
+ * so only its students have the link here; anyone else reaching the page
+ * finds it empty.
+ */
+export default async function RecordingsPage() {
+  const session = await auth();
+  const userId = session!.user.id;
+  const lang = await getUiLang();
+  const t = rewardsText[lang].gift;
+
+  const [balance, { recordings, prices }] = await Promise.all([
+    getStudentBalance(userId),
+    recordingsForStudent(userId),
+  ]);
+  const shortDay = (day: string) =>
+    new Date(`${day}T00:00:00Z`).toLocaleDateString(dateLocale(lang), {
+      day: "numeric",
+      month: "short",
+      timeZone: "UTC",
+    });
+
+  return (
+    <div className="mx-auto max-w-2xl">
+      <h1 className="mb-1 text-2xl font-bold">{t.recordingsTitle}</h1>
+      <p className="mb-3 text-sm text-gray-500">{t.youHave(balance.balance)}</p>
+      <p className="mb-6 rounded-lg border border-sky-100 bg-sky-50 px-3 py-2 text-sm text-sky-900">
+        {t.recordingsNote(prices.latest, prices.older)}
+      </p>
+
+      <ul className="flex flex-col gap-2">
+        {recordings.map((r) => (
+          <li
+            key={r.id}
+            className={`flex flex-wrap items-center justify-between gap-3 rounded-lg border bg-white p-3 ${
+              r.purchased ? "border-emerald-200" : "border-gray-200"
+            }`}
+          >
+            <div>
+              <p className="font-medium">
+                🎥 {r.lesson}
+                {r.isLatest && (
+                  <span className="ml-2 rounded-full bg-sky-100 px-2 py-0.5 text-xs font-medium text-sky-700">
+                    {t.latestBadge}
+                  </span>
+                )}
+              </p>
+              <p className="text-sm text-gray-500">{t.recordingWhen(shortDay(r.day), r.startTime, r.minutes)}</p>
+              <p className="text-xs text-gray-400">{t.watchUntil(shortDay(previousDayKey(r.deletesOn)))}</p>
+            </div>
+            <RecordingButton
+              recordingId={r.id}
+              cost={r.cost}
+              canAfford={balance.balance >= r.cost}
+              shareLink={r.shareLink}
+            />
+          </li>
+        ))}
+        {recordings.length === 0 && <p className="text-gray-500">{t.noRecordings}</p>}
+      </ul>
+    </div>
+  );
+}

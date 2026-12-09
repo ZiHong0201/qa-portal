@@ -26,7 +26,7 @@ export const rewardsText = defineText({
       exchange: "Exchange",
       notEnoughPoints: "Not enough points",
       // What the exchange action sends back.
-      // Class recordings, shown above the gifts for students whose classes have them.
+      // Class recordings, on their own page for students whose centre has them.
       recordingsTitle: "Class recordings",
       recordingsNote: (latest: number, older: number) =>
         `Missed a class? Watch its Zoom recording. The latest one is ${latest} points, older ones ${older}.`,
@@ -34,6 +34,7 @@ export const rewardsText = defineText({
       recordingWhen: (day: string, start: string, minutes: number) => `${day} · ${start} · ${minutes} min`,
       watchUntil: (day: string) => `Watch until ${day}`,
       watchRecording: "Watch recording",
+      noRecordings: "No recordings for your classes right now. Check back after your next class.",
       recordingUnavailable: "This recording isn't available to you.",
       recordingDeleted: "Zoom has already deleted this recording.",
       recordingAlready: "You've already exchanged for this recording.",
@@ -139,6 +140,7 @@ export const rewardsText = defineText({
       recordingWhen: (day: string, start: string, minutes: number) => `${day} · ${start} · ${minutes} 分钟`,
       watchUntil: (day: string) => `可观看至 ${day}`,
       watchRecording: "观看录像",
+      noRecordings: "目前没有你班级的课堂录像。下一堂课后再来看看。",
       recordingUnavailable: "你无法兑换这堂录像。",
       recordingDeleted: "Zoom 已删除这堂录像。",
       recordingAlready: "你已经兑换过这堂录像。",
