@@ -159,7 +159,9 @@ export async function resetPassword(
   token: string,
   password: string,
   confirm: string,
-  lang: UiLang = "en"
+  lang: UiLang = "en",
+  /** Saved with the password: a parent's name, given on the verify page. */
+  name?: string
 ): Promise<Result> {
   const t = authText[lang];
   const problem = checkNew(password, confirm, lang);
@@ -183,7 +185,7 @@ export async function resetPassword(
     // A new password also lifts any login lock - the reset is the way out of one.
     await tx.user.update({
       where: { id: row.userId },
-      data: { passwordHash, ...loginLimitCleared, mustChangePassword: false },
+      data: { passwordHash, ...loginLimitCleared, mustChangePassword: false, ...(name ? { name } : {}) },
     });
     await markVerified(tx, row.userId);
     await tx.passwordResetToken.updateMany({ where: { userId: row.userId, usedAt: null }, data: { usedAt: new Date() } });

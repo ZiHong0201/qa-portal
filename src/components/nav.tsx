@@ -187,7 +187,7 @@ export async function Nav() {
             </span>
           )}
           <Link href={`${base}/account`} className="text-gray-500 hover:underline" title={accountLabel}>
-            {session.user.name}
+            {session.user.name || accountLabel}
           </Link>
           {logOut}
           {!isStaff && <LanguageToggle />}

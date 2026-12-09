@@ -25,7 +25,6 @@ const requestSchemaIn = (t: (typeof authText)[UiLang]) =>
     .object({
       name: z.string().trim().min(1, t.enterName).max(100, t.nameTooLong),
       email: z.string().trim().toLowerCase().email(t.validEmail),
-      parentName: z.string().trim().min(1, t.enterParentName).max(100, t.nameTooLong),
       parentEmail: z.string().trim().toLowerCase().email(t.validParentEmail),
     })
     .refine((d) => d.email !== d.parentEmail, { message: t.parentEmailSame });
@@ -45,14 +44,14 @@ export async function requestAccount(
     centreId: string;
     /** The grade they are in, by name. Required once any grade exists. */
     grade: string;
-    parentName: string;
+    /** The parent gives their own name when they verify (see /welcome). */
     parentEmail: string;
   },
   lang: UiLang = "en"
 ): Promise<Result> {
   const parsed = requestSchemas[lang].safeParse(input);
   if (!parsed.success) return { error: parsed.error.issues[0].message };
-  const { name, email, parentName, parentEmail } = parsed.data;
+  const { name, email, parentEmail } = parsed.data;
 
   const [user, pending, centre, centreCount, grades] = await Promise.all([
     prisma.user.findUnique({ where: { email }, select: { id: true } }),
@@ -69,7 +68,7 @@ export async function requestAccount(
     // Asking twice keeps the first request rather than failing on the unique email.
     await prisma.accountRequest.upsert({
       where: { email },
-      create: { name, email, centreId, grade, parentName, parentEmail },
+      create: { name, email, centreId, grade, parentEmail },
       update: {},
     });
   }

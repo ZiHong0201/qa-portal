@@ -137,12 +137,13 @@ export function RequestRow({
             ))}
           </div>
         </div>
-        {/* The parent the student named, to correct before approving. Both
+        {/* The parent's email the student gave, to correct before approving.
+            The name is optional: the parent gives it when they verify. Both
             left empty: no parent (older requests never asked). */}
         <div className="flex flex-wrap gap-3">
           <div className="min-w-48 flex-1">
             <label className="mb-1 block text-sm font-medium" htmlFor={`parent-name-${request.id}`}>
-              Parent&apos;s name
+              Parent&apos;s name <span className="font-normal text-gray-500">(optional: they give it when they verify)</span>
             </label>
             <input
               id={`parent-name-${request.id}`}

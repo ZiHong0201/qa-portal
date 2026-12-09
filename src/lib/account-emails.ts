@@ -50,7 +50,7 @@ export function parentWelcomeEmail(
     ...brandedEmail(brand, assetOrigin, {
       preheader: `See ${m.child}'s progress on ${brand.siteName}.`,
       heading: "Your parent account is ready",
-      greeting: `Hi ${m.name},`,
+      greeting: m.name ? `Hi ${m.name},` : "Hello,",
       intro: [
         `${m.child} now has an account on ${brand.siteName}, and we have made a parent account for you alongside it.`,
         `With it you can see ${m.child}'s progress and the subjects they are signed up for. Verify your account to start: you will set the password you log in with.`,
@@ -90,7 +90,7 @@ export function childAddedEmail(
     ...brandedEmail(brand, assetOrigin, {
       preheader: `You can now see ${m.child}'s progress too.`,
       heading: "Child added to your account",
-      greeting: `Hi ${m.name},`,
+      greeting: m.name ? `Hi ${m.name},` : "Hello,",
       intro: [
         `${m.child} now has an account on ${brand.siteName}, and has been added to your parent account.`,
         m.verify

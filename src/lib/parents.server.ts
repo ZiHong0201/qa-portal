@@ -38,16 +38,18 @@ export async function unknownPasswordHash(): Promise<string> {
   return bcrypt.hash(randomBytes(32).toString("base64url"), 10);
 }
 
+/** The name is "" when nobody gave one: the parent gives it when they verify (see /welcome). */
 export type ParentInput = { name: string; email: string };
 
 const parentSchema = z.object({
-  name: z.string().trim().min(1, "Enter the parent's name.").max(100, "The parent's name is too long."),
+  name: z.string().trim().max(100, "The parent's name is too long."),
   email: z.string().trim().toLowerCase().email("Enter a valid parent email."),
 });
 
 /**
- * The parent typed on a staff form, or null when both boxes were left empty
- * (no parent). The parent's email must not be the student's own.
+ * The parent typed on a form, or null when both boxes were left empty (no
+ * parent). The email is needed; the name is not - the parent gives it when
+ * they verify. The parent's email must not be the student's own.
  */
 export function parseParentInput(
   name: unknown,
@@ -57,6 +59,7 @@ export function parseParentInput(
   const n = typeof name === "string" ? name.trim() : "";
   const e = typeof email === "string" ? email.trim() : "";
   if (!n && !e) return { parent: null };
+  if (!e) return { error: "Enter the parent's email." };
   const parsed = parentSchema.safeParse({ name: n, email: e });
   if (!parsed.success) return { error: parsed.error.issues[0].message };
   if (parsed.data.email === studentEmail.trim().toLowerCase()) {
@@ -86,8 +89,12 @@ export async function linkParentTx(
   studentId: string,
   parent: ParentInput
 ): Promise<{ parentId: string; created: boolean }> {
-  const existing = await tx.user.findUnique({ where: { email: parent.email }, select: { id: true, role: true } });
+  const existing = await tx.user.findUnique({ where: { email: parent.email }, select: { id: true, role: true, name: true } });
   if (existing && existing.role !== "PARENT") throw new ParentEmailTaken();
+  // A parent still without a name takes one typed now; a name they have is theirs to change.
+  if (existing && !existing.name && parent.name) {
+    await tx.user.update({ where: { id: existing.id }, data: { name: parent.name } });
+  }
   const parentId =
     existing?.id ??
     (
