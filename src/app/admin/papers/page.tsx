@@ -38,9 +38,17 @@ export default async function AdminPapersPage({
       <div className="mb-6 flex items-center justify-between">
         <h1 className="text-2xl font-bold">Library</h1>
         {(editable === null || editable.length > 0) && (
-          <Link href="/admin/papers/new" className="rounded-md bg-sky-600 px-4 py-2 text-white hover:bg-sky-700">
-            + New paper
-          </Link>
+          <div className="flex items-center gap-2">
+            <Link
+              href="/admin/papers/bulk"
+              className="rounded-md border border-sky-300 px-4 py-2 text-sky-700 hover:bg-sky-50"
+            >
+              Bulk upload
+            </Link>
+            <Link href="/admin/papers/new" className="rounded-md bg-sky-600 px-4 py-2 text-white hover:bg-sky-700">
+              + New paper
+            </Link>
+          </div>
         )}
       </div>
       <SubjectAccessNote editable={editable} />

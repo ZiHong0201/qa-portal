@@ -60,8 +60,14 @@ async function readUploaded(
   prefix: "file" | "answers",
   label: string
 ): Promise<UploadedFile | null | string> {
-  const url = formData.get(`${prefix}Url`);
-  const name = formData.get(`${prefix}Name`);
+  return checkUploaded(formData.get(`${prefix}Url`), formData.get(`${prefix}Name`), label);
+}
+
+async function checkUploaded(
+  url: unknown,
+  name: unknown,
+  label: string
+): Promise<UploadedFile | null | string> {
   if (typeof url !== "string" || url === "") return null;
   if (!isPaperBlobUrl(url)) {
     let where = "an unexpected address";
@@ -235,5 +241,111 @@ export async function deletePaper(paperId: string) {
   if (!paper) return;
   await prisma.pastPaper.delete({ where: { id: paperId } });
   await deleteFiles(paper.fileUrl, paper.answersUrl);
+  revalidateLibrary();
+}
+
+// ---------------------------------------------------------------------------
+// Bulk upload: one paper at a time from the review table, so a failure costs
+// one row rather than the batch, and progress shows row by row.
+// ---------------------------------------------------------------------------
+
+export type BulkPaperInput = {
+  title: string;
+  grades: string[];
+  subject: string;
+  year: number;
+  source: string;
+  paper: string | null;
+  fileUrl: string;
+  fileName: string;
+  answersUrl: string | null;
+  answersName: string | null;
+  /** Release the paper to students straight away. Answers always start hidden. */
+  release: boolean;
+};
+
+export async function addPaperFromBulk(input: BulkPaperInput): Promise<{ error?: string }> {
+  const session = await requireStaff();
+
+  // Files this row uploaded must not be left behind unless they end up on a
+  // saved paper. The addresses come from the browser, so only our own paper
+  // blobs are touched, and never one a saved paper already uses.
+  const discard = async () => {
+    const urls = [input.fileUrl, input.answersUrl].filter(
+      (u): u is string => typeof u === "string" && isPaperBlobUrl(u)
+    );
+    if (urls.length === 0) return;
+    const inUse = await prisma.pastPaper.findMany({
+      where: { OR: [{ fileUrl: { in: urls } }, { answersUrl: { in: urls } }] },
+      select: { fileUrl: true, answersUrl: true },
+    });
+    const used = new Set(inUse.flatMap((p) => [p.fileUrl, p.answersUrl]));
+    await deleteFiles(...urls.filter((u) => !used.has(u)));
+  };
+
+  const parsed = paperSchema.safeParse({
+    title: input.title,
+    grades: input.grades,
+    subject: input.subject,
+    year: input.year,
+    source: input.source,
+    paper: input.paper || undefined,
+  });
+  if (!parsed.success) {
+    await discard();
+    return { error: parsed.error.issues[0].message };
+  }
+  const invalid = await validateGradesAndSubject(parsed.data.grades, parsed.data.subject);
+  if (invalid) {
+    await discard();
+    return { error: invalid };
+  }
+  await requireSubjectAccess(parsed.data.subject);
+
+  // Running the same folder twice must not add every paper twice.
+  const duplicate = await prisma.pastPaper.findFirst({
+    where: { title: parsed.data.title, subject: parsed.data.subject, year: parsed.data.year },
+    select: { id: true },
+  });
+  if (duplicate) {
+    await discard();
+    return { error: "Already in the library, so skipped." };
+  }
+
+  const file = await checkUploaded(input.fileUrl, input.fileName, "paper");
+  if (typeof file === "string" || !file) {
+    await discard();
+    return { error: typeof file === "string" ? file : "The paper PDF is missing." };
+  }
+  const answers = await checkUploaded(input.answersUrl, input.answersName, "answer scheme");
+  if (typeof answers === "string") {
+    await discard();
+    return { error: answers };
+  }
+
+  await prisma.pastPaper.create({
+    data: {
+      title: parsed.data.title,
+      subject: parsed.data.subject,
+      year: parsed.data.year,
+      source: parsed.data.source,
+      paper: parsed.data.paper || null,
+      released: input.release,
+      fileUrl: file.url,
+      fileName: file.name,
+      fileSize: file.size,
+      answersUrl: answers?.url ?? null,
+      answersName: answers?.name ?? null,
+      answersSize: answers?.size ?? null,
+      createdById: session.user.id,
+      grades: { create: parsed.data.grades.map((grade) => ({ grade })) },
+    },
+  });
+  return {};
+}
+
+/** Refreshes the library pages once a bulk upload has finished. */
+export async function finishBulkUpload() {
+  await requireStaff();
   revalidateLibrary();
 }
