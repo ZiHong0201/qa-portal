@@ -28,9 +28,20 @@ export async function studentPaperScope(userId: string) {
  * images' store is public, and a store's access cannot be changed once it is
  * made. Every Blob call for a paper passes this token explicitly, so it never
  * falls back to BLOB_READ_WRITE_TOKEN and lands in the public store.
+ *
+ * Two names are accepted. Connecting a Blob store to a Vercel project names
+ * its variables "<prefix>_READ_WRITE_TOKEN" and "<prefix>_STORE_ID"; this
+ * store was connected with the prefix PAPERS_READ_WRITE_TOKEN, so on Vercel
+ * the token is PAPERS_READ_WRITE_TOKEN_READ_WRITE_TOKEN (next to
+ * PAPERS_READ_WRITE_TOKEN_STORE_ID), while local .env files use the shorter
+ * name.
  */
+const TOKEN_NAMES = ["PAPERS_READ_WRITE_TOKEN", "PAPERS_READ_WRITE_TOKEN_READ_WRITE_TOKEN"];
+
 export function papersBlobToken(): string {
-  const token = process.env.PAPERS_READ_WRITE_TOKEN;
-  if (!token) throw new Error("PAPERS_READ_WRITE_TOKEN is not set: the past paper store is not connected.");
+  const token = TOKEN_NAMES.map((name) => process.env[name]).find(Boolean);
+  if (!token) {
+    throw new Error(`The past paper store is not connected: set ${TOKEN_NAMES.join(" or ")}.`);
+  }
   return token;
 }
