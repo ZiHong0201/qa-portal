@@ -135,7 +135,9 @@ test uploads locally — image upload features will error without it.
 ## Class recordings
 
 Students can exchange points to watch a class's Zoom recording, watchable
-until Zoom deletes it. Each centre's admin runs its recordings on
+until Zoom deletes it. A centre's teachers see its recordings on `/admin/recordings` too, add
+them, switch single ones off and make their own upload key and AI prompt.
+Each centre's admin runs its recordings on
 `/admin/recordings` (the super admin picks the centre): what the latest and
 older recordings cost (50 and 100 until set), an ON/OFF switch for the whole
 feature, and an On/Off switch on each recording. Off hides from every

@@ -6,6 +6,7 @@ import { isSuspended, suspendedError } from "@/lib/suspension";
 import { getUiLang } from "@/lib/i18n.server";
 import { rewardsText } from "@/lib/text/rewards";
 import { prisma } from "@/lib/prisma";
+import { isAdmin } from "@/lib/permissions";
 import {
   createUploadKey,
   exchangeRecording,
@@ -63,6 +64,12 @@ async function managedCentre(centreId: unknown): Promise<{ id: string; name: str
 }
 
 const NOT_YOURS = "You do not run recordings for that centre.";
+const ADMINS_ONLY = "Only an admin can change that.";
+
+/** managedCentre, for what only an admin may change: prices, the switch. */
+async function adminCentre(centreId: unknown): Promise<{ id: string; name: string } | null> {
+  return isAdmin(await auth()) ? managedCentre(centreId) : null;
+}
 
 function refresh() {
   revalidatePath("/admin/recordings");
@@ -115,8 +122,8 @@ export async function updateRecordingPrices(
   _prev: { error?: string; success?: string },
   formData: FormData
 ): Promise<{ error?: string; success?: string }> {
-  const centre = await managedCentre(formData.get("centreId"));
-  if (!centre) return { error: NOT_YOURS };
+  const centre = await adminCentre(formData.get("centreId"));
+  if (!centre) return { error: ADMINS_ONLY };
 
   const read = (key: string) => {
     const raw = formData.get(key);
@@ -139,8 +146,8 @@ export async function updateRecordingPrices(
  * Recordings page and link from every student there until switched back on.
  */
 export async function switchRecordings(centreId: string, on: boolean): Promise<void> {
-  const centre = await managedCentre(centreId);
-  if (!centre) throw new Error(NOT_YOURS);
+  const centre = await adminCentre(centreId);
+  if (!centre) throw new Error(ADMINS_ONLY);
   await setRecordingsEnabled(centre.id, on);
   refresh();
 }
@@ -158,13 +165,17 @@ export type UploadKeyState = { error?: string; key?: string; teacher?: string };
 /**
  * Makes a teacher a new upload key for a centre they teach at, replacing any
  * key they had. The key comes back once, for the admin to pass on: only its
- * hash is kept.
+ * hash is kept. A teacher may make one for themself only; an admin, for any
+ * teacher at their centre.
  */
 export async function makeUploadKey(_prev: UploadKeyState, formData: FormData): Promise<UploadKeyState> {
   const centre = await managedCentre(formData.get("centreId"));
   if (!centre) return { error: NOT_YOURS };
   const teacherId = formData.get("teacherId");
   if (typeof teacherId !== "string" || !teacherId) return { error: "Choose a teacher." };
+  const session = await auth();
+  const me = session?.user.id;
+  if (!isAdmin(session) && teacherId !== me) return { error: "You can only make your own key." };
 
   const teacher = await prisma.user.findFirst({
     where: {
@@ -181,11 +192,20 @@ export async function makeUploadKey(_prev: UploadKeyState, formData: FormData): 
   return { key, teacher: teacher.name };
 }
 
-/** Stops a key working at once - a partnership ended, or a key was shared. */
+/**
+ * Stops a key working at once - a partnership ended, or a key was shared. An
+ * admin may revoke any key at their centre; a teacher, only their own.
+ */
 export async function revokeKey(keyId: string): Promise<void> {
-  const centres = await recordingCentresFor(await auth());
-  const key = await prisma.recordingUploadKey.findUnique({ where: { id: keyId }, select: { centreId: true } });
+  const session = await auth();
+  const centres = await recordingCentresFor(session);
+  const key = await prisma.recordingUploadKey.findUnique({
+    where: { id: keyId },
+    select: { centreId: true, teacherId: true },
+  });
   if (!key || !centres.some((c) => c.id === key.centreId)) throw new Error(NOT_YOURS);
+  const me = session?.user.id;
+  if (!isAdmin(session) && key.teacherId !== me) throw new Error("You can only revoke your own key.");
   await revokeUploadKey(keyId);
   revalidatePath("/admin/recordings");
 }

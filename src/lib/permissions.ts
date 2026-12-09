@@ -63,7 +63,6 @@ export function isAdmin(session: Session | null): session is Session {
 export const ADMIN_ONLY_PREFIXES = [
   "/admin/catalogue",
   "/admin/announcements",
-  "/admin/recordings",
   "/admin/master-data",
   "/admin/reset",
   "/admin/staff",
