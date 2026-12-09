@@ -35,11 +35,25 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
     }),
   ],
   callbacks: {
-    jwt({ token, user }) {
+    async jwt({ token, user }) {
       if (user) {
         token.id = user.id;
         token.role = user.role;
+        return token;
       }
+      // The role is read again on every request rather than trusted from
+      // login: otherwise a promoted, demoted or revoked account keeps its old
+      // role until the cookie expires, and a deleted account stays signed in -
+      // as the very account that was deleted, even after its email has been
+      // given to a new one. No account behind the token means signed out.
+      const current = await prisma.user.findUnique({
+        where: { id: token.id as string },
+        select: { role: true, name: true, email: true },
+      });
+      if (!current) return null;
+      token.role = current.role;
+      token.name = current.name;
+      token.email = current.email;
       return token;
     },
     session({ session, token }) {
