@@ -18,6 +18,18 @@ export const DEFAULT_RECORDING_PRICES: RecordingPrices = { latest: 50, older: 10
 /** The most a recording can be set to cost - far past any sensible price. */
 export const MAX_RECORDING_PRICE = 100_000;
 
+/**
+ * The switch for the whole feature, in PortalSetting. Off hides the
+ * Recordings page and link from every student, including recordings they
+ * already paid for, until it is switched back on. On unless set to "false".
+ * Here rather than in recordings.server.ts so the nav's query can read it.
+ */
+export const RECORDINGS_ENABLED_KEY = "recordings.enabled";
+
+export function recordingsSwitchedOn(stored: string | null | undefined): boolean {
+  return stored !== "false";
+}
+
 /** Where a recording sits among its class's recordings, newest first. */
 export type RecordingOrder = { day: string; startTime: string };
 

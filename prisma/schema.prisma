@@ -716,6 +716,11 @@ model ClassRecording {
   // exchanged, and an exchange for it stops showing the link, from then on.
   deletesOn String
 
+  // Switched off by an admin on /admin/recordings: hidden from every student,
+  // including any who already paid for it, until switched back on. There is
+  // also a switch for the whole feature, in PortalSetting.
+  enabled Boolean @default(true)
+
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
