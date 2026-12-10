@@ -584,6 +584,10 @@ model Question {
 
   choices     Choice[]
   submissions Submission[]
+
+  // SQLite does not index foreign keys by itself, and a set's questions are
+  // looked up by this on nearly every student page.
+  @@index([questionSetId])
 }
 
 model Choice {
@@ -596,6 +600,8 @@ model Choice {
   questionId String
 
   submissions Submission[]
+
+  @@index([questionId])
 }
 
 model Submission {
