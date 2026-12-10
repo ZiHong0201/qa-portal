@@ -6,6 +6,7 @@ export const shellText = defineText({
   en: {
     home: "Home",
     mySets: "My Sets",
+    quizBots: "Quiz Bots",
     simulations: "Simulations",
     pastPapers: "Library",
     giftExchange: "Gift Exchange",
@@ -35,6 +36,7 @@ export const shellText = defineText({
   zh: {
     home: "首页",
     mySets: "我的练习",
+    quizBots: "答题机器人",
     simulations: "模拟实验",
     pastPapers: "资料库",
     giftExchange: "礼品兑换",

@@ -173,6 +173,7 @@ model User {
 
   createdQuests ClassQuest[]      @relation("ClassQuestCreator")
   questClaims   ClassQuestClaim[] @relation("StudentQuestClaims")
+  botQuestions  BotQuestion[]     @relation("StudentBotQuestions")
 
   // Parents only - the students they see at /parent.
   children ParentChild[] @relation("ParentChildren")
@@ -748,6 +749,42 @@ model ClassQuestClaim {
   createdAt DateTime @default(now())
 
   @@unique([questId, studentId])
+}
+
+// ---------------------------------------------------------------------------
+// Quiz bots (ScienceBot, PhyBot): a chat that asks a student quick
+// multiple-choice questions on one subject. Claude writes the questions in
+// small batches; the right answer is kept here and never sent to the browser
+// until the student has answered, so marking is exact and needs no AI. A
+// correct answer is worth 1 mark, up to a daily cap - see src/lib/quiz-bots.ts.
+// ---------------------------------------------------------------------------
+
+model BotQuestion {
+  id String @id @default(cuid())
+
+  student   User   @relation("StudentBotQuestions", fields: [studentId], references: [id], onDelete: Cascade)
+  studentId String
+
+  bot   String // a QUIZ_BOTS slug: "science", "physics"
+  // The Malaysian day it was written, "YYYY-MM-DD", for the daily limits.
+  day   String
+  topic String?
+
+  body         String
+  choices      String // JSON array of the option texts, in the order shown
+  correctIndex Int
+  explanation  String
+
+  // Null until answered.
+  chosenIndex   Int?
+  correct       Boolean?
+  pointsAwarded Int       @default(0)
+  answeredAt    DateTime?
+
+  createdAt DateTime @default(now())
+
+  // Every bot page and every balance reads one student's rows.
+  @@index([studentId, bot, day])
 }
 
 // ---------------------------------------------------------------------------

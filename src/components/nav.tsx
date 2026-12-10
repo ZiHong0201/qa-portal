@@ -19,6 +19,7 @@ type ShellText = (typeof shellText)["en"];
 const studentLinks = (t: ShellText, base: string): NavLink[] => [
   { href: `${base}/dashboard`, label: t.home },
   { href: `${base}/dashboard/sets`, label: t.mySets },
+  { href: `${base}/dashboard/bots`, label: t.quizBots },
   { href: `${base}/dashboard/simulations`, label: t.simulations },
   { href: `${base}/dashboard/papers`, label: t.pastPapers },
   { href: `${base}/dashboard/catalogue`, label: t.giftExchange },

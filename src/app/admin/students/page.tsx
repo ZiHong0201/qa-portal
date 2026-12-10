@@ -55,6 +55,7 @@ export default async function AdminStudentsPage({
     subjects,
     earnedRows,
     checkInRows,
+    botRows,
     adjustmentRows,
     redeemedRows,
     requestCount,
@@ -73,6 +74,7 @@ export default async function AdminStudentsPage({
         _sum: { pointsAwarded: true },
       }),
       prisma.checkIn.groupBy({ by: ["studentId"], _sum: { pointsAwarded: true } }),
+      prisma.botQuestion.groupBy({ by: ["studentId"], _sum: { pointsAwarded: true } }),
       prisma.pointAdjustment.groupBy({ by: ["studentId"], _sum: { amount: true } }),
       // Rejected exchanges were refunded, so they are not spending.
       prisma.redemption.groupBy({
@@ -92,9 +94,10 @@ export default async function AdminStudentsPage({
   for (const s of students) {
     const earned = earnedRows.find((r) => r.studentId === s.id)?._sum.pointsAwarded ?? 0;
     const checkIns = checkInRows.find((r) => r.studentId === s.id)?._sum.pointsAwarded ?? 0;
+    const botMarks = botRows.find((r) => r.studentId === s.id)?._sum.pointsAwarded ?? 0;
     const adjustments = adjustmentRows.find((r) => r.studentId === s.id)?._sum.amount ?? 0;
     const redeemed = redeemedRows.find((r) => r.studentId === s.id)?._sum.cost ?? 0;
-    balanceByStudent.set(s.id, earned + checkIns + adjustments - redeemed);
+    balanceByStudent.set(s.id, earned + checkIns + botMarks + adjustments - redeemed);
   }
 
   return (
