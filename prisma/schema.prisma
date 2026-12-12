@@ -779,6 +779,10 @@ model BotQuestion {
   // null for the mixed quiz across every chapter. Questions wait
   // for the student under the chapter they were written for.
   chapter String?
+  // The language the student picked for it: "ms", "en" or "both" (English
+  // with the BM terms in brackets). Like the chapter, questions wait under
+  // the language they were written in.
+  language String?
 
   body         String
   // A drawing the question needs (graph, circuit, ray diagram...), as SVG

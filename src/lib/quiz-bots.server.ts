@@ -10,6 +10,7 @@ import {
   type BotDayState,
   type BotQuestionView,
   type QuizBot,
+  type BotLanguage,
 } from "@/lib/quiz-bots";
 import { chapterOptions, type ChapterOption } from "@/lib/syllabus";
 
@@ -72,12 +73,13 @@ export async function botMarksToday(studentId: string, day: string = dayKey()): 
 export async function getBotDayState(
   studentId: string,
   bot: QuizBot,
-  chapter: ChapterOption | null
+  chapter: ChapterOption | null,
+  language: BotLanguage
 ): Promise<BotDayState> {
   const day = dayKey();
   const [rows, writtenToday, marksToday] = await Promise.all([
     prisma.botQuestion.findMany({
-      where: { studentId, bot: bot.slug, day, chapter: chapter?.key ?? null },
+      where: { studentId, bot: bot.slug, day, chapter: chapter?.key ?? null, language },
       // A batch shares one createdAt; cuids rise within it, so id breaks the tie.
       orderBy: [{ createdAt: "asc" }, { id: "asc" }],
     }),
@@ -160,7 +162,8 @@ function cleanDiagram(svg: string | null): string | null {
 export async function writeBotQuestions(
   studentId: string,
   bot: QuizBot,
-  chapter: ChapterOption | null
+  chapter: ChapterOption | null,
+  language: BotLanguage
 ): Promise<number> {
   const student = await prisma.user.findUnique({
     where: { id: studentId },
@@ -185,7 +188,7 @@ export async function writeBotQuestions(
       : `- Any topic in the KSSM ${bot.subject} syllabus for ${student.grade}`;
   // A Form 3 student revising a Form 1 chapter gets Form 1 questions.
   const level = chapter?.form ?? student.grade;
-  const language = LANGUAGE_RULE[student.questionLanguage ?? "both"] ?? LANGUAGE_RULE.both;
+  const languageRule = LANGUAGE_RULE[language];
 
   const system = `You are ${bot.name}, a friendly quiz bot on a Malaysian tuition centre's revision portal. You write quick multiple-choice practice questions for ${level} ${bot.subject} students following the KSSM syllabus (SPM-style where it fits).
 
@@ -196,7 +199,7 @@ Each question:
 
 Diagrams: when a question is about something a student would normally see drawn - a graph, a circuit, a ray diagram, a wave, forces on an object, apparatus, a cell, an organ, a food web, a set-up for an experiment - draw it in "diagramSvg" instead of describing it in words, and ask about the drawing. Many questions should have one; set it to null only when words alone are natural. Each diagram must be one self-contained SVG: an <svg> element with xmlns="http://www.w3.org/2000/svg" and a viewBox about 400 wide by 240 to 300 high, a white background rectangle, black or dark lines (stroke-width 2), and font-size 14 or more for labels so it reads on a phone. Use only basic shapes, paths, lines, polylines, text and markers - no scripts, images, links, fonts or external resources. Graphs need labelled axes with units and readable scale marks. Label parts P, Q, R, X, Y and so on when the question asks about them, but never put the option letters A to D in the drawing (the options are shuffled), and never label the answer itself. The options stay as text.
 
-Keep wording short and plain; students read it on a phone. ${language}`;
+Keep wording short and plain; students read it on a phone. ${languageRule}`;
 
   const user = `${chapter ? "The chapter the student chose to revise" : "Chapters to choose from"}:
 ${topics}
@@ -268,6 +271,7 @@ ${
         bot: bot.slug,
         day,
         chapter: chapter?.key ?? null,
+        language,
         topic: q.topic.trim().slice(0, 200) || null,
         body: q.question.trim(),
         choices: JSON.stringify(mixed.choices),

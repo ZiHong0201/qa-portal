@@ -28,6 +28,17 @@ export function quizBotsFor(subjects: string[]): QuizBot[] {
   return QUIZ_BOTS.filter((b) => subjects.includes(b.subject));
 }
 
+// The languages a student can have the bot ask in. "both" is English with
+// the Bahasa Melayu term in brackets after each key term.
+export const BOT_LANGUAGES = ["ms", "en", "both"] as const;
+export type BotLanguage = (typeof BOT_LANGUAGES)[number];
+
+/** The language asked for, if it is one; else the student's own question language. */
+export function botLanguage(requested: string | null | undefined, profile: string | null | undefined): BotLanguage {
+  const ok = (v: string | null | undefined): v is BotLanguage => BOT_LANGUAGES.includes(v as BotLanguage);
+  return ok(requested) ? requested : ok(profile) ? profile : "both";
+}
+
 // A correct answer is worth 1 mark - a tenth of a question in a set - and
 // marks stop for the day at the cap, across all bots together. Practice
 // carries on past it, unmarked: the cap is what keeps chatting all day from

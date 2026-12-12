@@ -8,6 +8,7 @@ import {
   BOT_DAILY_QUESTION_LIMIT,
   type BotAnsweredView,
   type BotDayState,
+  type BotLanguage,
   type BotQuestionView,
   type QuizBot,
 } from "@/lib/quiz-bots";
@@ -88,48 +89,75 @@ function AnsweredExchange({ q, emoji, t }: { q: BotAnsweredView; emoji: string; 
   );
 }
 
-/** Picks what to revise. Changing it opens that chapter's own conversation. */
-function ChapterPicker({
+/**
+ * Picks what to revise and the language to be asked in. Changing either
+ * opens that chapter-and-language's own conversation, carried in the address
+ * so a reload or a shared link lands on the same one.
+ */
+function QuizPickers({
   chapters,
-  value,
+  chapterKey,
+  language,
   t,
   disabled,
 }: {
   chapters: ChapterOption[];
-  value: string | null;
+  chapterKey: string | null;
+  language: BotLanguage;
   t: Text;
   disabled: boolean;
 }) {
   const router = useRouter();
   const pathname = usePathname();
   const forms = [...new Set(chapters.map((c) => c.form))];
+  const go = (chapter: string | null, lang: BotLanguage) => {
+    const query = new URLSearchParams();
+    if (chapter) query.set("chapter", chapter);
+    query.set("qlang", lang);
+    router.push(`${pathname}?${query}`);
+  };
+  const select = "min-w-0 flex-1 rounded-lg border border-gray-300 bg-white px-2 py-1.5 text-sm disabled:opacity-60";
 
   return (
-    <label className="flex items-center gap-2 border-b border-sky-100 bg-white px-4 py-2 text-sm">
-      <span className="shrink-0 font-medium text-gray-600">{t.chapterLabel}</span>
-      <select
-        value={value ?? ""}
-        disabled={disabled}
-        onChange={(e) => {
-          const key = e.target.value;
-          router.push(key ? `${pathname}?chapter=${encodeURIComponent(key)}` : pathname);
-        }}
-        className="min-w-0 flex-1 rounded-lg border border-gray-300 bg-white px-2 py-1.5 text-sm disabled:opacity-60"
-      >
-        <option value="">{t.mixed}</option>
-        {forms.map((form) => (
-          <optgroup key={form} label={form}>
-            {chapters
-              .filter((c) => c.form === form)
-              .map((c) => (
-                <option key={c.key} value={c.key}>
-                  {t.chapterOption(c.number, c.en, c.ms)}
-                </option>
-              ))}
-          </optgroup>
-        ))}
-      </select>
-    </label>
+    <div className="flex flex-col gap-2 border-b border-sky-100 bg-white px-4 py-2 text-sm sm:flex-row sm:items-center sm:gap-4">
+      {chapters.length > 0 && (
+        <label className="flex min-w-0 flex-1 items-center gap-2">
+          <span className="w-16 shrink-0 font-medium text-gray-600 sm:w-auto">{t.chapterLabel}</span>
+          <select
+            value={chapterKey ?? ""}
+            disabled={disabled}
+            onChange={(e) => go(e.target.value || null, language)}
+            className={select}
+          >
+            <option value="">{t.mixed}</option>
+            {forms.map((form) => (
+              <optgroup key={form} label={form}>
+                {chapters
+                  .filter((c) => c.form === form)
+                  .map((c) => (
+                    <option key={c.key} value={c.key}>
+                      {t.chapterOption(c.number, c.en, c.ms)}
+                    </option>
+                  ))}
+              </optgroup>
+            ))}
+          </select>
+        </label>
+      )}
+      <label className="flex items-center gap-2 sm:w-56">
+        <span className="w-16 shrink-0 font-medium text-gray-600 sm:w-auto">{t.languageLabel}</span>
+        <select
+          value={language}
+          disabled={disabled}
+          onChange={(e) => go(chapterKey, e.target.value as BotLanguage)}
+          className={select}
+        >
+          <option value="ms">{t.languageMs}</option>
+          <option value="en">{t.languageEn}</option>
+          <option value="both">{t.languageBoth}</option>
+        </select>
+      </label>
+    </div>
   );
 }
 
@@ -137,12 +165,15 @@ export function BotChat({
   bot,
   chapters,
   chapterKey,
+  language,
   initial,
 }: {
   bot: QuizBot;
   chapters: ChapterOption[];
   /** The chapter being revised; null for the mixed quiz. */
   chapterKey: string | null;
+  /** The language the questions are asked in. */
+  language: BotLanguage;
   initial: BotDayState;
 }) {
   const t = botText[useUiLang()];
@@ -150,7 +181,7 @@ export function BotChat({
   const [pending, setPending] = useState<BotQuestionView | null>(initial.pending);
   const [marksToday, setMarksToday] = useState(initial.marksToday);
   const [limitReached, setLimitReached] = useState(
-    !initial.pending && initial.writtenToday >= BOT_DAILY_QUESTION_LIMIT
+    !initial.pending && initial.writtenToday >= BOT_DAILY_QUESTION_LIMIT,
   );
   const [error, setError] = useState<string | null>(null);
   const [fetching, startFetch] = useTransition();
@@ -164,7 +195,7 @@ export function BotChat({
     setError(null);
     setJustAnswered(false);
     startFetch(async () => {
-      const result = await nextBotQuestion(bot.slug, chapterKey);
+      const result = await nextBotQuestion(bot.slug, chapterKey, language);
       if (result.error) setError(result.error);
       else if (result.limitReached) setLimitReached(true);
       else if (result.question) setPending(result.question);
@@ -176,12 +207,12 @@ export function BotChat({
     if (asked.current || pending || limitReached) return;
     asked.current = true;
     startFetch(async () => {
-      const result = await nextBotQuestion(bot.slug, chapterKey);
+      const result = await nextBotQuestion(bot.slug, chapterKey, language);
       if (result.error) setError(result.error);
       else if (result.limitReached) setLimitReached(true);
       else if (result.question) setPending(result.question);
     });
-  }, [bot.slug, chapterKey, pending, limitReached]);
+  }, [bot.slug, chapterKey, language, pending, limitReached]);
 
   // Keep the newest message in view by scrolling the chat box itself, not
   // the page: the box has a fixed height however long the conversation gets.
@@ -241,11 +272,15 @@ export function BotChat({
         </span>
       </header>
 
-      {chapters.length > 0 && (
-        <div className="shrink-0">
-          <ChapterPicker chapters={chapters} value={chapterKey} t={t} disabled={fetching || answering} />
-        </div>
-      )}
+      <div className="shrink-0">
+        <QuizPickers
+          chapters={chapters}
+          chapterKey={chapterKey}
+          language={language}
+          t={t}
+          disabled={fetching || answering}
+        />
+      </div>
 
       <div ref={scrollRef} className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto overscroll-contain p-4">
         <BotBubble emoji={bot.emoji}>{t.hello(bot.name, bot.subject)}</BotBubble>

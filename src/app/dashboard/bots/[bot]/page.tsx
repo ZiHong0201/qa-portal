@@ -5,7 +5,7 @@ import { prisma } from "@/lib/prisma";
 import { getUiLang } from "@/lib/i18n.server";
 import { viewerBase } from "@/lib/front-door.server";
 import { botText } from "@/lib/text/bots";
-import { quizBotBySlug } from "@/lib/quiz-bots";
+import { botLanguage, quizBotBySlug } from "@/lib/quiz-bots";
 import { getBotDayState } from "@/lib/quiz-bots.server";
 import { chapterFor, chapterOptions } from "@/lib/syllabus";
 import { BotChat } from "./bot-chat";
@@ -15,7 +15,7 @@ export default async function QuizBotChatPage({
   searchParams,
 }: {
   params: Promise<{ bot: string }>;
-  searchParams: Promise<{ chapter?: string | string[] }>;
+  searchParams: Promise<{ chapter?: string | string[]; qlang?: string | string[] }>;
 }) {
   const [{ bot: slug }, query, session, lang, base] = await Promise.all([
     params,
@@ -31,7 +31,7 @@ export default async function QuizBotChatPage({
   if (!bot) notFound();
   const student = await prisma.user.findFirst({
     where: { id: studentId, subjects: { some: { subject: bot.subject } } },
-    select: { grade: true },
+    select: { grade: true, questionLanguage: true },
   });
   if (!student?.grade) notFound();
 
@@ -40,7 +40,9 @@ export default async function QuizBotChatPage({
   const requested = typeof query.chapter === "string" ? query.chapter : null;
   const chapter = chapterFor(bot.subject, student.grade, requested);
   const chapters = chapterOptions(bot.subject, student.grade);
-  const state = await getBotDayState(studentId, bot, chapter);
+  // The language picked in the chat, else the one in the student's profile.
+  const language = botLanguage(typeof query.qlang === "string" ? query.qlang : null, student.questionLanguage);
+  const state = await getBotDayState(studentId, bot, chapter, language);
 
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-4">
@@ -48,11 +50,12 @@ export default async function QuizBotChatPage({
         {t.back}
       </Link>
       <BotChat
-        // A new chapter is a new conversation: start the chat's state afresh.
-        key={chapter?.key ?? "mixed"}
+        // A new chapter or language is a new conversation: start afresh.
+        key={`${chapter?.key ?? "mixed"}/${language}`}
         bot={{ slug: bot.slug, name: bot.name, subject: bot.subject, emoji: bot.emoji }}
         chapters={chapters}
         chapterKey={chapter?.key ?? null}
+        language={language}
         initial={state}
       />
     </div>

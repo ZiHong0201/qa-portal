@@ -39,6 +39,10 @@ export const botText = defineText({
     // Chapter picker
     chapterLabel: "Revise",
     mixed: "Mixed: all chapters",
+    languageLabel: "Language",
+    languageMs: "Bahasa Melayu",
+    languageEn: "English",
+    languageBoth: "English + BM terms",
     chapterOption: (number: number, en: string, ms: string) => `Chapter ${number}: ${en} (${ms})`,
     diagramAlt: "Diagram for this question",
   },
@@ -74,6 +78,10 @@ export const botText = defineText({
 
     chapterLabel: "复习",
     mixed: "综合：所有课题",
+    languageLabel: "语言",
+    languageMs: "马来文",
+    languageEn: "英文",
+    languageBoth: "英文＋马来文术语",
     chapterOption: (number: number, en: string, ms: string) => `第 ${number} 章：${en}（${ms}）`,
     diagramAlt: "这道题的图",
   },
