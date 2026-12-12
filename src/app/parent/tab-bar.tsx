@@ -38,13 +38,14 @@ const ICONS: Record<Tab["icon"], React.ReactNode> = {
 /**
  * The parent's pages on a phone: three tabs along the bottom, as in any app,
  * clear of the home-bar on phones that have one. Hidden from a tablet up,
- * where the top bar has room for the same links.
+ * where the top bar has room for the same links. Layered under the top bar
+ * (z-30), so the menu it opens - and the log-out at its foot - covers this.
  */
 export function ParentTabBar({ tabs }: { tabs: Tab[] }) {
   const path = usePathname();
   const current = (href: string) => (href === "/parent" ? path === "/parent" || path.startsWith("/parent/children") : path.startsWith(href));
   return (
-    <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-gray-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur sm:hidden">
+    <nav className="fixed inset-x-0 bottom-0 z-20 border-t border-gray-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur sm:hidden">
       <ul className="mx-auto grid max-w-md grid-cols-3">
         {tabs.map((tab) => {
           const on = current(tab.href);
