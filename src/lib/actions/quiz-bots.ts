@@ -20,9 +20,12 @@ import {
   QuizBotUnavailableError,
   writeBotQuestions,
 } from "@/lib/quiz-bots.server";
+import { chapterFor } from "@/lib/syllabus";
 
 /** The signed-in student, if they may use this bot; otherwise the error to show. */
-async function botStudent(slug: string): Promise<{ studentId: string; bot: QuizBot } | { error: string }> {
+async function botStudent(
+  slug: string
+): Promise<{ studentId: string; grade: string; bot: QuizBot } | { error: string }> {
   const [session, lang] = await Promise.all([auth(), getUiLang()]);
   const t = botText[lang];
   if (!session || session.user.role !== "STUDENT") return { error: t.studentsOnly };
@@ -31,30 +34,34 @@ async function botStudent(slug: string): Promise<{ studentId: string; bot: QuizB
 
   const bot = quizBotBySlug(slug);
   if (!bot) return { error: t.notYourBot };
-  const enrolled = await prisma.studentSubject.findFirst({
-    where: { studentId, subject: bot.subject },
-    select: { id: true },
+  const student = await prisma.user.findFirst({
+    where: { id: studentId, subjects: { some: { subject: bot.subject } } },
+    select: { grade: true },
   });
-  if (!enrolled) return { error: t.notYourBot };
-  return { studentId, bot };
+  if (!student?.grade) return { error: t.notYourBot };
+  return { studentId, grade: student.grade, bot };
 }
 
 export type NextQuestionResult = { error?: string; question?: BotQuestionView; limitReached?: boolean };
 
 /**
- * The question waiting for this student on this bot - asking Claude to write
- * a new batch when none is left, unless today's limit is used up.
+ * The question waiting for this student on this bot and chapter (null: the
+ * mixed quiz) - asking Claude to write a new batch when none is left, unless
+ * today's limit is used up. A chapter the student's grade may not revise is
+ * refused rather than quietly swapped for the mixed quiz.
  */
-export async function nextBotQuestion(slug: string): Promise<NextQuestionResult> {
+export async function nextBotQuestion(slug: string, chapterKey: string | null): Promise<NextQuestionResult> {
   const who = await botStudent(slug);
   if ("error" in who) return who;
   const { studentId, bot } = who;
   const t = botText[await getUiLang()];
+  const chapter = chapterFor(bot.subject, who.grade, chapterKey);
+  if (chapterKey && !chapter) return { error: t.chapterNotAllowed };
   const day = dayKey();
 
   const waiting = () =>
     prisma.botQuestion.findFirst({
-      where: { studentId, bot: bot.slug, day, chosenIndex: null },
+      where: { studentId, bot: bot.slug, day, chapter: chapter?.key ?? null, chosenIndex: null },
       orderBy: [{ createdAt: "asc" }, { id: "asc" }],
     });
 
@@ -65,7 +72,7 @@ export async function nextBotQuestion(slug: string): Promise<NextQuestionResult>
   if (written >= BOT_DAILY_QUESTION_LIMIT) return { limitReached: true };
 
   try {
-    await writeBotQuestions(studentId, bot);
+    await writeBotQuestions(studentId, bot, chapter);
   } catch (err) {
     if (err instanceof QuizBotUnavailableError) return { error: t.botBusy(bot.name) };
     throw err;

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, useTransition } from "react";
+import { usePathname, useRouter } from "next/navigation";
 import { answerBotQuestion, nextBotQuestion } from "@/lib/actions/quiz-bots";
 import {
   BOT_DAILY_MARK_CAP,
@@ -10,6 +11,7 @@ import {
   type BotQuestionView,
   type QuizBot,
 } from "@/lib/quiz-bots";
+import type { ChapterOption } from "@/lib/syllabus";
 import { useUiLang } from "@/components/ui-language";
 import { botText } from "@/lib/text/bots";
 
@@ -38,11 +40,22 @@ function StudentBubble({ children }: { children: React.ReactNode }) {
   );
 }
 
-function QuestionBody({ q }: { q: BotQuestionView }) {
+function QuestionBody({ q, alt }: { q: BotQuestionView; alt: string }) {
   return (
     <>
       {q.topic && <p className="mb-1 text-xs font-semibold text-sky-600">{q.topic}</p>}
       <p className="whitespace-pre-line">{q.body}</p>
+      {q.diagramSvg && (
+        // Shown as an image on purpose: an SVG inside <img> cannot run
+        // script or fetch anything, whatever Claude wrote into it. It is a
+        // data URL, which next/image has nothing to optimise.
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={`data:image/svg+xml;charset=utf-8,${encodeURIComponent(q.diagramSvg)}`}
+          alt={alt}
+          className="mt-2 w-full max-w-md rounded-lg border border-gray-200 bg-white"
+        />
+      )}
     </>
   );
 }
@@ -52,7 +65,7 @@ function AnsweredExchange({ q, emoji, t }: { q: BotAnsweredView; emoji: string; 
   return (
     <>
       <BotBubble emoji={emoji}>
-        <QuestionBody q={q} />
+        <QuestionBody q={q} alt={t.diagramAlt} />
         <ol className="mt-2 flex flex-col gap-1 text-gray-600">
           {q.choices.map((c, i) => (
             <li key={i} className={i === q.correctIndex ? "font-semibold text-emerald-700" : ""}>
@@ -75,7 +88,63 @@ function AnsweredExchange({ q, emoji, t }: { q: BotAnsweredView; emoji: string; 
   );
 }
 
-export function BotChat({ bot, initial }: { bot: QuizBot; initial: BotDayState }) {
+/** Picks what to revise. Changing it opens that chapter's own conversation. */
+function ChapterPicker({
+  chapters,
+  value,
+  t,
+  disabled,
+}: {
+  chapters: ChapterOption[];
+  value: string | null;
+  t: Text;
+  disabled: boolean;
+}) {
+  const router = useRouter();
+  const pathname = usePathname();
+  const forms = [...new Set(chapters.map((c) => c.form))];
+
+  return (
+    <label className="flex items-center gap-2 border-b border-sky-100 bg-white px-4 py-2 text-sm">
+      <span className="shrink-0 font-medium text-gray-600">{t.chapterLabel}</span>
+      <select
+        value={value ?? ""}
+        disabled={disabled}
+        onChange={(e) => {
+          const key = e.target.value;
+          router.push(key ? `${pathname}?chapter=${encodeURIComponent(key)}` : pathname);
+        }}
+        className="min-w-0 flex-1 rounded-lg border border-gray-300 bg-white px-2 py-1.5 text-sm disabled:opacity-60"
+      >
+        <option value="">{t.mixed}</option>
+        {forms.map((form) => (
+          <optgroup key={form} label={form}>
+            {chapters
+              .filter((c) => c.form === form)
+              .map((c) => (
+                <option key={c.key} value={c.key}>
+                  {t.chapterOption(c.number, c.en, c.ms)}
+                </option>
+              ))}
+          </optgroup>
+        ))}
+      </select>
+    </label>
+  );
+}
+
+export function BotChat({
+  bot,
+  chapters,
+  chapterKey,
+  initial,
+}: {
+  bot: QuizBot;
+  chapters: ChapterOption[];
+  /** The chapter being revised; null for the mixed quiz. */
+  chapterKey: string | null;
+  initial: BotDayState;
+}) {
   const t = botText[useUiLang()];
   const [answered, setAnswered] = useState<BotAnsweredView[]>(initial.answered);
   const [pending, setPending] = useState<BotQuestionView | null>(initial.pending);
@@ -88,14 +157,14 @@ export function BotChat({ bot, initial }: { bot: QuizBot; initial: BotDayState }
   const [answering, startAnswer] = useTransition();
   // Just answered and not yet moved on: the Next button shows instead of a new question.
   const [justAnswered, setJustAnswered] = useState(false);
-  const endRef = useRef<HTMLDivElement>(null);
+  const scrollRef = useRef<HTMLDivElement>(null);
   const asked = useRef(false);
 
   function fetchNext() {
     setError(null);
     setJustAnswered(false);
     startFetch(async () => {
-      const result = await nextBotQuestion(bot.slug);
+      const result = await nextBotQuestion(bot.slug, chapterKey);
       if (result.error) setError(result.error);
       else if (result.limitReached) setLimitReached(true);
       else if (result.question) setPending(result.question);
@@ -107,15 +176,18 @@ export function BotChat({ bot, initial }: { bot: QuizBot; initial: BotDayState }
     if (asked.current || pending || limitReached) return;
     asked.current = true;
     startFetch(async () => {
-      const result = await nextBotQuestion(bot.slug);
+      const result = await nextBotQuestion(bot.slug, chapterKey);
       if (result.error) setError(result.error);
       else if (result.limitReached) setLimitReached(true);
       else if (result.question) setPending(result.question);
     });
-  }, [bot.slug, pending, limitReached]);
+  }, [bot.slug, chapterKey, pending, limitReached]);
 
+  // Keep the newest message in view by scrolling the chat box itself, not
+  // the page: the box has a fixed height however long the conversation gets.
   useEffect(() => {
-    endRef.current?.scrollIntoView({ behavior: "smooth", block: "end" });
+    const box = scrollRef.current;
+    if (box) box.scrollTo({ top: box.scrollHeight, behavior: "smooth" });
   }, [answered.length, pending, fetching, error, justAnswered]);
 
   function answer(index: number) {
@@ -146,10 +218,13 @@ export function BotChat({ bot, initial }: { bot: QuizBot; initial: BotDayState }
   }
 
   const capped = marksToday >= BOT_DAILY_MARK_CAP;
+  const showNext = justAnswered && !pending && !fetching && !limitReached;
 
   return (
-    <div className="flex flex-col overflow-hidden rounded-2xl border border-sky-100 bg-sky-50/60">
-      <header className="flex items-center gap-3 border-b border-sky-100 bg-white px-4 py-3">
+    // A fixed-height box: the conversation scrolls inside it, so the page
+    // never grows with it and the header and Next button stay in reach.
+    <div className="flex h-[min(75vh,720px)] min-h-[420px] flex-col overflow-hidden rounded-2xl border border-sky-100 bg-sky-50/60">
+      <header className="flex shrink-0 items-center gap-3 border-b border-sky-100 bg-white px-4 py-3">
         <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-100 to-indigo-100 text-2xl">
           {bot.emoji}
         </span>
@@ -166,7 +241,13 @@ export function BotChat({ bot, initial }: { bot: QuizBot; initial: BotDayState }
         </span>
       </header>
 
-      <div className="flex min-h-[60vh] flex-col gap-3 p-4">
+      {chapters.length > 0 && (
+        <div className="shrink-0">
+          <ChapterPicker chapters={chapters} value={chapterKey} t={t} disabled={fetching || answering} />
+        </div>
+      )}
+
+      <div ref={scrollRef} className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto overscroll-contain p-4">
         <BotBubble emoji={bot.emoji}>{t.hello(bot.name, bot.subject)}</BotBubble>
 
         {answered.map((q) => (
@@ -179,7 +260,7 @@ export function BotChat({ bot, initial }: { bot: QuizBot; initial: BotDayState }
 
         {pending && (
           <BotBubble emoji={bot.emoji}>
-            <QuestionBody q={pending} />
+            <QuestionBody q={pending} alt={t.diagramAlt} />
             <div className="mt-3 flex flex-col gap-2">
               {pending.choices.map((c, i) => (
                 <button
@@ -215,20 +296,19 @@ export function BotChat({ bot, initial }: { bot: QuizBot; initial: BotDayState }
             )}
           </div>
         )}
-
-        {justAnswered && !pending && !fetching && !limitReached && (
-          <div className="flex justify-center">
-            <button
-              type="button"
-              onClick={fetchNext}
-              className="rounded-xl bg-sky-600 px-5 py-2.5 font-semibold text-white shadow-sm hover:bg-sky-700 active:scale-[0.98]"
-            >
-              {t.next}
-            </button>
-          </div>
-        )}
-        <div ref={endRef} />
       </div>
+
+      {showNext && (
+        <div className="flex shrink-0 justify-center border-t border-sky-100 bg-white px-4 py-3">
+          <button
+            type="button"
+            onClick={fetchNext}
+            className="rounded-xl bg-sky-600 px-5 py-2.5 font-semibold text-white shadow-sm hover:bg-sky-700 active:scale-[0.98]"
+          >
+            {t.next}
+          </button>
+        </div>
+      )}
     </div>
   );
 }

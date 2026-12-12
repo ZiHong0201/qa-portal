@@ -48,6 +48,8 @@ export type BotQuestionView = {
   id: string;
   topic: string | null;
   body: string;
+  /** A drawing that goes with the question, as SVG markup; shown as an image. */
+  diagramSvg: string | null;
   choices: string[];
 };
 

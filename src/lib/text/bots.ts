@@ -34,6 +34,13 @@ export const botText = defineText({
     botBusy: (name: string) => `${name} couldn't write questions just now. Please try again in a minute.`,
     questionGone: "That question isn't available any more.",
     alreadyAnswered: "You've already answered that one.",
+    chapterNotAllowed: "That chapter isn't open to your form.",
+
+    // Chapter picker
+    chapterLabel: "Revise",
+    mixed: "Mixed: what your class has covered",
+    chapterOption: (number: number, en: string, ms: string) => `Chapter ${number}: ${en} (${ms})`,
+    diagramAlt: "Diagram for this question",
   },
   zh: {
     title: "答题机器人",
@@ -63,5 +70,11 @@ export const botText = defineText({
     botBusy: (name: string) => `${name} 现在出不了题，请过一分钟再试。`,
     questionGone: "这道题已经不能作答了。",
     alreadyAnswered: "这题你已经答过了。",
+    chapterNotAllowed: "你的年级不能选这个课题。",
+
+    chapterLabel: "复习",
+    mixed: "综合：班上学过的内容",
+    chapterOption: (number: number, en: string, ms: string) => `第 ${number} 章：${en}（${ms}）`,
+    diagramAlt: "这道题的图",
   },
 });

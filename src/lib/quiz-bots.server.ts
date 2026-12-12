@@ -11,6 +11,7 @@ import {
   type BotQuestionView,
   type QuizBot,
 } from "@/lib/quiz-bots";
+import type { ChapterOption } from "@/lib/syllabus";
 
 // The model that writes the questions. Routine multiple choice needs little
 // thinking, so effort is low; if the bill matters more than polish, a
@@ -21,6 +22,7 @@ type Row = {
   id: string;
   topic: string | null;
   body: string;
+  diagramSvg: string | null;
   choices: string;
   correctIndex: number;
   explanation: string;
@@ -39,7 +41,7 @@ function choicesOf(row: Row): string[] {
 }
 
 export function questionView(row: Row): BotQuestionView {
-  return { id: row.id, topic: row.topic, body: row.body, choices: choicesOf(row) };
+  return { id: row.id, topic: row.topic, body: row.body, diagramSvg: row.diagramSvg, choices: choicesOf(row) };
 }
 
 function answeredView(row: Row): BotAnsweredView {
@@ -62,22 +64,31 @@ export async function botMarksToday(studentId: string, day: string = dayKey()): 
   return agg._sum.pointsAwarded ?? 0;
 }
 
-/** Everything the chat page needs for one student and one bot, today. */
-export async function getBotDayState(studentId: string, bot: QuizBot): Promise<BotDayState> {
+/**
+ * Everything the chat page needs for one student, one bot and one chapter
+ * (null: the mixed quiz), today. The daily question limit counts every
+ * chapter together, so switching chapters is not a way round it.
+ */
+export async function getBotDayState(
+  studentId: string,
+  bot: QuizBot,
+  chapter: ChapterOption | null
+): Promise<BotDayState> {
   const day = dayKey();
-  const [rows, marksToday] = await Promise.all([
+  const [rows, writtenToday, marksToday] = await Promise.all([
     prisma.botQuestion.findMany({
-      where: { studentId, bot: bot.slug, day },
+      where: { studentId, bot: bot.slug, day, chapter: chapter?.key ?? null },
       // A batch shares one createdAt; cuids rise within it, so id breaks the tie.
       orderBy: [{ createdAt: "asc" }, { id: "asc" }],
     }),
+    prisma.botQuestion.count({ where: { studentId, bot: bot.slug, day } }),
     botMarksToday(studentId, day),
   ]);
   const answered = rows.filter((r) => r.chosenIndex !== null);
   const pending = rows.find((r) => r.chosenIndex === null) ?? null;
   return {
     marksToday,
-    writtenToday: rows.length,
+    writtenToday,
     answered: answered.map(answeredView),
     pending: pending ? questionView(pending) : null,
   };
@@ -95,6 +106,9 @@ const BatchSchema = z.object({
       choices: z.array(z.string()),
       correctIndex: z.number().int(),
       explanation: z.string(),
+      // A drawing the question needs, as one self-contained <svg>; null when
+      // words are enough.
+      diagramSvg: z.string().nullable(),
     })
   ),
 });
@@ -118,13 +132,35 @@ function shuffleChoices(choices: string[], correctIndex: number) {
 
 export class QuizBotUnavailableError extends Error {}
 
+// Long enough for a labelled graph or circuit, short enough to keep a batch
+// of five well inside the token limit.
+const MAX_DIAGRAM_LENGTH = 30_000;
+
+/**
+ * Keeps a diagram only if it is one plain SVG document of sensible size.
+ * It is shown through an <img>, which never runs scripts or loads anything,
+ * so this is a sanity check on what Claude sent rather than the safety net.
+ */
+function cleanDiagram(svg: string | null): string | null {
+  const s = svg?.trim();
+  if (!s || s.length > MAX_DIAGRAM_LENGTH) return null;
+  if (!/^<svg[\s>]/i.test(s) || !/<\/svg>$/i.test(s)) return null;
+  // An <img> shows an SVG only if it declares its namespace.
+  return s.includes("xmlns=") ? s : s.replace(/^<svg/i, '<svg xmlns="http://www.w3.org/2000/svg"');
+}
+
 /**
  * Asks Claude for a batch of questions for this student and stores them.
- * Topics come from the question sets teachers have released for the
+ * With a chapter, every question is on it. Without one (the mixed quiz),
+ * topics come from the question sets teachers have released for the
  * student's grade and the bot's subject, so the bot stays on what the class
- * is studying; recent questions are sent along so it does not repeat itself.
+ * is studying. Recent questions are sent along so it does not repeat itself.
  */
-export async function writeBotQuestions(studentId: string, bot: QuizBot): Promise<number> {
+export async function writeBotQuestions(
+  studentId: string,
+  bot: QuizBot,
+  chapter: ChapterOption | null
+): Promise<number> {
   const student = await prisma.user.findUnique({
     where: { id: studentId },
     select: { grade: true, questionLanguage: true },
@@ -132,53 +168,69 @@ export async function writeBotQuestions(studentId: string, bot: QuizBot): Promis
   if (!student?.grade) throw new QuizBotUnavailableError("no grade");
 
   const [sets, recent] = await Promise.all([
-    prisma.questionSet.findMany({
-      where: { subject: bot.subject, isActive: true, isReleased: true, grades: { some: { grade: student.grade } } },
-      orderBy: [{ position: "asc" }, { createdAt: "desc" }],
-      select: { title: true },
-      take: 40,
-    }),
+    chapter
+      ? Promise.resolve([])
+      : prisma.questionSet.findMany({
+          where: { subject: bot.subject, isActive: true, isReleased: true, grades: { some: { grade: student.grade } } },
+          orderBy: [{ position: "asc" }, { createdAt: "desc" }],
+          select: { title: true },
+          take: 40,
+        }),
     prisma.botQuestion.findMany({
-      where: { studentId, bot: bot.slug },
+      where: { studentId, bot: bot.slug, ...(chapter ? { chapter: chapter.key } : {}) },
       orderBy: { createdAt: "desc" },
       select: { body: true },
       take: 20,
     }),
   ]);
 
-  const topics = sets.length
-    ? sets.map((s) => `- ${s.title}`).join("\n")
-    : `- Any topic in the KSSM ${bot.subject} syllabus for ${student.grade}`;
+  const topics = chapter
+    ? `- ${chapter.form} ${bot.subject}, Chapter ${chapter.number}: ${chapter.en} (Bab ${chapter.number}: ${chapter.ms})`
+    : sets.length
+      ? sets.map((s) => `- ${s.title}`).join("\n")
+      : `- Any topic in the KSSM ${bot.subject} syllabus for ${student.grade}`;
+  // A Form 3 student revising a Form 1 chapter gets Form 1 questions.
+  const level = chapter?.form ?? student.grade;
   const language = LANGUAGE_RULE[student.questionLanguage ?? "both"] ?? LANGUAGE_RULE.both;
 
-  const system = `You are ${bot.name}, a friendly quiz bot on a Malaysian tuition centre's revision portal. You write quick multiple-choice practice questions for ${student.grade} ${bot.subject} students following the KSSM syllabus (SPM-style where it fits).
+  const system = `You are ${bot.name}, a friendly quiz bot on a Malaysian tuition centre's revision portal. You write quick multiple-choice practice questions for ${level} ${bot.subject} students following the KSSM syllabus (SPM-style where it fits).
 
 Each question:
 - tests one idea from the topics given, at the level of a school exercise, answerable in under a minute without a calculator unless the arithmetic is trivial;
 - has exactly 4 options, one clearly correct, with plausible wrong options drawn from real student misconceptions;
 - has a short explanation (one or two sentences) of why the right answer is right, written to a student who just got it wrong.
 
+Diagrams: when a question is about something a student would normally see drawn - a graph, a circuit, a ray diagram, a wave, forces on an object, apparatus, a cell, an organ, a food web, a set-up for an experiment - draw it in "diagramSvg" instead of describing it in words, and ask about the drawing. Many questions should have one; set it to null only when words alone are natural. Each diagram must be one self-contained SVG: an <svg> element with xmlns="http://www.w3.org/2000/svg" and a viewBox about 400 wide by 240 to 300 high, a white background rectangle, black or dark lines (stroke-width 2), and font-size 14 or more for labels so it reads on a phone. Use only basic shapes, paths, lines, polylines, text and markers - no scripts, images, links, fonts or external resources. Graphs need labelled axes with units and readable scale marks. Label parts P, Q, R, X, Y and so on when the question asks about them, but never put the option letters A to D in the drawing (the options are shuffled), and never label the answer itself. The options stay as text.
+
 Keep wording short and plain; students read it on a phone. ${language}`;
 
-  const user = `Topics the class has covered:
+  const user = `${chapter ? "The chapter the student chose to revise" : "Topics the class has covered"}:
 ${topics}
 
 Questions this student has already had (do not repeat them):
 ${recent.map((r) => `- ${r.body}`).join("\n") || "- none yet"}
 
-Write ${BOT_BATCH_SIZE} new questions, each on a different topic from the list where possible. In "topic", give the topic's name as listed.`;
+${
+    chapter
+      ? `Write ${BOT_BATCH_SIZE} new questions, all on this chapter, each on a different subtopic or idea within it where possible. In "topic", name the subtopic.`
+      : `Write ${BOT_BATCH_SIZE} new questions, each on a different topic from the list where possible. In "topic", give the topic's name as listed.`
+  }`;
 
   let response: Anthropic.Beta.BetaMessage;
   try {
-    response = await getAnthropicClient().beta.messages.create({
-      model: QUIZ_MODEL,
-      max_tokens: 16000,
-      betas: ["server-side-fallback-2026-07-01"],
-      fallbacks: "default",
-      output_config: { effort: "low", format: zodOutputFormat(BatchSchema) },
-      system,
-      messages: [{ role: "user", content: user }],
-    });
+    // Streamed: five questions with drawings can be long, and a long
+    // non-streamed request risks the HTTP timeout.
+    response = await getAnthropicClient()
+      .beta.messages.stream({
+        model: QUIZ_MODEL,
+        max_tokens: 64000,
+        betas: ["server-side-fallback-2026-07-01"],
+        fallbacks: "default",
+        output_config: { effort: "low", format: zodOutputFormat(BatchSchema) },
+        system,
+        messages: [{ role: "user", content: user }],
+      })
+      .finalMessage();
   } catch (err) {
     console.error("Quiz bot request failed", err);
     throw new QuizBotUnavailableError("request failed");
@@ -221,11 +273,13 @@ Write ${BOT_BATCH_SIZE} new questions, each on a different topic from the list w
         studentId,
         bot: bot.slug,
         day,
+        chapter: chapter?.key ?? null,
         topic: q.topic.trim().slice(0, 200) || null,
         body: q.question.trim(),
         choices: JSON.stringify(mixed.choices),
         correctIndex: mixed.correctIndex,
         explanation: q.explanation.trim(),
+        diagramSvg: cleanDiagram(q.diagramSvg),
       };
     });
   if (rows.length === 0) throw new QuizBotUnavailableError("no usable questions");

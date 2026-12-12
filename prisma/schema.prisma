@@ -775,8 +775,15 @@ model BotQuestion {
   // The Malaysian day it was written, "YYYY-MM-DD", for the daily limits.
   day   String
   topic String?
+  // The chapter the student picked to revise, as a chapterKey() ("Form 2|5");
+  // null for the mixed quiz on what the class has covered. Questions wait
+  // for the student under the chapter they were written for.
+  chapter String?
 
   body         String
+  // A drawing the question needs (graph, circuit, ray diagram...), as SVG
+  // markup Claude wrote. Shown through an <img>, so it can never run script.
+  diagramSvg   String?
   choices      String // JSON array of the option texts, in the order shown
   correctIndex Int
   explanation  String

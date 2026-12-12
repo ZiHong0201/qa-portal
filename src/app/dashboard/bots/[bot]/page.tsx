@@ -7,29 +7,54 @@ import { viewerBase } from "@/lib/front-door.server";
 import { botText } from "@/lib/text/bots";
 import { quizBotBySlug } from "@/lib/quiz-bots";
 import { getBotDayState } from "@/lib/quiz-bots.server";
+import { chapterFor, chapterOptions } from "@/lib/syllabus";
 import { BotChat } from "./bot-chat";
 
-export default async function QuizBotChatPage({ params }: { params: Promise<{ bot: string }> }) {
-  const [{ bot: slug }, session, lang, base] = await Promise.all([params, auth(), getUiLang(), viewerBase()]);
+export default async function QuizBotChatPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ bot: string }>;
+  searchParams: Promise<{ chapter?: string | string[] }>;
+}) {
+  const [{ bot: slug }, query, session, lang, base] = await Promise.all([
+    params,
+    searchParams,
+    auth(),
+    getUiLang(),
+    viewerBase(),
+  ]);
   const t = botText[lang];
   const studentId = session!.user.id;
 
   const bot = quizBotBySlug(slug);
   if (!bot) notFound();
-  const enrolled = await prisma.studentSubject.findFirst({
-    where: { studentId, subject: bot.subject },
-    select: { id: true },
+  const student = await prisma.user.findFirst({
+    where: { id: studentId, subjects: { some: { subject: bot.subject } } },
+    select: { grade: true },
   });
-  if (!enrolled) notFound();
+  if (!student?.grade) notFound();
 
-  const state = await getBotDayState(studentId, bot);
+  // A chapter this form may not revise (or a made-up one) falls back to the
+  // mixed quiz; the picker then shows what is really being asked.
+  const requested = typeof query.chapter === "string" ? query.chapter : null;
+  const chapter = chapterFor(bot.subject, student.grade, requested);
+  const chapters = chapterOptions(bot.subject, student.grade);
+  const state = await getBotDayState(studentId, bot, chapter);
 
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-4">
       <Link href={`${base}/dashboard/bots`} className="text-sm text-sky-700 hover:underline">
         {t.back}
       </Link>
-      <BotChat bot={{ slug: bot.slug, name: bot.name, subject: bot.subject, emoji: bot.emoji }} initial={state} />
+      <BotChat
+        // A new chapter is a new conversation: start the chat's state afresh.
+        key={chapter?.key ?? "mixed"}
+        bot={{ slug: bot.slug, name: bot.name, subject: bot.subject, emoji: bot.emoji }}
+        chapters={chapters}
+        chapterKey={chapter?.key ?? null}
+        initial={state}
+      />
     </div>
   );
 }
