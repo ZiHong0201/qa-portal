@@ -13,12 +13,12 @@ export const botText = defineText({
     continueQuiz: "Continue →",
     noBots:
       "There's no quiz bot for your subjects yet. ScienceBot and PhyBot are for Science and Physics students.",
-    blurb: (subject: string) => `Quick ${subject} questions from the topics your class has covered.`,
+    blurb: (subject: string) => `Quick ${subject} questions on any chapter you pick.`,
 
     // Chat
     back: "← All bots",
     hello: (name: string, subject: string) =>
-      `Hi! I'm ${name}. I'll ask you quick ${subject} questions from what your class has covered. Tap an answer to reply.`,
+      `Hi! I'm ${name}. I'll ask you quick ${subject} questions. Pick a chapter above to focus on it, or stay on Mixed for a bit of everything. Tap an answer to reply.`,
     thinking: (name: string) => `${name} is writing questions…`,
     right: (points: number) => (points > 0 ? `✅ Correct! +${points} mark` : "✅ Correct!"),
     capReached: " (today's marks are all used up — still good practice!)",
@@ -38,7 +38,7 @@ export const botText = defineText({
 
     // Chapter picker
     chapterLabel: "Revise",
-    mixed: "Mixed: what your class has covered",
+    mixed: "Mixed: all chapters",
     chapterOption: (number: number, en: string, ms: string) => `Chapter ${number}: ${en} (${ms})`,
     diagramAlt: "Diagram for this question",
   },
@@ -51,11 +51,11 @@ export const botText = defineText({
     startQuiz: "开始答题 →",
     continueQuiz: "继续 →",
     noBots: "你的科目还没有答题机器人。ScienceBot 和 PhyBot 是给修读科学和物理的同学用的。",
-    blurb: (subject: string) => `根据班上已学过的课题，出快速的${subject}题目。`,
+    blurb: (subject: string) => `任选课题，练习快速的${subject}题目。`,
 
     back: "← 所有机器人",
     hello: (name: string, subject: string) =>
-      `你好！我是 ${name}。我会根据你们班学过的内容，问你一些${subject}的快速问题。点选答案就可以回答。`,
+      `你好！我是 ${name}。我会问你一些${subject}的快速问题。在上方选一个课题专心练习，或者选“综合”什么都来一点。点选答案就可以回答。`,
     thinking: (name: string) => `${name} 正在出题…`,
     right: (points: number) => (points > 0 ? `✅ 答对了！+${points} 分` : "✅ 答对了！"),
     capReached: "（今天的分数已经满了——但还是很好的练习！）",
@@ -73,7 +73,7 @@ export const botText = defineText({
     chapterNotAllowed: "你的年级不能选这个课题。",
 
     chapterLabel: "复习",
-    mixed: "综合：班上学过的内容",
+    mixed: "综合：所有课题",
     chapterOption: (number: number, en: string, ms: string) => `第 ${number} 章：${en}（${ms}）`,
     diagramAlt: "这道题的图",
   },

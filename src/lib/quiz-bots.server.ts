@@ -11,7 +11,7 @@ import {
   type BotQuestionView,
   type QuizBot,
 } from "@/lib/quiz-bots";
-import type { ChapterOption } from "@/lib/syllabus";
+import { chapterOptions, type ChapterOption } from "@/lib/syllabus";
 
 // The model that writes the questions. Routine multiple choice needs little
 // thinking, so effort is low; if the bill matters more than polish, a
@@ -152,9 +152,10 @@ function cleanDiagram(svg: string | null): string | null {
 /**
  * Asks Claude for a batch of questions for this student and stores them.
  * With a chapter, every question is on it. Without one (the mixed quiz),
- * topics come from the question sets teachers have released for the
- * student's grade and the bot's subject, so the bot stays on what the class
- * is studying. Recent questions are sent along so it does not repeat itself.
+ * questions range over every chapter the student's form may revise. Not the
+ * released question sets: those follow one teacher's pace, and a student's
+ * own class may be ahead or behind it. Recent questions are sent along so it
+ * does not repeat itself.
  */
 export async function writeBotQuestions(
   studentId: string,
@@ -167,27 +168,20 @@ export async function writeBotQuestions(
   });
   if (!student?.grade) throw new QuizBotUnavailableError("no grade");
 
-  const [sets, recent] = await Promise.all([
-    chapter
-      ? Promise.resolve([])
-      : prisma.questionSet.findMany({
-          where: { subject: bot.subject, isActive: true, isReleased: true, grades: { some: { grade: student.grade } } },
-          orderBy: [{ position: "asc" }, { createdAt: "desc" }],
-          select: { title: true },
-          take: 40,
-        }),
-    prisma.botQuestion.findMany({
-      where: { studentId, bot: bot.slug, ...(chapter ? { chapter: chapter.key } : {}) },
-      orderBy: { createdAt: "desc" },
-      select: { body: true },
-      take: 20,
-    }),
-  ]);
+  const recent = await prisma.botQuestion.findMany({
+    where: { studentId, bot: bot.slug, ...(chapter ? { chapter: chapter.key } : {}) },
+    orderBy: { createdAt: "desc" },
+    select: { body: true },
+    take: 20,
+  });
 
+  const line = (c: ChapterOption) =>
+    `- ${c.form} ${bot.subject}, Chapter ${c.number}: ${c.en} (Bab ${c.number}: ${c.ms})`;
+  const allChapters = chapterOptions(bot.subject, student.grade);
   const topics = chapter
-    ? `- ${chapter.form} ${bot.subject}, Chapter ${chapter.number}: ${chapter.en} (Bab ${chapter.number}: ${chapter.ms})`
-    : sets.length
-      ? sets.map((s) => `- ${s.title}`).join("\n")
+    ? line(chapter)
+    : allChapters.length
+      ? allChapters.map(line).join("\n")
       : `- Any topic in the KSSM ${bot.subject} syllabus for ${student.grade}`;
   // A Form 3 student revising a Form 1 chapter gets Form 1 questions.
   const level = chapter?.form ?? student.grade;
@@ -204,7 +198,7 @@ Diagrams: when a question is about something a student would normally see drawn 
 
 Keep wording short and plain; students read it on a phone. ${language}`;
 
-  const user = `${chapter ? "The chapter the student chose to revise" : "Topics the class has covered"}:
+  const user = `${chapter ? "The chapter the student chose to revise" : "Chapters to choose from"}:
 ${topics}
 
 Questions this student has already had (do not repeat them):
@@ -213,7 +207,7 @@ ${recent.map((r) => `- ${r.body}`).join("\n") || "- none yet"}
 ${
     chapter
       ? `Write ${BOT_BATCH_SIZE} new questions, all on this chapter, each on a different subtopic or idea within it where possible. In "topic", name the subtopic.`
-      : `Write ${BOT_BATCH_SIZE} new questions, each on a different topic from the list where possible. In "topic", give the topic's name as listed.`
+      : `Write ${BOT_BATCH_SIZE} new questions, each from a different chapter in the list, picked at random across it. Pitch each question at the form its chapter belongs to. In "topic", give the form and chapter, e.g. "Form 4 Chapter 5: Waves".`
   }`;
 
   let response: Anthropic.Beta.BetaMessage;

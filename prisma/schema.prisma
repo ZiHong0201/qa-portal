@@ -776,7 +776,7 @@ model BotQuestion {
   day   String
   topic String?
   // The chapter the student picked to revise, as a chapterKey() ("Form 2|5");
-  // null for the mixed quiz on what the class has covered. Questions wait
+  // null for the mixed quiz across every chapter. Questions wait
   // for the student under the chapter they were written for.
   chapter String?
 
