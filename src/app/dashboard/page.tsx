@@ -230,30 +230,6 @@ export default async function DashboardPage() {
           })}
         </div>
       </section>
-
-      {/* Quick links */}
-      <section className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-        <Link
-          href={`${base}/dashboard/leaderboard`}
-          className="flex items-center gap-3 rounded-2xl border border-amber-200 bg-amber-50 p-4 transition-colors hover:bg-amber-100"
-        >
-          <span className="text-2xl">🏆</span>
-          <span>
-            <span className="block font-semibold text-amber-900">{t.scoreboard}</span>
-            <span className="block text-xs text-amber-700">{t.scoreboardBlurb}</span>
-          </span>
-        </Link>
-        <Link
-          href={`${base}/dashboard/catalogue`}
-          className="flex items-center gap-3 rounded-2xl border border-rose-200 bg-rose-50 p-4 transition-colors hover:bg-rose-100"
-        >
-          <span className="text-2xl">🎁</span>
-          <span>
-            <span className="block font-semibold text-rose-900">{t.giftExchange}</span>
-            <span className="block text-xs text-rose-700">{t.giftExchangeBlurb}</span>
-          </span>
-        </Link>
-      </section>
     </div>
   );
 }

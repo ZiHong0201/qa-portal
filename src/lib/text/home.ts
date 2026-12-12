@@ -30,9 +30,6 @@ export const homeText = defineText({
     noQuestions: "No questions yet",
     subjectProgress: (answered: number, questions: number, done: number) =>
       `${answered} / ${questions} answered · ${done} set${done === 1 ? "" : "s"} done`,
-    scoreboardBlurb: "See where you stand in the top 10",
-    giftExchange: "Gift Exchange",
-    giftExchangeBlurb: "Spend your marks on gifts",
     feedbackBanner: "Anything you'd like to tell your teacher? Share your thoughts!",
 
     // Check-in card
@@ -162,9 +159,6 @@ export const homeText = defineText({
     noQuestions: "还没有题目",
     subjectProgress: (answered: number, questions: number, done: number) =>
       `已作答 ${answered} / ${questions} · 完成 ${done} 份练习`,
-    scoreboardBlurb: "看看你有没有进前 10 名",
-    giftExchange: "礼品兑换",
-    giftExchangeBlurb: "用积分换礼品",
     feedbackBanner: "有什么话想告诉老师的吗？ 欢迎留下你的看法!",
 
     // Check-in card
