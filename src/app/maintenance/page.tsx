@@ -68,8 +68,8 @@ export default async function MaintenancePage({
         <div className="mt-6 rounded-2xl bg-sky-50 px-4 py-3 text-sky-900">
           {until ? (
             <>
-              <p className="font-semibold">Expected back: {until}</p>
-              <p className="font-semibold">预计恢复时间：{until}</p>
+              <p className="font-semibold">Expected back: {until.en}</p>
+              <p className="font-semibold">预计恢复时间：{until.zh}</p>
             </>
           ) : (
             <>
