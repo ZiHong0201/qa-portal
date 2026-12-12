@@ -11,6 +11,8 @@ import { BRANDS } from "@/lib/brand";
 import { brandForCentreId, brandForParent, brandForStaff, staffLoginPath } from "@/lib/brand.server";
 import { isSuperAdmin } from "@/lib/permissions";
 import { viewerBase } from "@/lib/front-door.server";
+import { studentNavGroups, type StudentNavGroup } from "@/lib/student-nav";
+import { StreakChip, StudentBottomTabs, StudentMenus } from "@/components/student-nav";
 
 // Students read the bar in the language they picked; staff always in English,
 // since their pages are not translated.
@@ -77,6 +79,10 @@ export async function Nav() {
   const t = shellText[lang];
 
   let balance: number | null = null;
+  let streak = 0;
+  // A student's pages in their three menus; null for staff and parents,
+  // who keep the plain row of links.
+  let groups: StudentNavGroup[] | null = null;
   // Staff and students alike see their centre's brand.
   let brand = isStaff ? await brandForStaff(session) : BRANDS.mrtan;
   let links = isAdmin
@@ -105,7 +111,9 @@ export async function Nav() {
     // The nav renders on every page, so anything extra is paid everywhere.
     const nav = await getStudentNav(session.user.id);
     balance = nav.balance.balance;
+    streak = nav.checkInStreak;
     brand = await brandForCentreId(nav.centreId);
+    groups = studentNavGroups(t, base, nav);
     // Feedback shows only while the admin has it switched on.
     if (nav.feedbackEnabled) {
       links = [...links, { href: `${base}/dashboard/feedback`, label: t.feedback }];
@@ -130,8 +138,9 @@ export async function Nav() {
   const drawerLinks = [...links, { href: `${base}/account`, label: accountLabel }];
 
   // The admin pages are laid out wider than the student ones, so the bar
-  // matches whichever it sits above instead of ending short of the content.
-  const width = isStaff ? "max-w-screen-2xl" : "max-w-4xl";
+  // matches whichever it sits above. A student's bar is a little wider than
+  // their pages: with the links folded into three menus it fits one row.
+  const width = isStaff ? "max-w-screen-2xl" : "max-w-5xl";
 
   const logOut = (
     <form
@@ -169,7 +178,7 @@ export async function Nav() {
 
         <Link
           href={isStaff ? "/admin" : isParent ? "/parent" : `${base}/dashboard`}
-          className="leading-tight font-semibold text-sky-950"
+          className="shrink-0 leading-tight font-semibold whitespace-nowrap text-sky-950"
         >
           {brand.name}
           <br />
@@ -188,15 +197,49 @@ export async function Nav() {
         {/* Phone: the language switch sits at the right end of the bar. */}
         {!isStaff && <LanguageToggle className={`md:hidden ${balance === null ? "ml-auto" : ""}`} />}
 
-        {/* Desktop: the full horizontal bar, unchanged. */}
-        <nav className="ml-auto hidden flex-wrap items-center gap-x-4 gap-y-1 text-sm md:flex">
+        {/* Desktop, students: Home and three menus, then streak, points and account. */}
+        {groups && (
+          <>
+            <div className="ml-2 lg:ml-4">
+              <StudentMenus homeHref={`${base}/dashboard`} groups={groups} logOut={logOut} />
+            </div>
+            <div className="ml-auto hidden items-center gap-2 md:flex">
+              <StreakChip days={streak} />
+              <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-sm font-semibold whitespace-nowrap text-amber-800 ring-1 ring-amber-100">
+                <span aria-hidden>🪙</span>
+                {(balance ?? 0).toLocaleString()}
+                <span className="sr-only">{t.points}</span>
+              </span>
+              <Link
+                href={`${base}/account`}
+                title={session.user.name || accountLabel}
+                className="flex h-8 w-8 items-center justify-center rounded-full bg-violet-100 text-sm font-semibold text-violet-800 hover:ring-2 hover:ring-violet-200"
+              >
+                {(session.user.name || "?").trim().charAt(0).toUpperCase()}
+              </Link>
+              <LanguageToggle />
+            </div>
+            <StudentBottomTabs
+              tabs={[
+                { href: `${base}/dashboard`, page: "/dashboard", label: t.home },
+                { href: `${base}/dashboard/sets`, page: "/dashboard/sets", label: t.mySets },
+                { href: `${base}/dashboard/bots`, page: "/dashboard/bots", label: t.quizBots },
+                { href: `${base}/dashboard/leaderboard`, page: "/dashboard/leaderboard", label: t.ranking },
+                { href: `${base}/dashboard/pet`, page: "/dashboard/pet", label: t.myPet },
+              ]}
+            />
+          </>
+        )}
+
+        {/* Desktop, staff and parents: the full row of links. */}
+        <nav className={`ml-auto hidden flex-wrap items-center gap-x-4 gap-y-1 text-sm ${groups ? "" : "md:flex"}`}>
           {links.map((link) => (
-            <Link key={link.href} href={link.href} className="hover:underline">
+            <Link key={link.href} href={link.href} className="whitespace-nowrap hover:underline">
               {link.label}
             </Link>
           ))}
           {balance !== null && (
-            <span className="font-medium text-gray-700">
+            <span className="font-medium whitespace-nowrap text-gray-700">
               {balance.toLocaleString()} {t.points}
             </span>
           )}

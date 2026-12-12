@@ -43,7 +43,7 @@ export function PetCompanion() {
   }
 
   return (
-    <div className="fixed right-4 bottom-4 z-40 flex flex-col items-end gap-2">
+    <div className="fixed right-4 bottom-20 z-40 md:bottom-4 flex flex-col items-end gap-2">
       {open && tipIndex !== null && (
         <div className="w-64 rounded-2xl rounded-br-sm border border-sky-200 bg-white p-3 shadow-lg">
           <div className="mb-2 flex items-start justify-between gap-2">

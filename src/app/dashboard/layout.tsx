@@ -87,7 +87,8 @@ export default async function DashboardLayout({
               height on a phone - it is still the first thing on every page. */}
             <DevDisclaimerBar lang={lang} />
             <ResetWarning lang={lang} />
-            <div className="mx-auto max-w-4xl px-4 py-8">
+            {/* Extra room at the bottom on a phone for a student's tab bar. */}
+            <div className={`mx-auto max-w-4xl px-4 py-8 ${isStudent ? "pb-28 md:pb-8" : ""}`}>
               <InstallBanner />
               {children}
             </div>

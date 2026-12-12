@@ -13,6 +13,9 @@ import { getUiLang } from "@/lib/i18n.server";
 import { dateLocale } from "@/lib/i18n";
 import { homeText } from "@/lib/text/home";
 import { viewerBase } from "@/lib/front-door.server";
+import { PhoneHomeLauncher } from "@/components/phone-home-launcher";
+import { studentNavGroups } from "@/lib/student-nav";
+import { shellText } from "@/lib/text/shell";
 
 type SubjectSummary = {
   subject: string;
@@ -36,12 +39,24 @@ export default async function DashboardPage() {
     // Already fetched by the layout this request, so the switch costs nothing.
     getStudentNav(userId),
   ]);
+  // On a phone the home page opens with the points wallet and every page as
+  // a tile; the bar's menus do that job on a computer.
+  const launcher = (
+    <PhoneHomeLauncher
+      lang={lang}
+      base={base}
+      balance={nav.balance.balance}
+      streak={nav.checkInStreak}
+      groups={studentNavGroups(shellText[lang], base, nav)}
+    />
+  );
   const banner = nav.feedbackEnabled && <FeedbackBanner text={t.feedbackBanner} base={base} />;
   const subjectNames = (student?.subjects.map((s) => s.subject) ?? []).sort();
 
   if (!student?.grade || subjectNames.length === 0) {
     return (
       <div className="flex flex-col gap-6">
+        {launcher}
         {banner}
         <div className="rounded-2xl border border-sky-100 bg-white p-8 text-center">
           <h1 className="mb-2 text-2xl font-bold text-sky-950">{t.welcome(firstName)}</h1>
@@ -116,6 +131,7 @@ export default async function DashboardPage() {
 
   return (
     <div className="flex flex-col gap-6">
+      {launcher}
       {banner}
 
       {/* Hero */}

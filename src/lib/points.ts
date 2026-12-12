@@ -3,7 +3,7 @@ import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@/generated/prisma/client";
 import { FEEDBACK_ENABLED_KEY } from "@/lib/feedback";
 import { RECORDINGS_ENABLED_KEY, recordingsSwitchedOn } from "@/lib/recordings";
-import { dayKey } from "@/lib/check-in";
+import { dayKey, previousDayKey } from "@/lib/check-in";
 import { lookOf, type PetLook } from "@/lib/study-pet";
 
 export type StudentBalance = {
@@ -63,6 +63,8 @@ type BalanceRow = {
   hasRecordings?: number | bigint | null;
   centreId?: string | null;
   mustChangePassword?: number | bigint | boolean | null;
+  // The latest check-in, as "day|streak", for the streak shown in the bar.
+  lastCheckIn?: string | null;
 };
 
 const n = (v: number | bigint | null | undefined) => Number(v ?? 0);
@@ -102,6 +104,8 @@ async function balanceRow(
       ) AS recordingsSetting,
       EXISTS (SELECT 1 FROM ClassRecording
         WHERE centreId = (SELECT centreId FROM User WHERE id = ${studentId}) AND enabled = 1) AS hasRecordings,
+      (SELECT day || '|' || streak FROM CheckIn
+        WHERE studentId = ${studentId} ORDER BY day DESC LIMIT 1) AS lastCheckIn,
       p.element AS petElement,
       p.name AS petName,
       p.rare AS petRare,
@@ -142,6 +146,18 @@ export async function getStudentBalance(
 }
 
 export type Suspension = { reason: string; since: Date };
+
+/**
+ * The check-in streak as getCheckInState counts it: the latest row's streak
+ * if that was today or yesterday (today's check-in may not be claimed yet),
+ * otherwise broken.
+ */
+function liveStreak(lastCheckIn: string | null | undefined): number {
+  if (!lastCheckIn) return 0;
+  const [day, streak] = lastCheckIn.split("|");
+  const today = dayKey();
+  return day === today || day === previousDayKey(today) ? Number(streak) || 0 : 0;
+}
 
 /** The drawing for the pet columns of a nav row, or null without an egg. */
 function petLookOf(r: BalanceRow): PetLook | null {
@@ -188,12 +204,15 @@ export const getStudentNav = cache(
     centreId: string | null;
     /** Still on a password someone else chose: sent to /account first. */
     mustChangePassword: boolean;
+    /** Check-in days in a row, still alive today; 0 once a day is missed. */
+    checkInStreak: number;
   }> => {
     const row = await balanceRow(studentId);
     return {
       balance: toBalance(row),
       centreId: row.centreId ?? null,
       mustChangePassword: !!Number(row.mustChangePassword ?? 0),
+      checkInStreak: liveStreak(row.lastCheckIn),
       pet: petLookOf(row),
       // Open unless an admin closed it, as isFeedbackEnabled reads it.
       feedbackEnabled: row.feedbackSetting !== "false",

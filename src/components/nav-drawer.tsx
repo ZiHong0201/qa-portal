@@ -14,11 +14,11 @@ export type NavLink = { href: string; label: string };
  * One small glyph per destination, so the drawer scans as a menu. Chosen by
  * address rather than label, since a student's labels may be in Chinese.
  */
-function LinkIcon({ href }: { href: string }) {
+export function LinkIcon({ href, size = 18 }: { href: string; size?: number }) {
   const common = {
     viewBox: "0 0 24 24",
-    width: 18,
-    height: 18,
+    width: size,
+    height: size,
     fill: "none",
     stroke: "currentColor",
     strokeWidth: 1.8,
@@ -40,6 +40,15 @@ function LinkIcon({ href }: { href: string }) {
         <svg {...common}>
           <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H19v16H5.5A1.5 1.5 0 0 1 4 18.5Z" />
           <path d="M8 4v16" />
+        </svg>
+      );
+    case "/dashboard/bots":
+      return (
+        <svg {...common}>
+          {/* a robot's head with an antenna */}
+          <rect x="5" y="8" width="14" height="11" rx="3" />
+          <path d="M12 8V4.5M12 4.5h.01" />
+          <path d="M9.5 13v.5M14.5 13v.5M10 16.5h4" />
         </svg>
       );
     case "/dashboard/simulations":
@@ -72,7 +81,11 @@ function LinkIcon({ href }: { href: string }) {
       // The 🎥 the recordings themselves are listed with, rather than a line
       // icon, so the menu entry and the page match. Sized to the 18px icons.
       return (
-        <span aria-hidden className="inline-flex h-[18px] w-[18px] items-center justify-center text-[15px] leading-none">
+        <span
+          aria-hidden
+          style={{ width: size, height: size, fontSize: Math.round(size * 0.83) }}
+          className="inline-flex items-center justify-center leading-none"
+        >
           🎥
         </span>
       );
