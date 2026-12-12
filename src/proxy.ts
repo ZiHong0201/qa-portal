@@ -1,4 +1,4 @@
-import { NextResponse } from "next/server";
+import { NextResponse, type NextFetchEvent, type NextRequest } from "next/server";
 import { auth } from "@/auth";
 import { isAdminOnlyPath } from "@/lib/permissions";
 import { PORTAL_ORIGIN, isPaymentHost } from "@/lib/fees";
@@ -10,8 +10,46 @@ import {
   frontDoorOfPath,
   isDoorAppPath,
 } from "@/lib/front-door";
+import {
+  MAINTENANCE_PATH,
+  maintenanceDoor,
+  maintenanceOn,
+  openDuringMaintenance,
+} from "@/lib/maintenance";
 
-export default auth((req) => {
+/**
+ * Maintenance mode (lib/maintenance.ts): everything but the staff side shows
+ * the maintenance page. Checked before auth() so that nothing - not even the
+ * session check, which reads the database - stands between a visitor and the
+ * notice. Null when the request should carry on as usual.
+ */
+function underMaintenance(req: NextRequest): NextResponse | null {
+  if (!maintenanceOn()) return null;
+  if (isPaymentHost(req.headers.get("host"))) return null;
+  const { pathname } = req.nextUrl;
+  if (openDuringMaintenance(pathname)) return null;
+
+  // A form or server action sent from a page that was open before maintenance
+  // began: refuse it plainly rather than render a page in its place.
+  if (req.method !== "GET" && req.method !== "HEAD") {
+    return new NextResponse("The portal is under maintenance. Please try again later.", {
+      status: 503,
+      headers: { "Retry-After": "1800" },
+    });
+  }
+
+  const url = new URL(MAINTENANCE_PATH, req.nextUrl);
+  url.searchParams.set("door", maintenanceDoor(pathname, req.cookies.get(FRONT_DOOR_COOKIE)?.value));
+  return NextResponse.rewrite(url);
+}
+
+export default function proxy(req: NextRequest, event: NextFetchEvent) {
+  // Next calls a proxy with (request, event); auth() is typed for route
+  // handlers but passes the event through untouched, as before this wrapper.
+  return underMaintenance(req) ?? withAuth(req, event as unknown as Parameters<typeof withAuth>[1]);
+}
+
+const withAuth = auth((req) => {
   const { nextUrl } = req;
   const isLoggedIn = !!req.auth;
   const role = req.auth?.user?.role;

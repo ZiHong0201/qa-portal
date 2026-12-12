@@ -1,3 +1,4 @@
+import { unstable_cache } from "next/cache";
 import { prisma } from "@/lib/prisma";
 import { dayKey, previousDayKey, weekStartKey, startOfDay } from "@/lib/check-in";
 
@@ -213,6 +214,14 @@ export function rankStudents(
 
 // Convenience for callers that just want a student's overall standing on
 // marks, such as the dashboard's stats row.
-export async function getRankedStudents(): Promise<RankedStudent[]> {
-  return rankStudents(await getStudentStats(), "points");
-}
+//
+// Kept in the data cache for a minute. The home page is the page students
+// open most, and building this means five queries over every student's
+// answers and check-ins - the same answer for everyone, so one build serves
+// them all. A rank a minute behind is fine on a stats row; the scoreboard
+// page itself still reads fresh.
+export const getRankedStudents = unstable_cache(
+  async (): Promise<RankedStudent[]> => rankStudents(await getStudentStats(), "points"),
+  ["ranked-students-all"],
+  { revalidate: 60 }
+);

@@ -1,0 +1,67 @@
+import { defineText } from "@/lib/i18n";
+
+// The quiz bots: the /dashboard/bots list, the chat, and the bot actions.
+export const botText = defineText({
+  en: {
+    // List page
+    title: "Quiz Bots",
+    intro: (perCorrect: number, cap: number) =>
+      `Quick practice questions, one subject per bot. Each right answer is worth ${perCorrect} mark, up to ${cap} marks a day across all bots — keep practising after that just for fun.`,
+    marksToday: (n: number, cap: number) => `${n} / ${cap} marks today`,
+    answeredToday: (n: number) => `${n} answered today`,
+    startQuiz: "Start quiz →",
+    continueQuiz: "Continue →",
+    noBots:
+      "There's no quiz bot for your subjects yet. ScienceBot and PhyBot are for Science and Physics students.",
+    blurb: (subject: string) => `Quick ${subject} questions from the topics your class has covered.`,
+
+    // Chat
+    back: "← All bots",
+    hello: (name: string, subject: string) =>
+      `Hi! I'm ${name}. I'll ask you quick ${subject} questions from what your class has covered. Tap an answer to reply.`,
+    thinking: (name: string) => `${name} is writing questions…`,
+    right: (points: number) => (points > 0 ? `✅ Correct! +${points} mark` : "✅ Correct!"),
+    capReached: " (today's marks are all used up — still good practice!)",
+    wrong: (letter: string) => `❌ Not quite. The answer is ${letter}.`,
+    next: "Next question",
+    limitReached: (name: string) => `${name} has asked all its questions for today. See you tomorrow!`,
+    capNote: (cap: number) => `You've earned all ${cap} bot marks for today. You can keep practising, but answers won't add marks until tomorrow.`,
+    retry: "Try again",
+
+    // Actions
+    studentsOnly: "Quiz bots are for students only.",
+    notYourBot: "This bot isn't for your subjects.",
+    botBusy: (name: string) => `${name} couldn't write questions just now. Please try again in a minute.`,
+    questionGone: "That question isn't available any more.",
+    alreadyAnswered: "You've already answered that one.",
+  },
+  zh: {
+    title: "答题机器人",
+    intro: (perCorrect: number, cap: number) =>
+      `每个机器人负责一个科目，出快速练习题。每答对一题得 ${perCorrect} 分，所有机器人加起来每天最多 ${cap} 分——之后还可以继续练习。`,
+    marksToday: (n: number, cap: number) => `今天 ${n} / ${cap} 分`,
+    answeredToday: (n: number) => `今天答了 ${n} 题`,
+    startQuiz: "开始答题 →",
+    continueQuiz: "继续 →",
+    noBots: "你的科目还没有答题机器人。ScienceBot 和 PhyBot 是给修读科学和物理的同学用的。",
+    blurb: (subject: string) => `根据班上已学过的课题，出快速的${subject}题目。`,
+
+    back: "← 所有机器人",
+    hello: (name: string, subject: string) =>
+      `你好！我是 ${name}。我会根据你们班学过的内容，问你一些${subject}的快速问题。点选答案就可以回答。`,
+    thinking: (name: string) => `${name} 正在出题…`,
+    right: (points: number) => (points > 0 ? `✅ 答对了！+${points} 分` : "✅ 答对了！"),
+    capReached: "（今天的分数已经满了——但还是很好的练习！）",
+    wrong: (letter: string) => `❌ 差一点。答案是 ${letter}。`,
+    next: "下一题",
+    limitReached: (name: string) => `${name} 今天的题目都问完了，明天见！`,
+    capNote: (cap: number) => `你今天已经拿满 ${cap} 分了。可以继续练习，但要到明天才会再加分。`,
+    retry: "再试一次",
+
+    studentsOnly: "答题机器人只限学生使用。",
+    notYourBot: "这个机器人不属于你修读的科目。",
+    botBusy: (name: string) => `${name} 现在出不了题，请过一分钟再试。`,
+    questionGone: "这道题已经不能作答了。",
+    alreadyAnswered: "这题你已经答过了。",
+  },
+});

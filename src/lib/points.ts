@@ -9,6 +9,8 @@ import { lookOf, type PetLook } from "@/lib/study-pet";
 export type StudentBalance = {
   earned: number;
   checkInBonus: number;
+  /** Marks from the quiz bots (ScienceBot, PhyBot): 1 per correct answer, capped daily. */
+  botMarks: number;
   adjustments: number;
   redeemed: number;
   /** Spent on watching class recordings. */
@@ -40,6 +42,7 @@ export type StudentBalance = {
 type BalanceRow = {
   earned: number | bigint;
   checkInBonus: number | bigint;
+  botMarks?: number | bigint;
   adjustments: number | bigint;
   redeemed: number | bigint;
   recordings?: number | bigint;
@@ -76,6 +79,8 @@ async function balanceRow(
         WHERE studentId = ${studentId} AND status IN ('CORRECT', 'APPROVED')) AS earned,
       (SELECT COALESCE(SUM(pointsAwarded), 0) FROM CheckIn
         WHERE studentId = ${studentId}) AS checkInBonus,
+      (SELECT COALESCE(SUM(pointsAwarded), 0) FROM BotQuestion
+        WHERE studentId = ${studentId}) AS botMarks,
       (SELECT COALESCE(SUM(amount), 0) FROM PointAdjustment
         WHERE studentId = ${studentId}) AS adjustments,
       -- A rejected exchange is refunded by simply not counting here.
@@ -114,16 +119,18 @@ async function balanceRow(
 function toBalance(r: BalanceRow): StudentBalance {
   const earned = n(r.earned);
   const checkInBonus = n(r.checkInBonus);
+  const botMarks = n(r.botMarks);
   const adjustments = n(r.adjustments);
   const redeemed = n(r.redeemed);
   const recordings = n(r.recordings);
   return {
     earned,
     checkInBonus,
+    botMarks,
     adjustments,
     redeemed,
     recordings,
-    balance: earned + checkInBonus + adjustments - redeemed - recordings,
+    balance: earned + checkInBonus + botMarks + adjustments - redeemed - recordings,
   };
 }
 

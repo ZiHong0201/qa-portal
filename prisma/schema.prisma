@@ -77,6 +77,7 @@ model Centre {
   accountRequests AccountRequest[]
   recordings      ClassRecording[]
   uploadKeys      RecordingUploadKey[]
+  classQuests     ClassQuest[]
 }
 
 model User {
@@ -169,6 +170,10 @@ model User {
   uploadedRecordings  ClassRecording[]     @relation("RecordingUploader")
 
   feedback Feedback[] @relation("StudentFeedback")
+
+  createdQuests ClassQuest[]      @relation("ClassQuestCreator")
+  questClaims   ClassQuestClaim[] @relation("StudentQuestClaims")
+  botQuestions  BotQuestion[]     @relation("StudentBotQuestions")
 
   // Parents only - the students they see at /parent.
   children ParentChild[] @relation("ParentChildren")
@@ -579,6 +584,10 @@ model Question {
 
   choices     Choice[]
   submissions Submission[]
+
+  // SQLite does not index foreign keys by itself, and a set's questions are
+  // looked up by this on nearly every student page.
+  @@index([questionSetId])
 }
 
 model Choice {
@@ -591,6 +600,8 @@ model Choice {
   questionId String
 
   submissions Submission[]
+
+  @@index([questionId])
 }
 
 model Submission {
@@ -690,6 +701,96 @@ model StudyPet {
   streak       Int     @default(0) // consecutive goal days ending on goalDay
 
   createdAt DateTime @default(now())
+}
+
+// ---------------------------------------------------------------------------
+// Class quests: a shared weekly goal for a whole class - "Form 5 at EC: 300
+// questions this week". Every answer a student in the class gives that week
+// counts towards it, right or wrong, since the point is to get everyone
+// practising. Once the class reaches the target, each student who answered
+// at least one of those questions may claim the bonus. See
+// src/lib/class-quests.server.ts.
+// ---------------------------------------------------------------------------
+
+model ClassQuest {
+  id    String @id @default(cuid())
+  title String
+
+  // The class: a grade, optionally narrowed to one centre and one subject.
+  // A null centre means every centre (super admin only); a null subject
+  // means answers in any subject count.
+  grade    String
+  centre   Centre? @relation(fields: [centreId], references: [id], onDelete: Cascade)
+  centreId String?
+  subject  String?
+
+  // The Monday the quest's week starts on, a Malaysian day key - see
+  // weekStartKey(). The quest runs to the end of that Sunday.
+  weekStart String
+
+  target      Int // answers the class needs between them
+  bonusPoints Int // given to each student who claims
+
+  createdAt   DateTime @default(now())
+  createdBy   User     @relation("ClassQuestCreator", fields: [createdById], references: [id])
+  createdById String
+
+  claims ClassQuestClaim[]
+
+  @@index([weekStart])
+}
+
+// A student's claimed bonus for a completed quest. The marks themselves are a
+// PointAdjustment, so every balance in the portal counts them already; this
+// row is what stops a second claim.
+model ClassQuestClaim {
+  id String @id @default(cuid())
+
+  quest   ClassQuest @relation(fields: [questId], references: [id], onDelete: Cascade)
+  questId String
+  student   User   @relation("StudentQuestClaims", fields: [studentId], references: [id], onDelete: Cascade)
+  studentId String
+
+  points    Int
+  createdAt DateTime @default(now())
+
+  @@unique([questId, studentId])
+}
+
+// ---------------------------------------------------------------------------
+// Quiz bots (ScienceBot, PhyBot): a chat that asks a student quick
+// multiple-choice questions on one subject. Claude writes the questions in
+// small batches; the right answer is kept here and never sent to the browser
+// until the student has answered, so marking is exact and needs no AI. A
+// correct answer is worth 1 mark, up to a daily cap - see src/lib/quiz-bots.ts.
+// ---------------------------------------------------------------------------
+
+model BotQuestion {
+  id String @id @default(cuid())
+
+  student   User   @relation("StudentBotQuestions", fields: [studentId], references: [id], onDelete: Cascade)
+  studentId String
+
+  bot   String // a QUIZ_BOTS slug: "science", "physics"
+  // The Malaysian day it was written, "YYYY-MM-DD", for the daily limits.
+  day   String
+  topic String?
+
+  body         String
+  choices      String // JSON array of the option texts, in the order shown
+  correctIndex Int
+  explanation  String
+
+  // Null until answered.
+  chosenIndex   Int?
+  correct       Boolean?
+  pointsAwarded Int       @default(0)
+  answeredAt    DateTime?
+
+  createdAt DateTime @default(now())
+
+  // Every bot page and every balance reads one student's rows.
+  @@index([studentId, bot, day])
 }
 
 // ---------------------------------------------------------------------------

@@ -1,0 +1,72 @@
+// Pure quiz-bot rules: which bots exist, the limits, and the shapes the chat
+// passes around. No Prisma, so client components can import it. Queries and
+// the Claude call live in quiz-bots.server.ts.
+
+export type QuizBot = {
+  slug: string;
+  name: string;
+  /** Matches Subject master data: a student sees the bot if they take this subject. */
+  subject: string;
+  emoji: string;
+};
+
+// One bot per subject. Add a row here (and its subject in master data) to
+// open another.
+export const QUIZ_BOTS = [
+  { slug: "science", name: "ScienceBot", subject: "Science", emoji: "🔬" },
+  { slug: "physics", name: "PhyBot", subject: "Physics", emoji: "⚛️" },
+] as const satisfies readonly QuizBot[];
+
+export type QuizBotSlug = (typeof QUIZ_BOTS)[number]["slug"];
+
+export function quizBotBySlug(slug: string): QuizBot | null {
+  return QUIZ_BOTS.find((b) => b.slug === slug) ?? null;
+}
+
+/** The bots a student with these subjects may use. */
+export function quizBotsFor(subjects: string[]): QuizBot[] {
+  return QUIZ_BOTS.filter((b) => subjects.includes(b.subject));
+}
+
+// A correct answer is worth 1 mark - a tenth of a question in a set - and
+// marks stop for the day at the cap, across all bots together. Practice
+// carries on past it, unmarked: the cap is what keeps chatting all day from
+// being a better deal than doing the sets.
+export const BOT_MARKS_PER_CORRECT = 1;
+export const BOT_DAILY_MARK_CAP = 20;
+
+// Questions Claude may write for one student, per bot, per day. This is the
+// cost ceiling: once reached, the bot says goodbye until tomorrow.
+export const BOT_DAILY_QUESTION_LIMIT = 60;
+
+// Questions written per Claude call. Small enough that a student who leaves
+// after two questions wastes little, large enough to keep the waits rare.
+export const BOT_BATCH_SIZE = 5;
+
+/** A question as the browser sees it: never the answer before it is given. */
+export type BotQuestionView = {
+  id: string;
+  topic: string | null;
+  body: string;
+  choices: string[];
+};
+
+/** A question already answered, with how it went. */
+export type BotAnsweredView = BotQuestionView & {
+  chosenIndex: number;
+  correctIndex: number;
+  correct: boolean;
+  explanation: string;
+  pointsAwarded: number;
+};
+
+export type BotDayState = {
+  /** Marks from every bot today, against BOT_DAILY_MARK_CAP. */
+  marksToday: number;
+  /** Questions this bot has written today, against BOT_DAILY_QUESTION_LIMIT. */
+  writtenToday: number;
+  /** Answered today on this bot, oldest first - the chat so far. */
+  answered: BotAnsweredView[];
+  /** The question waiting for an answer, if there is one. */
+  pending: BotQuestionView | null;
+};

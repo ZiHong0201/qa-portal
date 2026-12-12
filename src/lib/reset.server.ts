@@ -47,13 +47,14 @@ export async function previewReset(): Promise<ResetCounts> {
  * were that the database itself went wrong.
  */
 export async function exportSnapshot(): Promise<string> {
-  const [submissions, checkIns, adjustments, redemptions, recordingPurchases, students] =
+  const [submissions, checkIns, adjustments, redemptions, recordingPurchases, botQuestions, students] =
     await Promise.all([
       prisma.submission.findMany(),
       prisma.checkIn.findMany(),
       prisma.pointAdjustment.findMany(),
       prisma.redemption.findMany(),
       prisma.recordingPurchase.findMany(),
+      prisma.botQuestion.findMany(),
       // Names and forms, so a restored snapshot is readable without having to
       // cross-reference ids against a database that has since changed.
       //
@@ -76,6 +77,7 @@ export async function exportSnapshot(): Promise<string> {
     adjustments,
     redemptions,
     recordingPurchases,
+    botQuestions,
   };
 
   const stamp = new Date().toISOString().replace(/[:.]/g, "-");
@@ -113,6 +115,8 @@ export async function runReset(options: {
     prisma.pointAdjustment.deleteMany({}),
     prisma.redemption.deleteMany({}),
     prisma.recordingPurchase.deleteMany({}),
+    // The quiz bots' marks go with everything else's.
+    prisma.botQuestion.deleteMany({}),
     prisma.portalReset.create({
       data: {
         scheduledFor: options.scheduledFor ?? null,

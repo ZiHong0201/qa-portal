@@ -1,0 +1,1621 @@
+{
+ "sets": [
+  {
+   "key": "mm-1.1",
+   "grade": "Form 2",
+   "title": "Matematik Tingkatan 2 — 1.1 Pola / Patterns",
+   "description": "Bab 1: Pola dan Jujukan / Chapter 1: Patterns and Sequences. Disediakan oleh Ms May.",
+   "questions": [
+    {
+     "source": 1,
+     "body": "Pernyataan manakah yang menerangkan Nombor Fibonacci?\nWhich statement describes the Fibonacci Numbers?",
+     "options": [
+      "Urutan yang bermula dengan 0, 1, 1 dan sebutan seterusnya diperoleh dengan menambah dua sebutan sebelumnya / A sequence that begins with 0, 1, 1 and each subsequent term is the sum of the two previous terms",
+      "Nombor yang boleh dibahagi tepat dengan 2 / A number that is divisible by 2",
+      "Aturan geometri pekali binomial dalam sebuah segi tiga / A geometrical arrangement of binomial coefficients in a triangle",
+      "Nombor yang hanya mempunyai dua faktor / A number that has only two factors"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 2,
+     "body": "Pernyataan manakah yang menerangkan Segi Tiga Pascal?\nWhich statement describes Pascal's Triangle?",
+     "options": [
+      "Nombor yang boleh dibahagi tepat dengan 2 / A number that is divisible by 2",
+      "Nombor yang hanya mempunyai dua faktor / A number that has only two factors",
+      "Urutan yang bermula dengan 0, 1, 1 dan sebutan seterusnya diperoleh dengan menambah dua sebutan sebelumnya / A sequence that begins with 0, 1, 1 and each subsequent term is the sum of the two previous terms",
+      "Aturan geometri pekali binomial dalam sebuah segi tiga / A geometrical arrangement of binomial coefficients in a triangle"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 3,
+     "body": "Lengkapkan urutan Nombor Fibonacci berikut: 3, P, 7, Q, R, 29, 47, ...  Cari nilai P, Q dan R.\nComplete the following Fibonacci Number sequence: 3, P, 7, Q, R, 29, 47, ...  Find the values of P, Q and R.",
+     "options": [
+      "P = 4, Q = 11, R = 18",
+      "P = 4, Q = 10, R = 17",
+      "P = 5, Q = 12, R = 17",
+      "P = 4, Q = 11, R = 17"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 4,
+     "body": "Lengkapkan urutan Nombor Fibonacci berikut: 6, P, 14, Q, R, 58, 94, ...  Cari nilai P, Q dan R.\nComplete the following Fibonacci Number sequence: 6, P, 14, Q, R, 58, 94, ...  Find the values of P, Q and R.",
+     "options": [
+      "P = 8, Q = 22, R = 36",
+      "P = 8, Q = 20, R = 34",
+      "P = 7, Q = 21, R = 35",
+      "P = 10, Q = 22, R = 36"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 5,
+     "body": "Dalam Segi Tiga Pascal, baris ke-5 ialah 1, 4, __, 4, 1. Apakah nombor yang tertinggal?\nIn Pascal's Triangle, the 5th row is 1, 4, __, 4, 1. What is the missing number?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 6,
+     "body": "Dalam Segi Tiga Pascal, baris 1, 4, 6, 4, 1 diikuti oleh baris 1, 5, __, __, 5, 1. Apakah dua nombor yang tertinggal?\nIn Pascal's Triangle, the row 1, 4, 6, 4, 1 is followed by the row 1, 5, __, __, 5, 1. What are the two missing numbers?",
+     "options": [
+      "9, 9",
+      "10, 5",
+      "8, 8",
+      "10, 10"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 7,
+     "body": "Dalam Segi Tiga Pascal, baris 1, 5, 10, 10, 5, 1 diikuti oleh baris 1, 6, 15, __, 15, 6, 1. Apakah nombor yang tertinggal?\nIn Pascal's Triangle, the row 1, 5, 10, 10, 5, 1 is followed by the row 1, 6, 15, __, 15, 6, 1. What is the missing number?",
+     "options": [
+      "18",
+      "20",
+      "21",
+      "25"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 8,
+     "body": "Diberi pola nombor:  1 = 1²,  1 + 3 = 2²,  1 + 3 + 5 = 3²,  1 + 3 + 5 + 7 = 4², ...  Apakah baris ke-7 bagi pola ini?\nGiven the number pattern:  1 = 1²,  1 + 3 = 2²,  1 + 3 + 5 = 3²,  1 + 3 + 5 + 7 = 4², ...  What is the 7th line of the pattern?",
+     "options": [
+      "1 + 3 + 5 + 7 + 9 + 11 = 7²",
+      "1 + 3 + 5 + 7 + 9 + 11 + 13 = 8²",
+      "1 + 3 + 5 + 7 + 9 + 11 + 13 + 15 = 7²",
+      "1 + 3 + 5 + 7 + 9 + 11 + 13 = 7²"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 9,
+     "body": "Diberi pola nombor:  1 = 1²,  1 + 3 = 2²,  1 + 3 + 5 = 3², ...  Jika 1 + 3 + 5 + 7 + ... + (2n − 1) = 100, cari nilai n.\nGiven the number pattern:  1 = 1²,  1 + 3 = 2²,  1 + 3 + 5 = 3², ...  If 1 + 3 + 5 + 7 + ... + (2n − 1) = 100, find the value of n.",
+     "options": [
+      "19",
+      "10",
+      "20",
+      "50"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 10,
+     "body": "Rajah menunjukkan pola bagi tiga set nombor:  2 → 6,  3 → 12,  4 → 20.  Pernyataan manakah yang betul tentang pola tersebut?\nThe diagram shows a pattern of three sets of numbers:  2 → 6,  3 → 12,  4 → 20.  Which statement about the pattern is correct?",
+     "options": [
+      "Darab 3 kepada nombor itu / Multiply the number by 3",
+      "Tambah gandaan 4 kepada nombor itu / Add a multiple of 4 to the number",
+      "Darab nombor itu dengan hasil tambah nombor itu dengan 1 / Multiply the number by the sum of the number and 1",
+      "Tambah 4 kepada nombor itu / Add 4 to the number"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 11,
+     "body": "Antara jujukan berikut, yang manakah merupakan Nombor Fibonacci?\nWhich of the following sequences is the Fibonacci Numbers?",
+     "options": [
+      "3, 4, 5, 6, ...",
+      "21, 34, 55, 89, ...",
+      "4, 8, 12, 16, ...",
+      "5, 10, 15, 20, ..."
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 12,
+     "body": "Jujukan 1, 3, 5, 7, 9, 11, ... ialah\nThe sequence 1, 3, 5, 7, 9, 11, ... is",
+     "options": [
+      "Nombor genap / Even numbers",
+      "Nombor Fibonacci / Fibonacci Numbers",
+      "Nombor perdana / Prime numbers",
+      "Nombor ganjil / Odd numbers"
+     ],
+     "answer": "D",
+     "diagram": null
+    }
+   ]
+  },
+  {
+   "key": "mm-1.2",
+   "grade": "Form 2",
+   "title": "Matematik Tingkatan 2 — 1.2 Jujukan / Sequences",
+   "description": "Bab 1: Pola dan Jujukan / Chapter 1: Patterns and Sequences. Disediakan oleh Ms May.",
+   "questions": [
+    {
+     "source": 1,
+     "body": "Set nombor 9, x, −5, −12 ialah satu jujukan. Cari nilai x.\nThe set of numbers 9, x, −5, −12 is a sequence. Find the value of x.",
+     "options": [
+      "1",
+      "2",
+      "−2",
+      "3"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 2,
+     "body": "Apakah pola bagi jujukan 9, 2, −5, −12, ... ?\nWhat is the pattern of the sequence 9, 2, −5, −12, ... ?",
+     "options": [
+      "Tambah 7 kepada nombor sebelumnya / Add 7 to the previous number",
+      "Tolak 5 daripada nombor sebelumnya / Subtract 5 from the previous number",
+      "Tolak 7 daripada nombor sebelumnya / Subtract 7 from the previous number",
+      "Darab nombor sebelumnya dengan −1 / Multiply the previous number by −1"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 3,
+     "body": "Jadual menunjukkan satu jujukan nombor: 9, 5, P, Q, −7. P dan Q mewakili dua nombor. Apakah nilai P dan nilai Q?\nThe table shows a sequence of numbers: 9, 5, P, Q, −7. P and Q represent two numbers. What are the values of P and Q?",
+     "options": [
+      "P = 1, Q = −2",
+      "P = 0, Q = −3",
+      "P = 1, Q = −3",
+      "P = −1, Q = −4"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 4,
+     "body": "Rajah menunjukkan satu jujukan nombor: 2, 14, x, 686, y, 33614, ...  Cari nilai x + y.\nThe diagram shows a number sequence: 2, 14, x, 686, y, 33614, ...  Find the value of x + y.",
+     "options": [
+      "4900",
+      "98",
+      "4802",
+      "4704"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 5,
+     "body": "Set nombor manakah yang BUKAN satu jujukan?\nWhich set of numbers is NOT a sequence?",
+     "options": [
+      "100, 111, 122, 133",
+      "1, 0.3, 0.09, 0.027",
+      "3, 18, 33, 46",
+      "2, 9, 16, 23"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 6,
+     "body": "Lengkapkan jujukan nombor berikut: −7, __, 3, __, __, 18, 23\nComplete the following number sequence: −7, __, 3, __, __, 18, 23",
+     "options": [
+      "−2, 8, 13",
+      "−3, 8, 13",
+      "−2, 9, 14",
+      "−2, 7, 12"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 7,
+     "body": "Nyatakan pola bagi jujukan nombor 49, 42, 35, 28, ...\nState the pattern of the number sequence 49, 42, 35, 28, ...",
+     "options": [
+      "Tambah 7 kepada nombor sebelumnya / Add 7 to the previous number",
+      "Bahagi nombor sebelumnya dengan 7 / Divide the previous number by 7",
+      "Tolak 6 daripada nombor sebelumnya / Subtract 6 from the previous number",
+      "Tolak 7 daripada nombor sebelumnya / Subtract 7 from the previous number"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 8,
+     "body": "Nyatakan pola bagi jujukan nombor −12, −48, −192, −768, ...\nState the pattern of the number sequence −12, −48, −192, −768, ...",
+     "options": [
+      "Tolak 36 daripada nombor sebelumnya / Subtract 36 from the previous number",
+      "Darab nombor sebelumnya dengan 4 / Multiply the previous number by 4",
+      "Darab nombor sebelumnya dengan −4 / Multiply the previous number by −4",
+      "Bahagi nombor sebelumnya dengan 4 / Divide the previous number by 4"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 9,
+     "body": "Lengkapkan jujukan nombor berikut: __, −112, −56, −28, −14\nComplete the following number sequence: __, −112, −56, −28, −14",
+     "options": [
+      "−168",
+      "−200",
+      "−224",
+      "224"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 10,
+     "body": "Lengkapkan jujukan nombor berikut: 258, __, __, 165, 134\nComplete the following number sequence: 258, __, __, 165, 134",
+     "options": [
+      "227, 198",
+      "229, 196",
+      "227, 196",
+      "226, 194"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 11,
+     "body": "Antara urutan nombor berikut, yang manakah merupakan jujukan?\nWhich of the following are sequences?\n\nI.   2, 19, 36, 53, ...\nII.  70, 78, 86, 94, ...\nIII. −5, 10, 20, −40, ...",
+     "options": [
+      "I dan III sahaja / I and III only",
+      "I dan II sahaja / I and II only",
+      "II dan III sahaja / II and III only",
+      "I, II dan III / I, II and III"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 12,
+     "body": "Apakah pola bagi jujukan nombor 24, 30, 36, 42, 48, ... ?\nWhat is the pattern of the number sequence 24, 30, 36, 42, 48, ... ?",
+     "options": [
+      "Tambah 4 kepada nombor sebelumnya / Add 4 to the previous number",
+      "Darab nombor sebelumnya dengan 6 / Multiply the previous number by 6",
+      "Tambah 12 kepada nombor sebelumnya / Add 12 to the previous number",
+      "Tambah 6 kepada nombor sebelumnya / Add 6 to the previous number"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 13,
+     "body": "Antara yang berikut, yang manakah pola bagi jujukan 3, 9, 27, 81, 243?\nWhich of the following is the pattern of the sequence 3, 9, 27, 81, 243?",
+     "options": [
+      "Tambah 6 kepada nombor sebelumnya / Add 6 to the previous number",
+      "Darab nombor sebelumnya dengan 3 / Multiply the previous number by 3",
+      "Tolak 6 daripada nombor sebelumnya / Subtract 6 from the previous number",
+      "Bahagi nombor sebelumnya dengan 3 / Divide the previous number by 3"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 14,
+     "body": "Diberi jujukan 1, 4, 7, x, y, ... Apakah nilai x dan y?\nGiven the sequence 1, 4, 7, x, y, ... What are the values of x and y?",
+     "options": [
+      "x = 5, y = 9",
+      "x = 5, y = 12",
+      "x = 9, y = 11",
+      "x = 10, y = 13"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 15,
+     "body": "Apakah pola bagi jujukan nombor −5.5, −2, 1.5, 5, 8.5, ...?\nWhat is the pattern of the number sequence −5.5, −2, 1.5, 5, 8.5, ...?",
+     "options": [
+      "Tambah −2.5 kepada nombor sebelumnya / Add −2.5 to the previous number",
+      "Tolak 3.5 daripada nombor sebelumnya / Subtract 3.5 from the previous number",
+      "Bahagi nombor sebelumnya dengan 2 / Divide the previous number by 2",
+      "Tambah 3.5 kepada nombor sebelumnya / Add 3.5 to the previous number"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 16,
+     "body": "Perihalkan pola bagi jujukan nombor 3, 15, 75, 375, ...\nDescribe the pattern of the number sequence 3, 15, 75, 375, ...",
+     "options": [
+      "Tambah 12 kepada nombor sebelumnya / Add 12 to the previous number",
+      "Darab nombor sebelumnya dengan 5 / Multiply the previous number by 5",
+      "Darab nombor sebelumnya dengan 3 / Multiply the previous number by 3",
+      "Tambah 60 kepada nombor sebelumnya / Add 60 to the previous number"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 17,
+     "body": "Antara urutan nombor berikut, yang manakah ialah suatu jujukan?\nWhich of the following sets of numbers is a sequence?",
+     "options": [
+      "−15, 30, 60, −120, ...",
+      "1/4, 1 1/2, 2 1/2, 3 1/3, ...",
+      "100, 116, 132, 148, ...",
+      "−0.32, −0.16, −0.8, −0.4"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 18,
+     "body": "Lengkapkan jujukan nombor: 12, 24, 48, 96, __\nComplete the number sequence: 12, 24, 48, 96, __",
+     "options": [
+      "192",
+      "120",
+      "144",
+      "196"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 19,
+     "body": "Lengkapkan jujukan nombor: 12 500, 2 500, x, y, 20, ...  Cari nilai x dan y.\nComplete the number sequence: 12 500, 2 500, x, y, 20, ...  Find the values of x and y.",
+     "options": [
+      "x = 500, y = 100",
+      "x = 1 000, y = 500",
+      "x = 500, y = 50",
+      "x = 250, y = 100"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 20,
+     "body": "Nombor dalam jujukan 2, 7, 12, 17, 22, ... bertambah sebanyak 5. Nombor dalam jujukan 3, 10, 17, 24, 31, ... bertambah sebanyak 7. Nombor 17 wujud dalam kedua-dua jujukan. Apakah nombor seterusnya yang wujud dalam kedua-dua jujukan?\nThe numbers in the sequence 2, 7, 12, 17, 22, ... increase by 5. The numbers in the sequence 3, 10, 17, 24, 31, ... increase by 7. The number 17 appears in both sequences. What is the next number that appears in both sequences?",
+     "options": [
+      "47",
+      "38",
+      "45",
+      "52"
+     ],
+     "answer": "D",
+     "diagram": null
+    }
+   ]
+  },
+  {
+   "key": "mm-1.3",
+   "grade": "Form 2",
+   "title": "Matematik Tingkatan 2 — 1.3 Pola dan Jujukan / Patterns and Sequences",
+   "description": "Bab 1: Pola dan Jujukan / Chapter 1: Patterns and Sequences. Disediakan oleh Ms May.",
+   "questions": [
+    {
+     "source": 1,
+     "body": "Amy menyusun butang untuk projek kraf. Susunan pertama ada 1 butang, susunan kedua ada 4 butang dan susunan ketiga ada 7 butang. Berapakah bilangan butang dalam susunan ke-8?\nAmy arranges buttons for a craft project. The 1st arrangement has 1 button, the 2nd has 4 buttons and the 3rd has 7 buttons. How many buttons are there in the 8th arrangement?",
+     "options": [
+      "19",
+      "24",
+      "25",
+      "22"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 2,
+     "body": "Amy menyusun butang: susunan pertama 1 butang, kedua 4 butang, ketiga 7 butang, ... Ungkapan algebra manakah yang mewakili bilangan butang dalam susunan ke-n?\nAmy arranges buttons: the 1st arrangement has 1 button, the 2nd has 4, the 3rd has 7, ... Which algebraic expression represents the number of buttons in the n-th arrangement?",
+     "options": [
+      "3n + 1, n = 1, 2, 3, ...",
+      "n + 3, n = 1, 2, 3, ...",
+      "3n, n = 1, 2, 3, ...",
+      "3n − 2, n = 1, 2, 3, ..."
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 3,
+     "body": "Tentukan generalisasi bagi jujukan 2, 8, 14, ... untuk sebutan ke-n.\nDetermine the generalisation for the sequence 2, 8, 14, ... for the n-th term.",
+     "options": [
+      "2 + 6n, n = 1, 2, 3, ...",
+      "2 + 6n, n = 0, 1, 2, ...",
+      "6n − 4, n = 0, 1, 2, ...",
+      "4 − 6n, n = 1, 2, 3, ..."
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 4,
+     "body": "Rajah menunjukkan satu jujukan nombor: −2/3, −1/4, k, 7/12, ...  Cari nilai k.\nThe diagram shows a number sequence: −2/3, −1/4, k, 7/12, ...  Find the value of k.",
+     "options": [
+      "1/12",
+      "5/12",
+      "−1/6",
+      "1/6"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 5,
+     "body": "Cari sebutan ke-24 bagi jujukan −2/3, −1/4, 1/6, 7/12, ...\nFind the 24th term of the sequence −2/3, −1/4, 1/6, 7/12, ...",
+     "options": [
+      "−107/12",
+      "101/12",
+      "107/12",
+      "28/3"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 6,
+     "body": "Rajah menunjukkan satu pola nombor:  4 × 0 − 1 = −1,  4 × 1 − 1 = 3,  4 × 2 − 1 = 7,  4 × 3 − 1 = 11.  Apakah generalisasi bagi pola nombor itu?\nThe diagram shows a number pattern:  4 × 0 − 1 = −1,  4 × 1 − 1 = 3,  4 × 2 − 1 = 7,  4 × 3 − 1 = 11.  What is the generalisation of the number pattern?",
+     "options": [
+      "4n − 1, n = 0, 1, 2, ...",
+      "4n + 1, n = 0, 1, 2, ...",
+      "n − 4, n = 0, 1, 2, ...",
+      "4 − n, n = 0, 1, 2, ..."
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 7,
+     "body": "Bagi jujukan −1, 3, 7, 11, ... (sebutan = 4n − 1, n = 0, 1, 2, ...), sebutan yang keberapakah bernilai 71?\nFor the sequence −1, 3, 7, 11, ... (term = 4n − 1, n = 0, 1, 2, ...), which term is equal to 71?",
+     "options": [
+      "Sebutan ke-17 / 17th term",
+      "Sebutan ke-19 / 19th term",
+      "Sebutan ke-18 / 18th term",
+      "Sebutan ke-20 / 20th term"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 8,
+     "body": "Ungkapan algebra manakah yang mewakili jujukan −7, −2, 3, 8, 13, ... ?\nWhich algebraic expression represents the sequence −7, −2, 3, 8, 13, ... ?",
+     "options": [
+      "−7 + 5n, n = 0, 1, 2, 3, ...",
+      "−7n + 5, n = 0, 1, 2, 3, ...",
+      "5n − 7, n = 1, 2, 3, ...",
+      "−2 + 5n, n = 0, 1, 2, 3, ..."
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 9,
+     "body": "Nyatakan sebutan ke-10 bagi jujukan −7, −2, 3, 8, 13, ...\nState the 10th term of the sequence −7, −2, 3, 8, 13, ...",
+     "options": [
+      "33",
+      "43",
+      "38",
+      "45"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 10,
+     "body": "Hitung sebutan kesembilan bagi jujukan nombor −4, 3, 10, ...\nCalculate the ninth term of the number sequence −4, 3, 10, ...",
+     "options": [
+      "45",
+      "59",
+      "52",
+      "56"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 11,
+     "body": "Nora membina sebuah menara mainan dengan blok kayu. Baris terbawah ada 15 blok. Setiap baris berikutnya mempunyai 2 blok kurang daripada baris di bawahnya. Menara itu ada 8 baris. Berapakah bilangan blok di baris teratas?\nNora builds a toy tower using wooden blocks. The bottom row has 15 blocks. Each row above has 2 blocks fewer than the row below it. The tower has 8 rows. How many blocks are there in the top row?",
+     "options": [
+      "2",
+      "3",
+      "−1",
+      "1"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 12,
+     "body": "Nora membina sebuah menara mainan dengan blok kayu. Baris terbawah ada 15 blok. Setiap baris berikutnya mempunyai 2 blok kurang daripada baris di bawahnya. Menara itu ada 8 baris. Berapakah jumlah blok dalam menara itu?\nNora builds a toy tower using wooden blocks. The bottom row has 15 blocks. Each row above has 2 blocks fewer than the row below it. The tower has 8 rows. What is the total number of blocks in the tower?",
+     "options": [
+      "64",
+      "54",
+      "60",
+      "72"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 13,
+     "body": "Hitung hasil tambah 6 sebutan pertama bagi jujukan −31, −25, −19, −13, ...\nCalculate the sum of the first 6 terms of the sequence −31, −25, −19, −13, ...",
+     "options": [
+      "−88",
+      "−96",
+      "−102",
+      "−108"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 14,
+     "body": "Seorang petani menanam pokok oren dalam plot segi empat sama dan pokok rambutan di sekelilingnya. Apabila n = 1, 2, 3, 4, bilangan pokok rambutan ialah 8, 16, 24, 32. Berapakah bilangan pokok rambutan apabila n = 5?\nA farmer plants orange trees in a square plot and rambutan trees around it. When n = 1, 2, 3, 4, the numbers of rambutan trees are 8, 16, 24, 32. How many rambutan trees are there when n = 5?",
+     "options": [
+      "36",
+      "40",
+      "48",
+      "25"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 15,
+     "body": "Bilangan pokok oren dalam plot ialah 1, 4, 9, 16, ... apabila n = 1, 2, 3, 4, ... Berapakah bilangan pokok oren apabila n = 8?\nThe numbers of orange trees in the plot are 1, 4, 9, 16, ... when n = 1, 2, 3, 4, ... How many orange trees are there when n = 8?",
+     "options": [
+      "32",
+      "64",
+      "49",
+      "81"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 16,
+     "body": "Diberi jujukan nombor 12, 36, 108, 324, ... Tentukan 2 916 ialah sebutan yang ke berapa dalam jujukan itu.\nGiven the number sequence 12, 36, 108, 324, ... Determine which term in the number sequence is 2 916.",
+     "options": [
+      "Sebutan kelima / 5th term",
+      "Sebutan keenam / 6th term",
+      "Sebutan ketujuh / 7th term",
+      "Sebutan kelapan / 8th term"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 17,
+     "body": "Antara berikut, yang manakah ialah pola bagi jujukan nombor 1, 3, 6, 11, 20?\nWhich of the following is the pattern for the number sequence 1, 3, 6, 11, 20?",
+     "options": [
+      "1 + 2n dengan keadaan n = 0, 1, 2, 3, ... / 1 + 2n where n = 0, 1, 2, 3, ...",
+      "n + 2n dengan keadaan n = 0, 1, 2, 3, ... / n + 2n where n = 0, 1, 2, 3, ...",
+      "n + n² dengan keadaan n = 0, 1, 2, 3, ... / n + n² where n = 0, 1, 2, 3, ...",
+      "n + 2ⁿ dengan keadaan n = 0, 1, 2, 3, ... / n + 2ⁿ where n = 0, 1, 2, 3, ..."
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 18,
+     "body": "Empat sebutan pertama bagi suatu jujukan nombor ialah 16, y, −2, −11, ... Nyatakan sebutan ke-12, T₁₂.\nThe first four terms of a number sequence are 16, y, −2, −11, ... State the 12th term, T₁₂.",
+     "options": [
+      "−74",
+      "−92",
+      "−83",
+      "−101"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 19,
+     "body": "Bilangan bunga ros dalam pasu M mengikut jujukan 3, 5, x, 9, 11 dan dalam pasu N mengikut jujukan 2, 4, 8, 16, y. Cari nilai x dan y.\nThe numbers of roses in vase M follow the sequence 3, 5, x, 9, 11 and in vase N follow the sequence 2, 4, 8, 16, y. Find the values of x and y.",
+     "options": [
+      "x = 7, y = 32",
+      "x = 6, y = 24",
+      "x = 7, y = 24",
+      "x = 8, y = 32"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 20,
+     "body": "Cari nilai p, q dan r dalam jujukan nombor 98, p, 86, q, 74, 68, r, ...\nFind the values of p, q and r in the number sequence 98, p, 86, q, 74, 68, r, ...",
+     "options": [
+      "p = 92, q = 78, r = 60",
+      "p = 90, q = 80, r = 62",
+      "p = 92, q = 80, r = 62",
+      "p = 94, q = 82, r = 64"
+     ],
+     "answer": "C",
+     "diagram": null
+    }
+   ]
+  },
+  {
+   "key": "mm-2.1",
+   "grade": "Form 2",
+   "title": "Matematik Tingkatan 2 — 2.1 Kembangan / Expansion",
+   "description": "Bab 2: Pemfaktoran dan Pecahan Algebra / Chapter 2: Factorisation and Algebraic Fractions. Disediakan oleh Ms May.",
+   "questions": [
+    {
+     "source": 1,
+     "body": "Kembangkan −3xy(4 − 3y).\nExpand −3xy(4 − 3y).",
+     "options": [
+      "9xy − 12xy²",
+      "−12xy + 9xy²",
+      "−9xy + 12xy²",
+      "12xy − 9xy²"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 2,
+     "body": "Permudahkan (5x − 3)² − x(8x − 3).\nSimplify (5x − 3)² − x(8x − 3).",
+     "options": [
+      "17x² − 33x + 9",
+      "33x² − 27x + 9",
+      "17x² − 27x + 9",
+      "17x² − 27x − 9"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 3,
+     "body": "Samantha berumur 3 tahun lebih muda daripada Hui Xin. Umur bapa Hui Xin ialah kuasa dua umur Samantha. Jika Hui Xin berumur p tahun, ungkapkan jumlah umur mereka bertiga.\nSamantha is 3 years younger than Hui Xin. Hui Xin's father's age is the square of Samantha's age. If Hui Xin is p years old, express the sum of their ages.",
+     "options": [
+      "p² − 4p + 6",
+      "p² − 6p + 9",
+      "p² − 4p + 12",
+      "3p − 6"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 4,
+     "body": "Antara yang berikut, yang manakah BENAR?\nWhich of the following is TRUE?",
+     "options": [
+      "(2m + n)(2m − n) = 4m² − n²",
+      "(k + 2)(k − 3) = k² + k − 6",
+      "(6a − b)² = 36a² − b²",
+      "(6a − b)² = 36a² − 6ab + b²"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 5,
+     "body": "Sebuah segi tiga mempunyai tapak (4y − 3) cm dan tinggi (y − 2) cm. Ungkapkan luasnya, dalam cm².\nA triangle has a base of (4y − 3) cm and a height of (y − 2) cm. Express its area, in cm².",
+     "options": [
+      "4y² − 11y + 6",
+      "2y² − (5/2)y − 3",
+      "2y² + (11/2)y + 3",
+      "2y² − (11/2)y + 3"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 6,
+     "body": "Puan Hani menjual sebiji kek coklat dengan harga RM2 lebih murah daripada dua biji kek pandan. Harga sebiji kek pandan ialah RMx. Ungkapkan jumlah harga bagi (3x + 2) biji kek coklat dan (x + 2) biji kek pandan.\nPuan Hani sells a chocolate cake at RM2 cheaper than two pandan cakes. The price of a pandan cake is RMx. Express the total price of (3x + 2) chocolate cakes and (x + 2) pandan cakes.",
+     "options": [
+      "6x² − 2x − 4",
+      "7x² − 4",
+      "7x² + 4x − 4",
+      "4x² + 2x"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 7,
+     "body": "Kembangkan 2(4p − 5).\nExpand 2(4p − 5).",
+     "options": [
+      "8p − 5",
+      "8p − 10",
+      "6p − 10",
+      "8p + 10"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 8,
+     "body": "Kembangkan (h − 2k)(3h + k).\nExpand (h − 2k)(3h + k).",
+     "options": [
+      "3h² − 5hk − 2k²",
+      "3h² + 7hk − 2k²",
+      "3h² − 6hk − 2k²",
+      "3h² − 5hk + 2k²"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 9,
+     "body": "Panjang dan lebar keseluruhan sebuah televisyen (termasuk pembesar suara di kedua-dua sisi skrin) ialah (6x − 5) cm dan (x + 5) cm. Panjang skrin ialah (3x − 1) cm dan lebar skrin sama dengan lebar televisyen. Berapakah luas, dalam cm², kedua-dua pembesar suara itu?\nThe total length and width of a television (including speakers on both sides of the screen) are (6x − 5) cm and (x + 5) cm. The length of the screen is (3x − 1) cm and its width is the same as the width of the television. What is the area, in cm², of both speakers?",
+     "options": [
+      "3x² + 11x − 20",
+      "3x² + 19x − 20",
+      "6x² + 25x − 25",
+      "3x² − 11x + 20"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 10,
+     "body": "Permudahkan 4(b − 1)² − 9.\nSimplify 4(b − 1)² − 9.",
+     "options": [
+      "4b² − 8b − 5",
+      "4b² − 2b − 5",
+      "4b² − 8b + 13",
+      "4b² − 5"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 11,
+     "body": "Sehelai karpet berukuran 3 m panjang dan 2 m lebar dihamparkan di atas lantai sebuah bilik berbentuk segi empat tepat yang berukuran (2y − 1) m panjang dan (y + 2) m lebar. Ungkapkan luas lantai yang tidak dilitupi karpet, dalam m².\nA rectangular carpet measuring 3 m by 2 m is laid on the rectangular floor of a room measuring (2y − 1) m long and (y + 2) m wide. Express the floor area not covered by the carpet, in m².",
+     "options": [
+      "2y² + 3y − 8",
+      "2y² + 3y − 2",
+      "2y² + 5y − 8",
+      "2y² − 3y − 8"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 12,
+     "body": "Permudahkan (a − 3b)² + 6ab.\nSimplify (a − 3b)² + 6ab.",
+     "options": [
+      "a² − 9b²",
+      "a² + 12ab + 9b²",
+      "a² + 6ab + 9b²",
+      "a² + 9b²"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 13,
+     "body": "Segi empat sama A bersisi (2p + 5) cm dan segi empat sama B bersisi (p − 1) cm. Cari beza luas kedua-dua segi empat sama itu, dalam cm².\nSquare A has sides of (2p + 5) cm and square B has sides of (p − 1) cm. Find the difference between the areas of the two squares, in cm².",
+     "options": [
+      "3p² + 18p + 24",
+      "3p² + 22p + 24",
+      "3p² + 22p + 26",
+      "5p² + 18p + 26"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 14,
+     "body": "Kembangkan (9e − 2f)².\nExpand (9e − 2f)².",
+     "options": [
+      "81e² − 36ef + 4f²",
+      "81e² + 4f²",
+      "81e² − 18ef + 4f²",
+      "81e² − 4f²"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 15,
+     "body": "Dinding bilik Sandra mempunyai luas (3x² + 11x − 20) m². Harga kertas hiasan ialah RM9 bagi setiap meter persegi. Ungkapkan jumlah wang, dalam RM, yang perlu dibayar oleh Sandra.\nThe wall of Sandra's room has an area of (3x² + 11x − 20) m². The wallpaper costs RM9 per square metre. Express the total amount, in RM, that Sandra must pay.",
+     "options": [
+      "27x² + 11x − 20",
+      "3x² + 11x − 11",
+      "27x² + 99x − 20",
+      "27x² + 99x − 180"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 16,
+     "body": "−8(7x + 8y³ + 8) − (9y³ + 6x + 10) =",
+     "options": [
+      "−55y³ − 50x − 74",
+      "−73y³ − 50x − 74",
+      "−73y³ − 50x − 54",
+      "−73y³ − 62x − 74"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 17,
+     "body": "Kembangkan −2y/5 (10y − 5z + 15x).\nExpand −2y/5 (10y − 5z + 15x).",
+     "options": [
+      "2y² + 2yz − 3xy",
+      "−4y² + 2yz − 6xy",
+      "4y² + 3yz − 2xy",
+      "−2y² + 3yz − 2xy"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 18,
+     "body": "Antara kembangan berikut, yang manakah BETUL?\nWhich of the following expansions is CORRECT?",
+     "options": [
+      "2x(y − 7) = 2xy − 7",
+      "−5/7 p(91 − q) = 65p − 5/7 pq",
+      "−5/7 p(91 − q) = −65p − 5/7 pq",
+      "2x(y − 7) = 2xy − 14x"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 19,
+     "body": "Antara berikut, yang manakah sama dengan a(b − c)?\nWhich of the following is equal to a(b − c)?",
+     "options": [
+      "b(c − a)",
+      "ab − c",
+      "ba − c",
+      "ab − ac"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 20,
+     "body": "Kembangkan (m + 3)(n − 5).\nExpand (m + 3)(n − 5).",
+     "options": [
+      "mn + 5m − 3n − 15",
+      "mn − 5m + 3n − 15",
+      "mn − 5m − 3n + 15",
+      "mn − 2m − 15"
+     ],
+     "answer": "B",
+     "diagram": null
+    }
+   ]
+  },
+  {
+   "key": "mm-2.2",
+   "grade": "Form 2",
+   "title": "Matematik Tingkatan 2 — 2.2 Pemfaktoran / Factorisation",
+   "description": "Bab 2: Pemfaktoran dan Pecahan Algebra / Chapter 2: Factorisation and Algebraic Fractions. Disediakan oleh Ms May.",
+   "questions": [
+    {
+     "source": 1,
+     "body": "Faktorkan p² − 2pq + q².\nFactorise p² − 2pq + q².",
+     "options": [
+      "(p − q)(p + q)",
+      "(p − q)(p − q)",
+      "(2p + q)(p + q)",
+      "(2p − q)(2p − q)"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 2,
+     "body": "Faktorkan 12xyz − 4yz + 8z.\nFactorise 12xyz − 4yz + 8z.",
+     "options": [
+      "4(3xyz − yz + 2z)",
+      "z(12xy − 4y + 8)",
+      "4yz(3x − 1 + 2)",
+      "4z(3xy − y + 2)"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 3,
+     "body": "Faktorkan p² + 5p + 6.\nFactorise p² + 5p + 6.",
+     "options": [
+      "(p + 1)(p + 6)",
+      "(p − 2)(p − 3)",
+      "(p + 5)(p + 1)",
+      "(p + 2)(p + 3)"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 4,
+     "body": "Faktorkan selengkapnya 48m² − 27n².\nFactorise completely 48m² − 27n².",
+     "options": [
+      "3(16m² − 9n²)",
+      "3(4m − 3n)(4m + 3n)",
+      "(4m − 3n)(4m + 3n)",
+      "3(4m − 3n)²"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 5,
+     "body": "Antara berikut, yang manakah faktor-faktor bagi 3x − 15?\nWhich of the following are factors of 3x − 15?",
+     "options": [
+      "15 dan x / 15 and x",
+      "3 dan x + 5 / 3 and x + 5",
+      "15 dan x − 5 / 15 and x − 5",
+      "3 dan x − 5 / 3 and x − 5"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 6,
+     "body": "Apakah semua faktor bagi x² + 4x?\nWhat are all the factors of x² + 4x?",
+     "options": [
+      "1, 4, x",
+      "x, 4, x + 4",
+      "1, x, x + 4",
+      "1, x, x − 4"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 7,
+     "body": "Faktorkan x² + 7x − 18.\nFactorise x² + 7x − 18.",
+     "options": [
+      "(x − 2)(x + 9)",
+      "(x + 2)(x − 9)",
+      "(x − 3)(x + 6)",
+      "(x + 3)(x − 6)"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 8,
+     "body": "Faktorkan 9xy − 3xz + 12py − 4pz.\nFactorise 9xy − 3xz + 12py − 4pz.",
+     "options": [
+      "(3x − 4p)(3y + z)",
+      "3x(3y − z) + 4p",
+      "(3x + 4p)(3y + z)",
+      "(3x + 4p)(3y − z)"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 9,
+     "body": "Faktorkan 2p² − 7p − 4.\nFactorise 2p² − 7p − 4.",
+     "options": [
+      "(2p − 4)(p + 1)",
+      "(2p + 1)(p + 4)",
+      "(p − 4)(2p + 1)",
+      "(p + 4)(2p − 1)"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 10,
+     "body": "Faktorkan selengkapnya am − 3m + an − 3n.\nFactorise completely am − 3m + an − 3n.",
+     "options": [
+      "(a + 3)(m + n)",
+      "(a − 3)(m + n)",
+      "(a − 3)(m − n)",
+      "m(a − 3) + n"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 11,
+     "body": "Antara yang berikut, yang manakah PALSU?\nWhich of the following is FALSE?",
+     "options": [
+      "x² + 5x = x(x + 5)",
+      "p² − 36 = (p − 6)(p − 6)",
+      "9m² − 16n² = (3m − 4n)(3m + 4n)",
+      "p² − 36 = (p + 6)(p − 6)"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 12,
+     "body": "Tan membina taman mini berbentuk segi empat sama. Luas taman itu ialah (x² + 8x + 16) m². Cari panjang sisi taman itu dalam sebutan x.\nTan builds a square-shaped mini garden. The area of the garden is (x² + 8x + 16) m². Find the side length of the garden in terms of x.",
+     "options": [
+      "(x + 8) m",
+      "(x + 16) m",
+      "(x + 4) m",
+      "4 m"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 13,
+     "body": "Faktorkan selengkapnya 3x − 9y − px + 3py.\nFactorise completely 3x − 9y − px + 3py.",
+     "options": [
+      "(3 − p)(x − 3y)",
+      "(3 + p)(x − 3y)",
+      "(3 − p)(x + 3y)",
+      "3(x − 3y) − px"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 14,
+     "body": "Apakah faktor sepunya terbesar bagi 9p dan 18pq?\nWhat is the highest common factor of 9p and 18pq?",
+     "options": [
+      "9p",
+      "9",
+      "p",
+      "18pq"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 15,
+     "body": "Faktorkan st² − 5s.\nFactorise st² − 5s.",
+     "options": [
+      "s(t² − 5)",
+      "st(t − 5)",
+      "s(t − 5)²",
+      "5s(t² − 1)"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 16,
+     "body": "Faktorkan 3xy − 15xz + 3py − 15pz.\nFactorise 3xy − 15xz + 3py − 15pz.",
+     "options": [
+      "(3x − 2z)(y + 5p)",
+      "(y + 5z)(3x − 3p)",
+      "(3x − 2p)(y − 3z)",
+      "(y − 5z)(3x + 3p)"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 17,
+     "body": "Apakah faktor sepunya terbesar (FSTB) bagi 16x²y dan 4xy?\nWhat is the highest common factor (HCF) of 16x²y and 4xy?",
+     "options": [
+      "2xy",
+      "4xy",
+      "4x²y",
+      "4xy²"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 18,
+     "body": "Apakah faktor sepunya terbesar bagi sebutan-sebutan 15x²t, 30t²u dan 10tuv?\nWhat is the highest common factor of the terms 15x²t, 30t²u and 10tuv?",
+     "options": [
+      "3t",
+      "6x",
+      "3x",
+      "5t"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 19,
+     "body": "Faktorkan 9(x − 2)² − 25.\nFactorise 9(x − 2)² − 25.",
+     "options": [
+      "(3x − 11)(3x + 1)",
+      "(3x − 11)(3x − 1)",
+      "(3x − 7)(3x + 3)",
+      "9(x − 7)(x + 3)"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 20,
+     "body": "Faktorkan 24m − 12.\nFactorise 24m − 12.",
+     "options": [
+      "12(2m + 1)",
+      "−12(2m + 1)",
+      "−12(−2m − 1)",
+      "12(2m − 1)"
+     ],
+     "answer": "D",
+     "diagram": null
+    }
+   ]
+  },
+  {
+   "key": "mm-2.3",
+   "grade": "Form 2",
+   "title": "Matematik Tingkatan 2 — 2.3 Ungkapan Algebra dan Hukum Operasi Asas Aritmetik / Algebraic Expressions and Laws of Basic Arithmetic Operations",
+   "description": "Bab 2: Pemfaktoran dan Pecahan Algebra / Chapter 2: Factorisation and Algebraic Fractions. Disediakan oleh Ms May.",
+   "questions": [
+    {
+     "source": 1,
+     "body": "Permudahkan (x² − x − 6)/(x² + 2x − 15).\nSimplify (x² − x − 6)/(x² + 2x − 15).",
+     "options": [
+      "(x − 3)/(x + 3)",
+      "(x + 2)/(x + 5)",
+      "(x + 2)/(x − 3)",
+      "(x − 3)/(x + 5)"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 2,
+     "body": "Permudahkan (a² − b²)/c² ÷ (a² + 2ab + b²)/(2c).\nSimplify (a² − b²)/c² ÷ (a² + 2ab + b²)/(2c).",
+     "options": [
+      "2(a − b)/[c(a + b)]",
+      "(a − b)/(a + b)",
+      "2(a + b)/[c(a − b)]",
+      "2/(a + b)"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 3,
+     "body": "Permudahkan (15m² + 10m)/(5m) − (4m − 8).\nSimplify (15m² + 10m)/(5m) − (4m − 8).",
+     "options": [
+      "−m + 10",
+      "−m − 6",
+      "7m − 6",
+      "−m + 6"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 4,
+     "body": "Permudahkan [(m − n)(m + 4n) + 4n²]/(2m + 6n).\nSimplify [(m − n)(m + 4n) + 4n²]/(2m + 6n).",
+     "options": [
+      "m/6",
+      "(m + 3n)/2",
+      "m/2",
+      "(m − n)/2"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 5,
+     "body": "Permudahkan 6u − 10 − (3u² + 15u)/(3u).\nSimplify 6u − 10 − (3u² + 15u)/(3u).",
+     "options": [
+      "15u² − 15u",
+      "5u − 5",
+      "7u − 5",
+      "5u − 15"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 6,
+     "body": "Permudahkan [5k² + (h − k)(h + 5k)]/(hk + 4k²).\nSimplify [5k² + (h − k)(h + 5k)]/(hk + 4k²).",
+     "options": [
+      "k/h",
+      "(h + 4k)/k",
+      "h²/k²",
+      "h/k"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 7,
+     "body": "Selesaikan gabungan operasi berikut: (x² − 2x − 3)/[(x − 3)(x + 5)] − 2/(x + 5).\nComplete the following combined operation: (x² − 2x − 3)/[(x − 3)(x + 5)] − 2/(x + 5).",
+     "options": [
+      "(x + 1)/(x + 5)",
+      "(x − 1)/(x + 5)",
+      "(x − 3)/(x + 5)",
+      "(x² − 2x − 5)/(x + 5)"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 8,
+     "body": "Luas segi tiga PQR ialah (60x − 30y) cm² dan tapaknya (10x − 5y) cm. Cari tinggi segi tiga itu, dalam cm.\nThe area of triangle PQR is (60x − 30y) cm² and its base is (10x − 5y) cm. Find the height of the triangle, in cm.",
+     "options": [
+      "6",
+      "6x",
+      "12",
+      "24"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 9,
+     "body": "Permudahkan 6ac² ÷ (−12b²) × 4bc.\nSimplify 6ac² ÷ (−12b²) × 4bc.",
+     "options": [
+      "2ac³/b",
+      "−ac/(8b³)",
+      "−2abc³",
+      "−2ac³/b"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 10,
+     "body": "Panjang sebuah segi empat tepat ialah (4p − q) cm lebih daripada lebarnya, 2q cm. Ungkapkan perimeter segi empat tepat itu dalam sebutan p dan q.\nThe length of a rectangle is (4p − q) cm more than its breadth, 2q cm. Express the perimeter of the rectangle in terms of p and q.",
+     "options": [
+      "8p + 4q",
+      "8p + 6q",
+      "4p + 3q",
+      "10q − 8p"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 11,
+     "body": "Sebuah segi tiga sama kaki mempunyai dua sisi yang sama, setiap satu [(7x + 4)/2] cm, dan tapak (3x − 6) cm. Ungkapkan perimeternya, dalam cm.\nAn isosceles triangle has two equal sides of [(7x + 4)/2] cm each and a base of (3x − 6) cm. Express its perimeter, in cm.",
+     "options": [
+      "(13x − 8)/2",
+      "10x + 10",
+      "10x − 2",
+      "7x − 2"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 12,
+     "body": "Perimeter sebuah segi tiga sama kaki ialah (10x − 2) cm. Cari perimeternya, dalam cm, jika x = 12.\nThe perimeter of an isosceles triangle is (10x − 2) cm. Find its perimeter, in cm, if x = 12.",
+     "options": [
+      "98",
+      "120",
+      "122",
+      "118"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 13,
+     "body": "Permudahkan (2d − 1)/(9ef) + (3 − d)/(ef).\nSimplify (2d − 1)/(9ef) + (3 − d)/(ef).",
+     "options": [
+      "(d + 2)/(10ef)",
+      "(28 − 11d)/(9ef)",
+      "(26 − 7d)/(9ef)",
+      "(2 + d)/(9ef)"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 14,
+     "body": "Permudahkan (16 − 25t²)/(t − 2) ÷ (8s − 10st)/(3t² − 12).\nSimplify (16 − 25t²)/(t − 2) ÷ (8s − 10st)/(3t² − 12).",
+     "options": [
+      "3(4 − 5t)(t + 2)/(2s)",
+      "3(4 + 5t)(t − 2)/(2s)",
+      "3(4 + 5t)(t + 2)/(2s)",
+      "(4 + 5t)(t + 2)/(2s)"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 15,
+     "body": "Permudahkan (u² − 1)/(1 + u).\nSimplify (u² − 1)/(1 + u).",
+     "options": [
+      "u + 1",
+      "(u − 1)/(u + 1)",
+      "u − 1",
+      "(u + 1)/(u − 1)"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 16,
+     "body": "Permudahkan (1 − k²)/(hk) ÷ (3 − 3k)/(3h).\nSimplify (1 − k²)/(hk) ÷ (3 − 3k)/(3h).",
+     "options": [
+      "(1 + k)/k",
+      "(1 − k)/k",
+      "3(1 + k)/k",
+      "(1 + k)/(hk)"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 17,
+     "body": "Permudahkan (2 − 3x)/(4x) × x/5 ÷ (4 − 6x)/(10x).\nSimplify (2 − 3x)/(4x) × x/5 ÷ (4 − 6x)/(10x).",
+     "options": [
+      "x/4",
+      "x/2",
+      "x/10",
+      "2x"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 18,
+     "body": "Jeya mempunyai 2a² + 4a − 5 biji rambutan dan memberikan 3a − 2 kepada keluarganya. Baki rambutan dibahagikan sama rata kepada a² − 1 orang kawannya. Hitung bilangan rambutan yang diperoleh oleh setiap orang kawannya dalam sebutan a.\nJeya has 2a² + 4a − 5 rambutans and gives away 3a − 2 to his family. The remaining rambutans are divided equally among a² − 1 friends. Calculate the number of rambutans gained by each friend in terms of a.",
+     "options": [
+      "(2a − 3)/(a − 1)",
+      "(2a + 3)/(a + 1)",
+      "(2a + 3)/(a − 1)",
+      "(2a² + a − 7)/(a² − 1)"
+     ],
+     "answer": "B",
+     "diagram": null
+    }
+   ]
+  },
+  {
+   "key": "mm-3.1",
+   "grade": "Form 2",
+   "title": "Matematik Tingkatan 2 — 3.1 Rumus Algebra / Algebraic Formulae",
+   "description": "Bab 3: Rumus Algebra / Chapter 3: Algebraic Formulae. Disediakan oleh Ms May.",
+   "questions": [
+    {
+     "source": 1,
+     "body": "Tulis satu rumus bagi pernyataan berikut: k ialah 10 kurang daripada 3 kali h.\nWrite a formula for the following statement: k is 10 less than 3 times h.",
+     "options": [
+      "k = 10 − 3h",
+      "k = 3h − 10",
+      "k = 3(h − 10)",
+      "h = 3k − 10"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 2,
+     "body": "Adam membeli 5 biji oren dan 8 biji epal. Harga sebiji oren ialah RMx dan sebiji epal RMy. Adam membayar RMz. Ungkapkan z dalam sebutan x dan y.\nAdam bought 5 oranges and 8 apples. An orange costs RMx and an apple costs RMy. Adam paid RMz. Express z in terms of x and y.",
+     "options": [
+      "z = 8x + 5y",
+      "z = 13xy",
+      "z = 40xy",
+      "z = 5x + 8y"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 3,
+     "body": "Diberi x = √y − k dan x = 5, maka y =\nGiven x = √y − k and x = 5, then y =",
+     "options": [
+      "(5 + k)²",
+      "5 + k",
+      "5 − k",
+      "(5 − k)²"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 4,
+     "body": "Ungkapkan n sebagai perkara rumus bagi 2m = √(3n) + 7.\nExpress n as the subject of the formula 2m = √(3n) + 7.",
+     "options": [
+      "n = (2m + 7)²/3",
+      "n = (2m − 7)²/3",
+      "n = (2m − 7)/3",
+      "n = 3(2m − 7)²"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 5,
+     "body": "Ungkapkan u sebagai perkara rumus bagi 5q = 3/u − 5.\nExpress u as the subject of the formula 5q = 3/u − 5.",
+     "options": [
+      "u = 3/(5q − 5)",
+      "u = (5q + 5)/3",
+      "u = 15q + 5",
+      "u = 3/(5q + 5)"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 6,
+     "body": "Jika 2k/m = 5m/(6t), tulis m sebagai perkara rumus.\nIf 2k/m = 5m/(6t), write m as the subject of the formula.",
+     "options": [
+      "m = √(5/(kt))",
+      "m = √(12kt/5)",
+      "m = √(kt/60)",
+      "m = √(5kt²/12)"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 7,
+     "body": "Diberi 6x/(5x − y) = 6, maka y =\nGiven that 6x/(5x − y) = 6, then y =",
+     "options": [
+      "3x",
+      "5x",
+      "6x",
+      "4x"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 8,
+     "body": "Dalam rumus manakah p ialah perkara rumus?\nIn which formula is p the subject of the formula?",
+     "options": [
+      "p² = (1/5)s + 5",
+      "1/p = 3p + t",
+      "p = 3q + r²",
+      "2p = q + r"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 9,
+     "body": "Jumlah umur Samad dan adiknya ialah Q. Umur Samad ialah k tahun dan adiknya 8 tahun lebih muda daripadanya. Bentukkan rumus bagi Q.\nThe total age of Samad and his brother is Q. Samad is k years old and his brother is 8 years younger than him. Construct the formula for Q.",
+     "options": [
+      "Q = k − 8",
+      "Q = 2k − 8",
+      "Q = 2k + 8",
+      "Q = k + 8"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 10,
+     "body": "Diberi √(2x) = 4w − 3y. Hitung nilai w apabila y = 10 dan x = 2.\nGiven √(2x) = 4w − 3y. Calculate the value of w when y = 10 and x = 2.",
+     "options": [
+      "7",
+      "32",
+      "8",
+      "−7"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 11,
+     "body": "Diberi r = (p + q)/(1 + p). Hitung nilai r jika p = 2 dan q = −8.\nGiven r = (p + q)/(1 + p). Find the value of r if p = 2 and q = −8.",
+     "options": [
+      "2",
+      "−6",
+      "−2",
+      "10/3"
+     ],
+     "answer": "C",
+     "diagram": null
+    },
+    {
+     "source": 12,
+     "body": "Sebuah segi tiga sama kaki mempunyai dua sisi yang sama panjang x, tapak y dan tinggi h. Tulis satu rumus dengan h sebagai perkara rumus.\nAn isosceles triangle has two equal sides of length x, base y and height h. Write a formula with h as the subject of the formula.",
+     "options": [
+      "h = √(x² − y²)",
+      "h = √(x² − y²/4)",
+      "h = √(x² + y²/4)",
+      "h = x − y/2"
+     ],
+     "answer": "B",
+     "diagram": null
+    },
+    {
+     "source": 13,
+     "body": "Indeks jisim badan, I, dihitung dengan rumus I = m/h², dengan keadaan m ialah jisim (kg) dan h ialah tinggi (m). Ungkapkan m dalam sebutan I dan h.\nThe body mass index, I, is calculated using the formula I = m/h², where m is the mass (kg) and h is the height (m). Express m in terms of I and h.",
+     "options": [
+      "m = I/h²",
+      "m = h²/I",
+      "m = √(Ih)",
+      "m = Ih²"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 14,
+     "body": "Jisim Azman ialah 96 kg dan tingginya 1.6 m. Dia dinasihatkan untuk mengurangkan indeks jisim badannya kepada 25.5. Dengan menggunakan rumus I = m/h², hitung jisim, dalam kg, yang perlu Azman kurangkan.\nAzman's mass is 96 kg and his height is 1.6 m. He is advised to reduce his body mass index to 25.5. Using the formula I = m/h², calculate the mass, in kg, that Azman needs to reduce.",
+     "options": [
+      "30.72",
+      "15.84",
+      "40.80",
+      "65.28"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 15,
+     "body": "Diberi p = q² − 3p. Ungkapkan p sebagai perkara rumus.\nGiven p = q² − 3p. Express p as the subject of the formula.",
+     "options": [
+      "p = q²/4",
+      "p = √(q/4)",
+      "p = q²/3",
+      "p = √(q/3)"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 16,
+     "body": "Diberi V = (4/3)r³, cari nilai r apabila V = 36.\nGiven V = (4/3)r³, find the value of r when V = 36.",
+     "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 17,
+     "body": "Milah membayar RMx untuk y kg ikan yang berharga RMz sekilogram. Antara rumus berikut, yang manakah betul?\nMilah paid RMx for y kg of fish which costs RMz per kilogram. Which of the following formulae is correct?",
+     "options": [
+      "z = xy",
+      "y = xz",
+      "x = y + z",
+      "x = yz"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 18,
+     "body": "Diberi x = 3 + √(y + 9) − z. Hitung nilai z apabila x = 5 dan y = 55.\nGiven x = 3 + √(y + 9) − z. Calculate the value of z when x = 5 and y = 55.",
+     "options": [
+      "4",
+      "8",
+      "16",
+      "6"
+     ],
+     "answer": "D",
+     "diagram": null
+    },
+    {
+     "source": 19,
+     "body": "Sebatang pen berharga RM3.50 dan sebuah buku berharga RM8. Katherine mempunyai RMx. Selepas membeli p batang pen dan q buah buku, dia masih mempunyai baki RM16. Ungkapkan x dalam sebutan p dan q.\nA pen costs RM3.50 and a book costs RM8. Katherine has RMx. After buying p pens and q books, she still has RM16 left. Express x in terms of p and q.",
+     "options": [
+      "x = 3.5p + 8q + 16",
+      "x = 3.5p + 8q",
+      "x = 3.5p + 8q − 16",
+      "x = 16 − 3.5p − 8q"
+     ],
+     "answer": "A",
+     "diagram": null
+    },
+    {
+     "source": 20,
+     "body": "Umur Puan Maznah tiga kali umur anaknya, Azrul. Encik Ahmad 4 tahun lebih tua daripada isterinya. Jika 5 tahun lagi umur Azrul ialah x tahun, ungkapkan jumlah umur mereka bertiga sekarang dalam sebutan x.\nPuan Maznah is three times as old as her son, Azrul. Encik Ahmad is 4 years older than his wife. If Azrul will be x years old in 5 years, express the total of their present ages in terms of x.",
+     "options": [
+      "7x + 4",
+      "7x − 31",
+      "7x − 26",
+      "5x − 11"
+     ],
+     "answer": "B",
+     "diagram": null
+    }
+   ]
+  }
+ ],
+ "held": []
+}
