@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
-import { signOut } from "@/auth";
 import { BRANDS, type Brand } from "@/lib/brand";
 import { FRONT_DOORS, isFrontDoorSlug } from "@/lib/front-door";
-import { maintenanceOn, maintenanceUntil } from "@/lib/maintenance";
+import { MAINTENANCE_PATH, SESSION_COOKIES, maintenanceOn, maintenanceUntil } from "@/lib/maintenance";
 import { MaintenanceArt } from "@/components/maintenance-art";
 
 // Shown in place of every student and parent page while maintenance mode is on
@@ -16,13 +15,9 @@ export const metadata: Metadata = {
   robots: { index: false },
 };
 
-// Signed in, as far as a cookie can tell without asking the database: enough
-// to decide whether to offer the log-out button.
-const SESSION_COOKIES = ["authjs.session-token", "__Secure-authjs.session-token"];
-
-function brandOfDoor(door: string | undefined): { brand: Brand; path: string } {
+function brandOfDoor(door: string | undefined): { slug: string; brand: Brand; path: string } {
   const slug = isFrontDoorSlug(door) ? door : "mrtan";
-  return { brand: slug === "yhidealacademy" ? BRANDS.yhideal : BRANDS.mrtan, path: FRONT_DOORS[slug].path };
+  return { slug, brand: slug === "yhidealacademy" ? BRANDS.yhideal : BRANDS.mrtan, path: FRONT_DOORS[slug].path };
 }
 
 export default async function MaintenancePage({
@@ -31,7 +26,9 @@ export default async function MaintenancePage({
   searchParams: Promise<{ door?: string }>;
 }) {
   const [{ door }, jar] = await Promise.all([searchParams, cookies()]);
-  const { brand, path } = brandOfDoor(door);
+  const { slug, brand, path } = brandOfDoor(door);
+  // Signed in, as far as a cookie can tell without asking the database: enough
+  // to decide whether to offer the log-out button.
   const signedIn = jar.getAll().some((c) => SESSION_COOKIES.some((name) => c.name.startsWith(name)));
   const until = maintenanceUntil();
   const on = maintenanceOn();
@@ -93,12 +90,9 @@ export default async function MaintenancePage({
             {on ? "Try again · 重试" : "Go to the portal · 进入平台"}
           </a>
           {signedIn && (
-            <form
-              action={async () => {
-                "use server";
-                await signOut({ redirectTo: path });
-              }}
-            >
+            // A plain post to /maintenance/logout, not a server action: see that route.
+            <form method="post" action={`${MAINTENANCE_PATH}/logout`}>
+              <input type="hidden" name="door" value={slug} />
               <button
                 type="submit"
                 className="rounded-xl border border-gray-200 px-5 py-2.5 font-semibold text-gray-700 hover:bg-gray-50"

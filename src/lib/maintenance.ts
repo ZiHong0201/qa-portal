@@ -16,6 +16,9 @@ import { FRONT_DOORS, type FrontDoorSlug, isFrontDoorSlug } from "@/lib/front-do
 
 export const MAINTENANCE_PATH = "/maintenance";
 
+/** The session cookies (and their .0, .1... chunks), as Auth.js names them. */
+export const SESSION_COOKIES = ["authjs.session-token", "__Secure-authjs.session-token"];
+
 export function maintenanceOn(): boolean {
   return ["on", "1", "true", "yes"].includes((process.env.MAINTENANCE_MODE ?? "").trim().toLowerCase());
 }
