@@ -29,9 +29,11 @@
 }
 
 html[data-theme="dark"] {
-  --background: oklch(13% 0.028 261.692);
-  --foreground: oklch(96.7% 0.003 264.542);
-  --surface: oklch(21% 0.034 264.665);
+  /* Charcoal greys; the palette's own greys sit between these, see
+     scripts/generate-dark-theme.mjs. */
+  --background: oklch(17% 0 0);
+  --foreground: oklch(94% 0 0);
+  --surface: oklch(21% 0 0);
   color-scheme: dark;
 }
 

@@ -193,13 +193,9 @@ export async function Nav() {
           </span>
         </Link>
 
-        {/* Phone: just the points badge, so the bar stays one tidy row. */}
-        {balance !== null && (
-          <span className="ml-auto rounded-full bg-sky-50 px-3 py-1 text-sm font-semibold text-sky-700 md:hidden">
-            {balance.toLocaleString()}
-            <span className="ml-1 text-xs font-normal text-sky-500">{t.pts}</span>
-          </span>
-        )}
+        {/* Phone, students: the Day / Night switch, so the bar stays one tidy
+          row. Their points are on the home wallet card and the account sheet. */}
+        {balance !== null && <ThemeToggle initial={theme} className="ml-auto md:hidden" />}
         {/* Phone: the language switch sits at the right end of the bar. */}
         {!isStaff && <LanguageToggle className={`md:hidden ${balance === null ? "ml-auto" : ""}`} />}
         {/* Phone, students: their account behind their avatar. */}
@@ -210,7 +206,6 @@ export async function Nav() {
             balance={balance ?? 0}
             accountHref={`${base}/account`}
           >
-            <ThemeToggle initial={theme} label />
             {logOut}
           </AccountSheet>
         )}
