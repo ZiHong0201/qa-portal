@@ -35,6 +35,11 @@ export type Brand = {
   badge: string;
   /** The browser tab's icon, and the one a phone puts on its home screen. */
   icons: { tab: string; apple: string };
+  /**
+   * The app manifest: the name and icon Android (and Chrome on a computer)
+   * gives the portal when a student adds it to their home screen.
+   */
+  manifest: string;
   /** The centre (by its name in master data) whose students see this brand. */
   centreName: string | null;
 };
@@ -54,6 +59,7 @@ export const BRANDS: Record<BrandKey, Brand> = {
     initials: "MT",
     badge: "bg-gradient-to-br from-sky-600 to-indigo-600 text-white",
     icons: { tab: "/icons/icon-192.png", apple: "/icons/apple-touch-icon.png" },
+    manifest: "/manifest.webmanifest",
     centreName: null,
   },
   yhideal: {
@@ -74,16 +80,26 @@ export const BRANDS: Record<BrandKey, Brand> = {
     badge: "bg-[#1B2B4B] text-[#C3CAD5]",
     // The badge's "YH" in the logo's navy and silver, until the logo itself
     // replaces these two files.
+    // Made by scripts/generate-brand-icons.mjs; re-run it once the logo arrives.
     icons: { tab: "/brands/yhideal-icon-192.png", apple: "/brands/yhideal-apple-touch-icon.png" },
+    manifest: "/brands/yhideal.webmanifest",
     centreName: "YH Ideal Academy",
   },
 };
 
-/** A page's tab title, tab icon and home-screen name in this brand. */
+/**
+ * A page's tab title, tab icon, and the name and icon it gets on a home
+ * screen, in this brand. The manifest is what Android reads; the apple-*
+ * tags are what an iPhone reads. Both must be set here: a page that inherits
+ * the root layout's gets Mr Tan's face and name on the student's phone.
+ */
 export function brandMetadata(brand: Brand): Metadata {
   return {
     title: brand.title,
-    appleWebApp: { title: brand.name },
+    manifest: brand.manifest,
+    // Repeats the root layout's other two settings: metadata replaces this
+    // object whole rather than merging it, so leaving them out dropped them.
+    appleWebApp: { capable: true, title: brand.name, statusBarStyle: "default" },
     icons: { icon: [{ url: brand.icons.tab, type: "image/png" }], apple: brand.icons.apple },
   };
 }
