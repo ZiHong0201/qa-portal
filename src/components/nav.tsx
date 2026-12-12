@@ -12,7 +12,7 @@ import { brandForCentreId, brandForParent, brandForStaff, staffLoginPath } from 
 import { isSuperAdmin } from "@/lib/permissions";
 import { viewerBase } from "@/lib/front-door.server";
 import { studentNavGroups, type StudentNavGroup } from "@/lib/student-nav";
-import { StreakChip, StudentBottomTabs, StudentMenus } from "@/components/student-nav";
+import { AccountSheet, StreakChip, StudentBottomTabs, StudentMenus } from "@/components/student-nav";
 
 // Students read the bar in the language they picked; staff always in English,
 // since their pages are not translated.
@@ -165,16 +165,19 @@ export async function Nav() {
     // trapped the drawer inside this 64px bar instead of the viewport.
     <header className="sticky top-0 z-30 border-b border-sky-200 bg-white">
       <div className={`mx-auto flex ${width} items-center gap-3 px-4 py-3`}>
-        {/* Phone: hamburger + drawer. Hidden from md up. */}
-        <NavDrawer
-          links={drawerLinks}
-          base={base}
-          userName={session.user.name ?? ""}
-          balance={balance}
-          brand={brand}
-        >
-          {logOut}
-        </NavDrawer>
+        {/* Phone, staff and parents: hamburger + drawer. Hidden from md up.
+          Students have the bottom tabs and their avatar's sheet instead. */}
+        {!groups && (
+          <NavDrawer
+            links={drawerLinks}
+            base={base}
+            userName={session.user.name ?? ""}
+            balance={balance}
+            brand={brand}
+          >
+            {logOut}
+          </NavDrawer>
+        )}
 
         <Link
           href={isStaff ? "/admin" : isParent ? "/parent" : `${base}/dashboard`}
@@ -196,6 +199,17 @@ export async function Nav() {
         )}
         {/* Phone: the language switch sits at the right end of the bar. */}
         {!isStaff && <LanguageToggle className={`md:hidden ${balance === null ? "ml-auto" : ""}`} />}
+        {/* Phone, students: their account behind their avatar. */}
+        {groups && (
+          <AccountSheet
+            name={session.user.name ?? ""}
+            portalName={brand.portalName[lang]}
+            balance={balance ?? 0}
+            accountHref={`${base}/account`}
+          >
+            {logOut}
+          </AccountSheet>
+        )}
 
         {/* Desktop, students: Home and three menus, then streak, points and account. */}
         {groups && (
