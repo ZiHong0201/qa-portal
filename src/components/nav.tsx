@@ -11,6 +11,8 @@ import { BRANDS } from "@/lib/brand";
 import { brandForCentreId, brandForParent, brandForStaff, staffLoginPath } from "@/lib/brand.server";
 import { isSuperAdmin } from "@/lib/permissions";
 import { viewerBase } from "@/lib/front-door.server";
+import { getTheme } from "@/lib/theme.server";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { studentNavGroups, type StudentNavGroup } from "@/lib/student-nav";
 import { AccountSheet, StreakChip, StudentBottomTabs, StudentMenus } from "@/components/student-nav";
 
@@ -75,7 +77,7 @@ export async function Nav() {
   const isParent = role === "PARENT";
 
   const lang = isStaff ? "en" : await getUiLang();
-  const base = await viewerBase();
+  const [base, theme] = await Promise.all([viewerBase(), getTheme()]);
   const t = shellText[lang];
 
   let balance: number | null = null;
@@ -175,6 +177,7 @@ export async function Nav() {
             balance={balance}
             brand={brand}
           >
+            <ThemeToggle initial={theme} label className="mb-2" />
             {logOut}
           </NavDrawer>
         )}
@@ -207,6 +210,7 @@ export async function Nav() {
             balance={balance ?? 0}
             accountHref={`${base}/account`}
           >
+            <ThemeToggle initial={theme} label />
             {logOut}
           </AccountSheet>
         )}
@@ -231,6 +235,7 @@ export async function Nav() {
               >
                 {(session.user.name || "?").trim().charAt(0).toUpperCase()}
               </Link>
+              <ThemeToggle initial={theme} />
               <LanguageToggle />
             </div>
             <StudentBottomTabs
@@ -261,6 +266,7 @@ export async function Nav() {
             {session.user.name || accountLabel}
           </Link>
           {logOut}
+          <ThemeToggle initial={theme} />
           {!isStaff && <LanguageToggle />}
         </nav>
       </div>

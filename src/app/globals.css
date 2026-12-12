@@ -1,4 +1,10 @@
 @import "tailwindcss";
+/* The night theme's colour scales; see scripts/generate-dark-theme.mjs. */
+@import "./theme-dark.css";
+
+/* dark: follows the portal's own Day/Night switch (html[data-theme]), not
+   the device's setting, so a student's choice is what they see. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 /* The signed-out pages are fixed to the viewport with no scrolling at all, so
    on a short screen - a phone held sideways, mostly - they shed decoration
@@ -7,18 +13,52 @@
 @custom-variant tiny (@media (max-height: 480px));
 
 /*
- * This app is a light theme only. Cards, nav bars, and badges throughout
- * (bg-white, bg-gray-50, border-gray-200, etc.) are hardcoded light
- * colors with no dark-mode variants, so letting the OS/browser flip the
- * page to a dark palette leaves those elements light while inherited
- * text color goes pale — unreadable pale-on-white. Pinning color-scheme
- * to light keeps text/background pairing consistent everywhere,
- * regardless of the viewer's OS or browser theme preference.
+ * Day is the default; Night is the student's choice (ThemeToggle sets
+ * html[data-theme="dark"]). The device's own dark setting is ignored on
+ * purpose: cards and badges are written as light colours (bg-white,
+ * bg-gray-50...), and only the swapped palette in theme-dark.css turns
+ * them dark, so a browser darkening the page by itself left pale text on
+ * white cards.
  */
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  /* A card: what bg-white draws. Night makes it a step lighter than the page. */
+  --surface: #ffffff;
   color-scheme: light;
+}
+
+html[data-theme="dark"] {
+  --background: oklch(13% 0.028 261.692);
+  --foreground: oklch(96.7% 0.003 264.542);
+  --surface: oklch(21% 0.034 264.665);
+  color-scheme: dark;
+}
+
+/*
+ * White is left as white in the night palette: text-white sits on coloured
+ * buttons and banners, and the see-through white washes (bg-white/15...)
+ * sit on coloured gradients, and both should stay as they are. Only solid
+ * white surfaces - cards, bars, sheets - become the night card colour.
+ * Unlayered, so these win over Tailwind's utilities.
+ */
+html[data-theme="dark"] :is(.bg-white, .hover\:bg-white:hover) {
+  background-color: var(--surface);
+}
+html[data-theme="dark"] .bg-white\/95 {
+  background-color: color-mix(in oklab, var(--surface) 95%, transparent);
+}
+html[data-theme="dark"] .bg-white\/70 {
+  background-color: color-mix(in oklab, var(--surface) 70%, transparent);
+}
+html[data-theme="dark"] .from-white {
+  --tw-gradient-from: var(--surface);
+}
+html[data-theme="dark"] .via-white {
+  --tw-gradient-via: var(--surface);
+}
+html[data-theme="dark"] .to-white {
+  --tw-gradient-to: var(--surface);
 }
 
 @theme inline {

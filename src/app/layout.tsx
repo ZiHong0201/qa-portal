@@ -6,6 +6,7 @@ import { ServiceWorkerRegistrar } from "@/components/pwa";
 import { NavigationProgress } from "@/components/navigation-progress";
 import { UiLangProvider } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
+import { getTheme } from "@/lib/theme.server";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -35,10 +36,14 @@ export const metadata: Metadata = {
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
-  const lang = await getUiLang();
+  const [lang, theme] = await Promise.all([getUiLang(), getTheme()]);
   return (
     <html
       lang={lang === "zh" ? "zh-Hans" : "en"}
+      // Day or Night, from the cookie: drawn right from the first byte.
+      data-theme={theme}
+      // The theme toggle changes this attribute in the browser.
+      suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">

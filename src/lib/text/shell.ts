@@ -53,6 +53,8 @@ export const shellText = defineText({
     redeem: "Redeem",
     ranking: "Ranking",
     everything: "Everything",
+    dayTheme: "Day theme",
+    nightTheme: "Night theme",
   },
   zh: {
     home: "首页",
@@ -101,5 +103,7 @@ export const shellText = defineText({
     redeem: "兑换",
     ranking: "排名",
     everything: "全部功能",
+    dayTheme: "日间模式",
+    nightTheme: "夜间模式",
   },
 });
