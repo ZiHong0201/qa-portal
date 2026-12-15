@@ -1,3 +1,4 @@
+import { pathWithoutDoor } from "@/lib/front-door";
 import { shellText } from "@/lib/text/shell";
 
 // The student's pages, grouped the way the desktop bar's menus and the phone
@@ -66,7 +67,14 @@ export function studentNavGroups(
   ];
 }
 
-/** Whether a link is for the page being shown (or one under it, except home). */
-export function isCurrentPage(pathname: string, href: string, page: string): boolean {
-  return pathname === href || (page !== "/dashboard" && pathname.startsWith(`${href}/`));
+/**
+ * Whether a link is for the page being shown (or one under it, except home).
+ * Compared without the centre's address, which the server rendering the page
+ * does not always see: when Next serves the proxy's rewrite by forwarding it
+ * to itself (proxy.ts), the page renders at its bare address, and the
+ * highlight must still match the browser's when it hydrates.
+ */
+export function isCurrentPage(pathname: string, page: string): boolean {
+  const path = pathWithoutDoor(pathname);
+  return path === page || (page !== "/dashboard" && path.startsWith(`${page}/`));
 }

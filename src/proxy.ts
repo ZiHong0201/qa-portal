@@ -9,6 +9,7 @@ import {
   PAGE_PATH_HEADER,
   frontDoorOfPath,
   isDoorAppPath,
+  isFrontDoorSlug,
 } from "@/lib/front-door";
 import {
   MAINTENANCE_PATH,
@@ -49,7 +50,7 @@ export default function proxy(req: NextRequest, event: NextFetchEvent) {
   return underMaintenance(req) ?? withAuth(req, event as unknown as Parameters<typeof withAuth>[1]);
 }
 
-const withAuth = auth((req) => {
+const withAuth = auth(async (req) => {
   const { nextUrl } = req;
   const isLoggedIn = !!req.auth;
   const role = req.auth?.user?.role;
@@ -79,7 +80,7 @@ const withAuth = auth((req) => {
       // learns which door it came through, to move anyone at another
       // centre's address to their own (keepToOwnAddress).
       res = NextResponse.rewrite(new URL(page + nextUrl.search, nextUrl), {
-        request: { headers: pageHeaders(req.headers, door, page + nextUrl.search) },
+        request: { headers: await pageHeaders(req.headers, door, page + nextUrl.search) },
       });
     }
     res.cookies.set(FRONT_DOOR_COOKIE, door, {
@@ -147,21 +148,79 @@ const withAuth = auth((req) => {
 
   // A student's page at its bare address (/dashboard...): the page moves a
   // student to their centre's address. Always set here, so a header sent by
-  // the browser itself never reaches the page.
+  // the browser itself never reaches the page - unless it carries the seal
+  // that only this proxy makes, when this is the second pass of its own
+  // rewrite (sealedDoor).
   if (!onPaymentSite && isDoorAppPath(nextUrl.pathname)) {
+    const page = nextUrl.pathname + nextUrl.search;
     return NextResponse.next({
-      request: { headers: pageHeaders(req.headers, null, nextUrl.pathname + nextUrl.search) },
+      request: { headers: await pageHeaders(req.headers, await sealedDoor(req.headers, page), page) },
     });
   }
 });
 
 /** The request's headers, with what keepToOwnAddress reads set by us alone. */
-function pageHeaders(incoming: Headers, door: string | null, page: string): Headers {
+async function pageHeaders(incoming: Headers, door: string | null, page: string): Promise<Headers> {
   const headers = new Headers(incoming);
+  const seal = door ? await doorSeal(door, page) : null;
   if (door) headers.set(DOOR_HEADER, door);
   else headers.delete(DOOR_HEADER);
+  if (seal) headers.set(DOOR_SEAL_HEADER, seal);
+  else headers.delete(DOOR_SEAL_HEADER);
   headers.set(PAGE_PATH_HEADER, page);
   return headers;
+}
+
+// Next can serve a rewrite by sending it over HTTP to itself, and the proxy
+// then runs a second time, on the page's bare address (/dashboard...), with
+// the headers the first pass set. It does so whenever the rewrite looks like
+// one to another site: under `next dev -H 127.0.0.1` the proxy's URL reads
+// "localhost" (NextURL renames loopback addresses) while Next's own reads
+// "127.0.0.1". Dropping the door on that second pass sent every student page
+// at a centre's address round in a redirect loop. So the door header goes out
+// with a seal - an HMAC of the door and the page under AUTH_SECRET - and the
+// second pass keeps a door only when its seal checks out. A browser cannot
+// make one, and none ever reaches it: request headers set here are not sent
+// back. On Vercel the rewrite never leaves the platform, so there is no second
+// pass and the seal is simply never read.
+const DOOR_SEAL_HEADER = "x-front-door-seal";
+
+let sealKey: Promise<CryptoKey> | null = null;
+
+function doorSealKey(): Promise<CryptoKey> | null {
+  const secret = process.env.AUTH_SECRET;
+  if (!secret) return null;
+  sealKey ??= crypto.subtle.importKey(
+    "raw",
+    new TextEncoder().encode(secret),
+    { name: "HMAC", hash: "SHA-256" },
+    false,
+    ["sign", "verify"],
+  );
+  return sealKey;
+}
+
+/** What a seal signs: the door, for this page alone. */
+function sealed(door: string, page: string): Uint8Array<ArrayBuffer> {
+  return new TextEncoder().encode(`front-door\n${door}\n${page}`);
+}
+
+/** The seal for this door on this page, as hex; null without a secret. */
+async function doorSeal(door: string, page: string): Promise<string | null> {
+  const key = doorSealKey();
+  if (!key) return null;
+  const mac = new Uint8Array(await crypto.subtle.sign("HMAC", await key, sealed(door, page)));
+  return Array.from(mac, (b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+/** The door in these headers, if this proxy sealed it for this very page. */
+async function sealedDoor(headers: Headers, page: string): Promise<string | null> {
+  const door = headers.get(DOOR_HEADER);
+  const seal = headers.get(DOOR_SEAL_HEADER);
+  const key = doorSealKey();
+  if (!door || !isFrontDoorSlug(door) || !seal || !/^[0-9a-f]{64}$/.test(seal) || !key) return null;
+  const mac = Uint8Array.from(seal.match(/../g)!, (h) => parseInt(h, 16));
+  return (await crypto.subtle.verify("HMAC", await key, mac, sealed(door, page))) ? door : null;
 }
 
 export const config = {
