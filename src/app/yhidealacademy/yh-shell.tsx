@@ -3,7 +3,6 @@ import { BrandLogo } from "@/components/brand-avatar";
 import { LanguageToggle } from "@/components/ui-language";
 import { BRANDS } from "@/lib/brand";
 import type { UiLang } from "@/lib/i18n";
-import { shellText } from "@/lib/text/shell";
 
 // YH Ideal's own front door, made to look like yhidealacademy.com rather than
 // Mr Tan's bubbles, in the navy (#1B2B4B) and silver (#C3CAD5) of the centre's
@@ -97,7 +96,6 @@ export function YhShell({
           <div className="mt-5 rounded-3xl border border-[#DFE3E9] bg-white p-6 shadow-[0_12px_32px_rgba(27,43,75,0.12)]">
             {children}
           </div>
-          <p className="mt-6 text-center text-[11px] leading-snug text-slate-500">{shellText[lang].devDisclaimer}</p>
         </div>
       </section>
     </main>
