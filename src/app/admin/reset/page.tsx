@@ -2,7 +2,6 @@ import { redirect } from "next/navigation";
 import { auth } from "@/auth";
 import { isSuperAdmin } from "@/lib/permissions";
 import { previewReset, lastReset } from "@/lib/reset.server";
-import { formatResetDate, daysUntilReset, resetPhase, WARNING_DAYS } from "@/lib/reset";
 import { ResetForm } from "./reset-form";
 
 export default async function AdminResetPage() {
@@ -10,7 +9,6 @@ export default async function AdminResetPage() {
   // so the layout's redirect alone would still send this page's data along.
   if (!(await isSuperAdmin(await auth()))) redirect("/admin");
   const [counts, previous] = await Promise.all([previewReset(), lastReset()]);
-  const phase = resetPhase();
 
   const rows: [string, number][] = [
     ["Answers submitted", counts.submissions],
@@ -24,17 +22,12 @@ export default async function AdminResetPage() {
     <div className="mx-auto max-w-2xl">
       <h1 className="mb-1 text-2xl font-bold">Reset the portal</h1>
       <p className="mb-6 text-sm text-gray-500">
-        Wipes every student back to zero. This happens automatically on{" "}
-        <strong>{formatResetDate()}</strong>, with {WARNING_DAYS} days&rsquo; warning shown to
-        everyone beforehand — you only need this page to do it early.
+        Wipes every student back to zero. Nothing is scheduled: this only ever happens when a
+        super admin presses the button below.
       </p>
 
       <div className="mb-6 rounded-xl border border-gray-200 bg-white p-4">
-        <p className="text-sm font-medium text-gray-800">
-          {phase === "due"
-            ? "The scheduled reset is due."
-            : `Scheduled reset is ${daysUntilReset()} days away.`}
-        </p>
+        <p className="text-sm font-medium text-gray-800">No reset is scheduled.</p>
         {previous ? (
           <p className="mt-1 text-xs text-gray-500">
             Last reset {previous.ranAt.toLocaleString()} —{" "}

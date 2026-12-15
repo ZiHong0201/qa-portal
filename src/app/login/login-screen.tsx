@@ -4,7 +4,6 @@ import { LoginForm } from "./login-form";
 import { PAYMENT_SITE_NAME, isPaymentHost } from "@/lib/fees";
 import { InteractiveBackdrop } from "@/components/interactive-background";
 import { BrandAvatar } from "@/components/brand-avatar";
-import { DevDisclaimerNote } from "@/components/dev-disclaimer";
 import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { authText } from "@/lib/text/auth";
@@ -72,7 +71,6 @@ export async function LoginScreen({
         </div>
       </div>
 
-      <DevDisclaimerNote lang={lang} />
     </main>
   );
 }
