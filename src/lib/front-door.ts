@@ -33,6 +33,12 @@ export function frontDoorOfPath(pathname: string): FrontDoorSlug | null {
 // rewrites the prefixed address to the page itself; staff keep the bare one.
 const DOOR_APP_PATHS = ["/dashboard", "/account"];
 
+/** A path without its centre's address: "/mrtan/dashboard/sets" -> "/dashboard/sets". */
+export function pathWithoutDoor(pathname: string): string {
+  const door = frontDoorOfPath(pathname);
+  return door ? pathname.slice(FRONT_DOORS[door].path.length) || "/" : pathname;
+}
+
 /** A page that lives under a centre's address: /dashboard..., /account. */
 export function isDoorAppPath(pathname: string): boolean {
   return DOOR_APP_PATHS.some((p) => pathname === p || pathname.startsWith(`${p}/`));

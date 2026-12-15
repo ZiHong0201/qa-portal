@@ -73,7 +73,7 @@ export function StudentMenus({
     };
   }, [open]);
 
-  const homeActive = pathname === homeHref;
+  const homeActive = isCurrentPage(pathname, "/dashboard");
   const tab = (active: boolean, isOpen = false) =>
     `flex items-center gap-1 rounded-full px-2.5 py-1.5 text-sm lg:px-3 font-medium whitespace-nowrap transition-colors ${
       active || isOpen ? "bg-sky-50 text-sky-800" : "text-slate-600 hover:bg-slate-50 hover:text-slate-900"
@@ -86,7 +86,7 @@ export function StudentMenus({
       </Link>
       {groups.map((group) => {
         const isOpen = open === group.key;
-        const active = group.items.some((i) => isCurrentPage(pathname, i.href, i.page));
+        const active = group.items.some((i) => isCurrentPage(pathname, i.page));
         return (
           <div key={group.key} className="relative">
             <button
@@ -118,7 +118,7 @@ export function StudentMenus({
               <div className="animate-fade-in absolute top-full left-0 z-40 mt-2 w-[26rem] rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
                 <div className="grid grid-cols-2 gap-1">
                   {group.items.map((item) => {
-                    const current = isCurrentPage(pathname, item.href, item.page);
+                    const current = isCurrentPage(pathname, item.page);
                     return (
                       <Link
                         key={item.href}
@@ -180,7 +180,7 @@ export function StudentBottomTabs({ tabs }: { tabs: { href: string; page: string
     >
       <div className="mx-auto grid max-w-md grid-cols-5">
         {tabs.map((tab) => {
-          const active = isCurrentPage(pathname, tab.href, tab.page);
+          const active = isCurrentPage(pathname, tab.page);
           return (
             <Link
               key={tab.href}
