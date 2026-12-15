@@ -8,6 +8,13 @@
 // are there for a teacher who suspects someone is rushing through.
 export const ANSWERS_TO_UNLOCK = 20;
 
+/**
+ * The PortalSetting key for the super admin's on/off switch. Off unless it
+ * is "true", so a database with no row keeps the game hidden from students.
+ */
+export const MINIGAME_ENABLED_KEY = "minigameEnabled";
+export const minigameSwitchedOn = (value: string | null | undefined) => value === "true";
+
 // The most points the game can give in a second of play, with room to spare.
 // A score above this rate is clipped rather than refused: nothing is earned
 // from the game, so it is only there to keep the personal best believable.

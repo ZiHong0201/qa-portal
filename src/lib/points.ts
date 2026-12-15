@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@/generated/prisma/client";
 import { FEEDBACK_ENABLED_KEY } from "@/lib/feedback";
 import { RECORDINGS_ENABLED_KEY, recordingsSwitchedOn } from "@/lib/recordings";
+import { MINIGAME_ENABLED_KEY, minigameSwitchedOn } from "@/lib/minigame";
 import { dayKey, previousDayKey } from "@/lib/check-in";
 import { lookOf, type PetLook } from "@/lib/study-pet";
 
@@ -60,6 +61,7 @@ type BalanceRow = {
   suspendedAt?: string | null;
   feedbackSetting?: string | null;
   recordingsSetting?: string | null;
+  minigameSetting?: string | null;
   hasRecordings?: number | bigint | null;
   centreId?: string | null;
   mustChangePassword?: number | bigint | boolean | null;
@@ -95,6 +97,7 @@ async function balanceRow(
       (SELECT centreId FROM User WHERE id = ${studentId}) AS centreId,
       (SELECT mustChangePassword FROM User WHERE id = ${studentId}) AS mustChangePassword,
       (SELECT value FROM PortalSetting WHERE key = ${FEEDBACK_ENABLED_KEY}) AS feedbackSetting,
+      (SELECT value FROM PortalSetting WHERE key = ${MINIGAME_ENABLED_KEY}) AS minigameSetting,
       -- The centre's own switch, else the portal-wide one saved before
       -- switches were per centre (see recordings.server.ts).
       COALESCE(
@@ -199,6 +202,8 @@ export const getStudentNav = cache(
     feedbackEnabled: boolean;
     /** Whether the student's centre has class recordings, switched on, to show. */
     recordingsEnabled: boolean;
+    /** Whether the super admin has switched the daily game on. */
+    minigameEnabled: boolean;
     suspension: Suspension | null;
     /** Decides the student's scoreboard, gifts and notices. */
     centreId: string | null;
@@ -217,6 +222,7 @@ export const getStudentNav = cache(
       // Open unless an admin closed it, as isFeedbackEnabled reads it.
       feedbackEnabled: row.feedbackSetting !== "false",
       recordingsEnabled: !!n(row.hasRecordings) && recordingsSwitchedOn(row.recordingsSetting),
+      minigameEnabled: minigameSwitchedOn(row.minigameSetting),
       suspension: row.suspendedAt
         ? { reason: row.suspensionReason ?? "", since: new Date(row.suspendedAt) }
         : null,

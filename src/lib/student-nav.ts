@@ -25,7 +25,7 @@ export type StudentNavGroup = { key: "learn" | "rewards" | "me"; label: string; 
 export function studentNavGroups(
   t: ShellText,
   base: string,
-  flags: { feedbackEnabled: boolean; recordingsEnabled: boolean }
+  flags: { feedbackEnabled: boolean; recordingsEnabled: boolean; minigameEnabled: boolean }
 ): StudentNavGroup[] {
   const item = (page: string, label: string, hint: string, tone: NavTone): StudentNavItem => ({
     href: `${base}${page}`,
@@ -52,7 +52,7 @@ export function studentNavGroups(
         item("/dashboard/catalogue", t.giftExchange, t.hintGifts, "reward"),
         ...(flags.recordingsEnabled ? [item("/dashboard/recordings", t.recordings, t.hintRecordings, "reward")] : []),
         item("/dashboard/leaderboard", t.scoreboard, t.hintScoreboard, "compete"),
-        item("/dashboard/game", t.dailyGame, t.hintGame, "reward"),
+        ...(flags.minigameEnabled ? [item("/dashboard/game", t.dailyGame, t.hintGame, "reward")] : []),
       ],
     },
     {

@@ -8,7 +8,8 @@ import { isSuspended, suspendedError } from "@/lib/suspension";
 import { getUiLang } from "@/lib/i18n.server";
 import { dayKey } from "@/lib/check-in";
 import { ANSWERS_TO_UNLOCK, MAX_SCORE_PER_SECOND } from "@/lib/minigame";
-import { answeredToday, playToday } from "@/lib/minigame.server";
+import { answeredToday, isMinigameEnabled, playToday, setMinigameEnabled } from "@/lib/minigame.server";
+import { requireSuperAdmin } from "@/lib/permissions";
 import { minigameText } from "@/lib/text/minigame";
 
 export type MinigameActionResult = { ok: true } | { ok: false; error: string };
@@ -19,6 +20,7 @@ async function requireStudent(): Promise<{ error: string } | { studentId: string
   const session = await auth();
   if (!session || session.user.role !== "STUDENT") return { error: t.mustBeStudent };
   if (await isSuspended(session.user.id)) return { error: suspendedError(lang) };
+  if (!(await isMinigameEnabled())) return { error: t.closed };
   return { studentId: session.user.id, t };
 }
 
@@ -52,6 +54,15 @@ function isDuplicate(error: unknown): boolean {
   if (!(error instanceof Prisma.PrismaClientKnownRequestError)) return false;
   if (error.code === "P2002") return true;
   return error.code === "P2039" && /UNIQUE constraint failed/i.test(error.message);
+}
+
+// The switch is the same for every centre, so it is the super admin's.
+export async function switchMinigame(enabled: boolean) {
+  await requireSuperAdmin();
+  await setMinigameEnabled(enabled);
+  // The menu link sits on every student page.
+  revalidatePath("/dashboard", "layout");
+  revalidatePath("/admin/master-data");
 }
 
 /** Records the score of today's game. Once only. */

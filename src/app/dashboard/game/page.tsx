@@ -4,13 +4,15 @@ import { auth } from "@/auth";
 import { getUiLang } from "@/lib/i18n.server";
 import { viewerBase } from "@/lib/front-door.server";
 import { ANSWERS_TO_UNLOCK, statusFor } from "@/lib/minigame";
-import { answeredToday, bestScore, playToday } from "@/lib/minigame.server";
+import { answeredToday, bestScore, isMinigameEnabled, playToday } from "@/lib/minigame.server";
 import { minigameText } from "@/lib/text/minigame";
 import { ElectronCatch } from "./electron-catch";
 
 export default async function GamePage() {
   const session = await auth();
   if (session?.user.role !== "STUDENT") redirect("/dashboard");
+  // Hidden until the super admin switches it on.
+  if (!(await isMinigameEnabled())) redirect(`${await viewerBase()}/dashboard`);
   const studentId = session.user.id;
   const [base, lang, answered, play, best] = await Promise.all([
     viewerBase(),

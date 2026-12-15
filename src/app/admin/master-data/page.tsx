@@ -13,12 +13,14 @@ import {
 import { AddForm } from "./add-form";
 import { CentreName } from "./centre-row";
 import { SubmitButton } from "@/components/submit-button";
+import { switchMinigame } from "@/lib/actions/minigame";
+import { isMinigameEnabled } from "@/lib/minigame.server";
 
 export default async function MasterDataPage() {
   // Checked here as well as in the layout: Next renders the two side by side,
   // so the layout's redirect alone would still send this page's data along.
   if (!(await isSuperAdmin(await auth()))) redirect("/admin");
-  const [grades, subjects, centres] = await Promise.all([
+  const [grades, subjects, centres, gameOn] = await Promise.all([
     prisma.grade.findMany({ orderBy: [{ order: "asc" }, { name: "asc" }] }),
     prisma.subject.findMany({ orderBy: { name: "asc" } }),
     prisma.centre.findMany({
@@ -29,6 +31,7 @@ export default async function MasterDataPage() {
         },
       },
     }),
+    isMinigameEnabled(),
   ]);
 
   const [setGradeCounts, studentGradeCounts, setSubjectCounts, studentSubjectCounts] =
@@ -57,6 +60,32 @@ export default async function MasterDataPage() {
         Manage the grades, subjects and centres available when creating question sets and student
         accounts.
       </p>
+
+      <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-gray-200 bg-white p-4">
+        <div>
+          <p className="text-sm font-medium text-gray-800">
+            Daily game for students is{" "}
+            <span className={gameOn ? "text-green-700" : "text-gray-500"}>{gameOn ? "on" : "off"}</span>
+          </p>
+          <p className="mt-1 text-xs text-gray-500">
+            {gameOn
+              ? "Every centre's students see Daily Game under Rewards and can play once a day after answering enough questions."
+              : "The Daily Game link and page are hidden from every centre's students."}
+          </p>
+        </div>
+        <form action={switchMinigame.bind(null, !gameOn)}>
+          <SubmitButton
+            pendingText="Saving…"
+            className={
+              gameOn
+                ? "rounded-md border border-gray-300 px-3 py-1.5 text-xs font-medium text-gray-700 hover:bg-gray-50"
+                : "rounded-md bg-sky-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-sky-700"
+            }
+          >
+            {gameOn ? "Turn off" : "Turn on"}
+          </SubmitButton>
+        </form>
+      </div>
 
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         <div className="rounded-lg border border-gray-200 bg-white p-4">

@@ -1,5 +1,21 @@
 import { prisma } from "@/lib/prisma";
 import { dayKey, startOfDay } from "@/lib/check-in";
+import { MINIGAME_ENABLED_KEY, minigameSwitchedOn } from "@/lib/minigame";
+
+/** Whether students can see and play the daily game. Off until the super admin turns it on. */
+export async function isMinigameEnabled(): Promise<boolean> {
+  const row = await prisma.portalSetting.findUnique({ where: { key: MINIGAME_ENABLED_KEY } });
+  return minigameSwitchedOn(row?.value);
+}
+
+export async function setMinigameEnabled(enabled: boolean): Promise<void> {
+  const value = enabled ? "true" : "false";
+  await prisma.portalSetting.upsert({
+    where: { key: MINIGAME_ENABLED_KEY },
+    create: { key: MINIGAME_ENABLED_KEY, value },
+    update: { value },
+  });
+}
 
 /**
  * Questions the student has answered today, Malaysian time: question-set

@@ -133,7 +133,8 @@ export async function Nav() {
     }
     // Every student has a pet, so the link is always there.
     links = [...links, { href: `${base}/dashboard/pet`, label: t.myPet }];
-    links = [...links, { href: `${base}/dashboard/game`, label: t.dailyGame }];
+    // The daily game, once the super admin has switched it on.
+    if (nav.minigameEnabled) links = [...links, { href: `${base}/dashboard/game`, label: t.dailyGame }];
   }
 
   // Everyone can change their own password; on a phone it is in the menu.
