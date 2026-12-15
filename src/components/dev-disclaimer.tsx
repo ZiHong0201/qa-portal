@@ -1,21 +1,9 @@
 import type { UiLang } from "@/lib/i18n";
 import { shellText } from "@/lib/text/shell";
 
-// One source for the notice, so the signed-in strip and the signed-out line
-// can never drift apart. English unless a student page passes the language;
-// the admin layout passes none.
-
-/**
- * The strip shown under the nav bar on every signed-in page. Rendered in
- * <Nav>, so the dashboard and admin layouts both pick it up without edits.
- */
-export function DevDisclaimerBar({ lang = "en" }: { lang?: UiLang }) {
-  return (
-    <div className="border-b border-amber-200 bg-amber-50 px-4 py-1.5 text-center text-xs text-amber-900">
-      {shellText[lang].devDisclaimer}
-    </div>
-  );
-}
+// Signed-in pages no longer carry a fixed notice: anything students should
+// read there goes out as an announcement (/admin/announcements), which an
+// admin can word, schedule and take down without a deploy.
 
 /**
  * The signed-out variant. The landing and login pages are pinned to exactly
