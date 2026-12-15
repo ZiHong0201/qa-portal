@@ -112,6 +112,15 @@ export function LinkIcon({ href, size = 18 }: { href: string; size?: number }) {
           <path d="M9 10.5l2 2 4-4" />
         </svg>
       );
+    case "/dashboard/game":
+      return (
+        <svg {...common}>
+          {/* a game controller */}
+          <path d="M7 8h10a4 4 0 0 1 4 4v1.5a3 3 0 0 1-5.4 1.8L14.5 14h-5l-1.1 1.3A3 3 0 0 1 3 13.5V12a4 4 0 0 1 4-4z" />
+          <path d="M8 10.5v3M6.5 12h3" />
+          <path d="M15.5 11h.01M17.5 13h.01" />
+        </svg>
+      );
     case "/dashboard/pet":
       return (
         <svg {...common}>
@@ -121,6 +130,14 @@ export function LinkIcon({ href, size = 18 }: { href: string; size?: number }) {
           <ellipse cx="12" cy="12" rx="7" ry="6" />
           <path d="M9.5 11.5 v1 M14.5 11.5 v1" />
           <path d="M10.5 15 q 1.5 1.2 3 0" />
+        </svg>
+      );
+    case "/admin/timetable":
+      return (
+        <svg {...common}>
+          <rect x="4" y="5" width="16" height="15" rx="2" />
+          <path d="M4 10h16M9 3v4M15 3v4" />
+          <path d="M8 14h3M8 17h6" />
         </svg>
       );
     case "/admin/announcements":

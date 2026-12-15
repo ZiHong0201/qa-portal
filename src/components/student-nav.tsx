@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { LinkIcon } from "@/components/nav-drawer";
 import { useUiLang } from "@/components/ui-language";
 import { shellText } from "@/lib/text/shell";
@@ -30,40 +30,68 @@ export function NavTileIcon({ item, size = "md" }: { item: Pick<StudentNavItem, 
   );
 }
 
-/**
- * Desktop: Home and the three menus. One menu open at a time; it closes on a
- * click outside, Escape, or moving to another page.
- */
-export function StudentMenus({
-  homeHref,
-  groups,
+/** A menu's dropdown: the group's pages as tiles, and log out under the account menu. */
+function MenuPanel({
+  group,
+  pathname,
+  className,
   logOut,
 }: {
-  homeHref: string;
-  groups: StudentNavGroup[];
-  /** The log-out form: a server action, so rendered on the server and passed in. */
-  logOut: React.ReactNode;
+  group: StudentNavGroup;
+  pathname: string;
+  className: string;
+  logOut?: React.ReactNode;
 }) {
-  const t = shellText[useUiLang()];
-  const pathname = usePathname();
-  const [open, setOpen] = useState<StudentNavGroup["key"] | null>(null);
-  const ref = useRef<HTMLDivElement>(null);
+  return (
+    <div
+      className={`animate-fade-in absolute top-full z-40 mt-2 w-[26rem] rounded-2xl border border-slate-200 bg-white p-2 shadow-xl ${className}`}
+    >
+      <div className="grid grid-cols-2 gap-1">
+        {group.items.map((item) => {
+          const current = isCurrentPage(pathname, item.href, item.page);
+          return (
+            <Link
+              key={item.href}
+              href={item.href}
+              aria-current={current ? "page" : undefined}
+              className={`flex items-center gap-3 rounded-xl p-2.5 transition-colors ${
+                current ? "bg-sky-50" : "hover:bg-slate-50"
+              }`}
+            >
+              <NavTileIcon item={item} />
+              <span className="min-w-0">
+                <span className="block text-sm font-semibold text-slate-800">{item.label}</span>
+                <span className="block truncate text-xs text-slate-500">{item.hint}</span>
+              </span>
+            </Link>
+          );
+        })}
+      </div>
+      {logOut && <div className="mt-1 border-t border-slate-100 p-2">{logOut}</div>}
+    </div>
+  );
+}
 
-  // Close when the page changes; compared during render, as the drawer does,
-  // because this bar lives in the layout and survives the navigation.
+/**
+ * Close a menu on a click outside it, Escape, or moving to another page. The
+ * page change is compared during render, as the drawer does, because the bar
+ * lives in the layout and survives the navigation.
+ */
+function useDismiss(open: unknown, close: () => void) {
+  const pathname = usePathname();
+  const ref = useRef<HTMLDivElement>(null);
   const [lastPathname, setLastPathname] = useState(pathname);
   if (pathname !== lastPathname) {
     setLastPathname(pathname);
-    setOpen(null);
+    close();
   }
-
   useEffect(() => {
     if (!open) return;
     const onClick = (e: MouseEvent) => {
-      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(null);
+      if (ref.current && !ref.current.contains(e.target as Node)) close();
     };
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(null);
+      if (e.key === "Escape") close();
     };
     document.addEventListener("mousedown", onClick);
     window.addEventListener("keydown", onKey);
@@ -71,7 +99,56 @@ export function StudentMenus({
       document.removeEventListener("mousedown", onClick);
       window.removeEventListener("keydown", onKey);
     };
-  }, [open]);
+  }, [open, close]);
+  return { pathname, ref };
+}
+
+/**
+ * Desktop: the student's avatar circle at the right of the bar. It opens what
+ * was the "Me" menu (pet, feedback, password) with log out at the bottom.
+ */
+export function AccountMenu({ name, group, logOut }: { name: string; group: StudentNavGroup; logOut: React.ReactNode }) {
+  const t = shellText[useUiLang()];
+  const [open, setOpen] = useState(false);
+  const close = useCallback(() => setOpen(false), []);
+  const { pathname, ref } = useDismiss(open, close);
+  const active = group.items.some((i) => isCurrentPage(pathname, i.href, i.page));
+  return (
+    <div ref={ref} className="relative">
+      <button
+        type="button"
+        aria-expanded={open}
+        aria-haspopup="true"
+        aria-label={t.myAccount}
+        title={name || t.myAccount}
+        onClick={() => setOpen((o) => !o)}
+        className={`flex h-8 w-8 items-center justify-center rounded-full bg-violet-100 text-sm font-semibold text-violet-800 hover:ring-2 hover:ring-violet-200 ${
+          open || active ? "ring-2 ring-violet-300" : ""
+        }`}
+      >
+        {(name || "?").trim().charAt(0).toUpperCase()}
+      </button>
+      {open && <MenuPanel group={group} pathname={pathname} className="right-0" logOut={logOut} />}
+    </div>
+  );
+}
+
+/**
+ * Desktop: Home and the Learn and Rewards menus.
+ One menu open at a time; it closes on a
+ * click outside, Escape, or moving to another page.
+ */
+export function StudentMenus({
+  homeHref,
+  groups,
+}: {
+  homeHref: string;
+  groups: StudentNavGroup[];
+}) {
+  const t = shellText[useUiLang()];
+  const [open, setOpen] = useState<StudentNavGroup["key"] | null>(null);
+  const close = useCallback(() => setOpen(null), []);
+  const { pathname, ref } = useDismiss(open, close);
 
   const homeActive = pathname === homeHref;
   const tab = (active: boolean, isOpen = false) =>
@@ -84,7 +161,7 @@ export function StudentMenus({
       <Link href={homeHref} className={tab(homeActive)} aria-current={homeActive ? "page" : undefined}>
         {t.home}
       </Link>
-      {groups.map((group) => {
+      {groups.filter((g) => g.key !== "me").map((group) => {
         const isOpen = open === group.key;
         const active = group.items.some((i) => isCurrentPage(pathname, i.href, i.page));
         return (
@@ -114,32 +191,7 @@ export function StudentMenus({
               {active && <span className="sr-only">(current)</span>}
             </button>
 
-            {isOpen && (
-              <div className="animate-fade-in absolute top-full left-0 z-40 mt-2 w-[26rem] rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
-                <div className="grid grid-cols-2 gap-1">
-                  {group.items.map((item) => {
-                    const current = isCurrentPage(pathname, item.href, item.page);
-                    return (
-                      <Link
-                        key={item.href}
-                        href={item.href}
-                        aria-current={current ? "page" : undefined}
-                        className={`flex items-center gap-3 rounded-xl p-2.5 transition-colors ${
-                          current ? "bg-sky-50" : "hover:bg-slate-50"
-                        }`}
-                      >
-                        <NavTileIcon item={item} />
-                        <span className="min-w-0">
-                          <span className="block text-sm font-semibold text-slate-800">{item.label}</span>
-                          <span className="block truncate text-xs text-slate-500">{item.hint}</span>
-                        </span>
-                      </Link>
-                    );
-                  })}
-                </div>
-                {group.key === "me" && <div className="mt-1 border-t border-slate-100 p-2">{logOut}</div>}
-              </div>
-            )}
+            {isOpen && <MenuPanel group={group} pathname={pathname} className="left-0" />}
           </div>
         );
       })}

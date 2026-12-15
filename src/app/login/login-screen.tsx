@@ -9,6 +9,9 @@ import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { authText } from "@/lib/text/auth";
 import { BRANDS } from "@/lib/brand";
+import { getLoginPageContent } from "@/lib/announcements.server";
+import { LoginAnnouncements } from "@/components/login-announcements";
+import { LoginImages } from "@/components/login-images";
 
 /**
  * Mr Tan's login page, at /mrtan, its staff login at /mrtan/admin, and the
@@ -31,6 +34,10 @@ export async function LoginScreen({
   // The payment site is the admin's alone and stays in English.
   const lang = onPaymentSite || staff ? "en" : await getUiLang();
   const t = authText[lang];
+  // Students' notices only: the staff and payment logins stay as they are.
+  const { notices, images } =
+    onPaymentSite || staff ? { notices: [], images: [] } : await getLoginPageContent("mrtan");
+  const hasImages = images.length > 0;
 
   return (
     // Pinned to the viewport: h-dvh with overflow-hidden, so there is nothing
@@ -45,9 +52,19 @@ export async function LoginScreen({
       <InteractiveBackdrop />
       {!onPaymentSite && !staff && <LanguageToggle className="absolute top-4 right-4 z-10" />}
 
+      {/* With an image, a row on a wide screen: the image at the side, the
+          form beside it. Below that the image moves above the form, smaller,
+          and takes the portrait's place so the page still fits. */}
+      <div className="flex w-full max-w-sm items-center justify-center gap-12 lg:max-w-5xl">
+      {hasImages && (
+        <LoginImages images={images} className="hidden w-[28rem] shrink-0 lg:flex" imgClassName="max-h-[75dvh]" />
+      )}
       <div className="w-full max-w-sm">
         <div className="mb-6 flex flex-col items-center text-center short:mb-2">
-          <div className="short:hidden">
+          {hasImages && (
+            <LoginImages images={images} className="mb-2 w-full short:hidden lg:hidden" imgClassName="max-h-[22dvh]" />
+          )}
+          <div className={`short:hidden ${hasImages ? "hidden lg:block" : ""}`}>
             <BrandAvatar brand={brand} size={80} />
           </div>
           <h1 className="mt-2 bg-gradient-to-r from-sky-600 via-indigo-600 to-violet-600 bg-clip-text text-3xl font-bold text-transparent short:mt-0">
@@ -57,6 +74,8 @@ export async function LoginScreen({
             {onPaymentSite ? "Admin login, for tuition fees." : staff ? "Staff login, for admins and teachers." : t.loginTagline}
           </p>
         </div>
+
+        <LoginAnnouncements announcements={notices} title={t.announcement} className="mb-4 short:mb-2" />
 
         <div className="rounded-2xl border border-white/70 bg-white/70 p-6 shadow-xl backdrop-blur-md select-text short:p-4">
           <LoginForm callbackUrl={callbackUrl} lang={lang} />
@@ -70,6 +89,7 @@ export async function LoginScreen({
             </p>
           )}
         </div>
+      </div>
       </div>
 
       <DevDisclaimerNote lang={lang} />

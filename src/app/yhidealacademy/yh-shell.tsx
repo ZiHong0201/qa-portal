@@ -4,6 +4,8 @@ import { LanguageToggle } from "@/components/ui-language";
 import { BRANDS } from "@/lib/brand";
 import type { UiLang } from "@/lib/i18n";
 import { shellText } from "@/lib/text/shell";
+import { LoginImages } from "@/components/login-images";
+import type { LivePopupAd } from "@/lib/announcements.server";
 
 // YH Ideal's own front door, made to look like yhidealacademy.com rather than
 // Mr Tan's bubbles, in the navy (#1B2B4B) and silver (#C3CAD5) of the centre's
@@ -27,11 +29,14 @@ export function YhShell({
   lang,
   heading,
   intro,
+  images = [],
   children,
 }: {
   lang: UiLang;
   heading: string;
   intro?: string;
+  /** The login page's images (lib/announcements.server): in the navy panel on a wide screen, above the form on a phone. */
+  images?: LivePopupAd[];
   children: React.ReactNode;
 }) {
   return (
@@ -65,6 +70,10 @@ export function YhShell({
           </p>
         </div>
 
+        {images.length > 0 && (
+          <LoginImages images={images} tone="dark" className="relative mt-10 hidden max-w-md md:flex" imgClassName="max-h-[50dvh]" />
+        )}
+
         {/* The curve the site's hero ends on: down the panel's right edge on
           a wide screen, along its bottom on a phone. */}
         <svg
@@ -90,6 +99,9 @@ export function YhShell({
           <LanguageToggle />
         </div>
         <div className="w-full max-w-sm">
+          {images.length > 0 && (
+            <LoginImages images={images} className="mb-5 md:hidden" imgClassName="max-h-[25dvh]" />
+          )}
           <h2 className="font-[family-name:var(--font-yh-display)] text-3xl tracking-wide text-[#1B2B4B] md:text-4xl">
             {heading}
           </h2>

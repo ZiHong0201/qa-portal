@@ -16,6 +16,10 @@ import { viewerBase } from "@/lib/front-door.server";
 import { PhoneHomeLauncher } from "@/components/phone-home-launcher";
 import { studentNavGroups } from "@/lib/student-nav";
 import { shellText } from "@/lib/text/shell";
+import { getLiveAnnouncements, type LiveAnnouncement } from "@/lib/announcements.server";
+import { getStudentTimetable } from "@/lib/timetable.server";
+import { formatTime, upcomingOrder, WEEKDAYS_SHORT, type TimetableSlot } from "@/lib/timetable";
+import type { UiLang } from "@/lib/i18n";
 
 type SubjectSummary = {
   subject: string;
@@ -66,7 +70,7 @@ export default async function DashboardPage() {
     );
   }
 
-  const [sets, checkIn, ranked, quests] = await Promise.all([
+  const [sets, checkIn, ranked, quests, notices, timetable] = await Promise.all([
     prisma.questionSet.findMany({
       where: {
         isActive: true,
@@ -93,6 +97,9 @@ export default async function DashboardPage() {
     getCheckInState(userId),
     getRankedStudents(),
     getStudentQuests(userId),
+    // The same cached list as the ticker above the bar.
+    getLiveAnnouncements({ centreId: nav.centreId ?? null }),
+    getStudentTimetable({ centreId: nav.centreId ?? null, grade: student.grade, subjects: subjectNames }),
   ]);
 
   const setProgress = sets.map((set) => {
@@ -124,112 +131,128 @@ export default async function DashboardPage() {
 
   const marksEarned = setProgress.reduce(
     (sum, s) => sum + s.questions.reduce((n, q) => n + (q.submissions[0]?.pointsAwarded ?? 0), 0),
-    0
+    0,
   );
   const setsComplete = setProgress.filter((s) => s.complete).length;
   const me = ranked.find((s) => s.id === userId);
 
+  const stats = (
+    <StatsPanel
+      title={t.yourStats}
+      items={[
+        { label: t.marksEarned, value: marksEarned.toLocaleString(dateLocale(lang)) },
+        { label: t.setsFinished, value: `${setsComplete} / ${setProgress.length}` },
+        { label: t.scoreboard, value: me ? `#${me.rank}` : "—", href: `${base}/dashboard/leaderboard` },
+        { label: t.checkInStreak, value: t.days(checkIn.currentStreak) },
+      ]}
+    />
+  );
+
   return (
     <div className="flex flex-col gap-6">
       {launcher}
-      {banner}
 
-      {/* Hero */}
-      <section className="relative overflow-hidden rounded-2xl border border-sky-100 bg-gradient-to-br from-sky-50 via-white to-indigo-50 p-6">
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <div className="min-w-0">
-            <p className="text-xs font-semibold tracking-wide text-sky-500 uppercase">
-              {student.grade} · {subjectNames.join(" · ")}
-            </p>
-            <h1 className="mt-1 text-3xl font-bold text-sky-950">{t.welcomeBack(firstName)}</h1>
-            <p className="mt-1 text-sm text-gray-600">
-              {nextUp
-                ? nextUp.answered > 0
-                  ? t.pickUp(nextUp.title, nextUp.total - nextUp.answered)
-                  : t.nextReady
-                : t.allDone}
-            </p>
+      {/* On a computer: learning down the main column, and a rail beside it
+        with what the centre has to say - notices and the week's classes -
+        and the student's numbers. Wider than the other pages (the rail needs
+        the room), so it reaches out past the usual column on a wide screen.
+        On a phone the rail's notices and classes come first, under the
+        wallet, and the numbers sit further down. */}
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] xl:-mx-16 xl:grid-cols-[minmax(0,1fr)_21rem]">
+        <aside className="flex flex-col gap-4 lg:sticky lg:top-24 lg:col-start-2 lg:row-start-1 lg:self-start">
+          <NoticesCard notices={notices} title={t.notices} empty={t.noNotices} />
+          <ClassesCard slots={timetable} lang={lang} title={t.classes} empty={t.noClasses} todayLabel={t.today} />
+          <div className="hidden lg:block">{stats}</div>
+        </aside>
 
-            <div className="mt-4 flex flex-wrap items-center gap-3">
-              <Link
-                href={nextUp ? `${base}/dashboard/sets/${nextUp.id}` : `${base}/dashboard/sets`}
-                className="rounded-xl bg-sky-600 px-5 py-2.5 font-semibold text-white shadow-sm hover:bg-sky-700 active:scale-[0.98]"
-              >
-                {nextUp && nextUp.answered > 0 ? t.continueJourney : t.startJourney}
-              </Link>
-              <Link
-                href={`${base}/dashboard/sets`}
-                className="rounded-xl border border-sky-200 bg-white px-4 py-2.5 font-medium text-sky-700 hover:bg-sky-50"
-              >
-                {t.allSets}
-              </Link>
+        <div className="flex min-w-0 flex-col gap-6 lg:col-start-1 lg:row-start-1">
+          {banner}
+
+          {/* Hero */}
+          <section className="relative overflow-hidden rounded-2xl border border-sky-100 bg-gradient-to-br from-sky-50 via-white to-indigo-50 p-6">
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <div className="min-w-0">
+                <p className="text-xs font-semibold tracking-wide text-sky-500 uppercase">
+                  {student.grade} · {subjectNames.join(" · ")}
+                </p>
+                <h1 className="mt-1 text-3xl font-bold text-sky-950">{t.welcomeBack(firstName)}</h1>
+                <p className="mt-1 text-sm text-gray-600">
+                  {nextUp
+                    ? nextUp.answered > 0
+                      ? t.pickUp(nextUp.title, nextUp.total - nextUp.answered)
+                      : t.nextReady
+                    : t.allDone}
+                </p>
+
+                <div className="mt-4 flex flex-wrap items-center gap-3">
+                  <Link
+                    href={nextUp ? `${base}/dashboard/sets/${nextUp.id}` : `${base}/dashboard/sets`}
+                    className="rounded-xl bg-sky-600 px-5 py-2.5 font-semibold text-white shadow-sm hover:bg-sky-700 active:scale-[0.98]"
+                  >
+                    {nextUp && nextUp.answered > 0 ? t.continueJourney : t.startJourney}
+                  </Link>
+                  <Link
+                    href={`${base}/dashboard/sets`}
+                    className="rounded-xl border border-sky-200 bg-white px-4 py-2.5 font-medium text-sky-700 hover:bg-sky-50"
+                  >
+                    {t.allSets}
+                  </Link>
+                </div>
+              </div>
+
+              {/* Wrapper carries the responsive visibility: CelebratingPet sets its
+                  own display class, which would otherwise win over ours. */}
+              <div className="hidden shrink-0 sm:block">
+                <CelebratingPet size="h-24 w-24" sparkleSize="text-lg" />
+              </div>
             </div>
-          </div>
+          </section>
 
-          {/* Wrapper carries the responsive visibility: CelebratingPet sets its
-              own display class, which would otherwise win over ours. */}
-          <div className="hidden shrink-0 sm:block">
-            <CelebratingPet size="h-24 w-24" sparkleSize="text-lg" />
-          </div>
+          <CheckInCard state={checkIn} />
+
+          <ClassQuestCard quests={quests} />
+
+          <div className="lg:hidden">{stats}</div>
+
+          {/* Subject tiles */}
+          <section>
+            <h2 className="mb-1 text-lg font-bold text-sky-950">{t.choosePath}</h2>
+            <p className="mb-4 text-sm text-gray-500">{t.choosePathHelp}</p>
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              {subjectNames.map((name) => {
+                const summary = bySubject.get(name)!;
+                const theme = themeFor(name);
+                const pct = summary.questions > 0 ? (summary.answered / summary.questions) * 100 : 0;
+                return (
+                  <Link
+                    key={name}
+                    href={`${base}/dashboard/sets?subject=${encodeURIComponent(name)}`}
+                    className={`subject-tile group block overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lg focus-visible:-translate-y-1 focus-visible:shadow-lg ${theme.ring}`}
+                  >
+                    <div className={`h-28 ${theme.band} p-2`}>
+                      <SubjectArt subject={name} />
+                    </div>
+                    <div className="p-4">
+                      <div className="flex items-baseline justify-between gap-2">
+                        <p className={`font-bold ${theme.text}`}>{name}</p>
+                        <p className="text-xs text-gray-500">{t.setCount(summary.setCount)}</p>
+                      </div>
+                      <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-gray-100">
+                        <div className={`h-full rounded-full ${theme.bar}`} style={{ width: `${pct}%` }} />
+                      </div>
+                      <p className="mt-2 text-xs text-gray-500">
+                        {summary.questions === 0
+                          ? t.noQuestions
+                          : t.subjectProgress(summary.answered, summary.questions, summary.setsComplete)}
+                      </p>
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
         </div>
-      </section>
-
-      <CheckInCard state={checkIn} />
-
-      <ClassQuestCard quests={quests} />
-
-      {/* Stats */}
-      <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-        <Stat label={t.marksEarned} value={marksEarned.toLocaleString(dateLocale(lang))} />
-        <Stat label={t.setsFinished} value={`${setsComplete} / ${setProgress.length}`} />
-        <Stat
-          label={t.scoreboard}
-          value={me ? `#${me.rank}` : "—"}
-          href={`${base}/dashboard/leaderboard`}
-        />
-        <Stat label={t.checkInStreak} value={t.days(checkIn.currentStreak)} />
-      </section>
-
-      {/* Subject tiles */}
-      <section>
-        <h2 className="mb-1 text-lg font-bold text-sky-950">{t.choosePath}</h2>
-        <p className="mb-4 text-sm text-gray-500">{t.choosePathHelp}</p>
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {subjectNames.map((name) => {
-            const summary = bySubject.get(name)!;
-            const theme = themeFor(name);
-            const pct = summary.questions > 0 ? (summary.answered / summary.questions) * 100 : 0;
-            return (
-              <Link
-                key={name}
-                href={`${base}/dashboard/sets?subject=${encodeURIComponent(name)}`}
-                className={`subject-tile group block overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lg focus-visible:-translate-y-1 focus-visible:shadow-lg ${theme.ring}`}
-              >
-                <div className={`h-28 ${theme.band} p-2`}>
-                  <SubjectArt subject={name} />
-                </div>
-                <div className="p-4">
-                  <div className="flex items-baseline justify-between gap-2">
-                    <p className={`font-bold ${theme.text}`}>{name}</p>
-                    <p className="text-xs text-gray-500">{t.setCount(summary.setCount)}</p>
-                  </div>
-                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-gray-100">
-                    <div
-                      className={`h-full rounded-full ${theme.bar}`}
-                      style={{ width: `${pct}%` }}
-                    />
-                  </div>
-                  <p className="mt-2 text-xs text-gray-500">
-                    {summary.questions === 0
-                      ? t.noQuestions
-                      : t.subjectProgress(summary.answered, summary.questions, summary.setsComplete)}
-                  </p>
-                </div>
-              </Link>
-            );
-          })}
-        </div>
-      </section>
+      </div>
     </div>
   );
 }
@@ -250,19 +273,147 @@ function FeedbackBanner({ text, base }: { text: string; base: string }) {
   );
 }
 
-function Stat({ label, value, href }: { label: string; value: string; href?: string }) {
-  const inner = (
-    <>
-      <p className="text-xs font-medium text-gray-500">{label}</p>
-      <p className="mt-0.5 text-xl font-bold text-sky-900">{value}</p>
-    </>
+type StatItem = { label: string; value: string; href?: string };
+
+/** The student's numbers: four small figures, two by two. */
+function StatsPanel({ title, items }: { title: string; items: StatItem[] }) {
+  return (
+    <section className="rounded-2xl border border-gray-200 bg-white p-4">
+      <h2 className="mb-3 text-sm font-bold text-sky-950">{title}</h2>
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-2">
+        {items.map((item) => {
+          const inner = (
+            <>
+              <p className="text-xs font-medium text-gray-500">{item.label}</p>
+              <p className="mt-0.5 text-lg font-bold text-sky-900">{item.value}</p>
+            </>
+          );
+          const className = "rounded-xl bg-gray-50 px-3 py-2.5";
+          return item.href ? (
+            <Link key={item.label} href={item.href} className={`${className} transition-colors hover:bg-sky-50`}>
+              {inner}
+            </Link>
+          ) : (
+            <div key={item.label} className={className}>
+              {inner}
+            </div>
+          );
+        })}
+      </div>
+    </section>
   );
-  const className = "rounded-2xl border border-gray-200 bg-white p-4";
-  return href ? (
-    <Link href={href} className={`${className} transition-colors hover:bg-sky-50`}>
-      {inner}
-    </Link>
-  ) : (
-    <div className={className}>{inner}</div>
+}
+
+function RailCard({ icon, title, children }: { icon: React.ReactNode; title: string; children: React.ReactNode }) {
+  return (
+    <section className="rounded-2xl border border-gray-200 bg-white p-4">
+      <h2 className="mb-3 flex items-center gap-2 text-sm font-bold text-sky-950">
+        <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-sky-50 text-sky-600">{icon}</span>
+        {title}
+      </h2>
+      {children}
+    </section>
+  );
+}
+
+const iconProps = {
+  viewBox: "0 0 24 24",
+  width: 16,
+  height: 16,
+  fill: "none",
+  stroke: "currentColor",
+  strokeWidth: 2,
+  strokeLinecap: "round" as const,
+  strokeLinejoin: "round" as const,
+  "aria-hidden": true,
+};
+
+/**
+ * The live notices for the student's centre - the same ones the ticker runs,
+ * here where they can be read at leisure. On a phone, only when there is one.
+ */
+function NoticesCard({ notices, title, empty }: { notices: LiveAnnouncement[]; title: string; empty: string }) {
+  return (
+    <div className={notices.length === 0 ? "hidden lg:block" : ""}>
+      <RailCard
+        title={title}
+        icon={
+          <svg {...iconProps}>
+            <path d="M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1Z" />
+            <path d="M17 9a4 4 0 0 1 0 6" />
+          </svg>
+        }
+      >
+        {notices.length === 0 ? (
+          <p className="text-sm text-gray-500">{empty}</p>
+        ) : (
+          <ul className="flex flex-col gap-2">
+            {notices.map((n) => (
+              <li key={n.id} className="rounded-xl bg-amber-50 px-3 py-2 text-sm leading-snug text-amber-900">
+                {n.message}
+              </li>
+            ))}
+          </ul>
+        )}
+      </RailCard>
+    </div>
+  );
+}
+
+/**
+ * The student's weekly classes, in the order they come up next, with the
+ * ones still to come today marked. On a phone, only once there are some.
+ */
+function ClassesCard({
+  slots,
+  lang,
+  title,
+  empty,
+  todayLabel,
+}: {
+  slots: TimetableSlot[];
+  lang: UiLang;
+  title: string;
+  empty: string;
+  todayLabel: string;
+}) {
+  const ordered = upcomingOrder(slots);
+  return (
+    <div className={slots.length === 0 ? "hidden lg:block" : ""}>
+      <RailCard
+        title={title}
+        icon={
+          <svg {...iconProps}>
+            <rect x="4" y="5" width="16" height="15" rx="2" />
+            <path d="M4 10h16M9 3v4M15 3v4" />
+          </svg>
+        }
+      >
+        {ordered.length === 0 ? (
+          <p className="text-sm text-gray-500">{empty}</p>
+        ) : (
+          <ul className="flex flex-col divide-y divide-gray-100">
+            {ordered.map((slot) => (
+              <li key={slot.id} className="flex items-start gap-3 py-2 first:pt-0 last:pb-0">
+                <span
+                  className={`w-11 shrink-0 rounded-lg py-1 text-center text-xs font-bold ${
+                    slot.today ? "bg-sky-600 text-white" : "bg-gray-100 text-gray-600"
+                  }`}
+                >
+                  {slot.today ? todayLabel : WEEKDAYS_SHORT[lang][slot.weekday]}
+                </span>
+                <span className="min-w-0">
+                  <span className="block text-sm font-semibold text-gray-900">{slot.subject}</span>
+                  <span className="block text-xs text-gray-500">
+                    {formatTime(slot.startTime)} – {formatTime(slot.endTime)}
+                    {[slot.teacher, slot.place].filter(Boolean).map((x) => ` · ${x}`)}
+                  </span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </RailCard>
+    </div>
   );
 }

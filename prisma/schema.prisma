@@ -78,6 +78,7 @@ model Centre {
   recordings      ClassRecording[]
   uploadKeys      RecordingUploadKey[]
   classQuests     ClassQuest[]
+  classSlots      ClassSlot[]
 }
 
 model User {
@@ -174,6 +175,7 @@ model User {
   createdQuests ClassQuest[]      @relation("ClassQuestCreator")
   questClaims   ClassQuestClaim[] @relation("StudentQuestClaims")
   botQuestions  BotQuestion[]     @relation("StudentBotQuestions")
+  minigamePlays MinigamePlay[]    @relation("StudentMinigamePlays")
 
   // Parents only - the students they see at /parent.
   children ParentChild[] @relation("ParentChildren")
@@ -201,6 +203,11 @@ model Announcement {
   // early, or written ahead of time and armed later, without losing the window.
   isActive Boolean @default(true)
 
+  // Where it shows: "bar" the ticker across the top of the portal, "login" a
+  // card on the login page (read before signing in), "both" each. See
+  // ANNOUNCEMENT_PLACEMENTS in lib/announcements.ts.
+  placement String @default("bar")
+
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
@@ -226,6 +233,11 @@ model PopupAd {
   // Optional click-through. Stored as given and rendered with rel="noopener",
   // since it can point anywhere off-site.
   linkUrl  String?
+
+  // Where it shows: "popup" over the portal after login, "login" beside the
+  // login form (seen before signing in), "both" each. See POPUP_PLACEMENTS in
+  // lib/announcements.ts.
+  placement String @default("popup")
 
   startsAt DateTime?
   endsAt   DateTime?
@@ -704,6 +716,32 @@ model StudyPet {
 }
 
 // ---------------------------------------------------------------------------
+// Daily minigame. A student unlocks one game a day by answering enough
+// questions that day (see src/lib/minigame.ts). The row is written when the
+// game starts, so the unique index is what stops a second play that day,
+// whether by reloading the page or opening it in two tabs. The score comes
+// in when the round ends and stays null if the student leaves mid-game.
+// It never awards points: it is a break, not a way to earn.
+// ---------------------------------------------------------------------------
+
+model MinigamePlay {
+  id String @id @default(cuid())
+
+  student   User   @relation("StudentMinigamePlays", fields: [studentId], references: [id], onDelete: Cascade)
+  studentId String
+
+  // The Malaysian day it was played, "YYYY-MM-DD" (see dayKey()).
+  day   String
+  score Int?
+
+  startedAt  DateTime  @default(now())
+  finishedAt DateTime?
+
+  // One game per student per day.
+  @@unique([studentId, day])
+}
+
+// ---------------------------------------------------------------------------
 // Class quests: a shared weekly goal for a whole class - "Form 5 at EC: 300
 // questions this week". Every answer a student in the class gives that week
 // counts towards it, right or wrong, since the point is to get everyone
@@ -810,6 +848,40 @@ model BotQuestion {
 // /admin/recordings or sent to /api/recordings/import - see
 // src/lib/recordings.server.ts.
 // ---------------------------------------------------------------------------
+
+// One weekly class on a centre's timetable, kept by admins at
+// /admin/timetable. A student sees the classes of their own centre, form and
+// subjects in "This week's classes" on the home page. One-off changes - a
+// public holiday, a moved lesson - go out as a notice, not here.
+model ClassSlot {
+  id String @id @default(cuid())
+
+  centre   Centre @relation(fields: [centreId], references: [id], onDelete: Cascade)
+  centreId String
+
+  // Who it is for, in the portal's own terms, as on ClassRecording: the
+  // grade ("Form 5") and a master-data subject name ("Physics").
+  grade   String
+  subject String
+
+  // 0 = Sunday ... 6 = Saturday, and Malaysian wall-clock times, "20:00".
+  weekday   Int
+  startTime String
+  endTime   String
+
+  // Optional extras shown under the time: who takes it, and where
+  // ("Room 2", "Zoom").
+  teacher String?
+  place   String?
+
+  // Switched off for a term break without losing the row.
+  isActive Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([centreId, grade])
+}
 
 model ClassRecording {
   id String @id @default(cuid())

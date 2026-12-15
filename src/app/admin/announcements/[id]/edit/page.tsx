@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { AnnouncementForm } from "../../announcement-form";
 import { updateAnnouncement } from "@/lib/actions/announcements";
-import { dateToLocalInput } from "@/lib/announcements";
+import { dateToLocalInput, isPlacement } from "@/lib/announcements";
 import { centresWithin, getCentres } from "@/lib/centres";
 import { canManageCentreKept, currentVisibleCentreIds } from "@/lib/permissions";
 
@@ -36,6 +36,7 @@ export default async function EditAnnouncementPage({
           endsAt: dateToLocalInput(item.endsAt),
           isActive: item.isActive,
           centreIds: item.centres.map((c) => c.centreId),
+          placement: isPlacement(item.placement) ? item.placement : "bar",
         }}
       />
     </div>

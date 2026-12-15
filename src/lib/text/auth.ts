@@ -9,6 +9,7 @@ import { defineText } from "@/lib/i18n";
 export const authText = defineText({
   en: {
     loginTagline: "Log in to pick up where you left off.",
+    announcement: "Announcement",
     noAccount: "No account yet?",
     requestOne: "Request one",
     email: "Email",
@@ -112,6 +113,7 @@ export const authText = defineText({
   },
   zh: {
     loginTagline: "登录，继续上次的进度。",
+    announcement: "公告",
     noAccount: "还没有账号？",
     requestOne: "申请账号",
     email: "电邮",

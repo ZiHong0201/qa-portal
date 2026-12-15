@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { PopupForm } from "../../../popup-form";
 import { updatePopupAd } from "@/lib/actions/announcements";
-import { dateToLocalInput } from "@/lib/announcements";
+import { dateToLocalInput, isPopupPlacement } from "@/lib/announcements";
 import { centresWithin, getCentres } from "@/lib/centres";
 import { canManageCentreKept, currentVisibleCentreIds } from "@/lib/permissions";
 
@@ -37,6 +37,7 @@ export default async function EditPopupAdPage({
           endsAt: dateToLocalInput(ad.endsAt),
           isActive: ad.isActive,
           centreIds: ad.centres.map((c) => c.centreId),
+          placement: isPopupPlacement(ad.placement) ? ad.placement : "popup",
         }}
       />
     </div>

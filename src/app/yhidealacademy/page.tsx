@@ -11,6 +11,8 @@ import { BRANDS, brandMetadata } from "@/lib/brand";
 import { FORM_THEMES } from "@/components/form-theme";
 import { LoginForm } from "@/app/login/login-form";
 import { YhShell } from "./yh-shell";
+import { getLoginPageContent } from "@/lib/announcements.server";
+import { LoginAnnouncements } from "@/components/login-announcements";
 
 export const metadata: Metadata = brandMetadata(BRANDS.yhideal);
 
@@ -29,8 +31,10 @@ export default async function YhIdealAcademyPage({
   const { callbackUrl } = await searchParams;
   const lang = await getUiLang();
   const t = authText[lang];
+  const { notices, images } = await getLoginPageContent("yhidealacademy");
   return (
-    <YhShell lang={lang} heading={t.logIn} intro={t.loginTagline}>
+    <YhShell lang={lang} heading={t.logIn} intro={t.loginTagline} images={images}>
+      <LoginAnnouncements announcements={notices} title={t.announcement} className="mb-5" />
       <LoginForm callbackUrl={callbackUrl || "/"} lang={lang} theme="yhideal" />
       <p className="mt-5 text-center text-sm text-slate-600">
         {t.noAccount}{" "}

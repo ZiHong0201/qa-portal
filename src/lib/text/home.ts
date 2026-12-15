@@ -31,6 +31,12 @@ export const homeText = defineText({
     subjectProgress: (answered: number, questions: number, done: number) =>
       `${answered} / ${questions} answered · ${done} set${done === 1 ? "" : "s"} done`,
     feedbackBanner: "Anything you'd like to tell your teacher? Share your thoughts!",
+    notices: "Notices",
+    noNotices: "No notices right now.",
+    classes: "This week's classes",
+    noClasses: "Your class times will show here once your centre puts them up.",
+    today: "Today",
+    yourStats: "Your stats",
 
     // Check-in card
     dailyCheckIn: "Daily check-in",
@@ -160,6 +166,12 @@ export const homeText = defineText({
     subjectProgress: (answered: number, questions: number, done: number) =>
       `已作答 ${answered} / ${questions} · 完成 ${done} 份练习`,
     feedbackBanner: "有什么话想告诉老师的吗？ 欢迎留下你的看法!",
+    notices: "公告",
+    noNotices: "目前没有公告。",
+    classes: "本周上课时间",
+    noClasses: "补习中心排好上课时间后，就会显示在这里。",
+    today: "今天",
+    yourStats: "我的成绩",
 
     // Check-in card
     dailyCheckIn: "每日签到",

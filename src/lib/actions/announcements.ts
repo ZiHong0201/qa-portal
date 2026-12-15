@@ -5,10 +5,17 @@ import { revalidatePath, updateTag } from "next/cache";
 import { CACHE_TAGS } from "@/lib/cache-tags";
 import { redirect } from "next/navigation";
 import type { Session } from "next-auth";
-import { canManageCentreKept, CENTRE_KEPT_ERROR, requireAdmin, visibleCentreIds } from "@/lib/permissions";
+import { canManageCentreKept, CENTRE_KEPT_ERROR, requireAdmin, requireSuperAdmin, visibleCentreIds } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { savePopupImage, deletePopupImage } from "@/lib/uploads";
-import { localInputToDate, ANNOUNCEMENT_MAX_LENGTH } from "@/lib/announcements";
+import {
+  localInputToDate,
+  ANNOUNCEMENT_MAX_LENGTH,
+  isPlacement,
+  isPopupPlacement,
+  LOGIN_SWITCHES,
+  type LoginSwitch,
+} from "@/lib/announcements";
 import type { FormState } from "./auth";
 import { parseCentreIds } from "@/lib/centres";
 
@@ -55,6 +62,12 @@ const messageSchema = z
   .min(1, "Message is required")
   .max(ANNOUNCEMENT_MAX_LENGTH, `Message must be ${ANNOUNCEMENT_MAX_LENGTH} characters or fewer`);
 
+/** Where the notice shows; a form without the field keeps the ticker. */
+function readPlacement(formData: FormData) {
+  const value = formData.get("placement") ?? "bar";
+  return isPlacement(value) ? value : null;
+}
+
 /**
  * Whether this admin may change the notice or pop-up: a centre's admin only
  * those kept to their own centres, the super admin any. False for one that
@@ -77,6 +90,8 @@ export async function createAnnouncement(
 
   const message = messageSchema.safeParse(formData.get("message"));
   if (!message.success) return { error: message.error.issues[0].message };
+  const placement = readPlacement(formData);
+  if (!placement) return { error: "Choose where the announcement shows." };
 
   const raw = readWindow(formData);
   if (!raw.success) return { error: raw.error.issues[0].message };
@@ -91,6 +106,7 @@ export async function createAnnouncement(
   await prisma.announcement.create({
     data: {
       message: message.data,
+      placement,
       startsAt: parsed.startsAt,
       endsAt: parsed.endsAt,
       isActive: parsed.isActive,
@@ -114,6 +130,8 @@ export async function updateAnnouncement(
 
   const message = messageSchema.safeParse(formData.get("message"));
   if (!message.success) return { error: message.error.issues[0].message };
+  const placement = readPlacement(formData);
+  if (!placement) return { error: "Choose where the announcement shows." };
 
   const raw = readWindow(formData);
   if (!raw.success) return { error: raw.error.issues[0].message };
@@ -129,6 +147,7 @@ export async function updateAnnouncement(
     where: { id },
     data: {
       message: message.data,
+      placement,
       startsAt: parsed.startsAt,
       endsAt: parsed.endsAt,
       isActive: parsed.isActive,
@@ -191,6 +210,8 @@ export async function createPopupAd(
     linkUrl: formData.get("linkUrl") || undefined,
   });
   if (!fields.success) return { error: fields.error.issues[0].message };
+  const placement = formData.get("placement") ?? "popup";
+  if (!isPopupPlacement(placement)) return { error: "Choose where the image shows." };
 
   const raw = readWindow(formData);
   if (!raw.success) return { error: raw.error.issues[0].message };
@@ -212,6 +233,7 @@ export async function createPopupAd(
     data: {
       title: fields.data.title || null,
       linkUrl: fields.data.linkUrl || null,
+      placement,
       imageUrl: image.url,
       startsAt: parsed.startsAt,
       endsAt: parsed.endsAt,
@@ -241,6 +263,8 @@ export async function updatePopupAd(
     linkUrl: formData.get("linkUrl") || undefined,
   });
   if (!fields.success) return { error: fields.error.issues[0].message };
+  const placement = formData.get("placement") ?? "popup";
+  if (!isPopupPlacement(placement)) return { error: "Choose where the image shows." };
 
   const raw = readWindow(formData);
   if (!raw.success) return { error: raw.error.issues[0].message };
@@ -262,6 +286,7 @@ export async function updatePopupAd(
     data: {
       title: fields.data.title || null,
       linkUrl: fields.data.linkUrl || null,
+      placement,
       imageUrl: image.url ?? existing.imageUrl,
       startsAt: parsed.startsAt,
       endsAt: parsed.endsAt,
@@ -291,6 +316,19 @@ export async function deletePopupAd(id: string) {
 
   await prisma.popupAd.delete({ where: { id } });
   await deletePopupImage(ad.imageUrl);
+  updateTag(CACHE_TAGS.announcements);
+  revalidatePath("/admin/announcements");
+}
+
+/* --------------------------- login page switches --------------------------- */
+
+// The same for every centre's login page, so the super admin's, as the
+// Feedback switch is. On with no row: see LOGIN_SWITCHES.
+export async function switchLoginContent(which: LoginSwitch, enabled: boolean) {
+  await requireSuperAdmin();
+  const { key } = LOGIN_SWITCHES[which];
+  const value = enabled ? "true" : "false";
+  await prisma.portalSetting.upsert({ where: { key }, create: { key, value }, update: { value } });
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
 }

@@ -52,6 +52,7 @@ export function studentNavGroups(
         item("/dashboard/catalogue", t.giftExchange, t.hintGifts, "reward"),
         ...(flags.recordingsEnabled ? [item("/dashboard/recordings", t.recordings, t.hintRecordings, "reward")] : []),
         item("/dashboard/leaderboard", t.scoreboard, t.hintScoreboard, "compete"),
+        item("/dashboard/game", t.dailyGame, t.hintGame, "reward"),
       ],
     },
     {

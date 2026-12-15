@@ -14,6 +14,48 @@ export const LOCAL_TIME_ZONE = CHECK_IN_TIME_ZONE;
 
 export const ANNOUNCEMENT_MAX_LENGTH = 300;
 
+/** Where a notice shows: the ticker, the login page, or both. */
+export const ANNOUNCEMENT_PLACEMENTS = {
+  bar: "Top bar (after login)",
+  login: "Login page (before login)",
+  both: "Both",
+} as const;
+export type AnnouncementPlacement = keyof typeof ANNOUNCEMENT_PLACEMENTS;
+
+export function isPlacement(value: unknown): value is AnnouncementPlacement {
+  return typeof value === "string" && value in ANNOUNCEMENT_PLACEMENTS;
+}
+
+export const showsInBar = (placement: string) => placement !== "login";
+export const showsOnLogin = (placement: string) => placement !== "bar";
+
+/** Where an image shows: the pop-up after login, beside the login form, or both. */
+export const POPUP_PLACEMENTS = {
+  popup: "Pop-up (after login)",
+  login: "Beside the login form (before login)",
+  both: "Both",
+} as const;
+export type PopupPlacement = keyof typeof POPUP_PLACEMENTS;
+
+export function isPopupPlacement(value: unknown): value is PopupPlacement {
+  return typeof value === "string" && value in POPUP_PLACEMENTS;
+}
+
+export const showsAsPopup = (placement: string) => placement !== "login";
+export const showsBesideLogin = (placement: string) => placement !== "popup";
+
+/**
+ * The super admin's master switches for the login page (PortalSetting keys).
+ * On with no row, so a database without them behaves as if they were on;
+ * off hides everything of that kind from every login page, whatever each
+ * notice or image is set to.
+ */
+export const LOGIN_SWITCHES = {
+  text: { key: "loginNoticesEnabled", label: "Login page text notices" },
+  image: { key: "loginImagesEnabled", label: "Login page images" },
+} as const;
+export type LoginSwitch = keyof typeof LOGIN_SWITCHES;
+
 /**
  * Turns a <input type="datetime-local"> value ("2026-10-01T08:00") into the
  * instant it names in Malaysian time.

@@ -1,7 +1,17 @@
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 import { SubmitButton } from "@/components/submit-button";
-import { formatWindow, isLive } from "@/lib/announcements";
+import {
+  ANNOUNCEMENT_PLACEMENTS,
+  formatWindow,
+  isLive,
+  isPlacement,
+  isPopupPlacement,
+  LOGIN_SWITCHES,
+  type LoginSwitch,
+  POPUP_PLACEMENTS,
+} from "@/lib/announcements";
+import { getLoginSwitches } from "@/lib/announcements.server";
 import { centreLabel, getCentres } from "@/lib/centres";
 import { canManageCentreKept, centreKeptWithin, currentVisibleCentreIds } from "@/lib/permissions";
 import {
@@ -9,7 +19,52 @@ import {
   toggleAnnouncementActive,
   deletePopupAd,
   togglePopupAdActive,
+  switchLoginContent,
 } from "@/lib/actions/announcements";
+
+/**
+ * The super admin's master switches for the login page. Others see where
+ * they stand but cannot flip them, as they affect every centre's login.
+ */
+function LoginSwitches({ switches, canSwitch }: { switches: Record<LoginSwitch, boolean>; canSwitch: boolean }) {
+  return (
+    <section className="rounded-lg border border-gray-200 bg-white p-4">
+      <h2 className="text-lg font-semibold">Login page</h2>
+      <p className="mb-3 text-sm text-gray-500">
+        Turn off to hide every text notice or image from the login pages at once, whatever each
+        one is set to. Turning back on brings back those still live.
+      </p>
+      <ul className="flex flex-col gap-2">
+        {(Object.keys(LOGIN_SWITCHES) as LoginSwitch[]).map((which) => {
+          const on = switches[which];
+          return (
+            <li key={which} className="flex items-center justify-between gap-4 text-sm">
+              <span>{LOGIN_SWITCHES[which].label}</span>
+              <span className="flex items-center gap-3">
+                <span
+                  className={`rounded-full px-2 py-1 text-xs font-medium ${
+                    on ? "bg-green-100 text-green-700" : "bg-gray-100 text-gray-500"
+                  }`}
+                >
+                  {on ? "On" : "Off"}
+                </span>
+                {canSwitch ? (
+                  <form action={switchLoginContent.bind(null, which, !on)}>
+                    <SubmitButton pendingText="..." className="text-blue-600 hover:underline">
+                      {on ? "Turn off" : "Turn on"}
+                    </SubmitButton>
+                  </form>
+                ) : (
+                  <SetBySuperAdmin />
+                )}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
 
 /** Live / Scheduled / Ended / Off, so the list says what each row is doing. */
 function StatusBadge({
@@ -54,14 +109,18 @@ export default async function AdminAnnouncementsPage() {
   const visible = await currentVisibleCentreIds();
   const mayChange = (item: { centres: { centreId: string }[] }) =>
     canManageCentreKept(visible, item.centres.map((c) => c.centreId));
-  const [announcements, popups, centres] = await Promise.all([
+  const [announcements, popups, centres, loginSwitches] = await Promise.all([
     prisma.announcement.findMany({ where: centreKeptWithin(visible), orderBy: { createdAt: "desc" }, include: forCentres }),
     prisma.popupAd.findMany({ where: centreKeptWithin(visible), orderBy: { createdAt: "desc" }, include: forCentres }),
     getCentres(),
+    getLoginSwitches(),
   ]);
 
   return (
     <div className="flex flex-col gap-10">
+      {/* visible is null for the super admin alone: see currentVisibleCentreIds. */}
+      <LoginSwitches switches={loginSwitches} canSwitch={visible === null} />
+
       <section>
         <div className="mb-2 flex items-center justify-between gap-4">
           <h1 className="text-2xl font-bold">Announcements</h1>
@@ -73,8 +132,8 @@ export default async function AdminAnnouncementsPage() {
           </Link>
         </div>
         <p className="mb-4 text-sm text-gray-500">
-          Scrolls right to left across the top of every page. Any that are live at once share the
-          same bar.
+          Scrolls right to left across the top of every page, or shows on the login page before
+          students sign in - each notice says which. Any that are live at once share the same bar.
         </p>
 
         <ul className="flex flex-col gap-3">
@@ -85,6 +144,7 @@ export default async function AdminAnnouncementsPage() {
                   <p className="font-medium break-words">{item.message}</p>
                   <p className="mt-0.5 text-sm text-gray-500">
                     {formatWindow(item.startsAt, item.endsAt)}
+                    {` · ${isPlacement(item.placement) ? ANNOUNCEMENT_PLACEMENTS[item.placement] : item.placement}`}
                     {centres.length > 0 && ` · ${centreLabel(item.centres)}`}
                   </p>
                 </div>
@@ -129,8 +189,9 @@ export default async function AdminAnnouncementsPage() {
           </Link>
         </div>
         <p className="mb-4 text-sm text-gray-500">
-          Shown to students over the page once per sign-in. If several are live, they appear one
-          after another as each is closed.
+          Shown to students over the page once per sign-in, or beside the login form before they
+          sign in - each image says which. If several pop-ups are live, they appear one after
+          another as each is closed; several login images take turns.
         </p>
 
         <ul className="flex flex-col gap-3">
@@ -148,6 +209,7 @@ export default async function AdminAnnouncementsPage() {
                     <p className="font-medium break-words">{ad.title || "Untitled pop-up"}</p>
                     <p className="mt-0.5 text-sm text-gray-500">
                       {formatWindow(ad.startsAt, ad.endsAt)}
+                      {` · ${isPopupPlacement(ad.placement) ? POPUP_PLACEMENTS[ad.placement] : ad.placement}`}
                       {centres.length > 0 && ` · ${centreLabel(ad.centres)}`}
                     </p>
                     {ad.linkUrl && (

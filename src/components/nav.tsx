@@ -14,7 +14,7 @@ import { viewerBase } from "@/lib/front-door.server";
 import { getTheme } from "@/lib/theme.server";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { studentNavGroups, type StudentNavGroup } from "@/lib/student-nav";
-import { AccountSheet, StreakChip, StudentBottomTabs, StudentMenus } from "@/components/student-nav";
+import { AccountMenu, AccountSheet, StreakChip, StudentBottomTabs, StudentMenus } from "@/components/student-nav";
 
 // Students read the bar in the language they picked; staff always in English,
 // since their pages are not translated.
@@ -53,6 +53,7 @@ const ADMIN_LINKS: NavLink[] = [
   { href: "/admin/students", label: "Students" },
   { href: "/admin/catalogue", label: "Gift Exchange" },
   { href: "/admin/announcements", label: "Announcements" },
+  { href: "/admin/timetable", label: "Timetable" },
   { href: "/admin/review", label: "Review" },
   { href: "/admin/integrity", label: "Integrity" },
   { href: "/admin/live", label: "Live Quiz" },
@@ -132,6 +133,7 @@ export async function Nav() {
     }
     // Every student has a pet, so the link is always there.
     links = [...links, { href: `${base}/dashboard/pet`, label: t.myPet }];
+    links = [...links, { href: `${base}/dashboard/game`, label: t.dailyGame }];
   }
 
   // Everyone can change their own password; on a phone it is in the menu.
@@ -210,11 +212,11 @@ export async function Nav() {
           </AccountSheet>
         )}
 
-        {/* Desktop, students: Home and three menus, then streak, points and account. */}
+        {/* Desktop, students: Home and two menus, then streak, points and the account circle (the "Me" menu). */}
         {groups && (
           <>
             <div className="ml-2 lg:ml-4">
-              <StudentMenus homeHref={`${base}/dashboard`} groups={groups} logOut={logOut} />
+              <StudentMenus homeHref={`${base}/dashboard`} groups={groups} />
             </div>
             <div className="ml-auto hidden items-center gap-2 md:flex">
               <StreakChip days={streak} />
@@ -223,13 +225,11 @@ export async function Nav() {
                 {(balance ?? 0).toLocaleString()}
                 <span className="sr-only">{t.points}</span>
               </span>
-              <Link
-                href={`${base}/account`}
-                title={session.user.name || accountLabel}
-                className="flex h-8 w-8 items-center justify-center rounded-full bg-violet-100 text-sm font-semibold text-violet-800 hover:ring-2 hover:ring-violet-200"
-              >
-                {(session.user.name || "?").trim().charAt(0).toUpperCase()}
-              </Link>
+              <AccountMenu
+                name={session.user.name ?? ""}
+                group={groups.find((g) => g.key === "me")!}
+                logOut={logOut}
+              />
               <ThemeToggle initial={theme} />
               <LanguageToggle />
             </div>
