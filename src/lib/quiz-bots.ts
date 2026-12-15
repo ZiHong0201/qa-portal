@@ -8,13 +8,17 @@ export type QuizBot = {
   /** Matches Subject master data: a student sees the bot if they take this subject. */
   subject: string;
   emoji: string;
+  /** The grades it is for; left out, every grade that takes the subject. */
+  forms?: readonly string[];
 };
 
-// One bot per subject. Add a row here (and its subject in master data) to
-// open another.
+// One bot per subject. Add a row here (and its subject in master data, and
+// its chapters in syllabus.ts) to open another.
 export const QUIZ_BOTS = [
   { slug: "science", name: "ScienceBot", subject: "Science", emoji: "🔬" },
   { slug: "physics", name: "PhyBot", subject: "Physics", emoji: "⚛️" },
+  { slug: "chemistry", name: "ChemBot", subject: "Chemistry", emoji: "🧪", forms: ["Form 4", "Form 5"] },
+  { slug: "biology", name: "BioBot", subject: "Biology", emoji: "🧬", forms: ["Form 4", "Form 5"] },
 ] as const satisfies readonly QuizBot[];
 
 export type QuizBotSlug = (typeof QUIZ_BOTS)[number]["slug"];
@@ -23,9 +27,14 @@ export function quizBotBySlug(slug: string): QuizBot | null {
   return QUIZ_BOTS.find((b) => b.slug === slug) ?? null;
 }
 
-/** The bots a student with these subjects may use. */
-export function quizBotsFor(subjects: string[]): QuizBot[] {
-  return QUIZ_BOTS.filter((b) => subjects.includes(b.subject));
+/** Whether a student in this grade may use the bot (their subjects aside). */
+export function botOpenToGrade(bot: QuizBot, grade: string | null | undefined): boolean {
+  return !bot.forms || (!!grade && bot.forms.includes(grade));
+}
+
+/** The bots a student with these subjects, in this grade, may use. */
+export function quizBotsFor(subjects: string[], grade: string | null | undefined): QuizBot[] {
+  return QUIZ_BOTS.filter((b) => subjects.includes(b.subject) && botOpenToGrade(b, grade));
 }
 
 // The languages a student can have the bot ask in. "both" is English with

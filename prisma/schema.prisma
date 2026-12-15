@@ -796,7 +796,7 @@ model ClassQuestClaim {
 }
 
 // ---------------------------------------------------------------------------
-// Quiz bots (ScienceBot, PhyBot): a chat that asks a student quick
+// Quiz bots (ScienceBot, PhyBot, ChemBot, BioBot): a chat that asks a student quick
 // multiple-choice questions on one subject. Claude writes the questions in
 // small batches; the right answer is kept here and never sent to the browser
 // until the student has answered, so marking is exact and needs no AI. A
@@ -809,7 +809,7 @@ model BotQuestion {
   student   User   @relation("StudentBotQuestions", fields: [studentId], references: [id], onDelete: Cascade)
   studentId String
 
-  bot   String // a QUIZ_BOTS slug: "science", "physics"
+  bot   String // a QUIZ_BOTS slug: "science", "physics", "chemistry", "biology"
   // The Malaysian day it was written, "YYYY-MM-DD", for the daily limits.
   day   String
   topic String?

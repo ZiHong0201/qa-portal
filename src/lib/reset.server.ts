@@ -1,6 +1,5 @@
 import { put } from "@vercel/blob";
 import { prisma } from "@/lib/prisma";
-import { RESET_AT } from "@/lib/reset";
 
 /**
  * Wipes every student's progress and spending back to zero.
@@ -96,10 +95,9 @@ export async function exportSnapshot(): Promise<string> {
  * of work because the backup silently did not happen is the one outcome worth
  * refusing outright.
  *
- * `scheduledFor` marks which dated reset this run satisfies. The daily job
- * passes RESET_AT so it can tell it has already run; a manual reset passes
- * null, which is what stops someone pressing the button early and quietly
- * cancelling the scheduled one.
+ * Only ever run by hand, from the super-admin Reset page: there is no
+ * scheduled reset any more. `scheduledFor` stays for the records of the
+ * dated reset that used to exist, and is null for every manual run.
  */
 export async function runReset(options: {
   scheduledFor?: Date | null;
@@ -132,12 +130,6 @@ export async function runReset(options: {
   ]);
 
   return { counts, snapshotUrl };
-}
-
-/** Whether the scheduled reset has already been carried out. */
-export async function scheduledResetDone(): Promise<boolean> {
-  const done = await prisma.portalReset.findFirst({ where: { scheduledFor: RESET_AT } });
-  return !!done;
 }
 
 export async function lastReset() {

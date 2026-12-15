@@ -24,10 +24,6 @@ export const shellText = defineText({
     loggingOut: "Logging out…",
     openMenu: "Open menu",
     closeMenu: "Close menu",
-    devDisclaimer: "This site is still under development, all data will be cleared on 1 January 2027",
-    resetToday: (date: string) => `Marks and points are being reset today (${date}).`,
-    resetSoon: (date: string, days: number) =>
-      `Heads up: all marks, points and streaks reset on ${date} - ${days} day${days === 1 ? "" : "s"} away. Spend your points before then.`,
     logIn: "Log in",
     // What every student action says to a suspended account; SUSPENDED_ERROR
     // in lib/suspension.ts is the English of this.
@@ -78,10 +74,6 @@ export const shellText = defineText({
     loggingOut: "正在登出…",
     openMenu: "打开菜单",
     closeMenu: "关闭菜单",
-    devDisclaimer: "本网站仍在开发中，所有资料将于 2027 年 1 月 1 日清除",
-    resetToday: (date: string) => `今天（${date}）将重置所有分数和积分。`,
-    resetSoon: (date: string, days: number) =>
-      `提醒：所有分数、积分和连续签到将于 ${date} 重置，还有 ${days} 天。请在那之前用掉你的积分。`,
     logIn: "登录",
     suspended: "你的账号已停用。如果你觉得有误，请联系管理员。",
 

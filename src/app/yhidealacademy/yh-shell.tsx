@@ -3,7 +3,6 @@ import { BrandLogo } from "@/components/brand-avatar";
 import { LanguageToggle } from "@/components/ui-language";
 import { BRANDS } from "@/lib/brand";
 import type { UiLang } from "@/lib/i18n";
-import { shellText } from "@/lib/text/shell";
 import { LoginImages } from "@/components/login-images";
 import type { LivePopupAd } from "@/lib/announcements.server";
 
@@ -109,7 +108,6 @@ export function YhShell({
           <div className="mt-5 rounded-3xl border border-[#DFE3E9] bg-white p-6 shadow-[0_12px_32px_rgba(27,43,75,0.12)]">
             {children}
           </div>
-          <p className="mt-6 text-center text-[11px] leading-snug text-slate-500">{shellText[lang].devDisclaimer}</p>
         </div>
       </section>
     </main>

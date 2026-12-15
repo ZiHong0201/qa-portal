@@ -12,7 +12,7 @@ export const botText = defineText({
     startQuiz: "Start quiz →",
     continueQuiz: "Continue →",
     noBots:
-      "There's no quiz bot for your subjects yet. ScienceBot and PhyBot are for Science and Physics students.",
+      "There's no quiz bot for your subjects yet. ScienceBot is for Science, PhyBot for Physics, and ChemBot and BioBot for Form 4 and 5 Chemistry and Biology.",
     blurb: (subject: string) => `Quick ${subject} questions on any chapter you pick.`,
 
     // Chat
@@ -54,7 +54,8 @@ export const botText = defineText({
     answeredToday: (n: number) => `今天答了 ${n} 题`,
     startQuiz: "开始答题 →",
     continueQuiz: "继续 →",
-    noBots: "你的科目还没有答题机器人。ScienceBot 和 PhyBot 是给修读科学和物理的同学用的。",
+    noBots:
+      "你的科目还没有答题机器人。ScienceBot 给科学，PhyBot 给物理，ChemBot 和 BioBot 给中四、中五的化学和生物。",
     blurb: (subject: string) => `任选课题，练习快速的${subject}题目。`,
 
     back: "← 所有机器人",

@@ -8,8 +8,6 @@ import { viewerHome } from "@/lib/front-door.server";
 import { prisma } from "@/lib/prisma";
 import { Nav } from "@/components/nav";
 import { InstallBanner } from "@/components/pwa";
-import { DevDisclaimerBar } from "@/components/dev-disclaimer";
-import { ResetWarning } from "@/components/reset-warning";
 import { AnnouncementBar } from "@/components/announcement-bar";
 import { getLiveAnnouncements } from "@/lib/announcements.server";
 import { UiLangProvider } from "@/components/ui-language";
@@ -44,8 +42,6 @@ export default async function AdminLayout({
       <div className="min-h-screen bg-gray-50">
         <AnnouncementBar announcements={announcements} />
         <Nav />
-        <DevDisclaimerBar />
-        <ResetWarning />
         <div className="mx-auto max-w-screen-2xl px-4 py-8">
           <InstallBanner />
           {children}

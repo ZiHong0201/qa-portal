@@ -5,7 +5,7 @@ import { prisma } from "@/lib/prisma";
 import { getUiLang } from "@/lib/i18n.server";
 import { viewerBase } from "@/lib/front-door.server";
 import { botText } from "@/lib/text/bots";
-import { botLanguage, quizBotBySlug } from "@/lib/quiz-bots";
+import { botLanguage, botOpenToGrade, quizBotBySlug } from "@/lib/quiz-bots";
 import { getBotDayState } from "@/lib/quiz-bots.server";
 import { chapterFor, chapterOptions } from "@/lib/syllabus";
 import { BotChat } from "./bot-chat";
@@ -33,7 +33,7 @@ export default async function QuizBotChatPage({
     where: { id: studentId, subjects: { some: { subject: bot.subject } } },
     select: { grade: true, questionLanguage: true },
   });
-  if (!student?.grade) notFound();
+  if (!student?.grade || !botOpenToGrade(bot, student.grade)) notFound();
 
   // A chapter this form may not revise (or a made-up one) falls back to the
   // mixed quiz; the picker then shows what is really being asked.

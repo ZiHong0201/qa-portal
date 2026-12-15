@@ -5,8 +5,6 @@ import { Nav } from "@/components/nav";
 import { PetCompanion } from "@/components/pet-companion";
 import { InstallBanner } from "@/components/pwa";
 import { QuestionHintProvider } from "@/components/question-hint-context";
-import { DevDisclaimerBar } from "@/components/dev-disclaimer";
-import { ResetWarning } from "@/components/reset-warning";
 import { AnnouncementBar } from "@/components/announcement-bar";
 import { PopupAds } from "@/components/popup-ads";
 import {
@@ -83,10 +81,6 @@ export default async function DashboardLayout({
               than holding a strip of every screen for the rest of the session. */}
             <AnnouncementBar announcements={announcements} />
             <Nav />
-            {/* Below the sticky bar, not inside it, so it does not eat viewport
-              height on a phone - it is still the first thing on every page. */}
-            <DevDisclaimerBar lang={lang} />
-            <ResetWarning lang={lang} />
             {/* Extra room at the bottom on a phone for a student's tab bar. */}
             <div className={`mx-auto max-w-4xl px-4 py-8 ${isStudent ? "pb-28 md:pb-8" : ""}`}>
               <InstallBanner />
