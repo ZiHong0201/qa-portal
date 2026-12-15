@@ -12,8 +12,11 @@ export default async function QuizBotsPage() {
   const t = botText[lang];
   const studentId = session!.user.id;
 
-  const [subjects, today] = await Promise.all([
-    prisma.studentSubject.findMany({ where: { studentId }, select: { subject: true } }),
+  const [student, today] = await Promise.all([
+    prisma.user.findUnique({
+      where: { id: studentId },
+      select: { grade: true, subjects: { select: { subject: true } } },
+    }),
     prisma.botQuestion.groupBy({
       by: ["bot"],
       where: { studentId, day: dayKey(), chosenIndex: { not: null } },
@@ -21,7 +24,7 @@ export default async function QuizBotsPage() {
       _sum: { pointsAwarded: true },
     }),
   ]);
-  const bots = quizBotsFor(subjects.map((s) => s.subject));
+  const bots = quizBotsFor(student?.subjects.map((s) => s.subject) ?? [], student?.grade);
   const marksToday = today.reduce((n, r) => n + (r._sum.pointsAwarded ?? 0), 0);
   const answered = new Map(today.map((r) => [r.bot, r._count._all]));
 

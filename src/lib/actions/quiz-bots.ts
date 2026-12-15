@@ -11,6 +11,7 @@ import {
   BOT_DAILY_QUESTION_LIMIT,
   BOT_MARKS_PER_CORRECT,
   botLanguage,
+  botOpenToGrade,
   quizBotBySlug,
   type BotQuestionView,
   type QuizBot,
@@ -39,7 +40,7 @@ async function botStudent(
     where: { id: studentId, subjects: { some: { subject: bot.subject } } },
     select: { grade: true, questionLanguage: true },
   });
-  if (!student?.grade) return { error: t.notYourBot };
+  if (!student?.grade || !botOpenToGrade(bot, student.grade)) return { error: t.notYourBot };
   return { studentId, grade: student.grade, questionLanguage: student.questionLanguage, bot };
 }
 
