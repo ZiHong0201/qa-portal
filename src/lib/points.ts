@@ -9,7 +9,7 @@ import { lookOf, type PetLook } from "@/lib/study-pet";
 export type StudentBalance = {
   earned: number;
   checkInBonus: number;
-  /** Marks from the quiz bots (ScienceBot, PhyBot): 1 per correct answer, capped daily. */
+  /** Marks from the quiz bots (ScienceBot, PhyBot, ChemBot, BioBot): 1 per correct answer, capped daily. */
   botMarks: number;
   adjustments: number;
   redeemed: number;
