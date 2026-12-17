@@ -34,7 +34,7 @@ export function YhShell({
   lang: UiLang;
   heading: string;
   intro?: string;
-  /** The login page's images (lib/announcements.server): in the navy panel on a wide screen, above the form on a phone. */
+  /** The login page's images (lib/announcements.server): to the right of the form on a wide screen, above it otherwise. */
   images?: LivePopupAd[];
   children: React.ReactNode;
 }) {
@@ -69,10 +69,6 @@ export function YhShell({
           </p>
         </div>
 
-        {images.length > 0 && (
-          <LoginImages images={images} tone="dark" className="relative mt-10 hidden max-w-md md:flex" imgClassName="max-h-[50dvh]" />
-        )}
-
         {/* The curve the site's hero ends on: down the panel's right edge on
           a wide screen, along its bottom on a phone. */}
         <svg
@@ -97,17 +93,22 @@ export function YhShell({
         <div className="absolute top-5 right-5 hidden md:block">
           <LanguageToggle />
         </div>
-        <div className="w-full max-w-sm">
-          {images.length > 0 && (
-            <LoginImages images={images} className="mb-5 md:hidden" imgClassName="max-h-[25dvh]" />
-          )}
-          <h2 className="font-[family-name:var(--font-yh-display)] text-3xl tracking-wide text-[#1B2B4B] md:text-4xl">
-            {heading}
-          </h2>
-          {intro && <p className="mt-1 text-sm text-slate-600">{intro}</p>}
-          <div className="mt-5 rounded-3xl border border-[#DFE3E9] bg-white p-6 shadow-[0_12px_32px_rgba(27,43,75,0.12)]">
-            {children}
+        <div className="flex w-full max-w-sm items-center justify-center gap-12 lg:max-w-4xl">
+          <div className="w-full max-w-sm">
+            {images.length > 0 && (
+              <LoginImages images={images} className="mb-5 lg:hidden" imgClassName="max-h-[25dvh]" />
+            )}
+            <h2 className="font-[family-name:var(--font-yh-display)] text-3xl tracking-wide text-[#1B2B4B] md:text-4xl">
+              {heading}
+            </h2>
+            {intro && <p className="mt-1 text-sm text-slate-600">{intro}</p>}
+            <div className="mt-5 rounded-3xl border border-[#DFE3E9] bg-white p-6 shadow-[0_12px_32px_rgba(27,43,75,0.12)]">
+              {children}
+            </div>
           </div>
+          {images.length > 0 && (
+            <LoginImages images={images} className="hidden w-[26rem] shrink-0 lg:flex" imgClassName="max-h-[75dvh]" />
+          )}
         </div>
       </section>
     </main>
