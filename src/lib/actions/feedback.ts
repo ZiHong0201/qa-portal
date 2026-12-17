@@ -8,6 +8,8 @@ import { currentFeedbackScope, requireAdmin, requireSuperAdmin } from "@/lib/per
 import { isSuspended, suspendedError } from "@/lib/suspension";
 import { getUiLang } from "@/lib/i18n.server";
 import { feedbackText } from "@/lib/text/feedback";
+import { prisma } from "@/lib/prisma";
+import { logActivity } from "@/lib/activity.server";
 import type { Result } from "@/lib/password.server";
 import {
   markAllFeedbackRead,
@@ -85,10 +87,19 @@ export async function markEveryFeedbackRead() {
 }
 
 export async function starFeedback(id: string, starred: boolean) {
-  await requireAdmin();
+  const session = await requireAdmin();
   // A refused star (the student withdrew a moment ago) needs no message: the
   // refreshed row simply comes back without a star button.
-  await setFeedbackStarred(id, starred, await currentFeedbackScope());
+  const result = await setFeedbackStarred(id, starred, await currentFeedbackScope());
+  if (!result.error) {
+    const fb = await prisma.feedback.findUnique({ where: { id }, select: { studentName: true } });
+    await logActivity(
+      session,
+      "feedback.update",
+      `${starred ? "Starred" : "Unstarred"} feedback from ${fb?.studentName ?? "a student"}`,
+      id
+    );
+  }
   revalidatePath("/admin/feedback");
   revalidatePath("/admin");
 }
@@ -96,16 +107,22 @@ export async function starFeedback(id: string, starred: boolean) {
 // The switch and the form's questions are the same for every centre, so they
 // are the super admin's.
 export async function switchFeedback(enabled: boolean) {
-  await requireSuperAdmin();
+  const session = await requireSuperAdmin();
   await setFeedbackEnabled(enabled);
+  await logActivity(session, "feedback.update", `Turned student feedback ${enabled ? "on" : "off"}`);
   // The nav link and the home page banner sit on every student page.
   revalidatePath("/dashboard", "layout");
   revalidatePath("/admin/feedback");
 }
 
 export async function archiveFeedback(id: string, archived: boolean) {
-  await requireAdmin();
-  await setFeedbackArchived(id, archived, await currentFeedbackScope());
+  const session = await requireAdmin();
+  const scope = await currentFeedbackScope();
+  await setFeedbackArchived(id, archived, scope);
+  const fb = await prisma.feedback.findFirst({ where: { ...scope, id }, select: { studentName: true } });
+  if (fb) {
+    await logActivity(session, "feedback.update", `${archived ? "Archived" : "Unarchived"} feedback from ${fb.studentName}`, id);
+  }
   revalidatePath("/admin/feedback");
   revalidatePath("/admin");
 }
@@ -118,7 +135,7 @@ function questionsChanged() {
 }
 
 export async function saveFeedbackQuestion(id: string | null, _prev: Result, formData: FormData): Promise<Result> {
-  await requireSuperAdmin();
+  const session = await requireSuperAdmin();
   const result = await saveQuestion(id, {
     labelEn: formData.get("labelEn"),
     labelZh: formData.get("labelZh"),
@@ -130,25 +147,43 @@ export async function saveFeedbackQuestion(id: string | null, _prev: Result, for
     choices: formData.get("choices"),
   });
   if (result.error) return result;
+  const label = typeof formData.get("labelEn") === "string" ? String(formData.get("labelEn")).trim() : "";
+  await logActivity(
+    session,
+    id ? "feedback.update" : "feedback.create",
+    `${id ? "Edited" : "Added"} feedback question "${label}"`,
+    id
+  );
   questionsChanged();
   // Back to the plain list: closes the editor, and empties the "add" form.
   redirect("/admin/feedback/questions");
 }
 
 export async function moveFeedbackQuestion(id: string, direction: -1 | 1) {
-  await requireSuperAdmin();
+  const session = await requireSuperAdmin();
   await moveQuestion(id, direction);
+  const question = await prisma.feedbackQuestion.findUnique({ where: { id }, select: { labelEn: true } });
+  if (question) {
+    await logActivity(session, "feedback.update", `Moved feedback question "${question.labelEn}" ${direction < 0 ? "up" : "down"}`, id);
+  }
   questionsChanged();
 }
 
 export async function hideFeedbackQuestion(id: string, hidden: boolean) {
-  await requireSuperAdmin();
+  const session = await requireSuperAdmin();
   await setQuestionHidden(id, hidden);
+  const question = await prisma.feedbackQuestion.findUnique({ where: { id }, select: { labelEn: true, hidden: true } });
+  if (question && question.hidden === hidden) {
+    await logActivity(session, "feedback.update", `${hidden ? "Hid" : "Showed"} feedback question "${question.labelEn}"`, id);
+  }
   questionsChanged();
 }
 
 export async function deleteFeedbackQuestion(id: string) {
-  await requireSuperAdmin();
+  const session = await requireSuperAdmin();
+  const before = await prisma.feedbackQuestion.findUnique({ where: { id }, select: { labelEn: true } });
   await deleteQuestion(id);
+  const after = before && (await prisma.feedbackQuestion.findUnique({ where: { id }, select: { id: true } }));
+  if (before && !after) await logActivity(session, "feedback.delete", `Deleted feedback question "${before.labelEn}"`, id);
   questionsChanged();
 }

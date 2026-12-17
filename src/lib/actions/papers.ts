@@ -9,6 +9,7 @@ import { requireStaff, requireSubjectAccess } from "@/lib/permissions";
 import { isPaperBlobUrl, MAX_PDF_BYTES } from "@/lib/papers";
 import { papersBlobToken } from "@/lib/papers.server";
 import type { FormState } from "./auth";
+import { logActivity } from "@/lib/activity.server";
 
 const THIS_YEAR = new Date().getFullYear();
 
@@ -130,7 +131,7 @@ export async function createPaper(_prev: FormState, formData: FormData): Promise
   const answers = await readUploaded(formData, "answers", "answer scheme");
   if (typeof answers === "string") return { error: answers };
 
-  await prisma.pastPaper.create({
+  const created = await prisma.pastPaper.create({
     data: {
       title: parsed.data.title,
       subject: parsed.data.subject,
@@ -149,16 +150,22 @@ export async function createPaper(_prev: FormState, formData: FormData): Promise
     },
   });
 
+  await logActivity(
+    session,
+    "paper.create",
+    `Added past paper "${created.title}" (${created.subject} ${created.year})`,
+    created.id
+  );
   revalidateLibrary();
   redirect(`/admin/papers?subject=${encodeURIComponent(parsed.data.subject)}`);
 }
 
 /** The paper, if this person may change it: staff, in one of their subjects. */
 async function requirePaperAccess(paperId: string) {
-  await requireStaff();
+  const session = await requireStaff();
   const paper = await prisma.pastPaper.findUnique({ where: { id: paperId } });
   if (paper) await requireSubjectAccess(paper.subject);
-  return paper;
+  return { session, paper };
 }
 
 export async function updatePaper(
@@ -166,7 +173,7 @@ export async function updatePaper(
   _prev: FormState,
   formData: FormData
 ): Promise<FormState> {
-  const paper = await requirePaperAccess(paperId);
+  const { session, paper } = await requirePaperAccess(paperId);
   if (!paper) return { error: "Paper not found." };
 
   const parsed = parse(formData);
@@ -215,32 +222,56 @@ export async function updatePaper(
     answers || removeAnswers ? paper.answersUrl : null
   );
 
+  await logActivity(
+    session,
+    "paper.update",
+    `Edited past paper "${parsed.data.title}" (${parsed.data.subject} ${parsed.data.year})`,
+    paperId
+  );
   revalidateLibrary();
   redirect(`/admin/papers?subject=${encodeURIComponent(parsed.data.subject)}`);
 }
 
 /** Shows a paper to its students, or takes it back. */
 export async function setPaperReleased(paperId: string, released: boolean) {
-  const paper = await requirePaperAccess(paperId);
+  const { session, paper } = await requirePaperAccess(paperId);
   if (!paper) return;
   await prisma.pastPaper.update({ where: { id: paperId }, data: { released } });
+  await logActivity(
+    session,
+    released ? "paper.release" : "paper.unrelease",
+    `${released ? "Released" : "Unreleased"} past paper "${paper.title}" (${paper.subject} ${paper.year})`,
+    paperId
+  );
   revalidateLibrary();
 }
 
 /** Shows a paper's answer scheme to its students, or takes it back. */
 export async function setAnswersReleased(paperId: string, answersReleased: boolean) {
-  const paper = await requirePaperAccess(paperId);
+  const { session, paper } = await requirePaperAccess(paperId);
   if (!paper || !paper.answersUrl) return;
   await prisma.pastPaper.update({ where: { id: paperId }, data: { answersReleased } });
+  await logActivity(
+    session,
+    answersReleased ? "paper.release" : "paper.unrelease",
+    `${answersReleased ? "Released" : "Unreleased"} the answer scheme of past paper "${paper.title}" (${paper.subject} ${paper.year})`,
+    paperId
+  );
   revalidateLibrary();
 }
 
 /** Deletes the paper and both of its files for good. */
 export async function deletePaper(paperId: string) {
-  const paper = await requirePaperAccess(paperId);
+  const { session, paper } = await requirePaperAccess(paperId);
   if (!paper) return;
   await prisma.pastPaper.delete({ where: { id: paperId } });
   await deleteFiles(paper.fileUrl, paper.answersUrl);
+  await logActivity(
+    session,
+    "paper.delete",
+    `Deleted past paper "${paper.title}" (${paper.subject} ${paper.year})`,
+    paperId
+  );
   revalidateLibrary();
 }
 
@@ -323,7 +354,7 @@ export async function addPaperFromBulk(input: BulkPaperInput): Promise<{ error?:
     return { error: answers };
   }
 
-  await prisma.pastPaper.create({
+  const created = await prisma.pastPaper.create({
     data: {
       title: parsed.data.title,
       subject: parsed.data.subject,
@@ -341,6 +372,12 @@ export async function addPaperFromBulk(input: BulkPaperInput): Promise<{ error?:
       grades: { create: parsed.data.grades.map((grade) => ({ grade })) },
     },
   });
+  await logActivity(
+    session,
+    "paper.create",
+    `Added past paper "${created.title}" (${created.subject} ${created.year}) by bulk upload${input.release ? ", released" : ""}`,
+    created.id
+  );
   return {};
 }
 

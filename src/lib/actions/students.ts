@@ -18,6 +18,7 @@ import { loginLimitCleared } from "@/lib/login-limit.server";
 import type { FormState } from "./auth";
 import { headers } from "next/headers";
 import { resetLinkOrigin } from "@/lib/password.server";
+import { logActivity } from "@/lib/activity.server";
 import { linkParentTx, parentEmailProblem, parseParentInput, sendParentEmail } from "@/lib/parents.server";
 
 /**
@@ -108,6 +109,8 @@ export async function createStudent(
     return { studentId: student.id, parentId: linked?.parentId ?? null };
   });
 
+  await logActivity(session, "student.create", `Created student account for ${name}`, made.studentId);
+
   revalidatePath("/admin/students");
   if (made.parentId) {
     try {
@@ -187,12 +190,19 @@ export async function updateStudent(
     }),
   ]);
 
+  await logActivity(
+    session,
+    "student.update",
+    `Updated ${name}'s details${passwordHash ? " and set a new password" : ""}`,
+    studentId
+  );
+
   revalidatePath("/admin/students");
   redirect(`/admin/students/${studentId}`);
 }
 
 export async function deleteStudent(studentId: string) {
-  const { student } = await requireStudentAccess(studentId);
+  const { session, student } = await requireStudentAccess(studentId);
   if (!student) return;
 
   // A parent whose only child this is has nothing left to see: their account
@@ -218,6 +228,13 @@ export async function deleteStudent(studentId: string) {
     // Their feedback is kept: the database unlinks it from the account.
     prisma.user.delete({ where: { id: studentId } }),
   ]);
+
+  await logActivity(
+    session,
+    "student.delete",
+    `Deleted student ${student.name}${onlyChildOf.length ? ` and ${onlyChildOf.length} parent account${onlyChildOf.length === 1 ? "" : "s"}` : ""}`,
+    studentId
+  );
 
   revalidatePath("/admin/students");
   redirect("/admin/students?deleted=1");
@@ -303,6 +320,13 @@ export async function saveStudentListChanges(
             ]),
       ];
     })
+  );
+
+  await logActivity(
+    session,
+    "student.update",
+    `Changed grade, centre or subjects for ${changes.length} student${changes.length === 1 ? "" : "s"} on the students list`,
+    changes.length === 1 ? changes[0].studentId : null
   );
 
   revalidatePath("/admin/students");

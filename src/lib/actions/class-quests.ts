@@ -4,6 +4,7 @@ import { z } from "zod";
 import { revalidatePath } from "next/cache";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
+import { logActivity } from "@/lib/activity.server";
 import { canAssignCentre, requireStaff, visibleCentreIds } from "@/lib/permissions";
 import { getGradeNames } from "@/lib/grades";
 import { getSubjectNames } from "@/lib/subjects";
@@ -60,7 +61,7 @@ export async function createClassQuest(_prev: FormState, formData: FormData): Pr
     return { error: "Choose one of your own centres: only the super admin can set a quest for every centre." };
   }
 
-  await prisma.classQuest.create({
+  const quest = await prisma.classQuest.create({
     data: {
       title: data.title,
       grade: data.grade,
@@ -71,7 +72,14 @@ export async function createClassQuest(_prev: FormState, formData: FormData): Pr
       bonusPoints: data.bonusPoints,
       createdById: session.user.id,
     },
+    select: { id: true },
   });
+  await logActivity(
+    session,
+    "quest.create",
+    `Created quest "${data.title}" for ${data.grade}${data.subject ? ` ${data.subject}` : ""} (target ${data.target}, bonus ${data.bonusPoints})`,
+    quest.id
+  );
 
   revalidatePath("/admin/quests");
   revalidatePath("/dashboard");
@@ -85,9 +93,13 @@ export async function createClassQuest(_prev: FormState, formData: FormData): Pr
 export async function deleteClassQuest(questId: string): Promise<void> {
   const session = await requireStaff();
   const visible = await visibleCentreIds(session);
-  const quest = await prisma.classQuest.findUnique({ where: { id: questId }, select: { centreId: true } });
+  const quest = await prisma.classQuest.findUnique({
+    where: { id: questId },
+    select: { centreId: true, title: true, grade: true },
+  });
   if (!quest || !canAssignCentre(visible, quest.centreId)) return;
   await prisma.classQuest.delete({ where: { id: questId } });
+  await logActivity(session, "quest.delete", `Deleted quest "${quest.title}" for ${quest.grade}`, questId);
   revalidatePath("/admin/quests");
   revalidatePath("/dashboard");
 }

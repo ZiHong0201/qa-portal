@@ -20,7 +20,16 @@ import { getUiLang } from "@/lib/i18n.server";
 import { rewardsText } from "@/lib/text/rewards";
 import type { FormState } from "./auth";
 import { parseCentreIds } from "@/lib/centres";
+import { logActivity } from "@/lib/activity.server";
 
+/** "<gift> for <student>", naming one exchange in the activity log. */
+async function exchangeName(redemptionId: string): Promise<string> {
+  const r = await prisma.redemption.findUnique({
+    where: { id: redemptionId },
+    select: { catalogueItem: { select: { name: true } }, student: { select: { name: true } } },
+  });
+  return r ? `"${r.catalogueItem.name}" for ${r.student.name}` : "a gift exchange";
+}
 
 
 const itemSchema = z.object({
@@ -96,7 +105,7 @@ export async function createCatalogueItem(
   const image = await parseImage(formData);
   if (image.error) return { error: image.error };
 
-  await prisma.catalogueItem.create({
+  const created = await prisma.catalogueItem.create({
     data: {
       name: parsed.data.name,
       description: parsed.data.description || null,
@@ -108,6 +117,7 @@ export async function createCatalogueItem(
       centres: { create: centres.centreIds.map((centreId) => ({ centreId })) },
     },
   });
+  await logActivity(session, "gift.create", `Added gift "${created.name}" (${created.cost} points)`, created.id);
 
   revalidatePath("/admin/catalogue");
   redirect("/admin/catalogue");
@@ -155,6 +165,7 @@ export async function updateCatalogueItem(
       },
     },
   });
+  await logActivity(session, "gift.update", `Edited gift "${parsed.data.name}"`, itemId);
 
   revalidatePath("/admin/catalogue");
   redirect("/admin/catalogue");
@@ -162,8 +173,10 @@ export async function updateCatalogueItem(
 
 export async function toggleCatalogueItemActive(itemId: string, isActive: boolean) {
   const session = await requireAdmin();
-  if (!(await manageableItem(session, itemId))) return;
+  const item = await manageableItem(session, itemId);
+  if (!item) return;
   await prisma.catalogueItem.update({ where: { id: itemId }, data: { isActive } });
+  await logActivity(session, "gift.update", `${isActive ? "Switched on" : "Switched off"} gift "${item.name}"`, itemId);
   revalidatePath("/admin/catalogue");
 }
 
@@ -182,6 +195,7 @@ export async function deleteCatalogueItem(itemId: string) {
 
   await prisma.catalogueItem.delete({ where: { id: itemId } });
   await deleteCatalogueImage(item.imageUrl);
+  await logActivity(session, "gift.delete", `Deleted gift "${item.name}"`, itemId);
   revalidatePath("/admin/catalogue");
 }
 
@@ -227,13 +241,14 @@ export async function addStock(itemId: string, formData: FormData): Promise<{ er
   const amount = z.coerce.number().int().min(1).max(100_000).safeParse(formData.get("amount"));
   if (!amount.success) return { error: "Enter how many to add." };
 
-  const item = await prisma.catalogueItem.findUnique({ where: { id: itemId }, select: { stock: true } });
+  const item = await prisma.catalogueItem.findUnique({ where: { id: itemId }, select: { stock: true, name: true } });
   if (!item) return { error: "Gift not found." };
 
   await prisma.catalogueItem.update({
     where: { id: itemId },
     data: item.stock === null ? { stock: amount.data } : { stock: { increment: amount.data } },
   });
+  await logActivity(session, "gift.update", `Added ${amount.data} to the stock of gift "${item.name}"`, itemId);
   revalidatePath("/admin/catalogue");
   revalidatePath("/dashboard/catalogue");
   return {};
@@ -243,7 +258,7 @@ export async function addStock(itemId: string, formData: FormData): Promise<{ er
 export async function markGiftsDelivered(redemptionIds: string[]): Promise<void> {
   const session = await requireAdmin();
   if (redemptionIds.length === 0) return;
-  await prisma.redemption.updateMany({
+  const { count } = await prisma.redemption.updateMany({
     // Only ones still pending, so marking twice never moves the date - and
     // never a rejected one, which was refunded and is not being handed over.
     // And only their own centres' students' gifts.
@@ -255,6 +270,11 @@ export async function markGiftsDelivered(redemptionIds: string[]): Promise<void>
     },
     data: { deliveredAt: new Date(), deliveredById: session.user.id },
   });
+  if (count === 1 && redemptionIds.length === 1) {
+    await logActivity(session, "redemption.deliver", `Marked ${await exchangeName(redemptionIds[0])} as delivered`, redemptionIds[0]);
+  } else if (count > 0) {
+    await logActivity(session, "redemption.deliver", `Marked ${count} gift exchanges as delivered`);
+  }
   revalidatePath("/admin/catalogue");
   revalidatePath("/dashboard/catalogue");
 }
@@ -262,10 +282,13 @@ export async function markGiftsDelivered(redemptionIds: string[]): Promise<void>
 /** Puts a gift back on the to-prepare list - for one marked by mistake. */
 export async function undoGiftDelivered(redemptionId: string): Promise<void> {
   const session = await requireAdmin();
-  await prisma.redemption.updateMany({
+  const { count } = await prisma.redemption.updateMany({
     where: { id: redemptionId, student: await visibleStudentsWhere(session) },
     data: { deliveredAt: null, deliveredById: null },
   });
+  if (count > 0) {
+    await logActivity(session, "redemption.update", `Moved ${await exchangeName(redemptionId)} back to the to-prepare list`, redemptionId);
+  }
   revalidatePath("/admin/catalogue");
   revalidatePath("/dashboard/catalogue");
 }
@@ -285,6 +308,7 @@ export async function rejectGiftExchange(
   if (mine === 0) return { error: "Exchange not found." };
   const result = await rejectExchange(redemptionId, reason, session.user.id);
   if (result.error) return result;
+  await logActivity(session, "redemption.reject", `Rejected and refunded ${await exchangeName(redemptionId)}`, redemptionId);
 
   revalidatePath("/admin/catalogue");
   revalidatePath("/dashboard/catalogue");

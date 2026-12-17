@@ -8,6 +8,7 @@ import { prisma } from "@/lib/prisma";
 import { saveDiagram, deleteDiagram } from "@/lib/uploads";
 import type { FormState } from "./auth";
 import { parseAnswerMode, type AnswerMode } from "@/lib/answer-photos";
+import { logActivity } from "@/lib/activity.server";
 
 /**
  * Structured questions (SPM Section A style): an intro and a diagram shared by
@@ -89,7 +90,7 @@ export async function createStructuredQuestion(
   if (diagram.error) return { error: diagram.error };
 
   const start = Date.now();
-  await prisma.questionStem.create({
+  const stem = await prisma.questionStem.create({
     data: {
       body: form.body,
       diagramUrl: diagram.url ?? null,
@@ -111,6 +112,12 @@ export async function createStructuredQuestion(
     },
   });
 
+  await logActivity(
+    session,
+    "question.create",
+    `Added a structured question (${form.parts.length} parts) to set "${set.title}"`,
+    stem.id
+  );
   revalidatePath(`/admin/sets/${setId}`);
   redirect(`/admin/sets/${setId}`);
 }
@@ -125,10 +132,10 @@ async function requireStemAccess(stemId: string) {
       },
     },
   });
-  if (!stem) return { stem: null, session: null };
+  if (!stem) return { stem: null, session: null, set: null };
   const { session, set } = await requireSetAccess(stem.questionSetId);
-  if (!set) return { stem: null, session: null };
-  return { stem, session };
+  if (!set) return { stem: null, session: null, set: null };
+  return { stem, session, set };
 }
 
 export async function updateStructuredQuestion(
@@ -136,8 +143,8 @@ export async function updateStructuredQuestion(
   _prevState: FormState,
   formData: FormData
 ): Promise<FormState> {
-  const { stem, session } = await requireStemAccess(stemId);
-  if (!stem || !session) return { error: "Question not found." };
+  const { stem, session, set } = await requireStemAccess(stemId);
+  if (!stem || !session || !set) return { error: "Question not found." };
 
   const form = parseForm(formData);
   if ("error" in form) return { error: form.error };
@@ -204,13 +211,14 @@ export async function updateStructuredQuestion(
 
   if (diagram.url) await deleteDiagram(stem.diagramUrl);
 
+  await logActivity(session, "question.update", `Edited a structured question in set "${set.title}"`, stemId);
   revalidatePath(`/admin/sets/${stem.questionSetId}`);
   redirect(`/admin/sets/${stem.questionSetId}`);
 }
 
 export async function deleteStructuredQuestion(stemId: string) {
-  const { stem } = await requireStemAccess(stemId);
-  if (!stem) return;
+  const { stem, session, set } = await requireStemAccess(stemId);
+  if (!stem || !session || !set) return;
 
   if (stem.parts.some((p) => p._count.submissions > 0)) {
     throw new Error(
@@ -221,5 +229,11 @@ export async function deleteStructuredQuestion(stemId: string) {
   // Deleting the stem deletes its parts with it (onDelete: Cascade).
   await prisma.questionStem.delete({ where: { id: stemId } });
   await deleteDiagram(stem.diagramUrl);
+  await logActivity(
+    session,
+    "question.delete",
+    `Deleted a structured question (${stem.parts.length} parts) from set "${set.title}"`,
+    stem.questionSetId
+  );
   revalidatePath(`/admin/sets/${stem.questionSetId}`);
 }

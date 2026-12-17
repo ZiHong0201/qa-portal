@@ -6,12 +6,13 @@ import { CACHE_TAGS } from "@/lib/cache-tags";
 import { requireSuperAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import type { FormState } from "./auth";
+import { logActivity } from "@/lib/activity.server";
 
 
 const nameSchema = z.string().trim().min(1, "Name is required").max(100);
 
 export async function createGrade(_prevState: FormState, formData: FormData): Promise<FormState> {
-  await requireSuperAdmin();
+  const session = await requireSuperAdmin();
 
   const parsed = nameSchema.safeParse(formData.get("name"));
   if (!parsed.success) {
@@ -24,7 +25,8 @@ export async function createGrade(_prevState: FormState, formData: FormData): Pr
   }
 
   const count = await prisma.grade.count();
-  await prisma.grade.create({ data: { name: parsed.data, order: count } });
+  const grade = await prisma.grade.create({ data: { name: parsed.data, order: count } });
+  await logActivity(session, "master-data.create", `Added grade "${grade.name}"`, grade.id);
 
   updateTag(CACHE_TAGS.masterData);
   revalidatePath("/admin/master-data");
@@ -32,7 +34,7 @@ export async function createGrade(_prevState: FormState, formData: FormData): Pr
 }
 
 export async function deleteGrade(gradeId: string) {
-  await requireSuperAdmin();
+  const session = await requireSuperAdmin();
 
   const grade = await prisma.grade.findUnique({ where: { id: gradeId } });
   if (!grade) return;
@@ -48,6 +50,7 @@ export async function deleteGrade(gradeId: string) {
   }
 
   await prisma.grade.delete({ where: { id: gradeId } });
+  await logActivity(session, "master-data.delete", `Deleted grade "${grade.name}"`, gradeId);
   updateTag(CACHE_TAGS.masterData);
   revalidatePath("/admin/master-data");
 }
@@ -56,7 +59,7 @@ export async function createSubject(
   _prevState: FormState,
   formData: FormData
 ): Promise<FormState> {
-  await requireSuperAdmin();
+  const session = await requireSuperAdmin();
 
   const parsed = nameSchema.safeParse(formData.get("name"));
   if (!parsed.success) {
@@ -68,7 +71,8 @@ export async function createSubject(
     return { error: "That subject already exists." };
   }
 
-  await prisma.subject.create({ data: { name: parsed.data } });
+  const subject = await prisma.subject.create({ data: { name: parsed.data } });
+  await logActivity(session, "master-data.create", `Added subject "${subject.name}"`, subject.id);
 
   updateTag(CACHE_TAGS.masterData);
   revalidatePath("/admin/master-data");
@@ -76,7 +80,7 @@ export async function createSubject(
 }
 
 export async function deleteSubject(subjectId: string) {
-  await requireSuperAdmin();
+  const session = await requireSuperAdmin();
 
   const subject = await prisma.subject.findUnique({ where: { id: subjectId } });
   if (!subject) return;
@@ -97,12 +101,13 @@ export async function deleteSubject(subjectId: string) {
     prisma.teacherSubject.deleteMany({ where: { subject: subject.name } }),
     prisma.subject.delete({ where: { id: subjectId } }),
   ]);
+  await logActivity(session, "master-data.delete", `Deleted subject "${subject.name}"`, subjectId);
   updateTag(CACHE_TAGS.masterData);
   revalidatePath("/admin/master-data");
 }
 
 export async function createCentre(_prevState: FormState, formData: FormData): Promise<FormState> {
-  await requireSuperAdmin();
+  const session = await requireSuperAdmin();
 
   const parsed = nameSchema.safeParse(formData.get("name"));
   if (!parsed.success) {
@@ -115,7 +120,8 @@ export async function createCentre(_prevState: FormState, formData: FormData): P
   }
 
   const count = await prisma.centre.count();
-  await prisma.centre.create({ data: { name: parsed.data, order: count } });
+  const centre = await prisma.centre.create({ data: { name: parsed.data, order: count } });
+  await logActivity(session, "master-data.create", `Added centre "${centre.name}"`, centre.id);
 
   updateTag(CACHE_TAGS.masterData);
   revalidatePath("/admin/master-data");
@@ -129,7 +135,7 @@ export async function renameCentre(
   _prevState: FormState,
   formData: FormData
 ): Promise<FormState> {
-  await requireSuperAdmin();
+  const session = await requireSuperAdmin();
 
   const parsed = nameSchema.safeParse(formData.get("name"));
   if (!parsed.success) {
@@ -141,7 +147,16 @@ export async function renameCentre(
     return { error: "That centre already exists." };
   }
 
+  const before = await prisma.centre.findUnique({ where: { id: centreId }, select: { name: true } });
   await prisma.centre.update({ where: { id: centreId }, data: { name: parsed.data } });
+  await logActivity(
+    session,
+    "master-data.update",
+    before && before.name !== parsed.data
+      ? `Renamed centre "${before.name}" to "${parsed.data}"`
+      : `Saved centre "${parsed.data}"`,
+    centreId
+  );
 
   updateTag(CACHE_TAGS.masterData);
   revalidatePath("/admin", "layout");
@@ -155,7 +170,7 @@ export async function renameCentre(
  * turn up at the other one.
  */
 export async function deleteCentre(centreId: string) {
-  await requireSuperAdmin();
+  const session = await requireSuperAdmin();
 
   const centre = await prisma.centre.findUnique({
     where: { id: centreId },
@@ -178,6 +193,7 @@ export async function deleteCentre(centreId: string) {
 
   // A request naming it simply loses the suggestion; whoever approves it picks.
   await prisma.centre.delete({ where: { id: centreId } });
+  await logActivity(session, "master-data.delete", `Deleted centre "${centre.name}"`, centreId);
   updateTag(CACHE_TAGS.masterData);
   revalidatePath("/admin/master-data");
 }

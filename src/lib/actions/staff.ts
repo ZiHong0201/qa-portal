@@ -13,6 +13,7 @@ import type { FormState } from "./auth";
 import { parseCentreIds } from "@/lib/centres";
 import { resetLinkOrigin } from "@/lib/password.server";
 import { inviteStaff, inviteVisibleTo, resendInvite } from "@/lib/staff-invite.server";
+import { logActivity } from "@/lib/activity.server";
 
 /**
  * Staff accounts - teachers and admins.
@@ -127,15 +128,20 @@ export async function createStaff(
   // Staff page with its Resend button.
   revalidatePath("/admin/staff");
   if (result.error) return { error: result.error };
+  await logActivity(session, "invite.create", `Invited ${name} (${email}) to join as ${role === "ADMIN" ? "an admin" : "a teacher"}`);
   redirect(`/admin/staff?invited=${encodeURIComponent(email)}`);
 }
 
 /** Emails a waiting invitation again, with a new link. */
 export async function resendStaffInvite(inviteId: string): Promise<{ error?: string; success?: string }> {
   const session = await requireAdmin();
-  if (!(await inviteOrNull(inviteId, session))) return { error: "Invitation not found." };
+  const invite = await inviteOrNull(inviteId, session);
+  if (!invite) return { error: "Invitation not found." };
   const h = await headers();
   const result = await resendInvite(inviteId, resetLinkOrigin(h.get("host"), h.get("x-forwarded-proto")));
+  if (!result.error) {
+    await logActivity(session, "invite.resend", `Resent the staff invitation to ${invite.name} (${invite.email})`, inviteId);
+  }
   revalidatePath("/admin/staff");
   return result;
 }
@@ -143,8 +149,10 @@ export async function resendStaffInvite(inviteId: string): Promise<{ error?: str
 /** Withdraws a waiting invitation: its link stops working and no account is made. */
 export async function cancelStaffInvite(inviteId: string): Promise<{ error?: string }> {
   const session = await requireAdmin();
-  if (!(await inviteOrNull(inviteId, session))) return { error: "Invitation not found." };
+  const invite = await inviteOrNull(inviteId, session);
+  if (!invite) return { error: "Invitation not found." };
   await prisma.staffInvite.deleteMany({ where: { id: inviteId } });
+  await logActivity(session, "invite.delete", `Cancelled the staff invitation to ${invite.name} (${invite.email})`, inviteId);
   revalidatePath("/admin/staff");
   return {};
 }
@@ -231,6 +239,12 @@ export async function updateStaff(
     }),
   ]);
 
+  await logActivity(
+    session,
+    "staff.update",
+    `Updated the ${role === "ADMIN" ? "admin" : "teacher"} account for ${name}${password ? " and set a new password" : ""}`,
+    staffId
+  );
   revalidatePath("/admin/staff");
   redirect("/admin/staff?saved=1");
 }
@@ -270,6 +284,7 @@ export async function deleteStaff(staffId: string): Promise<{ error?: string }> 
   }
 
   await prisma.user.delete({ where: { id: staffId } });
+  await logActivity(session, "staff.delete", `Deleted the ${staff.role === "ADMIN" ? "admin" : "teacher"} account for ${staff.name}`, staffId);
   revalidatePath("/admin/staff");
   return {};
 }
@@ -301,6 +316,7 @@ export async function revokeStaff(staffId: string): Promise<{ error?: string }> 
     prisma.teacherSubject.deleteMany({ where: { teacherId: staffId } }),
     prisma.teacherCentre.deleteMany({ where: { teacherId: staffId } }),
   ]);
+  await logActivity(session, "staff.revoke", `Revoked staff access for ${staff.name}`, staffId);
   revalidatePath("/admin/staff");
   return {};
 }
@@ -309,7 +325,7 @@ export async function revokeStaff(staffId: string): Promise<{ error?: string }> 
 async function staffOrNull(id: string, session: Session) {
   const user = await prisma.user.findFirst({
     where: { AND: [{ id }, await staffVisibleTo(session)] },
-    select: { id: true, role: true },
+    select: { id: true, name: true, role: true },
   });
   if (!user || (user.role !== "TEACHER" && user.role !== "ADMIN")) return null;
   return user;

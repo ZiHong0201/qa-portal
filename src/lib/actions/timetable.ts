@@ -6,7 +6,8 @@ import { canAssignCentre, requireAdmin, visibleCentreIds } from "@/lib/permissio
 import { prisma } from "@/lib/prisma";
 import { getGradeNames } from "@/lib/grades";
 import { getSubjectNames } from "@/lib/subjects";
-import { TIME_PATTERN } from "@/lib/timetable";
+import { TIME_PATTERN, WEEKDAYS_EN } from "@/lib/timetable";
+import { logActivity } from "@/lib/activity.server";
 import type { FormState } from "./auth";
 
 const optionalText = z
@@ -25,6 +26,11 @@ const slotSchema = z.object({
   teacher: optionalText,
   place: optionalText,
 });
+
+/** "Form 4 Physics on Monday 16:00-18:00", naming a class in the activity log. */
+function slotName(slot: { grade: string; subject: string; weekday: number; startTime: string; endTime: string }) {
+  return `${slot.grade} ${slot.subject} on ${WEEKDAYS_EN[slot.weekday]} ${slot.startTime}-${slot.endTime}`;
+}
 
 function refresh() {
   revalidatePath("/admin/timetable");
@@ -51,7 +57,8 @@ export async function createClassSlot(_prev: FormState, formData: FormData): Pro
     return { error: "Choose a centre from the list." };
   }
 
-  await prisma.classSlot.create({ data });
+  const created = await prisma.classSlot.create({ data });
+  await logActivity(session, "timetable.create", `Added ${slotName(created)} to the timetable`, created.id);
   refresh();
   return {};
 }
@@ -64,20 +71,23 @@ async function ownSlot(slotId: string) {
     prisma.classSlot.findUnique({ where: { id: slotId }, select: { centreId: true, isActive: true } }),
     visibleCentreIds(session),
   ]);
-  return slot && canAssignCentre(visible, slot.centreId) ? slot : null;
+  return slot && canAssignCentre(visible, slot.centreId) ? { ...slot, session } : null;
 }
 
 /** Pauses a class (a term break) or brings it back. */
 export async function toggleClassSlot(slotId: string): Promise<void> {
   const slot = await ownSlot(slotId);
   if (!slot) return;
-  await prisma.classSlot.update({ where: { id: slotId }, data: { isActive: !slot.isActive } });
+  const updated = await prisma.classSlot.update({ where: { id: slotId }, data: { isActive: !slot.isActive } });
+  await logActivity(slot.session, "timetable.update", `${updated.isActive ? "Resumed" : "Paused"} ${slotName(updated)}`, slotId);
   refresh();
 }
 
 /** Takes a class off the timetable for good. */
 export async function deleteClassSlot(slotId: string): Promise<void> {
-  if (!(await ownSlot(slotId))) return;
-  await prisma.classSlot.delete({ where: { id: slotId } });
+  const slot = await ownSlot(slotId);
+  if (!slot) return;
+  const deleted = await prisma.classSlot.delete({ where: { id: slotId } });
+  await logActivity(slot.session, "timetable.delete", `Removed ${slotName(deleted)} from the timetable`, slotId);
   refresh();
 }

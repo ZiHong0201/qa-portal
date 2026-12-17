@@ -19,6 +19,7 @@ import {
 } from "@/lib/answer-photos";
 import { photoDeleteAfter } from "@/lib/answer-photos.server";
 import type { FormState } from "./auth";
+import { logActivity } from "@/lib/activity.server";
 
 /**
  * The second of two answers to the same question, refused by the unique index
@@ -229,7 +230,10 @@ export async function reviewSubmission(submissionId: string, formData: FormData)
   // centres' answers.
   const submission = await prisma.submission.findFirst({
     where: { id: submissionId, student: await visibleStudentsWhere(session) },
-    include: { question: true },
+    include: {
+      question: { include: { questionSet: { select: { title: true } } } },
+      student: { select: { name: true } },
+    },
   });
   if (!submission) throw new Error("Submission not found");
   if (submission.status !== "PENDING") throw new Error("Already reviewed");
@@ -259,6 +263,15 @@ export async function reviewSubmission(submissionId: string, formData: FormData)
       data: { deleteAfter: photoDeleteAfter(markedAt) },
     }),
   ]);
+
+  await logActivity(
+    session,
+    decision === "APPROVED" ? "grading.approve" : "grading.reject",
+    decision === "APPROVED"
+      ? `Marked ${submission.student.name}'s answer in "${submission.question.questionSet.title}" (${points}/${submission.question.points})`
+      : `Marked ${submission.student.name}'s answer in "${submission.question.questionSet.title}" wrong (0/${submission.question.points})`,
+    submission.studentId
+  );
 
   // An approved answer grows the pet on the day it is marked, which is the
   // day the student learns it counted.

@@ -6,6 +6,7 @@ import { redirect } from "next/navigation";
 import { requireSetAccess, requireStaff, requireSubjectAccess } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { parseExamPaper } from "@/lib/exam-paper";
+import { logActivity } from "@/lib/activity.server";
 import type { FormState } from "./auth";
 
 
@@ -90,6 +91,7 @@ export async function createQuestionSet(
     },
   });
 
+  await logActivity(session, "set.create", `Created set "${set.title}" (${set.subject})`, set.id);
   revalidatePath("/admin/sets");
   redirect(`/admin/sets/${set.id}`);
 }
@@ -99,7 +101,7 @@ export async function updateQuestionSet(
   _prevState: FormState,
   formData: FormData
 ): Promise<FormState> {
-  const { set: existing } = await requireSetAccess(setId);
+  const { session, set: existing } = await requireSetAccess(setId);
   if (!existing) return { error: "Question set not found." };
 
   const parsed = setSchema.safeParse({
@@ -142,23 +144,36 @@ export async function updateQuestionSet(
     }),
   ]);
 
+  await logActivity(session, "set.update", `Edited set "${parsed.data.title}" (${parsed.data.subject})`, setId);
   revalidatePath("/admin/sets");
   revalidatePath(`/admin/sets/${setId}`);
   redirect(`/admin/sets/${setId}`);
 }
 
 export async function toggleQuestionSetActive(setId: string, isActive: boolean) {
-  const { set } = await requireSetAccess(setId);
+  const { session, set } = await requireSetAccess(setId);
   if (!set) return;
   await prisma.questionSet.update({ where: { id: setId }, data: { isActive } });
+  await logActivity(
+    session,
+    isActive ? "set.activate" : "set.deactivate",
+    `${isActive ? "Activated" : "Deactivated"} set "${set.title}" (${set.subject})`,
+    setId
+  );
   revalidatePath("/admin/sets");
   revalidatePath(`/admin/sets/${setId}`);
 }
 
 export async function toggleQuestionSetReleased(setId: string, isReleased: boolean) {
-  const { set } = await requireSetAccess(setId);
+  const { session, set } = await requireSetAccess(setId);
   if (!set) return;
   await prisma.questionSet.update({ where: { id: setId }, data: { isReleased } });
+  await logActivity(
+    session,
+    isReleased ? "set.release" : "set.unrelease",
+    `${isReleased ? "Released" : "Unreleased"} set "${set.title}" (${set.subject})`,
+    setId
+  );
   revalidatePath("/admin/sets");
   revalidatePath(`/admin/sets/${setId}`);
 }
@@ -210,7 +225,7 @@ export async function moveQuestionSet(
 }
 
 export async function deleteQuestionSet(setId: string) {
-  const { set } = await requireSetAccess(setId);
+  const { session, set } = await requireSetAccess(setId);
   if (!set) return;
 
   const count = await prisma.submission.count({ where: { question: { questionSetId: setId } } });
@@ -221,5 +236,6 @@ export async function deleteQuestionSet(setId: string) {
   }
 
   await prisma.questionSet.delete({ where: { id: setId } });
+  await logActivity(session, "set.delete", `Deleted set "${set.title}" (${set.subject})`, setId);
   revalidatePath("/admin/sets");
 }

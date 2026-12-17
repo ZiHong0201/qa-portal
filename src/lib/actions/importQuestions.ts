@@ -6,6 +6,7 @@ import { requireSetAccess } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { extractFromDocx, extractFromPdf, type ExtractedQuestion } from "@/lib/examImport";
 import type { FormState } from "./auth";
+import { logActivity } from "@/lib/activity.server";
 
 const MAX_FILE_SIZE = 30 * 1024 * 1024;
 
@@ -75,6 +76,12 @@ export async function importQuestionsFromFile(
     )
   );
 
+  await logActivity(
+    session,
+    "set.import",
+    `Imported ${extracted.length} questions from "${file.name}" into set "${set.title}"`,
+    setId
+  );
   revalidatePath(`/admin/sets/${setId}`);
   redirect(`/admin/sets/${setId}?imported=${extracted.length}`);
 }

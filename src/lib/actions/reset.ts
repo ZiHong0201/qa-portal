@@ -5,6 +5,7 @@ import { auth } from "@/auth";
 import { revalidatePath } from "next/cache";
 import { isSuperAdmin } from "@/lib/permissions";
 import { runReset } from "@/lib/reset.server";
+import { logActivity } from "@/lib/activity.server";
 
 /**
  * Resets the portal on request.
@@ -32,6 +33,12 @@ export async function resetPortalNow(
     scheduledFor: null,
     triggeredById: session.user.id,
   });
+  // Written after the reset, which leaves the activity log alone anyway.
+  await logActivity(
+    session,
+    "reset.run",
+    `Reset the portal: cleared ${counts.submissions.toLocaleString()} answers, ${counts.checkIns} check-ins and ${counts.redemptions} redemptions`
+  );
 
   revalidatePath("/admin", "layout");
   revalidatePath("/dashboard", "layout");

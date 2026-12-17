@@ -18,7 +18,11 @@ import {
 } from "@/lib/announcements";
 import type { FormState } from "./auth";
 import { parseCentreIds } from "@/lib/centres";
+import { logActivity } from "@/lib/activity.server";
 
+/** How a notice or pop-up is named in the activity log. */
+const quoted = (text: string) => `"${text.length > 60 ? `${text.slice(0, 60)}...` : text}"`;
+const popupName = (title: string | null) => (title ? `pop-up ${quoted(title)}` : "an untitled pop-up");
 
 // The ticker and the pop-ups share a scheduling window, so they share this.
 const windowSchema = z.object({
@@ -103,7 +107,7 @@ export async function createAnnouncement(
     return { error: CENTRE_KEPT_ERROR };
   }
 
-  await prisma.announcement.create({
+  const created = await prisma.announcement.create({
     data: {
       message: message.data,
       placement,
@@ -114,6 +118,7 @@ export async function createAnnouncement(
       centres: { create: centres.centreIds.map((centreId) => ({ centreId })) },
     },
   });
+  await logActivity(session, "announcement.create", `Posted announcement ${quoted(message.data)}`, created.id);
 
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
@@ -154,6 +159,7 @@ export async function updateAnnouncement(
       centres: { deleteMany: {}, create: centres.centreIds.map((centreId) => ({ centreId })) },
     },
   });
+  await logActivity(session, "announcement.update", `Edited announcement ${quoted(message.data)}`, id);
 
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
@@ -163,7 +169,13 @@ export async function updateAnnouncement(
 export async function toggleAnnouncementActive(id: string, isActive: boolean) {
   const session = await requireAdmin();
   if (!(await mayChange(session, "announcement", id))) return;
-  await prisma.announcement.update({ where: { id }, data: { isActive } });
+  const updated = await prisma.announcement.update({ where: { id }, data: { isActive } });
+  await logActivity(
+    session,
+    "announcement.update",
+    `${isActive ? "Switched on" : "Switched off"} announcement ${quoted(updated.message)}`,
+    id
+  );
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
 }
@@ -171,7 +183,8 @@ export async function toggleAnnouncementActive(id: string, isActive: boolean) {
 export async function deleteAnnouncement(id: string) {
   const session = await requireAdmin();
   if (!(await mayChange(session, "announcement", id))) return;
-  await prisma.announcement.delete({ where: { id } });
+  const deleted = await prisma.announcement.delete({ where: { id } });
+  await logActivity(session, "announcement.delete", `Deleted announcement ${quoted(deleted.message)}`, id);
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
 }
@@ -229,7 +242,7 @@ export async function createPopupAd(
   if (image.error) return { error: image.error };
   if (!image.url) return { error: "Please choose an image for the pop-up." };
 
-  await prisma.popupAd.create({
+  const created = await prisma.popupAd.create({
     data: {
       title: fields.data.title || null,
       linkUrl: fields.data.linkUrl || null,
@@ -242,6 +255,7 @@ export async function createPopupAd(
       centres: { create: centres.centreIds.map((centreId) => ({ centreId })) },
     },
   });
+  await logActivity(session, "popup.create", `Added ${popupName(created.title)}`, created.id);
 
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
@@ -281,7 +295,7 @@ export async function updatePopupAd(
   // Only bin the old file once the replacement is safely stored.
   if (image.url) await deletePopupImage(existing.imageUrl);
 
-  await prisma.popupAd.update({
+  const updated = await prisma.popupAd.update({
     where: { id },
     data: {
       title: fields.data.title || null,
@@ -294,6 +308,7 @@ export async function updatePopupAd(
       centres: { deleteMany: {}, create: centres.centreIds.map((centreId) => ({ centreId })) },
     },
   });
+  await logActivity(session, "popup.update", `Edited ${popupName(updated.title)}`, id);
 
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
@@ -303,7 +318,8 @@ export async function updatePopupAd(
 export async function togglePopupAdActive(id: string, isActive: boolean) {
   const session = await requireAdmin();
   if (!(await mayChange(session, "popup", id))) return;
-  await prisma.popupAd.update({ where: { id }, data: { isActive } });
+  const updated = await prisma.popupAd.update({ where: { id }, data: { isActive } });
+  await logActivity(session, "popup.update", `${isActive ? "Switched on" : "Switched off"} ${popupName(updated.title)}`, id);
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
 }
@@ -316,6 +332,7 @@ export async function deletePopupAd(id: string) {
 
   await prisma.popupAd.delete({ where: { id } });
   await deletePopupImage(ad.imageUrl);
+  await logActivity(session, "popup.delete", `Deleted ${popupName(ad.title)}`, id);
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
 }
@@ -325,10 +342,11 @@ export async function deletePopupAd(id: string) {
 // The same for every centre's login page, so the super admin's, as the
 // Feedback switch is. On with no row: see LOGIN_SWITCHES.
 export async function switchLoginContent(which: LoginSwitch, enabled: boolean) {
-  await requireSuperAdmin();
-  const { key } = LOGIN_SWITCHES[which];
+  const session = await requireSuperAdmin();
+  const { key, label } = LOGIN_SWITCHES[which];
   const value = enabled ? "true" : "false";
   await prisma.portalSetting.upsert({ where: { key }, create: { key, value }, update: { value } });
+  await logActivity(session, "announcement.switch", `Turned ${label.toLowerCase()} ${enabled ? "on" : "off"}`);
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
 }

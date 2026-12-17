@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { requireStaff, visibleStudentsWhere } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
+import { logActivity } from "@/lib/activity.server";
 
 /**
  * Clearing a student's answers so they can sit the work again.
@@ -82,6 +83,13 @@ export async function clearStudentAnswers(
       },
     }),
   ]);
+
+  await logActivity(
+    session,
+    "grading.reset",
+    `Cleared ${doomed.length} answer${doomed.length === 1 ? "" : "s"} by ${student.name} ${set ? `in "${set.title}"` : "in every set"} (${marksWithdrawn} marks withdrawn)`,
+    student.id
+  );
 
   revalidatePath(`/admin/students/${studentId}`);
   revalidatePath("/admin/students");

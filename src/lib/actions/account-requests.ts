@@ -7,6 +7,7 @@ import { canAssignCentre, requireStaff, visibleCentreIds } from "@/lib/permissio
 import { prisma } from "@/lib/prisma";
 import { type Result, authLang, resetLinkOrigin } from "@/lib/password.server";
 import { approveAccountRequest, rejectAccountRequest, requestAccount } from "@/lib/account-request.server";
+import { logActivity } from "@/lib/activity.server";
 
 const text = (v: FormDataEntryValue | null) => (typeof v === "string" ? v : "");
 
@@ -38,7 +39,7 @@ async function requireRequestAccess(requestId: string) {
 }
 
 export async function approveRequest(requestId: string, _prev: Result, formData: FormData): Promise<Result> {
-  const { visible } = await requireRequestAccess(requestId);
+  const { session, visible } = await requireRequestAccess(requestId);
   const centreId = text(formData.get("centreId")) || null;
   if (!canAssignCentre(visible, centreId)) {
     return { error: centreId === null ? "Select a centre." : "Select one of your centres." };
@@ -58,6 +59,13 @@ export async function approveRequest(requestId: string, _prev: Result, formData:
     resetLinkOrigin(h.get("host"), h.get("x-forwarded-proto"))
   );
   if ("error" in result) return result;
+  const made = await prisma.user.findUnique({ where: { id: result.studentId }, select: { name: true, email: true } });
+  await logActivity(
+    session,
+    "account-request.approve",
+    `Approved account request from ${made ? `${made.name} (${made.email})` : "a student"}`,
+    result.studentId
+  );
   // The approved row leaves the list, taking its form with it, so the
   // confirmation has to be the page's rather than the form's.
   revalidatePath("/admin/students");
@@ -67,8 +75,12 @@ export async function approveRequest(requestId: string, _prev: Result, formData:
 }
 
 export async function rejectRequest(requestId: string) {
-  await requireRequestAccess(requestId);
+  const { session } = await requireRequestAccess(requestId);
+  const request = await prisma.accountRequest.findUnique({ where: { id: requestId }, select: { name: true, email: true } });
   await rejectAccountRequest(requestId);
+  if (request) {
+    await logActivity(session, "account-request.reject", `Rejected account request from ${request.name} (${request.email})`, requestId);
+  }
   revalidatePath("/admin/students");
   revalidatePath("/admin/students/requests");
 }

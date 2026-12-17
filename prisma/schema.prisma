@@ -146,6 +146,12 @@ model User {
   // child like that, and staff can send the link again.
   verifiedAt DateTime?
 
+  // When the account last used the portal, kept to within a few minutes by
+  // the session check in src/auth.ts. The first use on a new Malaysian day
+  // also writes a "visit" row to ActivityLog, so the activity page can count
+  // who was on each day - sign-ins alone miss the many who stay signed in.
+  lastSeenAt DateTime?
+
   createdQuestionSets QuestionSet[] @relation("QuestionSetCreator")
   createdSimulations  Simulation[]  @relation("SimulationCreator")
   createdPastPapers   PastPaper[]   @relation("PastPaperCreator")
@@ -1550,4 +1556,26 @@ model Feedback {
 model PortalSetting {
   key   String @id
   value String
+}
+
+// What happened in the portal, for the super admin's page at /admin/activity:
+// sign-ins, each account's first visit of the day, and what staff changed.
+// The actor is copied in as plain columns rather than a relation, so the
+// record outlives a deleted account and still reads as it did. summary is
+// written for people ("Created set 'Ch 3 Waves'"); action is a fixed key
+// ("set.create") for filtering. Written by src/lib/activity.server.ts.
+model ActivityLog {
+  id        String   @id @default(cuid())
+  actorId   String?
+  actorName String
+  actorRole String
+  action    String
+  summary   String
+  targetId  String?
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([actorId, createdAt])
+  @@index([actorRole, createdAt])
+  @@index([action, createdAt])
 }

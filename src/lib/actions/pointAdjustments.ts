@@ -5,6 +5,7 @@ import { revalidatePath } from "next/cache";
 import { requireStudentAccess } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import type { FormState } from "./auth";
+import { logActivity } from "@/lib/activity.server";
 
 
 const adjustmentSchema = z.object({
@@ -40,6 +41,14 @@ export async function createPointAdjustment(
       createdById: session.user.id,
     },
   });
+
+  const { amount, reason } = parsed.data;
+  await logActivity(
+    session,
+    "points.create",
+    `Gave ${student.name} ${amount > 0 ? "+" : ""}${amount} points${reason ? ` (${reason})` : ""}`,
+    studentId
+  );
 
   revalidatePath(`/admin/students/${studentId}`);
   revalidatePath("/admin/students");

@@ -2,6 +2,7 @@ import NextAuth from "next-auth";
 import Credentials from "next-auth/providers/credentials";
 import { prisma } from "@/lib/prisma";
 import { checkPasswordThrottled } from "@/lib/login-limit.server";
+import { logLogin, noteSeen } from "@/lib/activity.server";
 import type { Role } from "@/generated/prisma/client";
 
 export const { handlers, auth, signIn, signOut, unstable_update: updateSession } = NextAuth({
@@ -24,6 +25,8 @@ export const { handlers, auth, signIn, signOut, unstable_update: updateSession }
         // Counts the attempt, and refuses every password while the account
         // is locked after too many wrong ones.
         if (!(await checkPasswordThrottled(user, password))) return null;
+
+        await logLogin(user);
 
         return {
           id: user.id,
@@ -50,9 +53,11 @@ export const { handlers, auth, signIn, signOut, unstable_update: updateSession }
       // updateSession is called) shows in the top bar straight away.
       const current = await prisma.user.findUnique({
         where: { id: token.id as string },
-        select: { role: true, name: true, email: true },
+        select: { role: true, name: true, email: true, lastSeenAt: true },
       });
       if (!current) return null;
+      // For the activity log: who was on, and on which days.
+      await noteSeen({ id: token.id as string, ...current });
       token.role = current.role;
       token.name = current.name;
       token.email = current.email;

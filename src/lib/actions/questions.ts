@@ -8,7 +8,13 @@ import { prisma } from "@/lib/prisma";
 import { saveDiagram, deleteDiagram } from "@/lib/uploads";
 import type { FormState } from "./auth";
 import { parseAnswerMode } from "@/lib/answer-photos";
+import { logActivity } from "@/lib/activity.server";
 
+/** The title of a question's set, for the activity log. */
+async function setTitle(setId: string): Promise<string> {
+  const set = await prisma.questionSet.findUnique({ where: { id: setId }, select: { title: true } });
+  return set?.title ?? "Unknown set";
+}
 
 const questionSchema = z.object({
   body: z.string().trim().min(1, "Question text is required").max(5000),
@@ -81,7 +87,7 @@ export async function createQuestion(
   const diagram = await parseDiagram(formData);
   if (diagram.error) return { error: diagram.error };
 
-  await prisma.question.create({
+  const question = await prisma.question.create({
     data: {
       body,
       points,
@@ -97,6 +103,7 @@ export async function createQuestion(
     },
   });
 
+  await logActivity(session, "question.create", `Added a question to set "${set.title}"`, question.id);
   revalidatePath(`/admin/sets/${setId}`);
   redirect(`/admin/sets/${setId}`);
 }
@@ -106,7 +113,7 @@ export async function updateQuestion(
   _prevState: FormState,
   formData: FormData
 ): Promise<FormState> {
-  const { question: existing } = await requireQuestionAccess(questionId);
+  const { session, question: existing } = await requireQuestionAccess(questionId);
   if (!existing) return { error: "Question not found." };
 
   const parsed = questionSchema.safeParse({
@@ -163,12 +170,18 @@ export async function updateQuestion(
     { timeout: 20000 }
   );
 
+  await logActivity(
+    session,
+    "question.update",
+    `Edited a question in set "${await setTitle(existing.questionSetId)}"`,
+    questionId
+  );
   revalidatePath(`/admin/sets/${existing.questionSetId}`);
   redirect(`/admin/sets/${existing.questionSetId}`);
 }
 
 export async function deleteQuestion(questionId: string) {
-  const { question } = await requireQuestionAccess(questionId);
+  const { session, question } = await requireQuestionAccess(questionId);
   if (!question) return;
 
   const count = await prisma.submission.count({ where: { questionId } });
@@ -189,16 +202,28 @@ export async function deleteQuestion(questionId: string) {
       await deleteDiagram(stem.diagramUrl);
     }
   }
+  await logActivity(
+    session,
+    "question.delete",
+    `Deleted a question from set "${await setTitle(question.questionSetId)}"`,
+    question.questionSetId
+  );
   revalidatePath(`/admin/sets/${question.questionSetId}`);
 }
 
 export async function toggleQuestionActive(questionId: string, isActive: boolean) {
-  const { question } = await requireQuestionAccess(questionId);
+  const { session, question } = await requireQuestionAccess(questionId);
   if (!question) return;
   await prisma.question.update({
     where: { id: questionId },
     data: { isActive },
   });
+  await logActivity(
+    session,
+    isActive ? "question.activate" : "question.deactivate",
+    `${isActive ? "Activated" : "Deactivated"} a question in set "${await setTitle(question.questionSetId)}"`,
+    questionId
+  );
   revalidatePath(`/admin/sets/${question.questionSetId}`);
 }
 
@@ -206,7 +231,7 @@ export async function toggleQuestionActive(questionId: string, isActive: boolean
 // it stays editable even after a question has submissions - explanations are
 // usually added *because* students got something wrong.
 export async function updateQuestionExplanation(questionId: string, formData: FormData) {
-  const { question } = await requireQuestionAccess(questionId);
+  const { session, question } = await requireQuestionAccess(questionId);
   if (!question) return;
 
   const explanation = (formData.get("explanation") as string | null)?.trim() || null;
@@ -218,5 +243,11 @@ export async function updateQuestionExplanation(questionId: string, formData: Fo
     where: { id: questionId },
     data: { explanation },
   });
+  await logActivity(
+    session,
+    "question.update",
+    `Edited a question's explanation in set "${await setTitle(question.questionSetId)}"`,
+    questionId
+  );
   revalidatePath(`/admin/sets/${question.questionSetId}`);
 }

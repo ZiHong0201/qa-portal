@@ -16,6 +16,7 @@ import {
   sendParentEmail,
   sendStudentWelcome,
 } from "@/lib/parents.server";
+import { logActivity } from "@/lib/activity.server";
 
 // Staff linking parents to a student, from the student's page or the
 // parent's (/admin/parents). Whoever may manage the student (their centre's
@@ -31,7 +32,7 @@ const page = (studentId: string) => `/admin/students/${studentId}`;
 
 /** Links a parent by email - making their account if there is none - and emails them. */
 export async function addParent(studentId: string, _prev: Result, formData: FormData): Promise<Result> {
-  const { student } = await requireStudentAccess(studentId);
+  const { session, student } = await requireStudentAccess(studentId);
   if (!student) return { error: "Student not found." };
   if (!mailConfigured()) return { error: `Email is not set up on the server (${MAIL_SETUP_HINT}).` };
 
@@ -49,6 +50,14 @@ export async function addParent(studentId: string, _prev: Result, formData: Form
     if (e instanceof ParentEmailTaken) return { error: (await parentEmailProblem(parent.email)) ?? "Try again." };
     throw e;
   }
+  await logActivity(
+    session,
+    "parent.create",
+    linked.created
+      ? `Made a parent account for ${parent.name} (${parent.email}) and linked ${student.name} to it`
+      : `Linked ${student.name} to parent ${parent.name} (${parent.email})`,
+    studentId
+  );
   revalidatePath(page(studentId));
   try {
     await sendParentEmail(linked.parentId, studentId, await origin());
@@ -65,9 +74,18 @@ export async function addParent(studentId: string, _prev: Result, formData: Form
 
 /** Takes the student off a parent's account. The parent's account stays, with any other children. */
 export async function unlinkParent(studentId: string, parentId: string): Promise<void> {
-  const { student } = await requireStudentAccess(studentId);
+  const { session, student } = await requireStudentAccess(studentId);
   if (!student) return;
-  await prisma.parentChild.deleteMany({ where: { studentId, parentId } });
+  const { count } = await prisma.parentChild.deleteMany({ where: { studentId, parentId } });
+  if (count > 0) {
+    const parent = await prisma.user.findUnique({ where: { id: parentId }, select: { name: true, email: true } });
+    await logActivity(
+      session,
+      "parent.unlink",
+      `Unlinked ${student.name} from parent ${parent ? `${parent.name} (${parent.email})` : "account"}`,
+      studentId
+    );
+  }
   revalidatePath(page(studentId));
   revalidatePath(`/admin/parents/${parentId}`);
 }
@@ -112,6 +130,7 @@ export async function removeParentAccount(parentId: string): Promise<Result> {
     return { error: "This parent also has a child at a centre you cannot see, so only an admin of both can remove the account." };
   }
   await removeParent(parentId);
+  await logActivity(session, "parent.delete", `Removed parent account ${parent.name} (${parent.email})`, parentId);
   revalidatePath("/admin/parents");
   for (const c of parent.children) revalidatePath(page(c.id));
   redirect("/admin/parents?removed=1");

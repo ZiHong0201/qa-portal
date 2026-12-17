@@ -65,6 +65,7 @@ export const ADMIN_ONLY_PREFIXES = [
   "/admin/announcements",
   "/admin/timetable",
   "/admin/master-data",
+  "/admin/activity",
   "/admin/reset",
   "/admin/staff",
   // Students may write about their teachers, and choosing testimonials for

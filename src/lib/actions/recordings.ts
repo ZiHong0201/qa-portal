@@ -6,6 +6,7 @@ import { isSuspended, suspendedError } from "@/lib/suspension";
 import { getUiLang } from "@/lib/i18n.server";
 import { rewardsText } from "@/lib/text/rewards";
 import { prisma } from "@/lib/prisma";
+import { logActivity } from "@/lib/activity.server";
 import { canEditSubject, editableSubjects, isAdmin, isStaff } from "@/lib/permissions";
 import {
   createUploadKey,
@@ -110,6 +111,16 @@ export async function uploadRecordingsCsv(
   });
   refresh();
   if (!result.ok) return { error: result.error ?? "The import failed." };
+  if (session) {
+    await logActivity(
+      session,
+      "recording.import",
+      `Imported recordings.csv for ${centre.name}: ${result.added} new, ${result.updated} updated${
+        result.skipped.length ? `, ${result.skipped.length} skipped` : ""
+      }`,
+      centre.id
+    );
+  }
   return {
     success: `Imported for ${centre.name}: ${result.added} new, ${result.updated} updated${
       result.skipped.length ? `, ${result.skipped.length} skipped` : ""
@@ -137,6 +148,15 @@ export async function updateRecordingPrices(
   }
 
   await saveRecordingPrices(centre.id, { latest, older });
+  const session = await auth();
+  if (session) {
+    await logActivity(
+      session,
+      "recording.update",
+      `Set recording prices for ${centre.name}: latest ${latest} points, older ${older}`,
+      centre.id
+    );
+  }
   refresh();
   return { success: `Saved: latest ${latest} points, older ${older}.` };
 }
@@ -149,14 +169,33 @@ export async function switchRecordings(centreId: string, on: boolean): Promise<v
   const centre = await adminCentre(centreId);
   if (!centre) throw new Error(ADMINS_ONLY);
   await setRecordingsEnabled(centre.id, on);
+  const session = await auth();
+  if (session) {
+    await logActivity(session, "recording.update", `Turned recordings ${on ? "on" : "off"} for ${centre.name}`, centre.id);
+  }
   refresh();
 }
 
 /** The switch on one recording: off hides it from every student. */
 export async function switchRecording(recordingId: string, on: boolean): Promise<void> {
-  const centres = await recordingCentresFor(await auth());
+  const session = await auth();
+  const centres = await recordingCentresFor(session);
   if (centres.length === 0) throw new Error(NOT_YOURS);
-  await setRecordingEnabled(recordingId, on, centres.map((c) => c.id));
+  const changed = await setRecordingEnabled(recordingId, on, centres.map((c) => c.id));
+  if (changed && session) {
+    const recording = await prisma.classRecording.findUnique({
+      where: { id: recordingId },
+      select: { lesson: true, grade: true, subject: true },
+    });
+    await logActivity(
+      session,
+      "recording.update",
+      `Turned ${on ? "on" : "off"} recording "${recording?.lesson ?? recordingId}"${
+        recording ? ` (${recording.grade} ${recording.subject})` : ""
+      }`,
+      recordingId
+    );
+  }
   refresh();
 }
 
@@ -188,6 +227,9 @@ export async function makeUploadKey(_prev: UploadKeyState, formData: FormData): 
   if (!teacher) return { error: `That teacher does not work at ${centre.name}.` };
 
   const key = await createUploadKey(teacher.id, centre.id);
+  if (session) {
+    await logActivity(session, "recording.create", `Made a recordings upload key for ${teacher.name} at ${centre.name}`, teacher.id);
+  }
   revalidatePath("/admin/recordings");
   return { key, teacher: teacher.name };
 }
@@ -206,7 +248,17 @@ export async function revokeKey(keyId: string): Promise<void> {
   if (!key || !centres.some((c) => c.id === key.centreId)) throw new Error(NOT_YOURS);
   const me = session?.user.id;
   if (!isAdmin(session) && key.teacherId !== me) throw new Error("You can only revoke your own key.");
-  await revokeUploadKey(keyId);
+  const revoked = await revokeUploadKey(keyId);
+  if (revoked && session) {
+    const teacher = await prisma.user.findUnique({ where: { id: key.teacherId }, select: { name: true } });
+    const centre = centres.find((c) => c.id === key.centreId);
+    await logActivity(
+      session,
+      "recording.delete",
+      `Revoked the recordings upload key of ${teacher?.name ?? "a teacher"}${centre ? ` at ${centre.name}` : ""}`,
+      keyId
+    );
+  }
   revalidatePath("/admin/recordings");
 }
 
@@ -288,11 +340,20 @@ export async function addRecordingLink(
     minutes,
     deletesOn,
   };
-  await prisma.classRecording.upsert({
+  const saved = await prisma.classRecording.upsert({
     where: { shareLink },
     create: { shareLink, ...data, uploadedById: session?.user.id ?? null },
     update: data,
+    select: { id: true },
   });
+  if (session) {
+    await logActivity(
+      session,
+      existing ? "recording.update" : "recording.create",
+      `${existing ? "Updated" : "Added"} recording "${lesson}" (${gradeRow.name} ${subjectRow.name}, ${day}) at ${centre.name}`,
+      saved.id
+    );
+  }
 
   refresh();
   return {

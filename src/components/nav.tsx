@@ -61,12 +61,13 @@ const ADMIN_LINKS: NavLink[] = [
   { href: "/admin/master-data", label: "Master Data" },
   { href: "/admin/staff", label: "Staff" },
   { href: "/admin/feedback", label: "Feedback" },
+  { href: "/admin/activity", label: "Activity" },
   { href: "/admin/reset", label: "Reset" },
   { href: "/dashboard/leaderboard", label: "Scoreboard" },
 ];
 
 // Change every centre at once, so the super admin's alone.
-const SUPER_ADMIN_HREFS = ["/admin/master-data", "/admin/reset"];
+const SUPER_ADMIN_HREFS = ["/admin/master-data", "/admin/activity", "/admin/reset"];
 
 export async function Nav() {
   const session = await auth();

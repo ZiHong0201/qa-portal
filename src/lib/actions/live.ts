@@ -6,6 +6,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { requireStaff } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
+import { logActivity } from "@/lib/activity.server";
 import { LEAD_IN_MS, LIVE_RETENTION_DAYS, SECONDS_CHOICES } from "@/lib/live";
 import type { FormState } from "./auth";
 
@@ -99,6 +100,12 @@ export async function createLiveQuiz(_prev: FormState, formData: FormData): Prom
     },
     select: { id: true },
   });
+  await logActivity(
+    session,
+    "live.create",
+    `Created live quiz "${set.title}" (${ids.length} question${ids.length === 1 ? "" : "s"})`,
+    quiz.id
+  );
 
   revalidatePath("/admin/live");
   redirect(`/admin/live/${quiz.id}`);
@@ -112,11 +119,11 @@ export async function createLiveQuiz(_prev: FormState, formData: FormData): Prom
  * showing when the button was pressed.
  */
 export async function nextQuestion(quizId: string, fromIndex: number) {
-  await requireStaff();
+  const session = await requireStaff();
 
   const quiz = await prisma.liveQuiz.findUnique({
     where: { id: quizId },
-    select: { questionIds: true, secondsPerQuestion: true },
+    select: { title: true, questionIds: true, secondsPerQuestion: true },
   });
   if (!quiz) return;
   const total = (JSON.parse(quiz.questionIds) as string[]).length;
@@ -126,7 +133,7 @@ export async function nextQuestion(quizId: string, fromIndex: number) {
   const startsAt = new Date(now + LEAD_IN_MS);
   const endsAt = new Date(startsAt.getTime() + quiz.secondsPerQuestion * 1000);
 
-  await prisma.liveQuiz.updateMany({
+  const { count } = await prisma.liveQuiz.updateMany({
     where: {
       id: quizId,
       currentIndex: fromIndex,
@@ -135,6 +142,10 @@ export async function nextQuestion(quizId: string, fromIndex: number) {
     },
     data: { status: "RUNNING", currentIndex: fromIndex + 1, startsAt, endsAt },
   });
+  // Only the move out of the lobby is logged - one row per game, not per question.
+  if (count === 1 && fromIndex === -1) {
+    await logActivity(session, "live.start", `Started live quiz "${quiz.title}"`, quizId);
+  }
 }
 
 /** Closes the open question now - everyone has answered, or the host is moving on. */
@@ -160,11 +171,15 @@ export async function closeQuestion(quizId: string, index: number, afterMs = 0) 
 }
 
 export async function finishQuiz(quizId: string) {
-  await requireStaff();
-  await prisma.liveQuiz.updateMany({
+  const session = await requireStaff();
+  const { count } = await prisma.liveQuiz.updateMany({
     where: { id: quizId, status: { not: "FINISHED" } },
     data: { status: "FINISHED", finishedAt: new Date() },
   });
+  if (count === 1) {
+    const quiz = await prisma.liveQuiz.findUnique({ where: { id: quizId }, select: { title: true } });
+    await logActivity(session, "live.end", `Ended live quiz "${quiz?.title ?? quizId}"`, quizId);
+  }
   revalidatePath("/admin/live");
 }
 
@@ -173,16 +188,31 @@ export async function finishQuiz(quizId: string) {
  * answers stop counting towards anything shown, and their token stops working.
  */
 export async function removePlayer(quizId: string, participantId: string) {
-  await requireStaff();
-  await prisma.liveParticipant.updateMany({
-    where: { id: participantId, quizId },
+  const session = await requireStaff();
+  const { count } = await prisma.liveParticipant.updateMany({
+    where: { id: participantId, quizId, removed: false },
     data: { removed: true },
   });
+  if (count === 1) {
+    const player = await prisma.liveParticipant.findUnique({
+      where: { id: participantId },
+      select: { name: true, quiz: { select: { title: true } } },
+    });
+    await logActivity(
+      session,
+      "live.remove",
+      `Removed player "${player?.name ?? "?"}" from live quiz "${player?.quiz.title ?? quizId}"`,
+      quizId
+    );
+  }
 }
 
 export async function deleteLiveQuiz(quizId: string) {
-  await requireStaff();
-  await prisma.liveQuiz.delete({ where: { id: quizId } }).catch(() => undefined);
+  const session = await requireStaff();
+  const deleted = await prisma.liveQuiz
+    .delete({ where: { id: quizId }, select: { title: true } })
+    .catch(() => undefined);
+  if (deleted) await logActivity(session, "live.delete", `Deleted live quiz "${deleted.title}"`, quizId);
   revalidatePath("/admin/live");
   redirect("/admin/live");
 }

@@ -6,6 +6,7 @@ import { redirect } from "next/navigation";
 import { requireSimulationAccess, requireStaff, requireSubjectAccess } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import type { FormState } from "./auth";
+import { logActivity } from "@/lib/activity.server";
 
 const httpsUrl = (label: string) =>
   z
@@ -69,7 +70,7 @@ export async function createSimulation(
   if (validationError) return { error: validationError };
   await requireSubjectAccess(parsed.data.subject);
 
-  await prisma.simulation.create({
+  const simulation = await prisma.simulation.create({
     data: {
       title: parsed.data.title,
       description: parsed.data.description || null,
@@ -83,6 +84,12 @@ export async function createSimulation(
     },
   });
 
+  await logActivity(
+    session,
+    "simulation.create",
+    `Added simulation "${simulation.title}" (${simulation.subject})`,
+    simulation.id
+  );
   revalidateLibrary();
   redirect(`/admin/simulations?subject=${encodeURIComponent(parsed.data.subject)}`);
 }
@@ -92,7 +99,7 @@ export async function updateSimulation(
   _prevState: FormState,
   formData: FormData
 ): Promise<FormState> {
-  const { simulation } = await requireSimulationAccess(simulationId);
+  const { session, simulation } = await requireSimulationAccess(simulationId);
   if (!simulation) return { error: "Simulation not found." };
 
   const parsed = parse(formData);
@@ -122,22 +129,40 @@ export async function updateSimulation(
     }),
   ]);
 
+  await logActivity(
+    session,
+    "simulation.update",
+    `Edited simulation "${parsed.data.title}" (${parsed.data.subject})`,
+    simulationId
+  );
   revalidateLibrary(simulationId);
   redirect(`/admin/simulations?subject=${encodeURIComponent(parsed.data.subject)}`);
 }
 
 export async function toggleSimulationActive(simulationId: string, isActive: boolean) {
-  const { simulation } = await requireSimulationAccess(simulationId);
+  const { session, simulation } = await requireSimulationAccess(simulationId);
   if (!simulation) return;
   await prisma.simulation.update({ where: { id: simulationId }, data: { isActive } });
+  await logActivity(
+    session,
+    isActive ? "simulation.activate" : "simulation.deactivate",
+    `${isActive ? "Activated" : "Deactivated"} simulation "${simulation.title}" (${simulation.subject})`,
+    simulationId
+  );
   revalidateLibrary(simulationId);
 }
 
 // Nothing hangs off a simulation - no answers, no marks - so unlike a
 // question set it can always be deleted outright.
 export async function deleteSimulation(simulationId: string) {
-  const { simulation } = await requireSimulationAccess(simulationId);
+  const { session, simulation } = await requireSimulationAccess(simulationId);
   if (!simulation) return;
   await prisma.simulation.delete({ where: { id: simulationId } });
+  await logActivity(
+    session,
+    "simulation.delete",
+    `Deleted simulation "${simulation.title}" (${simulation.subject})`,
+    simulationId
+  );
   revalidateLibrary(simulationId);
 }

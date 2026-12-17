@@ -10,6 +10,7 @@ import { dayKey } from "@/lib/check-in";
 import { ANSWERS_TO_UNLOCK, MAX_SCORE_PER_SECOND } from "@/lib/minigame";
 import { answeredToday, isMinigameEnabled, playToday, setMinigameEnabled } from "@/lib/minigame.server";
 import { requireSuperAdmin } from "@/lib/permissions";
+import { logActivity } from "@/lib/activity.server";
 import { minigameText } from "@/lib/text/minigame";
 
 export type MinigameActionResult = { ok: true } | { ok: false; error: string };
@@ -58,8 +59,9 @@ function isDuplicate(error: unknown): boolean {
 
 // The switch is the same for every centre, so it is the super admin's.
 export async function switchMinigame(enabled: boolean) {
-  await requireSuperAdmin();
+  const session = await requireSuperAdmin();
   await setMinigameEnabled(enabled);
+  await logActivity(session, "minigame.switch", enabled ? "Turned the daily game on" : "Turned the daily game off");
   // The menu link sits on every student page.
   revalidatePath("/dashboard", "layout");
   revalidatePath("/admin/master-data");
