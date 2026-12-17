@@ -1,6 +1,6 @@
 """Trace every past-year paper's builder calls and save each F5-chapter question as structured data.
 
-    py extract_f5.py <By Chapter/_build dir> <out.json>
+    py extract.py <By Chapter/_build dir> <out.json> [form: 4 or 5, default 5]
 """
 import os, sys, re, json, html, traceback
 
@@ -9,7 +9,8 @@ OUT = sys.argv[2]
 sys.path.insert(0, BUILD)
 import pylib  # noqa: E402
 
-CHAPTERS = {'F5C%d' % i for i in range(1, 8)}
+FORM = int(sys.argv[3]) if len(sys.argv) > 3 else 5
+CHAPTERS = {'F%dC%d' % (FORM, i) for i in range(1, 8)}
 
 
 def cell_texts(xml, cmap):

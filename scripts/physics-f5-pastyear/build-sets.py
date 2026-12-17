@@ -1,17 +1,34 @@
 """Pick 100 past-year K1 questions per Form 5 chapter (newest papers first), write 5 sets of 20 as JSON
 and draw one picture per question (diagrams + picture options labelled A-D).
 
-    py build_sets.py <f5raw.json> <existing.json> <out json> <picture dir>
+    py build-sets.py <raw.json> <existing.json> <out json> <picture dir> [form: 4 or 5, default 5]
+
+Form 4 sets go to Form 4 and Form 5 (SPM covers both), like the 2026 trial F4 chapter sets.
 """
 import os, re, sys, json, difflib, collections
 from PIL import Image, ImageDraw, ImageFont
 
 RAW, EXISTING, OUT, PICDIR = sys.argv[1:5]
+FORM = int(sys.argv[5]) if len(sys.argv) > 5 else 5
+GRADES = ['Form 5'] if FORM == 5 else ['Form 4', 'Form 5']
 os.makedirs(PICDIR, exist_ok=True)
 PER_CHAPTER, PER_SET = 100, 20
 
+CHAPTER_NAMES_F4 = {1: 'Measurement', 2: 'Force and Motion I', 3: 'Gravitation', 4: 'Heat', 5: 'Waves',
+                    6: 'Light and Optics'}
 CHAPTER_NAMES = {1: 'Force and Motion II', 2: 'Pressure', 3: 'Electricity', 4: 'Electromagnetism',
                  5: 'Electronics', 6: 'Nuclear Physics', 7: 'Quantum Physics'}
+SUBTOPICS_F4 = {
+    'F4C1.1': 'Physical Quantities', 'F4C1.2': 'Scientific Investigation', 'F4C2.1': 'Linear Motion',
+    'F4C2.2': 'Linear Motion Graphs', 'F4C2.3': 'Free Fall Motion', 'F4C2.4': 'Inertia', 'F4C2.5': 'Momentum',
+    'F4C2.6': 'Force', 'F4C2.7': 'Impulse and Impulsive Force', 'F4C2.8': 'Weight',
+    'F4C3.1': "Newton's Universal Law of Gravitation", 'F4C3.2': "Kepler's Laws", 'F4C3.3': 'Man-made Satellites',
+    'F4C4.1': 'Thermal Equilibrium', 'F4C4.2': 'Specific Heat Capacity', 'F4C4.3': 'Specific Latent Heat',
+    'F4C4.4': 'Gas Laws', 'F4C5.1': 'Fundamentals of Waves', 'F4C5.2': 'Damping and Resonance',
+    'F4C5.3': 'Reflection of Waves', 'F4C5.4': 'Refraction of Waves', 'F4C5.5': 'Diffraction of Waves',
+    'F4C5.6': 'Interference of Waves', 'F4C5.7': 'Electromagnetic Waves', 'F4C6.1': 'Refraction of Light',
+    'F4C6.2': 'Total Internal Reflection', 'F4C6.3': 'Image Formation by Lenses', 'F4C6.4': 'Thin Lens Formula',
+    'F4C6.5': 'Optical Instruments', 'F4C6.6': 'Image Formation by Spherical Mirrors'}
 SUBTOPICS = {
     'F5C1.1': 'Resultant Force', 'F5C1.2': 'Resolution of Forces', 'F5C1.3': 'Forces in Equilibrium',
     'F5C1.4': 'Elasticity', 'F5C2.1': 'Pressure in Liquids', 'F5C2.2': 'Atmospheric Pressure',
@@ -22,6 +39,8 @@ SUBTOPICS = {
     'F5C4.3': 'Transformer', 'F5C5.1': 'Electron', 'F5C5.2': 'Semiconductor Diode', 'F5C5.3': 'Transistor',
     'F5C6.1': 'Radioactive Decay', 'F5C6.2': 'Nuclear Energy', 'F5C7.1': 'Quantum Theory of Light',
     'F5C7.2': 'Photoelectric Effect', 'F5C7.3': "Einstein's Photoelectric Theory"}
+if FORM == 4:
+    CHAPTER_NAMES, SUBTOPICS = CHAPTER_NAMES_F4, SUBTOPICS_F4
 
 # ------------------------------------------------------------------ markup -> plain unicode
 SUP = dict(zip('0123456789+-−=()niax', '⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁼⁽⁾ⁿⁱᵃˣ'))
@@ -335,7 +354,7 @@ def main():
         chosen = []
         for s in sorted(bysub):
             chosen += bysub[s][:quota[s]]
-        print('F5C%d' % ch, 'candidates', len(cands), 'unique', len(uniq), 'recent', len(recent),
+        print('F%dC%d' % (FORM, ch), 'candidates', len(cands), 'unique', len(uniq), 'recent', len(recent),
               'quota', dict(sorted(quota.items())))
         # deal into 5 sets so each set covers the whole chapter, in subtopic order
         chosen.sort(key=lambda c: (c['sub'], order_key(c)))
@@ -347,7 +366,7 @@ def main():
             qs = []
             for i, c in enumerate(g):
                 pic = None
-                fn = 'f5c%d-s%d-q%02d.png' % (ch, k + 1, i + 1)
+                fn = 'f%dc%d-s%d-q%02d.png' % (FORM, ch, k + 1, i + 1)
                 if draw_picture(c['src'], c, os.path.join(PICDIR, fn)):
                     pic = fn
                 qs.append({'body': c['body'], 'options': c['options'], 'answer': c['answer'],
@@ -355,8 +374,8 @@ def main():
                            'diagram': pic, 'subtopic': c['sub'], 'source': '%s Q%d' % (c['paper'], c['q'])})
             years = sorted({year(c['paper']) for c in g})
             sets_out.append({
-                'grade': 'Form 5', 'chapter': ch,
-                'title': 'Physics Form 5 — Chapter %d: %s, Past Year Set %d' % (ch, CHAPTER_NAMES[ch], k + 1),
+                'grade': GRADES[0], 'grades': GRADES, 'chapter': ch,
+                'title': 'Physics Form %d — Chapter %d: %s, Past Year Set %d' % (FORM, ch, CHAPTER_NAMES[ch], k + 1),
                 'description': '20 SPM Paper 1 past-year questions (SPM and state trials, %s) on Chapter %d: %s, '
                                'covering %s.' % ('%d–%d' % (years[0], years[-1]) if len(years) > 1 else years[0],
                                                  ch, CHAPTER_NAMES[ch],

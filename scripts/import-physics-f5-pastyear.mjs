@@ -1,5 +1,8 @@
-// Adds 35 Form 5 Physics sets of SPM Paper 1 past-year questions: Chapters
-// 1-7, five sets of 20 per chapter (100 questions a chapter, 700 in all).
+// Adds Physics sets of SPM Paper 1 past-year questions, five sets of 20 per
+// chapter (100 questions a chapter):
+//   --form 5 (default): Form 5 Chapters 1-7, 35 sets for Form 5.
+//   --form 4: Form 4 Chapters 1-6, 30 sets for Form 4 and Form 5 (SPM covers
+//     both, like the 2026 trial F4 chapter sets).
 //
 // The questions come from the retyped past-year papers in
 // Tuition/PHYSICS F5/Past Year (AfterProcess/<paper>/_build/build.py), tagged
@@ -11,20 +14,21 @@
 // were left out. Each set covers the whole chapter in subtopic order. The
 // explanation is the paper's working line plus its source.
 //
-// Data: scripts/physics-f5-pastyear/form5.json. Pictures (the diagrams, and
-// picture options drawn as one picture labelled A-D):
-// assets/questions/physics-f5-pastyear/.
+// Data: scripts/physics-f<form>-pastyear/form<form>.json, made by
+// scripts/physics-f5-pastyear/extract.py and build-sets.py. Pictures (the
+// diagrams, and picture options drawn as one picture labelled A-D):
+// assets/questions/physics-f<form>-pastyear/.
 //
 // The sets go in unreleased, tagged Paper 1, at the top of the Physics list
 // in chapter order. A teacher releases them from the set's page.
 //
 // Pictures are uploaded to Vercel Blob (needs BLOB_READ_WRITE_TOKEN). For a
 // scratch database, pass --local-pictures: they are copied to
-// public/questions/physics-f5-pastyear/ and nothing is uploaded.
+// public/questions/physics-f<form>-pastyear/ and nothing is uploaded.
 //
 // Usage:
-//   node scripts/import-physics-f5-pastyear.mjs --dry-run
-//   node scripts/import-physics-f5-pastyear.mjs
+//   node scripts/import-physics-f5-pastyear.mjs --dry-run [--form 4]
+//   node scripts/import-physics-f5-pastyear.mjs [--form 4]
 import "dotenv/config";
 import fs from "fs";
 import path from "path";
@@ -35,13 +39,19 @@ import { put, del } from "@vercel/blob";
 
 const DRY_RUN = process.argv.includes("--dry-run");
 const LOCAL_PICTURES = process.argv.includes("--local-pictures");
+const formArg = process.argv.indexOf("--form");
+const FORM = formArg === -1 ? "5" : process.argv[formArg + 1];
+if (FORM !== "4" && FORM !== "5") throw new Error("--form must be 4 or 5.");
 
 const SUBJECT = "Physics";
 const POINTS = 10;
 const here = path.dirname(fileURLToPath(import.meta.url));
-const DATA = path.join(here, "physics-f5-pastyear", "form5.json");
-const PICTURE_DIR = path.join(here, "..", "assets", "questions", "physics-f5-pastyear");
-const LOCAL_DIR = path.join(here, "..", "public", "questions", "physics-f5-pastyear");
+const FOLDER = `physics-f${FORM}-pastyear`;
+const DATA = path.join(here, FOLDER, `form${FORM}.json`);
+const PICTURE_DIR = path.join(here, "..", "assets", "questions", FOLDER);
+const LOCAL_DIR = path.join(here, "..", "public", "questions", FOLDER);
+// form5.json has one grade per set; later data lists them.
+const gradesOf = (set) => set.grades ?? [set.grade];
 
 // ---- load and check -------------------------------------------------------
 
@@ -61,7 +71,7 @@ if (new Set(sources).size !== sources.length) throw new Error("A question is in 
 
 for (const set of sets) {
   const pics = set.questions.filter((q) => q.diagram).length;
-  console.log(`  ${set.grade}  ${set.title}: ${set.questions.length} questions, ${pics} with a picture`);
+  console.log(`  ${gradesOf(set).join(", ")}  ${set.title}: ${set.questions.length} questions, ${pics} with a picture`);
 }
 console.log(`\n${sets.length} sets, ${sources.length} questions.`);
 if (DRY_RUN) process.exit(0);
@@ -96,9 +106,9 @@ if (LOCAL_PICTURES) {
   fs.mkdirSync(LOCAL_DIR, { recursive: true });
   for (const p of pictures) {
     fs.copyFileSync(path.join(PICTURE_DIR, p), path.join(LOCAL_DIR, p));
-    urls.set(p, `/questions/physics-f5-pastyear/${p}`);
+    urls.set(p, `/questions/${FOLDER}/${p}`);
   }
-  console.log(`copied ${pictures.length} pictures to public/questions/physics-f5-pastyear/`);
+  console.log(`copied ${pictures.length} pictures to public/questions/${FOLDER}/`);
 } else {
   // A few at a time: 500 one-by-one uploads are slow, 500 at once can be refused.
   for (let i = 0; i < pictures.length; i += 8) {
@@ -133,10 +143,10 @@ for (const [k, set] of sets.entries()) {
             VALUES (?, ?, ?, ?, 1, 0, ?, 'P1', ?, ?, ?, 0)`,
       args: [setId, set.title, set.description ?? null, SUBJECT, first + k, iso(base), iso(base), createdById],
     },
-    {
+    ...gradesOf(set).map((grade) => ({
       sql: `INSERT INTO QuestionSetGrade (id, questionSetId, grade, createdAt) VALUES (?, ?, ?, ?)`,
-      args: [id(), setId, set.grade, iso(base)],
-    }
+      args: [id(), setId, grade, iso(base)],
+    }))
   );
   for (const [i, q] of set.questions.entries()) {
     const qid = id();
