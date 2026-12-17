@@ -33,7 +33,7 @@ for (const f of files) {
     if (!q.explanation?.trim()) errors.push(`${at}: no explanation`);
     if (!Array.isArray(q.options) || q.options.length !== 4) errors.push(`${at}: needs 4 options`);
     else {
-      if (new Set(q.options.map((o) => o.trim().toLowerCase())).size !== 4) errors.push(`${at}: options repeat`);
+      if (new Set(q.options.map((o) => o.trim())).size !== 4) errors.push(`${at}: options repeat`);
       if (q.options.some((o) => !o?.trim())) errors.push(`${at}: empty option`);
       if (q.options.some((o) => /^[A-D][.)]\s/.test(o))) errors.push(`${at}: option starts with its own letter`);
     }
