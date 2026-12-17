@@ -8,6 +8,7 @@ import { UpdateWatcher } from "@/components/update-watcher";
 import { UiLangProvider } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { getTheme } from "@/lib/theme.server";
+import { ThemeSync } from "@/components/theme-sync";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -48,6 +49,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <ThemeSync theme={theme} />
         <ServiceWorkerRegistrar />
         <UpdateWatcher />
         {/* Reads the search params, so it needs its own boundary or every
