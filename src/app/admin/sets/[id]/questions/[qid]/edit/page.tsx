@@ -23,6 +23,8 @@ export default async function EditQuestionPage({
   ]);
   if (!question || question.questionSetId !== id) notFound();
   if (!canEditSubject(editable, question.questionSet.subject)) redirect(`/admin/sets/${id}`);
+  // A part of a structured question is edited together with its siblings.
+  if (question.stemId) redirect(`/admin/sets/${id}/structured/${question.stemId}/edit`);
 
   const action = updateQuestion.bind(null, question.id);
 

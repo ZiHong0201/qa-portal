@@ -30,7 +30,10 @@ export default async function ReviewPage() {
   const pending = await prisma.submission.findMany({
     // A teacher marks their own centres' students; an admin marks everyone's.
     where: { status: "PENDING", student: await currentVisibleStudentsWhere() },
-    include: { question: true, student: true },
+    include: {
+      question: { include: { stem: { select: { body: true, diagramUrl: true } } } },
+      student: true,
+    },
     orderBy: { createdAt: "asc" },
   });
 
@@ -45,9 +48,36 @@ export default async function ReviewPage() {
               {/* Only the last line of the body: a reading-comprehension
                   question carries its whole passage, and the row is a summary,
                   not the paper. The stem is what identifies the question. */}
-              {s.student.name} · &ldquo;{stemOf(s.question.body)}&rdquo; · up to {s.question.points}{" "}
-              marks
+              {s.student.name} ·{" "}
+              {s.question.partLabel && (
+                <span className="font-semibold text-gray-700">{s.question.partLabel} </span>
+              )}
+              &ldquo;{stemOf(s.question.body)}&rdquo; · up to {s.question.points} marks
             </p>
+            {s.question.stem && (s.question.stem.diagramUrl || s.question.stem.body) && (
+              // The diagram the part refers to: a structured question's answer
+              // often only makes sense next to it ("label X on the diagram").
+              <details className="mt-2 text-sm">
+                <summary className="cursor-pointer text-sky-700">
+                  Show the question&apos;s intro and diagram
+                </summary>
+                <div className="mt-2 flex flex-col gap-2 rounded-md border border-sky-100 bg-sky-50/50 p-3">
+                  {s.question.stem.body && (
+                    <p className="whitespace-pre-wrap text-gray-700">{s.question.stem.body}</p>
+                  )}
+                  {s.question.stem.diagramUrl && (
+                    <a href={s.question.stem.diagramUrl} target="_blank" rel="noreferrer">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={s.question.stem.diagramUrl}
+                        alt="Diagram"
+                        className="max-h-64 w-auto max-w-full rounded-md border border-sky-200 bg-white"
+                      />
+                    </a>
+                  )}
+                </div>
+              </details>
+            )}
             <p className="my-3 whitespace-pre-wrap rounded-md bg-gray-50 p-3">{s.answerText}</p>
             {/* What the marking scheme wants. Without it a one-word answer is
                 unmarkable without going back to the PDF - the question body

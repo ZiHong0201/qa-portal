@@ -176,6 +176,15 @@ export async function deleteQuestion(questionId: string) {
 
   await prisma.question.delete({ where: { id: questionId } });
   await deleteDiagram(question.diagramUrl);
+  // The last part of a structured question takes its shared intro and
+  // diagram with it, rather than leaving a stem with nothing under it.
+  if (question.stemId) {
+    const left = await prisma.question.count({ where: { stemId: question.stemId } });
+    if (left === 0) {
+      const stem = await prisma.questionStem.delete({ where: { id: question.stemId } });
+      await deleteDiagram(stem.diagramUrl);
+    }
+  }
   revalidatePath(`/admin/sets/${question.questionSetId}`);
 }
 

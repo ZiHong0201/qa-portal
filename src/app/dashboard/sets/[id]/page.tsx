@@ -34,6 +34,7 @@ export default async function StudentSetPage({
         include: {
           choices: { orderBy: { order: "asc" } },
           submissions: { where: { studentId: userId } },
+          stem: { select: { body: true, diagramUrl: true } },
         },
       },
       grades: true,
@@ -59,6 +60,10 @@ export default async function StudentSetPage({
       // list of options with nothing to answer in.
       type: q.type,
       diagramUrl: q.diagramUrl,
+      // A part of a structured question: the shared intro and diagram go
+      // above every part, so no part is answered without the diagram.
+      stem: q.stem,
+      partLabel: q.partLabel,
       points: q.points,
       choices: q.choices.map((c) => ({ id: c.id, text: c.text })),
       submission: submission

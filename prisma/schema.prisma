@@ -455,6 +455,7 @@ model QuestionSet {
   createdById String
 
   questions Question[]
+  stems     QuestionStem[]
   grades    QuestionSetGrade[] // a set can be shared across multiple grades
 
   // Written Malay first, then English (see src/lib/bilingual.ts). Students
@@ -597,8 +598,36 @@ model Question {
   choices     Choice[]
   submissions Submission[]
 
+  // A part of a structured question (SPM Section A style): set when this
+  // question is one of several parts sharing a stem's intro and diagram.
+  // Each part is still an ordinary FREE_RESPONSE question, answered and
+  // marked on its own. partLabel is how the paper numbers it, e.g. "(a)(i)".
+  stem      QuestionStem? @relation(fields: [stemId], references: [id], onDelete: Cascade)
+  stemId    String?
+  partLabel String?
+
   // SQLite does not index foreign keys by itself, and a set's questions are
   // looked up by this on nearly every student page.
+  @@index([questionSetId])
+  @@index([stemId])
+}
+
+// The shared top of a structured question: the intro text and the diagram
+// that every part below it refers to. The parts are Questions with stemId
+// set; they sit together in the set because their createdAt values follow
+// one another (see src/lib/actions/structured.ts).
+model QuestionStem {
+  id         String   @id @default(cuid())
+  body       String   @default("")
+  diagramUrl String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  questionSet   QuestionSet @relation(fields: [questionSetId], references: [id], onDelete: Cascade)
+  questionSetId String
+
+  parts Question[]
+
   @@index([questionSetId])
 }
 

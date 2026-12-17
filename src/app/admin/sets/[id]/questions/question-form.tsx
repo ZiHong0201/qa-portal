@@ -193,7 +193,7 @@ export function QuestionForm({
   );
 }
 
-function DiagramField({ initialUrl }: { initialUrl: string | null }) {
+export function DiagramField({ initialUrl }: { initialUrl: string | null }) {
   const inputRef = useRef<HTMLInputElement>(null);
   const [previewUrl, setPreviewUrl] = useState<string | null>(initialUrl);
   const [fileName, setFileName] = useState<string | null>(null);

@@ -21,6 +21,10 @@ export type FlashcardQuestion = {
   body: string;
   type: "MULTIPLE_CHOICE" | "FREE_RESPONSE";
   diagramUrl: string | null;
+  /** The shared intro and diagram, when this card is a part of a structured question. */
+  stem?: { body: string; diagramUrl: string | null } | null;
+  /** How the paper numbers this part, e.g. "(a)(i)". */
+  partLabel?: string | null;
   points: number;
   choices: FlashcardChoice[];
   submission: { status: string; pointsAwarded: number; secondsTaken?: number | null } | null;
@@ -177,6 +181,7 @@ export function FlashcardDeck({
   // in English submits exactly what answering in BM would.
   const view = {
     body: pickBody(q.body, language),
+    stemBody: q.stem?.body ? pickBody(q.stem.body, language) : "",
     choices: q.choices.map((c) => ({ ...c, text: pickChoice(c.text, language) })),
     correctAnswerText: q.correctAnswerText && pickChoice(q.correctAnswerText, language),
     explanation: q.explanation && pickBody(q.explanation, language),
@@ -283,10 +288,36 @@ export function FlashcardDeck({
           {bilingual && <LanguageSwitch value={language} onChange={chooseLanguage} />}
         </div>
 
+        {q.stem && (
+          // The shared top of a structured question, repeated on each of its
+          // parts so the diagram is always in view while answering.
+          <div className="mb-3 border-b border-dashed border-sky-200 pb-3">
+            {view.stemBody && (
+              <QuestionText
+                text={view.stemBody}
+                className="mb-3 select-none text-gray-800"
+                {...blockingHandlers()}
+              />
+            )}
+            {q.stem.diagramUrl && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                {...blockingHandlers()}
+                src={q.stem.diagramUrl}
+                alt={t.diagramAlt}
+                className="max-w-full rounded-md border border-sky-200"
+              />
+            )}
+          </div>
+        )}
+
         {/* The question can't be selected or copied, so it can't be pasted
             into a chatbot either - the hidden note would show in the paste
             box and simply be deleted. A screenshot still gets round this;
             it's a speed bump, like the blocking on the answer form. */}
+        {q.partLabel && (
+          <p className="mb-1 text-sm font-bold text-sky-800">{q.partLabel}</p>
+        )}
         <QuestionText
           text={view.body}
           className="mb-3 select-none font-medium text-gray-900"
