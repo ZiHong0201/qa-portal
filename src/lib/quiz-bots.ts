@@ -1,6 +1,6 @@
 // Pure quiz-bot rules: which bots exist, the limits, and the shapes the chat
 // passes around. No Prisma, so client components can import it. Queries and
-// the Claude call live in quiz-bots.server.ts.
+// the question bank live in quiz-bots.server.ts.
 
 export type QuizBot = {
   slug: string;
@@ -37,17 +37,6 @@ export function quizBotsFor(subjects: string[], grade: string | null | undefined
   return QUIZ_BOTS.filter((b) => subjects.includes(b.subject) && botOpenToGrade(b, grade));
 }
 
-// The languages a student can have the bot ask in. "both" is English with
-// the Bahasa Melayu term in brackets after each key term.
-export const BOT_LANGUAGES = ["ms", "en", "both"] as const;
-export type BotLanguage = (typeof BOT_LANGUAGES)[number];
-
-/** The language asked for, if it is one; else the student's own question language. */
-export function botLanguage(requested: string | null | undefined, profile: string | null | undefined): BotLanguage {
-  const ok = (v: string | null | undefined): v is BotLanguage => BOT_LANGUAGES.includes(v as BotLanguage);
-  return ok(requested) ? requested : ok(profile) ? profile : "both";
-}
-
 // A correct answer is worth 1 mark - a tenth of a question in a set - and
 // marks stop for the day at the cap, across all bots together. Practice
 // carries on past it, unmarked: the cap is what keeps chatting all day from
@@ -55,12 +44,11 @@ export function botLanguage(requested: string | null | undefined, profile: strin
 export const BOT_MARKS_PER_CORRECT = 1;
 export const BOT_DAILY_MARK_CAP = 20;
 
-// Questions Claude may write for one student, per bot, per day. This is the
-// cost ceiling: once reached, the bot says goodbye until tomorrow.
+// Questions a bot hands one student per day. Once reached, the bot says
+// goodbye until tomorrow.
 export const BOT_DAILY_QUESTION_LIMIT = 60;
 
-// Questions written per Claude call. Small enough that a student who leaves
-// after two questions wastes little, large enough to keep the waits rare.
+// Questions handed out from the bank at a time.
 export const BOT_BATCH_SIZE = 5;
 
 /** A question as the browser sees it: never the answer before it is given. */
@@ -68,8 +56,10 @@ export type BotQuestionView = {
   id: string;
   topic: string | null;
   body: string;
-  /** A drawing that goes with the question, as SVG markup; shown as an image. */
+  /** A drawing Claude wrote as SVG markup, on older questions; shown as an image. */
   diagramSvg: string | null;
+  /** The real exam-paper diagram the question uses. */
+  diagramUrl: string | null;
   choices: string[];
 };
 
@@ -85,7 +75,7 @@ export type BotAnsweredView = BotQuestionView & {
 export type BotDayState = {
   /** Marks from every bot today, against BOT_DAILY_MARK_CAP. */
   marksToday: number;
-  /** Questions this bot has written today, against BOT_DAILY_QUESTION_LIMIT. */
+  /** Questions this bot has handed out today, against BOT_DAILY_QUESTION_LIMIT. */
   writtenToday: number;
   /** Answered today on this bot, oldest first - the chat so far. */
   answered: BotAnsweredView[];

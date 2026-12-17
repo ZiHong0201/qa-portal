@@ -865,10 +865,55 @@ model BotQuestion {
   pointsAwarded Int       @default(0)
   answeredAt    DateTime?
 
+  // A drawing from a real exam paper (a Question's diagramUrl) when the
+  // question came from the bank; diagramSvg is for the older Claude-written ones.
+  diagramUrl String?
+
+  // The BotBankQuestion this was served from. Lets the bank skip questions a
+  // student has already had. Null on the older Claude-written questions.
+  bankId String?
+
   createdAt DateTime @default(now())
 
   // Every bot page and every balance reads one student's rows.
   @@index([studentId, bot, day])
+  @@index([studentId, bankId])
+}
+
+// The questions the quiz bots ask. Each is a new question written in the
+// style of a real exam-paper question already in the portal (sourceId), and
+// reuses that question's real diagram when it has one, so no Claude call is
+// made while a student waits. Loaded from scripts/bot-bank/<bot>/*.json by
+// scripts/import-bot-bank.mjs.
+model BotBankQuestion {
+  id String @id @default(cuid())
+
+  // Its place in the bank files, e.g. "physics/F4C1/07". A re-import updates
+  // the row with this ref instead of adding a copy.
+  ref String @unique
+
+  bot     String // a QUIZ_BOTS slug
+  chapter String // a chapterKey(): "Form 4|1"
+
+  // The exam question it was modelled on, kept for checking it against.
+  sourceId String?
+
+  topic        String?
+  body         String
+  choices      String // JSON array of 4 option texts; the right one at correctIndex
+  correctIndex Int
+  explanation  String
+  // The source question's diagram, when the new question uses it.
+  diagramUrl   String?
+
+  // Off: no longer handed out (a wrong key found later, say). Rows are kept
+  // so past answers still make sense.
+  active Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([bot, chapter])
 }
 
 // ---------------------------------------------------------------------------

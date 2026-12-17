@@ -8,7 +8,6 @@ import {
   BOT_DAILY_QUESTION_LIMIT,
   type BotAnsweredView,
   type BotDayState,
-  type BotLanguage,
   type BotQuestionView,
   type QuizBot,
 } from "@/lib/quiz-bots";
@@ -46,7 +45,16 @@ function QuestionBody({ q, alt }: { q: BotQuestionView; alt: string }) {
     <>
       {q.topic && <p className="mb-1 text-xs font-semibold text-sky-600">{q.topic}</p>}
       <p className="whitespace-pre-line">{q.body}</p>
-      {q.diagramSvg && (
+      {q.diagramUrl && (
+        // The real exam-paper drawing the question is built on.
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={q.diagramUrl}
+          alt={alt}
+          className="mt-2 w-full max-w-md rounded-lg border border-gray-200 bg-white"
+        />
+      )}
+      {!q.diagramUrl && q.diagramSvg && (
         // Shown as an image on purpose: an SVG inside <img> cannot run
         // script or fetch anything, whatever Claude wrote into it. It is a
         // data URL, which next/image has nothing to optimise.
@@ -83,78 +91,63 @@ function AnsweredExchange({ q, emoji, t }: { q: BotAnsweredView; emoji: string; 
           {q.correct ? t.right(q.pointsAwarded) : t.wrong(LETTERS[q.correctIndex])}
           {q.correct && q.pointsAwarded === 0 && <span className="font-normal text-gray-500">{t.capReached}</span>}
         </p>
-        <p className="mt-1 text-gray-700">{q.explanation}</p>
+        <p className="mt-1 whitespace-pre-line text-gray-700">{q.explanation}</p>
       </BotBubble>
     </>
   );
 }
 
 /**
- * Picks what to revise and the language to be asked in. Changing either
- * opens that chapter-and-language's own conversation, carried in the address
- * so a reload or a shared link lands on the same one.
+ * Picks the chapter to revise. Each chapter is its own conversation, carried
+ * in the address so a reload or a shared link lands on the same one.
  */
-function QuizPickers({
+function ChapterPicker({
   chapters,
+  readyChapters,
   chapterKey,
-  language,
   t,
   disabled,
 }: {
   chapters: ChapterOption[];
+  /** Chapters with questions to ask; the rest are marked as coming soon. */
+  readyChapters: string[];
   chapterKey: string | null;
-  language: BotLanguage;
   t: Text;
   disabled: boolean;
 }) {
   const router = useRouter();
   const pathname = usePathname();
   const forms = [...new Set(chapters.map((c) => c.form))];
-  const go = (chapter: string | null, lang: BotLanguage) => {
+  const go = (chapter: string | null) => {
     const query = new URLSearchParams();
     if (chapter) query.set("chapter", chapter);
-    query.set("qlang", lang);
-    router.push(`${pathname}?${query}`);
+    router.push(query.size ? `${pathname}?${query}` : pathname);
   };
   const select = "min-w-0 flex-1 rounded-lg border border-gray-300 bg-white px-2 py-1.5 text-sm disabled:opacity-60";
 
+  if (chapters.length === 0) return null;
   return (
-    <div className="flex flex-col gap-2 border-b border-sky-100 bg-white px-4 py-2 text-sm sm:flex-row sm:items-center sm:gap-4">
-      {chapters.length > 0 && (
-        <label className="flex min-w-0 flex-1 items-center gap-2">
-          <span className="w-16 shrink-0 font-medium text-gray-600 sm:w-auto">{t.chapterLabel}</span>
-          <select
-            value={chapterKey ?? ""}
-            disabled={disabled}
-            onChange={(e) => go(e.target.value || null, language)}
-            className={select}
-          >
-            <option value="">{t.mixed}</option>
-            {forms.map((form) => (
-              <optgroup key={form} label={form}>
-                {chapters
-                  .filter((c) => c.form === form)
-                  .map((c) => (
-                    <option key={c.key} value={c.key}>
-                      {t.chapterOption(c.number, c.en, c.ms)}
-                    </option>
-                  ))}
-              </optgroup>
-            ))}
-          </select>
-        </label>
-      )}
-      <label className="flex items-center gap-2 sm:w-56">
-        <span className="w-16 shrink-0 font-medium text-gray-600 sm:w-auto">{t.languageLabel}</span>
+    <div className="flex border-b border-sky-100 bg-white px-4 py-2 text-sm">
+      <label className="flex min-w-0 flex-1 items-center gap-2">
+        <span className="w-16 shrink-0 font-medium text-gray-600 sm:w-auto">{t.chapterLabel}</span>
         <select
-          value={language}
+          value={chapterKey ?? ""}
           disabled={disabled}
-          onChange={(e) => go(chapterKey, e.target.value as BotLanguage)}
+          onChange={(e) => go(e.target.value || null)}
           className={select}
         >
-          <option value="ms">{t.languageMs}</option>
-          <option value="en">{t.languageEn}</option>
-          <option value="both">{t.languageBoth}</option>
+          <option value="">{t.mixed}</option>
+          {forms.map((form) => (
+            <optgroup key={form} label={form}>
+              {chapters
+                .filter((c) => c.form === form)
+                .map((c) => (
+                  <option key={c.key} value={c.key}>
+                    {t.chapterOption(c.number, c.en, c.ms) + (readyChapters.includes(c.key) ? "" : t.comingSoon)}
+                  </option>
+                ))}
+            </optgroup>
+          ))}
         </select>
       </label>
     </div>
@@ -164,16 +157,16 @@ function QuizPickers({
 export function BotChat({
   bot,
   chapters,
+  readyChapters,
   chapterKey,
-  language,
   initial,
 }: {
   bot: QuizBot;
   chapters: ChapterOption[];
+  /** Chapters with questions to ask, as chapter keys. */
+  readyChapters: string[];
   /** The chapter being revised; null for the mixed quiz. */
   chapterKey: string | null;
-  /** The language the questions are asked in. */
-  language: BotLanguage;
   initial: BotDayState;
 }) {
   const t = botText[useUiLang()];
@@ -195,7 +188,7 @@ export function BotChat({
     setError(null);
     setJustAnswered(false);
     startFetch(async () => {
-      const result = await nextBotQuestion(bot.slug, chapterKey, language);
+      const result = await nextBotQuestion(bot.slug, chapterKey);
       if (result.error) setError(result.error);
       else if (result.limitReached) setLimitReached(true);
       else if (result.question) setPending(result.question);
@@ -207,12 +200,12 @@ export function BotChat({
     if (asked.current || pending || limitReached) return;
     asked.current = true;
     startFetch(async () => {
-      const result = await nextBotQuestion(bot.slug, chapterKey, language);
+      const result = await nextBotQuestion(bot.slug, chapterKey);
       if (result.error) setError(result.error);
       else if (result.limitReached) setLimitReached(true);
       else if (result.question) setPending(result.question);
     });
-  }, [bot.slug, chapterKey, language, pending, limitReached]);
+  }, [bot.slug, chapterKey, pending, limitReached]);
 
   // Keep the newest message in view by scrolling the chat box itself, not
   // the page: the box has a fixed height however long the conversation gets.
@@ -273,10 +266,10 @@ export function BotChat({
       </header>
 
       <div className="shrink-0">
-        <QuizPickers
+        <ChapterPicker
           chapters={chapters}
+          readyChapters={readyChapters}
           chapterKey={chapterKey}
-          language={language}
           t={t}
           disabled={fetching || answering}
         />

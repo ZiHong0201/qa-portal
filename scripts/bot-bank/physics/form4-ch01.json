@@ -1,0 +1,616 @@
+{
+  "bot": "physics",
+  "chapter": "Form 4|1",
+  "questions": [
+    {
+      "id": "01",
+      "source": "cmtva8wl00001p8wkf9fzm5tv",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which statement describes a base quantity?",
+      "choices": [
+        "A physical quantity that cannot be defined in terms of other physical quantities",
+        "A physical quantity that has magnitude only",
+        "A physical quantity made by multiplying or dividing other quantities",
+        "A physical quantity that has both magnitude and direction"
+      ],
+      "answer": "A",
+      "explanation": "Base quantities such as length, mass and time stand on their own. Quantities built from them are derived; magnitude and direction are about scalars and vectors, a separate idea.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "cmtva8wuz0006p8wkugtmrpz8",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which of the following is NOT a derived unit?",
+      "choices": ["Newton", "Pascal", "Kelvin", "Watt"],
+      "answer": "C",
+      "explanation": "The kelvin is the base unit of temperature. The newton, pascal and watt are all built from base units (for example 1 N = 1 kg m s⁻²).",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "cmtva8ydr000gp8wk376b65sk",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which physical quantity is a derived quantity?",
+      "choices": ["Electric current", "Mass", "Acceleration", "Temperature"],
+      "answer": "C",
+      "explanation": "Acceleration is change in velocity divided by time, so it is built from length and time. Electric current, mass and temperature are base quantities.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "cmtva8z7k000lp8wkbz89cgg6",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which of the following is the unit of a base quantity?",
+      "choices": ["Watt", "Coulomb", "Ampere", "Pascal"],
+      "answer": "C",
+      "explanation": "The ampere is the base unit of electric current. The watt, coulomb and pascal are derived units.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "cmtva8zhq000qp8wkihytq2dh",
+      "topic": "1.2 Scientific Investigation",
+      "question": "Which variable is usually plotted on the y-axis of a graph?",
+      "choices": ["Manipulated variable", "Responding variable", "Constant variable", "The time taken to do the experiment"],
+      "answer": "B",
+      "explanation": "The responding variable goes on the y-axis because it changes in response to the manipulated variable, which goes on the x-axis.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "cmtva8zzu000up8wk8tqtx8xy",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which of the following is NOT a base quantity?",
+      "choices": ["Length", "Luminous intensity", "Amount of substance", "Weight"],
+      "answer": "D",
+      "explanation": "Weight is a force (mass × gravitational acceleration), so it is derived. Length, luminous intensity and amount of substance are among the seven base quantities.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "cmtva909f000zp8wk2h1ao1te",
+      "topic": "1.1 Physical Quantities",
+      "question": "A trolley of mass 2.0 kg is pushed 6.0 m to the east in 3.0 s. Which of these is a vector quantity?",
+      "choices": ["Mass, 2.0 kg", "Time, 3.0 s", "Displacement, 6.0 m to the east", "Temperature of the trolley"],
+      "answer": "C",
+      "explanation": "Displacement has a size (6.0 m) and a direction (east), so it is a vector. Mass, time and temperature have size only, so they are scalars.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "cmtva90j70014p8wk36bt2hw9",
+      "topic": "1.1 Physical Quantities",
+      "question": "Length, mass, time and electric current are all which type of physical quantity?",
+      "choices": ["Base quantities", "Derived quantities", "Vector quantities", "Quantities with no unit"],
+      "answer": "A",
+      "explanation": "All four are among the seven base quantities, which cannot be broken down into other quantities.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "cmtvabtxb000aygwkz8g2k6bo",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which physical quantity is matched with its correct SI unit?",
+      "choices": ["Volume – m²", "Acceleration – m s⁻²", "Density – kg m⁻²", "Speed – m s⁻²"],
+      "answer": "B",
+      "explanation": "Acceleration is velocity (m s⁻¹) divided by time (s), giving m s⁻². Volume is m³, density is kg m⁻³ and speed is m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "7ce7e412-3b86-4269-b8cc-0de765f6d8ba",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which of the following is a physical quantity?",
+      "choices": ["The colour of a car", "The mass of a car", "The beauty of a car", "The brand of a car"],
+      "answer": "B",
+      "explanation": "A physical quantity can be measured and given a number and a unit. Mass can be measured in kilograms; colour, beauty and brand cannot be measured this way.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "18273b21-1ab9-4b3b-8c07-3800bbd9c6c4",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which of the following is a base quantity?",
+      "choices": ["Energy", "Power", "Amount of substance", "Momentum"],
+      "answer": "C",
+      "explanation": "Amount of substance (unit: mole) is a base quantity. Energy, power and momentum are all built from mass, length and time.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "b8fb7fd1-b876-4fec-a119-31f1db419973",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which base quantity is matched with its correct SI unit?",
+      "choices": [
+        "Electric current – ampere",
+        "Mass – milligram",
+        "Temperature – degree Celsius",
+        "Length – kilometre"
+      ],
+      "answer": "A",
+      "explanation": "The SI unit of current is the ampere. The SI units of mass, temperature and length are the kilogram, kelvin and metre.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "ca9e8136-57cc-4f87-be8a-c0f337ab09b8",
+      "topic": "1.1 Physical Quantities",
+      "question": "Velocity is displacement divided by time. What is the unit of velocity in terms of base units?",
+      "choices": ["m s", "m s⁻¹", "m s⁻²", "m² s⁻¹"],
+      "answer": "B",
+      "explanation": "Displacement is in m and time is in s, so velocity is m ÷ s = m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "6f9dd8ff-24cc-4c9d-9424-4e388271a2c4",
+      "topic": "1.1 Physical Quantities",
+      "question": "Work done is force × displacement. What is the joule, J, in terms of base units?",
+      "choices": ["kg m s⁻²", "kg m² s⁻¹", "kg m² s⁻²", "kg m⁻¹ s⁻²"],
+      "answer": "C",
+      "explanation": "Force is kg m s⁻²; multiplying by displacement (m) gives kg m² s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "9f82ee17-b0fe-459c-b158-f41ddb67978d",
+      "topic": "1.1 Physical Quantities",
+      "question": "Density is mass per unit volume. What is the SI unit of density in terms of base units?",
+      "choices": ["kg m⁻³", "kg m³", "kg m⁻²", "g cm⁻³"],
+      "answer": "A",
+      "explanation": "Mass (kg) divided by volume (m³) gives kg m⁻³. g cm⁻³ is a unit of density too, but it is not the SI unit.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "f7b7aa46-c34b-4a6e-a09a-6bcdc26b8c59",
+      "topic": "1.1 Physical Quantities",
+      "question": "The diagram shows a rectangular block.\n\nWhat is the volume of the block in m³?",
+      "choices": ["4.0 × 10⁻⁵ m³", "4.0 × 10⁻³ m³", "4.0 × 10⁻² m³", "40 m³"],
+      "answer": "A",
+      "explanation": "Volume = 5 cm × 4 cm × 2 cm = 40 cm³. Since 1 cm³ = 10⁻⁶ m³, that is 40 × 10⁻⁶ = 4.0 × 10⁻⁵ m³.",
+      "diagram": true
+    },
+    {
+      "id": "17",
+      "source": "f7b7aa46-c34b-4a6e-a09a-6bcdc26b8c59",
+      "topic": "1.1 Physical Quantities",
+      "question": "The diagram shows a rectangular block.\n\nWhat is the density of the block in g cm⁻³?",
+      "choices": ["0.33 g cm⁻³", "3.0 g cm⁻³", "30 g cm⁻³", "4800 g cm⁻³"],
+      "answer": "B",
+      "explanation": "Volume = 5 × 4 × 2 = 40 cm³. Density = mass ÷ volume = 120 g ÷ 40 cm³ = 3.0 g cm⁻³.",
+      "diagram": true
+    },
+    {
+      "id": "18",
+      "source": "71eb1785-51dc-4fa9-bf58-3d9f6b621403",
+      "topic": "1.1 Physical Quantities",
+      "question": "The diagram shows the reading on a milliammeter.\n\nWhat is the reading?",
+      "choices": ["25 mA", "250 mA", "2.5 mA", "2500 mA"],
+      "answer": "B",
+      "explanation": "The pointer is halfway between the 200 and 300 marks, so the reading is 250 mA.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "71eb1785-51dc-4fa9-bf58-3d9f6b621403",
+      "topic": "1.1 Physical Quantities",
+      "question": "The diagram shows the reading on a milliammeter.\n\nWhat is the reading in microamperes (μA)?",
+      "choices": ["2.5 × 10² μA", "2.5 × 10³ μA", "2.5 × 10⁵ μA", "2.5 × 10⁻⁴ μA"],
+      "answer": "C",
+      "explanation": "The reading is 250 mA = 0.25 A. Since 1 A = 10⁶ μA, 0.25 A = 2.5 × 10⁵ μA.",
+      "diagram": true
+    },
+    {
+      "id": "20",
+      "source": "6ae9b6bb-5c3e-4547-b26b-0c1ba9928871",
+      "topic": "1.1 Physical Quantities",
+      "question": "The diagram shows a stack of 100 sheets of paper measured with a ruler.\n\nWhat is the thickness of the whole stack?",
+      "choices": ["1.8 cm", "0.8 cm", "8.0 cm", "0.08 cm"],
+      "answer": "B",
+      "explanation": "The stack starts at the 1.0 cm mark and ends at the 1.8 cm mark, so it is 1.8 − 1.0 = 0.8 cm thick. Reading 1.8 cm forgets that it does not start at zero.",
+      "diagram": true
+    },
+    {
+      "id": "21",
+      "source": "6ae9b6bb-5c3e-4547-b26b-0c1ba9928871",
+      "topic": "1.1 Physical Quantities",
+      "question": "The diagram shows a stack of 100 sheets of paper measured with a ruler.\n\nHow thick would a stack of 200 of the same sheets be, in metres?",
+      "choices": ["1.6 × 10⁻² m", "1.6 × 10⁻³ m", "3.6 × 10⁻² m", "8.0 × 10⁻³ m"],
+      "answer": "A",
+      "explanation": "100 sheets are 1.8 − 1.0 = 0.8 cm thick, so 200 sheets are 1.6 cm = 1.6 × 10⁻² m.",
+      "diagram": true
+    },
+    {
+      "id": "22",
+      "source": "8534eeee-2d0e-413f-8528-724d1981aa33",
+      "topic": "1.1 Physical Quantities",
+      "question": "The diameter of a strand of hair is 80 μm. What is this diameter in metres?",
+      "choices": ["8.0 × 10⁻⁵ m", "8.0 × 10⁻⁷ m", "8.0 × 10⁻² m", "8.0 × 10⁻³ m"],
+      "answer": "A",
+      "explanation": "1 μm = 10⁻⁶ m, so 80 μm = 80 × 10⁻⁶ m = 8.0 × 10⁻⁵ m.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "a9feffc9-b881-4051-a661-fb45e9445aec",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which prefix is matched with its correct value?",
+      "choices": ["milli (m) – 10⁻⁶", "centi (c) – 10⁻²", "giga (G) – 10⁶", "kilo (k) – 10²"],
+      "answer": "B",
+      "explanation": "centi = 10⁻². milli is 10⁻³, giga is 10⁹ and kilo is 10³.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "451c31e7-8009-4c29-bf45-db5da26cfc73",
+      "topic": "1.1 Physical Quantities",
+      "question": "A train travels at 30 m s⁻¹. What is its speed in km h⁻¹?",
+      "choices": ["8.3 km h⁻¹", "30 km h⁻¹", "108 km h⁻¹", "1800 km h⁻¹"],
+      "answer": "C",
+      "explanation": "In one hour (3600 s) the train covers 30 × 3600 = 108 000 m = 108 km, so its speed is 108 km h⁻¹. A quick rule: multiply m s⁻¹ by 3.6.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "23579bba-fd2c-45c7-a1c5-f9001d44997a",
+      "topic": "1.1 Physical Quantities",
+      "question": "What is a scalar quantity?",
+      "choices": [
+        "A quantity that has magnitude only",
+        "A quantity that has both magnitude and direction",
+        "A quantity that has direction only",
+        "A quantity that has no unit"
+      ],
+      "answer": "A",
+      "explanation": "A scalar such as mass or time has a size only. A quantity with both size and direction is a vector.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "392005d2-b096-4d0f-bc47-906da6ac2a58",
+      "topic": "1.1 Physical Quantities",
+      "question": "The diagram shows Ali walking from P to Q and then from Q to R. He then walks straight from R back to P.\n\nWhat are his total distance travelled and his displacement?",
+      "choices": [
+        "Distance: 120 m | Displacement: 0 m",
+        "Distance: 70 m | Displacement: 50 m",
+        "Distance: 120 m | Displacement: 50 m",
+        "Distance: 0 m | Displacement: 120 m"
+      ],
+      "answer": "A",
+      "explanation": "R to P is the hypotenuse: √(30² + 40²) = 50 m, so the distance is 30 + 40 + 50 = 120 m. He ends where he started, so his displacement is 0 m.",
+      "diagram": true
+    },
+    {
+      "id": "27",
+      "source": "c9da64ff-83d6-4cdf-a5bd-a37850d8feeb",
+      "topic": "1.1 Physical Quantities",
+      "question": "A girl swims two lengths of a 50 m pool and finishes where she started. Which of the following is correct?",
+      "choices": [
+        "Distance: 100 m | Displacement: 0 m",
+        "Distance: 50 m | Displacement: 0 m",
+        "Distance: 100 m | Displacement: 100 m",
+        "Distance: 0 m | Displacement: 100 m"
+      ],
+      "answer": "A",
+      "explanation": "Distance is the total path, 50 + 50 = 100 m. Displacement is from start to finish in a straight line, and she ends at the start, so it is 0 m.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "2dc21864-6b4d-4c11-be13-ce965a231ed0",
+      "topic": "1.1 Physical Quantities",
+      "question": "The diagram shows two forces acting on a box. The 20 N force is then removed.\n\nWhat is the resultant force on the box now?",
+      "choices": ["50 N to the right", "30 N to the right", "70 N to the right", "50 N to the left"],
+      "answer": "A",
+      "explanation": "Only the 50 N force to the right is left, so the resultant is 50 N to the right.",
+      "diagram": true
+    },
+    {
+      "id": "29",
+      "source": "2bbaf84b-1fc1-4585-a7f6-40d51e47b0be",
+      "topic": "1.1 Physical Quantities",
+      "question": "In the equation v = u + at, v and u are velocities and t is time. What is the unit of a in terms of base units?",
+      "choices": ["m s⁻²", "m s⁻¹", "m s", "m² s⁻¹"],
+      "answer": "A",
+      "explanation": "at must have the same unit as v (m s⁻¹). Since t is in s, a must be m s⁻¹ ÷ s = m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "30397a16-39bd-4079-ab52-591e8314b6c8",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which of the following statements are correct?\n\nI. Displacement is a vector quantity\nII. Time is a scalar quantity\nIII. Force is a scalar quantity\nIV. Velocity is a vector quantity",
+      "choices": ["I and II only", "I, II and IV only", "II and III only", "I, II, III and IV"],
+      "answer": "B",
+      "explanation": "Displacement and velocity have direction, so they are vectors; time has size only, so it is a scalar. Force has direction, so statement III is wrong.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "2424b711-9de8-4353-b1aa-f2561db43f10",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student investigates how the mass of the load, m, hung on a spring affects its extension, x.\n\nWhich variable should be plotted on the x-axis?",
+      "choices": ["Mass of the load, m", "Extension, x", "Type of spring", "Time taken"],
+      "answer": "A",
+      "explanation": "The mass is what the student changes (the manipulated variable), so it goes on the x-axis. The extension responds to it and goes on the y-axis.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "1feaf6c3-a982-48fe-a0ab-7d8ae46896f0",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student investigates how the temperature of water affects the time taken for sugar to dissolve.\n\nWhich of the following correctly identifies the variables?",
+      "choices": [
+        "Manipulated: Temperature | Responding: Time taken | Constant: Mass of sugar",
+        "Manipulated: Time taken | Responding: Temperature | Constant: Mass of sugar",
+        "Manipulated: Mass of sugar | Responding: Time taken | Constant: Temperature",
+        "Manipulated: Temperature | Responding: Mass of sugar | Constant: Time taken"
+      ],
+      "answer": "A",
+      "explanation": "The student changes the temperature and measures the time taken; the mass of sugar must stay the same for a fair test.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "faee4350-0b08-40d6-9562-d77ffbc560aa",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows four graphs of y against x.\n\nWhich graph shows that y is inversely proportional to x?",
+      "choices": ["P", "Q", "R", "S"],
+      "answer": "B",
+      "explanation": "In graph Q, y falls steeply and then levels off as x grows, never reaching zero: the curve of y ∝ 1/x.",
+      "diagram": true
+    },
+    {
+      "id": "34",
+      "source": "faee4350-0b08-40d6-9562-d77ffbc560aa",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows four graphs of y against x.\n\nWhich graph shows that y increases linearly with x but is NOT directly proportional to x?",
+      "choices": ["P", "Q", "R", "S"],
+      "answer": "A",
+      "explanation": "Graph P is a straight line, so y increases linearly, but it does not pass through the origin, so y is not directly proportional to x. R passes through the origin, so it is directly proportional.",
+      "diagram": true
+    },
+    {
+      "id": "35",
+      "source": "4f7c8d12-c5dd-4962-80e7-0ea0cf5a5b13",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of P against 1/Q.\n\nWhat happens to P when Q is doubled?",
+      "choices": ["P is halved", "P is doubled", "P stays the same", "P becomes four times bigger"],
+      "answer": "A",
+      "explanation": "The straight line through the origin means P is directly proportional to 1/Q, so P is inversely proportional to Q. Doubling Q halves P.",
+      "diagram": true
+    },
+    {
+      "id": "36",
+      "source": "99423fd5-f9c1-4fcc-b1d3-69e1d34f6759",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a velocity-time graph of a car.\n\nWhat is the velocity of the car at t = 3 s?",
+      "choices": ["6 m s⁻¹", "10 m s⁻¹", "12 m s⁻¹", "14 m s⁻¹"],
+      "answer": "B",
+      "explanation": "Read up from t = 3 s to the line and across: v = 10 m s⁻¹. (The line starts at 4 m s⁻¹ and rises by 2 m s⁻¹ every second.)",
+      "diagram": true
+    },
+    {
+      "id": "37",
+      "source": "3b2f41ee-b572-4b89-b177-72d152c6b357",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows the velocity-time graph of a cyclist.\n\nWhat is the acceleration of the cyclist in the first 4 s?",
+      "choices": ["2.5 m s⁻²", "0.4 m s⁻²", "10 m s⁻²", "40 m s⁻²"],
+      "answer": "A",
+      "explanation": "Acceleration is the gradient: (10 − 0) m s⁻¹ ÷ 4 s = 2.5 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "38",
+      "source": "3b2f41ee-b572-4b89-b177-72d152c6b357",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows the velocity-time graph of a cyclist.\n\nHow far does the cyclist travel from t = 4 s to t = 10 s?",
+      "choices": ["60 m", "10 m", "80 m", "100 m"],
+      "answer": "A",
+      "explanation": "Distance is the area under the graph: a rectangle 6 s wide and 10 m s⁻¹ high, so 6 × 10 = 60 m.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "dbf07768-b2d2-412c-85f0-d74806be524a",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of the extension, x, of a spring against the force, F, acting on it.\n\nWhat force gives an extension of 14 cm?",
+      "choices": ["7 N", "6 N", "8 N", "14 N"],
+      "answer": "A",
+      "explanation": "Read across from x = 14 cm to the line and down: F = 7 N.",
+      "diagram": true
+    },
+    {
+      "id": "40",
+      "source": "dbf07768-b2d2-412c-85f0-d74806be524a",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of the extension, x, of a spring against the force, F, acting on it.\n\nWhat is the gradient of the graph?",
+      "choices": ["2 cm N⁻¹", "0.5 cm N⁻¹", "8 cm N⁻¹", "16 cm N⁻¹"],
+      "answer": "A",
+      "explanation": "Gradient = change in x ÷ change in F = 16 cm ÷ 8 N = 2 cm N⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "41",
+      "source": "1f579545-6731-4e6c-a6b0-1336694d7dd0",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of the volume, V, of a gas against its temperature, θ. The line is extended until it meets the θ-axis.\n\nAt about what temperature does the extended line meet the θ-axis?",
+      "choices": ["About −273 °C", "0 °C", "About 273 °C", "About −100 °C"],
+      "answer": "A",
+      "explanation": "V rises by 10 cm³ for every 100 °C and is about 27 cm³ at 0 °C, so it would reach zero about 270 °C below 0 °C, which is close to −273 °C (absolute zero).",
+      "diagram": true
+    },
+    {
+      "id": "42",
+      "source": "79774d4f-2cf4-4445-a1a7-e5ca9ed71be3",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of the length, L, of a spring against the mass, m, of the load hung on it.\n\nWhat is the length of the spring when a 250 g load is hung on it?",
+      "choices": ["17 cm", "15 cm", "16 cm", "18 cm"],
+      "answer": "A",
+      "explanation": "The length grows by 2 cm for every 100 g and is 16 cm at 200 g, so at 250 g it is 16 + 1 = 17 cm.",
+      "diagram": true
+    },
+    {
+      "id": "43",
+      "source": "79774d4f-2cf4-4445-a1a7-e5ca9ed71be3",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of the length, L, of a spring against the mass, m, of the load hung on it.\n\nBy how much does the length increase for every 100 g added?",
+      "choices": ["2 cm", "4 cm", "12 cm", "14 cm"],
+      "answer": "A",
+      "explanation": "From 100 g to 200 g the length goes from 14 cm to 16 cm, an increase of 2 cm.",
+      "diagram": true
+    },
+    {
+      "id": "44",
+      "source": "f2dc0356-0156-4066-ae9b-de44b9cd08b8",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of T² against l for a simple pendulum.\n\nWhat is the period, T, when l = 0.4 m?",
+      "choices": ["1.26 s", "1.6 s", "0.4 s", "2.56 s"],
+      "answer": "A",
+      "explanation": "At l = 0.4 m the graph gives T² = 1.6 s², so T = √1.6 = 1.26 s. Choosing 1.6 s forgets that the axis shows T², not T.",
+      "diagram": true
+    },
+    {
+      "id": "45",
+      "source": "14b691d7-5c4e-4341-a1b8-320306bbbc5c",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of the current, I, against the potential difference, V, for a resistor.\n\nWhat is the current when V = 4.5 V?",
+      "choices": ["2.25 A", "2.0 A", "2.5 A", "9.0 A"],
+      "answer": "A",
+      "explanation": "The current is half the potential difference at every point (for example 2.0 A at 4 V), so at 4.5 V it is 2.25 A.",
+      "diagram": true
+    },
+    {
+      "id": "46",
+      "source": "fa43d353-fc0a-43a4-891a-2c91ec8f108f",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of y against x.\n\nWhich statement describes the gradient of the graph?",
+      "choices": [
+        "Positive and constant",
+        "Negative and constant",
+        "Zero",
+        "Negative and getting steeper"
+      ],
+      "answer": "B",
+      "explanation": "The line slopes downwards, so the gradient is negative, and it is straight, so the gradient stays the same all the way.",
+      "diagram": true
+    },
+    {
+      "id": "47",
+      "source": "ccd91039-22f9-402a-ad73-45f0fa88205a",
+      "topic": "1.2 Scientific Investigation",
+      "question": "How should a line of best fit be drawn?",
+      "choices": [
+        "Join every point to the next with a ruler",
+        "A straight line or smooth curve with the points spread evenly on both sides",
+        "A line through the first and last points only",
+        "A line that always passes through the origin"
+      ],
+      "answer": "B",
+      "explanation": "A line of best fit follows the trend: about as many points above it as below. It does not have to touch every point or pass through the origin.",
+      "diagram": false
+    },
+    {
+      "id": "48",
+      "source": "0a1be92b-de47-4693-aa57-344c1027d5eb",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows the distance-time graphs of two cyclists, X and Y.\n\nWhat is the speed of cyclist Y?",
+      "choices": ["3 m s⁻¹", "6 m s⁻¹", "150 m s⁻¹", "0.33 m s⁻¹"],
+      "answer": "A",
+      "explanation": "Speed is the gradient of a distance-time graph: 150 m ÷ 50 s = 3 m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "49",
+      "source": "0a1be92b-de47-4693-aa57-344c1027d5eb",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows the distance-time graphs of two cyclists, X and Y, who start together.\n\nHow far apart are they at t = 40 s?",
+      "choices": ["120 m", "240 m", "360 m", "0 m"],
+      "answer": "A",
+      "explanation": "At t = 40 s, X has gone 240 m and Y has gone 120 m, so they are 240 − 120 = 120 m apart.",
+      "diagram": true
+    },
+    {
+      "id": "50",
+      "source": "4fa18a7c-f843-4f40-910f-8e454a9df135",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of the mass, m, against the volume, V, of pieces of a metal.\n\nWhat is the mass of 10 cm³ of this metal?",
+      "choices": ["27 g", "2.7 g", "54 g", "37 g"],
+      "answer": "A",
+      "explanation": "20 cm³ has a mass of 54 g, so 10 cm³ has half of that: 27 g. (The density is 54 ÷ 20 = 2.7 g cm⁻³.)",
+      "diagram": true
+    },
+    {
+      "id": "51",
+      "source": "7252dbd6-1a9a-4ce3-b04f-c2e6f072ec3a",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of y against x.\n\nWhat is the value of y when x = 3?",
+      "choices": ["8", "6", "9", "10"],
+      "answer": "A",
+      "explanation": "The line is y = 2x + 2 (it starts at 2 and rises 2 for every 1 along), so at x = 3, y = 2(3) + 2 = 8.",
+      "diagram": true
+    },
+    {
+      "id": "52",
+      "source": "a27f64c3-7b50-479b-9522-04988182a3de",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of the force, F, against the extension, x, of a spring.\n\nWhat is the spring constant, k = F/x?",
+      "choices": ["2 N cm⁻¹", "0.5 N cm⁻¹", "10 N cm⁻¹", "50 N cm⁻¹"],
+      "answer": "A",
+      "explanation": "k is the gradient: 10 N ÷ 5 cm = 2 N cm⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "53",
+      "source": "a27f64c3-7b50-479b-9522-04988182a3de",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of the force, F, against the extension, x, of a spring. The area under the graph is the elastic potential energy stored.\n\nWhat is the energy stored when the extension is 2 cm?",
+      "choices": ["0.04 J", "0.08 J", "4 J", "8 J"],
+      "answer": "A",
+      "explanation": "At 2 cm the force is 4 N. Area = ½ × 4 N × 0.02 m = 0.04 J. Remember to change cm to m first.",
+      "diagram": true
+    },
+    {
+      "id": "54",
+      "source": "13013025-8358-4a68-ba9a-8bc0e7b70e84",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student notices that a ball dropped from a greater height bounces higher.\n\nWhich of the following is a suitable hypothesis for an experiment?",
+      "choices": [
+        "The greater the height the ball is dropped from, the higher it bounces",
+        "A ball bounces because it is made of rubber",
+        "A heavier ball is better",
+        "Every ball bounces to a height of 1 m"
+      ],
+      "answer": "A",
+      "explanation": "A hypothesis links the manipulated variable (drop height) to the responding variable (bounce height) in a way that can be tested.",
+      "diagram": false
+    },
+    {
+      "id": "55",
+      "source": "b7a17f1f-4e7e-4511-83ff-b26b09c191fd",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which of the following lists contains derived quantities only?",
+      "choices": [
+        "Force, velocity and density",
+        "Mass, force and speed",
+        "Time, energy and power",
+        "Length, area and volume"
+      ],
+      "answer": "A",
+      "explanation": "Force, velocity and density are all built from base quantities. Each of the other lists includes a base quantity: mass, time or length.",
+      "diagram": false
+    },
+    {
+      "id": "56",
+      "source": "7b0e024f-6331-4838-b9ac-0434c57e1b9d",
+      "topic": "1.1 Physical Quantities",
+      "question": "What is the SI unit of the base quantity 'amount of substance'?",
+      "choices": ["Mole", "Kilogram", "Candela", "Kelvin"],
+      "answer": "A",
+      "explanation": "Amount of substance is measured in moles (mol). The kilogram is for mass, the candela for luminous intensity and the kelvin for temperature.",
+      "diagram": false
+    }
+  ]
+}

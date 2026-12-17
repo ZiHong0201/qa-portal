@@ -19,7 +19,7 @@ export const botText = defineText({
     back: "← All bots",
     hello: (name: string, subject: string) =>
       `Hi! I'm ${name}. I'll ask you quick ${subject} questions. Pick a chapter above to focus on it, or stay on Mixed for a bit of everything. Tap an answer to reply.`,
-    thinking: (name: string) => `${name} is writing questions…`,
+    thinking: (name: string) => `${name} is picking a question…`,
     right: (points: number) => (points > 0 ? `✅ Correct! +${points} mark` : "✅ Correct!"),
     capReached: " (today's marks are all used up — still good practice!)",
     wrong: (letter: string) => `❌ Not quite. The answer is ${letter}.`,
@@ -31,19 +31,17 @@ export const botText = defineText({
     // Actions
     studentsOnly: "Quiz bots are for students only.",
     notYourBot: "This bot isn't for your subjects.",
-    botBusy: (name: string) => `${name} couldn't write questions just now. Please try again in a minute.`,
     questionGone: "That question isn't available any more.",
     alreadyAnswered: "You've already answered that one.",
     chapterNotAllowed: "That chapter isn't open to your form.",
+    noQuestionsYet: (name: string) =>
+      `${name} has no questions ready for this chapter right now. Try another chapter, or Mixed.`,
 
     // Chapter picker
     chapterLabel: "Revise",
     mixed: "Mixed: all chapters",
-    languageLabel: "Language",
-    languageMs: "Bahasa Melayu",
-    languageEn: "English",
-    languageBoth: "English + BM terms",
     chapterOption: (number: number, en: string, ms: string) => `Chapter ${number}: ${en} (${ms})`,
+    comingSoon: " — coming soon",
     diagramAlt: "Diagram for this question",
   },
   zh: {
@@ -61,7 +59,7 @@ export const botText = defineText({
     back: "← 所有机器人",
     hello: (name: string, subject: string) =>
       `你好！我是 ${name}。我会问你一些${subject}的快速问题。在上方选一个课题专心练习，或者选“综合”什么都来一点。点选答案就可以回答。`,
-    thinking: (name: string) => `${name} 正在出题…`,
+    thinking: (name: string) => `${name} 正在选题…`,
     right: (points: number) => (points > 0 ? `✅ 答对了！+${points} 分` : "✅ 答对了！"),
     capReached: "（今天的分数已经满了——但还是很好的练习！）",
     wrong: (letter: string) => `❌ 差一点。答案是 ${letter}。`,
@@ -72,18 +70,15 @@ export const botText = defineText({
 
     studentsOnly: "答题机器人只限学生使用。",
     notYourBot: "这个机器人不属于你修读的科目。",
-    botBusy: (name: string) => `${name} 现在出不了题，请过一分钟再试。`,
     questionGone: "这道题已经不能作答了。",
     alreadyAnswered: "这题你已经答过了。",
     chapterNotAllowed: "你的年级不能选这个课题。",
+    noQuestionsYet: (name: string) => `${name} 这个课题暂时没有题目。换个课题，或选“综合”试试。`,
 
     chapterLabel: "复习",
     mixed: "综合：所有课题",
-    languageLabel: "语言",
-    languageMs: "马来文",
-    languageEn: "英文",
-    languageBoth: "英文＋马来文术语",
     chapterOption: (number: number, en: string, ms: string) => `第 ${number} 章：${en}（${ms}）`,
+    comingSoon: "（即将推出）",
     diagramAlt: "这道题的图",
   },
 });

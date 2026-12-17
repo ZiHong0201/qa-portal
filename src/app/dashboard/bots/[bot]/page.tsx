@@ -5,8 +5,8 @@ import { prisma } from "@/lib/prisma";
 import { getUiLang } from "@/lib/i18n.server";
 import { viewerBase } from "@/lib/front-door.server";
 import { botText } from "@/lib/text/bots";
-import { botLanguage, botOpenToGrade, quizBotBySlug } from "@/lib/quiz-bots";
-import { getBotDayState } from "@/lib/quiz-bots.server";
+import { botOpenToGrade, quizBotBySlug } from "@/lib/quiz-bots";
+import { bankChapters, getBotDayState } from "@/lib/quiz-bots.server";
 import { chapterFor, chapterOptions } from "@/lib/syllabus";
 import { BotChat } from "./bot-chat";
 
@@ -15,7 +15,7 @@ export default async function QuizBotChatPage({
   searchParams,
 }: {
   params: Promise<{ bot: string }>;
-  searchParams: Promise<{ chapter?: string | string[]; qlang?: string | string[] }>;
+  searchParams: Promise<{ chapter?: string | string[] }>;
 }) {
   const [{ bot: slug }, query, session, lang, base] = await Promise.all([
     params,
@@ -31,7 +31,7 @@ export default async function QuizBotChatPage({
   if (!bot) notFound();
   const student = await prisma.user.findFirst({
     where: { id: studentId, subjects: { some: { subject: bot.subject } } },
-    select: { grade: true, questionLanguage: true },
+    select: { grade: true },
   });
   if (!student?.grade || !botOpenToGrade(bot, student.grade)) notFound();
 
@@ -40,9 +40,7 @@ export default async function QuizBotChatPage({
   const requested = typeof query.chapter === "string" ? query.chapter : null;
   const chapter = chapterFor(bot.subject, student.grade, requested);
   const chapters = chapterOptions(bot.subject, student.grade);
-  // The language picked in the chat, else the one in the student's profile.
-  const language = botLanguage(typeof query.qlang === "string" ? query.qlang : null, student.questionLanguage);
-  const state = await getBotDayState(studentId, bot, chapter, language);
+  const [state, readyChapters] = await Promise.all([getBotDayState(studentId, bot, chapter), bankChapters(bot)]);
 
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-4">
@@ -50,12 +48,12 @@ export default async function QuizBotChatPage({
         {t.back}
       </Link>
       <BotChat
-        // A new chapter or language is a new conversation: start afresh.
-        key={`${chapter?.key ?? "mixed"}/${language}`}
+        // A new chapter is a new conversation: start afresh.
+        key={chapter?.key ?? "mixed"}
         bot={{ slug: bot.slug, name: bot.name, subject: bot.subject, emoji: bot.emoji }}
         chapters={chapters}
+        readyChapters={readyChapters}
         chapterKey={chapter?.key ?? null}
-        language={language}
         initial={state}
       />
     </div>

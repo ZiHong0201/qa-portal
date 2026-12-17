@@ -10,24 +10,18 @@ import {
   BOT_DAILY_MARK_CAP,
   BOT_DAILY_QUESTION_LIMIT,
   BOT_MARKS_PER_CORRECT,
-  botLanguage,
   botOpenToGrade,
   quizBotBySlug,
   type BotQuestionView,
   type QuizBot,
 } from "@/lib/quiz-bots";
-import {
-  botMarksToday,
-  questionView,
-  QuizBotUnavailableError,
-  writeBotQuestions,
-} from "@/lib/quiz-bots.server";
+import { botMarksToday, questionView, serveBankQuestions } from "@/lib/quiz-bots.server";
 import { chapterFor } from "@/lib/syllabus";
 
 /** The signed-in student, if they may use this bot; otherwise the error to show. */
 async function botStudent(
   slug: string
-): Promise<{ studentId: string; grade: string; questionLanguage: string | null; bot: QuizBot } | { error: string }> {
+): Promise<{ studentId: string; grade: string; bot: QuizBot } | { error: string }> {
   const [session, lang] = await Promise.all([auth(), getUiLang()]);
   const t = botText[lang];
   if (!session || session.user.role !== "STUDENT") return { error: t.studentsOnly };
@@ -38,24 +32,24 @@ async function botStudent(
   if (!bot) return { error: t.notYourBot };
   const student = await prisma.user.findFirst({
     where: { id: studentId, subjects: { some: { subject: bot.subject } } },
-    select: { grade: true, questionLanguage: true },
+    select: { grade: true },
   });
   if (!student?.grade || !botOpenToGrade(bot, student.grade)) return { error: t.notYourBot };
-  return { studentId, grade: student.grade, questionLanguage: student.questionLanguage, bot };
+  return { studentId, grade: student.grade, bot };
 }
 
 export type NextQuestionResult = { error?: string; question?: BotQuestionView; limitReached?: boolean };
 
 /**
  * The question waiting for this student on this bot and chapter (null: the
- * mixed quiz) - asking Claude to write a new batch when none is left, unless
- * today's limit is used up. A chapter the student's grade may not revise is
+ * mixed quiz) - handing out a new batch when none is left, unless today's
+ * limit is used up. A batch comes from the question bank (see
+ * serveBankQuestions); nothing here calls Claude. A chapter the student's grade may not revise is
  * refused rather than quietly swapped for the mixed quiz.
  */
 export async function nextBotQuestion(
   slug: string,
-  chapterKey: string | null,
-  requestedLanguage: string | null
+  chapterKey: string | null
 ): Promise<NextQuestionResult> {
   const who = await botStudent(slug);
   if ("error" in who) return who;
@@ -63,12 +57,11 @@ export async function nextBotQuestion(
   const t = botText[await getUiLang()];
   const chapter = chapterFor(bot.subject, who.grade, chapterKey);
   if (chapterKey && !chapter) return { error: t.chapterNotAllowed };
-  const language = botLanguage(requestedLanguage, who.questionLanguage);
   const day = dayKey();
 
   const waiting = () =>
     prisma.botQuestion.findFirst({
-      where: { studentId, bot: bot.slug, day, chapter: chapter?.key ?? null, language, chosenIndex: null },
+      where: { studentId, bot: bot.slug, day, chapter: chapter?.key ?? null, chosenIndex: null },
       orderBy: [{ createdAt: "asc" }, { id: "asc" }],
     });
 
@@ -78,14 +71,9 @@ export async function nextBotQuestion(
   const written = await prisma.botQuestion.count({ where: { studentId, bot: bot.slug, day } });
   if (written >= BOT_DAILY_QUESTION_LIMIT) return { limitReached: true };
 
-  try {
-    await writeBotQuestions(studentId, bot, chapter, language);
-  } catch (err) {
-    if (err instanceof QuizBotUnavailableError) return { error: t.botBusy(bot.name) };
-    throw err;
-  }
+  await serveBankQuestions(studentId, bot, chapter, who.grade);
   const fresh = await waiting();
-  return fresh ? { question: questionView(fresh) } : { error: t.botBusy(bot.name) };
+  return fresh ? { question: questionView(fresh) } : { error: t.noQuestionsYet(bot.name) };
 }
 
 export type BotAnswerResult = {
