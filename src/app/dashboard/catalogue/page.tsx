@@ -35,111 +35,108 @@ export default async function GiftExchangePage() {
     if (!r.rejectedAt) mine.set(r.catalogueItemId, (mine.get(r.catalogueItemId) ?? 0) + 1);
   }
 
+  const onTheWay = redemptions.some((r) => !r.rejectedAt && !r.deliveredAt);
+
   return (
     <div className="mx-auto max-w-2xl">
-      <h1 className="mb-1 text-2xl font-bold">{t.title}</h1>
-      <p className="mb-3 text-sm text-gray-500">{t.youHave(balance.balance)}</p>
-      <p className="mb-6 rounded-lg border border-sky-100 bg-sky-50 px-3 py-2 text-sm text-sky-900">
-        {t.deliveryNote}
-      </p>
+      <div className="mb-5 flex items-center justify-between gap-3">
+        <h1 className="text-2xl font-bold">{t.title}</h1>
+        <span className="rounded-full bg-amber-100 px-3 py-1 text-sm font-semibold text-amber-800">
+          ⭐ {t.balance(balance.balance)}
+        </span>
+      </div>
 
-      <ul className="mb-8 flex flex-col gap-3">
-        {items.map((item) => {
-          const taken = mine.get(item.id) ?? 0;
-          const atLimit = item.limitPerStudent !== null && taken >= item.limitPerStudent;
-          const outOfStock = item.stock !== null && item.stock <= 0;
-          return (
-            <li key={item.id} className="rounded-lg border border-gray-200 bg-white p-4">
-              <div className="flex items-start justify-between gap-4">
-                <div className="flex gap-3">
-                  {item.imageUrl && (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
-                      src={item.imageUrl}
-                      alt=""
-                      className="h-20 w-20 shrink-0 rounded-md border border-gray-200 object-cover"
-                    />
-                  )}
-                  <div>
-                    <p className="font-medium">{item.name}</p>
-                    {item.description && (
-                      <p className="text-sm text-gray-600">{item.description}</p>
-                    )}
-                    <p className="text-sm text-gray-500">{t.cost(item.cost)}</p>
-                    <p className="mt-1 flex flex-wrap gap-1.5 text-xs">
-                      {item.stock !== null &&
-                        (outOfStock ? (
-                          <span className="rounded-full bg-rose-100 px-2 py-0.5 font-medium text-rose-700">
-                            {t.outOfStock}
-                          </span>
-                        ) : (
-                          <span
-                            className={`rounded-full px-2 py-0.5 font-medium ${
-                              item.stock <= 3 ? "bg-amber-100 text-amber-800" : "bg-gray-100 text-gray-600"
-                            }`}
-                          >
-                            {t.stockLeft(item.stock)}
-                          </span>
-                        ))}
-                      {item.limitPerStudent !== null && (
-                        <span className="rounded-full bg-gray-100 px-2 py-0.5 text-gray-600">
-                          {t.limit(item.limitPerStudent, taken)}
-                        </span>
-                      )}
-                    </p>
-                  </div>
-                </div>
-                <RedeemButton
-                  itemId={item.id}
-                  canAfford={balance.balance >= item.cost}
-                  blocked={outOfStock ? t.outOfStock : atLimit ? t.limitReached : null}
-                />
-              </div>
-            </li>
-          );
-        })}
-        {items.length === 0 && (
-          <p className="text-gray-500">{t.noGifts}</p>
-        )}
-      </ul>
-
-      <h2 className="mb-3 font-medium">{t.yourExchanges}</h2>
-      <ul className="flex flex-col gap-2">
-        {redemptions.map((r) => (
-          <li
-            key={r.id}
-            className="flex flex-wrap items-center justify-between gap-2 rounded-md border border-gray-200 bg-white px-3 py-2 text-sm"
-          >
-            <span>
-              {r.catalogueItem.name}
-              {r.rejectedAt ? (
-                <span className="ml-2 rounded-full bg-rose-100 px-2 py-0.5 text-xs text-rose-700">
-                  {t.rejected}
-                </span>
-              ) : (
-                r.deliveredAt ? (
-                  <span className="ml-2 rounded-full bg-green-100 px-2 py-0.5 text-xs text-green-700">
-                    {t.delivered}
-                  </span>
+      {items.length === 0 ? (
+        <p className="mb-8 text-gray-500">{t.noGifts}</p>
+      ) : (
+        <ul className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
+          {items.map((item) => {
+            const taken = mine.get(item.id) ?? 0;
+            const atLimit = item.limitPerStudent !== null && taken >= item.limitPerStudent;
+            const outOfStock = item.stock !== null && item.stock <= 0;
+            const lowStock = item.stock !== null && item.stock > 0 && item.stock <= 3;
+            return (
+              <li
+                key={item.id}
+                className="flex flex-col rounded-lg border border-gray-200 bg-white p-3"
+              >
+                {item.imageUrl ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={item.imageUrl}
+                    alt=""
+                    className="mb-2 aspect-[4/3] w-full rounded-md border border-gray-100 object-cover"
+                  />
                 ) : (
-                  <span className="ml-2 rounded-full bg-amber-100 px-2 py-0.5 text-xs text-amber-800">
-                    {t.comingNext}
-                  </span>
-                )
-              )}
-              {r.rejectedAt && r.rejectionReason && (
-                <span className="mt-0.5 block text-xs text-rose-700">{t.reason(r.rejectionReason)}</span>
-              )}
-            </span>
-            <span className={`text-xs ${r.rejectedAt ? "text-gray-300 line-through" : "text-gray-400"}`}>
-              {t.spent(r.cost, r.createdAt.toLocaleDateString(dateLocale(lang)))}
-            </span>
-          </li>
-        ))}
-        {redemptions.length === 0 && (
-          <p className="text-sm text-gray-500">{t.noExchanges}</p>
-        )}
-      </ul>
+                  <div className="mb-2 flex aspect-[4/3] w-full items-center justify-center rounded-md bg-gray-50 text-3xl">
+                    🎁
+                  </div>
+                )}
+                <p className="font-medium leading-snug">{item.name}</p>
+                {item.description && (
+                  <p className="line-clamp-1 text-xs text-gray-500" title={item.description}>
+                    {item.description}
+                  </p>
+                )}
+                {/* Only what changes the student's choice: running low, or how many of their limit they've used. */}
+                <p className="mt-1 min-h-4 text-xs">
+                  {lowStock && <span className="font-medium text-amber-700">{t.onlyLeft(item.stock!)}</span>}
+                  {lowStock && item.limitPerStudent !== null && <span className="text-gray-300"> · </span>}
+                  {item.limitPerStudent !== null && (
+                    <span className="text-gray-500">{t.taken(item.limitPerStudent, taken)}</span>
+                  )}
+                </p>
+                <div className="mt-auto pt-2">
+                  <RedeemButton
+                    itemId={item.id}
+                    cost={item.cost}
+                    balance={balance.balance}
+                    blocked={outOfStock ? t.outOfStock : atLimit ? t.limitReached : null}
+                  />
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+
+      {redemptions.length > 0 && (
+        <details open={onTheWay} className="group rounded-lg border border-gray-200 bg-white">
+          <summary className="flex cursor-pointer list-none items-center justify-between px-3 py-2 font-medium">
+            {t.yourExchanges(redemptions.length)}
+            <span className="text-gray-400 transition group-open:rotate-180">▾</span>
+          </summary>
+          <ul className="divide-y divide-gray-100 border-t border-gray-100 text-sm">
+            {redemptions.map((r) => {
+              const status = r.rejectedAt
+                ? { icon: "↩️", label: t.refunded, cls: "text-rose-700" }
+                : r.deliveredAt
+                  ? { icon: "✅", label: t.delivered, cls: "text-green-700" }
+                  : { icon: "🚚", label: t.onTheWay, cls: "text-amber-700" };
+              return (
+                <li
+                  key={r.id}
+                  className="px-3 py-2"
+                  title={r.createdAt.toLocaleDateString(dateLocale(lang))}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span>
+                      <span aria-hidden="true">{status.icon}</span> {r.catalogueItem.name}
+                    </span>
+                    <span className="shrink-0 text-xs text-gray-500">
+                      <span className={status.cls}>{status.label}</span>
+                      {!r.rejectedAt && <> · {t.spent(r.cost)}</>}
+                    </span>
+                  </div>
+                  {r.rejectedAt && r.rejectionReason && (
+                    <p className="mt-0.5 text-xs text-rose-700">{t.reason(r.rejectionReason)}</p>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </details>
+      )}
     </div>
   );
 }
