@@ -7,6 +7,7 @@ import { deleteQuestion, toggleQuestionActive } from "@/lib/actions/questions";
 import { toggleQuestionSetReleased } from "@/lib/actions/questionSets";
 import { deleteStructuredQuestion } from "@/lib/actions/structured";
 import { ExplanationEditor } from "./explanation-editor";
+import { BetaBadge } from "@/components/beta-badge";
 import { SubmitButton } from "@/components/submit-button";
 import { ChoiceText, QuestionText } from "@/components/question-text";
 
@@ -86,7 +87,7 @@ export default async function AdminSetDetailPage({
               href={`/admin/sets/${set.id}/structured/new`}
               className="rounded-md border border-sky-300 px-4 py-2 text-sky-700 hover:bg-sky-50"
             >
-              + Structured question
+              + Structured question <BetaBadge className="ml-1" />
             </Link>
             <Link
               href={`/admin/sets/${set.id}/questions/new`}
@@ -151,7 +152,9 @@ export default async function AdminSetDetailPage({
                     />
                   )}
                   <div>
-                    <p className="text-xs font-medium text-sky-700">Structured question</p>
+                    <p className="text-xs font-medium text-sky-700">
+                      Structured question <BetaBadge className="ml-1" />
+                    </p>
                     {q.stem.body ? (
                       <QuestionText text={q.stem.body} className="font-medium" tableClassName="text-sm" />
                     ) : (

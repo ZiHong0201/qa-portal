@@ -1,6 +1,7 @@
 import { notFound, redirect } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { canEditSubject, currentEditableSubjects } from "@/lib/permissions";
+import { BetaBadge } from "@/components/beta-badge";
 import { StructuredForm } from "../../structured-form";
 import { updateStructuredQuestion } from "@/lib/actions/structured";
 
@@ -28,7 +29,8 @@ export default async function EditStructuredQuestionPage({
 
   return (
     <div className="mx-auto max-w-2xl">
-      <h1 className="mb-1 text-2xl font-bold">Edit structured question</h1>
+      <h1 className="mb-1 text-2xl font-bold">Edit structured question <BetaBadge className="ml-1" />
+      </h1>
       <p className="mb-6 text-sm text-gray-500">In &ldquo;{stem.questionSet.title}&rdquo;</p>
       <StructuredForm
         action={updateStructuredQuestion.bind(null, stem.id)}
