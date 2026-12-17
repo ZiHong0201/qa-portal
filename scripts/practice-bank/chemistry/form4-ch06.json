@@ -1,0 +1,1208 @@
+{
+ "subject": "Chemistry",
+ "form": 4,
+ "chapter": 6,
+ "chapterName": "Acid, Base and Salt",
+ "questions": [
+  {
+   "subtopic": "6.1 The Role of Water in the Show of Acidic and Alkaline Properties",
+   "body": "What is an acid?",
+   "options": [
+    "A chemical substance that reacts with water to produce hydroxide ions, OH⁻",
+    "A chemical substance that contains hydrogen atoms",
+    "A chemical substance that turns red litmus paper blue",
+    "A chemical substance that ionises in water to produce hydrogen ions, H⁺"
+   ],
+   "answer": "D",
+   "explanation": "An acid shows its acidic properties only when it ionises in water to produce H⁺ (or H₃O⁺) ions. Many substances containing hydrogen, such as CH₄, are not acids."
+  },
+  {
+   "subtopic": "6.1 The Role of Water in the Show of Acidic and Alkaline Properties",
+   "body": "Dry hydrogen chloride gas is dissolved in methylbenzene. A piece of dry blue litmus paper is dipped into the solution and does not change colour.\n\nWhich statement explains this observation?",
+   "options": [
+    "Hydrogen chloride reacts with methylbenzene to form a neutral compound",
+    "Methylbenzene neutralises the hydrogen chloride",
+    "Hydrogen chloride is a weak acid in methylbenzene",
+    "Hydrogen chloride does not ionise in methylbenzene, so no H⁺ ions are present"
+   ],
+   "answer": "D",
+   "explanation": "Without water, HCl stays as molecules and produces no H⁺ ions, so it shows no acidic properties."
+  },
+  {
+   "subtopic": "6.1 The Role of Water in the Show of Acidic and Alkaline Properties",
+   "body": "Which equation shows how hydrogen chloride shows its acidic properties in water?",
+   "options": [
+    "HCl → H₂ + Cl₂",
+    "HCl + H₂O → H₂ + HOCl",
+    "HCl + OH⁻ → Cl⁻ + H₂O",
+    "HCl + H₂O → H₃O⁺ + Cl⁻"
+   ],
+   "answer": "D",
+   "explanation": "In water, HCl ionises: the H⁺ ion joins a water molecule to form the hydroxonium ion, H₃O⁺."
+  },
+  {
+   "subtopic": "6.1 The Role of Water in the Show of Acidic and Alkaline Properties",
+   "body": "What is an alkali?",
+   "options": [
+    "Any metal oxide that reacts with an acid",
+    "A substance that produces H⁺ ions in water",
+    "A substance with a pH value less than 7",
+    "A base that is soluble in water and produces hydroxide ions, OH⁻"
+   ],
+   "answer": "D",
+   "explanation": "An alkali is a base that dissolves in water to give OH⁻ ions. Copper(II) oxide, for example, is a base but not an alkali because it is insoluble."
+  },
+  {
+   "subtopic": "6.1 The Role of Water in the Show of Acidic and Alkaline Properties",
+   "body": "Ammonia gas is dissolved separately in water and in trichloromethane.\n\nWhich statement about the two solutions is correct?",
+   "options": [
+    "Only the solution in trichloromethane turns red litmus paper blue",
+    "Both solutions turn red litmus paper blue",
+    "Neither solution affects red litmus paper",
+    "Only the solution in water turns red litmus paper blue"
+   ],
+   "answer": "D",
+   "explanation": "Ammonia reacts with water to produce OH⁻ ions (NH₃ + H₂O ⇌ NH₄⁺ + OH⁻). In trichloromethane no OH⁻ ions form, so there is no alkaline property."
+  },
+  {
+   "subtopic": "6.1 The Role of Water in the Show of Acidic and Alkaline Properties",
+   "body": "Which acid is monoprotic?",
+   "options": [
+    "Sulphuric acid, H₂SO₄",
+    "Phosphoric acid, H₃PO₄",
+    "Carbonic acid, H₂CO₃",
+    "Ethanoic acid, CH₃COOH"
+   ],
+   "answer": "D",
+   "explanation": "Ethanoic acid produces only one H⁺ ion per molecule; the three H atoms in CH₃ do not ionise. H₂SO₄ and H₂CO₃ are diprotic and H₃PO₄ is triprotic."
+  },
+  {
+   "subtopic": "6.1 The Role of Water in the Show of Acidic and Alkaline Properties",
+   "body": "Magnesium ribbon is added to glacial (pure) ethanoic acid. No bubbles are seen. When water is added, bubbles of gas are produced.\n\nWhich statement explains this?",
+   "options": [
+    "Water reacts with magnesium to produce the gas",
+    "Water removes the oxide layer from the magnesium",
+    "Water is a catalyst for the decomposition of ethanoic acid",
+    "Water allows ethanoic acid to ionise and produce H⁺ ions"
+   ],
+   "answer": "D",
+   "explanation": "Only in the presence of water does ethanoic acid ionise to give H⁺ ions, which react with magnesium to release hydrogen gas."
+  },
+  {
+   "subtopic": "6.1 The Role of Water in the Show of Acidic and Alkaline Properties",
+   "body": "Which ion is responsible for the alkaline properties of sodium hydroxide solution?",
+   "options": [
+    "OH⁻",
+    "Na⁺",
+    "H⁺",
+    "O²⁻"
+   ],
+   "answer": "A",
+   "explanation": "Sodium hydroxide dissociates in water into Na⁺ and OH⁻; the hydroxide ion gives the alkaline properties."
+  },
+  {
+   "subtopic": "6.2 pH Value",
+   "body": "What is the pH value of 0.01 mol dm⁻³ hydrochloric acid?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "12"
+   ],
+   "answer": "B",
+   "explanation": "HCl is a strong monoprotic acid, so [H⁺] = 0.01 mol dm⁻³ and pH = −log(0.01) = 2."
+  },
+  {
+   "subtopic": "6.2 pH Value",
+   "body": "What is the pH value of 0.05 mol dm⁻³ sulphuric acid, H₂SO₄?",
+   "options": [
+    "1.0",
+    "1.3",
+    "2.0",
+    "2.3"
+   ],
+   "answer": "A",
+   "explanation": "H₂SO₄ is diprotic, so [H⁺] = 2 × 0.05 = 0.1 mol dm⁻³ and pH = −log(0.1) = 1.0. Using 0.05 directly gives the wrong answer 1.3."
+  },
+  {
+   "subtopic": "6.2 pH Value",
+   "body": "What is the pH value of 0.01 mol dm⁻³ sodium hydroxide solution?",
+   "options": [
+    "2",
+    "7",
+    "10",
+    "12"
+   ],
+   "answer": "D",
+   "explanation": "[OH⁻] = 0.01 mol dm⁻³, so pOH = 2 and pH = 14 − 2 = 12."
+  },
+  {
+   "subtopic": "6.2 pH Value",
+   "body": "A solution has a pH value of 4.\n\nWhat is the concentration of hydrogen ions in the solution?",
+   "options": [
+    "1 × 10⁻⁴ mol dm⁻³",
+    "4 × 10⁻¹ mol dm⁻³",
+    "1 × 10⁻¹⁰ mol dm⁻³",
+    "1 × 10⁴ mol dm⁻³"
+   ],
+   "answer": "A",
+   "explanation": "[H⁺] = 10⁻ᵖᴴ = 10⁻⁴ mol dm⁻³. The value 10⁻¹⁰ is the OH⁻ concentration."
+  },
+  {
+   "subtopic": "6.2 pH Value",
+   "body": "10 cm³ of hydrochloric acid with pH 2 is diluted with distilled water to 100 cm³.\n\nWhat is the pH value of the diluted acid?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "20"
+   ],
+   "answer": "C",
+   "explanation": "Diluting tenfold reduces [H⁺] from 10⁻² to 10⁻³ mol dm⁻³, so pH rises from 2 to 3."
+  },
+  {
+   "subtopic": "6.2 pH Value",
+   "body": "What is the pH value of 0.005 mol dm⁻³ barium hydroxide solution, Ba(OH)₂?",
+   "options": [
+    "2.0",
+    "2.3",
+    "11.7",
+    "12.0"
+   ],
+   "answer": "D",
+   "explanation": "Each Ba(OH)₂ gives two OH⁻ ions, so [OH⁻] = 0.01 mol dm⁻³, pOH = 2 and pH = 12.0."
+  },
+  {
+   "subtopic": "6.2 pH Value",
+   "body": "Four solutions each have a concentration of 0.1 mol dm⁻³:\n\nI. Hydrochloric acid\nII. Ethanoic acid\nIII. Aqueous ammonia\nIV. Sodium hydroxide solution\n\nWhich shows the solutions in order of increasing pH value?",
+   "options": [
+    "I, II, III, IV",
+    "II, I, III, IV",
+    "I, II, IV, III",
+    "IV, III, II, I"
+   ],
+   "answer": "A",
+   "explanation": "The strong acid HCl has the lowest pH, followed by weak ethanoic acid. Weak alkali ammonia has a lower pH than strong alkali NaOH."
+  },
+  {
+   "subtopic": "6.2 pH Value",
+   "body": "The concentration of hydrogen ions in a sample of rainwater is 2 × 10⁻⁵ mol dm⁻³.\n\nWhat is the pH value of the rainwater?\n\n[log 2 = 0.30]",
+   "options": [
+    "4.7",
+    "5.0",
+    "5.3",
+    "9.3"
+   ],
+   "answer": "A",
+   "explanation": "pH = −log(2 × 10⁻⁵) = 5 − 0.30 = 4.7."
+  },
+  {
+   "subtopic": "6.2 pH Value",
+   "body": "A few drops of universal indicator are added to a sample of soap solution. The solution turns purple.\n\nWhat is the most likely pH value of the soap solution?",
+   "options": [
+    "1",
+    "3",
+    "7",
+    "11"
+   ],
+   "answer": "D",
+   "explanation": "Universal indicator is purple in strongly alkaline solutions (pH about 11 to 14). It is green at pH 7 and red in strong acids."
+  },
+  {
+   "subtopic": "6.3 Strength of Acids and Alkalis",
+   "body": "What is meant by a strong acid?",
+   "options": [
+    "An acid that ionises completely in water to produce a high concentration of H⁺ ions",
+    "An acid with a high concentration in mol dm⁻³",
+    "An acid that ionises partially in water",
+    "An acid that contains more than one hydrogen atom per molecule"
+   ],
+   "answer": "A",
+   "explanation": "Strength refers to the degree of ionisation, not concentration. A strong acid ionises completely in water."
+  },
+  {
+   "subtopic": "6.3 Strength of Acids and Alkalis",
+   "body": "The pH values of 0.1 mol dm⁻³ hydrochloric acid and 0.1 mol dm⁻³ ethanoic acid are 1 and 3 respectively.\n\nWhich statement explains the difference?",
+   "options": [
+    "Hydrochloric acid is more concentrated than ethanoic acid",
+    "Ethanoic acid is diprotic while hydrochloric acid is monoprotic",
+    "Ethanoic acid ionises completely while hydrochloric acid ionises partially",
+    "Hydrochloric acid ionises completely while ethanoic acid ionises partially in water"
+   ],
+   "answer": "D",
+   "explanation": "Both acids have the same concentration, but ethanoic acid only partially ionises, so its [H⁺] is lower and its pH is higher."
+  },
+  {
+   "subtopic": "6.3 Strength of Acids and Alkalis",
+   "body": "Which particles are present in aqueous ammonia?",
+   "options": [
+    "NH₃, H₂O, NH₄⁺ and OH⁻",
+    "NH₄⁺ and OH⁻ only",
+    "NH₃ and H₂O only",
+    "N³⁻, H⁺ and OH⁻"
+   ],
+   "answer": "A",
+   "explanation": "Ammonia is a weak alkali that ionises partially (NH₃ + H₂O ⇌ NH₄⁺ + OH⁻), so molecules and ions are both present."
+  },
+  {
+   "subtopic": "6.3 Strength of Acids and Alkalis",
+   "body": "Which statement about 2.0 mol dm⁻³ ethanoic acid is correct?",
+   "options": [
+    "It is a dilute solution of a strong acid",
+    "It is a concentrated solution of a strong acid",
+    "It ionises completely because it is concentrated",
+    "It is a concentrated solution of a weak acid"
+   ],
+   "answer": "D",
+   "explanation": "Ethanoic acid is weak at any concentration because it ionises partially. 2.0 mol dm⁻³ is a relatively concentrated solution."
+  },
+  {
+   "subtopic": "6.3 Strength of Acids and Alkalis",
+   "body": "Equal lengths of magnesium ribbon are added separately to 50 cm³ of 0.1 mol dm⁻³ hydrochloric acid and 50 cm³ of 0.1 mol dm⁻³ ethanoic acid.\n\nWhich observation is correct?",
+   "options": [
+    "Gas bubbles are released more rapidly in hydrochloric acid because it has a higher concentration of H⁺ ions",
+    "Gas bubbles are released more rapidly in ethanoic acid because it has more hydrogen atoms per molecule",
+    "Gas bubbles are released at the same rate because the concentrations are the same",
+    "No gas is released in ethanoic acid because it is a weak acid"
+   ],
+   "answer": "A",
+   "explanation": "Hydrochloric acid ionises completely, giving a higher [H⁺], so the reaction is faster. Ethanoic acid still reacts, but more slowly."
+  },
+  {
+   "subtopic": "6.3 Strength of Acids and Alkalis",
+   "body": "Which substance is a strong alkali?",
+   "options": [
+    "Aqueous ammonia",
+    "Magnesium oxide",
+    "Copper(II) hydroxide",
+    "Potassium hydroxide"
+   ],
+   "answer": "D",
+   "explanation": "Potassium hydroxide dissociates completely in water. Aqueous ammonia is a weak alkali, while magnesium oxide and copper(II) hydroxide are insoluble bases, not alkalis."
+  },
+  {
+   "subtopic": "6.3 Strength of Acids and Alkalis",
+   "body": "A bulb is connected in a circuit with carbon electrodes dipped into 1.0 mol dm⁻³ hydrochloric acid. The bulb lights brightly. When the acid is replaced with 1.0 mol dm⁻³ ethanoic acid, the bulb lights dimly.\n\nWhich statement explains this?",
+   "options": [
+    "Ethanoic acid contains fewer free moving ions because it ionises partially",
+    "Ethanoic acid has no ions at all",
+    "Ethanoic acid is less concentrated than hydrochloric acid",
+    "Ethanoic acid contains free electrons"
+   ],
+   "answer": "A",
+   "explanation": "At the same concentration, a weak acid produces fewer ions, so the solution conducts electricity less well."
+  },
+  {
+   "subtopic": "6.4 Chemical Properties of Acids and Alkalis",
+   "body": "Zinc powder is added to dilute hydrochloric acid. A colourless gas is released.\n\nHow can the gas be identified?",
+   "options": [
+    "The gas turns limewater chalky",
+    "The gas relights a glowing wooden splinter",
+    "The gas turns moist red litmus paper blue",
+    "A lighted wooden splinter placed at the mouth of the test tube gives a 'pop' sound"
+   ],
+   "answer": "D",
+   "explanation": "Zn + 2HCl → ZnCl₂ + H₂. Hydrogen burns with a 'pop' sound. Limewater tests for CO₂ and a glowing splinter for O₂."
+  },
+  {
+   "subtopic": "6.4 Chemical Properties of Acids and Alkalis",
+   "body": "Which are the products of the reaction between an acid and a metal carbonate?",
+   "options": [
+    "Salt, water and carbon dioxide",
+    "Salt and hydrogen",
+    "Salt and water only",
+    "Metal oxide and carbon dioxide"
+   ],
+   "answer": "A",
+   "explanation": "Acid + metal carbonate → salt + water + carbon dioxide, e.g. CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂."
+  },
+  {
+   "subtopic": "6.4 Chemical Properties of Acids and Alkalis",
+   "body": "Sodium hydroxide solution is heated with solid ammonium chloride. A gas with a pungent smell is released.\n\nWhich is the correct observation when the gas is tested?",
+   "options": [
+    "It turns moist blue litmus paper red",
+    "It turns moist red litmus paper blue",
+    "It turns limewater chalky",
+    "It relights a glowing wooden splinter"
+   ],
+   "answer": "B",
+   "explanation": "An alkali heated with an ammonium salt releases ammonia, NH₃, an alkaline gas that turns moist red litmus blue."
+  },
+  {
+   "subtopic": "6.4 Chemical Properties of Acids and Alkalis",
+   "body": "0.48 g of magnesium reacts completely with excess dilute hydrochloric acid.\n\nMg + 2HCl → MgCl₂ + H₂\n\nWhat is the volume of hydrogen gas released at room conditions?\n\n[Relative atomic mass: Mg = 24; molar volume of gas = 24 dm³ mol⁻¹ at room conditions]",
+   "options": [
+    "240 cm³",
+    "480 cm³",
+    "960 cm³",
+    "48 cm³"
+   ],
+   "answer": "B",
+   "explanation": "Moles of Mg = 0.48 ÷ 24 = 0.02 mol, giving 0.02 mol H₂. Volume = 0.02 × 24 = 0.48 dm³ = 480 cm³."
+  },
+  {
+   "subtopic": "6.4 Chemical Properties of Acids and Alkalis",
+   "body": "5.0 g of calcium carbonate is added to excess dilute nitric acid.\n\nCaCO₃ + 2HNO₃ → Ca(NO₃)₂ + H₂O + CO₂\n\nWhat is the volume of carbon dioxide released at room conditions?\n\n[Relative atomic mass: C = 12, O = 16, Ca = 40; molar volume of gas = 24 dm³ mol⁻¹ at room conditions]",
+   "options": [
+    "0.6 dm³",
+    "1.2 dm³",
+    "2.4 dm³",
+    "12.0 dm³"
+   ],
+   "answer": "B",
+   "explanation": "Mr of CaCO₃ = 100, so moles = 5.0 ÷ 100 = 0.05 mol, giving 0.05 mol CO₂. Volume = 0.05 × 24 = 1.2 dm³."
+  },
+  {
+   "subtopic": "6.4 Chemical Properties of Acids and Alkalis",
+   "body": "A few drops of sodium hydroxide solution are added to copper(II) sulphate solution.\n\nWhat is observed?",
+   "options": [
+    "A white precipitate is formed",
+    "A brown gas is released",
+    "A blue precipitate is formed",
+    "The blue solution turns colourless with no precipitate"
+   ],
+   "answer": "C",
+   "explanation": "Alkali + metal ion gives an insoluble metal hydroxide: Cu²⁺ + 2OH⁻ → Cu(OH)₂, a blue precipitate."
+  },
+  {
+   "subtopic": "6.4 Chemical Properties of Acids and Alkalis",
+   "body": "Which statements are chemical properties of dilute acids?\n\nI. React with reactive metals to produce salt and hydrogen gas\nII. React with bases to produce salt and water\nIII. React with ammonium salts to release ammonia gas\nIV. React with metal carbonates to produce salt, water and carbon dioxide",
+   "options": [
+    "I and II only",
+    "III and IV only",
+    "I, II and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": "C",
+   "explanation": "Acids react with metals, bases and carbonates. Releasing ammonia from ammonium salts is a property of alkalis, not acids."
+  },
+  {
+   "subtopic": "6.4 Chemical Properties of Acids and Alkalis",
+   "body": "A piece of copper is placed in dilute sulphuric acid. No change is observed.\n\nWhich statement explains this?",
+   "options": [
+    "Copper is a non-metal",
+    "Sulphuric acid is a weak acid",
+    "Copper forms an insoluble sulphate that coats the metal",
+    "Copper is less electropositive than hydrogen"
+   ],
+   "answer": "D",
+   "explanation": "Only metals above hydrogen in the electrochemical series displace hydrogen from dilute acids. Copper is below hydrogen."
+  },
+  {
+   "subtopic": "6.4 Chemical Properties of Acids and Alkalis",
+   "body": "Excess dilute hydrochloric acid is added to 2.6 g of zinc powder.\n\nZn + 2HCl → ZnCl₂ + H₂\n\nWhat is the mass of zinc chloride formed?\n\n[Relative atomic mass: Zn = 65, Cl = 35.5]",
+   "options": [
+    "2.72 g",
+    "4.02 g",
+    "5.44 g",
+    "8.16 g"
+   ],
+   "answer": "C",
+   "explanation": "Moles of Zn = 2.6 ÷ 65 = 0.04 mol, giving 0.04 mol ZnCl₂. Mr of ZnCl₂ = 65 + 71 = 136, so mass = 0.04 × 136 = 5.44 g."
+  },
+  {
+   "subtopic": "6.5 Concentration of Aqueous Solution",
+   "body": "4.0 g of sodium hydroxide is dissolved in distilled water to make 250 cm³ of solution.\n\nWhat is the concentration of the solution in mol dm⁻³?\n\n[Relative atomic mass: H = 1, O = 16, Na = 23]",
+   "options": [
+    "0.1",
+    "0.4",
+    "1.0",
+    "16.0"
+   ],
+   "answer": "B",
+   "explanation": "Moles of NaOH = 4.0 ÷ 40 = 0.1 mol. Concentration = 0.1 ÷ 0.250 = 0.4 mol dm⁻³. (16.0 is the value in g dm⁻³.)"
+  },
+  {
+   "subtopic": "6.5 Concentration of Aqueous Solution",
+   "body": "The concentration of a hydrochloric acid solution is 7.3 g dm⁻³.\n\nWhat is its concentration in mol dm⁻³?\n\n[Relative atomic mass: H = 1, Cl = 35.5]",
+   "options": [
+    "0.1",
+    "0.2",
+    "0.5",
+    "2.0"
+   ],
+   "answer": "B",
+   "explanation": "Molar mass of HCl = 36.5 g mol⁻¹. Concentration = 7.3 ÷ 36.5 = 0.2 mol dm⁻³."
+  },
+  {
+   "subtopic": "6.5 Concentration of Aqueous Solution",
+   "body": "How many moles of solute are present in 50 cm³ of 0.2 mol dm⁻³ potassium nitrate solution?",
+   "options": [
+    "0.001",
+    "0.01",
+    "0.1",
+    "10"
+   ],
+   "answer": "B",
+   "explanation": "Number of moles = MV/1000 = (0.2 × 50) ÷ 1000 = 0.01 mol."
+  },
+  {
+   "subtopic": "6.5 Concentration of Aqueous Solution",
+   "body": "What mass of potassium hydroxide is needed to prepare 500 cm³ of 0.1 mol dm⁻³ potassium hydroxide solution?\n\n[Relative atomic mass: H = 1, O = 16, K = 39]",
+   "options": [
+    "2.8 g",
+    "5.6 g",
+    "28.0 g",
+    "0.05 g"
+   ],
+   "answer": "A",
+   "explanation": "Moles = 0.1 × 0.5 = 0.05 mol. Mr of KOH = 56, so mass = 0.05 × 56 = 2.8 g."
+  },
+  {
+   "subtopic": "6.5 Concentration of Aqueous Solution",
+   "body": "What is the concentration of 0.5 mol dm⁻³ sulphuric acid in g dm⁻³?\n\n[Relative atomic mass: H = 1, O = 16, S = 32]",
+   "options": [
+    "24.5",
+    "49.0",
+    "98.0",
+    "196.0"
+   ],
+   "answer": "B",
+   "explanation": "Mr of H₂SO₄ = 2 + 32 + 64 = 98. Concentration = 0.5 × 98 = 49.0 g dm⁻³."
+  },
+  {
+   "subtopic": "6.5 Concentration of Aqueous Solution",
+   "body": "10.6 g of anhydrous sodium carbonate, Na₂CO₃, is dissolved in water and made up to 250 cm³.\n\nWhat is the concentration of the solution?\n\n[Relative atomic mass: C = 12, O = 16, Na = 23]",
+   "options": [
+    "0.1 mol dm⁻³",
+    "0.2 mol dm⁻³",
+    "0.4 mol dm⁻³",
+    "0.8 mol dm⁻³"
+   ],
+   "answer": "C",
+   "explanation": "Mr of Na₂CO₃ = 46 + 12 + 48 = 106, so moles = 10.6 ÷ 106 = 0.1 mol. Concentration = 0.1 ÷ 0.25 = 0.4 mol dm⁻³."
+  },
+  {
+   "subtopic": "6.5 Concentration of Aqueous Solution",
+   "body": "How many hydrogen ions are present in 100 cm³ of 0.1 mol dm⁻³ hydrochloric acid?\n\n[Avogadro constant = 6.02 × 10²³ mol⁻¹]",
+   "options": [
+    "6.02 × 10²¹",
+    "6.02 × 10²²",
+    "6.02 × 10²³",
+    "1.20 × 10²²"
+   ],
+   "answer": "A",
+   "explanation": "Moles of HCl = 0.1 × 0.1 = 0.01 mol, which gives 0.01 mol H⁺. Number of ions = 0.01 × 6.02 × 10²³ = 6.02 × 10²¹."
+  },
+  {
+   "subtopic": "6.5 Concentration of Aqueous Solution",
+   "body": "0.025 mol of copper(II) sulphate is dissolved in water to make 125 cm³ of solution.\n\nWhat is the concentration of copper(II) ions in the solution?",
+   "options": [
+    "0.002 mol dm⁻³",
+    "0.02 mol dm⁻³",
+    "0.2 mol dm⁻³",
+    "5.0 mol dm⁻³"
+   ],
+   "answer": "C",
+   "explanation": "Concentration = 0.025 ÷ 0.125 = 0.2 mol dm⁻³. Each CuSO₄ gives one Cu²⁺ ion."
+  },
+  {
+   "subtopic": "6.6 Standard Solution",
+   "body": "What is a standard solution?",
+   "options": [
+    "A solution whose concentration is accurately known",
+    "A solution with a concentration of exactly 1.0 mol dm⁻³",
+    "A solution with a pH value of 7",
+    "A solution that has been diluted with distilled water"
+   ],
+   "answer": "A",
+   "explanation": "A standard solution is any solution of accurately known concentration; it need not be 1.0 mol dm⁻³."
+  },
+  {
+   "subtopic": "6.6 Standard Solution",
+   "body": "Which apparatus must be used to make up exactly 250.0 cm³ of a standard solution?",
+   "options": [
+    "Beaker",
+    "Measuring cylinder",
+    "Volumetric flask",
+    "Conical flask"
+   ],
+   "answer": "C",
+   "explanation": "A volumetric flask has a calibration mark that measures one precise volume. Beakers and measuring cylinders are not accurate enough."
+  },
+  {
+   "subtopic": "6.6 Standard Solution",
+   "body": "The steps below are used to prepare a standard solution of sodium carbonate.\n\nP. Add distilled water until the bottom of the meniscus reaches the calibration mark\nQ. Weigh the required mass of sodium carbonate accurately\nR. Dissolve the solid in a little distilled water in a beaker\nS. Transfer the solution into a volumetric flask, rinsing the beaker with distilled water\n\nWhat is the correct order of steps?",
+   "options": [
+    "Q, R, S, P",
+    "R, Q, S, P",
+    "Q, S, R, P",
+    "Q, R, P, S"
+   ],
+   "answer": "A",
+   "explanation": "The solid is weighed, dissolved in a beaker, transferred with rinsings into the volumetric flask and finally topped up to the mark before stoppering and shaking."
+  },
+  {
+   "subtopic": "6.6 Standard Solution",
+   "body": "25.0 cm³ of 2.0 mol dm⁻³ sodium hydroxide solution is diluted with distilled water to make 500 cm³ of solution.\n\nWhat is the concentration of the diluted solution?",
+   "options": [
+    "0.05 mol dm⁻³",
+    "0.1 mol dm⁻³",
+    "0.2 mol dm⁻³",
+    "1.0 mol dm⁻³"
+   ],
+   "answer": "B",
+   "explanation": "M₁V₁ = M₂V₂: 2.0 × 25.0 = M₂ × 500, so M₂ = 0.1 mol dm⁻³."
+  },
+  {
+   "subtopic": "6.6 Standard Solution",
+   "body": "What volume of 1.0 mol dm⁻³ hydrochloric acid is needed to prepare 250 cm³ of 0.2 mol dm⁻³ hydrochloric acid?",
+   "options": [
+    "20 cm³",
+    "50 cm³",
+    "125 cm³",
+    "200 cm³"
+   ],
+   "answer": "B",
+   "explanation": "M₁V₁ = M₂V₂: 1.0 × V₁ = 0.2 × 250, so V₁ = 50 cm³."
+  },
+  {
+   "subtopic": "6.6 Standard Solution",
+   "body": "What volume of distilled water must be added to 50 cm³ of 0.5 mol dm⁻³ potassium hydroxide solution to obtain a 0.1 mol dm⁻³ solution?",
+   "options": [
+    "100 cm³",
+    "200 cm³",
+    "250 cm³",
+    "450 cm³"
+   ],
+   "answer": "B",
+   "explanation": "Final volume: 0.5 × 50 = 0.1 × V₂, so V₂ = 250 cm³. Water added = 250 − 50 = 200 cm³. 250 cm³ is the final volume, not the water added."
+  },
+  {
+   "subtopic": "6.6 Standard Solution",
+   "body": "While preparing a standard solution, a pupil adds distilled water until the meniscus is above the calibration mark of the volumetric flask.\n\nWhat is the effect on the solution?",
+   "options": [
+    "Its concentration is higher than intended",
+    "Its concentration is lower than intended",
+    "Its concentration is unchanged because the mass of solute is the same",
+    "The number of moles of solute decreases"
+   ],
+   "answer": "B",
+   "explanation": "The same number of moles is spread through a larger volume, so the concentration is lower. The solution must be prepared again."
+  },
+  {
+   "subtopic": "6.7 Neutralisation",
+   "body": "Which ionic equation represents neutralisation between an acid and an alkali?",
+   "options": [
+    "Na⁺ + Cl⁻ → NaCl",
+    "2H⁺ + O²⁻ → H₂O",
+    "H⁺ + Cl⁻ → HCl",
+    "H⁺ + OH⁻ → H₂O"
+   ],
+   "answer": "D",
+   "explanation": "In every acid–alkali neutralisation, hydrogen ions combine with hydroxide ions to form water. The other ions are spectator ions."
+  },
+  {
+   "subtopic": "6.7 Neutralisation",
+   "body": "25.0 cm³ of 0.1 mol dm⁻³ sodium hydroxide solution is completely neutralised by 20.0 cm³ of hydrochloric acid.\n\nWhat is the concentration of the hydrochloric acid?",
+   "options": [
+    "0.08 mol dm⁻³",
+    "0.10 mol dm⁻³",
+    "0.125 mol dm⁻³",
+    "0.25 mol dm⁻³"
+   ],
+   "answer": "C",
+   "explanation": "NaOH + HCl → NaCl + H₂O (1 : 1). Moles NaOH = 0.1 × 0.025 = 0.0025 mol, so [HCl] = 0.0025 ÷ 0.020 = 0.125 mol dm⁻³."
+  },
+  {
+   "subtopic": "6.7 Neutralisation",
+   "body": "What volume of 0.1 mol dm⁻³ sulphuric acid is needed to neutralise 25.0 cm³ of 0.2 mol dm⁻³ sodium hydroxide solution?\n\nH₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O",
+   "options": [
+    "12.5 cm³",
+    "25.0 cm³",
+    "50.0 cm³",
+    "100.0 cm³"
+   ],
+   "answer": "B",
+   "explanation": "Moles NaOH = 0.2 × 0.025 = 0.005 mol, so moles H₂SO₄ = 0.0025 mol. Volume = 0.0025 ÷ 0.1 = 0.025 dm³ = 25.0 cm³. Forgetting the 1 : 2 ratio gives 50.0 cm³."
+  },
+  {
+   "subtopic": "6.7 Neutralisation",
+   "body": "25.0 cm³ of 0.1 mol dm⁻³ sodium carbonate solution is titrated with 0.2 mol dm⁻³ hydrochloric acid.\n\nNa₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂\n\nWhat volume of acid is needed to reach the end point?",
+   "options": [
+    "6.25 cm³",
+    "12.5 cm³",
+    "25.0 cm³",
+    "50.0 cm³"
+   ],
+   "answer": "C",
+   "explanation": "Moles Na₂CO₃ = 0.1 × 0.025 = 0.0025 mol, so moles HCl = 0.005 mol. Volume = 0.005 ÷ 0.2 = 0.025 dm³ = 25.0 cm³."
+  },
+  {
+   "subtopic": "6.7 Neutralisation",
+   "body": "What mass of sodium hydroxide is needed to neutralise 50 cm³ of 1.0 mol dm⁻³ nitric acid completely?\n\n[Relative atomic mass: H = 1, O = 16, Na = 23]",
+   "options": [
+    "0.5 g",
+    "1.0 g",
+    "2.0 g",
+    "4.0 g"
+   ],
+   "answer": "C",
+   "explanation": "Moles HNO₃ = 1.0 × 0.05 = 0.05 mol, needing 0.05 mol NaOH. Mass = 0.05 × 40 = 2.0 g."
+  },
+  {
+   "subtopic": "6.7 Neutralisation",
+   "body": "Hydrochloric acid in a burette is added to 25.0 cm³ of potassium hydroxide solution containing a few drops of phenolphthalein in a conical flask.\n\nWhat colour change is seen at the end point?",
+   "options": [
+    "Pink to colourless",
+    "Colourless to pink",
+    "Yellow to orange",
+    "Red to yellow"
+   ],
+   "answer": "A",
+   "explanation": "Phenolphthalein is pink in alkali and colourless in neutral or acidic solution, so the pink colour just disappears at the end point."
+  },
+  {
+   "subtopic": "6.7 Neutralisation",
+   "body": "Sulphuric acid is added gradually from a burette to barium hydroxide solution. The electrical conductivity of the mixture is measured.\n\nWhich statement explains why the conductivity drops to almost zero at the end point?",
+   "options": [
+    "Sulphuric acid is a weak acid",
+    "All the ions in the mixture are converted into free electrons",
+    "The ions are removed as insoluble barium sulphate and water",
+    "The solution becomes too concentrated to conduct electricity"
+   ],
+   "answer": "C",
+   "explanation": "Ba²⁺ + SO₄²⁻ → BaSO₄ (precipitate) and H⁺ + OH⁻ → H₂O remove almost all the free ions, so conductivity is minimal at the end point."
+  },
+  {
+   "subtopic": "6.7 Neutralisation",
+   "body": "Which use in daily life is an example of neutralisation?",
+   "options": [
+    "Adding salt to preserve fish",
+    "Adding slaked lime to acidic soil",
+    "Using chlorine to treat drinking water",
+    "Adding sugar to tea"
+   ],
+   "answer": "B",
+   "explanation": "Slaked lime, Ca(OH)₂, is a base that neutralises the excess acid in soil. The other examples do not involve an acid reacting with a base."
+  },
+  {
+   "subtopic": "6.7 Neutralisation",
+   "body": "A person is stung by a bee. The sting contains an acidic liquid.\n\nWhich substance is the most suitable to apply on the sting?",
+   "options": [
+    "Vinegar",
+    "Lemon juice",
+    "Table salt solution",
+    "Baking soda paste"
+   ],
+   "answer": "D",
+   "explanation": "Baking soda (sodium hydrogen carbonate) is a weak base that neutralises the acid. Vinegar and lemon juice are acidic, and salt solution is neutral."
+  },
+  {
+   "subtopic": "6.7 Neutralisation",
+   "body": "The table shows the results of a titration of hydrochloric acid against 25.0 cm³ of sodium hydroxide solution.\n\nTitration | Rough | 1 | 2\nInitial burette reading (cm³) | 0.00 | 0.50 | 24.60\nFinal burette reading (cm³) | 24.80 | 24.60 | 48.70\n\nWhat volume of hydrochloric acid should be used to calculate the concentration of the sodium hydroxide?",
+   "options": [
+    "24.10 cm³",
+    "24.33 cm³",
+    "24.60 cm³",
+    "24.80 cm³"
+   ],
+   "answer": "A",
+   "explanation": "Titres: rough 24.80, trial 1 = 24.10, trial 2 = 24.10 cm³. The rough titration is excluded, so the average is 24.10 cm³. Including the rough value gives 24.33 cm³."
+  },
+  {
+   "subtopic": "6.7 Neutralisation",
+   "body": "Antacid tablets are taken to relieve gastric pain caused by excess hydrochloric acid in the stomach.\n\nWhich substance is most likely to be found in antacid tablets?",
+   "options": [
+    "Sodium hydroxide",
+    "Ethanoic acid",
+    "Sodium chloride",
+    "Magnesium hydroxide"
+   ],
+   "answer": "D",
+   "explanation": "Magnesium hydroxide is a mild, insoluble base that neutralises excess stomach acid safely. Sodium hydroxide is too corrosive to swallow."
+  },
+  {
+   "subtopic": "6.8 Salts, Crystals and Their Uses in Daily Life",
+   "body": "What is a salt?",
+   "options": [
+    "An ionic compound formed when the hydrogen ion of an acid is replaced by a metal ion or ammonium ion",
+    "A covalent compound formed when an acid reacts with water",
+    "A compound formed when an alkali is dissolved in water",
+    "Any compound that contains sodium"
+   ],
+   "answer": "A",
+   "explanation": "Salts form when H⁺ from an acid is replaced by a metal ion or NH₄⁺, e.g. H₂SO₄ → K₂SO₄."
+  },
+  {
+   "subtopic": "6.8 Salts, Crystals and Their Uses in Daily Life",
+   "body": "Which are characteristics of crystals?\n\nI. Regular geometric shapes\nII. Flat faces and straight edges\nIII. Fixed angles between adjacent faces\nIV. Irregular shapes that differ for each crystal",
+   "options": [
+    "I and IV only",
+    "II and III only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": "C",
+   "explanation": "Crystals have regular geometric shapes with flat faces, straight edges and fixed angles because their particles are arranged in an orderly way."
+  },
+  {
+   "subtopic": "6.8 Salts, Crystals and Their Uses in Daily Life",
+   "body": "A saturated salt solution is cooled very slowly.\n\nWhat is the effect on the crystals formed?",
+   "options": [
+    "Smaller crystals are formed",
+    "Larger crystals are formed",
+    "No crystals are formed",
+    "The crystals have irregular shapes"
+   ],
+   "answer": "B",
+   "explanation": "Slow cooling gives the particles time to arrange themselves in an orderly lattice, so larger crystals grow."
+  },
+  {
+   "subtopic": "6.8 Salts, Crystals and Their Uses in Daily Life",
+   "body": "Which salt is correctly matched with its use?",
+   "options": [
+    "Sodium hydrogen carbonate: fertiliser",
+    "Ammonium nitrate: food flavouring",
+    "Calcium sulphate: making plaster casts for broken bones",
+    "Monosodium glutamate: baking powder"
+   ],
+   "answer": "C",
+   "explanation": "Calcium sulphate (plaster of Paris) is used for casts. Sodium hydrogen carbonate is in baking powder, ammonium nitrate is a fertiliser and MSG is a flavouring."
+  },
+  {
+   "subtopic": "6.8 Salts, Crystals and Their Uses in Daily Life",
+   "body": "Which salt is formed when aqueous ammonia reacts with nitric acid?",
+   "options": [
+    "Ammonium nitrite",
+    "Nitrogen dioxide",
+    "Ammonium nitrate",
+    "Ammonium hydroxide"
+   ],
+   "answer": "C",
+   "explanation": "NH₃ + HNO₃ → NH₄NO₃. The NH₄⁺ ion replaces the hydrogen ion of the acid."
+  },
+  {
+   "subtopic": "6.8 Salts, Crystals and Their Uses in Daily Life",
+   "body": "Which salt is used in the treatment of anaemia?",
+   "options": [
+    "Tin(II) fluoride",
+    "Sodium chloride",
+    "Copper(II) sulphate",
+    "Iron(II) sulphate"
+   ],
+   "answer": "D",
+   "explanation": "Iron(II) sulphate tablets supply iron to help produce haemoglobin. Tin(II) fluoride is used in toothpaste."
+  },
+  {
+   "subtopic": "6.9 Preparation of Salts",
+   "body": "Which salts are soluble in water?\n\nI. Potassium carbonate\nII. Lead(II) sulphate\nIII. Ammonium chloride\nIV. Copper(II) carbonate",
+   "options": [
+    "I and III only",
+    "II and IV only",
+    "I, II and III only",
+    "I, III and IV only"
+   ],
+   "answer": "A",
+   "explanation": "All potassium and ammonium salts are soluble. Lead(II) sulphate and copper(II) carbonate are insoluble."
+  },
+  {
+   "subtopic": "6.9 Preparation of Salts",
+   "body": "Which salt is insoluble in water?",
+   "options": [
+    "Silver nitrate",
+    "Silver chloride",
+    "Zinc chloride",
+    "Magnesium sulphate"
+   ],
+   "answer": "B",
+   "explanation": "Silver chloride is insoluble (white precipitate). All nitrates are soluble, and zinc chloride and magnesium sulphate are soluble."
+  },
+  {
+   "subtopic": "6.9 Preparation of Salts",
+   "body": "Which method is most suitable for preparing barium sulphate?",
+   "options": [
+    "Mixing barium nitrate solution with sodium sulphate solution",
+    "Adding excess barium carbonate to dilute sulphuric acid and evaporating the filtrate",
+    "Titrating barium hydroxide with sodium sulphate solution",
+    "Heating barium oxide with sulphur"
+   ],
+   "answer": "A",
+   "explanation": "Barium sulphate is insoluble, so it is made by precipitation (double decomposition) from two soluble salts. Adding BaCO₃ to H₂SO₄ would coat the carbonate with insoluble BaSO₄ and the product could not be separated by evaporation."
+  },
+  {
+   "subtopic": "6.9 Preparation of Salts",
+   "body": "Lead(II) nitrate solution is mixed with potassium iodide solution. A yellow precipitate is formed.\n\nWhich is the ionic equation for the reaction?",
+   "options": [
+    "Pb²⁺ + I⁻ → PbI",
+    "Pb²⁺ + 2I⁻ → PbI₂",
+    "K⁺ + NO₃⁻ → KNO₃",
+    "Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃"
+   ],
+   "answer": "B",
+   "explanation": "The ionic equation shows only the ions that form the precipitate. The last option is the full chemical equation, and K⁺ and NO₃⁻ are spectator ions."
+  },
+  {
+   "subtopic": "6.9 Preparation of Salts",
+   "body": "Copper(II) sulphate crystals are prepared by adding copper(II) oxide powder to warm dilute sulphuric acid until in excess.\n\nWhy is copper(II) oxide added in excess?",
+   "options": [
+    "To speed up the crystallisation",
+    "To make the crystals larger",
+    "To make sure all the sulphuric acid has reacted",
+    "To neutralise the copper(II) sulphate formed"
+   ],
+   "answer": "C",
+   "explanation": "Excess solid ensures no acid is left in the solution; the unreacted CuO is then removed by filtration."
+  },
+  {
+   "subtopic": "6.9 Preparation of Salts",
+   "body": "Which steps are needed to obtain dry crystals of zinc sulphate after excess zinc oxide is reacted with dilute sulphuric acid?\n\nI. Filter the mixture to remove excess zinc oxide\nII. Heat the filtrate until it is saturated\nIII. Cool the saturated solution to form crystals\nIV. Heat the filtrate to dryness",
+   "options": [
+    "I and IV only",
+    "II and III only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": "C",
+   "explanation": "The filtrate is concentrated to saturation and cooled to crystallise, then the crystals are filtered and pressed dry. Heating to dryness can decompose the salt and remove its water of crystallisation."
+  },
+  {
+   "subtopic": "6.9 Preparation of Salts",
+   "body": "Which pair of substances is most suitable for preparing zinc nitrate?",
+   "options": [
+    "Zinc oxide and dilute nitric acid",
+    "Zinc sulphate solution and sodium nitrate solution",
+    "Zinc and sodium nitrate solution",
+    "Zinc carbonate and potassium nitrate solution"
+   ],
+   "answer": "A",
+   "explanation": "Zinc nitrate is soluble, so it is made from an acid and an insoluble zinc base (or carbonate or metal). Mixing two soluble salts gives no precipitate and no separation."
+  },
+  {
+   "subtopic": "6.9 Preparation of Salts",
+   "body": "Sodium sulphate is prepared by reacting sodium hydroxide solution with dilute sulphuric acid.\n\nWhich method is used to make sure the salt obtained is not contaminated by excess reactant?",
+   "options": [
+    "Excess sodium hydroxide is added and then filtered off",
+    "Excess sulphuric acid is added and the mixture is filtered",
+    "The two solutions are mixed and the precipitate is filtered",
+    "Titration is carried out to find the exact volumes, then repeated without the indicator"
+   ],
+   "answer": "D",
+   "explanation": "Both reactants are soluble, so excess cannot be filtered off. Titration finds the exact volumes needed, and repeating without indicator gives pure salt solution."
+  },
+  {
+   "subtopic": "6.9 Preparation of Salts",
+   "body": "In an experiment, 5.0 cm³ of 0.5 mol dm⁻³ M nitrate solution is placed in each of seven test tubes. Different volumes of 0.5 mol dm⁻³ potassium iodide solution are added. The heights of the precipitate formed are recorded.\n\nTest tube | 1 | 2 | 3 | 4 | 5 | 6 | 7\nVolume of KI (cm³) | 2.0 | 4.0 | 6.0 | 8.0 | 10.0 | 12.0 | 14.0\nHeight of precipitate (cm) | 0.6 | 1.2 | 1.8 | 2.4 | 3.0 | 3.0 | 3.0\n\nWhat is the formula of the precipitate?",
+   "options": [
+    "MI",
+    "MI₂",
+    "M₂I",
+    "MI₃"
+   ],
+   "answer": "B",
+   "explanation": "The height stops increasing at 10.0 cm³ of KI. Moles M ion = 0.5 × 0.005 = 0.0025 mol; moles I⁻ = 0.5 × 0.010 = 0.005 mol. Ratio 1 : 2 gives MI₂."
+  },
+  {
+   "subtopic": "6.9 Preparation of Salts",
+   "body": "Excess potassium iodide solution is added to 50 cm³ of 0.2 mol dm⁻³ lead(II) nitrate solution.\n\nWhat is the mass of lead(II) iodide precipitated?\n\n[Relative atomic mass: I = 127, Pb = 207]",
+   "options": [
+    "2.31 g",
+    "3.34 g",
+    "4.61 g",
+    "9.22 g"
+   ],
+   "answer": "C",
+   "explanation": "Moles Pb²⁺ = 0.2 × 0.05 = 0.01 mol, giving 0.01 mol PbI₂. Mr of PbI₂ = 207 + 2(127) = 461, so mass = 4.61 g."
+  },
+  {
+   "subtopic": "6.9 Preparation of Salts",
+   "body": "25 cm³ of 0.1 mol dm⁻³ barium chloride solution is added to excess sodium sulphate solution.\n\nWhat is the mass of barium sulphate formed?\n\n[Relative atomic mass: O = 16, S = 32, Ba = 137]",
+   "options": [
+    "0.233 g",
+    "0.583 g",
+    "1.165 g",
+    "2.330 g"
+   ],
+   "answer": "B",
+   "explanation": "Moles Ba²⁺ = 0.1 × 0.025 = 0.0025 mol, giving 0.0025 mol BaSO₄. Mr = 137 + 32 + 64 = 233, so mass = 0.0025 × 233 = 0.5825 ≈ 0.583 g."
+  },
+  {
+   "subtopic": "6.9 Preparation of Salts",
+   "body": "After preparing lead(II) chromate(VI) by precipitation, the precipitate on the filter paper is rinsed with distilled water.\n\nWhat is the purpose of this step?",
+   "options": [
+    "To dissolve the precipitate",
+    "To remove soluble ions that remain as impurities",
+    "To increase the mass of the precipitate",
+    "To change the colour of the precipitate"
+   ],
+   "answer": "B",
+   "explanation": "Rinsing washes away the soluble spectator ions (such as K⁺ and NO₃⁻) left on the precipitate."
+  },
+  {
+   "subtopic": "6.9 Preparation of Salts",
+   "body": "Which statements about the preparation of a soluble salt from an acid and an insoluble metal oxide are correct?\n\nI. The metal oxide is added in excess\nII. The excess metal oxide is removed by filtration\nIII. An indicator is used to find the end point\nIV. The salt is obtained by crystallisation",
+   "options": [
+    "I and III only",
+    "II and IV only",
+    "I, II and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": "C",
+   "explanation": "An insoluble base is added in excess, filtered off and the salt crystallised from the filtrate. An indicator is only needed in titration with an alkali."
+  },
+  {
+   "subtopic": "6.10 Effect of Heat on Salts",
+   "body": "Copper(II) carbonate is heated strongly.\n\nWhat are the products?",
+   "options": [
+    "Copper and carbon dioxide",
+    "Copper(II) oxide, carbon dioxide and oxygen",
+    "Copper(II) oxide and carbon dioxide",
+    "Copper(II) oxide and carbon monoxide"
+   ],
+   "answer": "C",
+   "explanation": "CuCO₃ → CuO + CO₂. The green solid turns into black copper(II) oxide and the gas turns limewater chalky."
+  },
+  {
+   "subtopic": "6.10 Effect of Heat on Salts",
+   "body": "A white solid is heated strongly. The residue is yellow when hot and white when cold. The gas released turns limewater chalky.\n\nWhat is the white solid?",
+   "options": [
+    "Zinc carbonate",
+    "Lead(II) carbonate",
+    "Zinc nitrate",
+    "Calcium carbonate"
+   ],
+   "answer": "A",
+   "explanation": "Zinc oxide is yellow when hot and white when cold, and CO₂ shows a carbonate. Lead(II) oxide would be brown when hot and yellow when cold."
+  },
+  {
+   "subtopic": "6.10 Effect of Heat on Salts",
+   "body": "Salt X is heated strongly. A brown gas is released and the residue is brown when hot and yellow when cold.\n\nWhat is salt X?",
+   "options": [
+    "Lead(II) carbonate",
+    "Copper(II) nitrate",
+    "Zinc nitrate",
+    "Lead(II) nitrate"
+   ],
+   "answer": "D",
+   "explanation": "The brown gas is nitrogen dioxide from a nitrate, and the residue lead(II) oxide is brown when hot and yellow when cold. Copper(II) nitrate leaves black CuO."
+  },
+  {
+   "subtopic": "6.10 Effect of Heat on Salts",
+   "body": "Which salt does NOT decompose when heated with a Bunsen burner?",
+   "options": [
+    "Potassium carbonate",
+    "Calcium carbonate",
+    "Zinc carbonate",
+    "Copper(II) carbonate"
+   ],
+   "answer": "A",
+   "explanation": "Carbonates of potassium and sodium are stable to heat. The other carbonates decompose to the metal oxide and carbon dioxide."
+  },
+  {
+   "subtopic": "6.10 Effect of Heat on Salts",
+   "body": "Potassium nitrate is heated strongly. Only one gas is released.\n\nWhich test confirms the gas?",
+   "options": [
+    "It turns moist blue litmus paper red",
+    "It turns limewater chalky",
+    "It gives a 'pop' sound with a lighted splinter",
+    "It relights a glowing wooden splinter"
+   ],
+   "answer": "D",
+   "explanation": "2KNO₃ → 2KNO₂ + O₂. Potassium nitrate gives only oxygen and no brown NO₂."
+  },
+  {
+   "subtopic": "6.10 Effect of Heat on Salts",
+   "body": "Which equation correctly shows the effect of heat on copper(II) nitrate?",
+   "options": [
+    "Cu(NO₃)₂ → CuO + 2NO₂",
+    "2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂",
+    "2Cu(NO₃)₂ → 2Cu(NO₂)₂ + O₂",
+    "Cu(NO₃)₂ → Cu + 2NO₂ + O₂"
+   ],
+   "answer": "B",
+   "explanation": "Nitrates of metals other than Na and K decompose to the metal oxide, nitrogen dioxide and oxygen; the first equation is balanced."
+  },
+  {
+   "subtopic": "6.10 Effect of Heat on Salts",
+   "body": "12.4 g of copper(II) carbonate is heated until it decomposes completely.\n\nCuCO₃ → CuO + CO₂\n\nWhat is the mass of the residue?\n\n[Relative atomic mass: C = 12, O = 16, Cu = 64]",
+   "options": [
+    "4.4 g",
+    "6.4 g",
+    "8.0 g",
+    "12.4 g"
+   ],
+   "answer": "C",
+   "explanation": "Mr CuCO₃ = 64 + 12 + 48 = 124, so moles = 0.1 mol, forming 0.1 mol CuO. Mass = 0.1 × 80 = 8.0 g."
+  },
+  {
+   "subtopic": "6.10 Effect of Heat on Salts",
+   "body": "6.62 g of lead(II) nitrate is heated until it decomposes completely.\n\n2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂\n\nWhat is the volume of oxygen gas released at room conditions?\n\n[Relative atomic mass: N = 14, O = 16, Pb = 207; molar volume of gas = 24 dm³ mol⁻¹ at room conditions]",
+   "options": [
+    "120 cm³",
+    "240 cm³",
+    "480 cm³",
+    "960 cm³"
+   ],
+   "answer": "B",
+   "explanation": "Mr Pb(NO₃)₂ = 207 + 2(62) = 331, so moles = 6.62 ÷ 331 = 0.02 mol. O₂ = 0.02 ÷ 2 = 0.01 mol, volume = 0.01 × 24 = 0.24 dm³ = 240 cm³. 960 cm³ is the volume of NO₂."
+  },
+  {
+   "subtopic": "6.10 Effect of Heat on Salts",
+   "body": "Solid ammonium chloride is heated in a test tube. White fumes are seen and a white solid collects on the cooler part of the tube.\n\nWhich statement explains this?",
+   "options": [
+    "Ammonium chloride melts and then solidifies again",
+    "Ammonium chloride reacts with oxygen in the air",
+    "Ammonium chloride decomposes into ammonia and hydrogen chloride, which recombine on cooling",
+    "Ammonium chloride decomposes into nitrogen and chlorine"
+   ],
+   "answer": "C",
+   "explanation": "NH₄Cl ⇌ NH₃ + HCl. The two gases recombine as white NH₄Cl on the cooler part of the tube."
+  },
+  {
+   "subtopic": "6.11 Qualitative Analysis",
+   "body": "A solution of salt Y is tested as follows.\n\n• Adding dilute nitric acid followed by silver nitrate solution gives a white precipitate.\n• Adding sodium hydroxide solution gives a blue precipitate that is insoluble in excess.\n\nWhat is salt Y?",
+   "options": [
+    "Copper(II) sulphate",
+    "Zinc chloride",
+    "Copper(II) chloride",
+    "Iron(II) chloride"
+   ],
+   "answer": "C",
+   "explanation": "A white precipitate with acidified silver nitrate shows Cl⁻ and a blue precipitate with NaOH shows Cu²⁺."
+  },
+  {
+   "subtopic": "6.11 Qualitative Analysis",
+   "body": "Which reagents are used to confirm the presence of sulphate ions in a solution?",
+   "options": [
+    "Dilute nitric acid and silver nitrate solution",
+    "Iron(II) sulphate solution and concentrated sulphuric acid",
+    "Sodium hydroxide solution and aluminium foil",
+    "Dilute hydrochloric acid and barium chloride solution"
+   ],
+   "answer": "D",
+   "explanation": "SO₄²⁻ gives a white precipitate of BaSO₄ with acidified barium chloride. Silver nitrate tests for Cl⁻ and the brown ring test is for NO₃⁻."
+  },
+  {
+   "subtopic": "6.11 Qualitative Analysis",
+   "body": "In a test for nitrate ions, dilute sulphuric acid and iron(II) sulphate solution are added to the solution. A few drops of concentrated sulphuric acid are then added slowly down the side of the tilted test tube.\n\nWhat observation confirms the nitrate ion?",
+   "options": [
+    "A brown ring forms",
+    "A white precipitate forms",
+    "A blood-red solution forms",
+    "Effervescence occurs and the gas turns limewater chalky"
+   ],
+   "answer": "A",
+   "explanation": "This is the brown ring test: a brown ring at the boundary of the two layers shows NO₃⁻."
+  },
+  {
+   "subtopic": "6.11 Qualitative Analysis",
+   "body": "Sodium hydroxide solution is added a little at a time until in excess to a solution containing a cation. A white precipitate forms and then dissolves in excess.\n\nWhich cations could be present?\n\nI. Zn²⁺\nII. Mg²⁺\nIII. Al³⁺\nIV. Pb²⁺",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I, III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": "C",
+   "explanation": "Zn²⁺, Al³⁺ and Pb²⁺ form amphoteric white hydroxides that dissolve in excess NaOH. Mg(OH)₂ does not dissolve."
+  },
+  {
+   "subtopic": "6.11 Qualitative Analysis",
+   "body": "A solution forms a white precipitate with sodium hydroxide solution that is insoluble in excess, but forms no precipitate with aqueous ammonia.\n\nWhich cation is present?",
+   "options": [
+    "Mg²⁺",
+    "Ca²⁺",
+    "Zn²⁺",
+    "Al³⁺"
+   ],
+   "answer": "B",
+   "explanation": "Ca²⁺ gives white Ca(OH)₂ with NaOH but no precipitate with aqueous ammonia. Mg²⁺ and Al³⁺ give precipitates with ammonia too; Zn(OH)₂ dissolves in excess NaOH."
+  },
+  {
+   "subtopic": "6.11 Qualitative Analysis",
+   "body": "Excess aqueous ammonia is added to copper(II) sulphate solution.\n\nWhat is observed?",
+   "options": [
+    "A blue precipitate forms that is insoluble in excess",
+    "A blue precipitate forms and dissolves in excess to give a dark blue solution",
+    "A white precipitate forms and dissolves in excess",
+    "A green precipitate forms that is insoluble in excess"
+   ],
+   "answer": "B",
+   "explanation": "Cu²⁺ first forms blue Cu(OH)₂, which dissolves in excess ammonia to form a dark blue solution."
+  },
+  {
+   "subtopic": "6.11 Qualitative Analysis",
+   "body": "Which reagent can be used to distinguish between aluminium nitrate solution and lead(II) nitrate solution?",
+   "options": [
+    "Sodium hydroxide solution",
+    "Aqueous ammonia",
+    "Potassium iodide solution",
+    "Silver nitrate solution"
+   ],
+   "answer": "C",
+   "explanation": "Pb²⁺ gives a yellow precipitate of PbI₂ with KI while Al³⁺ gives none. With NaOH or ammonia both give the same white precipitates."
+  },
+  {
+   "subtopic": "6.11 Qualitative Analysis",
+   "body": "Which reagent can be used to distinguish between iron(II) ions and iron(III) ions?",
+   "options": [
+    "Barium chloride solution",
+    "Silver nitrate solution",
+    "Dilute hydrochloric acid",
+    "Potassium thiocyanate solution"
+   ],
+   "answer": "D",
+   "explanation": "Potassium thiocyanate gives a blood-red colouration with Fe³⁺ but not with Fe²⁺. The other reagents test for anions."
+  },
+  {
+   "subtopic": "6.11 Qualitative Analysis",
+   "body": "A solution of salt Z is tested.\n\nTest | Observation\nAdd aqueous ammonia until in excess | White precipitate, soluble in excess\nAdd dilute hydrochloric acid and barium chloride solution | White precipitate\n\nWhat is salt Z?",
+   "options": [
+    "Zinc sulphate",
+    "Zinc chloride",
+    "Aluminium sulphate",
+    "Magnesium sulphate"
+   ],
+   "answer": "A",
+   "explanation": "Only Zn²⁺ gives a white precipitate with ammonia that dissolves in excess; the white precipitate with acidified BaCl₂ shows SO₄²⁻."
+  },
+  {
+   "subtopic": "6.11 Qualitative Analysis",
+   "body": "A colourless gas is released when a salt is heated. The gas forms dense white fumes when a glass rod dipped in concentrated hydrochloric acid is brought near.\n\nWhat is the gas?",
+   "options": [
+    "Carbon dioxide",
+    "Ammonia",
+    "Sulphur dioxide",
+    "Hydrogen"
+   ],
+   "answer": "B",
+   "explanation": "Ammonia reacts with hydrogen chloride to form white fumes of ammonium chloride."
+  },
+  {
+   "subtopic": "6.11 Qualitative Analysis",
+   "body": "Which reagent gives a brown precipitate in the confirmatory test for ammonium ions?",
+   "options": [
+    "Potassium hexacyanoferrate(II) solution",
+    "Potassium thiocyanate solution",
+    "Barium nitrate solution",
+    "Nessler's reagent"
+   ],
+   "answer": "D",
+   "explanation": "Nessler's reagent forms a brown precipitate with NH₄⁺. The hexacyanoferrate and thiocyanate reagents are used for iron ions."
+  },
+  {
+   "subtopic": "6.11 Qualitative Analysis",
+   "body": "Which salt dissolves in water to give a pale green solution?",
+   "options": [
+    "Iron(III) chloride",
+    "Copper(II) nitrate",
+    "Iron(II) sulphate",
+    "Zinc sulphate"
+   ],
+   "answer": "C",
+   "explanation": "Fe²⁺ solutions are pale green. Fe³⁺ solutions are yellowish-brown, Cu²⁺ solutions are blue and Zn²⁺ solutions are colourless."
+  },
+  {
+   "subtopic": "6.11 Qualitative Analysis",
+   "body": "A gas is bubbled into acidified potassium manganate(VII) solution. The purple solution turns colourless.\n\nWhat is the gas?",
+   "options": [
+    "Sulphur dioxide",
+    "Carbon dioxide",
+    "Oxygen",
+    "Ammonia"
+   ],
+   "answer": "A",
+   "explanation": "Sulphur dioxide is a reducing agent that decolourises purple acidified potassium manganate(VII) solution."
+  }
+ ]
+}
