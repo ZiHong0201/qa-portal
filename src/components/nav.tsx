@@ -7,7 +7,7 @@ import { NavDrawer, type NavLink } from "@/components/nav-drawer";
 import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { shellText } from "@/lib/text/shell";
-import { BRANDS } from "@/lib/brand";
+import { BRANDS, hasIntroTour } from "@/lib/brand";
 import { brandForCentreId, brandForParent, brandForStaff, staffLoginPath } from "@/lib/brand.server";
 import { isSuperAdmin } from "@/lib/permissions";
 import { viewerBase } from "@/lib/front-door.server";
@@ -86,6 +86,8 @@ export async function Nav() {
   // A student's pages in their three menus; null for staff and parents,
   // who keep the plain row of links.
   let groups: StudentNavGroup[] | null = null;
+  // Whether the account menus offer the intro tour again.
+  let tour = false;
   // Staff and students alike see their centre's brand.
   let brand = isStaff ? await brandForStaff(session) : BRANDS.mrtan;
   let links = isAdmin
@@ -117,6 +119,7 @@ export async function Nav() {
     streak = nav.checkInStreak;
     brand = await brandForCentreId(nav.centreId);
     groups = studentNavGroups(t, base, nav);
+    tour = hasIntroTour(brand);
     // Feedback shows only while the admin has it switched on.
     if (nav.feedbackEnabled) {
       links = [...links, { href: `${base}/dashboard/feedback`, label: t.feedback }];
@@ -208,6 +211,7 @@ export async function Nav() {
             portalName={brand.portalName[lang]}
             balance={balance ?? 0}
             accountHref={`${base}/account`}
+            tour={tour}
           >
             {logOut}
           </AccountSheet>
@@ -221,7 +225,10 @@ export async function Nav() {
             </div>
             <div className="ml-auto hidden items-center gap-2 md:flex">
               <StreakChip days={streak} />
-              <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-sm font-semibold whitespace-nowrap text-amber-800 ring-1 ring-amber-100">
+              <span
+                data-tour="points"
+                className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-sm font-semibold whitespace-nowrap text-amber-800 ring-1 ring-amber-100"
+              >
                 <span aria-hidden>🪙</span>
                 {(balance ?? 0).toLocaleString()}
                 <span className="sr-only">{t.points}</span>
@@ -230,6 +237,7 @@ export async function Nav() {
                 name={session.user.name ?? ""}
                 group={groups.find((g) => g.key === "me")!}
                 logOut={logOut}
+                tour={tour}
               />
               <ThemeToggle initial={theme} />
               <LanguageToggle />

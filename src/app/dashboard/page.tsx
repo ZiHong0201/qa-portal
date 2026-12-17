@@ -160,8 +160,12 @@ export default async function DashboardPage() {
         wallet, and the numbers sit further down. */}
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] xl:-mx-16 xl:grid-cols-[minmax(0,1fr)_21rem]">
         <aside className="flex flex-col gap-4 lg:sticky lg:top-24 lg:col-start-2 lg:row-start-1 lg:self-start">
-          <NoticesCard notices={notices} title={t.notices} empty={t.noNotices} />
-          <ClassesCard slots={timetable} lang={lang} title={t.classes} empty={t.noClasses} todayLabel={t.today} />
+          <div data-tour="notices">
+            <NoticesCard notices={notices} title={t.notices} empty={t.noNotices} />
+          </div>
+          <div data-tour="classes">
+            <ClassesCard slots={timetable} lang={lang} title={t.classes} empty={t.noClasses} todayLabel={t.today} />
+          </div>
           <div className="hidden lg:block">{stats}</div>
         </aside>
 
@@ -187,6 +191,7 @@ export default async function DashboardPage() {
                 <div className="mt-4 flex flex-wrap items-center gap-3">
                   <Link
                     href={nextUp ? `${base}/dashboard/sets/${nextUp.id}` : `${base}/dashboard/sets`}
+                    data-tour="continue"
                     className="rounded-xl bg-sky-600 px-5 py-2.5 font-semibold text-white shadow-sm hover:bg-sky-700 active:scale-[0.98]"
                   >
                     {nextUp && nextUp.answered > 0 ? t.continueJourney : t.startJourney}
@@ -208,14 +213,16 @@ export default async function DashboardPage() {
             </div>
           </section>
 
-          <CheckInCard state={checkIn} />
+          <div data-tour="check-in">
+            <CheckInCard state={checkIn} />
+          </div>
 
           <ClassQuestCard quests={quests} />
 
           <div className="lg:hidden">{stats}</div>
 
           {/* Subject tiles */}
-          <section>
+          <section data-tour="subjects">
             <h2 className="mb-1 text-lg font-bold text-sky-950">{t.choosePath}</h2>
             <p className="mb-4 text-sm text-gray-500">{t.choosePathHelp}</p>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">

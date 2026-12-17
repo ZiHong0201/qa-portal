@@ -28,7 +28,7 @@ export function PhoneHomeLauncher({
 
   return (
     <section className="flex flex-col gap-4 md:hidden">
-      <div className="rounded-2xl bg-gradient-to-br from-sky-600 to-indigo-600 p-4 text-white shadow-sm">
+      <div data-tour="wallet" className="rounded-2xl bg-gradient-to-br from-sky-600 to-indigo-600 p-4 text-white shadow-sm">
         <div className="flex items-start justify-between gap-3">
           <div>
             <p className="text-xs text-sky-100">{t.yourPoints}</p>
@@ -57,7 +57,7 @@ export function PhoneHomeLauncher({
         </div>
       </div>
 
-      <div className="rounded-2xl border border-slate-100 bg-white p-4 shadow-sm">
+      <div data-tour="launcher-tiles" className="rounded-2xl border border-slate-100 bg-white p-4 shadow-sm">
         <h2 className="sr-only">{t.everything}</h2>
         <div className="grid grid-cols-4 gap-x-2 gap-y-4">
           {tiles.map((item) => (

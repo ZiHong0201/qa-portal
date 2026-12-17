@@ -18,7 +18,9 @@ import { isStaff, visibleCentreIds } from "@/lib/permissions";
 import { getUiLang } from "@/lib/i18n.server";
 import { UiLangProvider } from "@/components/ui-language";
 import { brandMetadata } from "@/lib/brand";
-import { viewerBrand } from "@/lib/brand.server";
+import { brandForCentreId, viewerBrand } from "@/lib/brand.server";
+import { hasIntroTour } from "@/lib/brand";
+import { IntroTour } from "@/components/intro-tour";
 import { keepToOwnAddress, viewerBase } from "@/lib/front-door.server";
 
 // The tab title and icon (and an iPhone home-screen name and icon) in the
@@ -87,6 +89,10 @@ export default async function DashboardLayout({
               {children}
             </div>
             <PetCompanion />
+            {/* The walk through the home page, for students of a centre that has it. */}
+            {session && nav && hasIntroTour(await brandForCentreId(nav.centreId)) && (
+              <IntroTour userId={session.user.id} homePath={`${await viewerBase()}/dashboard`} />
+            )}
             {session && <PopupAds ads={popupAds} userId={session.user.id} />}
           </div>
         </QuestionHintProvider>

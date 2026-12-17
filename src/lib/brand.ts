@@ -109,3 +109,12 @@ export function brandForCentreName(name: string | null | undefined): Brand {
   const n = name?.trim().toLowerCase();
   return (n && Object.values(BRANDS).find((b) => b.centreName?.toLowerCase() === n)) || BRANDS.mrtan;
 }
+
+/**
+ * Whether this brand's students get the intro tour of their home page
+ * (components/intro-tour): YH Ideal's for now. Add a brand here to give its
+ * students the tour too.
+ */
+export function hasIntroTour(brand: Brand): boolean {
+  return brand.key === "yhideal";
+}

@@ -76,6 +76,7 @@ export function PetCompanion() {
 
       <button
         type="button"
+        data-tour="pet"
         onClick={toggle}
         aria-label={open ? t.hideStudyBuddy : t.getStudyTip}
         className="flex h-14 w-14 items-center justify-center rounded-full bg-sky-100 shadow-md ring-2 ring-white transition-transform hover:scale-105 active:scale-95"

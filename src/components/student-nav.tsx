@@ -6,6 +6,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { LinkIcon } from "@/components/nav-drawer";
 import { useUiLang } from "@/components/ui-language";
 import { shellText } from "@/lib/text/shell";
+import { tourText } from "@/lib/text/tour";
+import { START_TOUR_EVENT } from "@/components/intro-tour";
 import { isCurrentPage, type NavTone, type StudentNavGroup, type StudentNavItem } from "@/lib/student-nav";
 
 // The student's navigation in the style of a super-app: a slim bar with three
@@ -36,12 +38,16 @@ function MenuPanel({
   pathname,
   className,
   logOut,
+  onTour,
 }: {
   group: StudentNavGroup;
   pathname: string;
   className: string;
   logOut?: React.ReactNode;
+  /** Shows "Take the tour" under the pages, for students who have the tour. */
+  onTour?: () => void;
 }) {
+  const tt = tourText[useUiLang()];
   return (
     <div
       className={`animate-fade-in absolute top-full z-40 mt-2 w-[26rem] rounded-2xl border border-slate-200 bg-white p-2 shadow-xl ${className}`}
@@ -67,6 +73,16 @@ function MenuPanel({
           );
         })}
       </div>
+      {onTour && (
+        <button
+          type="button"
+          onClick={onTour}
+          className="mt-1 flex w-full items-center gap-2 rounded-xl px-3 py-2 text-left text-sm font-medium text-sky-700 hover:bg-sky-50"
+        >
+          <span aria-hidden>🧭</span>
+          {tt.takeTour}
+        </button>
+      )}
       {logOut && <div className="mt-1 border-t border-slate-100 p-2">{logOut}</div>}
     </div>
   );
@@ -107,7 +123,18 @@ function useDismiss(open: unknown, close: () => void) {
  * Desktop: the student's avatar circle at the right of the bar. It opens what
  * was the "Me" menu (pet, feedback, password) with log out at the bottom.
  */
-export function AccountMenu({ name, group, logOut }: { name: string; group: StudentNavGroup; logOut: React.ReactNode }) {
+export function AccountMenu({
+  name,
+  group,
+  logOut,
+  tour = false,
+}: {
+  name: string;
+  group: StudentNavGroup;
+  logOut: React.ReactNode;
+  /** Whether this student has the intro tour (components/intro-tour). */
+  tour?: boolean;
+}) {
   const t = shellText[useUiLang()];
   const [open, setOpen] = useState(false);
   const close = useCallback(() => setOpen(false), []);
@@ -117,6 +144,7 @@ export function AccountMenu({ name, group, logOut }: { name: string; group: Stud
     <div ref={ref} className="relative">
       <button
         type="button"
+        data-tour="account"
         aria-expanded={open}
         aria-haspopup="true"
         aria-label={t.myAccount}
@@ -128,7 +156,22 @@ export function AccountMenu({ name, group, logOut }: { name: string; group: Stud
       >
         {(name || "?").trim().charAt(0).toUpperCase()}
       </button>
-      {open && <MenuPanel group={group} pathname={pathname} className="right-0" logOut={logOut} />}
+      {open && (
+        <MenuPanel
+          group={group}
+          pathname={pathname}
+          className="right-0"
+          logOut={logOut}
+          onTour={
+            tour
+              ? () => {
+                  close();
+                  window.dispatchEvent(new Event(START_TOUR_EVENT));
+                }
+              : undefined
+          }
+        />
+      )}
     </div>
   );
 }
@@ -168,6 +211,7 @@ export function StudentMenus({
           <div key={group.key} className="relative">
             <button
               type="button"
+              data-tour={`menu-${group.key}`}
               aria-expanded={isOpen}
               aria-haspopup="true"
               onClick={() => setOpen(isOpen ? null : group.key)}
@@ -224,6 +268,7 @@ export function StudentBottomTabs({ tabs }: { tabs: { href: string; page: string
   const pathname = usePathname();
   return (
     <nav
+      data-tour="bottom-tabs"
       className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white md:hidden"
       // Clear of an iPhone's home bar. Inline rather than a Tailwind class:
       // the arbitrary-value class tripped the CSS build.
@@ -266,16 +311,21 @@ export function AccountSheet({
   portalName,
   balance,
   accountHref,
+  tour = false,
   children,
 }: {
   name: string;
   portalName: string;
   balance: number;
   accountHref: string;
+  /** Whether this student has the intro tour (components/intro-tour). */
+  tour?: boolean;
   /** The log-out form: a server action, so rendered on the server and passed in. */
   children: React.ReactNode;
 }) {
-  const t = shellText[useUiLang()];
+  const lang = useUiLang();
+  const t = shellText[lang];
+  const tt = tourText[lang];
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
@@ -301,6 +351,7 @@ export function AccountSheet({
     <div className="md:hidden">
       <button
         type="button"
+        data-tour="account-phone"
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
         aria-label={t.myAccount}
@@ -341,6 +392,21 @@ export function AccountSheet({
                 </span>
                 {t.changePassword}
               </Link>
+              {tour && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setOpen(false);
+                    window.dispatchEvent(new Event(START_TOUR_EVENT));
+                  }}
+                  className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-left text-[15px] font-medium text-slate-700 hover:bg-slate-50"
+                >
+                  <span aria-hidden className="w-5 text-center">
+                    🧭
+                  </span>
+                  {tt.takeTour}
+                </button>
+              )}
               {children}
             </div>
           </div>
