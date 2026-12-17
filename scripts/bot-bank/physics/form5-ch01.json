@@ -1,0 +1,141 @@
+{
+  "bot": "physics",
+  "chapter": "Form 5|1",
+  "questions": [
+    {
+      "id": "01",
+      "source": "cmtvahtp300w4z0wkesg7bzm4",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows three spring systems, R, S and T, made of identical springs. Each holds a 1 kg load.\n\nWhich system has the smallest total extension?",
+      "choices": ["System R", "System S", "System T", "All three have the same extension"],
+      "answer": "C",
+      "explanation": "If one spring stretches x: R = x + x/2 = 1.5x, S = x/3 + x ≈ 1.33x, and T has two columns of two springs in series (2x each) side by side, so 2x ÷ 2 = x. T stretches least.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "cmtvahtp300w4z0wkesg7bzm4",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows three spring systems, R, S and T, made of identical springs. Each holds a 1 kg load. One spring on its own stretches 4 cm under this load.\n\nWhat is the total extension of system R?",
+      "choices": ["6 cm", "4 cm", "8 cm", "12 cm"],
+      "answer": "A",
+      "explanation": "The top spring carries the full load: 4 cm. The two springs side by side share it: 2 cm each. Total = 4 + 2 = 6 cm.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "cmtvahvvx00wjz0wknl8upsq8",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows graphs of force against extension for two springs, P and Q.\n\nWhich statement is correct?",
+      "choices": [
+        "For the same force, spring P extends more than spring Q",
+        "For the same force, spring Q extends more than spring P",
+        "Spring P is stiffer than spring Q",
+        "Both springs have the same spring constant"
+      ],
+      "answer": "A",
+      "explanation": "Q's line is steeper, so Q needs more force for each centimetre: Q is stiffer. So for the same force, P extends more.",
+      "diagram": true
+    },
+    {
+      "id": "04",
+      "source": "cmtvahwyh00wsz0wkdpioo3cx",
+      "topic": "1.4 Elasticity",
+      "question": "A spring is compressed by 2x instead of x. What happens to the elastic potential energy stored in it?",
+      "choices": [
+        "It becomes four times bigger",
+        "It becomes twice as big",
+        "It is halved",
+        "It stays the same"
+      ],
+      "answer": "A",
+      "explanation": "Elastic potential energy = ½kx². Doubling x makes x² four times bigger, so the energy is four times bigger.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "cmtvahyka00x7z0wkn5f0ku6r",
+      "topic": "1.4 Elasticity",
+      "question": "A car's suspension springs compress more when the car carries a heavier load. Which law explains this?",
+      "choices": ["Hooke's law", "Ohm's law", "Boyle's law", "Snell's law"],
+      "answer": "A",
+      "explanation": "Hooke's law: the extension or compression of a spring is directly proportional to the force on it, within its elastic limit.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "cmtvai07400xhz0wkf913bmfe",
+      "topic": "1.1 Resultant Force",
+      "question": "The diagram shows a pulley system. Object X has a mass of 5 kg and object Y a mass of 2 kg. Suppose the table were smooth, with no friction.\n\nWhat would the acceleration of the objects be? (Take g = 9.81 m s⁻²)",
+      "choices": ["7.0 m s⁻²", "9.8 m s⁻²", "24.5 m s⁻²", "2.0 m s⁻²"],
+      "answer": "A",
+      "explanation": "The pulling force is X's weight, 5 × 9.81 = 49.05 N, and it moves both masses: a = 49.05 ÷ (5 + 2) = 7.0 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "07",
+      "source": "cmtvai07400xhz0wkf913bmfe",
+      "topic": "1.1 Resultant Force",
+      "question": "The diagram shows a pulley system. Object X has a mass of 5 kg and object Y a mass of 2 kg. Suppose the table were smooth and the acceleration were 7.0 m s⁻².\n\nWhat would the tension in the string be?",
+      "choices": ["14 N", "49 N", "35 N", "7 N"],
+      "answer": "A",
+      "explanation": "The string is the only force pulling Y along: T = ma = 2 × 7.0 = 14 N.",
+      "diagram": true
+    },
+    {
+      "id": "08",
+      "source": "cmtvai1d600xmz0wkzan2qdex",
+      "topic": "1.2 Resolution of Forces",
+      "question": "A wooden block slides down a rough inclined plane. In which direction does the frictional force on the block act?",
+      "choices": [
+        "Up along the surface of the plane",
+        "Down along the surface of the plane",
+        "Perpendicular to the plane, away from it",
+        "Vertically downwards"
+      ],
+      "answer": "A",
+      "explanation": "Friction always opposes motion. The block slides down, so friction acts up along the slope.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "cmtvai25t00xrz0wkk33s5g3l",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows four arrangements, A to D, of identical springs, each holding a 500 g load.\n\nWhich arrangement gives the largest extension?",
+      "choices": ["Arrangement A", "Arrangement B", "Arrangement C", "Arrangement D"],
+      "answer": "B",
+      "explanation": "If one spring stretches x: A (2 side by side) = x/2, B (2 in a line) = 2x, C = x/2 + x = 1.5x, D (3 columns of 2 in a line) = 2x ÷ 3. B stretches most.",
+      "diagram": true
+    },
+    {
+      "id": "10",
+      "source": "cmtvai6xy00ygz0wkd5j6tc58",
+      "topic": "1.4 Elasticity",
+      "question": "A spring stretches 3 cm when a 6 N force pulls it. Within its elastic limit, how far does it stretch under 10 N?",
+      "choices": ["5 cm", "6 cm", "2 cm", "13 cm"],
+      "answer": "A",
+      "explanation": "The spring stretches 3 ÷ 6 = 0.5 cm per newton, so 10 N gives 10 × 0.5 = 5 cm.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "cmtvai8rt00yvz0wk0b1uxibq",
+      "topic": "1.4 Elasticity",
+      "question": "Springs X, Y and Z have spring constants of 2.0, 5.0 and 10.0 N cm⁻¹. A 20 N load is hung on spring Y.\n\nWhat is the extension of spring Y?",
+      "choices": ["4 cm", "10 cm", "2 cm", "100 cm"],
+      "answer": "A",
+      "explanation": "Extension = F ÷ k = 20 N ÷ 5.0 N cm⁻¹ = 4 cm.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "cmtvai8rt00yvz0wk0b1uxibq",
+      "topic": "1.4 Elasticity",
+      "question": "Springs X, Y and Z have spring constants of 2.0, 5.0 and 10.0 N cm⁻¹. Which spring is the stiffest?",
+      "choices": ["Spring Z", "Spring X", "Spring Y", "All are equally stiff"],
+      "answer": "A",
+      "explanation": "A larger spring constant means more force is needed for each centimetre of stretch, so Z (10.0 N cm⁻¹) is the stiffest.",
+      "diagram": false
+    }
+  ]
+}

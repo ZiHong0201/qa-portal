@@ -1,0 +1,451 @@
+{
+  "bot": "physics",
+  "chapter": "Form 5|2",
+  "questions": [
+    {
+      "id": "01",
+      "source": "cmtvai9sn00z1z0wk9uoqw5zz",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "The diagram shows a fish below the surface of the sea.\n\nWhat is the pressure on the fish caused by the sea water alone? [Density of sea water = 1.03 × 10³ kg m⁻³, g = 9.81 m s⁻²]",
+      "choices": ["8.08 × 10⁴ Pa", "1.01 × 10⁵ Pa", "2.02 × 10⁴ Pa", "1.81 × 10⁵ Pa"],
+      "answer": "A",
+      "explanation": "The fish is 10 − 2 = 8 m below the surface. P = hρg = 8 × 1030 × 9.81 = 8.08 × 10⁴ Pa. Adding atmospheric pressure would give the total pressure instead.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "cmtvai9sn00z1z0wk9uoqw5zz",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "The diagram shows a fish below the surface of the sea. The fish swims down to the seabed.\n\nWhat is the pressure of the sea water on it there? [Density of sea water = 1.03 × 10³ kg m⁻³, g = 9.81 m s⁻²]",
+      "choices": ["1.01 × 10⁵ Pa", "8.08 × 10⁴ Pa", "2.01 × 10⁵ Pa", "2.02 × 10⁴ Pa"],
+      "answer": "A",
+      "explanation": "The seabed is 10 m below the surface. P = hρg = 10 × 1030 × 9.81 = 1.01 × 10⁵ Pa.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "cmtvaiao200z6z0wk4388kwr4",
+      "topic": "2.3 Gas Pressure",
+      "question": "Which instrument uses a U-shaped tube of liquid to measure the pressure of a gas supply?",
+      "choices": ["Manometer", "Mercury barometer", "Aneroid barometer", "Thermometer"],
+      "answer": "A",
+      "explanation": "A manometer compares the gas pressure with atmospheric pressure using the difference in liquid levels in a U-tube. Barometers measure atmospheric pressure.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "cmtvaibjm00zbz0wk6yd66ep4",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "A hot air balloon is rising. Its buoyant force is 3000 N and its weight is 3000 N. How does it move?",
+      "choices": [
+        "It keeps rising at a constant velocity",
+        "It accelerates upwards",
+        "It accelerates downwards",
+        "It stops immediately"
+      ],
+      "answer": "A",
+      "explanation": "The forces are balanced, so the resultant force is zero. With no resultant force, a moving object keeps moving at a constant velocity.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "cmtvaidjv00zlz0wk9nof8kag",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "Which of the following statements about atmospheric pressure are correct?\n\nI. It acts in all directions\nII. It is higher at sea level than at the top of a mountain\nIII. It is caused by the weight of the air above us\nIV. It increases as altitude increases",
+      "choices": ["I, II and III only", "I and IV only", "II and III only", "I, II, III and IV"],
+      "answer": "A",
+      "explanation": "There is less air above you as you go higher, so atmospheric pressure decreases with altitude: statement IV is wrong. The other three are correct.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "cmtvaiek400zqz0wk46jnu33t",
+      "topic": "2.4 Pascal's Principle",
+      "question": "In a hydraulic system, a force of 50 N acts on a small piston of area 0.002 m². The large piston has an area of 0.1 m². What force acts on the large piston?",
+      "choices": ["2500 N", "50 N", "1000 N", "250 N"],
+      "answer": "A",
+      "explanation": "Pressure = 50 ÷ 0.002 = 25 000 Pa, and the same pressure acts on the large piston: F = 25 000 × 0.1 = 2500 N.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "cmtvaiff600zvz0wkdr3kwn0d",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "A wooden block floats on water. Which statement is correct?",
+      "choices": [
+        "The weight of the block equals the weight of the water it displaces",
+        "The volume of the block equals the volume of the water it displaces",
+        "The density of the block equals the density of water",
+        "The buoyant force is greater than the weight of the block"
+      ],
+      "answer": "A",
+      "explanation": "A floating object displaces its own weight of liquid, so the buoyant force equals its weight. Only part of the block is under water, so the volumes are not equal.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "cmtvaigbh00zzz0wk6aizzmay",
+      "topic": "2.6 Bernoulli's Principle",
+      "question": "Two sheets of paper hang close together. When you blow hard between them, they move towards each other. Why?",
+      "choices": [
+        "The fast-moving air between them has a lower pressure",
+        "The air between them becomes colder",
+        "A vacuum forms between the sheets",
+        "The air between them has a higher pressure"
+      ],
+      "answer": "A",
+      "explanation": "Bernoulli's principle: faster-moving air has lower pressure. The higher pressure of the still air outside pushes the sheets together.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "cmtvaih590104z0wkm8o42k7p",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "Which instrument measures atmospheric pressure and can be used in an aeroplane as an altimeter?",
+      "choices": ["Aneroid barometer", "Manometer", "Bourdon gauge", "Hydrometer"],
+      "answer": "A",
+      "explanation": "An aneroid barometer has no liquid, so it can be carried around. Atmospheric pressure falls with height, so its reading shows altitude.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "cmtvaihgq0109z0wkuwjq5ul6",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "A raft of mass 60 kg floats on a river with a 40 kg boy on it. What is the buoyant force on the raft? (g = 9.81 m s⁻²)",
+      "choices": ["981 N", "589 N", "392 N", "100 N"],
+      "answer": "A",
+      "explanation": "Floating means the buoyant force equals the total weight: (60 + 40) × 9.81 = 981 N.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "cmtvaiibi010ez0wkbdn3544w",
+      "topic": "2.4 Pascal's Principle",
+      "question": "In a hydraulic jack, the areas of the master piston and the slave piston are in the ratio 1 : 25. The load on the slave piston weighs 5.0 × 10⁴ N. What is the smallest force on the master piston that can lift it?",
+      "choices": ["2000 N", "5000 N", "20 000 N", "1.25 × 10⁶ N"],
+      "answer": "A",
+      "explanation": "The pressure is the same on both pistons, so the forces are in the same ratio as the areas: 5.0 × 10⁴ ÷ 25 = 2000 N.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "cmtvaij37010jz0wkbvmk2jxx",
+      "topic": "2.3 Gas Pressure",
+      "question": "The diagram shows a fish releasing an air bubble. Atmospheric pressure is equal to 10 m of water.\n\nWhat is the pressure on the bubble when it is released, in metres of water?",
+      "choices": ["30 m of water", "20 m of water", "26 m of water", "16 m of water"],
+      "answer": "A",
+      "explanation": "The fish is 26 − 6 = 20 m below the surface. Total pressure = 20 m of water + 10 m of water (the atmosphere) = 30 m of water.",
+      "diagram": true
+    },
+    {
+      "id": "13",
+      "source": "cmtvaijyc010oz0wkntaq6moa",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "How does drinking through a straw work?",
+      "choices": [
+        "Sucking lowers the pressure in the straw, so atmospheric pressure pushes the drink up",
+        "Sucking raises the pressure in the straw, which pulls the drink up",
+        "The straw makes the drink lighter",
+        "The drink's own pressure pushes it up the straw"
+      ],
+      "answer": "A",
+      "explanation": "When you suck, the air pressure inside the straw drops. The atmospheric pressure on the drink's surface is now higher, so it pushes the drink up the straw.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "cmtvail1j010tz0wktzowjp4s",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "A ship sails from sea water into a river of fresh water. Fresh water is less dense than sea water. What happens?",
+      "choices": [
+        "It floats lower, and the buoyant force stays the same",
+        "It floats lower, and the buoyant force increases",
+        "It floats higher, and the buoyant force stays the same",
+        "It floats higher, and the buoyant force decreases"
+      ],
+      "answer": "A",
+      "explanation": "The buoyant force still equals the ship's weight. Fresh water is less dense, so the ship must displace a bigger volume of it, which means it sits lower.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "cmtvailcf010yz0wkni4awe5g",
+      "topic": "2.4 Pascal's Principle",
+      "question": "Which principle does a car's hydraulic brake system use?",
+      "choices": ["Pascal's principle", "Archimedes' principle", "Bernoulli's principle", "Principle of conservation of momentum"],
+      "answer": "A",
+      "explanation": "Pressing the pedal puts pressure on the brake fluid, which passes it equally to the pistons at every wheel.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "cmtvailxr0113z0wkhl11mlfw",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "Why do we make two holes in a can of condensed milk instead of one?",
+      "choices": [
+        "So air can enter, letting atmospheric pressure push the milk out",
+        "So the milk can cool down faster",
+        "To reduce the pressure inside the can",
+        "So the milk becomes less dense"
+      ],
+      "answer": "A",
+      "explanation": "With one hole, the pressure inside drops as milk leaves and the flow stops. A second hole lets air in, so atmospheric pressure keeps pushing the milk out.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "cmtvaimis0117z0wkv57ewwn4",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "A mercury barometer reads 760 mm Hg at sea level. It is taken down into a deep mine. What happens to the reading?",
+      "choices": ["It increases", "It decreases", "It stays at 760 mm Hg", "It drops to zero"],
+      "answer": "A",
+      "explanation": "Below sea level there is more air above the barometer, so atmospheric pressure is higher and the mercury column is taller.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "cmtvaio5l011hz0wk5ri26u95",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "Why is a house's water tank placed high up on the roof?",
+      "choices": [
+        "The greater the height of water above the tap, the greater the water pressure at the tap",
+        "Water is less dense when it is high up",
+        "Atmospheric pressure is higher on the roof",
+        "Water flows faster when it is warm"
+      ],
+      "answer": "A",
+      "explanation": "Pressure in a liquid depends on depth (P = hρg). A high tank gives a large height of water above the taps, so water comes out with high pressure.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "cmtvaiovn011mz0wkf0e6euou",
+      "topic": "2.3 Gas Pressure",
+      "question": "The diagram shows a manometer connected to an oxygen tank. Atmospheric pressure is 76 cm Hg. Suppose the mercury on the open side rose 10 cm higher than on the tank side.\n\nWhat would the pressure of the oxygen be?",
+      "choices": ["86 cm Hg", "66 cm Hg", "76 cm Hg", "10 cm Hg"],
+      "answer": "A",
+      "explanation": "The gas pushes the mercury up the open side, so it is stronger than the atmosphere by 10 cm Hg: 76 + 10 = 86 cm Hg.",
+      "diagram": true
+    },
+    {
+      "id": "20",
+      "source": "cmtvaippc011rz0wkjsjryrwe",
+      "topic": "2.4 Pascal's Principle",
+      "question": "In a car's hydraulic brake system, how can the force on the brake pads be made larger for the same push on the pedal?",
+      "choices": [
+        "Use slave pistons with a larger area",
+        "Use slave pistons with a smaller area",
+        "Use a master piston with a larger area",
+        "Fill the system with air instead of oil"
+      ],
+      "answer": "A",
+      "explanation": "The pressure is the same throughout the fluid, and force = pressure × area. A larger slave piston gives a larger force. Air would compress, so it must not be used.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "cmtvaiq05011wz0wk6h0d2dnq",
+      "topic": "2.6 Bernoulli's Principle",
+      "question": "How does an aerofoil-shaped wing produce lift?",
+      "choices": [
+        "Air moves faster over the top, so the pressure above is lower than below",
+        "Air moves slower over the top, so the pressure above is lower than below",
+        "Air moves faster under the wing, so the pressure below is lower",
+        "The wing is lighter than the air around it"
+      ],
+      "answer": "A",
+      "explanation": "Faster air above the wing has lower pressure. The higher pressure underneath pushes the wing up.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "cmtvaiqlg0121z0wkuc2wbzr3",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "A diver is 5 m below the surface of a freshwater lake. What is the pressure of the water on the diver? [Density of water = 1000 kg m⁻³, g = 9.81 m s⁻²]",
+      "choices": ["4.9 × 10⁴ Pa", "4.9 × 10³ Pa", "4.9 × 10⁵ Pa", "5.0 × 10³ Pa"],
+      "answer": "A",
+      "explanation": "P = hρg = 5 × 1000 × 9.81 = 49 050 Pa ≈ 4.9 × 10⁴ Pa.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "cmtvaireo0126z0wk0hpmgkcb",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "A sealed packet of crisps puffs up during an aeroplane flight. Why?",
+      "choices": [
+        "The air pressure in the cabin is lower than the air pressure inside the packet",
+        "The air pressure in the cabin is higher than inside the packet",
+        "The crisps release gas when they are high up",
+        "The air inside the packet becomes denser"
+      ],
+      "answer": "A",
+      "explanation": "Cabin air pressure is lower than at ground level. The air sealed in the packet is at a higher pressure, so it pushes the packet outwards.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "cmtvais1m012bz0wko80fqdue",
+      "topic": "2.6 Bernoulli's Principle",
+      "question": "An aeroplane wing has an area of 20 m². The air pressure is 76 kPa above the wing and 80 kPa below it. What is the lift force?",
+      "choices": ["80 000 N", "1 520 000 N", "1 600 000 N", "4 000 N"],
+      "answer": "A",
+      "explanation": "Pressure difference = 80 − 76 = 4 kPa = 4000 Pa. Lift = 4000 × 20 = 80 000 N.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "cmtvaitsi012lz0wk5rxmbiw8",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "A barometer reads 760 mm Hg at sea level. Atmospheric pressure falls by 1 mm Hg for every 10 m of height. What is the reading at 2000 m above sea level?",
+      "choices": ["560 mm Hg", "200 mm Hg", "740 mm Hg", "960 mm Hg"],
+      "answer": "A",
+      "explanation": "2000 m ÷ 10 m = 200, so the pressure falls by 200 mm Hg: 760 − 200 = 560 mm Hg.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "cmtvaiyc1013az0wkc04cgbie",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "A weather balloon floats at a constant height. Which statement is correct?",
+      "choices": [
+        "The buoyant force equals the total weight of the balloon",
+        "The buoyant force is greater than the total weight of the balloon",
+        "The buoyant force equals the weight of the helium only",
+        "There is no buoyant force on the balloon"
+      ],
+      "answer": "A",
+      "explanation": "At constant height the forces balance: the weight of air displaced (the buoyant force) equals the total weight of the balloon, its helium and its equipment.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "cmtvaiwhv0130z0wkqq82dk0e",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "Why are submarines built with very thick, strong hulls?",
+      "choices": [
+        "Water pressure increases with depth",
+        "Water is denser at the surface",
+        "To make the submarine float higher",
+        "Atmospheric pressure is greater under the sea"
+      ],
+      "answer": "A",
+      "explanation": "Pressure in a liquid increases with depth (P = hρg), so deep under the sea the water pushes on the hull very hard.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "cmtvaixg10135z0wk80gcsywd",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "A little water is boiled in a metal can, then the can is sealed and cooled. The can is crushed. Why?",
+      "choices": [
+        "The steam condenses, so the pressure inside falls below atmospheric pressure",
+        "The pressure inside the can increases as it cools",
+        "Gravity pulls harder on a cool can",
+        "The metal shrinks so much that it bends"
+      ],
+      "answer": "A",
+      "explanation": "As the steam turns back to water, the pressure inside drops. The much larger atmospheric pressure outside crushes the can.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "cmtvaizjf013kz0wkjbhs5vqo",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "What is the SI unit of pressure?",
+      "choices": ["Pascal (N m⁻²)", "Newton metre (N m)", "Kilogram per cubic metre (kg m⁻³)", "Newton square metre (N m²)"],
+      "answer": "A",
+      "explanation": "Pressure is force per unit area, so its unit is N m⁻², called the pascal (Pa).",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "cmtvaj0pi013pz0wkrjbhviaq",
+      "topic": "2.3 Gas Pressure",
+      "question": "The nozzle of a syringe full of air is sealed. The plunger is then pushed in. What happens to the pressure of the air inside?",
+      "choices": ["It increases", "It decreases", "It stays the same", "It becomes zero"],
+      "answer": "A",
+      "explanation": "The same air is squeezed into a smaller volume, so its molecules hit the walls more often and the pressure rises.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "cmtvaj1q2013uz0wkqrveoi7x",
+      "topic": "2.4 Pascal's Principle",
+      "question": "Toothpaste comes out of the nozzle when the bottom of the tube is squeezed. Which principle explains this?",
+      "choices": ["Pascal's principle", "Bernoulli's principle", "Archimedes' principle", "Principle of conservation of energy"],
+      "answer": "A",
+      "explanation": "Pressure applied to an enclosed fluid is passed on equally throughout it, so squeezing the bottom pushes the paste out at the nozzle.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "cmtvaj4ff0149z0wkrx2q4att",
+      "topic": "2.3 Gas Pressure",
+      "question": "An air bubble of volume 2 cm³ is released 30 m below the surface of a lake. Atmospheric pressure is equal to 10 m of water. What is its volume when it reaches the surface?",
+      "choices": ["8 cm³", "6 cm³", "2 cm³", "0.5 cm³"],
+      "answer": "A",
+      "explanation": "Pressure at the bottom = 30 + 10 = 40 m of water; at the surface it is 10 m of water. The pressure is 4 times smaller, so the volume is 4 times bigger: 8 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "cmtvaj59m014ez0wkqho8dbo8",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "Which of the following works by Archimedes' principle?",
+      "choices": ["A hydrometer", "A hydraulic jack", "An aeroplane wing", "A drinking straw"],
+      "answer": "A",
+      "explanation": "A hydrometer floats lower in a less dense liquid because it must displace its own weight of liquid. A jack uses Pascal's principle, a wing uses Bernoulli's principle and a straw uses atmospheric pressure.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "cmtvaj5oj014jz0wk2v8g6m7x",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "A block of wood floats in water. It is moved to a container of cooking oil, which is less dense than water, and it still floats. What happens to the part of the block under the surface?",
+      "choices": [
+        "It becomes larger",
+        "It becomes smaller",
+        "It stays the same",
+        "The block sinks completely"
+      ],
+      "answer": "A",
+      "explanation": "The block must still displace its own weight of liquid. Oil is less dense, so a larger volume of oil is needed, and more of the block goes under.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "cmtvaj6i9014oz0wkw8annbf1",
+      "topic": "2.6 Bernoulli's Principle",
+      "question": "The diagram shows air flowing through a Venturi tube.\n\nAt which position does the air move fastest?",
+      "choices": ["Position A", "Position B", "Position C", "The speed is the same everywhere"],
+      "answer": "B",
+      "explanation": "B is the narrowest part, so the same amount of air must move through it faster. That is also where the pressure is lowest.",
+      "diagram": true
+    },
+    {
+      "id": "36",
+      "source": "cmtvaj3tm0144z0wkfzq1913n",
+      "topic": "2.6 Bernoulli's Principle",
+      "question": "A racing car's spoiler is shaped like an upside-down aerofoil, so air moves faster under it than over it. What is the effect?",
+      "choices": [
+        "A downward force that presses the car onto the road",
+        "An upward force that lifts the car",
+        "Higher pressure under the spoiler than over it",
+        "No force, because the air speeds cancel out"
+      ],
+      "answer": "A",
+      "explanation": "Faster air under the spoiler has lower pressure, so the higher pressure above pushes it down. This gives the tyres more grip.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "cmtvaicuw00zgz0wkqy9wmvis",
+      "topic": "2.6 Bernoulli's Principle",
+      "question": "Gas rushes out of the narrow jet at the bottom of a Bunsen burner, and air is drawn in through the air hole. Which principle explains this?",
+      "choices": ["Bernoulli's principle", "Pascal's principle", "Archimedes' principle", "Principle of conservation of momentum"],
+      "answer": "A",
+      "explanation": "The fast-moving gas creates a region of low pressure, so the higher-pressure air outside is pushed in through the hole.",
+      "diagram": false
+    }
+  ]
+}
