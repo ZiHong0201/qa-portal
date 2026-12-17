@@ -4,6 +4,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ServiceWorkerRegistrar } from "@/components/pwa";
 import { NavigationProgress } from "@/components/navigation-progress";
+import { UpdateWatcher } from "@/components/update-watcher";
 import { UiLangProvider } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { getTheme } from "@/lib/theme.server";
@@ -48,6 +49,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <ServiceWorkerRegistrar />
+        <UpdateWatcher />
         {/* Reads the search params, so it needs its own boundary or every
           page would wait on them. */}
         <Suspense fallback={null}>
