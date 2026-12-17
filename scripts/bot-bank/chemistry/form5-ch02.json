@@ -1,0 +1,786 @@
+{
+  "bot": "chemistry",
+  "chapter": "Form 5|2",
+  "questions": [
+    {
+      "id": "01",
+      "source": "b9c44650-7aad-4203-a1d3-bd1021e1034a",
+      "topic": "2.1 Types of Carbon Compounds",
+      "question": "Which substance is an inorganic carbon compound?",
+      "choices": [
+        "Calcium carbonate",
+        "Glucose",
+        "Ethanol",
+        "Methane"
+      ],
+      "answer": "A",
+      "explanation": "Inorganic carbon compounds include carbon oxides, carbonates and cyanides, which do not come from living things. Glucose, ethanol and methane are organic compounds.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "b9c44650-7aad-4203-a1d3-bd1021e1034a",
+      "topic": "2.1 Types of Carbon Compounds",
+      "question": "Complete combustion of an organic compound produces only carbon dioxide and water. Which elements must the compound contain?",
+      "choices": [
+        "Carbon and oxygen only",
+        "Carbon and hydrogen",
+        "Hydrogen and oxygen only",
+        "Carbon, hydrogen and nitrogen"
+      ],
+      "answer": "B",
+      "explanation": "The carbon in CO₂ and the hydrogen in H₂O must come from the compound. The oxygen may come from the air, so the compound does not have to contain oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "b8291286-b1e3-4f9d-bece-ed48a94aedee",
+      "topic": "2.1 Types of Carbon Compounds",
+      "question": "Petroleum is separated into fractions such as petrol, kerosene and diesel. On which property is this separation based?",
+      "choices": [
+        "Density",
+        "Solubility in water",
+        "Boiling point",
+        "Electrical conductivity"
+      ],
+      "answer": "C",
+      "explanation": "Fractional distillation separates the hydrocarbons in petroleum because fractions with different boiling points condense at different heights in the column.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "d8fa3e92-947e-409f-b8b7-08927a2d6091",
+      "topic": "2.1 Types of Carbon Compounds",
+      "question": "Decane is cracked using a catalyst.\nC₁₀H₂₂ → C₈H₁₈ + Y\nWhat is Y?",
+      "choices": [
+        "C₂H₆",
+        "C₂H₂",
+        "CH₄",
+        "C₂H₄"
+      ],
+      "answer": "D",
+      "explanation": "Atoms must balance: C 10 − 8 = 2 and H 22 − 18 = 4, so Y is C₂H₄ (ethene). Cracking usually gives a smaller alkane and an alkene.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "d8fa3e92-947e-409f-b8b7-08927a2d6091",
+      "topic": "2.1 Types of Carbon Compounds",
+      "question": "Why are large hydrocarbon molecules from petroleum cracked?",
+      "choices": [
+        "To produce smaller, more useful molecules such as petrol and alkenes",
+        "To produce larger molecules for lubricating oil",
+        "To remove sulphur from the petroleum",
+        "To turn alkenes into alkanes"
+      ],
+      "answer": "A",
+      "explanation": "There is more demand for petrol and for alkenes (raw materials for plastics) than petroleum supplies. Cracking breaks long chains into these smaller molecules.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "1bc0d3a5-ea1f-4e74-9c99-489c6618abcc",
+      "topic": "2.2 Homologous Series",
+      "question": "Which molecular formula is a member of the alkane homologous series?",
+      "choices": [
+        "C₅H₁₀",
+        "C₅H₁₂",
+        "C₅H₈",
+        "C₅H₁₁OH"
+      ],
+      "answer": "B",
+      "explanation": "Alkanes have the general formula CₙH₂ₙ₊₂. For n = 5: C₅H₁₂. C₅H₁₀ is an alkene and C₅H₈ is an alkyne.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "135a169c-5fdc-4c78-8ec1-ff6d9feea330",
+      "topic": "2.2 Homologous Series",
+      "question": "What is the general formula of the alkyne homologous series?",
+      "choices": [
+        "CₙH₂ₙ",
+        "CₙH₂ₙ₊₂",
+        "CₙH₂ₙ₋₂",
+        "CₙH₂ₙ₊₁OH"
+      ],
+      "answer": "C",
+      "explanation": "Alkynes contain one C≡C triple bond, so they have four fewer hydrogen atoms than the alkane with the same number of carbons: CₙH₂ₙ₋₂ (n = 2, 3, …).",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "afee0471-d9da-4fd4-84dc-7114a01ca2e5",
+      "topic": "2.2 Homologous Series",
+      "question": "Which homologous series is matched correctly with its functional group?",
+      "choices": [
+        "Alcohol: carboxyl group, −COOH",
+        "Carboxylic acid: hydroxyl group, −OH",
+        "Alkene: triple bond between carbon atoms",
+        "Ester: carboxylate group, −COO−"
+      ],
+      "answer": "D",
+      "explanation": "Esters contain the carboxylate group −COO−. Alcohols have −OH, carboxylic acids have −COOH and alkenes have a C=C double bond.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "8393c6c4-087f-407f-8eb8-913ce2064149",
+      "topic": "2.2 Homologous Series",
+      "question": "Which is the molecular formula of the fourth member of the alcohol homologous series?",
+      "choices": [
+        "C₄H₉OH",
+        "C₃H₇OH",
+        "C₅H₁₁OH",
+        "C₃H₇COOH"
+      ],
+      "answer": "A",
+      "explanation": "Alcohols are CₙH₂ₙ₊₁OH starting at n = 1: methanol, ethanol, propanol, butanol. The fourth member is butanol, C₄H₉OH.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "8393c6c4-087f-407f-8eb8-913ce2064149",
+      "topic": "2.2 Homologous Series",
+      "question": "What is the relative molecular mass of propanoic acid, C₂H₅COOH? [Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "60",
+        "74",
+        "88",
+        "46"
+      ],
+      "answer": "B",
+      "explanation": "C₂H₅COOH is C₃H₆O₂: 3(12) + 6(1) + 2(16) = 36 + 6 + 32 = 74.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "00739dbd-def9-4324-bfc0-ef8c94552ee7",
+      "topic": "2.2 Homologous Series",
+      "question": "By what group of atoms does each member of a homologous series differ from the next?",
+      "choices": [
+        "CH₃",
+        "CH₄",
+        "CH₂",
+        "C₂H₄"
+      ],
+      "answer": "C",
+      "explanation": "Successive members of a homologous series differ by one CH₂ unit, e.g. CH₃OH, C₂H₅OH, C₃H₇OH.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "0e8ebaa7-3fbf-47c0-a5ff-bdfd8486cece",
+      "topic": "2.2 Homologous Series",
+      "question": "Which statement explains why alkanes are less reactive than alkenes?",
+      "choices": [
+        "Alkanes have higher boiling points than alkenes",
+        "Alkanes contain fewer hydrogen atoms than alkenes",
+        "Alkanes are soluble in water",
+        "Alkanes contain only single covalent bonds between carbon atoms"
+      ],
+      "answer": "D",
+      "explanation": "Alkanes are saturated: they have only C−C single bonds, so they cannot undergo addition reactions. The C=C double bond in alkenes is the reactive functional group.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "bef89a8e-0f05-4d39-9aca-42785bddef85",
+      "topic": "2.2 Homologous Series",
+      "question": "Which compound is an unsaturated hydrocarbon?",
+      "choices": [
+        "Butyne",
+        "Butane",
+        "Butanol",
+        "Butanoic acid"
+      ],
+      "answer": "A",
+      "explanation": "Butyne contains a C≡C triple bond, so it is unsaturated. Butane is saturated, and butanol and butanoic acid are not hydrocarbons because they contain oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "17dc6fd6-f58c-4a73-9d27-e320c75b7378",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Hexene burns with a more sooty flame than hexane. Which statement explains this? [Relative atomic mass: H = 1, C = 12]",
+      "choices": [
+        "Hexene has more carbon atoms per molecule than hexane",
+        "Hexene has a higher percentage of carbon by mass than hexane",
+        "Hexene has a higher boiling point than hexane",
+        "Hexene contains more hydrogen atoms than hexane"
+      ],
+      "answer": "B",
+      "explanation": "Both have 6 carbon atoms, but hexene C₆H₁₂ is 72/84 = 85.7% carbon while hexane C₆H₁₄ is 72/86 = 83.7% carbon. More carbon by mass means more unburnt carbon (soot).",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "f4438004-e14f-4d2a-b995-6d43f1729bad",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Which reagent can be used to tell hexane apart from hex-1-ene?",
+      "choices": [
+        "Bromine water, which is decolourised only by hexane",
+        "Limewater, which turns chalky only with hex-1-ene",
+        "Bromine water, which is decolourised only by hex-1-ene",
+        "Sodium hydroxide solution, which reacts only with hexane"
+      ],
+      "answer": "C",
+      "explanation": "Hex-1-ene has a C=C double bond, so it undergoes addition with bromine and the brown colour disappears. Hexane is saturated and does not react with bromine water.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "ad43fdc2-7c14-41b6-9bab-fc90f69fee6f",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Which equation shows the complete combustion of ethane?",
+      "choices": [
+        "C₂H₆ + 3O₂ → 2CO₂ + 3H₂O",
+        "2C₂H₆ + 5O₂ → 4CO + 6H₂O",
+        "C₂H₆ + 2O₂ → 2CO₂ + 3H₂",
+        "2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O"
+      ],
+      "answer": "D",
+      "explanation": "Complete combustion gives CO₂ and H₂O. Balancing: 4 C, 12 H and 14 O atoms on each side for 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "ad43fdc2-7c14-41b6-9bab-fc90f69fee6f",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "How many moles of carbon dioxide are produced when 0.5 mol of propane burns completely in excess oxygen?",
+      "choices": [
+        "1.5 mol",
+        "0.5 mol",
+        "3.0 mol",
+        "2.0 mol"
+      ],
+      "answer": "A",
+      "explanation": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. 1 mol of propane gives 3 mol of CO₂, so 0.5 mol gives 1.5 mol.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "88bd6013-164c-41cd-8434-2483fcc542a8",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Methane reacts with chlorine in the presence of sunlight to form chloromethane and hydrogen chloride. What type of reaction is this?",
+      "choices": [
+        "Addition",
+        "Substitution",
+        "Hydration",
+        "Dehydration"
+      ],
+      "answer": "B",
+      "explanation": "A hydrogen atom in methane is replaced by a chlorine atom: CH₄ + Cl₂ → CH₃Cl + HCl. Alkanes undergo substitution because they have no double bond.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "bcd47370-0e8e-4c55-ab06-5b1555aef921",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "But-1-ene reacts with hydrogen gas at 180 °C in the presence of nickel. What is the product?",
+      "choices": [
+        "Butan-1-ol",
+        "But-2-ene",
+        "Butane",
+        "Butanoic acid"
+      ],
+      "answer": "C",
+      "explanation": "This is hydrogenation: hydrogen adds across the C=C double bond. C₄H₈ + H₂ → C₄H₁₀ (butane).",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "bcd47370-0e8e-4c55-ab06-5b1555aef921",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Ethene gas is bubbled into bromine water. What is the organic product?",
+      "choices": [
+        "Bromoethane",
+        "1,1-dibromoethane",
+        "Ethane",
+        "1,2-dibromoethane"
+      ],
+      "answer": "D",
+      "explanation": "Halogenation is an addition reaction: one bromine atom adds to each carbon of the double bond, so CH₂=CH₂ + Br₂ → CH₂BrCH₂Br.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "a63441f1-304b-4883-8a9d-d847423b0085",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows but-2-ene gas being passed into acidified potassium manganate(VII) solution.\n\nWhat is observed?",
+      "choices": [
+        "The purple solution turns colourless",
+        "The orange solution turns green",
+        "The brown solution turns colourless",
+        "The colourless solution turns purple"
+      ],
+      "answer": "A",
+      "explanation": "Alkenes are oxidised by acidified potassium manganate(VII). The purple MnO₄⁻ ions are reduced to almost colourless Mn²⁺ ions.",
+      "diagram": true
+    },
+    {
+      "id": "22",
+      "source": "a63441f1-304b-4883-8a9d-d847423b0085",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows but-2-ene gas being passed into acidified potassium manganate(VII) solution. The but-2-ene is replaced with propene.\n\nWhat is the organic product?",
+      "choices": [
+        "Propan-1-ol",
+        "Propane-1,2-diol",
+        "Propan-2-ol",
+        "Propane-1,3-diol"
+      ],
+      "answer": "B",
+      "explanation": "Acidified manganate(VII) adds an −OH group to each carbon of the C=C double bond. In propene the double bond is between C1 and C2, so propane-1,2-diol forms.",
+      "diagram": true
+    },
+    {
+      "id": "23",
+      "source": "8abb34f2-b9a5-4a50-a4db-fbac1eec10bc",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows bromine water being added to compound X. The brown colour of the bromine water disappears.\n\nWhich compound could X be?",
+      "choices": [
+        "Pentane",
+        "Pentan-1-ol",
+        "Pent-1-ene",
+        "Pentanoic acid"
+      ],
+      "answer": "C",
+      "explanation": "Only a compound with a C=C double bond decolourises bromine water by addition. Pent-1-ene is an alkene; the other three have no C=C bond.",
+      "diagram": true
+    },
+    {
+      "id": "24",
+      "source": "932072dc-4948-45fc-b406-c4fd93ee62f8",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Glucose solution is mixed with yeast and left in a warm place without air. Which equation represents the reaction?",
+      "choices": [
+        "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
+        "C₂H₅OH → C₂H₄ + H₂O",
+        "C₂H₄ + H₂O → C₂H₅OH",
+        "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂"
+      ],
+      "answer": "D",
+      "explanation": "This is fermentation. Enzymes in yeast break glucose down into ethanol and carbon dioxide in the absence of oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "08da348c-5ba7-4062-ad51-52fec6a41d56",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows the dehydration of compound X to produce gas Y.\n\nWhat is the function of the porcelain chips?",
+      "choices": [
+        "To act as a catalyst",
+        "To provide water for the reaction",
+        "To dry gas Y",
+        "To oxidise compound X"
+      ],
+      "answer": "A",
+      "explanation": "Heated porcelain chips (or aluminium oxide) catalyse the removal of a water molecule from the alcohol vapour passing over them.",
+      "diagram": true
+    },
+    {
+      "id": "26",
+      "source": "08da348c-5ba7-4062-ad51-52fec6a41d56",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows the dehydration of compound X to produce gas Y.\n\nWhat is gas Y?",
+      "choices": [
+        "Propane",
+        "Propene",
+        "Propanol",
+        "Ethene"
+      ],
+      "answer": "B",
+      "explanation": "Gas Y has 3 carbon atoms and is formed by removing H₂O from an alcohol, so X is propanol and Y is the alkene propene, C₃H₆.",
+      "diagram": true
+    },
+    {
+      "id": "27",
+      "source": "572d01f0-268e-4045-8e9d-36a80562eb36",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows compound R, C₄H₉OH, being changed to compound P using hot porcelain chips.\n\nWhat is the molecular formula of P?",
+      "choices": [
+        "C₄H₁₀",
+        "C₃H₇COOH",
+        "C₄H₈",
+        "C₄H₆"
+      ],
+      "answer": "C",
+      "explanation": "Hot porcelain chips dehydrate the alcohol: C₄H₉OH → C₄H₈ + H₂O. P is butene.",
+      "diagram": true
+    },
+    {
+      "id": "28",
+      "source": "572d01f0-268e-4045-8e9d-36a80562eb36",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows compound R, C₄H₉OH, being changed to compound P using hot porcelain chips.\n\nWhat is the maximum mass of P produced from 7.4 g of R? [Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "7.4 g",
+        "4.8 g",
+        "11.2 g",
+        "5.6 g"
+      ],
+      "answer": "D",
+      "explanation": "Mr of C₄H₉OH = 74, so 7.4 g = 0.1 mol. 1 mol R gives 1 mol C₄H₈ (Mr = 56). Mass = 0.1 × 56 = 5.6 g.",
+      "diagram": true
+    },
+    {
+      "id": "29",
+      "source": "6cb9611a-982a-42de-82ec-b74b24e68e09",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows a flow chart for the conversion of compound X, which has 3 carbon atoms and belongs to the alcohol series.\n\nWhat is observed when X reacts with acidified potassium dichromate(VI) solution?",
+      "choices": [
+        "The orange solution turns green",
+        "The purple solution turns colourless",
+        "The brown solution turns colourless",
+        "A white precipitate forms"
+      ],
+      "answer": "A",
+      "explanation": "Propanol is oxidised to propanoic acid. The orange Cr₂O₇²⁻ ions are reduced to green Cr³⁺ ions.",
+      "diagram": true
+    },
+    {
+      "id": "30",
+      "source": "6cb9611a-982a-42de-82ec-b74b24e68e09",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows a flow chart for the conversion of compound X, which has 3 carbon atoms and belongs to the alcohol series.\n\nWhat is the molecular formula of compound Z?",
+      "choices": [
+        "C₇H₁₆O₂",
+        "C₇H₁₄O₂",
+        "C₆H₁₂O₂",
+        "C₅H₁₀O₂"
+      ],
+      "answer": "B",
+      "explanation": "Y is propanoic acid, and with butanol it forms the ester butyl propanoate, C₂H₅COOC₄H₉. Count: 7 C, 14 H, 2 O.",
+      "diagram": true
+    },
+    {
+      "id": "31",
+      "source": "5a752992-ef4f-4003-a77d-1445cd7d0e9b",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows a mixture of butanol and C₂H₄O₂ being heated after a few drops of substance X are added.\n\nWhat is the name of the organic product?",
+      "choices": [
+        "Ethyl butanoate",
+        "Butyl methanoate",
+        "Butyl ethanoate",
+        "Propyl ethanoate"
+      ],
+      "answer": "C",
+      "explanation": "C₂H₄O₂ is ethanoic acid. Esterification with butanol gives CH₃COOC₄H₉. The alcohol part is named first: butyl ethanoate.",
+      "diagram": true
+    },
+    {
+      "id": "32",
+      "source": "5a752992-ef4f-4003-a77d-1445cd7d0e9b",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows a mixture of butanol and C₂H₄O₂ being heated after a few drops of concentrated sulphuric acid (substance X) are added.\n\nWhich statement describes the organic product?",
+      "choices": [
+        "It turns blue litmus paper red",
+        "It reacts with magnesium to release hydrogen",
+        "It decolourises bromine water",
+        "It has a sweet, fruity smell and is insoluble in water"
+      ],
+      "answer": "D",
+      "explanation": "The product is an ester. Esters are neutral, have sweet fruity smells and do not dissolve in water. Reactions with litmus and magnesium are properties of the acid.",
+      "diagram": true
+    },
+    {
+      "id": "33",
+      "source": "f8041aff-b12a-40a5-8757-f829d95cdfbb",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The diagram shows the structural formula of an ester found in apple jam.\n\nWhat is the IUPAC name of the ester?",
+      "choices": [
+        "Methyl butanoate",
+        "Butyl methanoate",
+        "Methyl propanoate",
+        "Propyl ethanoate"
+      ],
+      "answer": "A",
+      "explanation": "The part with C=O has 4 carbon atoms (butanoate, from butanoic acid) and the part joined to −O− has 1 carbon (methyl, from methanol).",
+      "diagram": true
+    },
+    {
+      "id": "34",
+      "source": "843f5ce5-701e-40e3-b09a-a676dc2eb669",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The diagram shows the structural formula of ester Y.\n\nWhat is the IUPAC name of ester Y?",
+      "choices": [
+        "Ethyl propanoate",
+        "Propyl propanoate",
+        "Propyl ethanoate",
+        "Butyl propanoate"
+      ],
+      "answer": "B",
+      "explanation": "The acid part, including the C=O carbon, has 3 carbons (propanoate). The alkyl group joined to −O− also has 3 carbons (propyl).",
+      "diagram": true
+    },
+    {
+      "id": "35",
+      "source": "2b47a372-6179-4af5-afa4-48816a5a8026",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The diagram shows the structural formula of organic compound Y.\n\nWhat is the molecular formula of Y?",
+      "choices": [
+        "C₈H₁₈O₂",
+        "C₇H₁₄O₂",
+        "C₈H₁₆O₂",
+        "C₆H₁₂O₂"
+      ],
+      "answer": "C",
+      "explanation": "Y is ethyl hexanoate. Count the atoms: 6 + 2 = 8 carbon atoms, 11 + 5 = 16 hydrogen atoms and 2 oxygen atoms.",
+      "diagram": true
+    },
+    {
+      "id": "36",
+      "source": "0e7426dd-3cea-424c-9f84-d41d7f08d11c",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Compound P reacts with sodium carbonate to release a gas that turns limewater chalky. P also reacts with methanol, with concentrated sulphuric acid as catalyst, to form methyl propanoate. What is P?",
+      "choices": [
+        "Propanol",
+        "Methanoic acid",
+        "Propene",
+        "Propanoic acid"
+      ],
+      "answer": "D",
+      "explanation": "Releasing CO₂ with a carbonate shows P is a carboxylic acid. The \"propanoate\" part of the ester comes from the acid, so P is propanoic acid.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "785a79d2-d709-4c2b-9c29-e69c6f912ba8",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Ethanoic acid reacts with magnesium ribbon. What are the products?",
+      "choices": [
+        "Magnesium ethanoate and hydrogen",
+        "Magnesium ethanoate and water",
+        "Magnesium oxide and ethanol",
+        "Magnesium ethanoate and carbon dioxide"
+      ],
+      "answer": "A",
+      "explanation": "Carboxylic acids react with reactive metals like other acids: 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "42bcbf0d-078c-4d6f-86a6-a86e8918f936",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows tests on compounds P, Q and R, each with 6 carbon atoms. P reacts with magnesium to release hydrogen gas.\n\nWhich functional group is present in P?",
+      "choices": [
+        "Hydroxyl group, −OH",
+        "Carboxyl group, −COOH",
+        "Carbon-carbon double bond",
+        "Carboxylate group, −COO−"
+      ],
+      "answer": "B",
+      "explanation": "Only a carboxylic acid reacts with magnesium to release hydrogen, so P (hexanoic acid) contains the carboxyl group.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "e4a343db-4dc7-4273-9529-1483dab95bb9",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows tests on compounds P, Q and R, each with 5 carbon atoms. R does not react with zinc and does not decolourise bromine water. When R is heated with acidified potassium dichromate(VI), P is formed.\n\nWhat is R?",
+      "choices": [
+        "Pentane",
+        "Pentene",
+        "Pentanol",
+        "Pentanoic acid"
+      ],
+      "answer": "C",
+      "explanation": "An alcohol is oxidised by acidified dichromate(VI) to a carboxylic acid (P, which reacts with zinc). Pentane would not be oxidised, and pentene would decolourise bromine water.",
+      "diagram": true
+    },
+    {
+      "id": "40",
+      "source": "c1e632b7-69c2-401f-bd0e-9f590a96eb46",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Compound X has 2 carbon atoms and reacts with magnesium. Compound Y has 4 carbon atoms, is neutral and is an alcohol. X reacts with Y to form compound Z and water. What is the molar mass of Z? [Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "102 g mol⁻¹",
+        "88 g mol⁻¹",
+        "130 g mol⁻¹",
+        "116 g mol⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "X is ethanoic acid and Y is butanol, so Z is butyl ethanoate, CH₃COOC₄H₉ = C₆H₁₂O₂. Molar mass = 6(12) + 12(1) + 2(16) = 116 g mol⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "5c925d34-e58b-4542-8ccf-25555e0cc4fd",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The diagram shows the structural formulae of four hydrocarbons, I, II, III and IV.\n\nWhich two structures are isomers of each other?",
+      "choices": [
+        "I and III",
+        "I and II",
+        "II and III",
+        "III and IV"
+      ],
+      "answer": "A",
+      "explanation": "I (but-2-ene) and III (2-methylpropene) are both C₄H₈ with different structures. II and IV are C₄H₁₀, so they cannot be isomers of I or III.",
+      "diagram": true
+    },
+    {
+      "id": "42",
+      "source": "5c925d34-e58b-4542-8ccf-25555e0cc4fd",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The diagram shows the structural formulae of four hydrocarbons, I, II, III and IV.\n\nWhat is the IUPAC name of structure IV?",
+      "choices": [
+        "Butane",
+        "2-methylpropane",
+        "2-methylbutane",
+        "2-methylpropene"
+      ],
+      "answer": "B",
+      "explanation": "The longest chain has 3 carbon atoms with a methyl group on carbon 2 and only single bonds: 2-methylpropane (C₄H₁₀).",
+      "diagram": true
+    },
+    {
+      "id": "43",
+      "source": "5c925d34-e58b-4542-8ccf-25555e0cc4fd",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The diagram shows the structural formulae of four hydrocarbons, I, II, III and IV.\n\nWhich structure reacts with hydrogen in the presence of nickel to form structure IV?",
+      "choices": [
+        "I only",
+        "I and III",
+        "III only",
+        "II only"
+      ],
+      "answer": "C",
+      "explanation": "Adding H₂ to 2-methylpropene (III) gives 2-methylpropane (IV). Hydrogenating but-2-ene (I) gives butane (II), and II has no double bond.",
+      "diagram": true
+    },
+    {
+      "id": "44",
+      "source": "43a725f7-47ef-42ae-bb6d-0d357e21693f",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The diagram shows the structural formula of an organic compound.\n\nWhat is the IUPAC name of the compound?",
+      "choices": [
+        "3-methylbut-1-ene",
+        "2-ethylprop-1-ene",
+        "2-methylbut-2-ene",
+        "2-methylbut-1-ene"
+      ],
+      "answer": "D",
+      "explanation": "The longest chain containing the C=C bond has 4 carbons. Numbering from the double-bond end, the double bond starts at C1 and the methyl group is on C2.",
+      "diagram": true
+    },
+    {
+      "id": "45",
+      "source": "50eb79c1-0c2f-4142-a57b-70ac0c90c42c",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The diagram shows the structural formula of a compound.\n\nWhat is its molecular formula?",
+      "choices": [
+        "C₆H₁₂",
+        "C₆H₁₄",
+        "C₅H₁₀",
+        "C₇H₁₄"
+      ],
+      "answer": "A",
+      "explanation": "There are 6 carbon atoms and 12 hydrogen atoms. It has one C=C double bond, so it fits CₙH₂ₙ (3-methylpent-1-ene).",
+      "diagram": true
+    },
+    {
+      "id": "46",
+      "source": "55220d85-dc81-43ae-98d1-411787278059",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The diagram shows the structural formula of a carbon compound.\n\nWhat is its molecular formula?",
+      "choices": [
+        "C₁₁H₂₂",
+        "C₁₁H₂₄",
+        "C₁₀H₂₂",
+        "C₉H₂₀"
+      ],
+      "answer": "B",
+      "explanation": "Main chain 7 C + two CH₃ (2 C) + one C₂H₅ (2 C) = 11 C. It is an alkane, so H = 2(11) + 2 = 24.",
+      "diagram": true
+    },
+    {
+      "id": "47",
+      "source": "55220d85-dc81-43ae-98d1-411787278059",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The diagram shows the structural formula of a carbon compound.\n\nHow many carbon atoms are in the longest continuous carbon chain?",
+      "choices": [
+        "6",
+        "8",
+        "7",
+        "11"
+      ],
+      "answer": "C",
+      "explanation": "The longest chain runs along the main line from H₃C− to −CH₃: 7 carbons. Going into the C₂H₅ branch gives only 6. The name is 4-ethyl-2,3-dimethylheptane.",
+      "diagram": true
+    },
+    {
+      "id": "48",
+      "source": "5850536b-fe6a-41b2-97c4-5adf9d22a1f3",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The diagram shows the structural formula of a carbon compound.\n\nWhat is the IUPAC name of the compound?",
+      "choices": [
+        "3-methylbut-2-ene",
+        "2-methylbut-1-ene",
+        "3-methylbut-1-ene",
+        "2-methylbut-2-ene"
+      ],
+      "answer": "D",
+      "explanation": "The chain has 4 carbons. Numbering from the end that gives the double bond the lowest number puts it at C2 and the methyl group at C2.",
+      "diagram": true
+    },
+    {
+      "id": "49",
+      "source": "d1cc48f6-d280-4d50-9eb5-c95b861aa6c2",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The diagram shows the structural formula of a hydrocarbon.\n\nWhich compound is an isomer of this hydrocarbon?",
+      "choices": [
+        "But-1-ene",
+        "Butane",
+        "2-methylpropane",
+        "Propene"
+      ],
+      "answer": "A",
+      "explanation": "The compound is 2-methylpropene, C₄H₈. But-1-ene is also C₄H₈ but has a straight chain. Butane and 2-methylpropane are C₄H₁₀; propene is C₃H₆.",
+      "diagram": true
+    },
+    {
+      "id": "50",
+      "source": "404b5c99-fcf1-4e8d-a944-35f9ae6b9055",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "How many structural isomers does pentane, C₅H₁₂, have?",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": "B",
+      "explanation": "Pentane, 2-methylbutane and 2,2-dimethylpropane all have the formula C₅H₁₂.",
+      "diagram": false
+    },
+    {
+      "id": "51",
+      "source": "404b5c99-fcf1-4e8d-a944-35f9ae6b9055",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "Which pair of compounds are isomers?",
+      "choices": [
+        "Butane and but-1-ene",
+        "Ethanol and ethanoic acid",
+        "Butan-1-ol and butan-2-ol",
+        "Propane and butane"
+      ],
+      "answer": "C",
+      "explanation": "Isomers have the same molecular formula but different structural formulae. Butan-1-ol and butan-2-ol are both C₄H₉OH, with the −OH on different carbons.",
+      "diagram": false
+    },
+    {
+      "id": "52",
+      "source": "fba1d875-774b-4bf6-9cd8-36303c30de57",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "What is the IUPAC name of CH₃CH(OH)CH₃?",
+      "choices": [
+        "Propan-1-ol",
+        "2-methylethanol",
+        "Propanoic acid",
+        "Propan-2-ol"
+      ],
+      "answer": "D",
+      "explanation": "The chain has 3 carbons and the −OH group is on carbon 2, so the name is propan-2-ol.",
+      "diagram": false
+    }
+  ]
+}

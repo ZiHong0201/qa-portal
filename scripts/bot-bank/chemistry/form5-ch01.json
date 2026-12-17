@@ -1,0 +1,876 @@
+{
+  "bot": "chemistry",
+  "chapter": "Form 5|1",
+  "questions": [
+    {
+      "id": "01",
+      "source": "033af74c-eedf-454b-9662-82351f464d09",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Which statements describe a reduction reaction?\nI Gain of electrons\nII Loss of oxygen\nIII Increase in oxidation number\nIV Gain of oxygen",
+      "choices": [
+        "I and II only",
+        "I and III only",
+        "II and IV only",
+        "III and IV only"
+      ],
+      "answer": "A",
+      "explanation": "Reduction is the gain of electrons, the loss of oxygen, the gain of hydrogen or a decrease in oxidation number. An increase in oxidation number and a gain of oxygen are oxidation.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "1d538edb-4f76-4e6c-9b34-158734c8d51e",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "What is the oxidation number of chromium in potassium dichromate(VI), K₂Cr₂O₇?",
+      "choices": [
+        "+7",
+        "+6",
+        "+3",
+        "+12"
+      ],
+      "answer": "B",
+      "explanation": "2(+1) + 2x + 7(−2) = 0, so 2x = +12 and x = +6. The Roman numeral (VI) in the name also shows this.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "1d538edb-4f76-4e6c-9b34-158734c8d51e",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "What is the oxidation number of nitrogen in nitric acid, HNO₃?",
+      "choices": [
+        "+3",
+        "−3",
+        "+5",
+        "+6"
+      ],
+      "answer": "C",
+      "explanation": "(+1) + x + 3(−2) = 0, so x = +5.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "13d6dc6d-4788-45d1-981a-e7cc0aa1a543",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "In which change does sulphur undergo reduction?",
+      "choices": [
+        "S → SO₂",
+        "SO₂ → SO₃",
+        "H₂S → S",
+        "SO₂ → S"
+      ],
+      "answer": "D",
+      "explanation": "In SO₂ → S the oxidation number of sulphur falls from +4 to 0, which is reduction. In the other changes it rises (0 → +4, +4 → +6, −2 → 0), which is oxidation.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "4060a87f-1006-4c75-8e8b-55b843480b92",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The ionic equation represents a redox reaction.\nMg + 2Ag⁺ → Mg²⁺ + 2Ag\nWhich statement is correct?",
+      "choices": [
+        "Silver ion acts as the oxidising agent",
+        "Magnesium atom is reduced",
+        "Silver ion loses electrons",
+        "The oxidation number of silver increases from 0 to +1"
+      ],
+      "answer": "A",
+      "explanation": "Each Ag⁺ ion gains an electron from magnesium and is reduced to Ag (+1 → 0), so Ag⁺ is the oxidising agent. Magnesium loses electrons and is oxidised.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "be5b801f-e7cb-46d7-a068-fe20cc973689",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Iron filings are added to copper(II) sulphate solution.\nFe + CuSO₄ → FeSO₄ + Cu\nWhich substance is the reducing agent?",
+      "choices": [
+        "Copper(II) sulphate",
+        "Iron",
+        "Copper",
+        "Iron(II) sulphate"
+      ],
+      "answer": "B",
+      "explanation": "Iron atoms lose electrons to form Fe²⁺ ions, so iron is oxidised and acts as the reducing agent. The Cu²⁺ ions gain the electrons and are reduced.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "5d430745-7c2b-43a5-b8d6-73d6f95112b5",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Hydrogen gas is passed over heated lead(II) oxide.\nPbO + H₂ → Pb + H₂O\nWhich substance is oxidised?",
+      "choices": [
+        "Lead(II) oxide",
+        "Lead",
+        "Hydrogen",
+        "Water"
+      ],
+      "answer": "C",
+      "explanation": "Hydrogen gains oxygen to form water, so it is oxidised. Lead(II) oxide loses oxygen and is reduced to lead.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "0d542b74-de5c-46a6-b555-0307df62e7fa",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Which substance can change iron(III) ions to iron(II) ions?",
+      "choices": [
+        "Chlorine water",
+        "Bromine water",
+        "Acidified potassium manganate(VII) solution",
+        "Zinc powder"
+      ],
+      "answer": "D",
+      "explanation": "Changing Fe³⁺ to Fe²⁺ is reduction, so a reducing agent is needed. Zinc donates electrons; the other three are oxidising agents.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "0d542b74-de5c-46a6-b555-0307df62e7fa",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Chlorine water is added to iron(II) sulphate solution. What colour change is observed in the solution?",
+      "choices": [
+        "Pale green to yellowish-brown",
+        "Yellowish-brown to pale green",
+        "Colourless to blue",
+        "Purple to colourless"
+      ],
+      "answer": "A",
+      "explanation": "Chlorine oxidises Fe²⁺ (pale green) to Fe³⁺ (yellowish-brown): 2Fe²⁺ + Cl₂ → 2Fe³⁺ + 2Cl⁻.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "ec2a8fc5-c97e-46ad-aaf3-80fa4abe774d",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Which observation shows that acidified potassium dichromate(VI) solution has acted as an oxidising agent?",
+      "choices": [
+        "The solution turns from green to orange",
+        "The solution turns from orange to green",
+        "The solution turns from purple to colourless",
+        "The solution turns from colourless to brown"
+      ],
+      "answer": "B",
+      "explanation": "When it oxidises another substance, the Cr₂O₇²⁻ ion (orange) is reduced to Cr³⁺ (green); chromium goes from +6 to +3.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "8937af39-77dd-4eab-b42c-a6f9744c8578",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Chlorine water is added to potassium bromide solution. 1,1,1-trichloroethane is then added and the mixture is shaken. What is the colour of the 1,1,1-trichloroethane layer?",
+      "choices": [
+        "Purple",
+        "Colourless",
+        "Brown",
+        "Pale green"
+      ],
+      "answer": "C",
+      "explanation": "Chlorine is more reactive than bromine, so it displaces bromine: Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂. Bromine dissolves in 1,1,1-trichloroethane to give a brown layer. Purple would show iodine.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "8937af39-77dd-4eab-b42c-a6f9744c8578",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Which pair of substances reacts when mixed?",
+      "choices": [
+        "Iodine solution and potassium bromide solution",
+        "Bromine water and potassium chloride solution",
+        "Iodine solution and potassium chloride solution",
+        "Chlorine water and potassium bromide solution"
+      ],
+      "answer": "D",
+      "explanation": "A halogen displaces a less reactive halogen from its halide solution. Reactivity: Cl₂ > Br₂ > I₂, so only chlorine can displace bromine here.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "d7c74f79-3f42-4abd-8c74-43a133b2a72f",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The diagram shows a copper strip placed in magnesium sulphate solution. No change is observed after 20 minutes.\n\nWhich statement explains this?",
+      "choices": [
+        "Copper is less electropositive than magnesium",
+        "Copper is more electropositive than magnesium",
+        "Magnesium ions donate electrons to copper atoms",
+        "Copper atoms receive electrons from magnesium ions"
+      ],
+      "answer": "A",
+      "explanation": "A metal can only displace a less electropositive metal from its salt solution. Copper is below magnesium in the electrochemical series, so it cannot reduce Mg²⁺ ions.",
+      "diagram": true
+    },
+    {
+      "id": "14",
+      "source": "d7c74f79-3f42-4abd-8c74-43a133b2a72f",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The diagram shows a copper strip placed in magnesium sulphate solution. The magnesium sulphate solution is replaced with silver nitrate solution.\n\nWhat is observed after 20 minutes?",
+      "choices": [
+        "A brown solid is deposited on the strip and the solution turns colourless",
+        "A grey solid is deposited on the strip and the solution turns blue",
+        "Gas bubbles are released and the solution stays colourless",
+        "There is no change"
+      ],
+      "answer": "B",
+      "explanation": "Copper is more electropositive than silver: Cu + 2Ag⁺ → Cu²⁺ + 2Ag. Grey silver is deposited and the Cu²⁺ ions formed make the solution blue.",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "5b4eec06-9520-4168-8f8e-f2193d1cb0be",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The diagram shows a flow chart for a series of reactions. X nitrate reacts with magnesium to form magnesium nitrate and X.\n\nWhich statement about this step is correct?",
+      "choices": [
+        "The ions of X lose electrons",
+        "Magnesium is less electropositive than X",
+        "Magnesium acts as the reducing agent",
+        "The oxidation number of X increases"
+      ],
+      "answer": "C",
+      "explanation": "Magnesium displaces X, so magnesium atoms lose electrons (oxidised) and act as the reducing agent. The ions of X gain electrons and their oxidation number falls to 0.",
+      "diagram": true
+    },
+    {
+      "id": "16",
+      "source": "5b4eec06-9520-4168-8f8e-f2193d1cb0be",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The diagram shows a flow chart for a series of reactions in which X is aluminium.\n\nWhat is the change in the oxidation number of aluminium when X nitrate reacts with magnesium?",
+      "choices": [
+        "0 to +3",
+        "+2 to 0",
+        "0 to +2",
+        "+3 to 0"
+      ],
+      "answer": "D",
+      "explanation": "Aluminium nitrate contains Al³⁺ ions (+3). Magnesium reduces them to aluminium atoms (0): 3Mg + 2Al³⁺ → 3Mg²⁺ + 2Al.",
+      "diagram": true
+    },
+    {
+      "id": "17",
+      "source": "a1b2a3db-005d-4573-bdba-5145211dd3da",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The diagram shows the apparatus set-up to study the transfer of electrons at a distance.\n\nWhich electrode is the negative terminal, and why?",
+      "choices": [
+        "Electrode Y, because Fe²⁺ ions lose electrons there",
+        "Electrode X, because bromine molecules gain electrons there",
+        "Electrode X, because Br⁻ ions lose electrons there",
+        "Electrode Y, because Fe²⁺ ions gain electrons there"
+      ],
+      "answer": "A",
+      "explanation": "At Y, Fe²⁺ → Fe³⁺ + e⁻ (oxidation), so electrons leave from Y, making it the negative terminal. Bromine is reduced at X, the positive terminal.",
+      "diagram": true
+    },
+    {
+      "id": "18",
+      "source": "a1b2a3db-005d-4573-bdba-5145211dd3da",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The diagram shows the apparatus set-up to study the transfer of electrons at a distance.\n\nWhat colour change is seen in the solution around electrode Y?",
+      "choices": [
+        "Yellowish-brown to pale green",
+        "Pale green to yellowish-brown",
+        "Brown to colourless",
+        "Colourless to brown"
+      ],
+      "answer": "B",
+      "explanation": "Iron(II) ions (pale green) are oxidised to iron(III) ions (yellowish-brown) at electrode Y. The brown-to-colourless change happens to the bromine water at X.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "b3443f62-357e-45ad-9d60-04a60628fb30",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The diagram shows the apparatus set-up to study the transfer of electrons at a distance.\n\nWhat colour change is seen in the solution around electrode X?",
+      "choices": [
+        "Brown to colourless",
+        "Orange to green",
+        "Colourless to brown",
+        "Pale green to yellowish-brown"
+      ],
+      "answer": "C",
+      "explanation": "At X, iodide ions are oxidised to iodine: 2I⁻ → I₂ + 2e⁻. Iodine makes the colourless solution brown. Orange to green happens around Y.",
+      "diagram": true
+    },
+    {
+      "id": "20",
+      "source": "b3443f62-357e-45ad-9d60-04a60628fb30",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The diagram shows the apparatus set-up to study the transfer of electrons at a distance.\n\nHow do electrons move in this cell?",
+      "choices": [
+        "From electrode Y to electrode X through the connecting wire",
+        "From electrode X to electrode Y through the dilute sulphuric acid",
+        "From electrode Y to electrode X through the dilute sulphuric acid",
+        "From electrode X to electrode Y through the connecting wire"
+      ],
+      "answer": "D",
+      "explanation": "Electrons are released by iodide ions at X and travel through the external wire and galvanometer to Y, where dichromate(VI) ions accept them. Ions, not electrons, move through the acid.",
+      "diagram": true
+    },
+    {
+      "id": "21",
+      "source": "c9b30490-45b3-49aa-8442-6357a328ff07",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The diagram shows the apparatus set-up for a reaction involving electron transfer at a distance.\n\nWhich half-equation represents the reaction at electrode X?",
+      "choices": [
+        "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O",
+        "Fe²⁺ → Fe³⁺ + e⁻",
+        "Fe³⁺ + e⁻ → Fe²⁺",
+        "2Cr³⁺ + 7H₂O → Cr₂O₇²⁻ + 14H⁺ + 6e⁻"
+      ],
+      "answer": "A",
+      "explanation": "Electrode X is in acidified potassium dichromate(VI), the oxidising agent. Dichromate(VI) ions gain electrons and are reduced to Cr³⁺ ions.",
+      "diagram": true
+    },
+    {
+      "id": "22",
+      "source": "57045f93-0d07-4d88-b047-6f9d5c867af1",
+      "topic": "1.6 Rusting",
+      "question": "The diagram shows a water droplet on an iron surface during rusting.\n\nWhich half-equation represents the reaction at the cathode?",
+      "choices": [
+        "Fe → Fe²⁺ + 2e⁻",
+        "O₂ + 2H₂O + 4e⁻ → 4OH⁻",
+        "4OH⁻ → O₂ + 2H₂O + 4e⁻",
+        "2H⁺ + 2e⁻ → H₂"
+      ],
+      "answer": "B",
+      "explanation": "At the edge of the droplet (cathode), oxygen and water gain the electrons released by iron and are reduced to hydroxide ions.",
+      "diagram": true
+    },
+    {
+      "id": "23",
+      "source": "e8a2e724-51ee-403c-9644-9de6325c89bd",
+      "topic": "1.6 Rusting",
+      "question": "The diagram shows the mechanism of rusting of iron under a water droplet.\n\nWhy does the iron at the centre of the droplet act as the anode?",
+      "choices": [
+        "The concentration of oxygen there is highest",
+        "There is no water at the centre",
+        "The concentration of oxygen there is lowest",
+        "The iron at the centre is thicker"
+      ],
+      "answer": "C",
+      "explanation": "The centre of the droplet is furthest from the air, so it has the least dissolved oxygen. Iron there is oxidised (Fe → Fe²⁺ + 2e⁻), while oxygen is reduced at the edges.",
+      "diagram": true
+    },
+    {
+      "id": "24",
+      "source": "076d4a8a-745a-4c9c-b7c6-5f0d581fe7ba",
+      "topic": "1.6 Rusting",
+      "question": "Iron(II) ions formed during rusting react with hydroxide ions, and the product is further oxidised by oxygen. What is the chemical formula of rust?",
+      "choices": [
+        "Fe(OH)₂",
+        "FeO",
+        "FeCO₃",
+        "Fe₂O₃·xH₂O"
+      ],
+      "answer": "D",
+      "explanation": "Fe²⁺ + 2OH⁻ → Fe(OH)₂, which is oxidised to iron(III) hydroxide and then forms hydrated iron(III) oxide, Fe₂O₃·xH₂O (rust).",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "085b37c2-505e-4f8f-923b-196638d83f8a",
+      "topic": "1.6 Rusting",
+      "question": "Which condition makes the hull of an iron ship rust fastest?",
+      "choices": [
+        "Contact with sea water containing dissolved salts",
+        "A thick coat of paint on the hull",
+        "Zinc blocks attached to the hull",
+        "Dry air with no moisture"
+      ],
+      "answer": "A",
+      "explanation": "Rusting needs water and oxygen, and dissolved salts make the water a better electrolyte, speeding up electron transfer. Paint and zinc blocks protect the iron.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "42f0acea-886a-4a8d-8df7-7aab5e437da6",
+      "topic": "1.6 Rusting",
+      "question": "The diagram shows an experiment on the effect of metals X, Y and Z on the rusting of iron nails. The hot agar contains potassium hexacyanoferrate(III) solution and phenolphthalein.\n\nWhich metal could be Z?",
+      "choices": [
+        "Copper",
+        "Magnesium",
+        "Tin",
+        "Lead"
+      ],
+      "answer": "B",
+      "explanation": "Pink spots and no blue spots mean the iron did not rust, so Z is more electropositive than iron and corrodes instead. Magnesium is; copper, tin and lead are less electropositive than iron.",
+      "diagram": true
+    },
+    {
+      "id": "27",
+      "source": "42f0acea-886a-4a8d-8df7-7aab5e437da6",
+      "topic": "1.6 Rusting",
+      "question": "The diagram shows an experiment on the effect of metals X, Y and Z on the rusting of iron nails. The hot agar contains potassium hexacyanoferrate(III) solution and phenolphthalein.\n\nWhat causes the pink spots in Set III?",
+      "choices": [
+        "Iron(II) ions formed when iron atoms lose electrons",
+        "Z ions formed when Z atoms lose electrons",
+        "Hydroxide ions formed when oxygen and water gain electrons",
+        "Hydrogen ions formed when water loses electrons"
+      ],
+      "answer": "C",
+      "explanation": "Z gives electrons to the iron nail, where O₂ + 2H₂O + 4e⁻ → 4OH⁻. The alkaline OH⁻ ions turn phenolphthalein pink. Blue spots would show Fe²⁺ ions.",
+      "diagram": true
+    },
+    {
+      "id": "28",
+      "source": "f37f825d-0c41-4a02-908b-dd74d261ad94",
+      "topic": "1.6 Rusting",
+      "question": "The diagram shows an iron nail coiled with metal Q in hot agar containing phenolphthalein and potassium hexacyanoferrate(III) solution. After three days, a lot of dark blue colour is seen around the nail.\n\nWhich metal could Q be?",
+      "choices": [
+        "Zinc",
+        "Magnesium",
+        "Aluminium",
+        "Copper"
+      ],
+      "answer": "D",
+      "explanation": "Dark blue shows many Fe²⁺ ions, so iron rusted faster. This happens when iron touches a less electropositive metal such as copper; iron then corrodes instead.",
+      "diagram": true
+    },
+    {
+      "id": "29",
+      "source": "9d4243e3-6797-4e4a-86c6-a8e4258563e4",
+      "topic": "1.6 Rusting",
+      "question": "The diagram shows an iron nail coiled with zinc in hot agar containing phenolphthalein and potassium hexacyanoferrate(III).\n\nWhat is this method of preventing rusting called?",
+      "choices": [
+        "Sacrificial protection",
+        "Electroplating",
+        "Alloying",
+        "Painting"
+      ],
+      "answer": "A",
+      "explanation": "Zinc is more electropositive than iron, so it corrodes in place of iron. Using a more electropositive metal this way is sacrificial protection.",
+      "diagram": true
+    },
+    {
+      "id": "30",
+      "source": "9d4243e3-6797-4e4a-86c6-a8e4258563e4",
+      "topic": "1.6 Rusting",
+      "question": "The diagram shows an iron nail coiled with zinc in hot agar containing phenolphthalein and potassium hexacyanoferrate(III).\n\nWhat colour appears around the iron nail after a few days?",
+      "choices": [
+        "Dark blue",
+        "Pink",
+        "Green",
+        "Yellowish-brown"
+      ],
+      "answer": "B",
+      "explanation": "Zinc loses electrons, which flow to the iron, where oxygen and water form OH⁻ ions that turn phenolphthalein pink. Iron does not rust, so no dark blue appears.",
+      "diagram": true
+    },
+    {
+      "id": "31",
+      "source": "2e9e41b4-7aaa-4377-aa4f-9fa029a0dcdc",
+      "topic": "1.2 Standard Electrode Potential",
+      "question": "The standard electrode potentials of three half-cells are given.\nMg²⁺ + 2e⁻ ⇌ Mg, E° = −2.38 V\nPb²⁺ + 2e⁻ ⇌ Pb, E° = −0.13 V\nAg⁺ + e⁻ ⇌ Ag, E° = +0.80 V\nWhich is the strongest oxidising agent?",
+      "choices": [
+        "Mg²⁺",
+        "Mg",
+        "Ag⁺",
+        "Ag"
+      ],
+      "answer": "C",
+      "explanation": "The more positive the E° value, the more easily the ion on the left gains electrons. Ag⁺ has the most positive E°, so it is the strongest oxidising agent.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "17424413-488f-47e8-b0ae-96e8af766830",
+      "topic": "1.2 Standard Electrode Potential",
+      "question": "Diagram 13.1 shows a zinc half-cell connected to a standard hydrogen electrode. The voltmeter reads 0.76 V and zinc is the negative terminal.\n\nWhat is the standard electrode potential of the Zn²⁺/Zn half-cell?",
+      "choices": [
+        "+0.76 V",
+        "0.00 V",
+        "−1.52 V",
+        "−0.76 V"
+      ],
+      "answer": "D",
+      "explanation": "The standard hydrogen electrode is 0.00 V. Zinc is the negative terminal, so it is below hydrogen: E° = −0.76 V.",
+      "diagram": true
+    },
+    {
+      "id": "33",
+      "source": "17424413-488f-47e8-b0ae-96e8af766830",
+      "topic": "1.2 Standard Electrode Potential",
+      "question": "Diagram 13.1 shows a zinc half-cell connected to a standard hydrogen electrode, with zinc as the negative terminal.\n\nWhich reaction happens at the platinum electrode?",
+      "choices": [
+        "Hydrogen ions gain electrons to form hydrogen gas",
+        "Platinum atoms lose electrons to form platinum ions",
+        "Zinc ions gain electrons to form zinc atoms",
+        "Hydrogen gas loses electrons to form hydrogen ions"
+      ],
+      "answer": "A",
+      "explanation": "Zinc is oxidised and its electrons flow to the platinum electrode (positive terminal), where 2H⁺ + 2e⁻ → H₂. Platinum is inert.",
+      "diagram": true
+    },
+    {
+      "id": "34",
+      "source": "490926f5-ccbf-4905-8092-ff59e0a42d85",
+      "topic": "1.3 Voltaic Cell",
+      "question": "A voltaic cell has the cell notation X(s) | X²⁺(aq) || Ag⁺(aq) | Ag(s) and E°cell = +1.20 V. The standard electrode potential of Ag⁺/Ag is +0.80 V. What is the standard electrode potential of X²⁺/X?",
+      "choices": [
+        "+0.40 V",
+        "−0.40 V",
+        "−2.00 V",
+        "+2.00 V"
+      ],
+      "answer": "B",
+      "explanation": "E°cell = E°(cathode) − E°(anode), so 1.20 = 0.80 − E°(X). E°(X) = 0.80 − 1.20 = −0.40 V.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "b260d7df-81ca-4357-9ce0-5f05525de29d",
+      "topic": "1.3 Voltaic Cell",
+      "question": "The cell notation of a voltaic cell is Zn(s) | Zn²⁺(aq) || Ag⁺(aq) | Ag(s). [E° Zn²⁺/Zn = −0.76 V, E° Ag⁺/Ag = +0.80 V]\nWhat is the E°cell?",
+      "choices": [
+        "+0.04 V",
+        "−1.56 V",
+        "+1.56 V",
+        "+2.36 V"
+      ],
+      "answer": "C",
+      "explanation": "E°cell = E°(cathode) − E°(anode) = +0.80 − (−0.76) = +1.56 V. E° values are not multiplied by the number of moles in the equation.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "03d208fa-9908-458c-aabf-c42c62839697",
+      "topic": "1.3 Voltaic Cell",
+      "question": "The standard electrode potentials of four metals are Mg −2.38 V, Fe −0.44 V, Pb −0.13 V and Cu +0.34 V. Two of these metals, each in a solution of its own ions, are used to build a voltaic cell. Which pair gives the highest voltage?",
+      "choices": [
+        "Iron and copper",
+        "Magnesium and iron",
+        "Lead and copper",
+        "Magnesium and copper"
+      ],
+      "answer": "D",
+      "explanation": "The voltage is largest when the E° values are furthest apart: +0.34 − (−2.38) = 2.72 V for magnesium and copper.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "d3216efd-edbb-490f-9eae-9c47f8adbc7d",
+      "topic": "1.3 Voltaic Cell",
+      "question": "Metal P (E° = −0.76 V) and metal Q (E° = −0.13 V) are used to build a voltaic cell. Which statement is correct?",
+      "choices": [
+        "P is the negative terminal and electrons flow from P to Q through the wire",
+        "Q is the negative terminal and electrons flow from Q to P through the wire",
+        "P is the positive terminal and electrons flow from Q to P through the wire",
+        "Q is the positive terminal and its ions are oxidised"
+      ],
+      "answer": "A",
+      "explanation": "The metal with the more negative E° (P) is oxidised and becomes the negative terminal. Electrons flow from P to Q, where Q²⁺ ions are reduced.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "2ac39bae-21ac-4209-9d38-56df10c07aa0",
+      "topic": "1.3 Voltaic Cell",
+      "question": "The diagram shows a chemical cell in which electrode X is zinc and electrode Y is silver.\n\nWhat is the function of the porous pot?",
+      "choices": [
+        "To let electrons flow from X to Y",
+        "To let ions pass through to complete the circuit while keeping the two solutions apart",
+        "To provide oxygen for the reaction",
+        "To act as the positive terminal"
+      ],
+      "answer": "B",
+      "explanation": "The porous pot works like a salt bridge: ions move through it to complete the circuit, but the solutions do not mix. Electrons flow through the external wire.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "2ac39bae-21ac-4209-9d38-56df10c07aa0",
+      "topic": "1.3 Voltaic Cell",
+      "question": "The diagram shows a chemical cell in which electrode X is zinc and electrode Y is silver.\n\nWhich half-equation represents the reaction at electrode Y?",
+      "choices": [
+        "Ag → Ag⁺ + e⁻",
+        "Zn → Zn²⁺ + 2e⁻",
+        "Ag⁺ + e⁻ → Ag",
+        "Zn²⁺ + 2e⁻ → Zn"
+      ],
+      "answer": "C",
+      "explanation": "Silver is less electropositive, so electrode Y is the positive terminal (cathode). Silver ions gain electrons there and silver is deposited.",
+      "diagram": true
+    },
+    {
+      "id": "40",
+      "source": "9358db59-bb70-43a6-a037-ea96104bbaa9",
+      "topic": "1.3 Voltaic Cell",
+      "question": "The diagram shows a chemical cell in which metal L is magnesium and metal P is copper.\n\nWhich electrode is the negative terminal, and what happens to it?",
+      "choices": [
+        "Metal P; it becomes thinner",
+        "Metal L; it becomes thicker",
+        "Metal P; a brown solid is deposited on it",
+        "Metal L; it becomes thinner"
+      ],
+      "answer": "D",
+      "explanation": "Magnesium is more electropositive, so it loses electrons (Mg → Mg²⁺ + 2e⁻) and is the negative terminal. It dissolves and becomes thinner.",
+      "diagram": true
+    },
+    {
+      "id": "41",
+      "source": "8d662845-aa11-4fd5-bf76-b1a228589a4e",
+      "topic": "1.3 Voltaic Cell",
+      "question": "A zinc nail and a copper nail are pushed into a lemon and joined to an LED with wires. The LED lights up. What energy change takes place in the lemon cell?",
+      "choices": [
+        "Chemical energy to electrical energy",
+        "Electrical energy to chemical energy",
+        "Heat energy to electrical energy",
+        "Light energy to chemical energy"
+      ],
+      "answer": "A",
+      "explanation": "A voltaic cell converts chemical energy into electrical energy through a redox reaction. Electrolysis is the opposite change.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "7d8c6de5-4dab-4bbf-a47f-0632771f3221",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "The diagram shows the electrolysis of molten lead(II) bromide using carbon electrodes.\n\nWhat is observed at the anode?",
+      "choices": [
+        "A grey solid is formed",
+        "A brown gas is released",
+        "Colourless gas bubbles are released",
+        "A greenish-yellow gas is released"
+      ],
+      "answer": "B",
+      "explanation": "Bromide ions are discharged at the anode: 2Br⁻ → Br₂ + 2e⁻. Bromine is a brown gas. Grey lead forms at the cathode.",
+      "diagram": true
+    },
+    {
+      "id": "43",
+      "source": "7d8c6de5-4dab-4bbf-a47f-0632771f3221",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "The diagram shows the electrolysis of lead(II) bromide using carbon electrodes.\n\nWhy does the bulb light up only after the lead(II) bromide has melted?",
+      "choices": [
+        "Electrons are free to move in the molten state",
+        "Molten lead(II) bromide contains molecules",
+        "The ions are free to move in the molten state",
+        "The carbon electrodes conduct only when hot"
+      ],
+      "answer": "C",
+      "explanation": "In solid lead(II) bromide the Pb²⁺ and Br⁻ ions are held in fixed positions. When molten, the ions can move to the electrodes, so it conducts electricity.",
+      "diagram": true
+    },
+    {
+      "id": "44",
+      "source": "0c428510-be31-4aa9-a7d3-49cb0030975a",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "The diagram shows the electrolysis of copper(II) sulphate solution using carbon electrodes.\n\nWhich gas is released at the anode?",
+      "choices": [
+        "Hydrogen",
+        "Sulphur dioxide",
+        "Sulphur trioxide",
+        "Oxygen"
+      ],
+      "answer": "D",
+      "explanation": "OH⁻ ions are discharged in preference to SO₄²⁻ ions at an inert anode: 4OH⁻ → O₂ + 2H₂O + 4e⁻.",
+      "diagram": true
+    },
+    {
+      "id": "45",
+      "source": "17167d47-c49d-4c94-8380-49a54c54f53e",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "The diagram shows the electrolysis of 25 cm³ of 1.0 mol dm⁻³ copper(II) sulphate solution using carbon electrodes. The 4.0 g electrode is the cathode. Electrolysis continues until the solution has just become colourless.\n\nWhat is the mass of the anode at the end?",
+      "choices": [
+        "4.5 g",
+        "2.9 g",
+        "6.1 g",
+        "5.6 g"
+      ],
+      "answer": "A",
+      "explanation": "Carbon is inert. Oxygen gas is released at the anode, so its mass does not change. Copper (1.6 g) is deposited only on the cathode.",
+      "diagram": true
+    },
+    {
+      "id": "46",
+      "source": "17167d47-c49d-4c94-8380-49a54c54f53e",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "The diagram shows the electrolysis of 25 cm³ of 1.0 mol dm⁻³ copper(II) sulphate solution using carbon electrodes, continued until all the Cu²⁺ ions are discharged.\n\nWhat volume of oxygen is released at the anode? [Molar volume of gas = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "600 cm³",
+        "300 cm³",
+        "150 cm³",
+        "1200 cm³"
+      ],
+      "answer": "B",
+      "explanation": "Cu²⁺ = 0.025 × 1.0 = 0.025 mol, which needs 0.05 mol of electrons. 4OH⁻ → O₂ + 2H₂O + 4e⁻, so O₂ = 0.05 ÷ 4 = 0.0125 mol. Volume = 0.0125 × 24 000 = 300 cm³.",
+      "diagram": true
+    },
+    {
+      "id": "47",
+      "source": "52b83746-0356-45b3-b845-8e757e41b26a",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "Diagram 9.1 shows the electrolysis of solution W. The blue colour of W fades, the mass of electrode A increases and the mass of electrode B stays the same, as in Diagram 9.2.\n\nWhat is produced at electrode B?",
+      "choices": [
+        "Copper",
+        "Hydrogen gas",
+        "Oxygen gas",
+        "Nitrogen dioxide"
+      ],
+      "answer": "C",
+      "explanation": "A gains copper, so A is the cathode. B does not change in mass, so it is an inert anode where OH⁻ ions are discharged to give oxygen.",
+      "diagram": true
+    },
+    {
+      "id": "48",
+      "source": "9edce82e-e291-4075-94c8-92ff80128631",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "Concentrated sodium chloride solution is electrolysed using carbon electrodes. What are the products at the anode and at the cathode?",
+      "choices": [
+        "Anode: oxygen; cathode: hydrogen",
+        "Anode: chlorine; cathode: sodium",
+        "Anode: oxygen; cathode: sodium",
+        "Anode: chlorine; cathode: hydrogen"
+      ],
+      "answer": "D",
+      "explanation": "In concentrated solution, Cl⁻ ions are discharged at the anode because of their high concentration. At the cathode H⁺ is discharged, as it is lower than Na⁺ in the electrochemical series.",
+      "diagram": false
+    },
+    {
+      "id": "49",
+      "source": "9edce82e-e291-4075-94c8-92ff80128631",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "Very dilute sodium chloride solution is electrolysed using carbon electrodes. Which gas is released at the anode?",
+      "choices": [
+        "Oxygen",
+        "Chlorine",
+        "Hydrogen",
+        "Hydrogen chloride"
+      ],
+      "answer": "A",
+      "explanation": "In very dilute solution the Cl⁻ concentration is low, so OH⁻ ions (lower E°) are discharged instead: 4OH⁻ → O₂ + 2H₂O + 4e⁻.",
+      "diagram": false
+    },
+    {
+      "id": "50",
+      "source": "1a1ec00c-06d2-4b43-ba4e-7c8142f57d05",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "The diagram shows two electrolysis set-ups. In Set I, solution X is copper(II) sulphate solution.\n\nWhat happens to the copper plate in Set I?",
+      "choices": [
+        "It becomes thicker",
+        "It becomes thinner",
+        "Gas bubbles form on it",
+        "There is no change"
+      ],
+      "answer": "B",
+      "explanation": "The copper plate is connected to the positive terminal, so it is the anode. Copper atoms ionise: Cu → Cu²⁺ + 2e⁻, so the plate dissolves.",
+      "diagram": true
+    },
+    {
+      "id": "51",
+      "source": "1a1ec00c-06d2-4b43-ba4e-7c8142f57d05",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "The diagram shows two electrolysis set-ups. In Set II, the iron key is being electroplated with silver.\n\nWhich half-equation represents the reaction at the iron key?",
+      "choices": [
+        "Ag → Ag⁺ + e⁻",
+        "Fe → Fe²⁺ + 2e⁻",
+        "Ag⁺ + e⁻ → Ag",
+        "4OH⁻ → O₂ + 2H₂O + 4e⁻"
+      ],
+      "answer": "C",
+      "explanation": "The iron key is joined to the negative terminal, so it is the cathode. Silver ions from the solution gain electrons and are deposited on the key.",
+      "diagram": true
+    },
+    {
+      "id": "52",
+      "source": "33fb96e4-a151-491c-b4c8-22ce326156ad",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "An iron ring is to be electroplated with nickel. Which arrangement is correct?",
+      "choices": [
+        "Cathode: nickel plate; anode: iron ring; electrolyte: nickel(II) sulphate solution",
+        "Cathode: iron ring; anode: nickel plate; electrolyte: iron(II) sulphate solution",
+        "Cathode: nickel plate; anode: iron ring; electrolyte: iron(II) sulphate solution",
+        "Cathode: iron ring; anode: nickel plate; electrolyte: nickel(II) sulphate solution"
+      ],
+      "answer": "D",
+      "explanation": "The object to be plated is the cathode, the plating metal is the anode, and the electrolyte must contain ions of the plating metal (Ni²⁺).",
+      "diagram": false
+    },
+    {
+      "id": "53",
+      "source": "84e61c7d-e1d6-4a3e-826e-82eb1f11991a",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "Impure copper is purified by electrolysis using impure copper as the anode, pure copper as the cathode and copper(II) sulphate solution as the electrolyte. What happens to the concentration of Cu²⁺ ions in the solution?",
+      "choices": [
+        "It stays the same",
+        "It increases",
+        "It decreases",
+        "It falls to zero"
+      ],
+      "answer": "A",
+      "explanation": "For every Cu²⁺ ion deposited on the cathode, one Cu²⁺ ion is formed as copper atoms ionise at the anode, so the concentration stays the same.",
+      "diagram": false
+    },
+    {
+      "id": "54",
+      "source": "597e3509-93bf-4e53-9854-abb98765013b",
+      "topic": "1.5 Extraction of Metal from Its Ore",
+      "question": "The diagram shows the electrolytic tank used to extract aluminium from aluminium oxide.\n\nWhy is Na₃AlF₆ (cryolite) added?",
+      "choices": [
+        "To act as a reducing agent",
+        "To lower the melting point of aluminium oxide",
+        "To protect the carbon anodes",
+        "To remove impurities as slag"
+      ],
+      "answer": "B",
+      "explanation": "Aluminium oxide melts at over 2000 °C. Dissolving it in molten cryolite lets electrolysis take place at about 1000 °C, saving energy.",
+      "diagram": true
+    },
+    {
+      "id": "55",
+      "source": "597e3509-93bf-4e53-9854-abb98765013b",
+      "topic": "1.5 Extraction of Metal from Its Ore",
+      "question": "The diagram shows the electrolytic tank used to extract aluminium from aluminium oxide.\n\nWhy must the carbon anodes be replaced regularly?",
+      "choices": [
+        "Aluminium is deposited on the anodes",
+        "The anodes dissolve in the molten cryolite",
+        "Oxygen released at the anodes reacts with the hot carbon to form carbon dioxide",
+        "The anodes are reduced to carbon monoxide by aluminium"
+      ],
+      "answer": "C",
+      "explanation": "O²⁻ ions are discharged at the anodes to form oxygen, which burns the hot carbon anodes away as CO₂.",
+      "diagram": true
+    },
+    {
+      "id": "56",
+      "source": "597e3509-93bf-4e53-9854-abb98765013b",
+      "topic": "1.5 Extraction of Metal from Its Ore",
+      "question": "The diagram shows the electrolytic tank used to extract aluminium.\n\nWhat mass of oxygen is produced when all the aluminium oxide in the tank is electrolysed? [Relative atomic mass: O = 16, Al = 27]",
+      "choices": [
+        "264.7 kg",
+        "117.6 kg",
+        "500.0 kg",
+        "235.3 kg"
+      ],
+      "answer": "D",
+      "explanation": "Al₂O₃ has Mr = 2(27) + 3(16) = 102, of which oxygen is 48. Mass of oxygen = 500 × 48/102 = 235.3 kg (the rest, 264.7 kg, is aluminium).",
+      "diagram": true
+    },
+    {
+      "id": "57",
+      "source": "b4d71630-5bc8-4923-b7b9-d02a49324d58",
+      "topic": "1.5 Extraction of Metal from Its Ore",
+      "question": "Iron is extracted from haematite, Fe₂O₃, in a blast furnace. Which substance is the main reducing agent?",
+      "choices": [
+        "Carbon monoxide",
+        "Carbon dioxide",
+        "Calcium carbonate",
+        "Calcium silicate"
+      ],
+      "answer": "A",
+      "explanation": "Coke burns to CO₂, which reacts with more coke to form CO. Carbon monoxide reduces the ore: Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
+      "diagram": false
+    },
+    {
+      "id": "58",
+      "source": "b4d71630-5bc8-4923-b7b9-d02a49324d58",
+      "topic": "1.5 Extraction of Metal from Its Ore",
+      "question": "Which metal can be extracted by heating its oxide with carbon?",
+      "choices": [
+        "Aluminium",
+        "Tin",
+        "Magnesium",
+        "Sodium"
+      ],
+      "answer": "B",
+      "explanation": "Carbon can reduce oxides of metals less electropositive than carbon, such as tin and iron. Aluminium, magnesium and sodium are more electropositive, so electrolysis is needed.",
+      "diagram": false
+    }
+  ]
+}

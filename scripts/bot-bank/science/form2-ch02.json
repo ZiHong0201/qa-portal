@@ -1,0 +1,681 @@
+{
+  "bot": "science",
+  "chapter": "Form 2|2",
+  "questions": [
+    {
+      "id": "01",
+      "source": "ff75bc72-03ee-4b95-980f-adb91eb1f4d8",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "What is the original source of energy for almost all food chains on Earth?",
+      "choices": [
+        "Green plants",
+        "The Sun",
+        "Soil",
+        "Decomposers"
+      ],
+      "answer": "B",
+      "explanation": "Green plants trap light energy from the Sun during photosynthesis. This energy is then passed along the food chain.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "c8bebcd5-f0c6-4808-9314-d3c5b377fdad",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "Which of the following food chains is correct?",
+      "choices": [
+        "Grass → Grasshopper → Frog → Snake",
+        "Frog → Grasshopper → Grass → Snake",
+        "Grass → Frog → Grasshopper → Snake",
+        "Snake → Frog → Grasshopper → Grass"
+      ],
+      "answer": "A",
+      "explanation": "A food chain starts with a producer, and each arrow points to the organism that eats it.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "605ca2fc-1f34-41c0-9f09-6795fe51b051",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "In the food chain Algae → Small fish → Kingfisher, what is the kingfisher?",
+      "choices": [
+        "A herbivore",
+        "A producer",
+        "A decomposer",
+        "A primary carnivore"
+      ],
+      "answer": "D",
+      "explanation": "The kingfisher eats the small fish, which is a primary consumer. An animal that eats primary consumers is a primary carnivore (secondary consumer).",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "cb723369-7b6b-4a52-8856-1cfb3f813737",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "Why are decomposers important in an ecosystem?",
+      "choices": [
+        "They make food from sunlight",
+        "They eat only living animals",
+        "They break down dead organisms and return nutrients to the soil",
+        "They produce oxygen for animals"
+      ],
+      "answer": "C",
+      "explanation": "Bacteria and fungi decompose dead matter, so nutrients are recycled for plants to use again.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "f9a95684-6d7b-498e-83c0-ee0e7c036bd0",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "Which organism is a decomposer?",
+      "choices": [
+        "Grasshopper",
+        "Bacteria in the soil",
+        "Paddy plant",
+        "Eagle"
+      ],
+      "answer": "B",
+      "explanation": "Bacteria and fungi break down dead plants and animals, so they are decomposers.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "d25408e6-eb3a-4913-9d2f-5b10a9b12bdc",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web in a paddy field.\n\nHow many food chains are there in this food web?",
+      "choices": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "answer": "A",
+      "explanation": "The chains are: paddy → grasshopper → frog → snake → eagle; paddy → rat → snake → eagle; paddy → rat → eagle. That makes 3.",
+      "diagram": true
+    },
+    {
+      "id": "07",
+      "source": "d25408e6-eb3a-4913-9d2f-5b10a9b12bdc",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web in a paddy field.\n\nWhich organism is a primary consumer?",
+      "choices": [
+        "Frog",
+        "Snake",
+        "Paddy plant",
+        "Rat"
+      ],
+      "answer": "D",
+      "explanation": "The rat feeds directly on the paddy plant (the producer), so it is a primary consumer.",
+      "diagram": true
+    },
+    {
+      "id": "08",
+      "source": "d25408e6-eb3a-4913-9d2f-5b10a9b12bdc",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web in a paddy field.\n\nThe number of rats decreases greatly because of a disease. What is most likely to happen?",
+      "choices": [
+        "The number of frogs increases",
+        "The number of grasshoppers decreases",
+        "The number of paddy plants increases",
+        "The number of eagles increases"
+      ],
+      "answer": "C",
+      "explanation": "Fewer rats eat the paddy plants, so more paddy plants survive. The snakes and eagles lose some food and are likely to decrease.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "565482ae-9ed3-4865-9b71-a21da8c5165d",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a pyramid of numbers for an ecosystem.\n\nWhich organism is the secondary consumer?",
+      "choices": [
+        "Grasshopper",
+        "Frog",
+        "Snake",
+        "Grass"
+      ],
+      "answer": "B",
+      "explanation": "The frog eats the grasshopper, which is the primary consumer. So the frog is the secondary consumer.",
+      "diagram": true
+    },
+    {
+      "id": "10",
+      "source": "565482ae-9ed3-4865-9b71-a21da8c5165d",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a pyramid of numbers for an ecosystem.\n\nWhy is there only 1 snake at the top?",
+      "choices": [
+        "Energy is lost at each feeding level, so less energy reaches the top",
+        "Snakes do not need energy",
+        "Energy increases at each feeding level",
+        "Snakes are producers"
+      ],
+      "answer": "A",
+      "explanation": "At each feeding level much energy is lost as heat and in movement, so higher levels can support fewer organisms.",
+      "diagram": true
+    },
+    {
+      "id": "11",
+      "source": "565482ae-9ed3-4865-9b71-a21da8c5165d",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a pyramid of numbers for an ecosystem.\n\nAll the frogs die from a disease. What happens soon afterwards?",
+      "choices": [
+        "The grasshoppers decrease and the grass decreases",
+        "The grass decreases and the snake increases",
+        "The grasshoppers and the snake both increase",
+        "The grasshoppers increase and the snake has less food"
+      ],
+      "answer": "D",
+      "explanation": "Without frogs, fewer grasshoppers are eaten, so they increase. The snake loses its food source.",
+      "diagram": true
+    },
+    {
+      "id": "12",
+      "source": "8cc21af4-2ad1-479f-af79-c9f3f22a7730",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "Four species W, X, Y and Z form one food chain in a habitat. Their numbers are W: 8, X: 2400, Y: 60 and Z: 350.\n\nWhich species is the secondary consumer?",
+      "choices": [
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "answer": "C",
+      "explanation": "In a pyramid of numbers the numbers fall at each level: X (2400) is the producer, Z (350) the primary consumer, Y (60) the secondary consumer and W (8) the tertiary consumer.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "52ce6876-51cf-4061-aff4-9d4173d6f94d",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web.\n\nWhich organisms are primary consumers?",
+      "choices": [
+        "Sparrow and snake",
+        "Caterpillar and rabbit",
+        "Snake and eagle",
+        "Spinach and rabbit"
+      ],
+      "answer": "B",
+      "explanation": "The caterpillar and rabbit feed directly on spinach, the producer.",
+      "diagram": true
+    },
+    {
+      "id": "14",
+      "source": "52ce6876-51cf-4061-aff4-9d4173d6f94d",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web.\n\nAll the sparrows are killed. Which organism is most likely to increase in number?",
+      "choices": [
+        "Caterpillar",
+        "Spinach",
+        "Snake",
+        "Eagle"
+      ],
+      "answer": "A",
+      "explanation": "Sparrows eat caterpillars. Without sparrows, more caterpillars survive. Spinach would decrease because more caterpillars eat it.",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "52ce6876-51cf-4061-aff4-9d4173d6f94d",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web.\n\nHow many food chains are there in this food web?",
+      "choices": [
+        "3",
+        "5",
+        "2",
+        "4"
+      ],
+      "answer": "D",
+      "explanation": "Spinach → caterpillar → sparrow → eagle; spinach → caterpillar → sparrow → snake → eagle; spinach → rabbit → snake → eagle; spinach → rabbit → eagle. That makes 4.",
+      "diagram": true
+    },
+    {
+      "id": "16",
+      "source": "63298857-9f63-4d04-b457-0d556ea63e90",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web.\n\nWhich animal is a primary consumer only?",
+      "choices": [
+        "Bird",
+        "Snake",
+        "Rat",
+        "Chicken"
+      ],
+      "answer": "C",
+      "explanation": "The rat feeds only on paddy. The bird eats both paddy and grasshoppers, so it is a primary and a secondary consumer.",
+      "diagram": true
+    },
+    {
+      "id": "17",
+      "source": "63298857-9f63-4d04-b457-0d556ea63e90",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web.\n\nWhich animals feed on the grasshopper?",
+      "choices": [
+        "Rat and snake",
+        "Bird and chicken",
+        "Snake and eagle",
+        "Rat and chicken"
+      ],
+      "answer": "B",
+      "explanation": "Arrows go from the grasshopper to the bird and to the chicken, so both eat the grasshopper.",
+      "diagram": true
+    },
+    {
+      "id": "18",
+      "source": "944b24aa-a196-4580-b620-2acb44069654",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web in a paddy field.\n\nWhich animal is both a primary consumer and a secondary consumer?",
+      "choices": [
+        "Bird",
+        "Frog",
+        "Grasshopper",
+        "Snake"
+      ],
+      "answer": "A",
+      "explanation": "The bird eats paddy (primary consumer) and grasshoppers (secondary consumer).",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "944b24aa-a196-4580-b620-2acb44069654",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web in a paddy field.\n\nA farmer kills all the frogs. What happens to the number of grasshoppers at first?",
+      "choices": [
+        "It decreases",
+        "It stays the same",
+        "It drops to zero",
+        "It increases"
+      ],
+      "answer": "D",
+      "explanation": "Frogs eat grasshoppers. With no frogs, fewer grasshoppers are eaten, so their number rises.",
+      "diagram": true
+    },
+    {
+      "id": "20",
+      "source": "f118d7bf-af81-4ee0-ad02-bd1c7ff44028",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "The diagram shows the carbon and oxygen cycles in an ecosystem.\n\nWhat is process Q?",
+      "choices": [
+        "Photosynthesis",
+        "Combustion",
+        "Respiration",
+        "Transpiration"
+      ],
+      "answer": "C",
+      "explanation": "Animals release carbon dioxide into the air through respiration.",
+      "diagram": true
+    },
+    {
+      "id": "21",
+      "source": "f118d7bf-af81-4ee0-ad02-bd1c7ff44028",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "The diagram shows the carbon and oxygen cycles in an ecosystem.\n\nWhat is process S?",
+      "choices": [
+        "Photosynthesis",
+        "Combustion of fossil fuels",
+        "Decomposition",
+        "Respiration of plants"
+      ],
+      "answer": "B",
+      "explanation": "Factories and vehicles burn fuels such as petrol and coal, which releases carbon dioxide into the air.",
+      "diagram": true
+    },
+    {
+      "id": "22",
+      "source": "f118d7bf-af81-4ee0-ad02-bd1c7ff44028",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "The diagram shows the carbon and oxygen cycles in an ecosystem.\n\nWhich process removes carbon dioxide from the air?",
+      "choices": [
+        "P only",
+        "Q and R only",
+        "Q, R and S only",
+        "P and S only"
+      ],
+      "answer": "A",
+      "explanation": "Only P (photosynthesis by plants) takes in carbon dioxide. Q, R and S all release carbon dioxide.",
+      "diagram": true
+    },
+    {
+      "id": "23",
+      "source": "4eb4587e-9864-4c78-a7f2-2b893d93ed96",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "Which process releases oxygen into the atmosphere?",
+      "choices": [
+        "Respiration",
+        "Combustion",
+        "Decomposition",
+        "Photosynthesis"
+      ],
+      "answer": "D",
+      "explanation": "Green plants release oxygen during photosynthesis. Respiration, combustion and decomposition use up oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "9ed0fe99-14d6-49e1-9413-fe7a26bc8bda",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "The diagram shows the water cycle.\n\nWhich processes add water vapour to the air?",
+      "choices": [
+        "Q and R",
+        "R and S",
+        "P and S",
+        "P and Q"
+      ],
+      "answer": "C",
+      "explanation": "P is evaporation of seawater and S is transpiration from the plant. Both release water vapour into the air.",
+      "diagram": true
+    },
+    {
+      "id": "25",
+      "source": "9ed0fe99-14d6-49e1-9413-fe7a26bc8bda",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "The diagram shows the water cycle.\n\nWhat is process R?",
+      "choices": [
+        "Condensation",
+        "Precipitation",
+        "Evaporation",
+        "Transpiration"
+      ],
+      "answer": "B",
+      "explanation": "R shows water falling from the cloud as rain, which is precipitation.",
+      "diagram": true
+    },
+    {
+      "id": "26",
+      "source": "9ed0fe99-14d6-49e1-9413-fe7a26bc8bda",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "The diagram shows the water cycle.\n\nWhat happens during process Q?",
+      "choices": [
+        "Water vapour cools and condenses into tiny water droplets that form clouds",
+        "Water falls as rain onto the land",
+        "Plants lose water vapour through their leaves",
+        "River water flows back into the sea"
+      ],
+      "answer": "A",
+      "explanation": "As water vapour rises it cools and condenses into droplets, forming clouds.",
+      "diagram": true
+    },
+    {
+      "id": "27",
+      "source": "c9e20648-1254-40c2-b052-a567702a0e4e",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows the changes in populations of two organisms, P and Q, over 10 years.\n\nWhy does the number of P fall between year 1 and year 3?",
+      "choices": [
+        "P has too much food",
+        "The number of Q falls",
+        "P moves to a new habitat because it has no predators",
+        "The number of Q rises, so more P are eaten"
+      ],
+      "answer": "D",
+      "explanation": "P is the prey and Q the predator. As the predators increase, more prey are eaten, so the prey population falls.",
+      "diagram": true
+    },
+    {
+      "id": "28",
+      "source": "c9e20648-1254-40c2-b052-a567702a0e4e",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows the changes in populations of two organisms, P and Q, over 10 years.\n\nWhy does the number of Q fall between year 2 and year 4?",
+      "choices": [
+        "There are more P for Q to eat",
+        "Q has no predators",
+        "There are fewer P for Q to eat",
+        "P eats Q"
+      ],
+      "answer": "C",
+      "explanation": "The prey (P) fell after year 1, so the predators (Q) had less food and their number fell later.",
+      "diagram": true
+    },
+    {
+      "id": "29",
+      "source": "c9e20648-1254-40c2-b052-a567702a0e4e",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows the changes in populations of two organisms, P and Q, over 10 years.\n\nWhich pair could be P and Q?",
+      "choices": [
+        "P: Owl | Q: Mouse",
+        "P: Mouse | Q: Owl",
+        "P: Grass | Q: Tiger",
+        "P: Snake | Q: Rat"
+      ],
+      "answer": "B",
+      "explanation": "P is the prey and Q is the predator whose numbers rise after the prey rises. Owls hunt mice.",
+      "diagram": true
+    },
+    {
+      "id": "30",
+      "source": "51698b4c-8ac7-4e55-990f-7e7b9ba21f29",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows a lion and a wildebeest.\n\nWhich statement about the interaction between them is correct?",
+      "choices": [
+        "The lion benefits and the wildebeest is killed",
+        "Both animals benefit",
+        "The lion benefits and the wildebeest is not affected",
+        "The two animals compete for the same food"
+      ],
+      "answer": "A",
+      "explanation": "This is a prey-predator interaction. The lion (predator) hunts and eats the wildebeest (prey).",
+      "diagram": true
+    },
+    {
+      "id": "31",
+      "source": "884c11ed-e491-42d3-a4cb-fff4e199d49f",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows an interaction between organisms P and Q.\n\nWhich pair of organisms has the same type of interaction?",
+      "choices": [
+        "Shark and remora",
+        "Tapeworm and human",
+        "Owl and rat",
+        "Hermit crab and sea anemone"
+      ],
+      "answer": "D",
+      "explanation": "The sea anemone and clownfish both benefit (mutualism), just like the hermit crab and sea anemone. Shark and remora is commensalism.",
+      "diagram": true
+    },
+    {
+      "id": "32",
+      "source": "884c11ed-e491-42d3-a4cb-fff4e199d49f",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows an interaction between organisms P and Q.\n\nHow does P benefit Q?",
+      "choices": [
+        "It provides Q with oxygen",
+        "It feeds on the parasites in Q's gills",
+        "Its stinging tentacles protect Q from predators",
+        "It carries Q to new places"
+      ],
+      "answer": "C",
+      "explanation": "P is the sea anemone. Its stinging tentacles keep predators away from the clownfish (Q), which is not harmed by them.",
+      "diagram": true
+    },
+    {
+      "id": "33",
+      "source": "ba5a7358-5394-47db-94af-718dccfc2960",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows the interaction between two organisms.\n\nHow does the butterfly benefit the flower?",
+      "choices": [
+        "It eats the pests on the flower",
+        "It carries pollen and helps pollination",
+        "It supplies water to the flower",
+        "It protects the flower from strong wind"
+      ],
+      "answer": "B",
+      "explanation": "The butterfly gets nectar and carries pollen from flower to flower. Both organisms benefit, so this is mutualism.",
+      "diagram": true
+    },
+    {
+      "id": "34",
+      "source": "e52bde7c-4db2-4131-9f40-990f6a407cb6",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows a type of interaction.\n\nWhat is most likely to happen to the number of eagles if the number of fish in the lake falls greatly?",
+      "choices": [
+        "It decreases",
+        "It increases",
+        "It stays the same",
+        "It doubles"
+      ],
+      "answer": "A",
+      "explanation": "The eagle is a predator that feeds on fish. Less prey means less food for the eagles.",
+      "diagram": true
+    },
+    {
+      "id": "35",
+      "source": "a69a8883-f4c6-4d67-b56d-8840b1bf7fba",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows a tapeworm that lives in the human intestine.\n\nHow does the tapeworm harm its host?",
+      "choices": [
+        "It produces oxygen in the intestine",
+        "It helps the host digest fats",
+        "It eats the bacteria that cause disease",
+        "It absorbs digested food from the intestine, so the host loses nutrients"
+      ],
+      "answer": "D",
+      "explanation": "The tapeworm is a parasite. It takes digested food from the host, so the host may become weak and thin.",
+      "diagram": true
+    },
+    {
+      "id": "36",
+      "source": "0a36cb85-ee9a-4c20-a125-886633f07c3a",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Remora fish attach themselves to sharks and eat leftover scraps of food. The shark is neither helped nor harmed. What is this interaction?",
+      "choices": [
+        "Mutualism",
+        "Parasitism",
+        "Commensalism",
+        "Competition"
+      ],
+      "answer": "C",
+      "explanation": "In commensalism one organism benefits and the other is not affected.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "aabf3a7d-eb7b-4b76-9318-b7b1b1848353",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "A tick lives on a dog and sucks its blood. What is this interaction?",
+      "choices": [
+        "Mutualism",
+        "Parasitism",
+        "Commensalism",
+        "Prey-predator"
+      ],
+      "answer": "B",
+      "explanation": "The tick (parasite) benefits while the dog (host) is harmed, so this is parasitism.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "3913e25c-8431-4b49-b0dd-ddf2b2410fbf",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Paddy plants and weeds grow close together in a field. What do they compete for?",
+      "choices": [
+        "Sunlight, water and mineral salts",
+        "Oxygen made by animals",
+        "Food made by animals",
+        "Carbon dioxide from the soil"
+      ],
+      "answer": "A",
+      "explanation": "Plants growing close together compete for light, water, mineral salts and space.",
+      "diagram": false
+    },
+    {
+      "id": "39",
+      "source": "7a0fafb7-fbc6-4df2-ab24-56e229158def",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "A group of organisms of the same species living in the same habitat is called a",
+      "choices": [
+        "community",
+        "ecosystem",
+        "biosphere",
+        "population"
+      ],
+      "answer": "D",
+      "explanation": "A population is one species in a habitat. A community is made up of all the populations of different species.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "5eb3d80f-2b29-4c14-b581-bce7951072ef",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "All the populations of fish, frogs, water plants and insects living together in a pond form a",
+      "choices": [
+        "population",
+        "species",
+        "community",
+        "habitat"
+      ],
+      "answer": "C",
+      "explanation": "A community is all the populations of different species living together in one habitat.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "73dc44e5-b174-4a42-83ad-870289ee15be",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "Ladybirds are released onto a vegetable farm. What is the purpose of this?",
+      "choices": [
+        "To pollinate the vegetable flowers",
+        "To eat the aphids that damage the crops",
+        "To add nutrients to the soil",
+        "To kill the weeds"
+      ],
+      "answer": "B",
+      "explanation": "Ladybirds are predators of aphids. Using a natural predator to control pests is biological control.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "a1e8bc26-246d-4351-8e96-ba48356da811",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "Which of the following is an example of biological control?",
+      "choices": [
+        "Using barn owls to control rats in oil palm plantations",
+        "Spraying insecticide on vegetable crops",
+        "Using rat poison in a paddy field",
+        "Burning weeds after the harvest"
+      ],
+      "answer": "A",
+      "explanation": "Biological control uses a natural predator or parasite to reduce pests, without chemicals.",
+      "diagram": false
+    },
+    {
+      "id": "43",
+      "source": "0a813287-5f8e-4ad5-bdaf-e887214aa5ab",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "Large areas of forest on a hillside are cleared. Which problem is most likely to happen?",
+      "choices": [
+        "Acid rain",
+        "Thinning of the ozone layer",
+        "More species in the area",
+        "Soil erosion and landslides"
+      ],
+      "answer": "D",
+      "explanation": "Without tree roots to hold the soil, rain washes the soil away, causing erosion and landslides.",
+      "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "e85c122a-5184-4eb8-b7cc-3ae133060732",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "Which practice helps to reduce air pollution in a city?",
+      "choices": [
+        "Burning rubbish in the open",
+        "Driving a car for very short trips",
+        "Using public transport or carpooling",
+        "Building factories without filters"
+      ],
+      "answer": "C",
+      "explanation": "Fewer vehicles on the road means less smoke and exhaust gases released into the air.",
+      "diagram": false
+    },
+    {
+      "id": "45",
+      "source": "ed701365-8b9b-4a63-980c-2e6e9841550a",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "Which step helps to maintain the balance in nature?",
+      "choices": [
+        "Draining swamps for housing",
+        "Replanting trees after logging",
+        "Throwing rubbish into rivers",
+        "Hunting endangered animals"
+      ],
+      "answer": "B",
+      "explanation": "Replanting trees (reforestation) restores habitats and helps keep the carbon and oxygen cycles in balance.",
+      "diagram": false
+    }
+  ]
+}

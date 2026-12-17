@@ -1,0 +1,471 @@
+{
+  "bot": "biology",
+  "chapter": "Form 5|3",
+  "questions": [
+    {
+      "id": "01",
+      "source": "7bb2b79d-fd1b-4dcc-8039-d288d369fa25",
+      "topic": "2.5 Compensation Point",
+      "question": "The diagram is a graph of carbon dioxide uptake against light intensity for a plant. The horizontal line shows its rate of respiration.\n\nWhat is point X?",
+      "choices": [
+        "The point of maximum photosynthesis",
+        "The compensation point",
+        "The point where respiration stops",
+        "The point where light becomes harmful"
+      ],
+      "answer": "B",
+      "explanation": "At X the rate of photosynthesis equals the rate of respiration. The light intensity at which this happens is the compensation point.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "7bb2b79d-fd1b-4dcc-8039-d288d369fa25",
+      "topic": "2.5 Compensation Point",
+      "question": "The diagram is a graph of carbon dioxide uptake against light intensity for a plant. The horizontal line shows its rate of respiration.\n\nWhat is true of the plant at light intensities lower than X?",
+      "choices": [
+        "Respiration is faster than photosynthesis, so stored food is used up",
+        "Photosynthesis is faster than respiration, so the plant grows",
+        "Photosynthesis and respiration have both stopped",
+        "The plant absorbs oxygen only through its roots"
+      ],
+      "answer": "A",
+      "explanation": "Below X the curve is below the respiration line, so the plant makes less food than it breaks down. It has to use its stored food, and cannot grow.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "7bb2b79d-fd1b-4dcc-8039-d288d369fa25",
+      "topic": "2.5 Compensation Point",
+      "question": "The diagram is a graph of carbon dioxide uptake against light intensity for a plant.\n\nAt high light intensities the curve levels off. What is the reason?",
+      "choices": [
+        "Light intensity is still the limiting factor",
+        "The plant has stopped respiring",
+        "The chlorophyll has been destroyed",
+        "Another factor, such as carbon dioxide concentration or temperature, limits the rate"
+      ],
+      "answer": "D",
+      "explanation": "On the plateau, extra light gives no increase in rate, so light is no longer limiting. Some other factor, usually carbon dioxide concentration or temperature, is now in short supply.",
+      "diagram": true
+    },
+    {
+      "id": "04",
+      "source": "7bb2b79d-fd1b-4dcc-8039-d288d369fa25",
+      "topic": "2.5 Compensation Point",
+      "question": "A plant is at its compensation point. What is the net exchange of gases between the plant and the air?",
+      "choices": [
+        "Net uptake of carbon dioxide and release of oxygen",
+        "Net uptake of oxygen and release of carbon dioxide",
+        "No net uptake or release of carbon dioxide or oxygen",
+        "Net release of both carbon dioxide and oxygen"
+      ],
+      "answer": "C",
+      "explanation": "At the compensation point all the carbon dioxide made by respiration is used in photosynthesis, and all the oxygen made by photosynthesis is used in respiration. There is no net gas exchange.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "7bb2b79d-fd1b-4dcc-8039-d288d369fa25",
+      "topic": "2.5 Compensation Point",
+      "question": "At which times of day does a plant in an open field usually reach its compensation point?",
+      "choices": [
+        "Midday only",
+        "Early morning and evening",
+        "Midnight only",
+        "At no time of day"
+      ],
+      "answer": "B",
+      "explanation": "Light is dim around dawn and dusk. At these times the rate of photosynthesis rises or falls through the same value as the rate of respiration.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "7bb2b79d-fd1b-4dcc-8039-d288d369fa25",
+      "topic": "2.5 Compensation Point",
+      "question": "What is meant by a limiting factor in photosynthesis?",
+      "choices": [
+        "The factor in shortest supply, which controls the rate of the process",
+        "The factor that is present in the largest amount",
+        "A factor that always stops photosynthesis completely",
+        "The product that is made by photosynthesis"
+      ],
+      "answer": "A",
+      "explanation": "When several factors affect a process, its rate is held back by the one in shortest supply. Increasing that factor raises the rate; increasing the others does not.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "b318ec91-d2ac-4b4e-9835-8891c50626d8",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "The diagram shows a plant with curled and distorted leaves caused by a lack of calcium.\n\nFor which process in the plant is calcium needed?",
+      "choices": [
+        "Forming the magnesium centre of chlorophyll",
+        "Making ATP in respiration",
+        "Opening the stomata",
+        "Forming the middle lamella and cell walls of new cells"
+      ],
+      "answer": "D",
+      "explanation": "Calcium forms calcium pectate in the middle lamella that cements new cell walls together. Without it new cells form badly, so young leaves grow curled and misshapen.",
+      "diagram": true
+    },
+    {
+      "id": "08",
+      "source": "b318ec91-d2ac-4b4e-9835-8891c50626d8",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "The diagram shows a plant with curled and distorted leaves caused by a lack of calcium.\n\nWhy do the symptoms of calcium deficiency appear first in the young leaves and growing tips?",
+      "choices": [
+        "Young leaves contain more chlorophyll",
+        "Calcium is used only in the roots",
+        "Calcium cannot be moved from older leaves to new growth",
+        "Young leaves have no stomata"
+      ],
+      "answer": "C",
+      "explanation": "Once calcium is fixed in cell walls it cannot be moved again. When the supply is low, new cells at the tips cannot get enough, so the young leaves show damage first.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "bda4458b-6ac2-4129-af0b-46805ad391d6",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "The diagram shows a leaf whose edges have turned yellow because of a nutrient deficiency.\n\nWhich is a function of the nutrient that is lacking?",
+      "choices": [
+        "It forms the centre of the chlorophyll molecule",
+        "It activates enzymes and helps open and close the stomata",
+        "It forms the middle lamella of cell walls",
+        "It is a component of ATP and nucleic acids"
+      ],
+      "answer": "B",
+      "explanation": "Yellowing along the leaf edges is a sign of potassium deficiency. Potassium activates many enzymes and its ions move in and out of guard cells to open and close stomata.",
+      "diagram": true
+    },
+    {
+      "id": "10",
+      "source": "bda4458b-6ac2-4129-af0b-46805ad391d6",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "The diagram shows a leaf whose edges have turned yellow because of potassium deficiency.\n\nWhich fertiliser should be added to the soil?",
+      "choices": [
+        "Potassium chloride",
+        "Urea",
+        "Calcium superphosphate",
+        "Ammonium sulphate"
+      ],
+      "answer": "A",
+      "explanation": "Potassium chloride supplies potassium. Urea and ammonium sulphate mainly supply nitrogen, and calcium superphosphate supplies phosphorus and calcium.",
+      "diagram": true
+    },
+    {
+      "id": "11",
+      "source": "17b80042-e66f-4142-829f-3c3340199439",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "Which of the following are all micronutrients for plants?",
+      "choices": [
+        "Nitrogen, phosphorus and potassium",
+        "Calcium, magnesium and sulphur",
+        "Iron, nitrogen and calcium",
+        "Boron, zinc and copper"
+      ],
+      "answer": "D",
+      "explanation": "Micronutrients such as boron, zinc, copper, iron, manganese and molybdenum are needed in very small amounts. Nitrogen, phosphorus, potassium, calcium, magnesium and sulphur are macronutrients.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "17b80042-e66f-4142-829f-3c3340199439",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "The youngest leaves of a plant turn yellow between the veins while the veins stay green. The plant has enough magnesium. Which micronutrient is most likely lacking?",
+      "choices": [
+        "Boron",
+        "Copper",
+        "Iron",
+        "Zinc"
+      ],
+      "answer": "C",
+      "explanation": "Iron is needed to make chlorophyll but cannot move easily in the plant, so the youngest leaves show yellowing between the veins first. Magnesium deficiency affects the older leaves first.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "17b80042-e66f-4142-829f-3c3340199439",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "Why are micronutrients needed by plants only in very small amounts?",
+      "choices": [
+        "They are only used once the plant is fully grown",
+        "They mostly act as parts of enzymes or activate enzymes, which are reused",
+        "They are made by the plant itself",
+        "They are only needed by the roots"
+      ],
+      "answer": "B",
+      "explanation": "Micronutrients are mainly cofactors or parts of enzymes. Enzymes are not used up, so a small amount of each micronutrient is enough. They are not major building materials like nitrogen.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "17b80042-e66f-4142-829f-3c3340199439",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "Which process in a plant requires boron?",
+      "choices": [
+        "Germination of pollen grains",
+        "Formation of the chlorophyll molecule centre",
+        "Opening of the stomata",
+        "Splitting of water in photolysis"
+      ],
+      "answer": "A",
+      "explanation": "Boron is needed for the germination of pollen grains, for cell division at the growing tips and for moving sugars. The centre of chlorophyll is magnesium.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "46cf2942-c7ac-4167-8f5e-7c50d5af2c39",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "Why do symptoms of magnesium deficiency appear first in the older leaves?",
+      "choices": [
+        "Older leaves need more magnesium than young leaves",
+        "Magnesium is fixed in the walls of older cells",
+        "Young leaves do not contain chlorophyll",
+        "Magnesium is mobile, so the plant moves it from older leaves to young growing leaves"
+      ],
+      "answer": "D",
+      "explanation": "Magnesium can be moved in the phloem. When it is scarce the plant takes it from older leaves to supply the new leaves, so chlorosis shows in the older leaves first.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "46cf2942-c7ac-4167-8f5e-7c50d5af2c39",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "A plant has stunted growth, and its older leaves turn pale yellow all over. Which nutrient is most likely lacking?",
+      "choices": [
+        "Calcium",
+        "Boron",
+        "Nitrogen",
+        "Iron"
+      ],
+      "answer": "C",
+      "explanation": "Nitrogen is needed to make proteins and chlorophyll. Without it growth is stunted and the older leaves turn yellow first because nitrogen is moved to new growth.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "46cf2942-c7ac-4167-8f5e-7c50d5af2c39",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "Besides nitrogen, which macronutrient is a component of some amino acids and proteins?",
+      "choices": [
+        "Potassium",
+        "Sulphur",
+        "Calcium",
+        "Magnesium"
+      ],
+      "answer": "B",
+      "explanation": "Sulphur is part of certain amino acids, so it is needed to make proteins. Potassium activates enzymes, calcium builds cell walls and magnesium is in chlorophyll.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "8edd3580-bb4f-45b8-bf1d-c3100b369519",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "Which of the following are functions of nitrogen in plants?\nI. Synthesis of proteins\nII. Synthesis of chlorophyll\nIII. Formation of the middle lamella\nIV. Synthesis of nucleic acids",
+      "choices": [
+        "I, II and IV only",
+        "I and III only",
+        "II and III only",
+        "III and IV only"
+      ],
+      "answer": "A",
+      "explanation": "Nitrogen is part of amino acids (proteins), chlorophyll and nucleic acids. The middle lamella is formed using calcium.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "8edd3580-bb4f-45b8-bf1d-c3100b369519",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "Which macronutrient is a component of ATP and nucleic acids and helps root development?",
+      "choices": [
+        "Potassium",
+        "Magnesium",
+        "Calcium",
+        "Phosphorus"
+      ],
+      "answer": "D",
+      "explanation": "Phosphorus is part of the phosphate groups in ATP, DNA and RNA, and of phospholipids in membranes. It is especially important for healthy root growth.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "a1a85489-a92a-4b60-8c1f-bb32c91d08ca",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "The older leaves of a plant develop red and purple patches, and the roots are poorly developed. Which nutrient is most likely lacking?",
+      "choices": [
+        "Calcium",
+        "Iron",
+        "Phosphorus",
+        "Boron"
+      ],
+      "answer": "C",
+      "explanation": "Red or purple colouring of older leaves together with poor root growth is a typical sign of phosphorus deficiency.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "a1a85489-a92a-4b60-8c1f-bb32c91d08ca",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "In a culture solution experiment, one set of seedlings is given a complete culture solution and each other set lacks one element. Why is the complete solution set included?",
+      "choices": [
+        "It provides extra nutrients to the other sets",
+        "It acts as a control to compare against the other sets",
+        "It prevents algae from growing",
+        "It supplies oxygen to the roots"
+      ],
+      "answer": "B",
+      "explanation": "The set with all the nutrients shows normal growth. Comparing each deficient set with it shows the effect of lacking that one element.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "a1a85489-a92a-4b60-8c1f-bb32c91d08ca",
+      "topic": "3.2 Organ for Water and Mineral Salts Uptake",
+      "question": "In a culture solution experiment, air is bubbled through the solutions. Why?",
+      "choices": [
+        "To supply oxygen for root respiration so the roots can take up minerals by active transport",
+        "To supply carbon dioxide for photosynthesis in the roots",
+        "To keep the solution cool",
+        "To stop the seedlings from absorbing too much water"
+      ],
+      "answer": "A",
+      "explanation": "Roots absorb mineral ions by active transport, which needs energy from aerobic respiration. Bubbling air supplies the oxygen the root cells need.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "8edd3580-bb4f-45b8-bf1d-c3100b369519",
+      "topic": "3.2 Organ for Water and Mineral Salts Uptake",
+      "question": "How do root hairs absorb water from the soil?",
+      "choices": [
+        "By active transport, using energy from respiration",
+        "By osmosis, because the cell sap has a higher water potential than the soil water",
+        "By diffusion of water vapour through the cuticle",
+        "By osmosis, because the cell sap has a lower water potential than the soil water"
+      ],
+      "answer": "D",
+      "explanation": "Root hair cell sap contains dissolved sugars and ions, giving it a lower water potential than soil water. Water therefore moves into the root hair by osmosis.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "8edd3580-bb4f-45b8-bf1d-c3100b369519",
+      "topic": "3.2 Organ for Water and Mineral Salts Uptake",
+      "question": "Plants growing in waterlogged soil absorb fewer mineral ions. What is the reason?",
+      "choices": [
+        "There is too much oxygen in the soil",
+        "The minerals evaporate from wet soil",
+        "There is little oxygen in the soil, so the roots cannot respire enough for active transport",
+        "Root hairs cannot absorb ions by osmosis"
+      ],
+      "answer": "C",
+      "explanation": "Water fills the air spaces in waterlogged soil, so roots are short of oxygen. Less aerobic respiration means less energy for the active transport of mineral ions.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "8edd3580-bb4f-45b8-bf1d-c3100b369519",
+      "topic": "3.2 Organ for Water and Mineral Salts Uptake",
+      "question": "In which order does water pass through the tissues of a root to reach the xylem?",
+      "choices": [
+        "Root hair, endodermis, cortex, xylem",
+        "Root hair, cortex, endodermis, xylem",
+        "Cortex, root hair, xylem, endodermis",
+        "Endodermis, cortex, root hair, xylem"
+      ],
+      "answer": "B",
+      "explanation": "Water enters the root hair, moves across the cortex cells, passes through the endodermis and then enters the xylem in the centre of the root.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "8edd3580-bb4f-45b8-bf1d-c3100b369519",
+      "topic": "3.2 Organ for Water and Mineral Salts Uptake",
+      "question": "Which is an adaptation of root hair cells for absorbing water and mineral salts?",
+      "choices": [
+        "They are long and thin with a large surface area and no cuticle",
+        "They have a thick waxy cuticle",
+        "They contain many chloroplasts",
+        "They have thick, lignified walls"
+      ],
+      "answer": "A",
+      "explanation": "Long, thin root hairs give a huge surface area in contact with soil water. With thin walls and no cuticle, water and ions pass in easily.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "a1a85489-a92a-4b60-8c1f-bb32c91d08ca",
+      "topic": "3.3 Diversity in Plant Nutrition",
+      "question": "Dodder (Cuscuta) has no chlorophyll and wraps around other plants. How does it obtain its nutrients?",
+      "choices": [
+        "It photosynthesises using its yellow stem",
+        "It traps and digests insects",
+        "It absorbs nutrients only from rainwater",
+        "Its haustoria grow into the host's xylem and phloem to absorb water and food"
+      ],
+      "answer": "D",
+      "explanation": "Dodder is a parasitic plant. It sends haustoria into the host's vascular tissue and takes water, minerals and organic food from it, harming the host.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "a1a85489-a92a-4b60-8c1f-bb32c91d08ca",
+      "topic": "3.3 Diversity in Plant Nutrition",
+      "question": "A staghorn fern grows on the branch of a tall tree. Which statement about this fern is correct?",
+      "choices": [
+        "It is a parasite that absorbs food from the tree's phloem",
+        "It is a carnivorous plant that traps insects",
+        "It is an epiphyte that uses the tree only for support to reach more light",
+        "It has no chlorophyll"
+      ],
+      "answer": "C",
+      "explanation": "Epiphytes grow on other plants to get closer to the light, but they make their own food and do not take nutrients from the host tree.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "a1a85489-a92a-4b60-8c1f-bb32c91d08ca",
+      "topic": "3.3 Diversity in Plant Nutrition",
+      "question": "Pitcher plants (Nepenthes) trap and digest insects. Why do they do this?",
+      "choices": [
+        "To obtain glucose, because they cannot photosynthesise",
+        "To obtain nitrogen, because they grow in soil that is poor in nitrogen",
+        "To obtain water, because they have no roots",
+        "To obtain oxygen for respiration"
+      ],
+      "answer": "B",
+      "explanation": "Pitcher plants have chlorophyll and make their own glucose. They grow in poor, acidic soils, so they digest insects to get nitrogen compounds such as amino acids.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "8edd3580-bb4f-45b8-bf1d-c3100b369519",
+      "topic": "3.3 Diversity in Plant Nutrition",
+      "question": "Mistletoe has green leaves but its roots grow into the branches of a host tree. What does it obtain from the host?",
+      "choices": [
+        "Water and mineral salts from the host's xylem",
+        "Glucose from the host's phloem only",
+        "Carbon dioxide from the host's leaves",
+        "Nothing, as it uses the host only for support"
+      ],
+      "answer": "A",
+      "explanation": "Mistletoe is a semi-parasite. It can photosynthesise because it has chlorophyll, but it takes water and mineral salts from the host's xylem through its haustoria.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "46cf2942-c7ac-4167-8f5e-7c50d5af2c39",
+      "topic": "3.1 Main Inorganic Nutrients",
+      "question": "A gardener sees yellowing between the veins of the older leaves of her plants. Which fertiliser would correct this problem?",
+      "choices": [
+        "One containing calcium only",
+        "One containing boron only",
+        "One containing chlorine",
+        "One containing magnesium"
+      ],
+      "answer": "D",
+      "explanation": "Yellowing between the veins of older leaves is a sign of magnesium deficiency. Magnesium is needed to make chlorophyll and is moved from old leaves to new ones when in short supply.",
+      "diagram": false
+    }
+  ]
+}

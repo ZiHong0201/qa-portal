@@ -1,0 +1,546 @@
+{
+  "bot": "biology",
+  "chapter": "Form 4|2",
+  "questions": [
+    {
+      "id": "01",
+      "source": "cfe6b300-c7e6-4f37-be1c-9fe19383f64b",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "The diagram shows a cell component.\n\nWhat is this component?",
+      "choices": [
+        "Mitochondrion",
+        "Chloroplast",
+        "Golgi apparatus",
+        "Rough endoplasmic reticulum"
+      ],
+      "answer": "A",
+      "explanation": "It is a sausage-shaped organelle whose inner membrane is folded into cristae, which is a mitochondrion. A chloroplast has stacks of grana instead.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "cfe6b300-c7e6-4f37-be1c-9fe19383f64b",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "The diagram shows a cell component.\n\nWhich process takes place in this component?",
+      "choices": [
+        "Photosynthesis to make glucose",
+        "Cellular respiration to release energy",
+        "Protein synthesis",
+        "Packaging of proteins into vesicles"
+      ],
+      "answer": "B",
+      "explanation": "The component is a mitochondrion, the site of aerobic cellular respiration, which releases energy as ATP.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "cfe6b300-c7e6-4f37-be1c-9fe19383f64b",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "The diagram shows a cell component.\n\nWhich cell has a large number of these components?",
+      "choices": [
+        "Mature red blood cell",
+        "Cork cell",
+        "Muscle cell",
+        "Onion epidermal cell"
+      ],
+      "answer": "C",
+      "explanation": "The component is a mitochondrion. Muscle cells need a lot of energy for contraction, so they have many mitochondria. Mature red blood cells have none.",
+      "diagram": true
+    },
+    {
+      "id": "04",
+      "source": "a6ae1b92-fc4e-4527-ade6-b9ee16322a5b",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "Which cell component is not bounded by a membrane?",
+      "choices": [
+        "Nucleus",
+        "Lysosome",
+        "Golgi apparatus",
+        "Ribosome"
+      ],
+      "answer": "D",
+      "explanation": "A ribosome is made of RNA and protein with no membrane. The nucleus has a double membrane, and lysosomes and the Golgi apparatus have single membranes.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "a6ae1b92-fc4e-4527-ade6-b9ee16322a5b",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "Which structure is found in plant cells but not in animal cells?",
+      "choices": [
+        "Cell wall",
+        "Ribosome",
+        "Mitochondrion",
+        "Plasma membrane"
+      ],
+      "answer": "A",
+      "explanation": "Plant cells have a cellulose cell wall outside the plasma membrane. Animal cells have no cell wall.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "a6ae1b92-fc4e-4527-ade6-b9ee16322a5b",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "Which structure is normally present in an animal cell but absent from a plant cell?",
+      "choices": [
+        "Mitochondrion",
+        "Centriole",
+        "Nucleus",
+        "Golgi apparatus"
+      ],
+      "answer": "B",
+      "explanation": "Centrioles are found in animal cells and help in cell division. Most plant cells do not have them.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "be737cdb-2a55-415a-8f8c-44168eff89ed",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "What is the function of the chloroplast?",
+      "choices": [
+        "Releases energy through respiration",
+        "Controls all the activities of the cell",
+        "Absorbs light energy for photosynthesis",
+        "Digests worn-out organelles"
+      ],
+      "answer": "C",
+      "explanation": "Chloroplasts contain chlorophyll, which absorbs light energy used to make glucose in photosynthesis.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "be737cdb-2a55-415a-8f8c-44168eff89ed",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "Which cell component contains chromosomes and controls all the activities of the cell?",
+      "choices": [
+        "Vacuole",
+        "Ribosome",
+        "Lysosome",
+        "Nucleus"
+      ],
+      "answer": "D",
+      "explanation": "The nucleus holds the genetic material (DNA in chromosomes), which controls the cell's activities.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "be737cdb-2a55-415a-8f8c-44168eff89ed",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "Which organelle contains hydrolytic enzymes that break down worn-out organelles?",
+      "choices": [
+        "Lysosome",
+        "Ribosome",
+        "Chloroplast",
+        "Smooth endoplasmic reticulum"
+      ],
+      "answer": "A",
+      "explanation": "Lysosomes are membrane-bound sacs of hydrolytic (digestive) enzymes that digest worn-out organelles and engulfed particles.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "be737cdb-2a55-415a-8f8c-44168eff89ed",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "Liver cells break down drugs and toxins and make lipids. Which organelle is abundant in liver cells?",
+      "choices": [
+        "Chloroplast",
+        "Smooth endoplasmic reticulum",
+        "Contractile vacuole",
+        "Centriole"
+      ],
+      "answer": "B",
+      "explanation": "The smooth endoplasmic reticulum synthesises lipids and detoxifies drugs and poisons, so liver cells have a lot of it.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "be737cdb-2a55-415a-8f8c-44168eff89ed",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "What is the function of the large central vacuole in a plant cell?",
+      "choices": [
+        "Produces proteins for the cell",
+        "Controls the movement of substances into the cell",
+        "Stores cell sap and keeps the cell turgid",
+        "Carries out photosynthesis"
+      ],
+      "answer": "C",
+      "explanation": "The central vacuole is filled with cell sap. When it is full of water it presses the cytoplasm against the cell wall, keeping the cell turgid and the plant firm.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "be737cdb-2a55-415a-8f8c-44168eff89ed",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "Which statement about the plant cell wall is correct?",
+      "choices": [
+        "It is made of phospholipids and is selectively permeable",
+        "It is made of protein and controls what enters the cell",
+        "It is found inside the plasma membrane",
+        "It is made of cellulose and is fully permeable"
+      ],
+      "answer": "D",
+      "explanation": "The cell wall is a rigid layer of cellulose outside the plasma membrane. It gives shape and support and lets all substances through.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "a9904fba-1e1d-4191-a80c-be3ba7a042ef",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "Ribosomes are attached to the surface of which structure?",
+      "choices": [
+        "Rough endoplasmic reticulum",
+        "Smooth endoplasmic reticulum",
+        "Golgi apparatus",
+        "Mitochondrion"
+      ],
+      "answer": "A",
+      "explanation": "The rough endoplasmic reticulum looks rough because ribosomes are attached to it. The proteins made there are transported through its channels.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "a9904fba-1e1d-4191-a80c-be3ba7a042ef",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "What is the function of the Golgi apparatus?",
+      "choices": [
+        "Synthesises proteins from amino acids",
+        "Modifies, packs and sorts proteins into vesicles",
+        "Releases energy from glucose",
+        "Stores water and dissolved salts"
+      ],
+      "answer": "B",
+      "explanation": "The Golgi apparatus receives proteins from the rough ER, modifies them (for example adds carbohydrates) and packs them into vesicles for transport.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "a9904fba-1e1d-4191-a80c-be3ba7a042ef",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "Which sequence shows the path taken by an enzyme from where it is made until it leaves the cell?",
+      "choices": [
+        "Golgi apparatus → ribosome → rough endoplasmic reticulum → secretory vesicle → plasma membrane",
+        "Ribosome → Golgi apparatus → smooth endoplasmic reticulum → lysosome → plasma membrane",
+        "Ribosome → rough endoplasmic reticulum → Golgi apparatus → secretory vesicle → plasma membrane",
+        "Nucleus → secretory vesicle → Golgi apparatus → ribosome → plasma membrane"
+      ],
+      "answer": "C",
+      "explanation": "The protein is made on ribosomes, carried by the rough ER to the Golgi apparatus, packed into secretory vesicles and released by exocytosis at the plasma membrane.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "a9904fba-1e1d-4191-a80c-be3ba7a042ef",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "Which cell would have a well-developed Golgi apparatus?",
+      "choices": [
+        "A mature red blood cell",
+        "A dead cork cell",
+        "A sperm cell",
+        "A pancreatic cell that secretes digestive enzymes"
+      ],
+      "answer": "D",
+      "explanation": "Cells that secrete a lot of protein, such as enzyme-producing pancreatic cells, need many Golgi apparatus to pack the enzymes for secretion.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "a6ae1b92-fc4e-4527-ade6-b9ee16322a5b",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "Which part of a light microscope controls the amount of light reaching the specimen?",
+      "choices": [
+        "Diaphragm",
+        "Fine adjustment knob",
+        "Eyepiece",
+        "Stage clip"
+      ],
+      "answer": "A",
+      "explanation": "The diaphragm opens and closes to let more or less light pass up through the specimen.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "a6ae1b92-fc4e-4527-ade6-b9ee16322a5b",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "A specimen is viewed with a ×10 eyepiece and a ×40 objective lens. What is the total magnification?",
+      "choices": [
+        "×50",
+        "×400",
+        "×40",
+        "×4000"
+      ],
+      "answer": "B",
+      "explanation": "Total magnification = eyepiece × objective = 10 × 40 = ×400.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "a6ae1b92-fc4e-4527-ade6-b9ee16322a5b",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "When preparing a slide of onion epidermis, why is the cover slip lowered slowly at an angle?",
+      "choices": [
+        "To spread the stain evenly",
+        "To stop the specimen from drying in the light",
+        "To prevent air bubbles from being trapped",
+        "To kill the cells"
+      ],
+      "answer": "C",
+      "explanation": "Lowering the cover slip from one side pushes the air out, so no air bubbles block the view of the cells.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "a6ae1b92-fc4e-4527-ade6-b9ee16322a5b",
+      "topic": "2.1 Cell Structure and Function",
+      "question": "When a slide is first viewed under a light microscope, which objective lens should be used?",
+      "choices": [
+        "High-power objective lens",
+        "Oil-immersion lens",
+        "Any lens, because they all focus the same way",
+        "Low-power objective lens"
+      ],
+      "answer": "D",
+      "explanation": "The low-power lens gives a wider field of view, making it easier to find and focus the specimen before switching to higher power.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "c31f99c9-2ccc-4d35-8c7c-3a49934d0d21",
+      "topic": "2.2 Living Processes in Unicellular Organisms",
+      "question": "The diagram shows a unicellular organism.\n\nWhat is this organism?",
+      "choices": [
+        "Amoeba sp.",
+        "Paramecium sp.",
+        "Euglena sp.",
+        "Chlamydomonas sp."
+      ],
+      "answer": "A",
+      "explanation": "The organism has an irregular shape with many finger-like pseudopodia and no cilia, flagellum or chloroplasts, so it is Amoeba sp.",
+      "diagram": true
+    },
+    {
+      "id": "22",
+      "source": "c31f99c9-2ccc-4d35-8c7c-3a49934d0d21",
+      "topic": "2.2 Living Processes in Unicellular Organisms",
+      "question": "The diagram shows a unicellular organism.\n\nHow does this organism move?",
+      "choices": [
+        "By beating cilia",
+        "By extending pseudopodia",
+        "By lashing a flagellum",
+        "By contracting muscle fibres"
+      ],
+      "answer": "B",
+      "explanation": "The organism is Amoeba sp. Its cytoplasm flows into projections called pseudopodia, pulling the cell along.",
+      "diagram": true
+    },
+    {
+      "id": "23",
+      "source": "c31f99c9-2ccc-4d35-8c7c-3a49934d0d21",
+      "topic": "2.2 Living Processes in Unicellular Organisms",
+      "question": "The diagram shows a unicellular organism.\n\nHow does this organism take in food particles?",
+      "choices": [
+        "It sweeps food into an oral groove with cilia",
+        "It makes food by photosynthesis",
+        "Its pseudopodia surround the food, forming a food vacuole",
+        "It absorbs food through a mouth"
+      ],
+      "answer": "C",
+      "explanation": "Amoeba sp. feeds by phagocytosis: pseudopodia flow around the food and enclose it in a food vacuole, where it is digested.",
+      "diagram": true
+    },
+    {
+      "id": "24",
+      "source": "c31f99c9-2ccc-4d35-8c7c-3a49934d0d21",
+      "topic": "2.2 Living Processes in Unicellular Organisms",
+      "question": "The diagram shows a unicellular organism.\n\nHow does this organism reproduce when conditions are favourable?",
+      "choices": [
+        "Conjugation",
+        "Spore formation",
+        "Budding",
+        "Binary fission"
+      ],
+      "answer": "D",
+      "explanation": "Amoeba sp. reproduces asexually by binary fission, dividing into two identical daughter cells, when conditions are favourable.",
+      "diagram": true
+    },
+    {
+      "id": "25",
+      "source": "c31f99c9-2ccc-4d35-8c7c-3a49934d0d21",
+      "topic": "2.2 Living Processes in Unicellular Organisms",
+      "question": "Which structure does Paramecium sp. use to move?",
+      "choices": [
+        "Cilia",
+        "Pseudopodia",
+        "Flagellum",
+        "Contractile vacuole"
+      ],
+      "answer": "A",
+      "explanation": "Paramecium sp. is covered in cilia, which beat rhythmically to move it through the water.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "c31f99c9-2ccc-4d35-8c7c-3a49934d0d21",
+      "topic": "2.2 Living Processes in Unicellular Organisms",
+      "question": "How does Paramecium sp. reproduce when conditions are unfavourable?",
+      "choices": [
+        "Binary fission",
+        "Conjugation",
+        "Budding",
+        "Fragmentation"
+      ],
+      "answer": "B",
+      "explanation": "In unfavourable conditions Paramecium sp. reproduces sexually by conjugation, exchanging genetic material with another cell. Binary fission is used in favourable conditions.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "c31f99c9-2ccc-4d35-8c7c-3a49934d0d21",
+      "topic": "2.2 Living Processes in Unicellular Organisms",
+      "question": "How does a unicellular organism living in pond water get rid of carbon dioxide?",
+      "choices": [
+        "Through a contractile vacuole",
+        "Through a special excretory pore",
+        "By diffusion across its plasma membrane",
+        "By active transport using cilia"
+      ],
+      "answer": "C",
+      "explanation": "A single cell has a large surface area to volume ratio, so carbon dioxide simply diffuses out across the plasma membrane into the water.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "a6ae1b92-fc4e-4527-ade6-b9ee16322a5b",
+      "topic": "2.3 Living Processes in Multicellular Organisms",
+      "question": "A mature human red blood cell has no nucleus. How does this help its function?",
+      "choices": [
+        "It lets the cell divide faster",
+        "It allows the cell to produce more energy",
+        "It helps the cell fight bacteria",
+        "It leaves more space for haemoglobin to carry oxygen"
+      ],
+      "answer": "D",
+      "explanation": "Without a nucleus the cell can hold more haemoglobin, so it carries more oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "be737cdb-2a55-415a-8f8c-44168eff89ed",
+      "topic": "2.3 Living Processes in Multicellular Organisms",
+      "question": "A root hair cell has a long, thin projection. What is the advantage of this?",
+      "choices": [
+        "It increases the surface area for absorbing water and mineral salts",
+        "It helps the cell carry out photosynthesis",
+        "It anchors the plant firmly to the soil",
+        "It stores food for the plant"
+      ],
+      "answer": "A",
+      "explanation": "The long extension gives a large surface area in contact with the soil water, so more water and minerals are absorbed.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "be737cdb-2a55-415a-8f8c-44168eff89ed",
+      "topic": "2.3 Living Processes in Multicellular Organisms",
+      "question": "What is the function of guard cells in a leaf?",
+      "choices": [
+        "Transport water from the roots",
+        "Control the opening and closing of the stoma",
+        "Carry sugar to other parts of the plant",
+        "Protect the leaf from insects"
+      ],
+      "answer": "B",
+      "explanation": "A pair of guard cells surrounds each stoma. Changes in their turgidity open or close the stoma.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "a9904fba-1e1d-4191-a80c-be3ba7a042ef",
+      "topic": "2.4 Levels of Organisation in Multicellular Organisms",
+      "question": "Which shows the correct order of organisation in a multicellular organism, from simplest to most complex?",
+      "choices": [
+        "Tissue → cell → organ → system → organism",
+        "Cell → organ → tissue → system → organism",
+        "Cell → tissue → organ → system → organism",
+        "Organism → system → organ → tissue → cell"
+      ],
+      "answer": "C",
+      "explanation": "Similar cells form tissues, tissues form organs, organs work together in systems, and systems make up the organism.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "a9904fba-1e1d-4191-a80c-be3ba7a042ef",
+      "topic": "2.4 Levels of Organisation in Multicellular Organisms",
+      "question": "What is a tissue?",
+      "choices": [
+        "A group of different organs working together",
+        "A single cell that carries out all life processes",
+        "A structure inside a cell with a specific function",
+        "A group of similar cells that carry out the same function"
+      ],
+      "answer": "D",
+      "explanation": "A tissue is a group of cells of the same type working together, such as muscle tissue.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "be737cdb-2a55-415a-8f8c-44168eff89ed",
+      "topic": "2.4 Levels of Organisation in Multicellular Organisms",
+      "question": "Which of the following is an organ?",
+      "choices": [
+        "Leaf",
+        "Xylem",
+        "Guard cell",
+        "Epidermis"
+      ],
+      "answer": "A",
+      "explanation": "A leaf is made of several tissues (epidermis, mesophyll, xylem, phloem) working together, so it is an organ. Xylem and epidermis are tissues, and a guard cell is a single cell.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "a6ae1b92-fc4e-4527-ade6-b9ee16322a5b",
+      "topic": "2.4 Levels of Organisation in Multicellular Organisms",
+      "question": "Which animal tissue covers the body surface and lines the internal organs?",
+      "choices": [
+        "Muscle tissue",
+        "Epithelial tissue",
+        "Nerve tissue",
+        "Connective tissue"
+      ],
+      "answer": "B",
+      "explanation": "Epithelial tissue forms the outer layer of the skin and lines organs such as the digestive tract.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "be737cdb-2a55-415a-8f8c-44168eff89ed",
+      "topic": "2.4 Levels of Organisation in Multicellular Organisms",
+      "question": "Which plant tissue is found at the tips of roots and shoots, where cells divide actively?",
+      "choices": [
+        "Xylem tissue",
+        "Epidermal tissue",
+        "Meristematic tissue",
+        "Phloem tissue"
+      ],
+      "answer": "C",
+      "explanation": "Meristematic tissue consists of small cells that divide actively by mitosis, so the plant grows at its root and shoot tips.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "a9904fba-1e1d-4191-a80c-be3ba7a042ef",
+      "topic": "2.4 Levels of Organisation in Multicellular Organisms",
+      "question": "The heart, blood vessels and blood work together to transport substances. Which level of organisation do they form?",
+      "choices": [
+        "Tissue",
+        "Organ",
+        "Cell",
+        "System"
+      ],
+      "answer": "D",
+      "explanation": "Several organs and tissues working together for one function form a system, here the circulatory system.",
+      "diagram": false
+    }
+  ]
+}

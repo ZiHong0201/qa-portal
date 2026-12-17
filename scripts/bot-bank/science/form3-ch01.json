@@ -1,0 +1,621 @@
+{
+  "bot": "science",
+  "chapter": "Form 3|1",
+  "questions": [
+    {
+      "id": "01",
+      "source": "b788b864-fe84-4fe8-91c6-eb2f7d659a62",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "The diagram shows the eye of a student looking at a distant object. X is the point where the light rays meet.\n\nWhich defect of sight does the student have?",
+      "choices": [
+        "Short-sightedness",
+        "Long-sightedness",
+        "Astigmatism",
+        "Colour blindness"
+      ],
+      "answer": "A",
+      "explanation": "Light from a far object is focused at X, in front of the retina, so the image on the retina is blurred. This is short-sightedness.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "b788b864-fe84-4fe8-91c6-eb2f7d659a62",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "The diagram shows the eye of a student looking at a distant object. X is the point where the light rays meet.\n\nWhat is a possible cause of the student's defect of sight?",
+      "choices": [
+        "The eyeball is too long",
+        "The eyeball is too short",
+        "The eye lens is too thin",
+        "The cornea has an uneven curvature"
+      ],
+      "answer": "A",
+      "explanation": "The image forms in front of the retina, which happens when the eyeball is too long or the eye lens is too thick. A short eyeball or thin lens causes long-sightedness instead.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "b788b864-fe84-4fe8-91c6-eb2f7d659a62",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "The diagram shows the eye of a student looking at a distant object. X is the point where the light rays meet.\n\nHow do the student's spectacles help the image to form on the retina?",
+      "choices": [
+        "A concave lens diverges the light rays before they enter the eye",
+        "A convex lens converges the light rays before they enter the eye",
+        "A concave lens converges the light rays before they enter the eye",
+        "A cylindrical lens corrects the uneven curvature of the cornea"
+      ],
+      "answer": "A",
+      "explanation": "The rays meet too early, at X. A concave lens spreads (diverges) the rays slightly so they meet further back, on the retina.",
+      "diagram": true
+    },
+    {
+      "id": "04",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "Which organs make up the central nervous system?",
+      "choices": [
+        "Brain and spinal cord",
+        "Brain and cranial nerves",
+        "Spinal cord and spinal nerves",
+        "Cranial nerves and spinal nerves"
+      ],
+      "answer": "A",
+      "explanation": "The central nervous system consists of the brain and the spinal cord. The cranial and spinal nerves form the peripheral nervous system.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "What does the peripheral nervous system consist of?",
+      "choices": [
+        "Nerves that branch out from the brain and spinal cord",
+        "The cerebrum and the cerebellum",
+        "The brain and the spinal cord",
+        "The medulla oblongata only"
+      ],
+      "answer": "A",
+      "explanation": "The peripheral nervous system is made up of the cranial and spinal nerves that link the central nervous system to all parts of the body.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "What is the function of a sensory neurone?",
+      "choices": [
+        "To carry nerve impulses from receptors to the central nervous system",
+        "To carry nerve impulses from the central nervous system to effectors",
+        "To contract and produce movement",
+        "To connect two motor neurones in a muscle"
+      ],
+      "answer": "A",
+      "explanation": "Sensory neurones carry impulses from receptors in the sense organs to the brain or spinal cord. Motor neurones carry impulses the other way, to effectors.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "Which neurone carries nerve impulses from the central nervous system to the muscles?",
+      "choices": [
+        "Motor neurone",
+        "Sensory neurone",
+        "Relay neurone",
+        "Optic neurone"
+      ],
+      "answer": "A",
+      "explanation": "Motor neurones carry impulses from the brain or spinal cord to effectors such as muscles and glands, which then produce a response.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "Which of the following is an involuntary action?",
+      "choices": [
+        "Heartbeat",
+        "Writing a letter",
+        "Kicking a ball",
+        "Talking to a friend"
+      ],
+      "answer": "A",
+      "explanation": "An involuntary action happens without conscious control, like the heartbeat. Writing, kicking and talking are voluntary actions controlled by the cerebrum.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "Which part of the brain controls breathing and the heartbeat?",
+      "choices": [
+        "Medulla oblongata",
+        "Cerebrum",
+        "Cerebellum",
+        "Spinal cord"
+      ],
+      "answer": "A",
+      "explanation": "The medulla oblongata controls involuntary actions such as breathing, heartbeat and blood pressure.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "00b6b792-ff4d-44f6-a99e-76645d38604f",
+      "topic": "1.1 Human Nervous System",
+      "question": "A gymnast walks steadily along a narrow beam. Which part of the brain coordinates her muscle movements and body balance?",
+      "choices": [
+        "Cerebellum",
+        "Cerebrum",
+        "Medulla oblongata",
+        "Spinal cord"
+      ],
+      "answer": "A",
+      "explanation": "The cerebellum coordinates muscular movements and helps to keep the body balanced.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "Which statement about voluntary actions is correct?",
+      "choices": [
+        "They are done consciously and are controlled by the cerebrum",
+        "They happen automatically without the person thinking",
+        "They are controlled only by the spinal cord",
+        "They include sneezing and blinking when dust enters the eye"
+      ],
+      "answer": "A",
+      "explanation": "Voluntary actions are done on purpose and are controlled by the cerebrum. Sneezing and blinking at dust are involuntary reflex actions.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "Aiman touches a hot pot and pulls his hand away immediately. Which is the correct pathway of the nerve impulse in this reflex action?",
+      "choices": [
+        "Receptor → sensory neurone → relay neurone in spinal cord → motor neurone → effector",
+        "Receptor → motor neurone → relay neurone in spinal cord → sensory neurone → effector",
+        "Effector → sensory neurone → brain → motor neurone → receptor",
+        "Receptor → relay neurone → sensory neurone → motor neurone → effector"
+      ],
+      "answer": "A",
+      "explanation": "In a reflex arc the impulse goes from the receptor through the sensory neurone to a relay neurone in the spinal cord, then through the motor neurone to the effector (arm muscle).",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "A doctor taps just below a patient's knee and the leg kicks forward. Which part of the nervous system coordinates this response?",
+      "choices": [
+        "Spinal cord",
+        "Cerebrum",
+        "Cerebellum",
+        "Optic nerve"
+      ],
+      "answer": "A",
+      "explanation": "The knee-jerk is a reflex action. It is coordinated by the spinal cord, without the brain needing to think about it first.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "Why are reflex actions important to humans?",
+      "choices": [
+        "They are fast responses that protect the body from danger",
+        "They allow us to learn new skills",
+        "They let the brain think carefully before responding",
+        "They control the speed of digestion only"
+      ],
+      "answer": "A",
+      "explanation": "Reflex actions are quick and automatic, so the body can react to danger such as heat or sharp objects before injury becomes serious.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "97592e2a-9c95-4966-bd24-5db3aa3649af",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Mei Ling hears her name being called and turns her head. Which shows the correct pathway from stimulus to response?",
+      "choices": [
+        "Stimulus → receptor → sensory nerve → brain → motor nerve → effector → response",
+        "Stimulus → effector → motor nerve → brain → sensory nerve → receptor → response",
+        "Stimulus → receptor → motor nerve → brain → sensory nerve → effector → response",
+        "Stimulus → brain → receptor → sensory nerve → effector → motor nerve → response"
+      ],
+      "answer": "A",
+      "explanation": "The receptor (in the ear) detects the stimulus, the sensory nerve carries impulses to the brain, and the motor nerve carries impulses to the effector (neck muscles) to produce the response.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "7aedb4ce-baac-47bb-ae99-857202e29b38",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Which part of the eye is the transparent front layer that refracts light into the eye?",
+      "choices": [
+        "Cornea",
+        "Sclera",
+        "Choroid",
+        "Iris"
+      ],
+      "answer": "A",
+      "explanation": "The cornea is the transparent front part of the sclera. It refracts light and directs it into the eye.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "7aedb4ce-baac-47bb-ae99-857202e29b38",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Hafiz walks from bright sunlight into a dark cinema. What happens to his pupils?",
+      "choices": [
+        "They become larger to let more light into the eye",
+        "They become smaller to let more light into the eye",
+        "They become larger to let less light into the eye",
+        "They become smaller to let less light into the eye"
+      ],
+      "answer": "A",
+      "explanation": "In dim light the iris adjusts so that the pupil widens, allowing more light to enter the eye.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "9267cea1-2e9c-4976-bd47-4330094cf6d6",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Which part of the eye carries nerve impulses from the retina to the brain?",
+      "choices": [
+        "Optic nerve",
+        "Auditory nerve",
+        "Ciliary muscle",
+        "Suspensory ligament"
+      ],
+      "answer": "A",
+      "explanation": "The optic nerve carries impulses from the photoreceptors in the retina to the brain to be interpreted.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "9507dfaf-4659-4aa3-a9f4-ba07ad6c08c3",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Which part of the eye is a jelly-like substance that maintains the shape of the eyeball and helps to focus light onto the retina?",
+      "choices": [
+        "Vitreous humour",
+        "Aqueous humour",
+        "Conjunctiva",
+        "Choroid"
+      ],
+      "answer": "A",
+      "explanation": "The vitreous humour is the jelly-like substance behind the lens. It keeps the eyeball in shape and refracts light onto the retina. The aqueous humour is a watery liquid in front of the lens.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "1019fe00-d685-4b85-83c9-421254eaf8b9",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Which part of the eye is the tough white outer layer that protects the eyeball and maintains its shape?",
+      "choices": [
+        "Sclera",
+        "Choroid",
+        "Retina",
+        "Iris"
+      ],
+      "answer": "A",
+      "explanation": "The sclera is the tough white outermost layer that protects the inner parts and keeps the eyeball in shape.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "e6301217-b7a5-405c-b670-a3556fcd8700",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Puan Aminah can see the road signs far away clearly but has to hold her newspaper at arm's length to read it. Which lens should her spectacles have?",
+      "choices": [
+        "Convex lens",
+        "Concave lens",
+        "Cylindrical lens",
+        "Plane glass"
+      ],
+      "answer": "A",
+      "explanation": "She cannot see near objects clearly, so she is long-sighted. A convex lens converges the light so the image of a near object forms on the retina.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "e916afde-2b13-425c-986a-3ceef2df197d",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "A boy cannot tell the difference between red and green colours. Which cells in his retina are not working properly?",
+      "choices": [
+        "Cone cells",
+        "Rod cells",
+        "Nerve cells of the optic nerve",
+        "Cells of the choroid"
+      ],
+      "answer": "A",
+      "explanation": "Cone cells detect colour in bright light. A defect in the cone cells causes colour blindness. Rod cells only detect light intensity.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "fdc93945-efe8-4414-9899-6223ad91ae91",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "The image formed on the retina is inverted, yet we see objects the right way up. Which part of the body interprets the image so that it is seen upright?",
+      "choices": [
+        "Cerebrum",
+        "Cerebellum",
+        "Retina",
+        "Eye lens"
+      ],
+      "answer": "A",
+      "explanation": "Nerve impulses from the retina go to the cerebrum, which interprets the image as upright and of the correct size.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "1c409a8b-8c68-48f7-a408-6d1f323c1f36",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Lina closes her left eye and stares with her right eye at a cross drawn on a card. A dot is drawn beside the cross. As she moves the card slowly towards her face, the dot disappears at one position. Why?",
+      "choices": [
+        "The image of the dot falls on the blind spot",
+        "The image of the dot falls on the yellow spot",
+        "The pupil becomes too small",
+        "The eye lens cannot become thinner"
+      ],
+      "answer": "A",
+      "explanation": "The blind spot has no photoreceptors, so no image is detected when light from the dot falls on it.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "1c127ced-6736-4a89-abe3-31e7bd00b604",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "A student wants to observe bacteria in a drop of pond water. Which instrument helps overcome this limitation of sight?",
+      "choices": [
+        "Microscope",
+        "Telescope",
+        "Periscope",
+        "Stethoscope"
+      ],
+      "answer": "A",
+      "explanation": "Bacteria are too small to be seen with the naked eye. A microscope magnifies very small objects. A telescope is for distant objects.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "1c127ced-6736-4a89-abe3-31e7bd00b604",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "A sailor in a submarine wants to see ships on the sea surface while the submarine stays under water. Which instrument should he use?",
+      "choices": [
+        "Periscope",
+        "Microscope",
+        "Magnifying glass",
+        "Stethoscope"
+      ],
+      "answer": "A",
+      "explanation": "A periscope uses mirrors or prisms to let a person see objects that are above or behind an obstacle.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "19d68716-a440-423c-831b-3488db5c763d",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Two identical grey squares are printed on a page. One is on a black background and the other on a white background, and they seem to have different shades of grey. What is this an example of?",
+      "choices": [
+        "Optical illusion",
+        "Blind spot",
+        "Astigmatism",
+        "Colour blindness"
+      ],
+      "answer": "A",
+      "explanation": "The squares are the same, but the surroundings mislead the brain into interpreting them wrongly. This is an optical illusion.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "d64379ce-7461-4512-924b-360af4c42797",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Which pair of structures is found in the inner ear?",
+      "choices": [
+        "Cochlea and semicircular canals",
+        "Eardrum and ossicles",
+        "Ear canal and earlobe",
+        "Ossicles and Eustachian tube"
+      ],
+      "answer": "A",
+      "explanation": "The inner ear contains the cochlea, the semicircular canals and the auditory nerve. The eardrum is between the outer and middle ear, and the ossicles are in the middle ear.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "7872aa57-0270-456a-94c7-89b2dac91819",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "A bat produces sounds with a frequency of 50 000 Hz. Why can humans not hear these sounds?",
+      "choices": [
+        "The frequency is above the upper limit of human hearing",
+        "The frequency is below the lower limit of human hearing",
+        "The sound is too loud for the human ear",
+        "Sound cannot travel through air at this frequency"
+      ],
+      "answer": "A",
+      "explanation": "Humans hear sounds from 20 Hz to 20 000 Hz. 50 000 Hz is higher than 20 000 Hz, so it is ultrasound to us.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "22d1365e-18dc-4391-8930-33d740392d1d",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "A worker operates a noisy drilling machine every day. What should he do to protect his hearing?",
+      "choices": [
+        "Wear ear protectors",
+        "Wear spectacles with concave lenses",
+        "Chew gum while working",
+        "Clean his ear canal with a sharp object"
+      ],
+      "answer": "A",
+      "explanation": "Very loud noise over a long time can damage the eardrum and cochlea. Ear protectors reduce the loudness of sound reaching the ear.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "055f4460-87d1-4b31-af9d-5d5e319a2df2",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Food seems to have less flavour when a person has a bad cold. Why?",
+      "choices": [
+        "Mucus covers the smell receptors in the nasal cavity",
+        "The taste buds on the tongue are destroyed",
+        "The optic nerve stops working",
+        "The tongue produces more saliva"
+      ],
+      "answer": "A",
+      "explanation": "The flavour of food depends on both taste and smell. Thick mucus stops chemicals from reaching the smell receptors at the top of the nasal cavity.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "055f4460-87d1-4b31-af9d-5d5e319a2df2",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "What are the receptors on the tongue that detect taste called?",
+      "choices": [
+        "Taste buds",
+        "Hair cells",
+        "Photoreceptors",
+        "Pressure receptors"
+      ],
+      "answer": "A",
+      "explanation": "Taste buds on the tongue detect chemicals in food, such as sweet, salty, sour, bitter and umami tastes.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "a673dcfc-a001-461b-ad0b-f047c8b11684",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Why does a person sniff deeply to smell a faint scent?",
+      "choices": [
+        "To draw more air carrying the chemicals to the smell receptors at the top of the nasal cavity",
+        "To warm the air before it reaches the lungs",
+        "To clean the nasal cavity",
+        "To send the chemicals to the taste buds"
+      ],
+      "answer": "A",
+      "explanation": "The smell receptors lie at the top of the nasal cavity. Sniffing brings more air, with more scent chemicals, up to them.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "85ce7943-829a-4142-932d-0e3b8ff82c99",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Which part of the body is the most sensitive to touch?",
+      "choices": [
+        "Fingertips",
+        "Elbow",
+        "Back of the neck",
+        "Heel of the foot"
+      ],
+      "answer": "A",
+      "explanation": "The fingertips have many touch receptors and a thin epidermis, so they are very sensitive. The heel has a thick epidermis and few receptors.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "85ce7943-829a-4142-932d-0e3b8ff82c99",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Which receptor in the skin is located deepest in the dermis?",
+      "choices": [
+        "Pressure receptor",
+        "Pain receptor",
+        "Touch receptor",
+        "Heat receptor"
+      ],
+      "answer": "A",
+      "explanation": "Pressure receptors lie deep in the dermis, so only a strong push is felt as pressure. Pain receptors are found closest to the skin surface.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "f2a12aaf-584c-4d5b-8dbe-bce0e549b80f",
+      "topic": "1.4 Importance of Stimuli and Responses in Other Animals",
+      "question": "A rabbit has eyes on the sides of its head. What is the advantage of this monocular vision?",
+      "choices": [
+        "It has a wide field of vision to detect predators",
+        "It can judge the distance of objects accurately",
+        "It sees three-dimensional images",
+        "It can see clearly in total darkness"
+      ],
+      "answer": "A",
+      "explanation": "Eyes on the sides of the head give a wide field of vision, so prey animals can spot predators from many directions. Judging distance accurately comes from stereoscopic vision.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "9267cea1-2e9c-4976-bd47-4330094cf6d6",
+      "topic": "1.3 Stimuli and Responses in Plants",
+      "question": "A potted plant is left near a window. After a week, its shoot bends towards the window. What is this response called?",
+      "choices": [
+        "Positive phototropism",
+        "Positive geotropism",
+        "Positive hydrotropism",
+        "Thigmotropism"
+      ],
+      "answer": "A",
+      "explanation": "Growth of a plant part towards light is positive phototropism. It lets the leaves receive more sunlight for photosynthesis.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "00b6b792-ff4d-44f6-a99e-76645d38604f",
+      "topic": "1.3 Stimuli and Responses in Plants",
+      "question": "A seedling is placed on its side. After a few days its root grows downwards. Which stimulus is the root responding to?",
+      "choices": [
+        "Gravity",
+        "Light",
+        "Touch",
+        "Temperature"
+      ],
+      "answer": "A",
+      "explanation": "Roots grow towards the pull of gravity. This is positive geotropism, which helps anchor the plant firmly in the soil.",
+      "diagram": false
+    },
+    {
+      "id": "39",
+      "source": "9267cea1-2e9c-4976-bd47-4330094cf6d6",
+      "topic": "1.3 Stimuli and Responses in Plants",
+      "question": "The roots of a tree planted near a drain grow towards the drain. What is the importance of this response?",
+      "choices": [
+        "The roots obtain water for the plant",
+        "The roots get more light for photosynthesis",
+        "The roots find support to climb",
+        "The roots avoid the pull of gravity"
+      ],
+      "answer": "A",
+      "explanation": "Roots growing towards water is positive hydrotropism. It ensures the plant gets enough water.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "9267cea1-2e9c-4976-bd47-4330094cf6d6",
+      "topic": "1.3 Stimuli and Responses in Plants",
+      "question": "The tendrils of a cucumber plant coil around a bamboo pole. What is this response called?",
+      "choices": [
+        "Thigmotropism",
+        "Phototropism",
+        "Geotropism",
+        "Hydrotropism"
+      ],
+      "answer": "A",
+      "explanation": "Thigmotropism is a growth response to touch. Coiling around a support lets climbing plants grow upwards towards sunlight.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "9267cea1-2e9c-4976-bd47-4330094cf6d6",
+      "topic": "1.3 Stimuli and Responses in Plants",
+      "question": "The leaves of a touch-me-not plant (Mimosa pudica) fold up quickly when touched. Which statement about this response is correct?",
+      "choices": [
+        "It is a nastic movement that does not depend on the direction of the stimulus",
+        "It is a tropism that depends on the direction of the stimulus",
+        "It is a slow growth response towards light",
+        "It is a response to gravity"
+      ],
+      "answer": "A",
+      "explanation": "Nastic movement is a quick response that does not depend on the direction of the stimulus. Folding the leaves may protect the plant from being eaten.",
+      "diagram": false
+    }
+  ]
+}

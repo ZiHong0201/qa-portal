@@ -1,0 +1,621 @@
+{
+  "bot": "science",
+  "chapter": "Form 1|1",
+  "questions": [
+    {
+      "id": "01",
+      "source": "cebc2fd7-6db4-4c6b-b956-682f74cbdcca",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "The diagram shows two pieces of apparatus, P and Q.\n\nWhat are the names of P and Q?",
+      "choices": [
+        "P: Filter funnel | Q: Evaporating dish",
+        "P: Filter funnel | Q: Crucible",
+        "P: Thistle funnel | Q: Beaker",
+        "P: Thistle funnel | Q: Evaporating dish"
+      ],
+      "answer": "A",
+      "explanation": "P is a filter funnel, used with filter paper. Q is a shallow evaporating dish with a spout. A crucible is a small, deep container with a lid.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "cebc2fd7-6db4-4c6b-b956-682f74cbdcca",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "The diagram shows two pieces of apparatus, P and Q. A student wants to get clean salt from a mixture of salt solution and sand.\n\nHow should P and Q be used?",
+      "choices": [
+        "Use P to remove the sand, then heat the salt solution in Q",
+        "Heat the mixture in Q, then pour the salt into P",
+        "Use P to evaporate the water, then use Q to remove the sand",
+        "Use only Q to separate the sand from the salt"
+      ],
+      "answer": "A",
+      "explanation": "The filter funnel (P) traps the insoluble sand. The salt solution that passes through is then heated in the evaporating dish (Q) so the water evaporates and leaves the salt.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "a97e1469-6f76-4237-86e9-41fb84013ab3",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "The diagram shows a bottle of acetone with a hazard symbol on its label.\n\nWhat does the hazard symbol mean?",
+      "choices": [
+        "The substance catches fire easily",
+        "The substance can burn the skin",
+        "The substance gives off harmful rays",
+        "The substance is poisonous if swallowed"
+      ],
+      "answer": "A",
+      "explanation": "The flame symbol means the substance is flammable. Corrosive substances use a symbol of liquid dripping onto a hand, and radioactive substances use the trefoil symbol.",
+      "diagram": true
+    },
+    {
+      "id": "04",
+      "source": "a97e1469-6f76-4237-86e9-41fb84013ab3",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "The diagram shows a bottle of acetone with a hazard symbol on its label.\n\nWhich other substance would carry the same hazard symbol?",
+      "choices": [
+        "Ethanol",
+        "Concentrated sulphuric acid",
+        "Mercury",
+        "Uranium"
+      ],
+      "answer": "A",
+      "explanation": "Ethanol (alcohol) catches fire easily, so it is flammable like acetone. Concentrated sulphuric acid is corrosive, mercury is toxic and uranium is radioactive.",
+      "diagram": true
+    },
+    {
+      "id": "05",
+      "source": "58c19fc2-0f2d-4b52-8e80-0fd9095b03b6",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "A student wants to heat some water in a test tube. Which is the safest way to do this?",
+      "choices": [
+        "Fill the test tube to about one third and heat it at a slant",
+        "Fill the test tube to the top and heat it upright",
+        "Hold the test tube with bare fingers so it does not slip",
+        "Heat only the bottom of the test tube with a very large flame"
+      ],
+      "answer": "A",
+      "explanation": "A test tube that is about one third full and heated at a slant is less likely to let hot liquid spurt out. Always use a test tube holder and a small flame.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "30d3a43d-f9f2-4e51-b29d-d1dbbfc6cdeb",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "Which of the following is NOT a base quantity?",
+      "choices": [
+        "Area",
+        "Mass",
+        "Electric current",
+        "Temperature"
+      ],
+      "answer": "A",
+      "explanation": "Area is a derived quantity because it is worked out from length × length. Mass, electric current and temperature are base quantities.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "30d3a43d-f9f2-4e51-b29d-d1dbbfc6cdeb",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "What is the S.I. unit of electric current?",
+      "choices": [
+        "Ampere (A)",
+        "Kelvin (K)",
+        "Volt (V)",
+        "Second (s)"
+      ],
+      "answer": "A",
+      "explanation": "The S.I. unit of electric current is the ampere. Kelvin is for temperature and the second is for time.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "A packet of rice has a mass of 1.5 kg. What is its mass in grams?",
+      "choices": [
+        "1500 g",
+        "150 g",
+        "15 g",
+        "15 000 g"
+      ],
+      "answer": "A",
+      "explanation": "1 kg = 1000 g, so 1.5 kg = 1.5 × 1000 = 1500 g.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "What is the value of the prefix milli (m)?",
+      "choices": [
+        "0.001",
+        "0.01",
+        "1000",
+        "1 000 000"
+      ],
+      "answer": "A",
+      "explanation": "Milli means one thousandth, or 10⁻³ = 0.001. For example, 1 mm = 0.001 m. Kilo means 1000.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "Aina walks 2.5 km to school. What is this distance in metres?",
+      "choices": [
+        "2500 m",
+        "250 m",
+        "25 m",
+        "25 000 m"
+      ],
+      "answer": "A",
+      "explanation": "1 km = 1000 m, so 2.5 km = 2.5 × 1000 = 2500 m.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "edfbd587-9328-4726-954e-a9ab359b3c8e",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The diagram shows a pencil being measured with a ruler.\n\nWhat is the smallest division on the ruler?",
+      "choices": [
+        "0.1 cm",
+        "1 cm",
+        "0.01 cm",
+        "0.5 cm"
+      ],
+      "answer": "A",
+      "explanation": "Each centimetre on the ruler is divided into 10 small divisions, so each small division is 0.1 cm (1 mm).",
+      "diagram": true
+    },
+    {
+      "id": "12",
+      "source": "edfbd587-9328-4726-954e-a9ab359b3c8e",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The diagram shows a pencil being measured with a ruler. Ali records the length of the pencil as 7.4 cm.\n\nWhat mistake did Ali make?",
+      "choices": [
+        "He did not subtract the starting reading of 2.0 cm",
+        "He read the scale from the wrong side of the ruler",
+        "He used the wrong unit for length",
+        "He did not repeat the measurement"
+      ],
+      "answer": "A",
+      "explanation": "The pencil starts at the 2.0 cm mark, not at 0. Its length is 7.4 − 2.0 = 5.4 cm.",
+      "diagram": true
+    },
+    {
+      "id": "13",
+      "source": "ba1a268d-eb62-4d21-892b-c24fc53a9361",
+      "topic": "1.5 Density",
+      "question": "The diagram shows the water levels in a measuring cylinder before and after a stone is put into the water.\n\nWhat is the volume of the stone?",
+      "choices": [
+        "8 cm³",
+        "30 cm³",
+        "38 cm³",
+        "68 cm³"
+      ],
+      "answer": "A",
+      "explanation": "The water level rises from 30 cm³ to 38 cm³. Volume of the stone = 38 − 30 = 8 cm³.",
+      "diagram": true
+    },
+    {
+      "id": "14",
+      "source": "ba1a268d-eb62-4d21-892b-c24fc53a9361",
+      "topic": "1.5 Density",
+      "question": "The diagram shows how the volume of a stone is measured with a measuring cylinder and water.\n\nWhy is this method used instead of a ruler?",
+      "choices": [
+        "The stone has an irregular shape",
+        "The stone is heavier than water",
+        "The stone dissolves in water",
+        "The stone is very small"
+      ],
+      "answer": "A",
+      "explanation": "An object with an irregular shape cannot be measured easily with a ruler. The volume of water it pushes aside (displaces) equals its own volume.",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "de28ec7d-f1a9-4358-92b3-bcbec0a3afbb",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The diagram shows four targets, P, Q, R and S. Each dot is one reading and the centre of each target is the true value.\n\nWhich target shows readings that are both accurate and consistent?",
+      "choices": [
+        "R",
+        "P",
+        "Q",
+        "S"
+      ],
+      "answer": "A",
+      "explanation": "In R, all the readings are close to one another (consistent) and close to the centre, the true value (accurate).",
+      "diagram": true
+    },
+    {
+      "id": "16",
+      "source": "de28ec7d-f1a9-4358-92b3-bcbec0a3afbb",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The diagram shows four targets, P, Q, R and S. Each dot is one reading and the centre of each target is the true value.\n\nWhat is the most likely cause of the pattern of readings in target S?",
+      "choices": [
+        "A systematic error, such as a zero error in the instrument",
+        "A random error, because the readings are spread out",
+        "The observer recorded the readings honestly",
+        "The instrument is very sensitive"
+      ],
+      "answer": "A",
+      "explanation": "In S the readings are close together but all shifted away from the true value by the same amount. This is a sign of a systematic error, such as a zero error.",
+      "diagram": true
+    },
+    {
+      "id": "17",
+      "source": "b58a303d-447b-4059-962b-fc7d744ce701",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The diagram shows three eye positions, P, Q and R, when reading the volume of water in a measuring cylinder marked in cm³.\n\nWhat is the correct reading of the volume of water?",
+      "choices": [
+        "30 cm³",
+        "31 cm³",
+        "32 cm³",
+        "28 cm³"
+      ],
+      "answer": "A",
+      "explanation": "The reading is taken at the bottom of the meniscus, which is level with the 30 cm³ mark.",
+      "diagram": true
+    },
+    {
+      "id": "18",
+      "source": "b58a303d-447b-4059-962b-fc7d744ce701",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The diagram shows three eye positions, P, Q and R, when reading the volume of water in a measuring cylinder.\n\nWhat happens if the reading is taken from eye position P?",
+      "choices": [
+        "Parallax error, and the reading is higher than the actual volume",
+        "Parallax error, and the reading is lower than the actual volume",
+        "Zero error, and the reading is lower than the actual volume",
+        "No error, because P can see the meniscus clearly"
+      ],
+      "answer": "A",
+      "explanation": "P is above the level of the meniscus, so its line of sight meets the scale above the meniscus. This parallax error gives a reading that is too high.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "2d3097db-5186-4d52-ab7f-c06cadc5b280",
+      "topic": "1.5 Density",
+      "question": "A cork floats on water but a stone sinks. Which statement explains this?",
+      "choices": [
+        "The cork is less dense than water, while the stone is denser than water",
+        "The cork is lighter than the stone",
+        "The cork is bigger than the stone",
+        "The cork is denser than water, while the stone is less dense than water"
+      ],
+      "answer": "A",
+      "explanation": "An object floats on a liquid if its density is lower than the density of the liquid, and sinks if its density is higher.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "2d3097db-5186-4d52-ab7f-c06cadc5b280",
+      "topic": "1.5 Density",
+      "question": "Two liquids that do not mix, X (density 0.8 g/cm³) and Y (density 1.2 g/cm³), are poured into a beaker. A bead with a density of 0.9 g/cm³ is dropped in. Where will the bead stay?",
+      "choices": [
+        "At the boundary between liquid X and liquid Y",
+        "Floating on the surface of liquid X",
+        "At the bottom of the beaker",
+        "In the middle of liquid X"
+      ],
+      "answer": "A",
+      "explanation": "Y is denser, so it forms the bottom layer and X floats on top. The bead (0.9) is denser than X (0.8) so it sinks through X, but less dense than Y (1.2) so it floats on Y.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "ba1a268d-eb62-4d21-892b-c24fc53a9361",
+      "topic": "1.5 Density",
+      "question": "A wooden block has a mass of 60 g and a volume of 75 cm³. What is its density?",
+      "choices": [
+        "0.8 g/cm³",
+        "1.25 g/cm³",
+        "135 g/cm³",
+        "4500 g/cm³"
+      ],
+      "answer": "A",
+      "explanation": "Density = mass ÷ volume = 60 g ÷ 75 cm³ = 0.8 g/cm³.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "ba1a268d-eb62-4d21-892b-c24fc53a9361",
+      "topic": "1.5 Density",
+      "question": "A metal cube has sides of 2 cm and a mass of 72 g. What is the density of the metal?",
+      "choices": [
+        "9 g/cm³",
+        "18 g/cm³",
+        "36 g/cm³",
+        "576 g/cm³"
+      ],
+      "answer": "A",
+      "explanation": "Volume = 2 × 2 × 2 = 8 cm³. Density = 72 g ÷ 8 cm³ = 9 g/cm³.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "433407f9-0eaf-4bbb-95c6-5e9d45f8f955",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "The diagram shows an experiment to study the effect of light intensity on the growth of bean seedlings. The pots are placed 20 cm, 40 cm and 60 cm from a lamp.\n\nWhat is the responding variable?",
+      "choices": [
+        "Height of the seedlings after two weeks",
+        "Distance of the lamp from the seedlings",
+        "Type of seedling used",
+        "Volume of water given every day"
+      ],
+      "answer": "A",
+      "explanation": "The responding variable is what changes as a result of the manipulated variable. Here it is the growth (height) of the seedlings. The distance from the lamp is the manipulated variable.",
+      "diagram": true
+    },
+    {
+      "id": "24",
+      "source": "433407f9-0eaf-4bbb-95c6-5e9d45f8f955",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "The diagram shows an experiment to study the effect of light intensity on the growth of bean seedlings. The pots are placed at different distances from a lamp.\n\nWhich variable must be kept the same for all three pots?",
+      "choices": [
+        "Type of seedling",
+        "Distance from the lamp",
+        "Height of the seedlings",
+        "Light intensity received"
+      ],
+      "answer": "A",
+      "explanation": "The type of seedling is a constant (fixed) variable, so the test is fair. Distance from the lamp, and so the light intensity, is what is changed on purpose, and height is measured.",
+      "diagram": true
+    },
+    {
+      "id": "25",
+      "source": "41903303-08da-4367-8ffa-26c13b916f40",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "In a scientific investigation, which step comes immediately after analysing and interpreting the data?",
+      "choices": [
+        "Making a conclusion",
+        "Making a hypothesis",
+        "Identifying the problem",
+        "Planning the experiment"
+      ],
+      "answer": "A",
+      "explanation": "After the data are analysed and interpreted, a conclusion is made, which states whether the hypothesis is accepted. The report is written last.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "41903303-08da-4367-8ffa-26c13b916f40",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "Which of the following is a hypothesis?",
+      "choices": [
+        "The higher the temperature of water, the faster sugar dissolves in it",
+        "How does temperature affect the dissolving of sugar?",
+        "Sugar, water and a thermometer are needed",
+        "Sugar dissolved in 2 minutes at 60 °C"
+      ],
+      "answer": "A",
+      "explanation": "A hypothesis is a statement that links the manipulated variable to the responding variable and can be tested. The others are a question, a list of materials and a result.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "785479b1-fe29-45fa-98f6-2ebb77cec0a9",
+      "topic": "1.7 Scientific Attitudes and Values in Carrying Out Scientific Investigations",
+      "question": "After an experiment, Ravi washes all the apparatus, wipes the bench and returns everything to its place. Which scientific attitude does Ravi show?",
+      "choices": [
+        "Being responsible",
+        "Being curious",
+        "Being open-minded",
+        "Being honest"
+      ],
+      "answer": "A",
+      "explanation": "Cleaning up and returning apparatus shows responsibility for the laboratory and for the safety of others.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "785479b1-fe29-45fa-98f6-2ebb77cec0a9",
+      "topic": "1.7 Scientific Attitudes and Values in Carrying Out Scientific Investigations",
+      "question": "Lina's classmate suggests a better way to set up her apparatus. Lina listens and uses the idea. Which scientific attitude does Lina show?",
+      "choices": [
+        "Being open-minded",
+        "Being honest",
+        "Being responsible",
+        "Being systematic"
+      ],
+      "answer": "A",
+      "explanation": "Accepting other people's ideas and opinions is being open-minded.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "58e882ca-39bc-4444-8492-01334e443424",
+      "topic": "1.1 Science is Part of Daily Life",
+      "question": "A scientist studies stars, planets and other objects in outer space. Which field of science is this?",
+      "choices": [
+        "Astronomy",
+        "Geology",
+        "Meteorology",
+        "Oceanography"
+      ],
+      "answer": "A",
+      "explanation": "Astronomy is the study of objects in space. Geology studies the Earth's rocks, meteorology studies weather and oceanography studies the sea.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "2127e910-8518-40ea-ad59-8edea3cf243c",
+      "topic": "1.1 Science is Part of Daily Life",
+      "question": "Which career belongs to the field of Biology?",
+      "choices": [
+        "Botanist",
+        "Seismologist",
+        "Astronomer",
+        "Meteorologist"
+      ],
+      "answer": "A",
+      "explanation": "A botanist studies plants, which are living things, so the career is in Biology. A seismologist is in Geology and a meteorologist in Meteorology.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "665a7b52-28ec-46c1-a544-20b72fc2ccc5",
+      "topic": "1.1 Science is Part of Daily Life",
+      "question": "Which field of science studies matter, energy and forces and how they interact?",
+      "choices": [
+        "Physics",
+        "Biology",
+        "Geology",
+        "Botany"
+      ],
+      "answer": "A",
+      "explanation": "Physics is the study of matter, energy and forces. Biology and botany study living things, and geology studies the Earth.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "a753e3fc-693e-4f9c-b19b-17b08205da50",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "Which of the following is a rule in the science laboratory?",
+      "choices": [
+        "Do not carry out any experiment without the teacher's instructions",
+        "Smell chemicals by putting your nose close to the bottle",
+        "Run quickly to the sink if there is a spill",
+        "Put your school bag on the laboratory bench"
+      ],
+      "answer": "A",
+      "explanation": "Experiments must only be carried out with the teacher's instructions and permission. Never smell chemicals directly, run, or put bags on the bench.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "5586d93b-33f1-4119-a696-aea12e9ba26f",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "An experiment gives off a toxic gas. Why should it be carried out in a fume chamber?",
+      "choices": [
+        "The gas is sucked out, so it is not breathed in",
+        "The gas becomes harmless inside the chamber",
+        "The chamber makes the reaction faster",
+        "The chamber keeps the apparatus free of germs"
+      ],
+      "answer": "A",
+      "explanation": "A fume chamber has a fan that draws harmful gases away and out of the laboratory, so students do not inhale them.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "934bfda1-2197-43f1-b475-052d97e7eff4",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "The diagram shows a fire blanket.\n\nHow does a fire blanket put out a small fire?",
+      "choices": [
+        "It cuts off the supply of air (oxygen) to the fire",
+        "It cools the fire with water",
+        "It adds carbon dioxide gas to the fire",
+        "It removes the fuel from the fire"
+      ],
+      "answer": "A",
+      "explanation": "When the blanket covers the fire, oxygen from the air cannot reach it, so the fire goes out.",
+      "diagram": true
+    },
+    {
+      "id": "35",
+      "source": "04d8be16-c500-4981-a8a2-0d8ed94d53c7",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "The diagram shows a piece of safety equipment in the laboratory.\n\nA student spills a large amount of chemical on his clothes and body. What should he do with this equipment?",
+      "choices": [
+        "Stand under the shower and pull the handle to rinse off the chemical with plenty of water",
+        "Wrap himself with it to put out a fire",
+        "Wash his hands only in the bowl",
+        "Use it to collect the spilled chemical"
+      ],
+      "answer": "A",
+      "explanation": "This is an emergency shower with an eyewash station. A large chemical spill on the body is washed off under the shower with plenty of water.",
+      "diagram": true
+    },
+    {
+      "id": "36",
+      "source": "7b1096f0-a6f5-458e-8671-48e007759721",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "The diagram shows four pieces of laboratory safety equipment labelled A, B, C and D.\n\nWhat is equipment C used for?",
+      "choices": [
+        "Rinsing chemicals off the body and eyes",
+        "Putting out a small fire",
+        "Treating minor cuts and wounds",
+        "Handling microorganisms in a clean space"
+      ],
+      "answer": "A",
+      "explanation": "Equipment C is an emergency shower with an eyewash station. B is a fire extinguisher, A is a first aid kit and D is a laminar flow cabinet.",
+      "diagram": true
+    },
+    {
+      "id": "37",
+      "source": "a9263c66-96b2-45f9-837e-f05336e6d2cf",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "The diagram shows four pieces of laboratory apparatus labelled A, B, C and D.\n\nWhat is the name and function of apparatus D?",
+      "choices": [
+        "Gas jar: to collect and contain gases",
+        "Measuring cylinder: to measure the volume of liquids",
+        "Boiling tube: to heat a large amount of liquid",
+        "Beaker: to hold liquids"
+      ],
+      "answer": "A",
+      "explanation": "D is a gas jar, a wide glass cylinder with a thick rim and base, used to collect gases. A is a beaker and B are conical flasks.",
+      "diagram": true
+    },
+    {
+      "id": "38",
+      "source": "44cca359-3ec8-4c2c-bea5-63017b6150ca",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "The diagram shows four pieces of laboratory apparatus labelled A, B, C and D.\n\nWhat is apparatus B used for?",
+      "choices": [
+        "Heating a small amount of solid strongly",
+        "Collecting gases",
+        "Separating insoluble solids from a liquid",
+        "Spreading heat evenly under a beaker"
+      ],
+      "answer": "A",
+      "explanation": "B is a crucible with its lid, used to heat solids strongly at a high temperature. D is a wire gauze, which spreads heat evenly.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "9f640083-182e-4fd2-b509-69b201a86cfd",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The diagram shows a laboratory apparatus with a scale and a tap at the bottom.\n\nWhat is the name of this apparatus?",
+      "choices": [
+        "Burette",
+        "Measuring cylinder",
+        "Pipette",
+        "Thermometer"
+      ],
+      "answer": "A",
+      "explanation": "A burette is a long, narrow graduated tube with a tap at the bottom. It measures the volume of liquid let out accurately.",
+      "diagram": true
+    },
+    {
+      "id": "40",
+      "source": "edfbd587-9328-4726-954e-a9ab359b3c8e",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "Which instrument is the most suitable for measuring the diameter of a thin wire accurately?",
+      "choices": [
+        "Micrometer screw gauge",
+        "Metre rule",
+        "Measuring tape",
+        "Vernier calipers"
+      ],
+      "answer": "A",
+      "explanation": "A micrometer screw gauge reads to 0.001 cm (0.01 mm), so it is best for very small lengths such as the diameter of a thin wire. Vernier calipers read only to 0.01 cm.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "5bdd0c0d-d4b2-4957-b9c9-7b16ece3a582",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "The diagram shows a laboratory apparatus.\n\nA student wants to heat a boiling tube over a Bunsen burner. How can this apparatus help?",
+      "choices": [
+        "Its clamp holds the boiling tube firmly in place",
+        "It spreads the heat evenly over the boiling tube",
+        "It measures the temperature of the boiling tube",
+        "It protects the bench from the hot boiling tube"
+      ],
+      "answer": "A",
+      "explanation": "This is a retort stand with a clamp. The clamp holds apparatus such as a boiling tube steady while it is heated.",
+      "diagram": true
+    }
+  ]
+}

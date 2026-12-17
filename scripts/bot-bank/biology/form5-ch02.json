@@ -1,0 +1,501 @@
+{
+  "bot": "biology",
+  "chapter": "Form 5|2",
+  "questions": [
+    {
+      "id": "01",
+      "source": "04f23e7d-f098-4047-a6ba-731dfa95863b",
+      "topic": "2.4 Main Organ for Photosynthesis",
+      "question": "The diagram shows the structure of a chloroplast, with parts A, B, C and D labelled.\n\nIn which part does the light-dependent reaction take place?",
+      "choices": [
+        "Part B",
+        "Part C",
+        "Part D",
+        "Part A"
+      ],
+      "answer": "B",
+      "explanation": "C is a granum, a stack of thylakoids. The chlorophyll that absorbs light is on the thylakoid membranes, so the light-dependent reaction happens there. B is the stroma, where the light-independent reaction happens.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "04f23e7d-f098-4047-a6ba-731dfa95863b",
+      "topic": "2.4 Main Organ for Photosynthesis",
+      "question": "The diagram shows the structure of a chloroplast, with parts A, B, C and D labelled.\n\nWhich process takes place in part C?",
+      "choices": [
+        "Photolysis of water, releasing oxygen",
+        "Fixing carbon dioxide to form glucose",
+        "Storing starch grains",
+        "Absorbing mineral salts"
+      ],
+      "answer": "A",
+      "explanation": "In the granum (C), light energy splits water molecules into hydrogen ions, electrons and oxygen. This is photolysis. Carbon dioxide is fixed later in the stroma.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "04f23e7d-f098-4047-a6ba-731dfa95863b",
+      "topic": "2.4 Main Organ for Photosynthesis",
+      "question": "The diagram shows the structure of a chloroplast, with parts A, B, C and D labelled.\n\nWhat does part B contain that is needed to turn carbon dioxide into glucose?",
+      "choices": [
+        "Chlorophyll to absorb light",
+        "Xylem to bring in water",
+        "Stomata to let in carbon dioxide",
+        "Enzymes for the light-independent reaction"
+      ],
+      "answer": "D",
+      "explanation": "B is the stroma. It contains the enzymes of the light-independent reaction (Calvin cycle), which use ATP and NADPH to reduce carbon dioxide to glucose.",
+      "diagram": true
+    },
+    {
+      "id": "04",
+      "source": "04f23e7d-f098-4047-a6ba-731dfa95863b",
+      "topic": "2.4 Main Organ for Photosynthesis",
+      "question": "The diagram shows the structure of a chloroplast. Part C is a granum and part B is the stroma.\n\nWhich products of the reaction in C are used in B?",
+      "choices": [
+        "Oxygen and water",
+        "Glucose and oxygen",
+        "ATP and NADPH",
+        "Carbon dioxide and water"
+      ],
+      "answer": "C",
+      "explanation": "The light-dependent reaction in the grana makes ATP and NADPH. These move into the stroma, where they supply energy and hydrogen to reduce carbon dioxide. Oxygen is released as a by-product.",
+      "diagram": true
+    },
+    {
+      "id": "05",
+      "source": "04f23e7d-f098-4047-a6ba-731dfa95863b",
+      "topic": "2.4 Main Organ for Photosynthesis",
+      "question": "A plant that has been in bright light is moved into darkness. Soon after, the light-independent reaction also stops. Why?",
+      "choices": [
+        "The enzymes in the stroma are destroyed by darkness",
+        "The supply of ATP and NADPH from the light-dependent reaction runs out",
+        "Carbon dioxide can no longer enter the leaf at all",
+        "Chlorophyll moves out of the chloroplast"
+      ],
+      "answer": "B",
+      "explanation": "The light-independent reaction does not use light directly, but it needs the ATP and NADPH made in the light-dependent reaction. Once these run out in the dark, it stops too.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "24ebf8b8-3893-47f2-8572-1d8f1fc474ce",
+      "topic": "2.1 Structure of a Leaf",
+      "question": "The diagram shows a cross section of a leaf lamina, with structures A, B, C and D labelled.\n\nWhich structure contains xylem and phloem?",
+      "choices": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "answer": "A",
+      "explanation": "C is a vascular bundle (vein). Its xylem brings water and mineral salts to the leaf and its phloem carries sucrose away.",
+      "diagram": true
+    },
+    {
+      "id": "07",
+      "source": "24ebf8b8-3893-47f2-8572-1d8f1fc474ce",
+      "topic": "2.2 Main Organ for Gaseous Exchange",
+      "question": "The diagram shows a cross section of a leaf lamina, with structures A, B, C and D labelled.\n\nThrough which structure does carbon dioxide mainly enter the leaf?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "explanation": "D is the lower epidermis, which has the most stomata. Carbon dioxide diffuses in through the stomata into the air spaces of the spongy mesophyll.",
+      "diagram": true
+    },
+    {
+      "id": "08",
+      "source": "24ebf8b8-3893-47f2-8572-1d8f1fc474ce",
+      "topic": "2.1 Structure of a Leaf",
+      "question": "The diagram shows a cross section of a leaf lamina. Structure B is made of long cells packed closely together and arranged vertically.\n\nWhat is the advantage of this arrangement?",
+      "choices": [
+        "Gases can move freely in the large air spaces between them",
+        "It reduces water loss through the upper epidermis",
+        "More cells and chloroplasts fit under the upper surface to absorb maximum light",
+        "It lets the cells store large amounts of water"
+      ],
+      "answer": "C",
+      "explanation": "B is the palisade mesophyll. Packing many tall cells side by side under the upper surface fits in the most chloroplasts where light is strongest, so most photosynthesis happens here.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "2640c8fd-4d71-4a86-a269-04d9ca091dd9",
+      "topic": "2.4 Main Organ for Photosynthesis",
+      "question": "The diagram shows the cross section of a leaf, with cell X and component Y labelled.\n\nWhich pigment in component Y absorbs light energy?",
+      "choices": [
+        "Haemoglobin",
+        "Chlorophyll",
+        "Melanin",
+        "Lignin"
+      ],
+      "answer": "B",
+      "explanation": "Y is a chloroplast. Its thylakoid membranes hold chlorophyll, which absorbs light energy for photosynthesis.",
+      "diagram": true
+    },
+    {
+      "id": "10",
+      "source": "2640c8fd-4d71-4a86-a269-04d9ca091dd9",
+      "topic": "2.1 Structure of a Leaf",
+      "question": "The diagram shows the cross section of a leaf, with cell X and component Y labelled.\n\nHow is cell X different from a spongy mesophyll cell?",
+      "choices": [
+        "Cell X has more chloroplasts",
+        "Cell X has larger air spaces around it",
+        "Cell X has no chloroplasts",
+        "Cell X is irregular in shape"
+      ],
+      "answer": "A",
+      "explanation": "X is a palisade mesophyll cell. It is long and regular and has many more chloroplasts than the irregular, loosely packed spongy mesophyll cells.",
+      "diagram": true
+    },
+    {
+      "id": "11",
+      "source": "4309a1bc-d535-472e-882d-1f674130fb94",
+      "topic": "2.1 Structure of a Leaf",
+      "question": "Which description is correct for the palisade mesophyll?",
+      "choices": [
+        "Round cells arranged loosely with large air spaces",
+        "A single layer of flat cells with no chloroplasts",
+        "A waxy, waterproof layer on the leaf surface",
+        "Long cells arranged closely and vertically, with many chloroplasts"
+      ],
+      "answer": "D",
+      "explanation": "The palisade mesophyll lies under the upper epidermis. Its tall, tightly packed cells are full of chloroplasts. Loose cells with air spaces are spongy mesophyll, and the waxy layer is the cuticle.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "4309a1bc-d535-472e-882d-1f674130fb94",
+      "topic": "2.3 Main Organ for Transpiration",
+      "question": "Plants growing in hot, dry places often have a very thick cuticle. What is the advantage of this?",
+      "choices": [
+        "It increases the rate of gaseous exchange",
+        "It allows more carbon dioxide to enter the leaf",
+        "It reduces water loss by evaporation from the leaf surface",
+        "It makes the leaf absorb more water from the air"
+      ],
+      "answer": "C",
+      "explanation": "The cuticle is waxy and waterproof. A thicker cuticle cuts down water loss from the surface of the leaf, which helps the plant survive where water is scarce.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "4309a1bc-d535-472e-882d-1f674130fb94",
+      "topic": "2.3 Main Organ for Transpiration",
+      "question": "In most eudicot leaves there are more stomata on the lower epidermis than on the upper epidermis. Why is this an advantage?",
+      "choices": [
+        "The lower surface receives more sunlight for photosynthesis",
+        "The lower surface is shaded and cooler, so less water is lost by transpiration",
+        "Carbon dioxide is heavier and collects only under the leaf",
+        "The lower epidermis has more chloroplasts"
+      ],
+      "answer": "B",
+      "explanation": "The lower surface is out of direct sunlight and cooler, so water evaporates more slowly from stomata there. The leaf can still exchange gases while losing less water.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "73a2f26e-60d0-497e-85f2-f0480256c25a",
+      "topic": "2.2 Main Organ for Gaseous Exchange",
+      "question": "The diagram shows a pair of guard cells surrounded by epidermal cells, with X and Y labelled. Y is the stoma.\n\nWhat is X?",
+      "choices": [
+        "The vacuole of a guard cell",
+        "A chloroplast",
+        "The cell wall",
+        "An air space"
+      ],
+      "answer": "A",
+      "explanation": "X points to the large clear space inside each guard cell, which is the vacuole. The small dots around it in the cytoplasm are chloroplasts.",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "73a2f26e-60d0-497e-85f2-f0480256c25a",
+      "topic": "2.2 Main Organ for Gaseous Exchange",
+      "question": "The diagram shows a pair of guard cells surrounded by epidermal cells.\n\nWhich structure is found in the guard cells but not in the surrounding epidermal cells?",
+      "choices": [
+        "Cell walls",
+        "Vacuoles",
+        "Cell membranes",
+        "Chloroplasts"
+      ],
+      "answer": "D",
+      "explanation": "Guard cells contain chloroplasts (the dots in the drawing), so they can photosynthesise. Other epidermal cells have no chloroplasts. All the cells have walls, membranes and vacuoles.",
+      "diagram": true
+    },
+    {
+      "id": "16",
+      "source": "73a2f26e-60d0-497e-85f2-f0480256c25a",
+      "topic": "2.2 Main Organ for Gaseous Exchange",
+      "question": "The diagram shows a pair of guard cells, with X labelled as the vacuole.\n\nWhat happens to X when potassium ions are pumped into the guard cells in light?",
+      "choices": [
+        "Water leaves X by osmosis and it shrinks, so the stoma opens",
+        "Water leaves X by osmosis and it shrinks, so the stoma closes",
+        "Water enters X by osmosis and it swells, so the stoma opens",
+        "X fills with oxygen, so the stoma closes"
+      ],
+      "answer": "C",
+      "explanation": "Potassium ions lower the water potential of the guard cell sap. Water moves in by osmosis, the vacuole swells and the guard cells become turgid and curve apart, opening the stoma.",
+      "diagram": true
+    },
+    {
+      "id": "17",
+      "source": "73a2f26e-60d0-497e-85f2-f0480256c25a",
+      "topic": "2.2 Main Organ for Gaseous Exchange",
+      "question": "According to the sucrose hypothesis, why do stomata close at night?",
+      "choices": [
+        "Sucrose builds up in the guard cells, so water enters by osmosis",
+        "Sucrose in the guard cells is converted to starch, water potential rises and water leaves by osmosis",
+        "Potassium ions are pumped into the guard cells",
+        "Guard cells photosynthesise faster at night"
+      ],
+      "answer": "B",
+      "explanation": "With no light there is no photosynthesis. The sucrose in the guard cells is changed into insoluble starch, so their water potential rises. Water leaves by osmosis, the cells become flaccid and the stoma closes.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "73a2f26e-60d0-497e-85f2-f0480256c25a",
+      "topic": "2.2 Main Organ for Gaseous Exchange",
+      "question": "Why do guard cells curve apart when they become turgid?",
+      "choices": [
+        "Their inner walls are thicker and less elastic than their outer walls",
+        "Their outer walls are thicker than their inner walls",
+        "They contain no vacuole",
+        "The surrounding epidermal cells push them apart"
+      ],
+      "answer": "A",
+      "explanation": "As the guard cells take in water, the thin, elastic outer walls stretch more than the thick inner walls. This bends the cells outwards and opens the pore between them.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "73a2f26e-60d0-497e-85f2-f0480256c25a",
+      "topic": "2.3 Main Organ for Transpiration",
+      "question": "During a drought, the stomata of a plant close even in daylight. How does this help the plant?",
+      "choices": [
+        "It increases the uptake of carbon dioxide",
+        "It increases the rate of photosynthesis",
+        "It lets more oxygen leave the leaf",
+        "It reduces water loss by transpiration"
+      ],
+      "answer": "D",
+      "explanation": "Closing the stomata stops most water vapour escaping, so the plant does not wilt as quickly. The cost is that less carbon dioxide gets in, so photosynthesis slows.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "99866f26-febc-4140-b407-d54b4f38538f",
+      "topic": "2.3 Main Organ for Transpiration",
+      "question": "Which statement describes transpiration?",
+      "choices": [
+        "The movement of sucrose from the leaves to the roots",
+        "The absorption of water by root hairs",
+        "The loss of water vapour by evaporation from the leaves, mainly through the stomata",
+        "The release of oxygen during photosynthesis"
+      ],
+      "answer": "C",
+      "explanation": "Transpiration is the evaporation of water from the mesophyll cells and its diffusion out as water vapour, mostly through the stomata.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "99866f26-febc-4140-b407-d54b4f38538f",
+      "topic": "2.3 Main Organ for Transpiration",
+      "question": "Under which conditions is the rate of transpiration highest?",
+      "choices": [
+        "Cool, humid, still and dark",
+        "Hot, dry, windy and bright",
+        "Hot, humid, still and dark",
+        "Cool, dry, still and dim"
+      ],
+      "answer": "B",
+      "explanation": "High temperature, low humidity, wind and bright light (which opens stomata) all speed up the evaporation and diffusion of water vapour from the leaf.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "99866f26-febc-4140-b407-d54b4f38538f",
+      "topic": "2.3 Main Organ for Transpiration",
+      "question": "Which is an importance of transpiration to a plant?",
+      "choices": [
+        "It creates a pull that draws water and mineral salts up the xylem",
+        "It moves sucrose down the phloem",
+        "It produces oxygen for respiration",
+        "It makes the leaves warmer"
+      ],
+      "answer": "A",
+      "explanation": "As water evaporates from the leaves, more is pulled up the xylem to replace it. This transpiration pull carries water and dissolved minerals up from the roots and also cools the leaf.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "99866f26-febc-4140-b407-d54b4f38538f",
+      "topic": "2.3 Main Organ for Transpiration",
+      "question": "A leafy shoot is set up in a potometer. The air around it is then made more humid. What happens to the rate of water uptake?",
+      "choices": [
+        "It increases, because more water is available",
+        "It increases, because the stomata close",
+        "It stays the same, because humidity has no effect",
+        "It decreases, because the water vapour gradient between the leaf and the air is smaller"
+      ],
+      "answer": "D",
+      "explanation": "Humid air already holds a lot of water vapour, so water vapour diffuses out of the stomata more slowly. Transpiration slows, and so does the uptake of water measured by the potometer.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "99866f26-febc-4140-b407-d54b4f38538f",
+      "topic": "2.1 Structure of a Leaf",
+      "question": "The diagram shows a cross section of a leaf, with layer R labelled.\n\nWhat is a function of layer R?",
+      "choices": [
+        "To carry out most of the photosynthesis",
+        "To control the opening of stomata",
+        "To protect the inner tissues while letting light pass through",
+        "To transport water to the mesophyll"
+      ],
+      "answer": "C",
+      "explanation": "R is the upper epidermis. Its cells are transparent and have no chloroplasts, so light passes through to the mesophyll, and they protect the tissues beneath.",
+      "diagram": true
+    },
+    {
+      "id": "25",
+      "source": "99866f26-febc-4140-b407-d54b4f38538f",
+      "topic": "2.1 Structure of a Leaf",
+      "question": "The diagram shows a cross section of a leaf, with layer R labelled.\n\nWhich layer lies directly beneath R and carries out most of the photosynthesis?",
+      "choices": [
+        "Spongy mesophyll",
+        "Palisade mesophyll",
+        "Lower epidermis",
+        "Cuticle"
+      ],
+      "answer": "B",
+      "explanation": "Directly under the upper epidermis (R) is a row of tall, closely packed palisade cells full of chloroplasts. They receive the most light, so most photosynthesis happens there.",
+      "diagram": true
+    },
+    {
+      "id": "26",
+      "source": "eafebde5-deb0-4684-908e-89a9319ea10c",
+      "topic": "2.1 Structure of a Leaf",
+      "question": "The diagram shows the cross section of a leaf, with tissue M and space N labelled.\n\nWhat is tissue M?",
+      "choices": [
+        "Spongy mesophyll",
+        "Palisade mesophyll",
+        "Upper epidermis",
+        "Xylem"
+      ],
+      "answer": "A",
+      "explanation": "M is in the lower half of the leaf, made of irregular cells loosely arranged with air spaces (N) between them. That is the spongy mesophyll.",
+      "diagram": true
+    },
+    {
+      "id": "27",
+      "source": "eafebde5-deb0-4684-908e-89a9319ea10c",
+      "topic": "2.2 Main Organ for Gaseous Exchange",
+      "question": "The diagram shows the cross section of a leaf, with tissue M and air space N labelled.\n\nDuring the day, which gas diffuses from N into the mesophyll cells?",
+      "choices": [
+        "Oxygen",
+        "Nitrogen",
+        "Water vapour",
+        "Carbon dioxide"
+      ],
+      "answer": "D",
+      "explanation": "In daylight the mesophyll cells use carbon dioxide for photosynthesis faster than respiration makes it. So carbon dioxide diffuses from the air spaces into the cells, while oxygen diffuses out.",
+      "diagram": true
+    },
+    {
+      "id": "28",
+      "source": "f624a6b2-8b23-42b5-bb41-de7b90c82cb5",
+      "topic": "2.1 Structure of a Leaf",
+      "question": "The diagram shows a section of a leaf, with layer N labelled on the upper surface.\n\nWhat is layer N?",
+      "choices": [
+        "Upper epidermis",
+        "Palisade mesophyll",
+        "Cuticle",
+        "Guard cell"
+      ],
+      "answer": "C",
+      "explanation": "N is the thin, non-cellular layer covering the upper epidermis. It is the waxy cuticle secreted by the epidermal cells.",
+      "diagram": true
+    },
+    {
+      "id": "29",
+      "source": "f624a6b2-8b23-42b5-bb41-de7b90c82cb5",
+      "topic": "2.3 Main Organ for Transpiration",
+      "question": "The diagram shows a section of a leaf, with layer N labelled on the upper surface.\n\nWhat is the function of layer N?",
+      "choices": [
+        "To absorb carbon dioxide",
+        "To reduce water loss from the leaf surface",
+        "To trap sunlight for photosynthesis",
+        "To transport sucrose"
+      ],
+      "answer": "B",
+      "explanation": "N is the cuticle. It is waxy and waterproof, so it cuts water loss by evaporation from the leaf surface, while being transparent enough to let light through.",
+      "diagram": true
+    },
+    {
+      "id": "30",
+      "source": "f3998be9-fe7f-42f3-a3a3-5f1ae057f9ba",
+      "topic": "2.4 Main Organ for Photosynthesis",
+      "question": "Which colour of light is absorbed least by chlorophyll?",
+      "choices": [
+        "Green",
+        "Red",
+        "Blue",
+        "Violet"
+      ],
+      "answer": "A",
+      "explanation": "Chlorophyll absorbs mainly blue and red light. Most green light is reflected or passes through, which is why leaves look green.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "f3998be9-fe7f-42f3-a3a3-5f1ae057f9ba",
+      "topic": "2.4 Main Organ for Photosynthesis",
+      "question": "A farmer adds carbon dioxide to a greenhouse. The rate of photosynthesis rises, then stays constant even when more carbon dioxide is added. Why?",
+      "choices": [
+        "The plants have stopped needing carbon dioxide",
+        "Carbon dioxide has destroyed the chlorophyll",
+        "The stomata have all closed",
+        "Another factor, such as light intensity or temperature, has become the limiting factor"
+      ],
+      "answer": "D",
+      "explanation": "When one factor is increased, the rate rises only until some other factor runs short. Then that other factor limits the rate, so adding more carbon dioxide has no further effect.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "f3998be9-fe7f-42f3-a3a3-5f1ae057f9ba",
+      "topic": "2.4 Main Organ for Photosynthesis",
+      "question": "Why does the rate of photosynthesis fall when the temperature rises well above the optimum?",
+      "choices": [
+        "Chlorophyll absorbs less light at high temperature",
+        "Water molecules cannot be split",
+        "The enzymes of the light-independent reaction are denatured",
+        "Carbon dioxide becomes more concentrated"
+      ],
+      "answer": "C",
+      "explanation": "The light-independent reaction is controlled by enzymes. Above the optimum temperature the enzymes start to denature, so the reaction and the whole of photosynthesis slow down.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "f3998be9-fe7f-42f3-a3a3-5f1ae057f9ba",
+      "topic": "2.4 Main Organ for Photosynthesis",
+      "question": "During photosynthesis, where does the oxygen released by the plant come from?",
+      "choices": [
+        "Carbon dioxide",
+        "Water",
+        "Glucose",
+        "Chlorophyll"
+      ],
+      "answer": "B",
+      "explanation": "In the light-dependent reaction, water is split by light energy (photolysis). The oxygen atoms from water join to form the oxygen gas that is released.",
+      "diagram": false
+    }
+  ]
+}
