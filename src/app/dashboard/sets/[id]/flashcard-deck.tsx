@@ -13,6 +13,7 @@ import { setsText } from "@/lib/text/sets";
 import { AiNotice } from "@/lib/ai-notice";
 import { blockingHandlers } from "@/lib/integrity";
 import { ChoiceText, QuestionText } from "@/components/question-text";
+import { BetaBadge } from "@/components/beta-badge";
 
 export type FlashcardChoice = { id: string; text: string };
 
@@ -285,6 +286,7 @@ export function FlashcardDeck({
           <span className="inline-flex items-center gap-1 whitespace-nowrap rounded-full bg-sky-50 px-2.5 py-0.5 text-xs font-semibold text-sky-700">
             {t.cardOf(safeIndex + 1, total, q.points)}
           </span>
+          {q.stem && <BetaBadge title={t.betaHint} className="mr-auto" />}
           {bilingual && <LanguageSwitch value={language} onChange={chooseLanguage} />}
         </div>
 
