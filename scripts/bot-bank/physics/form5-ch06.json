@@ -1,0 +1,306 @@
+{
+  "bot": "physics",
+  "chapter": "Form 5|6",
+  "questions": [
+    {
+      "id": "01",
+      "source": "cmtval1id01guz0wkawzsfw3o",
+      "topic": "6.1 Radioactive Decay",
+      "question": "Thorium-232 (proton number 90) decays to radium-224 (proton number 88). How many alpha and beta particles are emitted?",
+      "choices": [
+        "2 alpha and 2 beta",
+        "2 alpha and 0 beta",
+        "4 alpha and 2 beta",
+        "1 alpha and 2 beta"
+      ],
+      "answer": "A",
+      "explanation": "Nucleon number falls by 8, so 8 ÷ 4 = 2 alpha particles. These would lower the proton number by 4, to 86, but it is 88, so 2 beta particles raised it back by 2.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "cmtval1tx01gzz0wky0xeuk7p",
+      "topic": "6.2 Nuclear Energy",
+      "question": "In a nuclear fission, the mass defect is 0.005 u. How much energy is released? [1 u = 1.66 × 10⁻²⁷ kg, c = 3.0 × 10⁸ m s⁻¹]",
+      "choices": [
+        "7.47 × 10⁻¹³ J",
+        "2.49 × 10⁻²¹ J",
+        "8.30 × 10⁻³⁰ J",
+        "4.50 × 10¹⁴ J"
+      ],
+      "answer": "A",
+      "explanation": "Δm = 0.005 × 1.66 × 10⁻²⁷ = 8.3 × 10⁻³⁰ kg. E = Δmc² = 8.3 × 10⁻³⁰ × 9.0 × 10¹⁶ = 7.47 × 10⁻¹³ J.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "cmtval3uk01h9z0wkmkbbim64",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows how much undecayed sodium-24 is left over time.\n\nHow much is left after 60 hours?",
+      "choices": [
+        "4.5 g",
+        "9.0 g",
+        "0 g",
+        "6.0 g"
+      ],
+      "answer": "A",
+      "explanation": "The mass halves every 15 hours, so the half-life is 15 hours. 60 hours is 4 half-lives: 72 → 36 → 18 → 9 → 4.5 g.",
+      "diagram": true
+    },
+    {
+      "id": "04",
+      "source": "cmtval3uk01h9z0wkmkbbim64",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows how much undecayed sodium-24 is left over time.\n\nWhat is the half-life of sodium-24?",
+      "choices": [
+        "15 hours",
+        "30 hours",
+        "36 hours",
+        "7.5 hours"
+      ],
+      "answer": "A",
+      "explanation": "72 g falls to 36 g, half of it, in 15 hours. So the half-life is 15 hours.",
+      "diagram": true
+    },
+    {
+      "id": "05",
+      "source": "cmtval44w01hez0wkmppwtvp7",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The control rods in a nuclear reactor are pushed further into the core. What happens?",
+      "choices": [
+        "More neutrons are absorbed, so the chain reaction slows down",
+        "Fewer neutrons are absorbed, so the reaction speeds up",
+        "The neutrons are slowed down",
+        "More uranium fuel is added"
+      ],
+      "answer": "A",
+      "explanation": "Control rods (boron or cadmium) absorb neutrons. Pushing them in removes more neutrons, so fewer fissions happen.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "cmtval4fl01hjz0wkfp9r9c3h",
+      "topic": "6.2 Nuclear Energy",
+      "question": "In a decay, the total mass before is 0.004 u more than the total mass after. What is the mass defect in kg? [1 u = 1.66 × 10⁻²⁷ kg]",
+      "choices": [
+        "6.64 × 10⁻³⁰ kg",
+        "6.64 × 10⁻²⁷ kg",
+        "4.15 × 10⁻³⁰ kg",
+        "2.41 × 10⁻²⁴ kg"
+      ],
+      "answer": "A",
+      "explanation": "Mass defect = 0.004 × 1.66 × 10⁻²⁷ = 6.64 × 10⁻³⁰ kg.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "cmtval4q901hoz0wk30pwdoix",
+      "topic": "6.1 Radioactive Decay",
+      "question": "What happens to the nucleon number and proton number of a nucleus when it emits a beta particle?",
+      "choices": [
+        "Nucleon number stays the same; proton number increases by 1",
+        "Nucleon number decreases by 4; proton number decreases by 2",
+        "Nucleon number increases by 1; proton number stays the same",
+        "Both stay the same"
+      ],
+      "answer": "A",
+      "explanation": "In beta decay a neutron changes into a proton and an electron. The electron leaves, so there is one more proton but the same number of nucleons.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "cmtval5i201htz0wkzkebscuo",
+      "topic": "6.2 Nuclear Energy",
+      "question": "Which material is used as a moderator in a nuclear reactor?",
+      "choices": [
+        "Graphite",
+        "Boron",
+        "Uranium-235",
+        "Concrete"
+      ],
+      "answer": "A",
+      "explanation": "Graphite (or water) slows down fast neutrons so they can cause more fission. Boron absorbs neutrons and concrete is the shield.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "cmtval63w01i3z0wklsfs47zg",
+      "topic": "6.2 Nuclear Energy",
+      "question": "A nuclear reaction releases 100 MeV of energy. What is the mass defect? [1 MeV = 1.6 × 10⁻¹³ J, c = 3.0 × 10⁸ m s⁻¹]",
+      "choices": [
+        "1.78 × 10⁻²⁸ kg",
+        "5.33 × 10⁻²⁰ kg",
+        "1.6 × 10⁻¹¹ kg",
+        "3.56 × 10⁻²⁸ kg"
+      ],
+      "answer": "A",
+      "explanation": "E = 100 × 1.6 × 10⁻¹³ = 1.6 × 10⁻¹¹ J. Δm = E ÷ c² = 1.6 × 10⁻¹¹ ÷ 9.0 × 10¹⁶ = 1.78 × 10⁻²⁸ kg.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "cmtval6eu01i8z0wkh94pwb88",
+      "topic": "6.1 Radioactive Decay",
+      "question": "A radioactive sample has a mass of 80 g and a half-life of 5 days. What mass is still undecayed after 15 days?",
+      "choices": [
+        "10 g",
+        "20 g",
+        "40 g",
+        "5 g"
+      ],
+      "answer": "A",
+      "explanation": "15 days is 3 half-lives: 80 → 40 → 20 → 10 g.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "cmtval7eo01idz0wk9ellxbu9",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows the decay curves of radioisotopes A, B, C and D.\n\nWhich radioisotope has the shortest half-life?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "explanation": "D's mass drops fastest, so it takes the least time to halve. A drops slowest and has the longest half-life.",
+      "diagram": true
+    },
+    {
+      "id": "12",
+      "source": "cmtval80401inz0wk8n17rnbr",
+      "topic": "6.1 Radioactive Decay",
+      "question": "Radioactive decay is described as random. What does this mean?",
+      "choices": [
+        "It is impossible to predict which nucleus will decay next",
+        "All the nuclei decay at the same moment",
+        "Heating the sample makes it decay faster",
+        "Decay only happens in sunlight"
+      ],
+      "answer": "A",
+      "explanation": "We can say how many nuclei will decay on average, but not which one or when. Decay is not affected by temperature or pressure either.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "cmtval8mo01ixz0wkie7oea7q",
+      "topic": "6.1 Radioactive Decay",
+      "question": "Cobalt-60 has a proton number of 27. How many neutrons are in its nucleus?",
+      "choices": [
+        "33",
+        "27",
+        "60",
+        "87"
+      ],
+      "answer": "A",
+      "explanation": "Neutrons = nucleon number − proton number = 60 − 27 = 33.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "cmtval9bl01j2z0wk42894466",
+      "topic": "6.2 Nuclear Energy",
+      "question": "What is nuclear fusion?",
+      "choices": [
+        "Two light nuclei combine to form a heavier nucleus",
+        "A heavy nucleus splits into two lighter nuclei",
+        "A nucleus emits an alpha particle",
+        "A neutron changes into a proton"
+      ],
+      "answer": "A",
+      "explanation": "Fusion joins light nuclei, such as hydrogen in the Sun. Fission is the splitting of a heavy nucleus such as uranium.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "cmtval9mw01j7z0wkfirjw77c",
+      "topic": "6.1 Radioactive Decay",
+      "question": "Uranium-238 (proton number 92) emits one alpha particle and then two beta particles. What nucleus is formed?",
+      "choices": [
+        "Nucleon number 234, proton number 92",
+        "Nucleon number 234, proton number 90",
+        "Nucleon number 238, proton number 94",
+        "Nucleon number 230, proton number 88"
+      ],
+      "answer": "A",
+      "explanation": "Alpha: 238 → 234 and 92 → 90. Each beta raises the proton number by 1: 90 → 92. The nucleon number stays at 234.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "cmtval9xf01jcz0wkz4pmydvo",
+      "topic": "6.2 Nuclear Energy",
+      "question": "In Einstein's equation E = Δmc², what does Δm stand for?",
+      "choices": [
+        "The mass defect: the mass lost in the reaction",
+        "The mass of the heaviest nucleus",
+        "The total mass after the reaction",
+        "The mass of one neutron"
+      ],
+      "answer": "A",
+      "explanation": "Δm is the difference between the mass before and the mass after. That lost mass is turned into energy.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "cmtvalbbe01jmz0wkr44hw1cw",
+      "topic": "6.1 Radioactive Decay",
+      "question": "A radioactive source has an activity of 640 s⁻¹ and a half-life of 3 days. What is its activity after 12 days?",
+      "choices": [
+        "40 s⁻¹",
+        "80 s⁻¹",
+        "160 s⁻¹",
+        "20 s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "12 days is 4 half-lives: 640 → 320 → 160 → 80 → 40 s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "cmtvalb0i01jhz0wkujoneyzk",
+      "topic": "6.2 Nuclear Energy",
+      "question": "What is the function of the coolant in a nuclear reactor?",
+      "choices": [
+        "To carry heat from the core to make steam",
+        "To absorb excess neutrons",
+        "To slow down neutrons",
+        "To stop radiation escaping"
+      ],
+      "answer": "A",
+      "explanation": "The coolant (often water or carbon dioxide) carries the heat from the fission to the heat exchanger, where it boils water to drive the turbines.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "cmtval5t401hyz0wkfp91vdr3",
+      "topic": "6.1 Radioactive Decay",
+      "question": "Which radioactive emission is the most penetrating?",
+      "choices": [
+        "Gamma ray",
+        "Alpha particle",
+        "Beta particle",
+        "They are all the same"
+      ],
+      "answer": "A",
+      "explanation": "Gamma rays need thick lead or concrete to stop them. Beta is stopped by a few mm of aluminium and alpha by paper.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "cmtval8bp01isz0wkxxxigybl",
+      "topic": "6.2 Nuclear Energy",
+      "question": "A nuclear reaction releases 3.0 × 10⁻¹¹ J of energy. What is the mass defect in atomic mass units? [1 u = 1.66 × 10⁻²⁷ kg, c = 3.0 × 10⁸ m s⁻¹]",
+      "choices": [
+        "0.20 u",
+        "0.33 u",
+        "2.0 u",
+        "0.020 u"
+      ],
+      "answer": "A",
+      "explanation": "Δm = E ÷ c² = 3.0 × 10⁻¹¹ ÷ 9.0 × 10¹⁶ = 3.33 × 10⁻²⁸ kg. In u: 3.33 × 10⁻²⁸ ÷ 1.66 × 10⁻²⁷ = 0.20 u.",
+      "diagram": false
+    }
+  ]
+}

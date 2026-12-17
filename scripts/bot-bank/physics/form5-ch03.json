@@ -1,0 +1,411 @@
+{
+  "bot": "physics",
+  "chapter": "Form 5|3",
+  "questions": [
+    {
+      "id": "01",
+      "source": "cmtvaj7l6014tz0wknwnkxjmx",
+      "topic": "3.2 Resistance",
+      "question": "The resistance of a rheostat in a circuit is increased. What happens to the current in the circuit?",
+      "choices": [
+        "It decreases",
+        "It increases",
+        "It stays the same",
+        "It becomes zero"
+      ],
+      "answer": "A",
+      "explanation": "I = V ÷ R. With the same voltage, a larger resistance gives a smaller current. That is how a rheostat controls the current.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "cmtvaj8cp014yz0wkx3fd9mb3",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows four identical resistors, R, connected to a 12 V supply. The ammeter reads 1.0 A.\n\nWhat is the potential difference across the two resistors connected in parallel?",
+      "choices": [
+        "2.4 V",
+        "4.8 V",
+        "12 V",
+        "1.2 V"
+      ],
+      "answer": "A",
+      "explanation": "Total resistance = 12 ÷ 1.0 = 12 Ω = R + R + R/2 = 2.5R, so R = 4.8 Ω. The parallel pair is 4.8 ÷ 2 = 2.4 Ω, so V = 1.0 × 2.4 = 2.4 V.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "cmtvaj8cp014yz0wkx3fd9mb3",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows four identical resistors, R, connected to a 12 V supply. The ammeter reads 1.0 A.\n\nWhat is the current through one of the two resistors connected in parallel?",
+      "choices": [
+        "0.5 A",
+        "1.0 A",
+        "2.0 A",
+        "0.25 A"
+      ],
+      "answer": "A",
+      "explanation": "All 1.0 A flows through the series resistors, then splits equally between the two identical parallel resistors: 0.5 A each.",
+      "diagram": true
+    },
+    {
+      "id": "04",
+      "source": "cmtvaj98h0153z0wkc4uc2kbc",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "Which appliance uses the most electrical energy?",
+      "choices": [
+        "A 150 W refrigerator used for 24 hours",
+        "A 2000 W kettle used for 0.5 hours",
+        "A 1000 W iron used for 2 hours",
+        "A 100 W television used for 5 hours"
+      ],
+      "answer": "A",
+      "explanation": "Energy = power × time. Refrigerator: 0.15 kW × 24 h = 3.6 kWh. Kettle: 1 kWh. Iron: 2 kWh. Television: 0.5 kWh.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "cmtvajafa0158z0wk3ficrlv7",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "There is a potential difference of 6 V across a 3 Ω resistor. What is the current through it?",
+      "choices": [
+        "2 A",
+        "18 A",
+        "0.5 A",
+        "9 A"
+      ],
+      "answer": "A",
+      "explanation": "I = V ÷ R = 6 ÷ 3 = 2 A.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "cmtvajb6w015dz0wkjk3x8dq9",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "A graph of terminal potential difference, V, against current, I, is drawn for a dry cell. What does the intercept on the V-axis represent?",
+      "choices": [
+        "The electromotive force of the cell",
+        "The internal resistance of the cell",
+        "The external resistance",
+        "The maximum current"
+      ],
+      "answer": "A",
+      "explanation": "V = ε − Ir. When I = 0, V = ε, so the V-intercept is the e.m.f. The negative gradient is the internal resistance.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "cmtvajccj015iz0wks9eyov9j",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "A cell of e.m.f. 6.0 V and internal resistance 1.0 Ω is connected to a 5.0 Ω resistor. What is the current?",
+      "choices": [
+        "1.0 A",
+        "1.2 A",
+        "6.0 A",
+        "0.83 A"
+      ],
+      "answer": "A",
+      "explanation": "I = ε ÷ (R + r) = 6.0 ÷ (5.0 + 1.0) = 1.0 A.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "cmtvajcx1015nz0wk03ppttar",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "Resistors of 6 Ω, 6 Ω and 3 Ω are connected in parallel across a 12 V supply. What is the total power?",
+      "choices": [
+        "96 W",
+        "48 W",
+        "24 W",
+        "9.6 W"
+      ],
+      "answer": "A",
+      "explanation": "Each resistor has the full 12 V across it. P = V² ÷ R: 144 ÷ 6 = 24 W, 24 W and 144 ÷ 3 = 48 W. Total = 96 W.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "cmtvajd7n015sz0wkf7p78aq1",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "The energy a source transfers to move one coulomb of charge around a complete circuit. This is the meaning of",
+      "choices": [
+        "electromotive force",
+        "potential difference",
+        "internal resistance",
+        "electric current"
+      ],
+      "answer": "A",
+      "explanation": "E.m.f. is the work done by the source on each coulomb around the whole circuit. Potential difference is the work done between two points.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "cmtvajdwf015xz0wkgbwwamu1",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows graphs of V against I for wires P, Q, R and S, all made of the same material with the same thickness.\n\nWhich wire is the shortest?",
+      "choices": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "answer": "D",
+      "explanation": "The gradient of a V–I graph is the resistance. S has the smallest gradient, so the least resistance. For the same material and thickness, a shorter wire has less resistance.",
+      "diagram": true
+    },
+    {
+      "id": "11",
+      "source": "cmtvajes60167z0wk7pgysy7o",
+      "topic": "3.2 Resistance",
+      "question": "Two wires of the same material and length are labelled s.w.g. 24 and s.w.g. 30. Which statement is correct?",
+      "choices": [
+        "The s.w.g. 30 wire is thinner and has a higher resistance",
+        "The s.w.g. 30 wire is thicker and has a higher resistance",
+        "The s.w.g. 30 wire is thinner and has a lower resistance",
+        "Both wires have the same resistance"
+      ],
+      "answer": "A",
+      "explanation": "A larger s.w.g. number means a thinner wire. A thinner wire has a smaller cross-sectional area, so a higher resistance.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "cmtvajfne016cz0wki75pc2ki",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "In which direction do electric field lines point?",
+      "choices": [
+        "From positive charge towards negative charge",
+        "From negative charge towards positive charge",
+        "Around a charge in circles",
+        "Always downwards"
+      ],
+      "answer": "A",
+      "explanation": "An electric field line shows the direction of the force on a positive charge, so it points away from positive and towards negative.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "cmtvajfxp016hz0wkdkctg3gu",
+      "topic": "3.2 Resistance",
+      "question": "Which change increases the resistance of a wire?",
+      "choices": [
+        "Using a longer wire",
+        "Using a thicker wire",
+        "Lowering the temperature of the wire",
+        "Using a material of lower resistivity"
+      ],
+      "answer": "A",
+      "explanation": "R = ρl ÷ A. Resistance increases with length and resistivity, decreases with cross-sectional area, and falls when a metal wire is cooled.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "cmtvajg81016mz0wkrn17oruz",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "A heater of resistance 48 Ω is connected to a 240 V supply for 1 minute. How much heat is produced?",
+      "choices": [
+        "72 000 J",
+        "1 200 J",
+        "11 520 J",
+        "300 J"
+      ],
+      "answer": "A",
+      "explanation": "P = V² ÷ R = 240² ÷ 48 = 1200 W. E = Pt = 1200 × 60 = 72 000 J.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "cmtvajgs8016rz0wkfoikpzyo",
+      "topic": "3.2 Resistance",
+      "question": "For a resistor, V is directly proportional to I. When the current is 2 A, the potential difference is 10 V. What is its resistance?",
+      "choices": [
+        "5 Ω",
+        "20 Ω",
+        "0.2 Ω",
+        "12 Ω"
+      ],
+      "answer": "A",
+      "explanation": "R = V ÷ I = 10 ÷ 2 = 5 Ω. This is also the gradient of its V against I line.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "cmtvajhjp016wz0wk4utokbp3",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "The diagram shows a dry cell, a 2.0 Ω bulb and a switch. With the switch open, the voltmeter reads 1.5 V. With the switch closed, the ammeter reads 0.6 A.\n\nWhat does the voltmeter read with the switch closed?",
+      "choices": [
+        "1.2 V",
+        "1.5 V",
+        "0.3 V",
+        "0.9 V"
+      ],
+      "answer": "A",
+      "explanation": "With the switch closed, the voltmeter reads the terminal p.d. across the bulb: V = IR = 0.6 × 2.0 = 1.2 V. The other 0.3 V is lost inside the cell.",
+      "diagram": true
+    },
+    {
+      "id": "17",
+      "source": "cmtvajif50171z0wkb59udyob",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "Two air conditioners do the same job. One has a 5-star energy label and the other has a 2-star label. Which statement is correct?",
+      "choices": [
+        "The 5-star unit uses less electrical energy for the same cooling",
+        "The 5-star unit wastes more energy as heat",
+        "The 2-star unit is more efficient",
+        "Both use the same amount of energy"
+      ],
+      "answer": "A",
+      "explanation": "More stars mean higher efficiency: less energy is wasted, so less electrical energy is needed to do the same job.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "cmtvajjg80176z0wkno8xazqy",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "A small positively charged ball is placed between two parallel metal plates. The top plate is positive and the bottom plate is negative. Which way does the ball move?",
+      "choices": [
+        "Towards the bottom plate",
+        "Towards the top plate",
+        "It stays still",
+        "Out of the gap sideways"
+      ],
+      "answer": "A",
+      "explanation": "The field points from the positive plate to the negative plate. A positive charge is pushed along the field, towards the negative bottom plate.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "cmtvajkvx017gz0wk8s33nz97",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "Why is the terminal potential difference of a battery less than its e.m.f. when a current flows?",
+      "choices": [
+        "Some energy is used up by the battery's internal resistance",
+        "The e.m.f. increases when current flows",
+        "The external resistance becomes zero",
+        "The current stops at the terminals"
+      ],
+      "answer": "A",
+      "explanation": "V = ε − Ir. Part of the e.m.f. is 'lost' as Ir across the internal resistance, so the voltage at the terminals is smaller.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "cmtvajmki0180z0wkfom8iq9b",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "A 1500 W kettle is switched on for 10 minutes. How much electrical energy does it use?",
+      "choices": [
+        "9.0 × 10⁵ J",
+        "1.5 × 10⁴ J",
+        "2.5 × 10³ J",
+        "9.0 × 10³ J"
+      ],
+      "answer": "A",
+      "explanation": "E = Pt = 1500 W × (10 × 60 s) = 900 000 J = 9.0 × 10⁵ J.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "cmtvajnbh0185z0wk8z0w065o",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "A current of 2.0 A flows through a wire for 30 s. How much charge passes through it?",
+      "choices": [
+        "60 C",
+        "15 C",
+        "0.067 C",
+        "32 C"
+      ],
+      "answer": "A",
+      "explanation": "Q = It = 2.0 × 30 = 60 C.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "cmtvajo9w018az0wklmqutgqv",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "A designer wants a heating element that produces more heat from the same mains supply. Which change works?",
+      "choices": [
+        "Use a thicker element so its resistance is lower",
+        "Use a longer element so its resistance is higher",
+        "Use a thinner element",
+        "Use a material with a higher resistivity and the same size"
+      ],
+      "answer": "A",
+      "explanation": "With a fixed voltage, P = V² ÷ R, so a lower resistance gives more power. A thicker wire has less resistance.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "cmtvajp1o018fz0wkii33ilx5",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "A car's headlights dim when the starter motor is switched on. Why?",
+      "choices": [
+        "The large current increases the voltage lost across the battery's internal resistance",
+        "The e.m.f. of the battery increases",
+        "The headlights' resistance becomes zero",
+        "The starter motor stores the charge"
+      ],
+      "answer": "A",
+      "explanation": "The starter motor draws a very large current, so Ir becomes large. The terminal p.d. (ε − Ir) falls, and the lights get less voltage.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "cmtvajsat018uz0wkfrzfojxu",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "A 2000 W heater is used for 3 hours. How much energy does it use, in kWh?",
+      "choices": [
+        "6 kWh",
+        "6000 kWh",
+        "0.67 kWh",
+        "667 kWh"
+      ],
+      "answer": "A",
+      "explanation": "Energy in kWh = power in kW × time in hours = 2 kW × 3 h = 6 kWh.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "cmtvajsye018zz0wkqzvsofdo",
+      "topic": "3.2 Resistance",
+      "question": "On a V–I graph, conductor P has a steeper line than conductor Q. Which statement is correct?",
+      "choices": [
+        "P has a higher resistance than Q",
+        "P has a lower resistance than Q",
+        "P lets a larger current flow at the same voltage",
+        "P and Q have the same resistance"
+      ],
+      "answer": "A",
+      "explanation": "The gradient of a V–I graph is the resistance. A steeper line means more voltage is needed for each ampere, so P has more resistance.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "cmtvajtic0194z0wk7ou96b8g",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "Two lamps are labelled 240 V, 60 W and 240 V, 100 W. Which statement is correct?",
+      "choices": [
+        "The 60 W lamp has the higher resistance",
+        "The 100 W lamp has the higher resistance",
+        "Both lamps have the same resistance",
+        "The 60 W lamp draws the larger current"
+      ],
+      "answer": "A",
+      "explanation": "R = V² ÷ P. 60 W lamp: 57 600 ÷ 60 = 960 Ω. 100 W lamp: 57 600 ÷ 100 = 576 Ω.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "cmtvajl6l017lz0wkby261wk7",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "What is the SI unit of electric charge?",
+      "choices": [
+        "Coulomb (C)",
+        "Ampere (A)",
+        "Volt (V)",
+        "Ohm (Ω)"
+      ],
+      "answer": "A",
+      "explanation": "Charge is measured in coulombs. One coulomb is the charge carried by a current of 1 A in 1 s.",
+      "diagram": false
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "bot": "physics",
+  "chapter": "Form 5|7",
+  "questions": [
+    {
+      "id": "01",
+      "source": "cmtvalcw201jxz0wkqazllzro",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "Electrons passed through a thin crystal form a diffraction pattern. What does this show?",
+      "choices": [
+        "Electrons can behave as waves",
+        "Electrons have no mass",
+        "Electrons are positively charged",
+        "Light is made of particles"
+      ],
+      "answer": "A",
+      "explanation": "Diffraction is a wave property. Electrons also have mass and momentum, so they show wave-particle duality.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "cmtvaldyf01k2z0wkijwjsqkc",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "A graph of maximum kinetic energy of photoelectrons against light frequency is a straight line. What does its gradient represent?",
+      "choices": [
+        "Planck's constant",
+        "The work function",
+        "The threshold frequency",
+        "The speed of light"
+      ],
+      "answer": "A",
+      "explanation": "K_max = hf − W, which has the form y = mx + c. The gradient is h, Planck's constant.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "cmtvaleuu01k7z0wkybbf99m5",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "What is meant by the threshold frequency of a metal?",
+      "choices": [
+        "The minimum frequency of light that can release electrons from its surface",
+        "The maximum frequency of light the metal can absorb",
+        "The frequency at which the metal melts",
+        "The frequency of the emitted electrons"
+      ],
+      "answer": "A",
+      "explanation": "Below the threshold frequency, each photon has too little energy to release an electron, however bright the light is.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "cmtvalg1401kcz0wk0z878ery",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "In Einstein's equation hf = W + ½mv²max, what does W represent?",
+      "choices": [
+        "The minimum energy needed to release an electron from the metal surface",
+        "The maximum kinetic energy of the photoelectron",
+        "The energy of the photon",
+        "The number of electrons released"
+      ],
+      "answer": "A",
+      "explanation": "W is the work function. The photon's energy hf pays the work function first; whatever is left becomes kinetic energy.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "cmtvalgc501khz0wkj9xxt02k",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "The intensity of light shining on a metal is doubled, keeping the same frequency. What happens to the maximum kinetic energy of the photoelectrons?",
+      "choices": [
+        "It stays the same",
+        "It doubles",
+        "It halves",
+        "It becomes zero"
+      ],
+      "answer": "A",
+      "explanation": "Brighter light means more photons, so more electrons are released. Each photon still has the same energy hf, so the maximum kinetic energy is unchanged.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "cmtvalgnt01kmz0wkbn3t2gkg",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "Which device uses the photoelectric effect?",
+      "choices": [
+        "A solar cell",
+        "An electric kettle",
+        "A transformer",
+        "A loudspeaker"
+      ],
+      "answer": "A",
+      "explanation": "A solar cell releases electrons when light falls on it, producing a current.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "cmtvalgyc01krz0wkgis4lyhh",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "Who used the idea of photons to explain the photoelectric effect?",
+      "choices": [
+        "Albert Einstein",
+        "Max Planck",
+        "Thomas Young",
+        "Louis de Broglie"
+      ],
+      "answer": "A",
+      "explanation": "Planck introduced quanta of energy. Einstein used them to describe light as photons, which explained the photoelectric effect.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "cmtvalhm001kwz0wkn49bxthf",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "A 60 W lamp emits light of wavelength 600 nm. How many photons does it emit per second? [h = 6.63 × 10⁻³⁴ J s, c = 3.0 × 10⁸ m s⁻¹]",
+      "choices": [
+        "1.81 × 10²⁰",
+        "3.32 × 10⁻¹⁹",
+        "5.53 × 10¹⁸",
+        "1.81 × 10²⁹"
+      ],
+      "answer": "A",
+      "explanation": "Photon energy = hc ÷ λ = 6.63 × 10⁻³⁴ × 3.0 × 10⁸ ÷ 6.0 × 10⁻⁷ = 3.32 × 10⁻¹⁹ J. Photons per second = 60 ÷ 3.32 × 10⁻¹⁹ = 1.81 × 10²⁰.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "cmtvali7x01l6z0wkdn3sujnu",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "Which scientist proposed that moving particles such as electrons also have a wavelength?",
+      "choices": [
+        "Louis de Broglie",
+        "Thomas Young",
+        "Isaac Newton",
+        "J.J. Thomson"
+      ],
+      "answer": "A",
+      "explanation": "De Broglie proposed λ = h ÷ p for particles. Young's double-slit experiment showed light behaves as a wave.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "cmtvaljjv01lbz0wk8ofkcsy6",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "An electron microscope can show much finer detail than a light microscope. Why?",
+      "choices": [
+        "Fast electrons have a much shorter wavelength than visible light",
+        "Electrons are brighter than light",
+        "Electrons have no mass",
+        "Electrons travel faster than light"
+      ],
+      "answer": "A",
+      "explanation": "Electrons behave as waves, and fast electrons have a very short de Broglie wavelength, so they can resolve smaller details.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "cmtvalkpr01llz0wkj6w7d3eg",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "On a graph of maximum kinetic energy of photoelectrons against frequency, where does the line cross the frequency axis?",
+      "choices": [
+        "At the threshold frequency",
+        "At Planck's constant",
+        "At the work function",
+        "At zero frequency"
+      ],
+      "answer": "A",
+      "explanation": "Where K_max = 0, the photon has just enough energy to release an electron, so that frequency is the threshold frequency.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "cmtvall0401lqz0wkxt1ss2g9",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "The speed of an electron is doubled. What happens to its de Broglie wavelength?",
+      "choices": [
+        "It is halved",
+        "It doubles",
+        "It is quartered",
+        "It stays the same"
+      ],
+      "answer": "A",
+      "explanation": "λ = h ÷ mv. Doubling v doubles the momentum, so the wavelength is halved.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "cmtvall0401lqz0wkxt1ss2g9",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "An electron of mass 9.11 × 10⁻³¹ kg moves at 1.0 × 10⁶ m s⁻¹. What is its de Broglie wavelength? [h = 6.63 × 10⁻³⁴ J s]",
+      "choices": [
+        "7.28 × 10⁻¹⁰ m",
+        "1.37 × 10⁹ m",
+        "6.04 × 10⁻⁶⁴ m",
+        "7.28 × 10⁻⁴ m"
+      ],
+      "answer": "A",
+      "explanation": "λ = h ÷ mv = 6.63 × 10⁻³⁴ ÷ (9.11 × 10⁻³¹ × 1.0 × 10⁶) = 7.28 × 10⁻¹⁰ m.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "cmtvallv101lvz0wkbujlvrpx",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "The diagram shows graphs of maximum kinetic energy against light frequency for metals A, B, C and D.\n\nWhich metal has the largest work function?",
+      "choices": [
+        "Metal A",
+        "Metal B",
+        "Metal C",
+        "Metal D"
+      ],
+      "answer": "D",
+      "explanation": "Work function = h × threshold frequency. D's line crosses the frequency axis furthest to the right, so its threshold frequency and work function are the largest.",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "cmtvallv101lvz0wkbujlvrpx",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "The diagram shows graphs of maximum kinetic energy against light frequency for metals A, B, C and D. Why are the four lines parallel?",
+      "choices": [
+        "Their gradient is Planck's constant, which is the same for every metal",
+        "All four metals have the same work function",
+        "All four metals have the same threshold frequency",
+        "The same light was used for every metal"
+      ],
+      "answer": "A",
+      "explanation": "K_max = hf − W. The gradient is always h. Only the work function changes, which shifts the line sideways.",
+      "diagram": true
+    },
+    {
+      "id": "16",
+      "source": "cmtvalmmq01m0z0wkm6p478ox",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "Light below a metal's threshold frequency shines on it, and no electrons are released. What happens if the light is made much brighter?",
+      "choices": [
+        "Still no electrons are released",
+        "Electrons are released with low kinetic energy",
+        "Electrons are released with high kinetic energy",
+        "The threshold frequency decreases"
+      ],
+      "answer": "A",
+      "explanation": "Each photon still has too little energy. Brighter light gives more photons, but none of them can release an electron.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "cmtvalnkh01m5z0wk369ekunu",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "Light has a frequency of 5.0 × 10¹⁴ Hz. What is the energy of one photon? [h = 6.63 × 10⁻³⁴ J s]",
+      "choices": [
+        "3.3 × 10⁻¹⁹ J",
+        "1.3 × 10⁻⁴⁸ J",
+        "7.5 × 10⁴⁷ J",
+        "3.3 × 10⁻³⁴ J"
+      ],
+      "answer": "A",
+      "explanation": "E = hf = 6.63 × 10⁻³⁴ × 5.0 × 10¹⁴ = 3.3 × 10⁻¹⁹ J.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "cmtvaloho01mfz0wk1php2j6m",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "Red light releases photoelectrons from a metal. Blue light is used instead. What happens to the maximum kinetic energy of the photoelectrons?",
+      "choices": [
+        "It increases",
+        "It decreases",
+        "It stays the same",
+        "It becomes zero"
+      ],
+      "answer": "A",
+      "explanation": "Blue light has a higher frequency (shorter wavelength), so each photon has more energy, and the electrons leave with more kinetic energy.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "cmtvalos601mkz0wkol7m87pa",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "A black body is heated to a higher temperature. What happens to the peak of its radiation spectrum?",
+      "choices": [
+        "It moves to a shorter wavelength",
+        "It moves to a longer wavelength",
+        "It stays at the same wavelength",
+        "The spectrum disappears"
+      ],
+      "answer": "A",
+      "explanation": "A hotter body radiates more energy and its peak shifts towards shorter wavelengths: red-hot, then white-hot.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "cmtvalq5r01mpz0wkmw4w4w55",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "The diagram shows a graph of maximum kinetic energy against light frequency for photoelectrons from a silver plate.\n\nWhat is the threshold frequency of silver?",
+      "choices": [
+        "1.1 × 10¹⁵ Hz",
+        "1.1 × 10¹⁴ Hz",
+        "2.0 × 10¹⁵ Hz",
+        "1.6 × 10¹⁵ Hz"
+      ],
+      "answer": "A",
+      "explanation": "The line meets the frequency axis at 11 × 10¹⁴ Hz, which is 1.1 × 10¹⁵ Hz.",
+      "diagram": true
+    },
+    {
+      "id": "21",
+      "source": "cmtvalq5r01mpz0wkmw4w4w55",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "The diagram shows a graph of maximum kinetic energy against light frequency for photoelectrons from a silver plate.\n\nWhat is the maximum kinetic energy of the photoelectrons when light of frequency 15 × 10¹⁴ Hz is used?",
+      "choices": [
+        "About 1.6 eV",
+        "About 4.6 eV",
+        "About 0.6 eV",
+        "About 6.2 eV"
+      ],
+      "answer": "A",
+      "explanation": "Reading up from 15 × 10¹⁴ Hz, the line is at about 1.6 eV. Check: h(f − f₀) = 6.63 × 10⁻³⁴ × 4 × 10¹⁴ ≈ 2.7 × 10⁻¹⁹ J ≈ 1.7 eV.",
+      "diagram": true
+    },
+    {
+      "id": "22",
+      "source": "cmtvalqgo01muz0wkx0l2mpr7",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "Blue light has a wavelength of 450 nm. What is the energy of one photon? [h = 6.63 × 10⁻³⁴ J s, c = 3.0 × 10⁸ m s⁻¹]",
+      "choices": [
+        "4.42 × 10⁻¹⁹ J",
+        "2.98 × 10⁻²⁵ J",
+        "4.42 × 10⁻²⁸ J",
+        "1.99 × 10⁻²⁵ J"
+      ],
+      "answer": "A",
+      "explanation": "E = hc ÷ λ = 6.63 × 10⁻³⁴ × 3.0 × 10⁸ ÷ 4.5 × 10⁻⁷ = 4.42 × 10⁻¹⁹ J.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "cmtvalnv301maz0wk5bivogvc",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "Photons of energy 5.0 eV fall on a metal with a work function of 2.0 eV. What is the maximum kinetic energy of the photoelectrons?",
+      "choices": [
+        "3.0 eV",
+        "7.0 eV",
+        "2.5 eV",
+        "10 eV"
+      ],
+      "answer": "A",
+      "explanation": "K_max = hf − W = 5.0 − 2.0 = 3.0 eV.",
+      "diagram": false
+    }
+  ]
+}

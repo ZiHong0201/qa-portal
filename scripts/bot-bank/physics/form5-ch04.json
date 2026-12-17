@@ -1,0 +1,336 @@
+{
+  "bot": "physics",
+  "chapter": "Form 5|4",
+  "questions": [
+    {
+      "id": "01",
+      "source": "cmtvajuqc019az0wkcenn353v",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "Which rule is used to find the north pole of a current-carrying solenoid?",
+      "choices": [
+        "Right-hand grip rule",
+        "Fleming's left-hand rule",
+        "Fleming's right-hand rule",
+        "Lenz's law"
+      ],
+      "answer": "A",
+      "explanation": "Curl the fingers of the right hand in the direction of the current in the coils; the thumb points to the north pole.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "cmtvajv18019fz0wkzi3ijmp4",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "Why does a glass pot not heat up on an induction cooker?",
+      "choices": [
+        "Glass does not conduct electricity, so no eddy currents are induced in it",
+        "Glass reflects the magnetic field",
+        "Glass is too heavy",
+        "Glass conducts heat too well"
+      ],
+      "answer": "A",
+      "explanation": "An induction cooker's changing magnetic field induces eddy currents in a metal pot, and these heat it. Glass is an insulator, so no current flows.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "cmtvajxii019pz0wk0ztg0h0m",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "A magnet is pushed into a solenoid connected to a galvanometer. Which change gives a bigger deflection?",
+      "choices": [
+        "Using a stronger magnet",
+        "Using a solenoid with fewer turns",
+        "Pushing the magnet in more slowly",
+        "Using a longer connecting wire"
+      ],
+      "answer": "A",
+      "explanation": "A stronger magnet means more magnetic flux is cut each second, so the induced e.m.f. and current are larger.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "cmtvajyiu019uz0wk9me85tpf",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer with a primary coil of 12 000 turns on a 240 V supply. Suppose the secondary coil had to give 12 V instead of 20 V.\n\nHow many turns would the secondary coil need?",
+      "choices": [
+        "600",
+        "1000",
+        "240 000",
+        "50"
+      ],
+      "answer": "A",
+      "explanation": "Ns ÷ Np = Vs ÷ Vp, so Ns = 12 000 × 12 ÷ 240 = 600 turns.",
+      "diagram": true
+    },
+    {
+      "id": "05",
+      "source": "cmtvajz4c019zz0wkxmkn2z4g",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "In Fleming's left-hand rule, what does the first finger represent?",
+      "choices": [
+        "Magnetic field",
+        "Current",
+        "Force",
+        "Induced e.m.f."
+      ],
+      "answer": "A",
+      "explanation": "First finger: Field. Second finger: Current. Thumb: motion (force).",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "cmtvajzxm01a4z0wkin4ig9dn",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "A magnet is dropped through a coil connected to a galvanometer. It is then dropped from a greater height. Why is the deflection larger?",
+      "choices": [
+        "The magnet moves faster, so it cuts the magnetic flux at a higher rate",
+        "The magnet becomes stronger when it falls further",
+        "The coil gains more turns",
+        "The magnet's poles reverse"
+      ],
+      "answer": "A",
+      "explanation": "Faraday's law: the induced e.m.f. depends on the rate of cutting of magnetic flux. A faster magnet cuts the flux faster.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "cmtvak0pk01a9z0wkx08vv1ck",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer with a 240 V a.c. input. The output is 350 V and the output current is 2 A.\n\nWhat is the output power?",
+      "choices": [
+        "700 W",
+        "480 W",
+        "175 W",
+        "84 000 W"
+      ],
+      "answer": "A",
+      "explanation": "Output power = Vs × Is = 350 × 2 = 700 W.",
+      "diagram": true
+    },
+    {
+      "id": "08",
+      "source": "cmtvak0pk01a9z0wkx08vv1ck",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer with an efficiency of 85%. The output is 350 V and the output current is 2 A.\n\nWhat is the input power?",
+      "choices": [
+        "824 W",
+        "700 W",
+        "595 W",
+        "480 W"
+      ],
+      "answer": "A",
+      "explanation": "Output power = 350 × 2 = 700 W. Efficiency = output ÷ input, so input = 700 ÷ 0.85 ≈ 824 W.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "cmtvak2f101ajz0wknw777h04",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The direction of the induced current always opposes the change that produces it. Which law is this?",
+      "choices": [
+        "Lenz's law",
+        "Faraday's law",
+        "Fleming's left-hand rule",
+        "Ohm's law"
+      ],
+      "answer": "A",
+      "explanation": "Lenz's law gives the direction of the induced current. Faraday's law gives its size.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "cmtvak3qv01aoz0wkvhq8ek6e",
+      "topic": "4.3 Transformer",
+      "question": "Why is the iron core of a transformer made of thin laminated sheets?",
+      "choices": [
+        "To reduce eddy currents in the core",
+        "To increase the output voltage",
+        "To make the core a better magnet",
+        "To change a.c. into d.c."
+      ],
+      "answer": "A",
+      "explanation": "The insulated layers block the eddy currents induced in the core, so less energy is wasted as heat.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "cmtvak4t501atz0wk6xffu5ub",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "A current-carrying wire hangs between the poles of a magnet and is pushed sideways. Which change makes the force on it larger?",
+      "choices": [
+        "Increasing the current",
+        "Reversing the current",
+        "Using weaker magnets",
+        "Moving the magnets further apart"
+      ],
+      "answer": "A",
+      "explanation": "The force increases with the current and with the strength of the magnetic field. Reversing the current only reverses the direction of the force.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "cmtvak5ml01ayz0wkgdnuhegl",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "Pushing the N pole of a magnet into a solenoid makes a galvanometer deflect to the right. What happens when the N pole is pulled out?",
+      "choices": [
+        "It deflects to the left",
+        "It deflects to the right",
+        "It does not deflect",
+        "It deflects to the right, then stays there"
+      ],
+      "answer": "A",
+      "explanation": "Pulling the magnet out reverses the change in flux, so by Lenz's law the induced current flows the other way.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "cmtvak5x601b3z0wkn212mr7w",
+      "topic": "4.3 Transformer",
+      "question": "Why does a transformer not work with a battery?",
+      "choices": [
+        "Direct current gives an unchanging magnetic field, so no e.m.f. is induced in the secondary coil",
+        "The battery's voltage is too low",
+        "Batteries cannot be connected to coils",
+        "The core becomes demagnetised"
+      ],
+      "answer": "A",
+      "explanation": "A transformer needs a changing magnetic flux to induce an e.m.f. A steady d.c. current gives a steady field.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "cmtvak8vq01bnz0wkqwu11ce7",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "What is the function of the slip rings in an alternating current generator?",
+      "choices": [
+        "To keep the rotating coil connected to the outside circuit, giving an a.c. output",
+        "To reverse the current every half turn so the output is d.c.",
+        "To make the magnetic field stronger",
+        "To reduce friction"
+      ],
+      "answer": "A",
+      "explanation": "Each slip ring stays connected to one end of the coil, so the output alternates as the coil turns. A commutator would reverse the connections and give d.c.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "cmtvak9u301bsz0wk8wm3sfeu",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "Which change increases the e.m.f. induced when a magnet is pushed into a coil?",
+      "choices": [
+        "Using a coil with more turns",
+        "Using a coil with fewer turns",
+        "Holding the magnet still inside the coil",
+        "Using a weaker magnet"
+      ],
+      "answer": "A",
+      "explanation": "More turns means more wire cutting the flux, so a larger e.m.f. is induced.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "cmtvakbj501c7z0wk8b3kiiv1",
+      "topic": "4.3 Transformer",
+      "question": "An ideal transformer lights a 12 V, 36 W lamp at normal brightness from a 240 V supply. What is the current in the primary coil?",
+      "choices": [
+        "0.15 A",
+        "3.0 A",
+        "0.05 A",
+        "20 A"
+      ],
+      "answer": "A",
+      "explanation": "In an ideal transformer, input power = output power = 36 W. Ip = 36 ÷ 240 = 0.15 A.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "cmtvakcd501ccz0wkdwynbj5x",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "Which change makes a d.c. motor turn faster?",
+      "choices": [
+        "Increasing the current",
+        "Reversing the battery",
+        "Using a weaker magnet",
+        "Using fewer turns on the coil"
+      ],
+      "answer": "A",
+      "explanation": "A larger current gives a larger force on the coil, so it turns faster. Reversing the battery only reverses the direction of rotation.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "cmtvakdd301chz0wk2f7q934f",
+      "topic": "4.3 Transformer",
+      "question": "Why is electricity sent along the national grid at a very high voltage?",
+      "choices": [
+        "The current is lower, so less power is lost as heat in the cables",
+        "High voltage travels faster",
+        "It makes the electricity safer for homes",
+        "It increases the current in the cables"
+      ],
+      "answer": "A",
+      "explanation": "For the same power, P = VI, so a higher voltage means a lower current. Power lost in the cables is I²R, so it drops a lot.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "cmtvakdns01cmz0wk4041lu7b",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "Which device works by the motor effect?",
+      "choices": [
+        "Loudspeaker",
+        "Transformer",
+        "Microphone",
+        "Induction cooker"
+      ],
+      "answer": "A",
+      "explanation": "In a loudspeaker, the current in the coil sits in a magnet's field and feels a force that moves the cone. The others use electromagnetic induction.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "cmtvakfnz01cwz0wk8sbnq4gh",
+      "topic": "4.3 Transformer",
+      "question": "A transformer has 1000 turns on its primary coil and 50 turns on its secondary coil. The input is 240 V. What is the output voltage?",
+      "choices": [
+        "12 V",
+        "4800 V",
+        "48 V",
+        "1.2 V"
+      ],
+      "answer": "A",
+      "explanation": "Vs = Vp × Ns ÷ Np = 240 × 50 ÷ 1000 = 12 V. It is a step-down transformer.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "cmtvak7s001bdz0wksji0jvtx",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "A magnet is held still inside a coil connected to a galvanometer. What does the galvanometer show?",
+      "choices": [
+        "Zero, because no magnetic flux is being cut",
+        "A steady deflection",
+        "A deflection that keeps growing",
+        "A deflection that keeps reversing"
+      ],
+      "answer": "A",
+      "explanation": "An e.m.f. is induced only when the flux through the coil changes. With no relative motion, nothing is induced.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "cmtvak24p01aez0wkpof027rb",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "A current-carrying wire in a magnetic field feels a force upwards. Both the current and the magnetic field are then reversed. What is the direction of the force now?",
+      "choices": [
+        "Upwards",
+        "Downwards",
+        "There is no force",
+        "Along the wire"
+      ],
+      "answer": "A",
+      "explanation": "Reversing one of them reverses the force. Reversing both reverses it twice, so it points the same way as before.",
+      "diagram": false
+    }
+  ]
+}

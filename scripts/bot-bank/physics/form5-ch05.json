@@ -1,0 +1,306 @@
+{
+  "bot": "physics",
+  "chapter": "Form 5|5",
+  "questions": [
+    {
+      "id": "01",
+      "source": "cmtvakg8k01d2z0wk1569aaqq",
+      "topic": "5.1 Electron",
+      "question": "Which statement about cathode rays is correct?",
+      "choices": [
+        "They are negatively charged",
+        "They are positively charged",
+        "They cannot be deflected by a magnetic field",
+        "They travel slowly"
+      ],
+      "answer": "A",
+      "explanation": "Cathode rays are beams of fast-moving electrons, so they are negative and are deflected by both electric and magnetic fields.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "cmtvakh1b01d7z0wkfwt7lo84",
+      "topic": "5.3 Transistor",
+      "question": "What happens to the resistance of a thermistor when its temperature rises?",
+      "choices": [
+        "It decreases",
+        "It increases",
+        "It stays the same",
+        "It becomes infinite"
+      ],
+      "answer": "A",
+      "explanation": "The thermistors used in SPM circuits have a resistance that falls as they get hotter. Fire alarms rely on this.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "cmtvakhbx01dcz0wkkneq5rie",
+      "topic": "5.1 Electron",
+      "question": "Which of the following increases the rate of thermionic emission from a cathode?",
+      "choices": [
+        "Using a cathode with a larger surface area",
+        "Lowering the temperature of the cathode",
+        "Using a cathode with a smaller surface area",
+        "Filling the tube with air"
+      ],
+      "answer": "A",
+      "explanation": "More electrons escape from a hotter cathode and from a larger surface. Thermionic emission happens in a vacuum.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "cmtvaki4701dhz0wk5ub2xfa2",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "A diode is connected in reverse bias. What happens?",
+      "choices": [
+        "Almost no current flows",
+        "A large current flows",
+        "The diode stores charge",
+        "The current is doubled"
+      ],
+      "answer": "A",
+      "explanation": "In reverse bias the depletion layer widens and the diode has a very high resistance, so almost no current flows.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "cmtvakkrb01dwz0wky0cwekr5",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a light-controlled circuit with a 10 kΩ resistor, R, and a light-dependent resistor between X and Y, on a 6 V supply. At night the LDR's resistance is 20 kΩ.\n\nWhat is the potential difference across XY?",
+      "choices": [
+        "4 V",
+        "2 V",
+        "3 V",
+        "6 V"
+      ],
+      "answer": "A",
+      "explanation": "The two resistors share the 6 V in proportion to their resistance: V_XY = 20 ÷ (10 + 20) × 6 = 4 V.",
+      "diagram": true
+    },
+    {
+      "id": "06",
+      "source": "cmtvakkrb01dwz0wky0cwekr5",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a light-controlled circuit with a light-dependent resistor between X and Y.\n\nWhen does the lamp light up?",
+      "choices": [
+        "In the dark, because the LDR's resistance is high",
+        "In bright light, because the LDR's resistance is high",
+        "In the dark, because the LDR's resistance is low",
+        "In bright light, because the LDR's resistance is low"
+      ],
+      "answer": "A",
+      "explanation": "In the dark the LDR's resistance rises, so it takes a larger share of the 6 V. The higher voltage across XY switches the transistor on, and the lamp lights.",
+      "diagram": true
+    },
+    {
+      "id": "07",
+      "source": "cmtvakmod01e6z0wkjnuooyf5",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "A diode, a bulb and a battery are connected so that the diode is forward biased. Which statement is correct?",
+      "choices": [
+        "The bulb lights up because current flows through the diode",
+        "The bulb does not light because the diode blocks the current",
+        "The depletion layer becomes wider",
+        "The diode's resistance becomes very high"
+      ],
+      "answer": "A",
+      "explanation": "In forward bias the depletion layer narrows and the diode's resistance is low, so current flows and the bulb lights.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "cmtvaknw101egz0wklciiqtex",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "A single diode is connected in series with a resistor to an a.c. supply. What is the current through the resistor like?",
+      "choices": [
+        "It flows in one direction only, for half of each cycle",
+        "It is a steady, smooth direct current",
+        "It alternates exactly like the supply",
+        "It is zero"
+      ],
+      "answer": "A",
+      "explanation": "The diode conducts only when forward biased, so the negative half of each cycle is cut off. This is half-wave rectification.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "cmtvakpnt01eqz0wk1d06vg31",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "What happens to the depletion layer of a diode when it is reverse biased?",
+      "choices": [
+        "It becomes wider",
+        "It becomes thinner",
+        "It disappears",
+        "It stays the same"
+      ],
+      "answer": "A",
+      "explanation": "In reverse bias, electrons and holes are pulled away from the p-n junction, so the depletion layer widens.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "cmtvakrkn01f0z0wkt62892u8",
+      "topic": "5.1 Electron",
+      "question": "A beam of cathode rays passes between two parallel plates. The top plate is positive and the bottom plate is negative. Which way does the beam bend?",
+      "choices": [
+        "Towards the top plate",
+        "Towards the bottom plate",
+        "It does not bend",
+        "Into the page"
+      ],
+      "answer": "A",
+      "explanation": "Cathode rays are electrons, which are negative, so they are attracted to the positive plate.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "cmtvaktc101faz0wk1w5sn52w",
+      "topic": "5.3 Transistor",
+      "question": "How does a transistor act as an automatic switch?",
+      "choices": [
+        "A small base current switches on a much larger collector current",
+        "A large base current is needed to give a small collector current",
+        "It stores charge and releases it later",
+        "It changes a.c. into d.c."
+      ],
+      "answer": "A",
+      "explanation": "When the voltage at the base is high enough, a small base current flows and the transistor lets a large collector current flow.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "cmtvaktx501fkz0wk055ywgxh",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "What are the majority charge carriers in a p-type semiconductor?",
+      "choices": [
+        "Holes",
+        "Electrons",
+        "Protons",
+        "Neutrons"
+      ],
+      "answer": "A",
+      "explanation": "Adding trivalent atoms such as boron leaves holes in the structure, so holes are the majority carriers in p-type material.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "cmtvakuug01fpz0wk81alphm6",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a transistor circuit with a 10 kΩ resistor and a light-dependent resistor, X, on a 6.0 V battery.\n\nWhat is the reading of V1 when the resistance of X is 40 kΩ?",
+      "choices": [
+        "1.2 V",
+        "4.8 V",
+        "6.0 V",
+        "2.4 V"
+      ],
+      "answer": "A",
+      "explanation": "V1 is across the 10 kΩ resistor: 10 ÷ (10 + 40) × 6.0 = 1.2 V. The other 4.8 V is across X.",
+      "diagram": true
+    },
+    {
+      "id": "14",
+      "source": "cmtvakvuo01fuz0wku5h2osoo",
+      "topic": "5.1 Electron",
+      "question": "Electrons in a cathode ray tube are accelerated by a potential difference of 3.0 kV. What is the kinetic energy of each electron at the anode? [e = 1.6 × 10⁻¹⁹ C]",
+      "choices": [
+        "4.8 × 10⁻¹⁶ J",
+        "4.8 × 10⁻¹⁹ J",
+        "1.9 × 10⁻¹⁶ J",
+        "5.3 × 10⁻²³ J"
+      ],
+      "answer": "A",
+      "explanation": "Kinetic energy = eV = 1.6 × 10⁻¹⁹ × 3000 = 4.8 × 10⁻¹⁶ J.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "cmtvakxfk01g4z0wky768kwkp",
+      "topic": "5.3 Transistor",
+      "question": "In a transistor, the base current is 0.2 mA and the collector current is 20 mA. What is the emitter current?",
+      "choices": [
+        "20.2 mA",
+        "19.8 mA",
+        "4.0 mA",
+        "100 mA"
+      ],
+      "answer": "A",
+      "explanation": "I_E = I_B + I_C = 0.2 + 20 = 20.2 mA.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "cmtvakxq501g9z0wkgiye5sco",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "How many diodes does a bridge circuit use for full-wave rectification?",
+      "choices": [
+        "Four",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": "A",
+      "explanation": "Four diodes in a bridge steer the current through the load in the same direction in both halves of each cycle.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "cmtvakyq201gez0wk6h0s469w",
+      "topic": "5.1 Electron",
+      "question": "In a cathode ray tube, what is the function of the anode?",
+      "choices": [
+        "To accelerate the electrons and focus them into a beam",
+        "To heat the cathode",
+        "To produce the electrons",
+        "To absorb the electrons"
+      ],
+      "answer": "A",
+      "explanation": "The anode is at a high positive potential, so it pulls electrons from the cathode and speeds them up into a narrow beam.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "cmtvakzbb01gjz0wk1ooio93j",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "Which component is added across the output of a rectifier to make the current smoother?",
+      "choices": [
+        "A capacitor",
+        "A resistor",
+        "A thermistor",
+        "A light-dependent resistor"
+      ],
+      "answer": "A",
+      "explanation": "The capacitor charges up when the voltage is high and releases charge when it falls, smoothing out the dips.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "cmtval03l01goz0wktfha1cel",
+      "topic": "5.3 Transistor",
+      "question": "A 10 kΩ resistor and an LDR are connected in series across a 6 V supply. A bulb lights when the voltage across the LDR reaches 4 V. What is the LDR's resistance at that moment?",
+      "choices": [
+        "20 kΩ",
+        "5 kΩ",
+        "40 kΩ",
+        "60 kΩ"
+      ],
+      "answer": "A",
+      "explanation": "The LDR has 4 V and the resistor has 2 V. The voltages are in the same ratio as the resistances, so R_LDR = 2 × 10 kΩ = 20 kΩ.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "cmtvaktmg01ffz0wk1dg7x7my",
+      "topic": "5.1 Electron",
+      "question": "Why is a cathode ray tube a vacuum?",
+      "choices": [
+        "So the electrons do not collide with air molecules",
+        "So the cathode heats up faster",
+        "So the electrons become positively charged",
+        "So that light can pass through it"
+      ],
+      "answer": "A",
+      "explanation": "Air molecules would get in the way of the electrons and slow them down, so the tube is emptied of air.",
+      "diagram": false
+    }
+  ]
+}
