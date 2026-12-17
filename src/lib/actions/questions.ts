@@ -7,6 +7,7 @@ import { requireQuestionAccess, requireSetAccess } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { saveDiagram, deleteDiagram } from "@/lib/uploads";
 import type { FormState } from "./auth";
+import { parseAnswerMode } from "@/lib/answer-photos";
 
 
 const questionSchema = z.object({
@@ -86,6 +87,7 @@ export async function createQuestion(
       points,
       explanation: explanation || null,
       type,
+      answerMode: type === "FREE_RESPONSE" ? parseAnswerMode(formData.get("answerMode")) : "TEXT",
       diagramUrl: diagram.url,
       questionSetId: setId,
       createdById: session.user.id,
@@ -146,6 +148,8 @@ export async function updateQuestion(
           points,
           explanation: explanation || null,
           type,
+          // Answers already given keep whatever they were sent with.
+          answerMode: type === "FREE_RESPONSE" ? parseAnswerMode(formData.get("answerMode")) : "TEXT",
           diagramUrl: diagram.url ?? existing.diagramUrl,
           choices: {
             create: choices.map((c, i) => ({ text: c.text, isCorrect: c.isCorrect, order: i })),

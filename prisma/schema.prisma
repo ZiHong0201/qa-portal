@@ -28,6 +28,14 @@ enum QuestionType {
   FREE_RESPONSE
 }
 
+// How a student answers a written (FREE_RESPONSE) question: typed, a photo
+// of their working on paper (e.g. a Maths solution), or both.
+enum AnswerMode {
+  TEXT
+  PHOTO
+  BOTH
+}
+
 enum SubmissionStatus {
   PENDING // free-response answer awaiting teacher review
   CORRECT // auto-graded multiple choice, correct
@@ -448,6 +456,10 @@ model QuestionSet {
   // follow it. Ties (e.g. a set a script created with the default) fall
   // back to newest first.
   position      Int      @default(0)
+  // Which exam paper the set belongs to, SPM style: "P1" (Paper 1, MCQ) or
+  // "P2A" / "P2B" / "P2C" (Paper 2, Bahagian A/B/C). Null for a set that
+  // isn't part of a paper; students' set lists group by it (src/lib/exam-paper.ts).
+  paper         String?
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt
 
@@ -584,6 +596,8 @@ model Question {
   hint1       String?
   hint2       String?
   type        QuestionType
+  // Only for FREE_RESPONSE. Multiple choice ignores it.
+  answerMode  AnswerMode   @default(TEXT)
   points      Int          @default(10)
   isActive    Boolean      @default(true)
   createdAt   DateTime     @default(now())
@@ -693,12 +707,39 @@ model Submission {
   reviewer   User?     @relation("SubmissionReviewer", fields: [reviewerId], references: [id])
   reviewerId String?
 
+  // Photos of the student's working, for a PHOTO or BOTH question.
+  photos SubmissionPhoto[]
+
   // a student may only answer a given question once
   @@unique([questionId, studentId])
   // The unique index above starts with questionId, so it cannot find one
   // student's answers; without this, the balance shown on every student page
   // read the whole Submission table. Turso bills each row read.
   @@index([studentId])
+  // The marking page asks for the oldest PENDING answers. Without this it
+  // read every answer ever given on each load.
+  @@index([status, createdAt])
+}
+
+// One photo of a student's written working, stored in the public Blob store
+// under answers/<studentId>/. Photos are not kept for good: marking an answer
+// sets deleteAfter a month on, and the daily cron (api/cron/clear-integrity)
+// deletes the blob and this row. If the answer itself is deleted (a teacher
+// clears a student's answers, or the yearly reset), submissionId goes null
+// rather than the row vanishing, so the cron can still find and delete the
+// blob.
+model SubmissionPhoto {
+  id          String    @id @default(cuid())
+  url         String
+  order       Int       @default(0)
+  createdAt   DateTime  @default(now())
+  deleteAfter DateTime?
+
+  submission   Submission? @relation(fields: [submissionId], references: [id], onDelete: SetNull)
+  submissionId String?
+
+  @@index([submissionId])
+  @@index([deleteAfter])
 }
 
 // ---------------------------------------------------------------------------

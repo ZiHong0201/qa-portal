@@ -2,6 +2,7 @@
 
 import { useActionState, useEffect, useRef, useState } from "react";
 import type { FormState } from "@/lib/actions/auth";
+import { ANSWER_MODES, type AnswerMode } from "@/lib/answer-photos";
 
 const MAX_CHOICES = 6;
 
@@ -9,6 +10,7 @@ export type QuestionKind = "MULTIPLE_CHOICE" | "FREE_RESPONSE";
 
 type InitialQuestion = {
   type: QuestionKind;
+  answerMode?: AnswerMode;
   body: string;
   points: number;
   explanation: string | null;
@@ -95,6 +97,8 @@ export function QuestionForm({
           </p>
         )}
       </fieldset>
+
+      {subjective && <AnswerModeField initial={initial?.answerMode ?? "TEXT"} />}
 
       <div>
         <label className="mb-1 block text-sm font-medium" htmlFor="body">
@@ -190,6 +194,39 @@ export function QuestionForm({
         {pending ? "Saving..." : submitLabel}
       </button>
     </form>
+  );
+}
+
+/** How the student answers a subjective question: typed, photo of working, or both. */
+function AnswerModeField({ initial }: { initial: AnswerMode }) {
+  const [mode, setMode] = useState<AnswerMode>(initial);
+  return (
+    <fieldset>
+      <legend className="mb-1 block text-sm font-medium">Student answers by</legend>
+      <div className="flex flex-wrap gap-2">
+        {ANSWER_MODES.map((m) => (
+          <label
+            key={m.value}
+            className={`flex cursor-pointer items-start gap-2 rounded-md border px-3 py-2 text-sm ${
+              mode === m.value ? "border-sky-400 bg-sky-50" : "border-gray-300"
+            }`}
+          >
+            <input
+              type="radio"
+              name="answerMode"
+              value={m.value}
+              checked={mode === m.value}
+              onChange={() => setMode(m.value)}
+              className="mt-1"
+            />
+            <span>
+              <span className="block font-medium">{m.label}</span>
+              <span className="block text-xs text-gray-500">{m.note}</span>
+            </span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
   );
 }
 

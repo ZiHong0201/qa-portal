@@ -10,6 +10,14 @@ import { getUiLang } from "@/lib/i18n.server";
 import { setsText } from "@/lib/text/sets";
 import { Prisma } from "@/generated/prisma/client";
 import { recordCorrectAnswer } from "@/lib/study-pet.server";
+import { del } from "@vercel/blob";
+import {
+  isOwnAnswerPhotoUrl,
+  MAX_ANSWER_PHOTOS,
+  needsPhoto,
+  needsText,
+} from "@/lib/answer-photos";
+import { photoDeleteAfter } from "@/lib/answer-photos.server";
 import type { FormState } from "./auth";
 
 /**
@@ -36,6 +44,8 @@ export type SubmitAnswerState = FormState & {
     pointsAwarded: number;
     correctAnswerText: string | null;
     explanation: string | null;
+    /** The photos of the working sent with a written answer, if any. */
+    photoUrls?: string[];
   };
 };
 
@@ -141,9 +151,24 @@ export async function submitAnswer(
     };
   }
 
-  const answerText = formData.get("answerText");
-  if (!answerText || typeof answerText !== "string" || answerText.trim().length === 0) {
+  // A written answer: typed, photos of the working on paper, or both,
+  // depending on what the question asks for.
+  const mode = question.answerMode;
+  const rawText = formData.get("answerText");
+  const answerText = typeof rawText === "string" ? rawText.trim() : "";
+  if (needsText(mode) && answerText.length === 0) {
     return { error: t.enterAnswer };
+  }
+
+  const photoUrls = needsPhoto(mode)
+    ? [...new Set(formData.getAll("photoUrl").filter((u): u is string => typeof u === "string"))]
+    : [];
+  if (needsPhoto(mode) && photoUrls.length === 0) return { error: t.addPhotoFirst };
+  if (
+    photoUrls.length > MAX_ANSWER_PHOTOS ||
+    photoUrls.some((url) => !isOwnAnswerPhotoUrl(url, session.user.id, questionId))
+  ) {
+    return { error: t.photoProblem };
   }
 
   try {
@@ -151,10 +176,11 @@ export async function submitAnswer(
       data: {
         questionId,
         studentId: session.user.id,
-        answerText: answerText.trim(),
+        answerText: answerText || null,
         status: "PENDING",
         pointsAwarded: 0,
         ...signals,
+        photos: { create: photoUrls.map((url, order) => ({ url, order })) },
       },
     });
   } catch (error) {
@@ -164,7 +190,28 @@ export async function submitAnswer(
     throw error;
   }
 
-  return { result: { status: "PENDING", pointsAwarded: 0, correctAnswerText: null, explanation: null } };
+  return {
+    result: {
+      status: "PENDING",
+      pointsAwarded: 0,
+      correctAnswerText: null,
+      explanation: null,
+      photoUrls,
+    },
+  };
+}
+
+/**
+ * Deletes a photo the student took but then removed before submitting, so a
+ * retake doesn't leave the old photo in storage. Only their own photos, and
+ * only ones not already part of a submitted answer.
+ */
+export async function deleteDraftAnswerPhoto(url: string): Promise<void> {
+  const session = await auth();
+  if (!session || typeof url !== "string" || !isOwnAnswerPhotoUrl(url, session.user.id)) return;
+  const used = await prisma.submissionPhoto.findFirst({ where: { url }, select: { id: true } });
+  if (used) return;
+  await del(url).catch(() => {});
 }
 
 export async function reviewSubmission(submissionId: string, formData: FormData) {
@@ -193,15 +240,25 @@ export async function reviewSubmission(submissionId: string, formData: FormData)
       ? Math.min(Math.max(Number.isFinite(rawPoints) ? rawPoints : 0, 0), submission.question.points)
       : 0;
 
-  await prisma.submission.update({
-    where: { id: submissionId },
-    data: {
-      status: decision,
-      pointsAwarded: points,
-      reviewedAt: new Date(),
-      reviewerId: session.user.id,
-    },
-  });
+  const markedAt = new Date();
+  await prisma.$transaction([
+    prisma.submission.update({
+      where: { id: submissionId },
+      data: {
+        status: decision,
+        pointsAwarded: points,
+        reviewedAt: markedAt,
+        reviewerId: session.user.id,
+      },
+    }),
+    // Photos of the working are kept for a month after marking, so the
+    // student can look back at them with their marks, then deleted by the
+    // daily cron (lib/answer-photos.server).
+    prisma.submissionPhoto.updateMany({
+      where: { submissionId },
+      data: { deleteAfter: photoDeleteAfter(markedAt) },
+    }),
+  ]);
 
   // An approved answer grows the pet on the day it is marked, which is the
   // day the student learns it counted.

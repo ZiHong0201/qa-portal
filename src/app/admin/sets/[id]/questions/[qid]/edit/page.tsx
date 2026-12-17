@@ -37,6 +37,7 @@ export default async function EditQuestionPage({
         submissionCount={question._count.submissions}
         initial={{
           type: question.type,
+          answerMode: question.answerMode,
           body: question.body,
           points: question.points,
           explanation: question.explanation,

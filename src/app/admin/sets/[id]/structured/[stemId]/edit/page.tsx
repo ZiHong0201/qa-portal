@@ -44,6 +44,7 @@ export default async function EditStructuredQuestionPage({
             body: p.body,
             points: p.points,
             explanation: p.explanation,
+            answerMode: p.answerMode,
             submissionCount: p._count.submissions,
           })),
         }}

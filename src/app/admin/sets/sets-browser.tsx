@@ -10,6 +10,7 @@ import {
 } from "@/lib/actions/questionSets";
 import { SubmitButton } from "@/components/submit-button";
 import { canEditSubject } from "@/lib/subject-access";
+import { paperLabel, parseExamPaper } from "@/lib/exam-paper";
 
 export type BrowsableSet = {
   id: string;
@@ -17,6 +18,7 @@ export type BrowsableSet = {
   subject: string;
   isActive: boolean;
   isReleased: boolean;
+  paper: string | null;
   grades: { grade: string }[];
   _count: { questions: number };
   questions: { _count: { submissions: number } }[];
@@ -178,6 +180,11 @@ export function SetsBrowser({
                   <Link href={`/admin/sets/${set.id}`} className="font-medium hover:underline">
                     {set.title}
                   </Link>
+                  {parseExamPaper(set.paper) && (
+                    <span className="ml-2 rounded-full bg-indigo-50 px-2 py-0.5 align-middle text-xs font-medium text-indigo-700">
+                      {paperLabel(parseExamPaper(set.paper)!)}
+                    </span>
+                  )}
                   <p className="text-sm text-gray-500">
                     {set.grades.map((g) => g.grade).join(", ") || "No grades"} · {set.subject} ·{" "}
                     {set._count.questions} question

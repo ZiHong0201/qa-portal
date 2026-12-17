@@ -14,6 +14,7 @@ import { AiNotice } from "@/lib/ai-notice";
 import { blockingHandlers } from "@/lib/integrity";
 import { ChoiceText, QuestionText } from "@/components/question-text";
 import { BetaBadge } from "@/components/beta-badge";
+import type { AnswerMode } from "@/lib/answer-photos";
 
 export type FlashcardChoice = { id: string; text: string };
 
@@ -21,6 +22,8 @@ export type FlashcardQuestion = {
   id: string;
   body: string;
   type: "MULTIPLE_CHOICE" | "FREE_RESPONSE";
+  /** For a written question: typed, a photo of the working, or both. */
+  answerMode?: AnswerMode;
   diagramUrl: string | null;
   /** The shared intro and diagram, when this card is a part of a structured question. */
   stem?: { body: string; diagramUrl: string | null } | null;
@@ -28,7 +31,13 @@ export type FlashcardQuestion = {
   partLabel?: string | null;
   points: number;
   choices: FlashcardChoice[];
-  submission: { status: string; pointsAwarded: number; secondsTaken?: number | null } | null;
+  submission: {
+    status: string;
+    pointsAwarded: number;
+    secondsTaken?: number | null;
+    /** Photos of the working sent with the answer (deleted a month after marking). */
+    photos?: string[];
+  } | null;
   correctAnswerText: string | null;
   explanation: string | null;
   hints: string[];
@@ -144,10 +153,13 @@ function LanguageSwitch({
 
 export function FlashcardDeck({
   questions,
+  studentId,
   bilingual = false,
   initialLanguage = "both",
 }: {
   questions: FlashcardQuestion[];
+  /** Whose photos these are: a photo upload goes under the student's own folder. */
+  studentId?: string;
   bilingual?: boolean;
   initialLanguage?: QuestionLanguage;
 }) {
@@ -232,7 +244,11 @@ export function FlashcardDeck({
       c.id === questionId
         ? {
             ...c,
-            submission: { status: result.status, pointsAwarded: result.pointsAwarded },
+            submission: {
+              status: result.status,
+              pointsAwarded: result.pointsAwarded,
+              photos: result.photoUrls,
+            },
             correctAnswerText: result.correctAnswerText,
             explanation: result.explanation,
           }
@@ -338,6 +354,31 @@ export function FlashcardDeck({
           />
         )}
 
+        {submission?.photos && submission.photos.length > 0 && (
+          <div className="mb-3">
+            <p className="mb-1 text-xs font-semibold text-sky-800">{t.yourWorking}</p>
+            <div className="flex flex-wrap gap-2">
+              {submission.photos.map((url, i) => (
+                <a key={url} href={url} target="_blank" rel="noreferrer">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={url}
+                    alt={t.photoAlt(i + 1)}
+                    className="h-28 w-auto rounded-md border border-sky-200 object-cover"
+                  />
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+        {submission &&
+          q.answerMode &&
+          q.answerMode !== "TEXT" &&
+          submission.status !== "PENDING" &&
+          !submission.photos?.length && (
+            <p className="mb-3 text-xs text-gray-500">{t.photosRemoved}</p>
+          )}
+
         {submission ? (
           <div className="rounded-lg border border-sky-100 bg-sky-50/60 px-3 py-2">
             <div className="flex items-center gap-2">
@@ -369,6 +410,8 @@ export function FlashcardDeck({
           <AnswerForm
             questionId={q.id}
             type={q.type}
+            answerMode={q.answerMode ?? "TEXT"}
+            studentId={studentId}
             choices={view.choices}
             onSubmitted={(result) => handleSubmitted(q.id, result)}
             onPendingChange={setSubmitting}

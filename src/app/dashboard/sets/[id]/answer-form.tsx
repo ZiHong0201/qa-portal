@@ -1,7 +1,13 @@
 "use client";
 
-import { useActionState, useEffect } from "react";
-import { submitAnswer, type SubmitAnswerState } from "@/lib/actions/submissions";
+import { useActionState, useEffect, useRef, useState } from "react";
+import {
+  deleteDraftAnswerPhoto,
+  submitAnswer,
+  type SubmitAnswerState,
+} from "@/lib/actions/submissions";
+import { MAX_ANSWER_PHOTOS, needsPhoto, needsText, type AnswerMode } from "@/lib/answer-photos";
+import { uploadAnswerPhoto } from "@/lib/answer-photos-upload";
 import { useIntegrityTracker, blockingHandlers } from "@/lib/integrity";
 import { useUiLang } from "@/components/ui-language";
 import { setsText } from "@/lib/text/sets";
@@ -12,11 +18,17 @@ type Choice = { id: string; text: string };
 export function AnswerForm({
   questionId,
   type,
+  answerMode = "TEXT",
+  studentId,
   choices,
   onSubmitted,
   onPendingChange,
 }: {
   questionId: string;
+  /** For a written question: typed, photos of the working, or both. */
+  answerMode?: AnswerMode;
+  /** Needed to upload photos into the student's own folder. */
+  studentId?: string;
   /**
    * Which input the question needs. A written question has no choices at all,
    * so without this the form would render an empty list and a submit button
@@ -38,6 +50,10 @@ export function AnswerForm({
   const { read, countPaste } = useIntegrityTracker(questionId);
   const t = setsText[useUiLang()];
   const table = type === "MULTIPLE_CHOICE" ? parseChoiceTable(choices.map((c) => c.text)) : null;
+  const wantsPhoto = type === "FREE_RESPONSE" && needsPhoto(answerMode) && !!studentId;
+  const wantsText = type === "FREE_RESPONSE" && needsText(answerMode);
+  const [photos, setPhotos] = useState<string[]>([]);
+  const [uploading, setUploading] = useState(false);
 
   useEffect(() => {
     if (state.result) onSubmitted(state.result);
@@ -69,19 +85,32 @@ export function AnswerForm({
         <p className="rounded-md bg-rose-50 px-3 py-2 text-sm text-rose-700">{state.error}</p>
       )}
       {type === "FREE_RESPONSE" ? (
-        <div className="flex flex-col gap-1">
-          <textarea
-            name="answerText"
-            required
-            rows={3}
-            autoComplete="off"
-            spellCheck={false}
-            placeholder={t.typeYourAnswer}
-            className="w-full resize-y rounded-lg border border-sky-100 px-3 py-2.5 text-gray-900 outline-none focus:border-sky-400 focus:ring-2 focus:ring-sky-100"
-          />
-          {/* Pasting is blocked across the whole card, so saying so here saves
-              a student wondering why nothing happened. */}
-          <p className="text-xs text-gray-500">{t.writtenHelp}</p>
+        <div className="flex flex-col gap-3">
+          {wantsPhoto && (
+            <PhotoPicker
+              studentId={studentId!}
+              questionId={questionId}
+              photos={photos}
+              onChange={setPhotos}
+              onUploadingChange={setUploading}
+            />
+          )}
+          {wantsText && (
+            <div className="flex flex-col gap-1">
+              <textarea
+                name="answerText"
+                required
+                rows={wantsPhoto ? 2 : 3}
+                autoComplete="off"
+                spellCheck={false}
+                placeholder={wantsPhoto ? t.typeFinalAnswer : t.typeYourAnswer}
+                className="w-full resize-y rounded-lg border border-sky-100 px-3 py-2.5 text-gray-900 outline-none focus:border-sky-400 focus:ring-2 focus:ring-sky-100"
+              />
+              {/* Pasting is blocked across the whole card, so saying so here saves
+                  a student wondering why nothing happened. */}
+              {!wantsPhoto && <p className="text-xs text-gray-500">{t.writtenHelp}</p>}
+            </div>
+          )}
         </div>
       ) : table ? (
         // Options printed as a table in the paper: one row per option, with
@@ -135,11 +164,116 @@ export function AnswerForm({
       )}
       <button
         type="submit"
-        disabled={pending}
+        disabled={pending || uploading || (wantsPhoto && photos.length === 0)}
         className="self-start rounded-lg bg-sky-600 px-4 py-2 font-medium text-white shadow-sm hover:bg-sky-700 disabled:opacity-50"
       >
         {pending ? t.submitting : t.submitAnswer}
       </button>
     </form>
+  );
+}
+
+/**
+ * Photos of the student's working on paper, up to MAX_ANSWER_PHOTOS pages.
+ *
+ * Each photo is shrunk on the phone and uploaded as soon as it is picked, so
+ * pressing Submit only sends the addresses. A photo removed before submitting
+ * is deleted from storage straight away.
+ */
+function PhotoPicker({
+  studentId,
+  questionId,
+  photos,
+  onChange,
+  onUploadingChange,
+}: {
+  studentId: string;
+  questionId: string;
+  photos: string[];
+  onChange: (photos: string[]) => void;
+  onUploadingChange: (uploading: boolean) => void;
+}) {
+  const t = setsText[useUiLang()];
+  const inputRef = useRef<HTMLInputElement>(null);
+  const [progress, setProgress] = useState<number | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  async function pick(file: File | undefined) {
+    if (!file) return;
+    setError(null);
+    setProgress(0);
+    onUploadingChange(true);
+    try {
+      const url = await uploadAnswerPhoto(file, studentId, questionId, setProgress);
+      onChange([...photos, url]);
+    } catch {
+      setError(t.photoUploadFailed);
+    } finally {
+      setProgress(null);
+      onUploadingChange(false);
+      if (inputRef.current) inputRef.current.value = "";
+    }
+  }
+
+  function remove(url: string) {
+    onChange(photos.filter((p) => p !== url));
+    void deleteDraftAnswerPhoto(url);
+  }
+
+  return (
+    <div className="flex flex-col gap-2">
+      {photos.map((url) => (
+        <input key={url} type="hidden" name="photoUrl" value={url} />
+      ))}
+      {photos.length > 0 && (
+        <div className="flex flex-wrap gap-2">
+          {photos.map((url, i) => (
+            <div key={url} className="relative">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={url}
+                alt={t.photoAlt(i + 1)}
+                className="h-32 w-auto rounded-lg border border-sky-200 object-cover"
+              />
+              <button
+                type="button"
+                onClick={() => remove(url)}
+                className="absolute top-1 right-1 rounded-full bg-white/90 px-2 py-0.5 text-xs font-medium text-rose-700 shadow hover:bg-white"
+              >
+                {t.removePhoto}
+              </button>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {photos.length < MAX_ANSWER_PHOTOS && (
+        <button
+          type="button"
+          onClick={() => inputRef.current?.click()}
+          disabled={progress !== null}
+          className="flex items-center justify-center gap-2 rounded-lg border-2 border-dashed border-sky-300 bg-sky-50/50 px-4 py-4 font-medium text-sky-700 hover:bg-sky-50 disabled:opacity-60"
+        >
+          <span aria-hidden>📷</span>
+          {progress !== null
+            ? t.uploadingPhoto(progress)
+            : photos.length === 0
+              ? t.addPhoto
+              : t.addAnotherPhoto}
+        </button>
+      )}
+      {/* No capture attribute: a phone then offers the camera or a photo
+          already taken, which matters when the working was photographed
+          before opening the portal. */}
+      <input
+        ref={inputRef}
+        type="file"
+        accept="image/*"
+        className="hidden"
+        onChange={(e) => void pick(e.target.files?.[0])}
+      />
+      {error && <p className="text-sm text-rose-700">{error}</p>}
+      <p className="text-xs text-gray-500">{t.photoHelp(MAX_ANSWER_PHOTOS)}</p>
+    </div>
   );
 }

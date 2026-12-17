@@ -74,6 +74,17 @@ export const setsText = defineText({
 
     // Answer form
     typeYourAnswer: "Type your answer",
+    typeFinalAnswer: "Type your final answer",
+    addPhoto: "Take a photo of your working",
+    addAnotherPhoto: "Add another page",
+    photoHelp: (max: number) =>
+      `Write your working on paper, then take a clear photo of it (up to ${max} pages). Your teacher marks it from the photo.`,
+    uploadingPhoto: (pct: number) => `Uploading… ${pct}%`,
+    removePhoto: "Remove",
+    photoUploadFailed: "The photo didn't upload. Check your connection and try again.",
+    yourWorking: "Your working",
+    photosRemoved: "Your photos were deleted a month after marking.",
+    photoAlt: (n: number) => `Photo ${n} of your working`,
     writtenHelp:
       "Type your answer in your own words - pasting is turned off. Your teacher marks this one, so it will not be graded straight away.",
     submitting: "Submitting...",
@@ -102,6 +113,9 @@ export const setsText = defineText({
     invalidChoice: "Invalid choice.",
     alreadyAnswered: "You have already answered this question.",
     enterAnswer: "Enter an answer.",
+    otherSets: "Other sets",
+    addPhotoFirst: "Add a photo of your working first.",
+    photoProblem: "One of your photos couldn't be used. Remove it and take it again.",
   },
   zh: {
     // Set list
@@ -151,6 +165,16 @@ export const setsText = defineText({
 
     // Answer form
     typeYourAnswer: "输入你的答案",
+    typeFinalAnswer: "输入你的最终答案",
+    addPhoto: "拍下你的解题过程",
+    addAnotherPhoto: "再加一页",
+    photoHelp: (max: number) => `先在纸上写出解题过程，再拍一张清楚的照片（最多 ${max} 页）。老师会看照片批改。`,
+    uploadingPhoto: (pct: number) => `上传中… ${pct}%`,
+    removePhoto: "删除",
+    photoUploadFailed: "照片没有上传成功。请检查网络后再试。",
+    yourWorking: "你的解题过程",
+    photosRemoved: "照片已在批改一个月后删除。",
+    photoAlt: (n: number) => `你的解题过程第 ${n} 张`,
     writtenHelp: "请用自己的话作答，不能粘贴。这题由老师批改，所以不会马上有分数。",
     submitting: "正在提交…",
     submitAnswer: "提交答案",
@@ -176,5 +200,8 @@ export const setsText = defineText({
     invalidChoice: "选项无效。",
     alreadyAnswered: "你已经回答过这一题了。",
     enterAnswer: "请输入答案。",
+    otherSets: "其他练习",
+    addPhotoFirst: "请先拍下你的解题过程。",
+    photoProblem: "有一张照片无法使用。请删除后重新拍。",
   },
 });

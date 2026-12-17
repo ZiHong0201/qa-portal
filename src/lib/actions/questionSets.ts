@@ -5,6 +5,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { requireSetAccess, requireStaff, requireSubjectAccess } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
+import { parseExamPaper } from "@/lib/exam-paper";
 import type { FormState } from "./auth";
 
 
@@ -63,6 +64,7 @@ export async function createQuestionSet(
     simulationUrl: formData.get("simulationUrl") || undefined,
   });
   const bilingual = formData.get("bilingual") === "on";
+  const paper = parseExamPaper(formData.get("paper"));
   if (!parsed.success) {
     return { error: parsed.error.issues[0].message };
   }
@@ -78,6 +80,7 @@ export async function createQuestionSet(
       subject: parsed.data.subject,
       simulationUrl: parsed.data.simulationUrl || null,
       bilingual,
+      paper,
       position: await topPosition(parsed.data.subject),
       // Held back until a teacher releases it, so students cannot start on
       // a set that is still being written.
@@ -107,6 +110,7 @@ export async function updateQuestionSet(
     simulationUrl: formData.get("simulationUrl") || undefined,
   });
   const bilingual = formData.get("bilingual") === "on";
+  const paper = parseExamPaper(formData.get("paper"));
   if (!parsed.success) {
     return { error: parsed.error.issues[0].message };
   }
@@ -126,6 +130,7 @@ export async function updateQuestionSet(
         subject: parsed.data.subject,
         simulationUrl: parsed.data.simulationUrl || null,
         bilingual,
+        paper,
         ...(parsed.data.subject !== existing.subject && {
           position: await topPosition(parsed.data.subject),
         }),

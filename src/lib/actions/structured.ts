@@ -7,6 +7,7 @@ import { requireSetAccess } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { saveDiagram, deleteDiagram } from "@/lib/uploads";
 import type { FormState } from "./auth";
+import { parseAnswerMode, type AnswerMode } from "@/lib/answer-photos";
 
 /**
  * Structured questions (SPM Section A style): an intro and a diagram shared by
@@ -32,7 +33,7 @@ const partSchema = z.object({
   explanation: z.string().trim().max(2000).optional(),
 });
 
-type Part = z.infer<typeof partSchema>;
+type Part = z.infer<typeof partSchema> & { answerMode: AnswerMode };
 
 function parseForm(formData: FormData): { body: string; parts: Part[] } | { error: string } {
   const body = String(formData.get("stemBody") ?? "").trim();
@@ -43,6 +44,7 @@ function parseForm(formData: FormData): { body: string; parts: Part[] } | { erro
   const bodies = formData.getAll("partBody").map(String);
   const points = formData.getAll("partPoints").map(String);
   const schemes = formData.getAll("partScheme").map(String);
+  const modes = formData.getAll("partAnswerMode");
 
   if (bodies.length === 0) return { error: "Add at least one part." };
   if (bodies.length > MAX_PARTS) return { error: `A structured question can have at most ${MAX_PARTS} parts.` };
@@ -57,7 +59,7 @@ function parseForm(formData: FormData): { body: string; parts: Part[] } | { erro
       explanation: schemes[i] || undefined,
     });
     if (!parsed.success) return { error: `Part ${i + 1}: ${parsed.error.issues[0].message}` };
-    parts.push(parsed.data);
+    parts.push({ ...parsed.data, answerMode: parseAnswerMode(modes[i]) });
   }
   return { body, parts };
 }
@@ -96,6 +98,7 @@ export async function createStructuredQuestion(
       parts: {
         create: form.parts.map((p, i) => ({
           type: "FREE_RESPONSE" as const,
+          answerMode: p.answerMode,
           partLabel: p.label || null,
           body: p.body,
           points: p.points,
@@ -170,6 +173,7 @@ export async function updateStructuredQuestion(
               where: { id: p.id },
               data: {
                 partLabel: p.label || null,
+                answerMode: p.answerMode,
                 body: p.body,
                 points: p.points,
                 explanation: p.explanation || null,
@@ -178,6 +182,7 @@ export async function updateStructuredQuestion(
           : prisma.question.create({
               data: {
                 type: "FREE_RESPONSE",
+                answerMode: p.answerMode,
                 partLabel: p.label || null,
                 body: p.body,
                 points: p.points,

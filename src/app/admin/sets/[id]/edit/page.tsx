@@ -40,6 +40,7 @@ export default async function EditQuestionSetPage({
           subject: set.subject,
           simulationUrl: set.simulationUrl,
           bilingual: set.bilingual,
+          paper: set.paper,
         }}
       />
     </div>

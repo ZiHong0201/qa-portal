@@ -3,6 +3,7 @@
 import { useActionState, useRef, useState } from "react";
 import type { FormState } from "@/lib/actions/auth";
 import { DiagramField } from "../questions/question-form";
+import { ANSWER_MODES, type AnswerMode } from "@/lib/answer-photos";
 
 const MAX_PARTS = 12;
 
@@ -12,6 +13,7 @@ export type StructuredPart = {
   body: string;
   points: number;
   explanation: string | null;
+  answerMode: AnswerMode;
   /** Answers already given to this part; an answered part can't be removed. */
   submissionCount?: number;
 };
@@ -45,8 +47,8 @@ export function StructuredForm({
     (initial?.parts.length
       ? initial.parts
       : [
-          { label: "(a)", body: "", points: 1, explanation: null },
-          { label: "(b)", body: "", points: 1, explanation: null },
+          { label: "(a)", body: "", points: 1, explanation: null, answerMode: "TEXT" as const },
+          { label: "(b)", body: "", points: 1, explanation: null, answerMode: "TEXT" as const },
         ]
     ).map((p, i) => ({ ...p, key: i }))
   );
@@ -131,6 +133,21 @@ export function StructuredForm({
                     className="w-20 rounded-md border border-gray-300 px-2 py-1.5"
                   />
                 </div>
+                <div>
+                  <label className="mb-1 block text-xs font-medium text-gray-600">Student answers by</label>
+                  <select
+                    name="partAnswerMode"
+                    value={r.answerMode}
+                    onChange={(e) => update(r.key, { answerMode: e.target.value as AnswerMode })}
+                    className="rounded-md border border-gray-300 bg-white px-2 py-1.5"
+                  >
+                    {ANSWER_MODES.map((m) => (
+                      <option key={m.value} value={m.value}>
+                        {m.label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
                 <div className="ml-auto flex items-center gap-2 text-sm">
                   <button
                     type="button"
@@ -199,7 +216,16 @@ export function StructuredForm({
           onClick={() =>
             setRows((rs) => [
               ...rs,
-              { key: keyRef.current++, label: nextLabel(rs), body: "", points: 1, explanation: null },
+              {
+                key: keyRef.current++,
+                label: nextLabel(rs),
+                body: "",
+                points: 1,
+                explanation: null,
+                // A Maths question usually wants every part's working, so a
+                // new part starts the way the one above it answers.
+                answerMode: rs.at(-1)?.answerMode ?? "TEXT",
+              },
             ])
           }
           disabled={rows.length >= MAX_PARTS}

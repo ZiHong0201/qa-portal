@@ -33,7 +33,10 @@ export default async function StudentSetPage({
         orderBy: { createdAt: "asc" },
         include: {
           choices: { orderBy: { order: "asc" } },
-          submissions: { where: { studentId: userId } },
+          submissions: {
+            where: { studentId: userId },
+            include: { photos: { orderBy: { order: "asc" }, select: { url: true } } },
+          },
           stem: { select: { body: true, diagramUrl: true } },
         },
       },
@@ -59,6 +62,7 @@ export default async function StudentSetPage({
       // multiple-choice one, and a free-response question renders as an empty
       // list of options with nothing to answer in.
       type: q.type,
+      answerMode: q.answerMode,
       diagramUrl: q.diagramUrl,
       // A part of a structured question: the shared intro and diagram go
       // above every part, so no part is answered without the diagram.
@@ -73,6 +77,7 @@ export default async function StudentSetPage({
             // Held back until the whole set is done - a timer on screen while
             // you are still thinking is pressure, not feedback.
             secondsTaken: submission.secondsTaken,
+            photos: submission.photos.map((p) => p.url),
           }
         : null,
       correctAnswerText: submission ? (q.choices.find((c) => c.isCorrect)?.text ?? null) : null,
@@ -116,6 +121,7 @@ export default async function StudentSetPage({
       ) : cards.length > 0 ? (
         <FlashcardDeck
           questions={cards}
+          studentId={userId}
           bilingual={set.bilingual}
           initialLanguage={
             isQuestionLanguage(student.questionLanguage) ? student.questionLanguage : "both"

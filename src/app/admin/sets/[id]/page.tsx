@@ -8,6 +8,7 @@ import { toggleQuestionSetReleased } from "@/lib/actions/questionSets";
 import { deleteStructuredQuestion } from "@/lib/actions/structured";
 import { ExplanationEditor } from "./explanation-editor";
 import { BetaBadge } from "@/components/beta-badge";
+import { paperLabel, parseExamPaper } from "@/lib/exam-paper";
 import { SubmitButton } from "@/components/submit-button";
 import { ChoiceText, QuestionText } from "@/components/question-text";
 
@@ -112,6 +113,7 @@ export default async function AdminSetDetailPage({
       {set.description && <p className="mb-2 text-gray-600">{set.description}</p>}
       <p className="mb-2 text-sm text-gray-500">
         {set.grades.map((g) => g.grade).join(", ") || "No grades"} · {set.subject} ·{" "}
+        {parseExamPaper(set.paper) && <>{paperLabel(parseExamPaper(set.paper)!)} · </>}
         {set.questions.length} question
         {set.questions.length === 1 ? "" : "s"} · {totalMarks} marks total
       </p>
@@ -209,7 +211,13 @@ export default async function AdminSetDetailPage({
                   </p>
                   {q.type === "FREE_RESPONSE" ? (
                     <p className="mb-2 text-sm text-gray-500">
-                      Subjective · written answer, marked under Review
+                      Subjective ·{" "}
+                      {q.answerMode === "PHOTO"
+                        ? "photo of working"
+                        : q.answerMode === "BOTH"
+                          ? "typed answer + photo of working"
+                          : "typed answer"}
+                      , marked under Review
                     </p>
                   ) : (
                     <div className="mb-2 text-sm text-gray-500">

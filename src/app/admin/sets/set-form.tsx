@@ -3,6 +3,7 @@
 import { useActionState } from "react";
 import Link from "next/link";
 import type { FormState } from "@/lib/actions/auth";
+import { EXAM_PAPERS, paperLabel } from "@/lib/exam-paper";
 
 export function SetForm({
   action,
@@ -19,6 +20,7 @@ export function SetForm({
     subject: string;
     simulationUrl: string | null;
     bilingual: boolean;
+    paper: string | null;
   };
   grades: string[];
   subjects: string[];
@@ -100,6 +102,28 @@ export function SetForm({
         </Link>
         .
       </p>
+      <div>
+        <label className="mb-1 block text-sm font-medium" htmlFor="paper">
+          Exam paper
+        </label>
+        <select
+          id="paper"
+          name="paper"
+          defaultValue={initial?.paper ?? ""}
+          className="w-full rounded-md border border-gray-300 px-3 py-2"
+        >
+          <option value="">Not part of a paper</option>
+          {EXAM_PAPERS.map((p) => (
+            <option key={p} value={p}>
+              {paperLabel(p)}
+            </option>
+          ))}
+        </select>
+        <p className="mt-1 text-xs text-gray-500">
+          Students see their sets grouped under Paper 1 and Paper 2 (Bahagian A, B, C). Paper 1
+          sets are multiple choice; Paper 2 sets use subjective and structured questions.
+        </p>
+      </div>
       <div>
         <label className="mb-1 block text-sm font-medium" htmlFor="description">
           Description (optional)
