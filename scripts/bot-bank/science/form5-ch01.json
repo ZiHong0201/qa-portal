@@ -1,0 +1,667 @@
+{
+  "bot": "science",
+  "active": false,
+  "chapter": "Form 5|1",
+  "questions": [
+    {
+      "id": "01",
+      "source": "6725e3df-c77e-4d50-9d17-5c48144a2688",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Which statement is true about all viruses?",
+      "choices": [
+        "They can only reproduce inside the living cells of a host",
+        "They have a nucleus surrounded by a membrane",
+        "They make their own food by photosynthesis",
+        "They are larger than bacteria"
+      ],
+      "answer": "A",
+      "explanation": "Viruses are not made of cells. They can only reproduce inside the living cells of a host and are inactive outside it.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "6725e3df-c77e-4d50-9d17-5c48144a2688",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Which group contains the smallest microorganisms?",
+      "choices": [
+        "Viruses",
+        "Bacteria",
+        "Protozoa",
+        "Fungi"
+      ],
+      "answer": "A",
+      "explanation": "Viruses are much smaller than bacteria and can only be seen with an electron microscope.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "c0a6acc2-3c48-43af-996f-1232032bf1a3",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Spirogyra and Chlamydomonas contain chlorophyll and live in ponds. Which group of microorganisms do they belong to?",
+      "choices": [
+        "Algae",
+        "Protozoa",
+        "Fungi",
+        "Bacteria"
+      ],
+      "answer": "A",
+      "explanation": "Spirogyra and Chlamydomonas are algae; their chlorophyll lets them carry out photosynthesis.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "b4f7a67c-ff8f-4ffb-bd9b-413b9e654f9f",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Amoeba and Paramecium are single-celled microorganisms that live in fresh water. Which group do they belong to?",
+      "choices": [
+        "Protozoa",
+        "Algae",
+        "Fungi",
+        "Viruses"
+      ],
+      "answer": "A",
+      "explanation": "Amoeba and Paramecium are protozoa: single-celled organisms that feed on other organisms and cannot photosynthesise.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "b4f7a67c-ff8f-4ffb-bd9b-413b9e654f9f",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Mucor grows as fine threads on stale bread and reproduces by spores. Which group of microorganisms does it belong to?",
+      "choices": [
+        "Fungi",
+        "Bacteria",
+        "Protozoa",
+        "Algae"
+      ],
+      "answer": "A",
+      "explanation": "Mucor (bread mould) is a fungus. It is made of hyphae and reproduces by spores.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "d4744231-ffa0-439e-b2ee-4f4ed114448d",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Which structure does Paramecium use to move?",
+      "choices": [
+        "Cilia",
+        "Pseudopodia",
+        "Flagellum",
+        "Hyphae"
+      ],
+      "answer": "A",
+      "explanation": "Paramecium is covered in tiny hair-like cilia that beat to move it. Amoeba moves using pseudopodia.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "b4f7a67c-ff8f-4ffb-bd9b-413b9e654f9f",
+      "topic": "1.1 World of Microorganisms",
+      "question": "How does Amoeba move and capture its food?",
+      "choices": [
+        "Using pseudopodia",
+        "Using cilia",
+        "Using a flagellum",
+        "Using hyphae"
+      ],
+      "answer": "A",
+      "explanation": "Amoeba pushes out pseudopodia (false feet) to move and to surround its food.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "53ff8d2f-90b1-498b-b86f-9d214c0b7948",
+      "topic": "1.1 World of Microorganisms",
+      "question": "How does a bacteriophage reproduce?",
+      "choices": [
+        "It injects its genetic material into a bacterium, which then makes new bacteriophages",
+        "It divides into two by binary fission",
+        "It forms buds that break away",
+        "It releases spores into the air"
+      ],
+      "answer": "A",
+      "explanation": "A bacteriophage is a virus that attacks bacteria. It uses the bacterium to make new viruses, which burst out of the cell.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "53ff8d2f-90b1-498b-b86f-9d214c0b7948",
+      "topic": "1.1 World of Microorganisms",
+      "question": "How do bacteria usually reproduce?",
+      "choices": [
+        "Binary fission",
+        "Budding",
+        "Spore formation from sporangia",
+        "Infecting a host cell"
+      ],
+      "answer": "A",
+      "explanation": "A bacterium reproduces asexually by binary fission, dividing into two identical cells.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "87bce8bd-2402-47ce-be3e-9696678aaeea",
+      "topic": "1.1 World of Microorganisms",
+      "question": "The diagram shows a microorganism reproducing.\n\nWhich method of reproduction is shown?",
+      "choices": [
+        "Budding",
+        "Binary fission",
+        "Spore formation",
+        "Conjugation"
+      ],
+      "answer": "A",
+      "explanation": "The diagram shows yeast. Small buds grow out of the parent cell and later separate, which is budding.",
+      "diagram": true
+    },
+    {
+      "id": "11",
+      "source": "87bce8bd-2402-47ce-be3e-9696678aaeea",
+      "topic": "1.1 World of Microorganisms",
+      "question": "The diagram shows a microorganism used in the food industry.\n\nWhich group of microorganisms does it belong to?",
+      "choices": [
+        "Fungi",
+        "Bacteria",
+        "Algae",
+        "Protozoa"
+      ],
+      "answer": "A",
+      "explanation": "The diagram shows yeast cells budding. Yeast is a single-celled fungus.",
+      "diagram": true
+    },
+    {
+      "id": "12",
+      "source": "87bce8bd-2402-47ce-be3e-9696678aaeea",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "The diagram shows a microorganism used in bread making.\n\nWhich gas produced by this microorganism makes the dough rise?",
+      "choices": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "answer": "A",
+      "explanation": "Yeast ferments the sugar in dough and releases carbon dioxide; the gas bubbles make the dough rise.",
+      "diagram": true
+    },
+    {
+      "id": "13",
+      "source": "354559cb-c0d8-4936-a4ef-0ec4acc32239",
+      "topic": "1.1 World of Microorganisms",
+      "question": "The diagram shows two Petri dishes of nutrient agar and bacteria culture solution kept in a dark cupboard at room temperature for three days.\n\nWhich dish is expected to have more bacterial colonies, and why?",
+      "choices": [
+        "The dish with distilled water, because most bacteria grow best at a neutral pH",
+        "The dish with sodium hydroxide solution, because most bacteria grow best in alkaline conditions",
+        "Both dishes equally, because they were kept at the same temperature",
+        "Neither dish, because bacteria cannot grow in the dark"
+      ],
+      "answer": "A",
+      "explanation": "Sodium hydroxide makes the agar strongly alkaline, which stops most bacteria from growing. The neutral dish with distilled water gives more colonies.",
+      "diagram": true
+    },
+    {
+      "id": "14",
+      "source": "354559cb-c0d8-4936-a4ef-0ec4acc32239",
+      "topic": "1.1 World of Microorganisms",
+      "question": "The diagram shows two Petri dishes set up to study a factor that affects the growth of bacteria.\n\nWhat is the purpose of the dish with distilled water?",
+      "choices": [
+        "To act as a control for comparison",
+        "To supply nutrients to the bacteria",
+        "To kill the bacteria in the dish",
+        "To keep the dish at room temperature"
+      ],
+      "answer": "A",
+      "explanation": "The dish with distilled water is the same in every way except the pH, so it is the control to compare with the dish with sodium hydroxide.",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "354559cb-c0d8-4936-a4ef-0ec4acc32239",
+      "topic": "1.1 World of Microorganisms",
+      "question": "A student studies the effect of temperature on the growth of bacteria on nutrient agar. Which variable must be kept constant?",
+      "choices": [
+        "The pH of the nutrient agar",
+        "The temperature of the surroundings",
+        "The number of bacterial colonies formed",
+        "The size of the bacterial colonies"
+      ],
+      "answer": "A",
+      "explanation": "Temperature is the manipulated variable and the colonies are the responding variable. Other factors such as pH must be kept the same.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "840a7046-aa1f-454c-94d1-fc75356e6b1f",
+      "topic": "1.1 World of Microorganisms",
+      "question": "The diagram shows food cooked by Amini and Khadijah and left on a table overnight.\n\nWhich factor that affects the growth of microorganisms is being compared?",
+      "choices": [
+        "pH",
+        "Temperature",
+        "Light",
+        "Humidity"
+      ],
+      "answer": "A",
+      "explanation": "The only difference is the lemon slices. Lemon juice is acidic, so the factor compared is pH.",
+      "diagram": true
+    },
+    {
+      "id": "17",
+      "source": "840a7046-aa1f-454c-94d1-fc75356e6b1f",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Why do vegetables pickled in vinegar keep for a long time?",
+      "choices": [
+        "The low pH slows down the growth of microorganisms",
+        "Vinegar adds water that microorganisms cannot use",
+        "Vinegar raises the temperature of the vegetables",
+        "Vinegar removes all the nutrients from the vegetables"
+      ],
+      "answer": "A",
+      "explanation": "Vinegar is acidic. Most microorganisms cannot grow well at a low pH, so the food spoils more slowly.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "7f02357c-e92f-457c-8104-ae3b9a4f895d",
+      "topic": "1.1 World of Microorganisms",
+      "question": "The diagram shows two slices of bread after five days.\n\nWhat is the manipulated variable in this investigation?",
+      "choices": [
+        "The storage temperature",
+        "The type of bread",
+        "The storage time",
+        "The amount of mould"
+      ],
+      "answer": "A",
+      "explanation": "Bread P was kept in a refrigerator and bread Q at room temperature, so temperature was changed. The amount of mould is the responding variable.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "7f02357c-e92f-457c-8104-ae3b9a4f895d",
+      "topic": "1.1 World of Microorganisms",
+      "question": "The diagram shows two slices of bread after five days.\n\nWhich group of microorganisms caused the dark patches on bread Q?",
+      "choices": [
+        "Fungi",
+        "Viruses",
+        "Protozoa",
+        "Algae"
+      ],
+      "answer": "A",
+      "explanation": "The dark patches are bread mould, such as Mucor or Rhizopus, which are fungi.",
+      "diagram": true
+    },
+    {
+      "id": "20",
+      "source": "7f02357c-e92f-457c-8104-ae3b9a4f895d",
+      "topic": "1.1 World of Microorganisms",
+      "question": "In which condition will mould grow fastest on a slice of bread?",
+      "choices": [
+        "Warm and moist",
+        "Cold and dry",
+        "Cold and moist",
+        "Hot (100 °C) and dry"
+      ],
+      "answer": "A",
+      "explanation": "Mould needs moisture and grows best at warm temperatures (about 35–37 °C). Cold slows it down and very high temperature kills it.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "96de7404-3a48-4787-99bf-7566108b1c00",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "The diagram shows the uses of a serum of bacteria P.\n\nHow does the serum help to treat sewage?",
+      "choices": [
+        "The bacteria break down the organic matter in the sewage",
+        "The bacteria add chlorine to the sewage",
+        "The bacteria filter solid waste out of the sewage",
+        "The bacteria raise the temperature of the sewage"
+      ],
+      "answer": "A",
+      "explanation": "Bacteria P are lactic acid bacteria. They decompose organic matter in sewage, which also reduces bad smells.",
+      "diagram": true
+    },
+    {
+      "id": "22",
+      "source": "96de7404-3a48-4787-99bf-7566108b1c00",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Which group of microorganisms breaks down organic matter in a sewage treatment plant?",
+      "choices": [
+        "Bacteria",
+        "Viruses",
+        "Algae",
+        "Protozoa"
+      ],
+      "answer": "A",
+      "explanation": "Decomposing bacteria break down the organic matter in sewage into simpler substances.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "36c051d2-47e2-4265-861e-4dd69d90d9dc",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Effective microorganism (EM) mud balls are thrown into a smelly, polluted drain. How do they improve the water?",
+      "choices": [
+        "The microorganisms decompose the organic pollutants",
+        "The mud blocks sunlight from the water",
+        "The mud balls raise the water temperature",
+        "The microorganisms release chlorine that kills all life"
+      ],
+      "answer": "A",
+      "explanation": "The useful microorganisms in EM mud balls break down organic pollutants, so the water becomes cleaner and less smelly.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "36c051d2-47e2-4265-861e-4dd69d90d9dc",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Which process by bacteria and fungi turns kitchen waste into compost?",
+      "choices": [
+        "Decomposition",
+        "Photosynthesis",
+        "Denitrification",
+        "Pasteurisation"
+      ],
+      "answer": "A",
+      "explanation": "Bacteria and fungi decompose the organic matter in the waste into simple substances that enrich the soil.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "4fa44c43-9f41-479e-a86d-40bd093f6165",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Which microorganism is used to produce the antibiotic penicillin?",
+      "choices": [
+        "Penicillium",
+        "Lactobacillus",
+        "Rotavirus",
+        "Rhizopus"
+      ],
+      "answer": "A",
+      "explanation": "Penicillin is obtained from the fungus Penicillium. Lactobacillus is a bacterium used for yoghurt.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "4fa44c43-9f41-479e-a86d-40bd093f6165",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "In which industry are bacteria used to process animal hides?",
+      "choices": [
+        "Leather tanning",
+        "Glass making",
+        "Iron smelting",
+        "Cement making"
+      ],
+      "answer": "A",
+      "explanation": "Bacteria and their enzymes help to clean and soften animal hides when they are processed into leather.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "3de29d13-f647-468b-8022-37ad4c6b8e68",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Which microorganism is used to turn milk into yoghurt?",
+      "choices": [
+        "Lactobacillus",
+        "Penicillium",
+        "Rhizopus",
+        "Plasmodium"
+      ],
+      "answer": "A",
+      "explanation": "Lactobacillus bacteria ferment the sugar in milk into lactic acid, which thickens the milk into yoghurt.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "3de29d13-f647-468b-8022-37ad4c6b8e68",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Probiotic cultured drinks contain live bacteria. What is their benefit to the body?",
+      "choices": [
+        "They help keep the useful bacteria in the intestines healthy",
+        "They destroy all viruses in the blood",
+        "They provide most of the body's daily energy",
+        "They replace red blood cells"
+      ],
+      "answer": "A",
+      "explanation": "Probiotic bacteria such as Lactobacillus help maintain a healthy balance of useful bacteria in the gut, which aids digestion.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "41fd715e-f1eb-4c5f-ac18-c43ee91bd353",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Insulin for diabetes patients can be produced in large amounts by which microorganisms?",
+      "choices": [
+        "Genetically modified bacteria",
+        "Protozoa",
+        "Viruses",
+        "Algae"
+      ],
+      "answer": "A",
+      "explanation": "The human insulin gene can be inserted into bacteria, which then make insulin as they multiply.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "15c307ef-c76d-46a5-883d-427c1b0757d7",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Microalgae are grown in ponds next to a power station. How does this help the environment?",
+      "choices": [
+        "The microalgae absorb carbon dioxide released by the power station",
+        "The microalgae release carbon dioxide for the power station",
+        "The microalgae cool the water used by the power station",
+        "The microalgae remove sulphur dioxide from the air"
+      ],
+      "answer": "A",
+      "explanation": "Microalgae take in carbon dioxide for photosynthesis, so they reduce the amount of this greenhouse gas released into the air.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "15c307ef-c76d-46a5-883d-427c1b0757d7",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Which useful product can be made from algae?",
+      "choices": [
+        "Biofuel",
+        "Penicillin",
+        "Tempeh",
+        "Yoghurt"
+      ],
+      "answer": "A",
+      "explanation": "Oil from algae can be processed into biofuel. Penicillin comes from a fungus, tempeh from Rhizopus and yoghurt from Lactobacillus.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "aff6eb90-8bff-4f92-a153-796243532aea",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "Which substance is used to kill microorganisms on floors and toilet bowls?",
+      "choices": [
+        "Disinfectant",
+        "Antiseptic",
+        "Antibiotic",
+        "Vaccine"
+      ],
+      "answer": "A",
+      "explanation": "Disinfectants are strong chemicals used on non-living surfaces. Antiseptics are milder and are used on the skin.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "aff6eb90-8bff-4f92-a153-796243532aea",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "Which substance is used to clean a cut on the skin to kill microorganisms?",
+      "choices": [
+        "Antiseptic",
+        "Disinfectant",
+        "Antibiotic",
+        "Vaccine"
+      ],
+      "answer": "A",
+      "explanation": "Antiseptics such as iodine solution are mild enough to use on living tissue such as skin. Disinfectants would harm the skin.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "25020047-4834-41fd-ad11-04711a58a3e6",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "The diagram shows filter paper discs containing antibiotic on a culture of bacteria.\n\nWhat does the clear region around each disc show?",
+      "choices": [
+        "The bacteria there have been killed or stopped from growing",
+        "The agar there has been dissolved by the antibiotic",
+        "Fungi are growing in that area",
+        "The antibiotic has not reached that area"
+      ],
+      "answer": "A",
+      "explanation": "The antibiotic spreads out from the disc and kills the bacteria nearby, leaving a clear region with no bacterial growth.",
+      "diagram": true
+    },
+    {
+      "id": "35",
+      "source": "25020047-4834-41fd-ad11-04711a58a3e6",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "The diagram shows the effect of an antibiotic on the growth of bacteria.\n\nWhich conclusion can be made?",
+      "choices": [
+        "The higher the concentration of antibiotic, the more bacteria are killed",
+        "The lower the concentration of antibiotic, the more bacteria are killed",
+        "The concentration of antibiotic does not affect bacteria",
+        "Antibiotics make bacteria grow faster"
+      ],
+      "answer": "A",
+      "explanation": "The high concentration disc has the larger clear region, so a higher concentration kills more bacteria.",
+      "diagram": true
+    },
+    {
+      "id": "36",
+      "source": "25020047-4834-41fd-ad11-04711a58a3e6",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "Why must a patient finish the whole course of antibiotics even after feeling better?",
+      "choices": [
+        "To kill all the bacteria so that resistant bacteria do not develop",
+        "To kill the viruses that remain in the body",
+        "To make the body produce more antibodies",
+        "To stop the antibiotic from building up in the body"
+      ],
+      "answer": "A",
+      "explanation": "Stopping early lets the stronger bacteria survive and multiply, which can produce bacteria that antibiotics no longer kill.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "9510487a-40cc-4ccb-86f9-0cc15155dc94",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "Which disease is caused by a fungus?",
+      "choices": [
+        "Ringworm",
+        "Tuberculosis",
+        "Dengue",
+        "Malaria"
+      ],
+      "answer": "A",
+      "explanation": "Ringworm is a fungal skin infection. Tuberculosis is caused by bacteria, dengue by a virus and malaria by a protozoan.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "ca9861f9-6854-4822-9b8d-df3588a019e5",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "Why are antibiotics not given to treat the common cold?",
+      "choices": [
+        "The common cold is caused by a virus, and antibiotics only act on bacteria",
+        "The common cold is caused by a fungus that antibiotics cannot reach",
+        "Antibiotics make the cold virus multiply faster",
+        "The common cold does not involve any microorganism"
+      ],
+      "answer": "A",
+      "explanation": "Antibiotics kill or stop bacteria. They have no effect on viruses such as the cold virus.",
+      "diagram": false
+    },
+    {
+      "id": "39",
+      "source": "ca9861f9-6854-4822-9b8d-df3588a019e5",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "Which disease is caused by bacteria and can be treated with antibiotics?",
+      "choices": [
+        "Tuberculosis",
+        "Influenza",
+        "Dengue",
+        "Athlete's foot"
+      ],
+      "answer": "A",
+      "explanation": "Tuberculosis is a bacterial disease treated with antibiotics. Influenza and dengue are viral and athlete's foot is fungal.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "60d8e2e5-ac16-487a-a3d7-63dc7a042f93",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Viruses for some vaccines are grown inside fertilised chicken eggs instead of on nutrient agar. Why?",
+      "choices": [
+        "Viruses can only multiply inside living cells",
+        "Viruses need the protein in egg white as food",
+        "Nutrient agar kills viruses",
+        "Chicken eggs are kept at a lower temperature"
+      ],
+      "answer": "A",
+      "explanation": "Viruses have no cell structure of their own, so they can only reproduce inside living cells such as those of a chicken embryo.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "ea745675-c4f2-4649-8637-8eee28abaf76",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "Which action is the most effective way to prevent the spread of dengue?",
+      "choices": [
+        "Destroying the breeding places of Aedes mosquitoes",
+        "Washing hands with soap before eating",
+        "Taking antibiotics every month",
+        "Boiling drinking water"
+      ],
+      "answer": "A",
+      "explanation": "Dengue is spread by Aedes mosquitoes. Removing stagnant water where they breed cuts the spread of the virus.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "ea745675-c4f2-4649-8637-8eee28abaf76",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "Which practice best reduces the risk of bacterial food poisoning?",
+      "choices": [
+        "Cooking food thoroughly and storing leftovers in a refrigerator",
+        "Leaving cooked food uncovered at room temperature",
+        "Using the same cutting board for raw chicken and salad",
+        "Thawing frozen meat on the kitchen table overnight"
+      ],
+      "answer": "A",
+      "explanation": "Thorough cooking kills bacteria and cold storage slows the growth of any that remain.",
+      "diagram": false
+    },
+    {
+      "id": "43",
+      "source": "fda79e9d-1e63-41dd-98ff-59da627cc79b",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "What type of immunity does a person get from a vaccine injection?",
+      "choices": [
+        "Artificial active immunity",
+        "Natural active immunity",
+        "Artificial passive immunity",
+        "Natural passive immunity"
+      ],
+      "answer": "A",
+      "explanation": "The vaccine is given artificially, and the body makes its own antibodies (active) in response.",
+      "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "fda79e9d-1e63-41dd-98ff-59da627cc79b",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "Why do some vaccines need a booster dose?",
+      "choices": [
+        "To raise the antibody level in the blood back to a protective level",
+        "To kill the viruses left over from the first dose",
+        "To replace the white blood cells used up by the first dose",
+        "To cure the disease after infection"
+      ],
+      "answer": "A",
+      "explanation": "The antibody level falls over time. A booster dose raises it again so that the person stays protected.",
+      "diagram": false
+    }
+  ]
+}

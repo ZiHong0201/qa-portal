@@ -12,6 +12,10 @@
 // switches off any of its questions that have since been taken out of it.
 // It uses TURSO_DATABASE_URL from .env, which is the live database.
 //
+// A file with "active": false next to "bot" is loaded switched off: its
+// questions are in the table but not handed out until the flag is taken out
+// of the file and the file is imported again.
+//
 // A file looks like:
 // {
 //   "bot": "physics",
@@ -117,7 +121,7 @@ for (const file of bankFiles()) {
     if (!q.source) problems.push(`${at}: no source question`);
     if (!q.diagram && POINTS_AT_PICTURE.test(q.question ?? ""))
       warnings.push(`${at}: talks about a diagram but has "diagram": false`);
-    loaded.push({ ...q, file: rel, bot: data.bot, chapter: data.chapter, ref: `${rel.replace(/\.json$/, "")}/${q.id}` });
+    loaded.push({ ...q, file: rel, bot: data.bot, chapter: data.chapter, active: data.active === false ? 0 : 1, ref: `${rel.replace(/\.json$/, "")}/${q.id}` });
   }
 }
 
@@ -191,7 +195,7 @@ if (problems.length) {
 
 const byFile = Object.groupBy(loaded, (q) => q.file);
 for (const [file, qs] of Object.entries(byFile)) {
-  console.log(`${file}: ${qs.length} questions (${qs.filter((q) => q.diagramUrl).length} with a diagram)`);
+  console.log(`${file}: ${qs.length} questions (${qs.filter((q) => q.diagramUrl).length} with a diagram)${qs[0]?.active === 0 ? ", switched off" : ""}`);
 }
 if (!apply) {
   console.log("\nChecked only. Run with --apply to write them to the database.");
@@ -203,10 +207,10 @@ for (const [file, qs] of Object.entries(byFile)) {
   const prefix = `${file.replace(/\.json$/, "")}/`;
   const statements = qs.map((q) => ({
     sql: `INSERT INTO BotBankQuestion (id, ref, bot, chapter, sourceId, topic, body, choices, correctIndex, explanation, diagramUrl, active, createdAt, updatedAt)
-          VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?)
+          VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
           ON CONFLICT(ref) DO UPDATE SET bot = excluded.bot, chapter = excluded.chapter, sourceId = excluded.sourceId,
             topic = excluded.topic, body = excluded.body, choices = excluded.choices, correctIndex = excluded.correctIndex,
-            explanation = excluded.explanation, diagramUrl = excluded.diagramUrl, active = 1, updatedAt = excluded.updatedAt`,
+            explanation = excluded.explanation, diagramUrl = excluded.diagramUrl, active = excluded.active, updatedAt = excluded.updatedAt`,
     args: [
       `bb${randomUUID().replace(/-/g, "").slice(0, 23)}`,
       q.ref,
@@ -219,6 +223,7 @@ for (const [file, qs] of Object.entries(byFile)) {
       LETTERS.indexOf(q.answer),
       q.explanation.trim(),
       q.diagramUrl,
+      q.active,
       now,
       now,
     ],

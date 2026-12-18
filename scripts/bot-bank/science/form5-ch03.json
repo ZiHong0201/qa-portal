@@ -1,0 +1,532 @@
+{
+  "bot": "science",
+  "active": false,
+  "chapter": "Form 5|3",
+  "questions": [
+    {
+      "id": "01",
+      "source": "29ea8221-d150-491c-b51f-3c5baaedfbcb",
+      "topic": "3.1 Product Life Cycle",
+      "question": "The diagram shows a used plastic bottle turned into a plant pot.\n\nWhich practice is shown?",
+      "choices": [
+        "Reuse",
+        "Reduce",
+        "Refuse",
+        "Rot"
+      ],
+      "answer": "A",
+      "explanation": "The bottle is used again for a new purpose without being broken down, so it is reused.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "55539d96-29ae-478b-8c83-79aaaf21c06f",
+      "topic": "3.1 Product Life Cycle",
+      "question": "What is a carbon footprint?",
+      "choices": [
+        "The total amount of greenhouse gases released by a person, organisation or product",
+        "The amount of carbon stored in forests",
+        "The positive actions taken to reduce carbon emissions",
+        "The amount of carbon in the soil"
+      ],
+      "answer": "A",
+      "explanation": "A carbon footprint measures the greenhouse gases (as carbon dioxide equivalent) released by our activities. Positive actions are a carbon handprint.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "55539d96-29ae-478b-8c83-79aaaf21c06f",
+      "topic": "3.1 Product Life Cycle",
+      "question": "Which action adds to a person's carbon handprint?",
+      "choices": [
+        "Planting trees in the neighbourhood",
+        "Driving alone to work every day",
+        "Using a new plastic bag for every purchase",
+        "Leaving the lights on in empty rooms"
+      ],
+      "answer": "A",
+      "explanation": "A carbon handprint is a positive action that reduces carbon emissions. Trees absorb carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "55539d96-29ae-478b-8c83-79aaaf21c06f",
+      "topic": "3.1 Product Life Cycle",
+      "question": "Four refrigerators carry different energy efficiency labels. Which one has the smallest carbon footprint when in use?",
+      "choices": [
+        "5-star label",
+        "4-star label",
+        "2-star label",
+        "1-star label"
+      ],
+      "answer": "A",
+      "explanation": "More stars mean the appliance uses less electricity, so less carbon dioxide is released at power stations.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "503a1d3e-ae21-4770-9d81-2ebc202312d3",
+      "topic": "3.1 Product Life Cycle",
+      "question": "The diagram shows a battery charger with batteries.\n\nHow does using these batteries reduce the carbon footprint?",
+      "choices": [
+        "They can be recharged and used many times, so fewer batteries are made and thrown away",
+        "They produce electricity without any raw materials",
+        "They release oxygen when they are charged",
+        "They can be thrown away with food waste"
+      ],
+      "answer": "A",
+      "explanation": "Rechargeable batteries extend the life cycle of the product, reducing the energy and raw materials used and the waste produced.",
+      "diagram": true
+    },
+    {
+      "id": "06",
+      "source": "4acbf98a-3c2d-4755-8540-663887a21737",
+      "topic": "3.1 Product Life Cycle",
+      "question": "The diagram shows the cradle-to-cradle life cycle of a product.\n\nWhat happens at the recycle stage?",
+      "choices": [
+        "Waste materials are made into raw materials for new products",
+        "The product is buried in a landfill",
+        "The product is moved from the factory to the shop",
+        "Raw materials are taken from the earth"
+      ],
+      "answer": "A",
+      "explanation": "In a cradle-to-cradle cycle, recycling turns the waste back into raw materials, so the cycle starts again.",
+      "diagram": true
+    },
+    {
+      "id": "07",
+      "source": "4acbf98a-3c2d-4755-8540-663887a21737",
+      "topic": "3.1 Product Life Cycle",
+      "question": "How is a cradle-to-cradle life cycle different from a cradle-to-grave life cycle?",
+      "choices": [
+        "In cradle-to-cradle the materials are recycled into new products instead of ending in a landfill",
+        "In cradle-to-cradle the product is never used by consumers",
+        "In cradle-to-cradle the product is always burnt after use",
+        "In cradle-to-cradle no raw materials are ever needed"
+      ],
+      "answer": "A",
+      "explanation": "Cradle-to-grave ends with disposal. Cradle-to-cradle loops the materials back into production, reducing waste.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "b8c4413b-78d5-4f09-92bf-e22573e8df06",
+      "topic": "3.1 Product Life Cycle",
+      "question": "The diagram shows the life cycle of a plastic bottle made from petroleum.\n\nWhat is a harmful effect of the incinerator route?",
+      "choices": [
+        "It releases carbon dioxide and toxic gases into the air",
+        "It returns the plastic to the petroleum source",
+        "It makes the plastic biodegradable",
+        "It produces fertiliser for crops"
+      ],
+      "answer": "A",
+      "explanation": "Burning plastic releases carbon dioxide, which adds to global warming, and toxic gases that pollute the air.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "b8c4413b-78d5-4f09-92bf-e22573e8df06",
+      "topic": "3.1 Product Life Cycle",
+      "question": "Which is the first stage in the life cycle of a product?",
+      "choices": [
+        "Obtaining raw materials",
+        "Manufacturing",
+        "Transportation",
+        "Disposal"
+      ],
+      "answer": "A",
+      "explanation": "The life cycle begins with extracting raw materials, followed by manufacturing, transport, use and disposal.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "c47eb382-7d65-44c7-81f2-d1ecd357ea8d",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The table shows the time taken for methylene blue to decolourise in water samples P and Q.\n\nWhich sample has the higher Biochemical Oxygen Demand (BOD)?",
+      "choices": [
+        "Sample P, because the methylene blue decolourised faster",
+        "Sample Q, because the methylene blue decolourised more slowly",
+        "Both samples, because they both decolourised",
+        "Sample Q, because it has more microorganisms"
+      ],
+      "answer": "A",
+      "explanation": "Methylene blue decolourised in 40 minutes in P but 80 minutes in Q. Faster decolourisation means more microorganisms using oxygen, so P has the higher BOD.",
+      "diagram": true
+    },
+    {
+      "id": "11",
+      "source": "c47eb382-7d65-44c7-81f2-d1ecd357ea8d",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Why does methylene blue solution lose its colour faster in polluted water?",
+      "choices": [
+        "Microorganisms in the water use up the dissolved oxygen quickly",
+        "Polluted water contains more dissolved oxygen",
+        "Polluted water is warmer than clean water",
+        "Polluted water contains bleach"
+      ],
+      "answer": "A",
+      "explanation": "Methylene blue loses its colour when the dissolved oxygen is used up. More microorganisms use the oxygen faster.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "5c81a80b-95b7-4b9b-9603-e4d10e4caa6f",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The table shows the time taken for methylene blue solution to decolourise in water from rivers V, W, X and Y.\n\nWhich river is the least polluted?",
+      "choices": [
+        "River X",
+        "River V",
+        "River W",
+        "River Y"
+      ],
+      "answer": "A",
+      "explanation": "River X took the longest time (8.0 hours), so it has the fewest microorganisms and the least organic pollution.",
+      "diagram": true
+    },
+    {
+      "id": "13",
+      "source": "5c81a80b-95b7-4b9b-9603-e4d10e4caa6f",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The table shows the time taken for methylene blue solution to decolourise in water from rivers V, W, X and Y.\n\nWhich order lists the rivers from the most polluted to the least polluted?",
+      "choices": [
+        "V, W, Y, X",
+        "X, Y, W, V",
+        "V, W, X, Y",
+        "W, V, Y, X"
+      ],
+      "answer": "A",
+      "explanation": "The shorter the time, the more polluted: V (1.5 h), W (2.5 h), Y (5.0 h), X (8.0 h).",
+      "diagram": true
+    },
+    {
+      "id": "14",
+      "source": "8ebc39b7-65df-465a-a77a-c46ba91928d6",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Which of the following adds the most organic pollutants to a river?",
+      "choices": [
+        "Untreated sewage from a housing area",
+        "Rainwater from a forest",
+        "Water from a spring",
+        "Water released from a dam"
+      ],
+      "answer": "A",
+      "explanation": "Sewage contains a lot of organic matter, which raises the BOD of the river.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "cc2a1c53-1545-45b6-8228-374896f2921b",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The diagram shows waste flowing into a river.\n\nWhy does the amount of dissolved oxygen in the river fall?",
+      "choices": [
+        "Bacteria use up oxygen as they decompose the organic matter in the sewage",
+        "The waste releases oxygen into the air",
+        "The waste makes the river water colder",
+        "Fish take in more oxygen when there is waste"
+      ],
+      "answer": "A",
+      "explanation": "Sewage feeds decomposing bacteria, which use up dissolved oxygen, so aquatic life cannot survive.",
+      "diagram": true
+    },
+    {
+      "id": "16",
+      "source": "523dae41-941b-4899-81aa-64f319e15370",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The diagram shows a farmer spraying chemical fertiliser near a fish pond. Excess fertiliser washes into the pond.\n\nWhat happens to the algae in the pond?",
+      "choices": [
+        "They grow rapidly",
+        "They all die immediately",
+        "They stop carrying out photosynthesis",
+        "They turn into bacteria"
+      ],
+      "answer": "A",
+      "explanation": "Nitrates and phosphates in the fertiliser act as nutrients, so algae grow rapidly (eutrophication).",
+      "diagram": true
+    },
+    {
+      "id": "17",
+      "source": "523dae41-941b-4899-81aa-64f319e15370",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The diagram shows excess chemical fertiliser washing into a fish pond.\n\nWhy do the fish die some time later?",
+      "choices": [
+        "Bacteria decomposing the dead algae use up the dissolved oxygen",
+        "The fertiliser raises the water temperature to boiling point",
+        "The algae eat the fish",
+        "The fertiliser adds too much oxygen to the water"
+      ],
+      "answer": "A",
+      "explanation": "The algae bloom dies and is decomposed by bacteria, which use up the dissolved oxygen, so the fish suffocate.",
+      "diagram": true
+    },
+    {
+      "id": "18",
+      "source": "505208e8-9f5d-45b7-a230-a366141c2533",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The graph shows the Air Pollutant Index (API) for four districts.\n\nWhich district has an API in the unhealthy range (101 to 200)?",
+      "choices": [
+        "District S",
+        "District R",
+        "District Q",
+        "District P"
+      ],
+      "answer": "A",
+      "explanation": "District S has an API of 120, which is in the unhealthy range. Q and R are moderate and P is good.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "505208e8-9f5d-45b7-a230-a366141c2533",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The graph shows the Air Pollutant Index (API) for four districts.\n\nWhich district has good air quality (API 0 to 50)?",
+      "choices": [
+        "District P",
+        "District Q",
+        "District R",
+        "District S"
+      ],
+      "answer": "A",
+      "explanation": "District P has an API of 40, which is in the good range.",
+      "diagram": true
+    },
+    {
+      "id": "20",
+      "source": "505208e8-9f5d-45b7-a230-a366141c2533",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Which gas released by burning fossil fuels is a main cause of acid rain?",
+      "choices": [
+        "Sulphur dioxide",
+        "Oxygen",
+        "Methane",
+        "Water vapour"
+      ],
+      "answer": "A",
+      "explanation": "Sulphur dioxide dissolves in rainwater to form acids. Nitrogen oxides also contribute.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "c4dd525f-a508-45f1-b63e-44e74592d0b9",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The graph shows the amount of carbon dioxide in the atmosphere from 2015 to 2025.\n\nBy how much did the amount of carbon dioxide increase from 2015 to 2025?",
+      "choices": [
+        "22.4 ppm",
+        "9.2 ppm",
+        "13.2 ppm",
+        "31.6 ppm"
+      ],
+      "answer": "A",
+      "explanation": "425.7 − 403.3 = 22.4 ppm. 9.2 ppm is the rise from 2015 to 2020 and 13.2 ppm from 2020 to 2025.",
+      "diagram": true
+    },
+    {
+      "id": "22",
+      "source": "c4dd525f-a508-45f1-b63e-44e74592d0b9",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The graph shows the amount of carbon dioxide in the atmosphere from 2015 to 2025.\n\nWhat is the most likely effect of this trend?",
+      "choices": [
+        "The average temperature of the Earth rises",
+        "The ozone layer becomes thicker",
+        "The pH of rainwater rises",
+        "Sea levels fall"
+      ],
+      "answer": "A",
+      "explanation": "Carbon dioxide is a greenhouse gas. More of it traps more heat, causing global warming.",
+      "diagram": true
+    },
+    {
+      "id": "23",
+      "source": "81f04e04-3d57-44a1-a260-92291f3cc2b3",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Which greenhouse gas is released in large amounts by flooded paddy fields and cattle?",
+      "choices": [
+        "Methane",
+        "Carbon monoxide",
+        "Sulphur dioxide",
+        "Oxygen"
+      ],
+      "answer": "A",
+      "explanation": "Bacteria in flooded paddy fields and in the guts of cattle produce methane, a strong greenhouse gas.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "81f04e04-3d57-44a1-a260-92291f3cc2b3",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Which substance causes the ozone layer to become thinner?",
+      "choices": [
+        "Chlorofluorocarbons (CFCs)",
+        "Carbon dioxide",
+        "Water vapour",
+        "Nitrogen"
+      ],
+      "answer": "A",
+      "explanation": "CFCs from old refrigerants and aerosols break down ozone molecules in the stratosphere.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "d7aceda9-3eac-4721-ba0d-c3f5291f277d",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The diagram shows the percentages of solid waste produced in country Y in 2000 and 2020.\n\nBy how many percentage points did the share of radioactive waste increase?",
+      "choices": [
+        "13",
+        "2",
+        "15",
+        "17"
+      ],
+      "answer": "A",
+      "explanation": "Radioactive waste rose from 2% to 15%: 15 − 2 = 13 percentage points.",
+      "diagram": true
+    },
+    {
+      "id": "26",
+      "source": "d7aceda9-3eac-4721-ba0d-c3f5291f277d",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The diagram shows the percentages of solid waste produced in country Y in 2000 and 2020.\n\nWhich type of waste made up the largest share in both years?",
+      "choices": [
+        "Organic waste",
+        "Plastic",
+        "Paper",
+        "Radioactive waste"
+      ],
+      "answer": "A",
+      "explanation": "Organic waste was 50% in 2000 and 60% in 2020, the largest share both times.",
+      "diagram": true
+    },
+    {
+      "id": "27",
+      "source": "24400f7a-aca9-4037-9ad3-1ca77f220adb",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "The diagram shows oceans and forests as carbon sinks.\n\nHow do forests take in carbon dioxide?",
+      "choices": [
+        "Through photosynthesis by the trees",
+        "Through respiration by the trees",
+        "Through decay of fallen leaves",
+        "Through forest fires"
+      ],
+      "answer": "A",
+      "explanation": "Trees absorb carbon dioxide for photosynthesis and store the carbon in their wood and leaves.",
+      "diagram": true
+    },
+    {
+      "id": "28",
+      "source": "8be99a4f-4dd2-4bfc-ad26-2f2b4933af9d",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "Why does clearing a peat swamp forest increase the carbon dioxide in the atmosphere?",
+      "choices": [
+        "The carbon stored in it is released and fewer plants remain to absorb carbon dioxide",
+        "Peat swamps release oxygen when they are cleared",
+        "Clearing the forest makes the air colder",
+        "Peat swamps produce carbon dioxide only when they are left untouched"
+      ],
+      "answer": "A",
+      "explanation": "Peat swamp forests are carbon sinks. Clearing and draining them releases stored carbon and removes the plants that absorb carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "4fb308ae-3147-4e52-a887-89d52c2900fe",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "Which method removes carbon dioxide that is already in the atmosphere?",
+      "choices": [
+        "Capturing carbon dioxide directly from the air and storing it underground",
+        "Using LED bulbs at home",
+        "Driving a hybrid car",
+        "Switching off appliances when not in use"
+      ],
+      "answer": "A",
+      "explanation": "Direct air capture is a Negative Emission Technology: it removes carbon dioxide from the air. The other actions only reduce new emissions.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "25b5020f-3e9b-4b85-86b7-d00b060a0e1d",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "Afforestation means planting trees on land that has no forest. Why is it a Negative Emission Technology?",
+      "choices": [
+        "The trees absorb carbon dioxide and store the carbon in their bodies",
+        "The trees release carbon dioxide during the day",
+        "The trees stop rain from falling",
+        "The trees produce methane"
+      ],
+      "answer": "A",
+      "explanation": "Growing trees take in carbon dioxide for photosynthesis, removing it from the atmosphere.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "2139fe5e-f38c-4188-8f2d-b27be841107f",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "The diagram shows the steps for making effective microorganism (EM) mud balls.\n\nWhen the finished mud balls are thrown into a polluted drain, what do the microorganisms in them do?",
+      "choices": [
+        "Decompose the organic pollutants in the water",
+        "Add chemical fertiliser to the water",
+        "Raise the temperature of the water",
+        "Kill all the fish in the drain"
+      ],
+      "answer": "A",
+      "explanation": "The useful microorganisms break down organic pollutants, which lowers the BOD and the bad smell.",
+      "diagram": true
+    },
+    {
+      "id": "32",
+      "source": "fca4b485-0590-4954-a6ca-f79f5aed7c3a",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "The diagram shows a wasp laying its eggs in butterfly eggs.\n\nWhich method of pest control is shown?",
+      "choices": [
+        "Biological control",
+        "Chemical control",
+        "Crop rotation",
+        "Mechanical control"
+      ],
+      "answer": "A",
+      "explanation": "A natural enemy, the wasp, is used to reduce the number of butterfly larvae that eat crops. This is biological control.",
+      "diagram": true
+    },
+    {
+      "id": "33",
+      "source": "fca4b485-0590-4954-a6ca-f79f5aed7c3a",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "What is an advantage of biological control compared with chemical pesticides?",
+      "choices": [
+        "It does not pollute the soil and water",
+        "It kills every insect in the area",
+        "It works instantly",
+        "It costs nothing to set up"
+      ],
+      "answer": "A",
+      "explanation": "Biological control uses natural enemies of the pest, so no toxic chemicals enter the environment.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "7afb83ea-c55d-4a96-94f4-25120507ce48",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "Which activity is an example of conserving the environment?",
+      "choices": [
+        "Replanting mangrove trees along an eroded coast",
+        "Building factories along a river bank",
+        "Open burning of garden waste",
+        "Draining wetlands for housing"
+      ],
+      "answer": "A",
+      "explanation": "Replanting mangroves restores a damaged habitat and protects the coast. The other activities damage the environment.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "523dae41-941b-4899-81aa-64f319e15370",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "Water hyacinth is planted in a polluted pond to treat the water. How does it help?",
+      "choices": [
+        "It absorbs pollutants such as heavy metals and excess nutrients",
+        "It releases chlorine into the water",
+        "It raises the pH of the water to 14",
+        "It traps the fish in its roots"
+      ],
+      "answer": "A",
+      "explanation": "This is phytoremediation: plants take up pollutants from the water and store them in their tissues.",
+      "diagram": false
+    }
+  ]
+}

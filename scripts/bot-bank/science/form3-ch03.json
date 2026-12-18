@@ -1,0 +1,667 @@
+{
+  "bot": "science",
+  "active": false,
+  "chapter": "Form 3|3",
+  "questions": [
+    {
+      "id": "01",
+      "source": "d5f11be1-098b-4a6f-a1ff-bebd62803f53",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "The diagram shows the structure of the human heart.\n\nWhat is the function of valve P?",
+      "choices": [
+        "Stops blood flowing back from the right ventricle into the right atrium",
+        "Stops blood flowing back from the left ventricle into the left atrium",
+        "Stops blood flowing back from the aorta into the left ventricle",
+        "Pumps blood to the lungs"
+      ],
+      "answer": "A",
+      "explanation": "P is the tricuspid valve between the right atrium and the right ventricle. It closes when the ventricle contracts so blood cannot flow back.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "d5f11be1-098b-4a6f-a1ff-bebd62803f53",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "The diagram shows the structure of the human heart.\n\nValve Q is found between which two parts of the heart?",
+      "choices": [
+        "Left atrium and left ventricle",
+        "Right atrium and right ventricle",
+        "Left ventricle and aorta",
+        "Right atrium and left atrium"
+      ],
+      "answer": "A",
+      "explanation": "Q is the bicuspid valve, found between the left atrium and the left ventricle.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "c231b219-8bb8-4624-aa3f-34f964cd087f",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "The diagram shows the structure of the human heart.\n\nWhy does chamber K have a thicker muscular wall than the right ventricle?",
+      "choices": [
+        "K pumps blood to all parts of the body, which needs a higher pressure",
+        "K receives blood from the lungs",
+        "K pumps blood only to the lungs",
+        "K stores blood between heartbeats"
+      ],
+      "answer": "A",
+      "explanation": "K is the left ventricle. It must pump blood at high pressure all round the body, while the right ventricle only pumps blood to the nearby lungs.",
+      "diagram": true
+    },
+    {
+      "id": "04",
+      "source": "c231b219-8bb8-4624-aa3f-34f964cd087f",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "The diagram shows the structure of the human heart.\n\nInto which blood vessel does chamber K pump blood?",
+      "choices": [
+        "Aorta",
+        "Pulmonary artery",
+        "Vena cava",
+        "Pulmonary vein"
+      ],
+      "answer": "A",
+      "explanation": "K is the left ventricle, which pumps oxygenated blood into the aorta.",
+      "diagram": true
+    },
+    {
+      "id": "05",
+      "source": "709c424f-dc6a-4cae-9a6d-96b9dfba3abf",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "The diagram shows the blood circulatory system of a vertebrate.\n\nHow many times does the blood pass through the heart in one complete circuit of the body?",
+      "choices": [
+        "Once",
+        "Twice",
+        "Three times",
+        "Four times"
+      ],
+      "answer": "A",
+      "explanation": "This is a single circulatory system (found in fish): blood goes from the heart to the gill capillaries, then to the body capillaries, and back to the heart, passing through the heart once.",
+      "diagram": true
+    },
+    {
+      "id": "06",
+      "source": "709c424f-dc6a-4cae-9a6d-96b9dfba3abf",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "The diagram shows the blood circulatory system of a vertebrate.\n\nWhere does blood flow straight after it leaves the gill capillaries?",
+      "choices": [
+        "To the body capillaries",
+        "Back to the heart",
+        "To the lungs",
+        "Back to the gill capillaries"
+      ],
+      "answer": "A",
+      "explanation": "In this single circulation, blood oxygenated in the gill capillaries flows straight on to the body capillaries before returning to the heart.",
+      "diagram": true
+    },
+    {
+      "id": "07",
+      "source": "334ddc88-44a1-443e-bdee-c9a33f3d42b2",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "The diagram shows the human blood circulatory system.\n\nWhat type of blood vessel is P?",
+      "choices": [
+        "Vein",
+        "Artery",
+        "Capillary",
+        "Pulmonary artery"
+      ],
+      "answer": "A",
+      "explanation": "P carries blood from the other parts of the body back to the heart, so it is a vein.",
+      "diagram": true
+    },
+    {
+      "id": "08",
+      "source": "334ddc88-44a1-443e-bdee-c9a33f3d42b2",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "The diagram shows the human blood circulatory system.\n\nWhich statement about blood vessel Q is correct?",
+      "choices": [
+        "It has a thick, muscular and elastic wall",
+        "It has valves along its length",
+        "It carries deoxygenated blood",
+        "Its wall is only one cell thick"
+      ],
+      "answer": "A",
+      "explanation": "Q carries blood from the heart to the body, so it is an artery carrying oxygenated blood at high pressure. Its thick, elastic wall withstands this pressure.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "334ddc88-44a1-443e-bdee-c9a33f3d42b2",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "The diagram shows the human blood circulatory system.\n\nWhich gas does the blood pick up as it flows between the heart and the lungs?",
+      "choices": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Carbon monoxide"
+      ],
+      "answer": "A",
+      "explanation": "In the lungs oxygen diffuses from the alveoli into the blood and carbon dioxide leaves it, so the blood returns to the heart oxygenated.",
+      "diagram": true
+    },
+    {
+      "id": "10",
+      "source": "fc893a4a-5237-4473-8ecb-f4d4bc004eed",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "The diagram shows the structure of the human heart.\n\nWhat kind of blood does vessel Q carry, and where does it come from?",
+      "choices": [
+        "Oxygenated blood from the lungs",
+        "Deoxygenated blood from the body",
+        "Oxygenated blood from the body",
+        "Deoxygenated blood from the lungs"
+      ],
+      "answer": "A",
+      "explanation": "Q is a pulmonary vein. It brings oxygenated blood from the lungs to the left atrium.",
+      "diagram": true
+    },
+    {
+      "id": "11",
+      "source": "fc893a4a-5237-4473-8ecb-f4d4bc004eed",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "The diagram shows the structure of the human heart.\n\nWhich chamber does blood enter after it passes through valve P?",
+      "choices": [
+        "Right ventricle",
+        "Left ventricle",
+        "Right atrium",
+        "Left atrium"
+      ],
+      "answer": "A",
+      "explanation": "P is the tricuspid valve. Blood flows through it from the right atrium into the right ventricle.",
+      "diagram": true
+    },
+    {
+      "id": "12",
+      "source": "36f00d84-38d0-45fd-b71e-3871688175de",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "The diagram shows a model of the human heart.\n\nWhat happens to the tricuspid valve and the bicuspid valve when the ventricles contract?",
+      "choices": [
+        "Both close, so blood cannot flow back into the atria",
+        "Both open, so blood flows back into the atria",
+        "The tricuspid valve opens and the bicuspid valve closes",
+        "The tricuspid valve closes and the bicuspid valve opens"
+      ],
+      "answer": "A",
+      "explanation": "When the ventricles contract, both valves close at the same time to stop blood flowing back into the atria. Blood leaves through the arteries instead.",
+      "diagram": true
+    },
+    {
+      "id": "13",
+      "source": "99ef441a-8a8a-48cc-9243-d181cc2ad9c3",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "The diagram shows a cross-section of a blood vessel with a thick and elastic wall.\n\nWhich blood vessel is it?",
+      "choices": [
+        "Artery",
+        "Vein",
+        "Capillary",
+        "Vena cava"
+      ],
+      "answer": "A",
+      "explanation": "Arteries have thick, muscular and elastic walls to withstand the high pressure of blood pumped from the heart. Veins, including the vena cava, have thinner walls.",
+      "diagram": true
+    },
+    {
+      "id": "14",
+      "source": "edc10c13-ffd2-41a4-a2c8-f3af6522033f",
+      "topic": "3.3 Human Blood",
+      "question": "The table shows the blood groups of four students.\n\nWhich student can safely receive blood from each of the other three?",
+      "choices": [
+        "Celine",
+        "Aini",
+        "Beng Huat",
+        "Daphne"
+      ],
+      "answer": "A",
+      "explanation": "Celine has blood group AB, the universal recipient. Her plasma has no anti-A or anti-B antibodies, so she can receive A, B and O blood.",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "edc10c13-ffd2-41a4-a2c8-f3af6522033f",
+      "topic": "3.3 Human Blood",
+      "question": "The table shows the blood groups of four students. Aini needs a blood transfusion.\n\nWhich of the other three students can donate blood to her?",
+      "choices": [
+        "Daphne only",
+        "Beng Huat only",
+        "Celine only",
+        "Beng Huat and Celine"
+      ],
+      "answer": "A",
+      "explanation": "Aini (group A) has anti-B antibodies, so she can only receive group A or group O blood. Of the others, only Daphne (group O) can donate.",
+      "diagram": true
+    },
+    {
+      "id": "16",
+      "source": "2c5ae076-8729-487a-b63d-299dc0d4f5f3",
+      "topic": "3.4 Transport in Plants",
+      "question": "The diagram shows a potometer. The apparatus is moved from a still room to the front of a fan.\n\nWhat happens to the rate at which the water level in the pipette falls?",
+      "choices": [
+        "It increases",
+        "It decreases",
+        "It stays the same",
+        "It stops"
+      ],
+      "answer": "A",
+      "explanation": "Moving air carries water vapour away from the leaves, so the rate of transpiration increases and the plant takes up water faster.",
+      "diagram": true
+    },
+    {
+      "id": "17",
+      "source": "2c5ae076-8729-487a-b63d-299dc0d4f5f3",
+      "topic": "3.4 Transport in Plants",
+      "question": "The diagram shows a potometer.\n\nWhich change would make the plant take up water more slowly?",
+      "choices": [
+        "Covering the leaves with a clear plastic bag",
+        "Moving the apparatus into bright sunlight",
+        "Moving the apparatus to a warmer room",
+        "Placing the apparatus in front of a fan"
+      ],
+      "answer": "A",
+      "explanation": "A plastic bag traps water vapour, so the humidity around the leaves rises and transpiration slows. The other changes speed it up.",
+      "diagram": true
+    },
+    {
+      "id": "18",
+      "source": "4440b17a-9d8d-4587-86de-2209588a5ba5",
+      "topic": "3.1 Transport System in Organisms",
+      "question": "The diagram shows a unicellular organism.\n\nWhy does it not need a special transport system?",
+      "choices": [
+        "Substances can diffuse directly through its cell membrane to all parts of the cell",
+        "It has a blood circulatory system",
+        "It has xylem and phloem",
+        "It does not need oxygen or food"
+      ],
+      "answer": "A",
+      "explanation": "A unicellular organism is very small and has a large surface area to volume ratio, so substances can move in and out by diffusion through the cell membrane.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "d690be31-324f-42bb-9b08-71ab8bed29a1",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "Which blood vessel has a wall only one cell thick, so that substances can be exchanged with the body cells?",
+      "choices": [
+        "Capillary",
+        "Artery",
+        "Vein",
+        "Aorta"
+      ],
+      "answer": "A",
+      "explanation": "Capillaries have walls one cell thick, so oxygen, digested food and waste can diffuse between the blood and the body cells.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "e32dadcf-0af5-422e-aafc-dbd505122883",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "Which blood vessel carries deoxygenated blood from the heart to the lungs?",
+      "choices": [
+        "Pulmonary artery",
+        "Pulmonary vein",
+        "Aorta",
+        "Vena cava"
+      ],
+      "answer": "A",
+      "explanation": "The pulmonary artery carries deoxygenated blood from the right ventricle to the lungs. It is the only artery carrying deoxygenated blood.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "2a86b4ee-80f0-4df3-be9c-df2f61385fc9",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "Which of the following shows the correct path of deoxygenated blood returning from the body?",
+      "choices": [
+        "Vena cava → Right atrium → Right ventricle → Pulmonary artery",
+        "Vena cava → Left atrium → Left ventricle → Aorta",
+        "Pulmonary vein → Right atrium → Right ventricle → Aorta",
+        "Aorta → Right atrium → Right ventricle → Pulmonary vein"
+      ],
+      "answer": "A",
+      "explanation": "Deoxygenated blood from the body enters the right atrium through the vena cava, passes to the right ventricle and is pumped to the lungs through the pulmonary artery.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "d0f348cd-872e-406c-9231-d437c02538e2",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "A patient's blood pressure is 110/70 mmHg. What does the value 70 mmHg represent?",
+      "choices": [
+        "Diastolic pressure, when the ventricles relax",
+        "Systolic pressure, when the ventricles relax",
+        "Systolic pressure, when the ventricles contract",
+        "Diastolic pressure, when the ventricles contract"
+      ],
+      "answer": "A",
+      "explanation": "The lower value is the diastolic pressure, measured when the ventricles relax. The higher value (110) is the systolic pressure.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "872561d7-6b76-4e83-9538-cf97706b9c51",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "Which of these people is most likely to have the highest pulse rate at rest?",
+      "choices": [
+        "A newborn baby",
+        "A 15-year-old student",
+        "A 40-year-old adult",
+        "A 70-year-old man"
+      ],
+      "answer": "A",
+      "explanation": "Pulse rate is highest in babies and falls as a person grows older.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "872561d7-6b76-4e83-9538-cf97706b9c51",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "Why does the pulse rate increase during vigorous exercise?",
+      "choices": [
+        "The muscles need more oxygen and glucose for respiration",
+        "The body needs less oxygen",
+        "The blood becomes thinner",
+        "The lungs stop working"
+      ],
+      "answer": "A",
+      "explanation": "Working muscles respire faster, so the heart beats faster to deliver more oxygen and glucose and to remove more carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "8202b5c3-5d9a-425d-b0aa-5413c7d8a9bb",
+      "topic": "3.2 Blood Circulatory System",
+      "question": "What causes the 'lub' sound of the heartbeat?",
+      "choices": [
+        "The closing of the tricuspid and bicuspid valves",
+        "The closing of the semilunar valves",
+        "The opening of the semilunar valves",
+        "Blood flowing into the atria"
+      ],
+      "answer": "A",
+      "explanation": "'Lub' is heard when the tricuspid and bicuspid valves close as the ventricles contract; 'dub' is the closing of the semilunar valves.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "e4e3f29f-9234-4cbe-a1be-0fde177fec43",
+      "topic": "3.3 Human Blood",
+      "question": "Which blood component has a nucleus and protects the body against disease?",
+      "choices": [
+        "White blood cells",
+        "Red blood cells",
+        "Platelets",
+        "Plasma"
+      ],
+      "answer": "A",
+      "explanation": "White blood cells have a nucleus and fight germs, for example by engulfing them or making antibodies. Red blood cells have no nucleus.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "71d12e4e-349b-485a-ad08-2e89e043d846",
+      "topic": "3.3 Human Blood",
+      "question": "Why is a red blood cell shaped like a biconcave disc?",
+      "choices": [
+        "To increase its surface area for absorbing oxygen",
+        "To help the blood clot",
+        "To store genetic material",
+        "To fight germs"
+      ],
+      "answer": "A",
+      "explanation": "The biconcave shape gives a large surface area, so oxygen can diffuse in and out quickly.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "9abe78af-56f2-4958-a371-8f4ff0a191d0",
+      "topic": "3.3 Human Blood",
+      "question": "Which antibody is found in the plasma of a person with blood group A?",
+      "choices": [
+        "Anti-B",
+        "Anti-A",
+        "Both anti-A and anti-B",
+        "Neither anti-A nor anti-B"
+      ],
+      "answer": "A",
+      "explanation": "Blood group A has antigen A on the red blood cells and anti-B antibodies in the plasma.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "40c05293-d5b3-41f5-8949-186a8c4b204a",
+      "topic": "3.3 Human Blood",
+      "question": "Which blood group is known as the universal donor?",
+      "choices": [
+        "O",
+        "AB",
+        "A",
+        "B"
+      ],
+      "answer": "A",
+      "explanation": "Group O red blood cells have no A or B antigens, so they can be given to people of any blood group.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "c9f81da1-413a-48a0-a993-cbcec5c90051",
+      "topic": "3.3 Human Blood",
+      "question": "A patient with blood group A is given blood group B by mistake. Why is this dangerous?",
+      "choices": [
+        "The donor's red blood cells clump together and can block blood vessels",
+        "The patient's blood becomes too thin to clot",
+        "The patient's white blood cells stop working",
+        "The donor's blood has no haemoglobin"
+      ],
+      "answer": "A",
+      "explanation": "The anti-B antibodies in the patient's plasma react with the B antigens on the donor's red blood cells, causing agglutination (clumping) that can block blood vessels.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "961733e5-833a-4cc0-a700-c891cd738d7c",
+      "topic": "3.3 Human Blood",
+      "question": "Which of these people should NOT donate blood?",
+      "choices": [
+        "A person who has hepatitis B",
+        "A healthy 30-year-old teacher weighing 60 kg",
+        "A healthy 45-year-old farmer weighing 70 kg",
+        "A healthy 20-year-old student weighing 55 kg"
+      ],
+      "answer": "A",
+      "explanation": "Hepatitis B can be passed on through blood, so infected people must not donate. Healthy adults of a suitable weight can.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "32cca3f7-4085-430d-b949-e7d0e9766e4d",
+      "topic": "3.3 Human Blood",
+      "question": "Mr Lee has blood group B. Which blood groups can he safely receive?",
+      "choices": [
+        "B and O",
+        "B and AB",
+        "B only",
+        "A, B, AB and O"
+      ],
+      "answer": "A",
+      "explanation": "Group B plasma has anti-A antibodies, so Mr Lee cannot receive blood with antigen A (groups A and AB). He can receive groups B and O.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "2aae1672-afff-42be-9c96-2de491921968",
+      "topic": "3.3 Human Blood",
+      "question": "Which component of the blood helps the blood to clot at a wound?",
+      "choices": [
+        "Platelets",
+        "Plasma",
+        "Red blood cells",
+        "White blood cells"
+      ],
+      "answer": "A",
+      "explanation": "Platelets are small cell fragments that help form a blood clot to seal a wound.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "c23a0b8c-421f-4a9a-ad28-a9221fb4ba93",
+      "topic": "3.4 Transport in Plants",
+      "question": "What is transpiration?",
+      "choices": [
+        "The loss of water vapour from a plant into the air through the stomata",
+        "The loss of liquid water from the edges of leaves through hydathodes",
+        "The absorption of water from the soil by the root hairs",
+        "The movement of food through the phloem"
+      ],
+      "answer": "A",
+      "explanation": "Transpiration is the evaporation of water as water vapour from the plant, mainly through the stomata. Losing liquid water through hydathodes is guttation.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "d07bafe7-5a25-4fae-b2b1-567ac215c82c",
+      "topic": "3.4 Transport in Plants",
+      "question": "When is guttation most likely to be seen on the leaves of a plant?",
+      "choices": [
+        "In the early morning, when the air is very humid and the soil is wet",
+        "On a hot, dry afternoon",
+        "On a dry, windy day",
+        "During a long drought"
+      ],
+      "answer": "A",
+      "explanation": "Guttation happens when the roots take in a lot of water but transpiration is slow, as on a humid morning with wet soil.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "ee958059-4234-4c49-9d7b-da7bc98402e3",
+      "topic": "3.4 Transport in Plants",
+      "question": "A potted plant, with the soil surface covered by a plastic sheet, has a mass of 250 g at 8 a.m. and 232 g at 12 noon. What is its rate of transpiration?",
+      "choices": [
+        "4.5 g per hour",
+        "18 g per hour",
+        "3.6 g per hour",
+        "58 g per hour"
+      ],
+      "answer": "A",
+      "explanation": "Mass of water lost = 250 − 232 = 18 g in 4 hours. Rate = 18 ÷ 4 = 4.5 g per hour.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "ee958059-4234-4c49-9d7b-da7bc98402e3",
+      "topic": "3.4 Transport in Plants",
+      "question": "Four plants were weighed to study transpiration.\n\nPlant P lost 30 g in 2 hours\nPlant Q lost 36 g in 3 hours\nPlant R lost 40 g in 4 hours\nPlant S lost 45 g in 5 hours\n\nWhich plant had the highest rate of transpiration?",
+      "choices": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "answer": "A",
+      "explanation": "Rate = mass lost ÷ time. P: 30 ÷ 2 = 15 g/h, Q: 12 g/h, R: 10 g/h, S: 9 g/h. P is highest even though S lost the most water.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "d5a8ce66-d78f-413c-998a-959bf517338a",
+      "topic": "3.4 Transport in Plants",
+      "question": "Which conditions would give the LOWEST rate of transpiration?",
+      "choices": [
+        "Light: Dim | Temperature: Low | Air movement: Still air | Humidity: High",
+        "Light: Bright | Temperature: High | Air movement: Strong wind | Humidity: Low",
+        "Light: Dim | Temperature: High | Air movement: Strong wind | Humidity: Low",
+        "Light: Bright | Temperature: Low | Air movement: Still air | Humidity: Low"
+      ],
+      "answer": "A",
+      "explanation": "Dim light, low temperature, still air and high humidity all slow down the evaporation of water from the leaves.",
+      "diagram": false
+    },
+    {
+      "id": "39",
+      "source": "7100b809-02bd-4140-88b4-d7c86c7b11aa",
+      "topic": "3.4 Transport in Plants",
+      "question": "A ring of bark, including the phloem, is removed from a tree branch. After some weeks the part just above the ring swells. Why?",
+      "choices": [
+        "Food carried in the phloem builds up above the ring",
+        "Water carried in the xylem builds up above the ring",
+        "The xylem above the ring grows faster",
+        "Air enters the stem through the ring"
+      ],
+      "answer": "A",
+      "explanation": "Removing the phloem stops food moving down the stem, so food collects above the ring and the tissue there swells. The xylem is not removed, so water still moves up.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "83f72167-49db-4c61-8dd9-988aa0df403f",
+      "topic": "3.4 Transport in Plants",
+      "question": "In which form is food made in the leaves transported in the phloem?",
+      "choices": [
+        "Sucrose",
+        "Starch",
+        "Protein",
+        "Fat"
+      ],
+      "answer": "A",
+      "explanation": "Glucose made in photosynthesis is changed to sucrose, which dissolves and is carried in the phloem to other parts of the plant.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "df5d6046-0710-419e-9581-dba29828aa78",
+      "topic": "3.4 Transport in Plants",
+      "question": "Where is the xylem found in each vascular bundle of a dicotyledonous stem?",
+      "choices": [
+        "On the inner side, nearer the centre of the stem",
+        "On the outer side, nearer the epidermis",
+        "Inside the epidermis",
+        "Scattered throughout the cortex"
+      ],
+      "answer": "A",
+      "explanation": "In a dicotyledonous stem the vascular bundles form a ring; in each bundle the xylem is on the inside and the phloem on the outside.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "e6393a83-d6a6-4f25-b15a-60c1e35aceb6",
+      "topic": "3.4 Transport in Plants",
+      "question": "A balsam plant is left in water containing red dye for several hours. Its stem is then cut across. Which tissue is stained red?",
+      "choices": [
+        "Xylem",
+        "Phloem",
+        "Epidermis",
+        "Cortex"
+      ],
+      "answer": "A",
+      "explanation": "The dyed water is carried up from the roots in the xylem, so the xylem is stained red.",
+      "diagram": false
+    },
+    {
+      "id": "43",
+      "source": "b1c501d4-8430-472a-abb5-8b32d3edd8e7",
+      "topic": "3.4 Transport in Plants",
+      "question": "What is transported by the xylem?",
+      "choices": [
+        "Water and mineral salts",
+        "Sucrose",
+        "Oxygen and carbon dioxide",
+        "Starch"
+      ],
+      "answer": "A",
+      "explanation": "Xylem carries water and dissolved mineral salts from the roots up to the leaves. Food (sucrose) is carried in the phloem.",
+      "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "8fa78a16-5531-4e64-b869-9cbceb9866d8",
+      "topic": "3.5 Blood Circulatory System in Animals and Transport System in Plants",
+      "question": "Which is a similarity between the blood circulatory system of humans and the transport system of plants?",
+      "choices": [
+        "Both carry dissolved substances to the cells",
+        "Both have a heart to pump the fluid",
+        "Both have three types of vessel",
+        "Both have vessels joined in a closed loop"
+      ],
+      "answer": "A",
+      "explanation": "Both systems carry dissolved substances. Only humans have a heart, three types of vessel (arteries, veins, capillaries) and a closed loop; plants have xylem and phloem.",
+      "diagram": false
+    }
+  ]
+}

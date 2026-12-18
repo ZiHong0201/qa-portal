@@ -1,0 +1,562 @@
+{
+  "bot": "science",
+  "active": false,
+  "chapter": "Form 4|1",
+  "questions": [
+    {
+      "id": "01",
+      "source": "324d27b2-f3a0-412f-8fa2-59def3f3eeb5",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a student who has spilled a chemical down the front of his body.\n\nWhy is a lab coat made so that it can be taken off easily?",
+      "choices": [
+        "So it can be removed quickly if a hazardous chemical soaks into it",
+        "So it keeps the body warm in an air-conditioned laboratory",
+        "So it can be worn over the goggles",
+        "So it stops the student from inhaling chemical vapour"
+      ],
+      "answer": "A",
+      "explanation": "A lab coat protects the clothes and is easily removed in an emergency, so a chemical that soaks into it can be taken away from the body at once.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "324d27b2-f3a0-412f-8fa2-59def3f3eeb5",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a student who has spilled a chemical down the front of his body. The chemical is a large amount of concentrated acid, and it has soaked through to his skin.\n\nWhich equipment should he use immediately?",
+      "choices": [
+        "Eyewash station",
+        "Safety shower",
+        "Fume chamber",
+        "Laminar flow cabinet"
+      ],
+      "answer": "B",
+      "explanation": "A safety shower rinses large areas of the body and clothing at once. The eyewash station is only for the eyes.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "A drop of dilute sodium hydroxide solution splashes into a student's eye. What should she do first?",
+      "choices": [
+        "Rub the eye with a dry tissue",
+        "Cover the eye with a bandage and carry on",
+        "Rinse the eye at the eyewash station immediately",
+        "Wash the eye with vinegar to neutralise the alkali"
+      ],
+      "answer": "C",
+      "explanation": "The eyewash station rinses chemicals out of the eye at once with clean water. Rubbing spreads the chemical, and adding another chemical such as vinegar can cause more damage.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "24402c00-d3af-423a-b513-045da95b52f6",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "Which personal protective equipment protects the feet from chemical spills and pieces of broken glass?",
+      "choices": [
+        "Lab coat",
+        "Gloves",
+        "Face mask",
+        "Closed shoes"
+      ],
+      "answer": "D",
+      "explanation": "Closed shoes or safety shoes protect the feet. Slippers and open shoes are not allowed in the laboratory.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "24402c00-d3af-423a-b513-045da95b52f6",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a student heating a mixture that gives off vapour.\n\nIf the vapour is poisonous, where should this experiment be carried out?",
+      "choices": [
+        "In a fume chamber",
+        "In a laminar flow cabinet",
+        "Under the safety shower",
+        "On an open bench beside a window"
+      ],
+      "answer": "A",
+      "explanation": "A fume chamber draws poisonous and volatile vapours away from the user. A laminar flow cabinet is for keeping microorganism cultures free of contamination.",
+      "diagram": true
+    },
+    {
+      "id": "06",
+      "source": "24402c00-d3af-423a-b513-045da95b52f6",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "Which personal protective equipment protects the eyes from splashes of acid and from pieces of reactive metal?",
+      "choices": [
+        "Face mask",
+        "Goggles",
+        "Gloves",
+        "Lab coat"
+      ],
+      "answer": "B",
+      "explanation": "Goggles cover the eyes and protect them from hazardous chemicals such as acid, bromine, ammonia and reactive metals.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "24402c00-d3af-423a-b513-045da95b52f6",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "Gloves worn to protect the hands from hazardous chemicals in the laboratory are usually made of which material?",
+      "choices": [
+        "Cotton",
+        "Wool",
+        "Rubber",
+        "Paper"
+      ],
+      "answer": "C",
+      "explanation": "Rubber gloves do not let hazardous chemical substances pass through to the skin. Cloth and paper soak up chemicals.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "93d53959-c173-4111-9e06-f9a38ac2d192",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a piece of equipment in the science laboratory.\n\nWhich activity should be carried out inside it?",
+      "choices": [
+        "Growing bacteria on nutrient agar without contamination",
+        "Rinsing acid that has splashed onto the face",
+        "Measuring the body temperature of a student",
+        "Preparing chlorine gas, which is poisonous and pungent"
+      ],
+      "answer": "D",
+      "explanation": "This is a fume chamber. It is used for substances that are volatile, poisonous, corrosive or pungent, such as chlorine gas. Bacterial cultures are handled in a laminar flow cabinet.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "899acbb0-ac8e-4e24-84c8-3b48257dc8d5",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a piece of equipment in the science laboratory.\n\nWhich property of a substance makes it necessary to use this equipment?",
+      "choices": [
+        "It is volatile and poisonous",
+        "It is dilute and neutral",
+        "It is a solid that does not react",
+        "It must be kept sterile"
+      ],
+      "answer": "A",
+      "explanation": "This is a fume chamber. It removes the vapour of volatile, poisonous or pungent substances so that it is not inhaled.",
+      "diagram": true
+    },
+    {
+      "id": "10",
+      "source": "26db9fa8-a464-4a73-b314-18e0b242618a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "Which equipment provides a clean area that is free from contamination for microbiological work?",
+      "choices": [
+        "Fume chamber",
+        "Laminar flow cabinet",
+        "Safety shower",
+        "Eyewash station"
+      ],
+      "answer": "B",
+      "explanation": "A laminar flow cabinet is used to avoid contamination when microbiological activities are carried out.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "26db9fa8-a464-4a73-b314-18e0b242618a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "A student transfers bacteria from one Petri dish to another inside a laminar flow cabinet. What is the main reason for doing this?",
+      "choices": [
+        "To remove poisonous gas from the laboratory",
+        "To keep the culture cold",
+        "To prevent the culture from being contaminated",
+        "To rinse chemicals off the hands"
+      ],
+      "answer": "C",
+      "explanation": "The laminar flow cabinet keeps the working area free of dust and unwanted microorganisms, so the culture is not contaminated.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "6837bd8d-b0d2-421d-a9fe-9e4e74f4b26e",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "Which of the following substances should be handled in a fume chamber?",
+      "choices": [
+        "Distilled water",
+        "Sodium chloride solution",
+        "A culture of yeast",
+        "Concentrated ammonia solution"
+      ],
+      "answer": "D",
+      "explanation": "Concentrated ammonia is volatile and has a pungent smell, so it is handled in a fume chamber. A yeast culture is handled in a laminar flow cabinet.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "077d567e-6d50-4198-bfab-53eb0a6d937a",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Waste solutions with which pH values must NOT be poured into the laboratory sink?",
+      "choices": [
+        "Lower than 5 or higher than 9",
+        "Between 5 and 9",
+        "Between 6 and 8",
+        "Exactly 7"
+      ],
+      "answer": "A",
+      "explanation": "Only low-concentration, non-hazardous waste such as neutral substances, weak acids and weak alkalis may go into the sink. Waste with a pH below 5 or above 9 must not.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "24cad8af-d8cf-460e-8c53-6263f45ce11e",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Which waste can be poured into the laboratory sink with plenty of water?",
+      "choices": [
+        "Sulphuric acid of pH 2",
+        "Dilute ethanoic acid of pH 5.5",
+        "Potassium hydroxide solution of pH 13",
+        "Lead(II) nitrate solution, which contains a heavy metal"
+      ],
+      "answer": "B",
+      "explanation": "Dilute ethanoic acid of pH 5.5 is a weak acid of low concentration. pH 2 and pH 13 are outside the safe range of 5 to 9, and heavy metals are toxic.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "d525d93e-40d3-47d2-9833-9e2fc0cdbe0e",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Why must heavy metal waste, such as mercury compounds, not be poured into the sink?",
+      "choices": [
+        "It evaporates too quickly",
+        "It is a neutral substance",
+        "It is toxic and pollutes water sources",
+        "It is broken down quickly by bacteria"
+      ],
+      "answer": "C",
+      "explanation": "Heavy metals are toxic. Poured into the sink, they pollute the environment and harm living things.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "52c2dde4-bf12-4af9-9fbd-a1453f24cd5b",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Why must used grease and oil not be poured into the laboratory sink?",
+      "choices": [
+        "They are radioactive",
+        "They are strong acids",
+        "They are biological waste",
+        "They block the drain and pollute the water"
+      ],
+      "answer": "D",
+      "explanation": "Grease and oil do not dissolve in water. They block the pipes and pollute rivers.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "77d08e14-55a6-4c29-8b04-2358a4ada7bb",
+      "topic": "1.2 Disposal of Waste",
+      "question": "The following are four waste substances from an experiment.\nI Sodium chloride solution\nII Concentrated nitric acid\nIII Ethanol (an organic solvent)\nIV Distilled water\n\nWhich of them can be poured into the sink?",
+      "choices": [
+        "I and IV only",
+        "I and II only",
+        "II and III only",
+        "III and IV only"
+      ],
+      "answer": "A",
+      "explanation": "Sodium chloride solution and distilled water are neutral and harmless. Concentrated acids and organic solvents must not go into the sink.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "2eaf9bd2-9113-4e4c-a09b-43ce9acfdbff",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Which biological waste is decontaminated in an autoclave and then disposed of directly through the sink?",
+      "choices": [
+        "Used syringe needles",
+        "Serum",
+        "Dead experimental mice",
+        "Used gloves"
+      ],
+      "answer": "B",
+      "explanation": "Liquid biological waste such as blood and serum is autoclaved and then poured into the sewage system through the sink. Needles go into a sharps container, carcasses are frozen and gloves go into biohazard bins.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "2eaf9bd2-9113-4e4c-a09b-43ce9acfdbff",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Used syringe needles and scalpel blades from a biology activity are placed in a special sharps container. What else is correct about how this waste is managed?",
+      "choices": [
+        "It is autoclaved and then poured into the sink",
+        "It is wrapped in tissue paper and frozen",
+        "It is not autoclaved, and the container is stored in a safe place before disposal",
+        "It is thrown into the ordinary dustbin"
+      ],
+      "answer": "C",
+      "explanation": "Sharp equipment goes into a special sharps container. It is not autoclaved; the container is kept in a safe place until it is disposed of.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "acaf3a70-8e2a-4acb-8244-816f71c79e39",
+      "topic": "1.2 Disposal of Waste",
+      "question": "How are used gloves and culture media from a microbiology activity disposed of?",
+      "choices": [
+        "Placed in a sharps container without autoclaving",
+        "Poured into the sink with plenty of water",
+        "Wrapped in newspaper and put in the recycling bin",
+        "Packed in biohazard plastic bags, autoclaved and placed in biohazard bins"
+      ],
+      "answer": "D",
+      "explanation": "Non-sharp solid biological waste, such as gloves, tissue and culture media, is packed in biohazard plastic bags, autoclaved and put into biohazard bins.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "b2f35a94-a8a9-4ff7-ba29-0b0a73726293",
+      "topic": "1.2 Disposal of Waste",
+      "question": "The diagram shows a dead rat used in an experiment.\n\nWhich type of biological waste is it?",
+      "choices": [
+        "Carcasses and organs",
+        "Sharp equipment",
+        "Non-sharp solids",
+        "Liquid waste"
+      ],
+      "answer": "A",
+      "explanation": "A dead laboratory animal belongs to the carcasses and organs group of biological waste.",
+      "diagram": true
+    },
+    {
+      "id": "22",
+      "source": "b2f35a94-a8a9-4ff7-ba29-0b0a73726293",
+      "topic": "1.2 Disposal of Waste",
+      "question": "The diagram shows a dead rat used in an experiment. It has been wrapped in absorbent material and packed in a biohazard plastic bag.\n\nWhere is it kept while waiting for disposal?",
+      "choices": [
+        "In an autoclave",
+        "In a freezer",
+        "In a sharps container",
+        "In the laboratory sink"
+      ],
+      "answer": "B",
+      "explanation": "Carcasses are packaged carefully and kept temporarily in a freezer until central disposal.",
+      "diagram": true
+    },
+    {
+      "id": "23",
+      "source": "acaf3a70-8e2a-4acb-8244-816f71c79e39",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Under which conditions does an autoclave decontaminate biological waste?",
+      "choices": [
+        "100 °C, 1 psi, 5 minutes",
+        "37 °C, 15 psi, 20 minutes",
+        "121 °C, 15 psi, 20 minutes",
+        "0 °C, 15 psi, 60 minutes"
+      ],
+      "answer": "C",
+      "explanation": "The autoclave uses steam at 121 °C and a pressure of 15 psi for 20 minutes, which kills microorganisms.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "d525d93e-40d3-47d2-9833-9e2fc0cdbe0e",
+      "topic": "1.2 Disposal of Waste",
+      "question": "A mercury thermometer breaks and the mercury spills onto the laboratory floor. After informing the teacher and closing off the area, what is sprinkled onto the spill?",
+      "choices": [
+        "Sand",
+        "Water",
+        "Sodium chloride",
+        "Sulphur powder"
+      ],
+      "answer": "D",
+      "explanation": "Sulphur powder is sprinkled onto spilled mercury. Mercury is poisonous and can attack the nervous system and kidneys.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "77d08e14-55a6-4c29-8b04-2358a4ada7bb",
+      "topic": "1.2 Disposal of Waste",
+      "question": "A student spills a chemical on the laboratory bench. After telling the teacher and making the area a restricted zone, what is used to stop the spill from spreading?",
+      "choices": [
+        "Sand, to form a boundary around it",
+        "Water, to wash it away",
+        "A fan, to dry it",
+        "Paper, to wipe it with bare hands"
+      ],
+      "answer": "A",
+      "explanation": "Sand is used to form a boundary that stops the spill from spreading. The spill is then scooped up and disposed of safely.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "89698e62-71d3-49fb-a9fe-da7cdb716dc1",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "What is the colour of the label on a carbon dioxide fire extinguisher?",
+      "choices": [
+        "Red",
+        "Black",
+        "Cream",
+        "Blue"
+      ],
+      "answer": "B",
+      "explanation": "Carbon dioxide extinguishers have a black label. Water is red, foam is cream and dry powder is blue.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "cc720d7c-9957-4e02-8c0d-7ef1b2ab4928",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "A fire extinguisher has a blue label. What does it contain?",
+      "choices": [
+        "Water",
+        "Foam",
+        "Dry powder",
+        "Carbon dioxide"
+      ],
+      "answer": "C",
+      "explanation": "Blue is the label colour of a dry powder fire extinguisher.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "a9c4d334-4b2c-40ab-bd35-3cc590148b42",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a fire extinguisher.\n\nWhat is the colour of its label?",
+      "choices": [
+        "Cream",
+        "Black",
+        "Blue",
+        "Red"
+      ],
+      "answer": "D",
+      "explanation": "It is a water fire extinguisher, and water extinguishers have a red label.",
+      "diagram": true
+    },
+    {
+      "id": "29",
+      "source": "a9c4d334-4b2c-40ab-bd35-3cc590148b42",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a fire extinguisher.\n\nWhy must it not be used on a burning electrical appliance?",
+      "choices": [
+        "Water conducts electricity and can give the user an electric shock",
+        "Water cannot cool down any burning material",
+        "Water reacts with plastic to form a poisonous gas",
+        "Water makes the extinguisher too heavy to carry"
+      ],
+      "answer": "A",
+      "explanation": "This is a water extinguisher. Water conducts electricity, so using it on electrical fires is dangerous.",
+      "diagram": true
+    },
+    {
+      "id": "30",
+      "source": "5b09b180-acfb-4893-9429-ec38cc3b0543",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a fire extinguisher.\n\nWhich fire is it suitable for?",
+      "choices": [
+        "Burning sodium metal",
+        "Burning paint",
+        "A burning computer",
+        "Burning magnesium ribbon"
+      ],
+      "answer": "B",
+      "explanation": "Foam puts out burning solids such as wood and paper and flammable liquids such as oil and paint. It is not used on metal or electrical fires.",
+      "diagram": true
+    },
+    {
+      "id": "31",
+      "source": "5b09b180-acfb-4893-9429-ec38cc3b0543",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a fire extinguisher.\n\nWhat is the colour of its label?",
+      "choices": [
+        "Red",
+        "Black",
+        "Cream",
+        "Blue"
+      ],
+      "answer": "C",
+      "explanation": "It is a foam fire extinguisher, which has a cream label.",
+      "diagram": true
+    },
+    {
+      "id": "32",
+      "source": "6319eacd-3d51-426e-9991-8d7bfc0a841d",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a burning wooden chair.\n\nWhich type of fire is this?",
+      "choices": [
+        "Class B",
+        "Class D",
+        "Class E",
+        "Class A"
+      ],
+      "answer": "D",
+      "explanation": "Class A fires involve flammable solids (except metals) such as wood, paper and cloth.",
+      "diagram": true
+    },
+    {
+      "id": "33",
+      "source": "18fd5325-d74f-4144-a11c-5a3aa49fe320",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a fire in the laboratory next to a flask of reactive metal.\n\nWhy must water not be used to put out this fire?",
+      "choices": [
+        "Reactive metals react with water and can make the fire worse",
+        "Water is too expensive to use in a laboratory",
+        "Water turns the metal into a liquid",
+        "Water makes the flask too cold"
+      ],
+      "answer": "A",
+      "explanation": "Reactive metals such as sodium and potassium react with water, which can make the fire spread or explode. Only dry powder is used on metal fires.",
+      "diagram": true
+    },
+    {
+      "id": "34",
+      "source": "18fd5325-d74f-4144-a11c-5a3aa49fe320",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "Which of the following is a Class B fire?",
+      "choices": [
+        "Burning cloth",
+        "Burning kerosene",
+        "Burning LPG gas",
+        "A burning electric heater"
+      ],
+      "answer": "B",
+      "explanation": "Class B fires involve flammable liquids such as petrol, kerosene, diesel and paint. Cloth is Class A, LPG is Class C and electrical fires are Class E.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "d11e8be3-ea26-45a3-8a74-622ac5e937ee",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "Which statement about a fire blanket is correct?",
+      "choices": [
+        "It is made of cotton so that it absorbs water",
+        "It is used only on burning metals",
+        "It is made of two layers of glass fibre",
+        "It puts out fire by giving it more oxygen"
+      ],
+      "answer": "C",
+      "explanation": "A fire blanket is made of two layers of glass fibre. Wrapped around a small fire or a burning person, it cuts off the oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "Which fire can be put out with a carbon dioxide extinguisher but must NOT be put out with water?",
+      "choices": [
+        "Burning paper",
+        "Burning wood",
+        "Burning cloth",
+        "A burning television set"
+      ],
+      "answer": "D",
+      "explanation": "A television is an electrical appliance (Class E): carbon dioxide or dry powder is used, never water. Paper, wood and cloth are Class A fires, which water can put out.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "An ABC fire extinguisher must NOT be used on which fire?",
+      "choices": [
+        "Burning magnesium metal",
+        "Burning wood",
+        "Burning petrol",
+        "A burning photocopier"
+      ],
+      "answer": "A",
+      "explanation": "An ABC extinguisher can be used on most fires but not on fires involving metals. Burning metals need a dry powder extinguisher.",
+      "diagram": false
+    }
+  ]
+}

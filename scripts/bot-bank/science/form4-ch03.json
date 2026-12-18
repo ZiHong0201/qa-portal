@@ -1,0 +1,697 @@
+{
+  "bot": "science",
+  "active": false,
+  "chapter": "Form 4|3",
+  "questions": [
+    {
+      "id": "01",
+      "source": "25eba52c-2326-400a-9c40-bc2f6e1ac0a2",
+      "topic": "3.1 Body Temperature",
+      "question": "The diagram shows the body temperature reading of a pupil.\n\nWhat does this reading show?",
+      "choices": [
+        "The pupil has a fever",
+        "The pupil's body temperature is normal",
+        "The pupil has hypothermia",
+        "The pupil has low blood pressure"
+      ],
+      "answer": "A",
+      "explanation": "The reading, 38.8 °C, is above 37 °C, so the pupil has a fever, usually a sign of infection.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "25eba52c-2326-400a-9c40-bc2f6e1ac0a2",
+      "topic": "3.1 Body Temperature",
+      "question": "Which of the following can cause a person's body temperature to rise above normal?",
+      "choices": [
+        "Being exposed to extremely cold weather",
+        "Vigorous exercise",
+        "Sleeping for eight hours",
+        "Drinking a glass of cold water"
+      ],
+      "answer": "B",
+      "explanation": "Infection, exposure to extreme heat (heat stroke, sunburn) and vigorous exercise can raise body temperature. Extreme cold lowers it.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "25eba52c-2326-400a-9c40-bc2f6e1ac0a2",
+      "topic": "3.1 Body Temperature",
+      "question": "What is the range of temperatures that a clinical thermometer can measure?",
+      "choices": [
+        "−10 °C to 110 °C",
+        "0 °C to 100 °C",
+        "35 °C to 42 °C",
+        "20 °C to 50 °C"
+      ],
+      "answer": "C",
+      "explanation": "A clinical thermometer covers 35 °C to 42 °C, the range of human body temperatures. −10 °C to 110 °C is the laboratory thermometer.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "25eba52c-2326-400a-9c40-bc2f6e1ac0a2",
+      "topic": "3.1 Body Temperature",
+      "question": "Why does a clinical thermometer have a kink in its tube?",
+      "choices": [
+        "To make the mercury rise faster",
+        "To let the thermometer measure up to 110 °C",
+        "To make the thermometer easier to hold",
+        "To stop the mercury from dropping quickly after the thermometer is removed from the body"
+      ],
+      "answer": "D",
+      "explanation": "The kink keeps the mercury from going down as soon as the thermometer leaves the mouth or armpit, so the reading stays accurate. Laboratory thermometers have no kink.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "96697589-1666-490f-91fc-f3204c320983",
+      "topic": "3.1 Body Temperature",
+      "question": "A student wants to measure his body temperature with a clinical thermometer, but it reads 36 °C before use. What should he do first?",
+      "choices": [
+        "Shake the thermometer until the reading is below 35 °C",
+        "Warm the thermometer in hot water",
+        "Put the thermometer in a refrigerator for an hour",
+        "Use the reading of 36 °C as his temperature"
+      ],
+      "answer": "A",
+      "explanation": "Before use, a clinical thermometer must read below 35 °C. If it is higher, it is shaken until the mercury drops below 35 °C.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "96697589-1666-490f-91fc-f3204c320983",
+      "topic": "3.1 Body Temperature",
+      "question": "Why is a laboratory thermometer not suitable for measuring body temperature?",
+      "choices": [
+        "It cannot measure temperatures above 37 °C",
+        "It has no kink, so the reading drops quickly once it is taken out of the mouth",
+        "It is accurate to 0.1 °C, which is too precise",
+        "It must be inserted into the rectum"
+      ],
+      "answer": "B",
+      "explanation": "A laboratory thermometer has no kink, so the mercury falls as soon as it leaves the body. It is also only accurate to 1 °C, compared with 0.1 °C for a clinical thermometer.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "96697589-1666-490f-91fc-f3204c320983",
+      "topic": "3.1 Body Temperature",
+      "question": "A rectal thermometer is usually used to measure the body temperature of which person?",
+      "choices": [
+        "A teenager after running",
+        "An adult with high blood pressure",
+        "A baby less than 3 months old",
+        "An elderly man with a cough"
+      ],
+      "answer": "C",
+      "explanation": "A rectal thermometer is usually used for infants less than 3 months old. Petroleum jelly is put on the tip and it is inserted 1.5 – 2.5 cm into the rectum.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "debd287c-22bf-4128-98c9-38b914fb2e3f",
+      "topic": "3.1 Body Temperature",
+      "question": "The diagram shows a type of thermometer.\n\nHow is it used to measure body temperature?",
+      "choices": [
+        "It is placed under the armpit for 2 to 3 minutes",
+        "It is inserted 1.5 – 2.5 cm into the rectum",
+        "It is held in the mouth until the reading falls below 35 °C",
+        "It is aimed at the forehead from about 5 cm away, without touching the skin"
+      ],
+      "answer": "D",
+      "explanation": "An infrared thermometer measures temperature without contact. It is aimed at the forehead from about 5 cm away, never at the eyes.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "debd287c-22bf-4128-98c9-38b914fb2e3f",
+      "topic": "3.1 Body Temperature",
+      "question": "The diagram shows a type of thermometer.\n\nWhat is an advantage of this thermometer?",
+      "choices": [
+        "It measures temperature very quickly without touching the person",
+        "It has a kink that keeps the mercury in place",
+        "It can measure the temperature of boiling water",
+        "It also measures blood pressure"
+      ],
+      "answer": "A",
+      "explanation": "This is an infrared thermometer. It takes a reading quickly without any contact with the body, which helps to stop infections spreading.",
+      "diagram": true
+    },
+    {
+      "id": "10",
+      "source": "96697589-1666-490f-91fc-f3204c320983",
+      "topic": "3.1 Body Temperature",
+      "question": "A hiker is lost on a cold mountain overnight. What is most likely to happen to his body temperature?",
+      "choices": [
+        "It rises above the normal range",
+        "It falls below the normal range",
+        "It stays exactly at 36.9 °C",
+        "It rises to 42 °C"
+      ],
+      "answer": "B",
+      "explanation": "In extremely cold surroundings the body loses heat faster than it produces it, so the body temperature falls below normal. This can be fatal.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "f2c68256-2736-4375-a16d-073dbc42a1ce",
+      "topic": "3.2 Pulse Rate",
+      "question": "The diagram shows a pulse point on the body.\n\nWhy can the pulse be felt easily at this point?",
+      "choices": [
+        "A vein carries blood away from the heart there",
+        "The heart is located just under that part of the skin",
+        "An artery is located very close to the surface of the skin there",
+        "There are no blood vessels there"
+      ],
+      "answer": "C",
+      "explanation": "At a pulse point, an artery lies close to the skin, so each surge of blood from a heartbeat can be felt.",
+      "diagram": true
+    },
+    {
+      "id": "12",
+      "source": "f2c68256-2736-4375-a16d-073dbc42a1ce",
+      "topic": "3.2 Pulse Rate",
+      "question": "The diagram shows a student finding the pulse at a pulse point. She wants to find her pulse rate.\n\nWhich apparatus does she also need?",
+      "choices": [
+        "A sphygmomanometer",
+        "A clinical thermometer",
+        "A weighing scale",
+        "A stopwatch"
+      ],
+      "answer": "D",
+      "explanation": "Pulse rate is the number of beats per minute, so the beats are counted while a stopwatch measures the time.",
+      "diagram": true
+    },
+    {
+      "id": "13",
+      "source": "d2b3f043-3be3-4d91-a545-9b21bdce3f5f",
+      "topic": "3.2 Pulse Rate",
+      "question": "A student counts 18 pulse beats in 15 seconds. What is her pulse rate?",
+      "choices": [
+        "72 bpm",
+        "18 bpm",
+        "33 bpm",
+        "270 bpm"
+      ],
+      "answer": "A",
+      "explanation": "Pulse rate = beats per minute = 18 × (60 ÷ 15) = 18 × 4 = 72 bpm.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "d2b3f043-3be3-4d91-a545-9b21bdce3f5f",
+      "topic": "3.2 Pulse Rate",
+      "question": "A boy counts 35 pulse beats in 30 seconds while resting. What is his pulse rate?",
+      "choices": [
+        "35 bpm",
+        "70 bpm",
+        "65 bpm",
+        "105 bpm"
+      ],
+      "answer": "B",
+      "explanation": "Pulse rate = 35 × (60 ÷ 30) = 35 × 2 = 70 bpm.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "d2b3f043-3be3-4d91-a545-9b21bdce3f5f",
+      "topic": "3.2 Pulse Rate",
+      "question": "In an experiment, a student's pulse rate is measured after resting, walking and running. Which is the manipulated variable?",
+      "choices": [
+        "Pulse rate",
+        "Time period of counting",
+        "Type of physical activity",
+        "Age of the student"
+      ],
+      "answer": "C",
+      "explanation": "The type of physical activity is changed on purpose, so it is the manipulated variable. The pulse rate is the responding variable; time, age and gender are kept constant.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "d2b3f043-3be3-4d91-a545-9b21bdce3f5f",
+      "topic": "3.2 Pulse Rate",
+      "question": "A student's pulse rate is 76 bpm at rest. Which reading is most likely just after he climbs several flights of stairs quickly?",
+      "choices": [
+        "76 bpm",
+        "62 bpm",
+        "40 bpm",
+        "118 bpm"
+      ],
+      "answer": "D",
+      "explanation": "Vigorous activity makes the muscles need more oxygen, so the heart beats faster and the pulse rate rises above the resting value.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "7e9a9b62-1c48-4591-bb8a-ef7d64c50fb7",
+      "topic": "3.2 Pulse Rate",
+      "question": "Which statement about pulse rate is correct?",
+      "choices": [
+        "Pulse rate decreases as a person gets older",
+        "Teachers usually have higher pulse rates than their students",
+        "Pulse rate is the same before and after exercise",
+        "Males usually have higher pulse rates than females"
+      ],
+      "answer": "A",
+      "explanation": "Pulse rate decreases with age. Females usually have higher pulse rates than males, and exercise raises the pulse rate.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "70aca86f-f2a1-4ea4-80d7-73afb40e1ee0",
+      "topic": "3.2 Pulse Rate",
+      "question": "Why do females usually have a higher pulse rate than males?",
+      "choices": [
+        "Females have more blood vessels close to the skin",
+        "A female heart is usually smaller, so it beats faster to pump the blood needed",
+        "A female heart has thicker muscle walls",
+        "Females breathe more slowly than males"
+      ],
+      "answer": "B",
+      "explanation": "A smaller heart pumps less blood per beat, so it must beat faster to supply the body.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "7d2da562-c96a-4134-b8ba-44e961db7902",
+      "topic": "3.2 Pulse Rate",
+      "question": "Why does a trained athlete usually have a lower resting pulse rate than a non-athlete?",
+      "choices": [
+        "The athlete's heart is weaker and beats less often",
+        "The athlete has fewer red blood cells",
+        "The athlete's cardiac muscle is stronger and pumps more blood with each beat",
+        "The athlete's blood pressure is always higher"
+      ],
+      "answer": "C",
+      "explanation": "Training strengthens the cardiac muscle, so each beat pumps more blood and fewer beats per minute are needed at rest.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "7d2da562-c96a-4134-b8ba-44e961db7902",
+      "topic": "3.2 Pulse Rate",
+      "question": "Which of the following usually raises a person's pulse rate?",
+      "choices": [
+        "Sleeping deeply",
+        "Sitting quietly and reading",
+        "Training regularly for many months",
+        "Feeling anxious before an examination"
+      ],
+      "answer": "D",
+      "explanation": "Emotions and stress, such as anxiety, make the heart beat faster. Rest lowers the pulse rate, and regular training lowers the resting rate.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "33a5f1b3-831b-43a1-bd3e-a5a4c849ddf5",
+      "topic": "3.3 Blood Pressure",
+      "question": "What is blood pressure?",
+      "choices": [
+        "The pressure applied by blood on the walls of the blood vessels",
+        "The number of heartbeats in one minute",
+        "The pressure of air in the lungs",
+        "The degree of hotness of the blood"
+      ],
+      "answer": "A",
+      "explanation": "Blood pressure is the pressure of blood on the walls of the blood vessels as it circulates. The number of heartbeats per minute is the pulse rate.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "33a5f1b3-831b-43a1-bd3e-a5a4c849ddf5",
+      "topic": "3.3 Blood Pressure",
+      "question": "Which instrument is used together with a stethoscope by doctors in clinics to measure blood pressure?",
+      "choices": [
+        "Clinical thermometer",
+        "Sphygmomanometer",
+        "Infrared thermometer",
+        "Barometer"
+      ],
+      "answer": "B",
+      "explanation": "Blood pressure is measured with a sphygmomanometer. In clinics it is used with a stethoscope; a digital sphygmomanometer can be used at home.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "3e46772a-68d6-4097-83e7-e7d1ac23e569",
+      "topic": "3.3 Blood Pressure",
+      "question": "A blood pressure reading is written as 118/76 mmHg. What does 118 mmHg represent?",
+      "choices": [
+        "The pressure on the blood vessel walls when the heart muscle relaxes",
+        "The number of heartbeats per minute",
+        "The pressure on the blood vessel walls when the heart muscle contracts",
+        "The pressure inside the lungs"
+      ],
+      "answer": "C",
+      "explanation": "The top number is the systolic pressure, measured when the heart muscle contracts. The bottom number (76) is the diastolic pressure, when the heart muscle relaxes.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "3e46772a-68d6-4097-83e7-e7d1ac23e569",
+      "topic": "3.3 Blood Pressure",
+      "question": "Using the chart below, what is the category of a blood pressure reading of 118/76 mmHg?\n[Adult blood pressure (mmHg): optimal below 120/80; normal 120–129/80–84; at risk 130–139/85–89; stage 1 high 140–159/90–99; stage 2 high 160–179/100–109; stage 3 high 180 and above/110 and above]",
+      "choices": [
+        "Normal",
+        "At risk",
+        "Stage 1 high blood pressure",
+        "Optimal"
+      ],
+      "answer": "D",
+      "explanation": "Systolic 118 is below 120 and diastolic 76 is below 80, so the reading is optimal.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "55a2c7ef-8780-44eb-a5ec-1162b0ea93ac",
+      "topic": "3.3 Blood Pressure",
+      "question": "The diagram shows the blood pressure reading of an adult man at rest.\n\nWhat is his pulse rate?",
+      "choices": [
+        "70 beats per minute",
+        "80 beats per minute",
+        "125 beats per minute",
+        "45 beats per minute"
+      ],
+      "answer": "A",
+      "explanation": "The monitor shows systolic 125, diastolic 80 and pulse 70, so his pulse rate is 70 beats per minute.",
+      "diagram": true
+    },
+    {
+      "id": "26",
+      "source": "55a2c7ef-8780-44eb-a5ec-1162b0ea93ac",
+      "topic": "3.3 Blood Pressure",
+      "question": "The diagram shows the blood pressure reading of an adult man at rest.\n\nWhat is his diastolic pressure?",
+      "choices": [
+        "125 mmHg",
+        "80 mmHg",
+        "70 mmHg",
+        "205 mmHg"
+      ],
+      "answer": "B",
+      "explanation": "The bottom blood pressure reading, labelled DIA, is the diastolic pressure: 80 mmHg.",
+      "diagram": true
+    },
+    {
+      "id": "27",
+      "source": "aa674d0c-1694-45dc-8da5-ad18b5191240",
+      "topic": "3.3 Blood Pressure",
+      "question": "The diagram shows Akmal's blood pressure reading.\n\nIf Akmal's blood pressure stays this high and is not controlled, which serious problem can it lead to?",
+      "choices": [
+        "Anaemia",
+        "Hypothermia",
+        "Stroke",
+        "Fever"
+      ],
+      "answer": "C",
+      "explanation": "The reading is 133/93 mmHg; a diastolic pressure of 93 mmHg is in the high blood pressure range. Uncontrolled high blood pressure can lead to stroke.",
+      "diagram": true
+    },
+    {
+      "id": "28",
+      "source": "aa674d0c-1694-45dc-8da5-ad18b5191240",
+      "topic": "3.3 Blood Pressure",
+      "question": "The diagram shows Akmal's blood pressure reading.\n\nUsing the chart below, which category does his diastolic pressure fall in?\n[Adult blood pressure (mmHg): optimal below 120/80; normal 120–129/80–84; at risk 130–139/85–89; stage 1 high 140–159/90–99; stage 2 high 160–179/100–109; stage 3 high 180 and above/110 and above]",
+      "choices": [
+        "Normal",
+        "At risk",
+        "Stage 2 high blood pressure",
+        "Stage 1 high blood pressure"
+      ],
+      "answer": "D",
+      "explanation": "His diastolic pressure is 93 mmHg, which is in the 90 – 99 range for stage 1 high blood pressure.",
+      "diagram": true
+    },
+    {
+      "id": "29",
+      "source": "22825439-59c8-4037-998d-ba8c60869ed6",
+      "topic": "3.3 Blood Pressure",
+      "question": "Using the chart below, what is the category of a blood pressure reading of 135/87 mmHg?\n[Adult blood pressure (mmHg): optimal below 120/80; normal 120–129/80–84; at risk 130–139/85–89; stage 1 high 140–159/90–99; stage 2 high 160–179/100–109; stage 3 high 180 and above/110 and above]",
+      "choices": [
+        "At risk",
+        "Normal",
+        "Optimal",
+        "Stage 1 high blood pressure"
+      ],
+      "answer": "A",
+      "explanation": "Systolic 135 is in 130 – 139 and diastolic 87 is in 85 – 89, so the reading is in the at-risk category.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "22825439-59c8-4037-998d-ba8c60869ed6",
+      "topic": "3.3 Blood Pressure",
+      "question": "Encik Rahim's blood pressure is 166/104 mmHg on several visits. Using the chart below, what is his category?\n[Adult blood pressure (mmHg): optimal below 120/80; normal 120–129/80–84; at risk 130–139/85–89; stage 1 high 140–159/90–99; stage 2 high 160–179/100–109; stage 3 high 180 and above/110 and above]",
+      "choices": [
+        "Stage 1 high blood pressure",
+        "Stage 2 high blood pressure",
+        "Stage 3 high blood pressure",
+        "At risk"
+      ],
+      "answer": "B",
+      "explanation": "Systolic 166 is in 160 – 179 and diastolic 104 is in 100 – 109, so he has stage 2 high blood pressure.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "22825439-59c8-4037-998d-ba8c60869ed6",
+      "topic": "3.3 Blood Pressure",
+      "question": "Why should people have their blood pressure checked regularly?",
+      "choices": [
+        "Blood pressure never changes with age",
+        "Blood pressure can only be measured once a year",
+        "High blood pressure usually has no clear symptoms",
+        "A high reading always causes a fever"
+      ],
+      "answer": "C",
+      "explanation": "High blood pressure does not usually show clear symptoms, so regular check-ups are the best way to find and control it early.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "303d0da8-3b21-423d-82b4-e5d569f0ba9c",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "A man has a BMI of 32.4 kg m⁻². Which health problem is he most at risk of?",
+      "choices": [
+        "Anaemia",
+        "Hypothermia",
+        "Decreased body defence against diseases",
+        "Heart attack"
+      ],
+      "answer": "D",
+      "explanation": "A BMI of 30.0 or more is obese. Being overweight or obese increases the risk of heart attack, high blood pressure, stroke and diabetes mellitus. Anaemia and lower body defence are risks of being underweight.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "e68014f3-b64e-4bf3-9f1d-24c880f98ebc",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "A girl has a BMI of 16.8 kg m⁻². Which health problem is she at risk of?",
+      "choices": [
+        "Anaemia",
+        "Stroke",
+        "High blood pressure",
+        "Diabetes mellitus"
+      ],
+      "answer": "A",
+      "explanation": "A BMI below 18.5 is underweight. Being underweight increases the risk of anaemia, fatigue, heart disease, depression and lower body defence against diseases.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "ee14c222-c006-4922-8922-f95a861a3a1f",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "A pupil has a body mass of 54 kg and a height of 1.50 m.\nBMI = Body mass (kg) ÷ (Height)² (m²)\n\nWhat is the pupil's BMI?",
+      "choices": [
+        "36.0 kg m⁻²",
+        "24.0 kg m⁻²",
+        "81.0 kg m⁻²",
+        "2.4 kg m⁻²"
+      ],
+      "answer": "B",
+      "explanation": "BMI = 54 ÷ 1.50² = 54 ÷ 2.25 = 24.0 kg m⁻². 36.0 comes from forgetting to square the height.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "be30aae9-17cb-46fc-a479-236ee5d2156b",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "A man has a body mass of 70 kg and a height of 162 cm.\nBMI = Body mass (kg) ÷ (Height)² (m²)\n\nWhat is his BMI?",
+      "choices": [
+        "43.2 kg m⁻²",
+        "0.0027 kg m⁻²",
+        "26.7 kg m⁻²",
+        "16.2 kg m⁻²"
+      ],
+      "answer": "C",
+      "explanation": "Convert the height to metres first: 1.62 m. BMI = 70 ÷ 1.62² = 70 ÷ 2.6244 = 26.7 kg m⁻².",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "be203bab-ec24-4569-862a-6c454e663bf5",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "A boy has a body mass of 58 kg and a height of 1.80 m.\nBMI = Body mass (kg) ÷ (Height)² (m²)\n[BMI chart: below 18.5 = underweight; 18.5 – 24.9 = desirable weight; 25.0 – 29.9 = overweight; 30.0 and above = obese]\n\nWhat is his BMI category?",
+      "choices": [
+        "Desirable weight",
+        "Overweight",
+        "Obese",
+        "Underweight"
+      ],
+      "answer": "D",
+      "explanation": "BMI = 58 ÷ 1.80² = 58 ÷ 3.24 = 17.9 kg m⁻², which is below 18.5, so he is underweight.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "be203bab-ec24-4569-862a-6c454e663bf5",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "A woman has a body mass of 78 kg and a height of 1.58 m.\nBMI = Body mass (kg) ÷ (Height)² (m²)\n[BMI chart: below 18.5 = underweight; 18.5 – 24.9 = desirable weight; 25.0 – 29.9 = overweight; 30.0 and above = obese]\n\nWhat is her BMI category?",
+      "choices": [
+        "Obese",
+        "Overweight",
+        "Desirable weight",
+        "Underweight"
+      ],
+      "answer": "A",
+      "explanation": "BMI = 78 ÷ 1.58² = 78 ÷ 2.4964 = 31.2 kg m⁻², which is 30.0 or more, so she is obese.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "bd3cedce-a5ff-4eba-a6f6-bd50cf3ef5a0",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "A man is 1.75 m tall and has a BMI of 27.0 kg m⁻².\nBMI = Body mass (kg) ÷ (Height)² (m²)\n\nWhat is his body mass?",
+      "choices": [
+        "47.3 kg",
+        "82.7 kg",
+        "15.4 kg",
+        "8.8 kg"
+      ],
+      "answer": "B",
+      "explanation": "Body mass = BMI × height² = 27.0 × 1.75² = 27.0 × 3.0625 = 82.7 kg.",
+      "diagram": false
+    },
+    {
+      "id": "39",
+      "source": "bd3cedce-a5ff-4eba-a6f6-bd50cf3ef5a0",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "A girl is 1.70 m tall. She wants to reach a BMI of 22.0 kg m⁻².\nBMI = Body mass (kg) ÷ (Height)² (m²)\n\nWhat body mass should she aim for?",
+      "choices": [
+        "37.4 kg",
+        "12.9 kg",
+        "63.6 kg",
+        "76.1 kg"
+      ],
+      "answer": "C",
+      "explanation": "Body mass = BMI × height² = 22.0 × 1.70² = 22.0 × 2.89 = 63.6 kg.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "c21958c4-939e-4b50-9d60-b1d4310ef154",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "The diagram shows the personal information of Raju and Izzati.\nBMI = Body mass (kg) ÷ (Height)² (m²)\n\nWhat is Raju's BMI?",
+      "choices": [
+        "42.9 kg m⁻²",
+        "31.2 kg m⁻²",
+        "2.3 kg m⁻²",
+        "24.5 kg m⁻²"
+      ],
+      "answer": "D",
+      "explanation": "Raju's height is 1.75 m. BMI = 75 ÷ 1.75² = 75 ÷ 3.0625 = 24.5 kg m⁻². 42.9 comes from not squaring the height.",
+      "diagram": true
+    },
+    {
+      "id": "41",
+      "source": "c21958c4-939e-4b50-9d60-b1d4310ef154",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "The diagram shows the personal information of Raju and Izzati.\nBMI = Body mass (kg) ÷ (Height)² (m²)\n[BMI chart: below 18.5 = underweight; 18.5 – 24.9 = desirable weight; 25.0 – 29.9 = overweight; 30.0 and above = obese]\n\nIzzati wants to reach the top of the desirable weight range, a BMI of 24.9 kg m⁻², without changing her height. About how much body mass must she lose?",
+      "choices": [
+        "15.2 kg",
+        "5.2 kg",
+        "10.6 kg",
+        "21.4 kg"
+      ],
+      "answer": "A",
+      "explanation": "Target mass = 24.9 × 1.55² = 24.9 × 2.4025 = 59.8 kg. Mass to lose = 75 − 59.8 = 15.2 kg.",
+      "diagram": true
+    },
+    {
+      "id": "42",
+      "source": "e4d36c7b-a695-49d0-bdf8-4aed8f7abce8",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "The diagram shows a conversation between two women.\nBMI = Body mass (kg) ÷ (Height)² (m²)\n[BMI chart: below 18.5 = underweight; 18.5 – 24.9 = desirable weight; 25.0 – 29.9 = overweight; 30.0 and above = obese]\n\nIf Anita's body mass increased by 8 kg and her height stayed the same, what would her BMI category be?",
+      "choices": [
+        "Desirable weight",
+        "Overweight",
+        "Underweight",
+        "Obese"
+      ],
+      "answer": "B",
+      "explanation": "New mass = 60 + 8 = 68 kg. BMI = 68 ÷ 1.59² = 68 ÷ 2.5281 = 26.9 kg m⁻², which is in the 25.0 – 29.9 overweight range.",
+      "diagram": true
+    },
+    {
+      "id": "43",
+      "source": "e4d36c7b-a695-49d0-bdf8-4aed8f7abce8",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "The diagram shows a conversation between two women.\n\nWhich habit helped Anita reach a healthy body mass?",
+      "choices": [
+        "Skipping breakfast every day",
+        "Drinking sugary drinks after exercise",
+        "Practising a healthier diet and exercising regularly",
+        "Sleeping as little as possible"
+      ],
+      "answer": "C",
+      "explanation": "Anita says she practises a healthier diet and exercises regularly. Eating healthy food in moderation with regular physical activity helps maintain an ideal body mass.",
+      "diagram": true
+    },
+    {
+      "id": "44",
+      "source": "2f9c071f-d986-4efc-9aa2-4ca02b36b092",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "Which is a realistic and healthy goal for an overweight student who wants to lose body mass?",
+      "choices": [
+        "Reduce 5 kg every week",
+        "Stop eating completely for three days",
+        "Lose all the extra mass in one week",
+        "Reduce about half a kilogram every week"
+      ],
+      "answer": "D",
+      "explanation": "A realistic goal is to lose about half a kilogram a week, with healthy eating and moderate exercise such as brisk walking for at least 30 minutes three times a week.",
+      "diagram": false
+    },
+    {
+      "id": "45",
+      "source": "e68014f3-b64e-4bf3-9f1d-24c880f98ebc",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "An underweight student wants to increase her body mass in a healthy way. Which action is suitable?",
+      "choices": [
+        "Eat at fixed times and choose nutritious snacks",
+        "Eat mainly fried fast food",
+        "Skip meals and drink energy drinks",
+        "Exercise for many hours without rest"
+      ],
+      "answer": "A",
+      "explanation": "Ways to increase body mass include eating at fixed times, eating more nutritious food and taking nutrient-packed snacks, following the Malaysian Healthy Plate.",
+      "diagram": false
+    },
+    {
+      "id": "46",
+      "source": "feef5e9b-9b49-4246-9776-1f3fa9c45b16",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "According to the Malaysian Healthy Plate, how much of the plate should be vegetables and fruits?",
+      "choices": [
+        "A quarter",
+        "Half",
+        "Three quarters",
+        "None"
+      ],
+      "answer": "B",
+      "explanation": "The Malaysian Healthy Plate is half vegetables and fruits, a quarter rice or other carbohydrates and a quarter fish, poultry, meat or legumes.",
+      "diagram": false
+    }
+  ]
+}

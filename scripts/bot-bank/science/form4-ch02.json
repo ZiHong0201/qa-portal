@@ -1,0 +1,502 @@
+{
+  "bot": "science",
+  "active": false,
+  "chapter": "Form 4|2",
+  "questions": [
+    {
+      "id": "01",
+      "source": "fd08392a-6374-4400-a620-ed0e11f3c3e6",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "The diagram shows a rescuer giving emergency help to a victim beside a swimming pool.\n\nFor an adult victim, how far should the rescuer press the chest down?",
+      "choices": [
+        "At least 5 cm but not more than 6 cm",
+        "1 cm to 2 cm",
+        "2 cm to 3 cm",
+        "8 cm to 10 cm"
+      ],
+      "answer": "A",
+      "explanation": "For an adult, the chest is pressed down at least 5 cm and not more than 6 cm. Too shallow does not pump enough blood; too deep can fracture the ribs.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "fd08392a-6374-4400-a620-ed0e11f3c3e6",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "The diagram shows a rescuer giving emergency help to a victim beside a swimming pool.\n\nAt what rate should this procedure be carried out?",
+      "choices": [
+        "30 to 40 times per minute",
+        "100 to 120 times per minute",
+        "60 to 80 times per minute",
+        "150 to 180 times per minute"
+      ],
+      "answer": "B",
+      "explanation": "The rescuer is giving chest compressions, which are done at 100 to 120 compressions per minute.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "249399b5-f0b2-4d62-981d-386fb5586781",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "The diagram shows one step in CPR.\n\nWhere does the rescuer place the heel of her hand?",
+      "choices": [
+        "On the abdomen just above the navel",
+        "On the side of the victim's neck",
+        "On the centre of the victim's chest",
+        "On the lower ribs at the side of the body"
+      ],
+      "answer": "C",
+      "explanation": "For chest compressions, the heel of one hand goes on the centre of the chest, with the other hand on top and the fingers interlocked.",
+      "diagram": true
+    },
+    {
+      "id": "04",
+      "source": "249399b5-f0b2-4d62-981d-386fb5586781",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "The diagram shows one step in CPR.\n\nWhy does the rescuer keep her arms straight with her shoulders directly above the victim's chest?",
+      "choices": [
+        "So she can feel the victim's pulse at the wrist",
+        "So she can blow air into the victim's mouth",
+        "So the victim's head tilts back",
+        "So her body weight presses straight down with enough force"
+      ],
+      "answer": "D",
+      "explanation": "With straight arms and the shoulders over the chest, the rescuer's body weight pushes straight down, giving deep enough compressions without tiring quickly.",
+      "diagram": true
+    },
+    {
+      "id": "05",
+      "source": "be556093-86ac-453b-90f7-5f6226020c26",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "The diagram shows one of the procedures in CPR on an adult.\n\nHow many times is this done before two mouth-to-mouth breaths are given?",
+      "choices": [
+        "30",
+        "5",
+        "15",
+        "50"
+      ],
+      "answer": "A",
+      "explanation": "Adult CPR is done in cycles of 30 chest compressions followed by 2 mouth-to-mouth breaths.",
+      "diagram": true
+    },
+    {
+      "id": "06",
+      "source": "be556093-86ac-453b-90f7-5f6226020c26",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "During chest compressions, the rescuer lets the chest rise back to its normal position after each press, without lifting the hands off. Why?",
+      "choices": [
+        "So the lungs can empty completely of air",
+        "So the heart can fill with blood again before the next compression",
+        "So the rescuer can check the pulse after every press",
+        "So the victim can cough out the water"
+      ],
+      "answer": "B",
+      "explanation": "Each compression squeezes blood out of the heart. Letting the chest recoil allows the heart to refill so the next compression pumps blood again.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "687a95cb-e447-4781-81d8-154e1d6ec07e",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "What may happen if CPR chest compressions are not performed correctly?",
+      "choices": [
+        "The victim's body temperature rises sharply",
+        "The victim starts to choke on food",
+        "The victim's ribs may be fractured",
+        "The victim's blood pressure becomes optimal"
+      ],
+      "answer": "C",
+      "explanation": "Pressing too hard or in the wrong place can fracture the ribs. Poorly done rescue breaths may also fail to reach the lungs.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "687a95cb-e447-4781-81d8-154e1d6ec07e",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "A man's heart stops beating during a heart attack. Why are chest compressions important for him?",
+      "choices": [
+        "They cure the damaged heart muscle",
+        "They clear food from the trachea",
+        "They lower his body temperature",
+        "They keep blood flowing to the brain and the rest of the body"
+      ],
+      "answer": "D",
+      "explanation": "Chest compressions pump blood through the heart, producing artificial blood circulation so that the brain and organs still get blood.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "3b572ff4-5e9e-46b8-9fbd-4b7f7547bd89",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "Which of the following can cause a situation in which a person needs CPR?",
+      "choices": [
+        "An electric shock",
+        "A nosebleed",
+        "A sprained ankle",
+        "A mild fever"
+      ],
+      "answer": "A",
+      "explanation": "Heart attack, electric shock, drowning and lightning strikes can stop a person's breathing or heartbeat, so CPR may be needed.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "3b572ff4-5e9e-46b8-9fbd-4b7f7547bd89",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "An adult suddenly collapses in a shopping mall. What is the first thing a rescuer should do?",
+      "choices": [
+        "Give 30 chest compressions straight away",
+        "Make sure the area is safe, then check the victim's response",
+        "Blow air into the victim's mouth",
+        "Give quick upward thrusts on the abdomen"
+      ],
+      "answer": "B",
+      "explanation": "The first step is to make sure the surroundings are safe and check whether the victim responds by tapping the shoulder and asking \"Are you OK?\".",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "3b572ff4-5e9e-46b8-9fbd-4b7f7547bd89",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "A bystander finds an unconscious man who does not respond. Which emergency number should be called in Malaysia?",
+      "choices": [
+        "991",
+        "919",
+        "999",
+        "100"
+      ],
+      "answer": "C",
+      "explanation": "999 is Malaysia's emergency helpline, linking the police, fire and rescue, ambulance, Civil Defence and Maritime agencies.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "d02fdc89-6285-4280-874f-9c7ab9520c3b",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "The diagram shows a child being rescued in a swimming pool. On land, the child does not respond.\n\nHow should the rescuer open his airway?",
+      "choices": [
+        "Bend the head forward onto the chest",
+        "Turn the child onto his stomach",
+        "Press hard on the abdomen",
+        "Tilt the head back and lift the chin"
+      ],
+      "answer": "D",
+      "explanation": "Tilting the head back and lifting the chin opens the airway before breathing is checked.",
+      "diagram": true
+    },
+    {
+      "id": "13",
+      "source": "d02fdc89-6285-4280-874f-9c7ab9520c3b",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "The diagram shows a child being rescued in a swimming pool. On land, the child does not respond.\n\nHow does the rescuer check whether the child is breathing?",
+      "choices": [
+        "Listen for breathing at the mouth and nose and watch for chest movement",
+        "Measure his temperature with a clinical thermometer",
+        "Measure his blood pressure with a sphygmomanometer",
+        "Press his abdomen and watch for water coming out"
+      ],
+      "answer": "A",
+      "explanation": "Breathing is checked by listening for breath sounds at the mouth or nose and watching whether the chest rises and falls.",
+      "diagram": true
+    },
+    {
+      "id": "14",
+      "source": "d02fdc89-6285-4280-874f-9c7ab9520c3b",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "Before starting CPR, how should the victim be positioned?",
+      "choices": [
+        "Sitting upright on a chair",
+        "Lying on his back on a flat surface",
+        "Lying on his side on a soft mattress",
+        "Lying face down on the floor"
+      ],
+      "answer": "B",
+      "explanation": "CPR is done with the victim lying on a flat surface with the chest facing upwards, so compressions push the chest against something firm.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "9e89d08e-1488-40a9-9ec9-0db4ad4f909c",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "The diagram shows a procedure performed during CPR.\n\nWhy does the rescuer pinch the victim's nose?",
+      "choices": [
+        "To stop the victim's nose from bleeding",
+        "To feel the victim's pulse",
+        "To stop the air he blows in from escaping through the nose",
+        "To wake the victim up"
+      ],
+      "answer": "C",
+      "explanation": "The nose is pinched closed so that the air blown into the mouth goes down the trachea to the lungs instead of out through the nose.",
+      "diagram": true
+    },
+    {
+      "id": "16",
+      "source": "9e89d08e-1488-40a9-9ec9-0db4ad4f909c",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "The diagram shows a procedure performed during CPR.\n\nFor about how long is each breath blown into the victim's mouth?",
+      "choices": [
+        "5 seconds",
+        "10 seconds",
+        "30 seconds",
+        "1 second"
+      ],
+      "answer": "D",
+      "explanation": "Each mouth-to-mouth breath is blown for about 1 second, enough to make the chest rise.",
+      "diagram": true
+    },
+    {
+      "id": "17",
+      "source": "9afe9e3a-aeca-4fcd-839a-0c8bf77a7f56",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "Before giving mouth-to-mouth resuscitation, a rescuer tilts the victim's head back and lifts the chin. What is the purpose of this?",
+      "choices": [
+        "To open the airway so air can reach the lungs",
+        "To restart the heartbeat",
+        "To drain water out of the stomach",
+        "To check the victim's body temperature"
+      ],
+      "answer": "A",
+      "explanation": "Tilting the head back and lifting the chin moves the tongue away from the back of the throat and opens the airway.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "9afe9e3a-aeca-4fcd-839a-0c8bf77a7f56",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "The diagram shows a rescuer giving emergency help to a teenager who was pulled out of a swimming pool. The teenager still has no pulse and is not breathing after two breaths.\n\nWhat should the rescuer do next?",
+      "choices": [
+        "Stop and wait for the ambulance",
+        "Continue with 30 chest compressions",
+        "Give quick upward thrusts on the abdomen",
+        "Place the victim on his side"
+      ],
+      "answer": "B",
+      "explanation": "CPR continues in cycles of 30 chest compressions and 2 breaths until the ambulance arrives or the victim regains consciousness.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "467295d0-854d-4d18-908c-77b9e3b311c2",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "Mouth-to-mouth resuscitation supplies oxygen to the victim. Which organ can be damaged quickly if it does not get oxygen?",
+      "choices": [
+        "Stomach",
+        "Skin",
+        "Brain",
+        "Bladder"
+      ],
+      "answer": "C",
+      "explanation": "Brain cells are damaged if oxygen does not reach the brain within a short time, which is why rescue breaths are important.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "249399b5-f0b2-4d62-981d-386fb5586781",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "After CPR, a victim starts breathing on his own but is still unconscious. Why is he placed on his side?",
+      "choices": [
+        "To make chest compressions easier",
+        "To raise his blood pressure",
+        "To lower his body temperature",
+        "To keep his airway open while waiting for help"
+      ],
+      "answer": "D",
+      "explanation": "Lying on his side stops the tongue or vomit from blocking the airway while he is still unconscious.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "467295d0-854d-4d18-908c-77b9e3b311c2",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "When should a rescuer stop giving CPR?",
+      "choices": [
+        "When the ambulance arrives or the victim regains consciousness",
+        "After exactly one cycle of compressions and breaths",
+        "After 100 compressions have been given",
+        "As soon as the victim's lips turn bluish"
+      ],
+      "answer": "A",
+      "explanation": "CPR continues until the ambulance arrives or the victim regains consciousness.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "3b572ff4-5e9e-46b8-9fbd-4b7f7547bd89",
+      "topic": "2.1 Cardiopulmonary Resuscitation (CPR)",
+      "question": "Which pair correctly matches the emergency help to the victim who needs it?",
+      "choices": [
+        "CPR: a girl choking on a sweet; Heimlich manoeuvre: a man with no pulse",
+        "CPR: a man with no pulse; Heimlich manoeuvre: a girl choking on a sweet",
+        "CPR: a boy with a fever; Heimlich manoeuvre: a man with no pulse",
+        "CPR: a boy with a sprained wrist; Heimlich manoeuvre: a girl with a fever"
+      ],
+      "answer": "B",
+      "explanation": "CPR is for a person who is unresponsive, not breathing or has no pulse. The Heimlich manoeuvre is for a person who is choking.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "9d6c90df-3385-4190-afa8-f3b1a1c3672a",
+      "topic": "2.2 Heimlich Manoeuvre",
+      "question": "The diagram shows a man performing an emergency aid procedure.\n\nWhere does he place his fist?",
+      "choices": [
+        "On the centre of the chest",
+        "On the back between the shoulder blades",
+        "Between the navel and below the ribs",
+        "Below the navel"
+      ],
+      "answer": "C",
+      "explanation": "In the Heimlich manoeuvre the fist is placed between the navel and below the ribs, with the other hand on top of it.",
+      "diagram": true
+    },
+    {
+      "id": "24",
+      "source": "9d6c90df-3385-4190-afa8-f3b1a1c3672a",
+      "topic": "2.2 Heimlich Manoeuvre",
+      "question": "The diagram shows a man performing an emergency aid procedure.\n\nHow does he press on the victim?",
+      "choices": [
+        "Slowly downward towards the hips",
+        "Gently from side to side",
+        "Outward, away from the victim's body",
+        "Inward and upward with a quick, forceful jerk"
+      ],
+      "answer": "D",
+      "explanation": "The rescuer presses and jerks upwards with quick force. This raises the pressure in the lungs and forces the object out.",
+      "diagram": true
+    },
+    {
+      "id": "25",
+      "source": "9d6c90df-3385-4190-afa8-f3b1a1c3672a",
+      "topic": "2.2 Heimlich Manoeuvre",
+      "question": "How does the Heimlich manoeuvre remove a piece of food that is blocking the airway?",
+      "choices": [
+        "It increases the air pressure in the lungs, which forces the food out",
+        "It lowers the air pressure in the lungs, which sucks the food down",
+        "It pushes the food down into the stomach",
+        "It widens the trachea so the food falls into the lungs"
+      ],
+      "answer": "A",
+      "explanation": "The upward thrust squeezes the lungs, raising the air pressure inside them, and the air rushing out pushes the object out of the airway.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "a75a3142-a3fa-49d3-a9ab-3966dfe8f09b",
+      "topic": "2.2 Heimlich Manoeuvre",
+      "question": "The diagram shows a situation in a restaurant.\n\nWhich sign shows that the man needs the Heimlich manoeuvre?",
+      "choices": [
+        "He is sitting at a table with food",
+        "He is holding his neck with both hands",
+        "He has no pulse and is lying on the floor",
+        "He is sweating because he has a fever"
+      ],
+      "answer": "B",
+      "explanation": "Holding the neck with both hands is a sign of choking, which is treated with the Heimlich manoeuvre.",
+      "diagram": true
+    },
+    {
+      "id": "27",
+      "source": "a75a3142-a3fa-49d3-a9ab-3966dfe8f09b",
+      "topic": "2.2 Heimlich Manoeuvre",
+      "question": "The diagram shows a situation in a restaurant. A rescuer has stood behind the man and bent his body slightly forward.\n\nWhat is the next step?",
+      "choices": [
+        "Give him 30 chest compressions",
+        "Tilt his head back and lift his chin",
+        "Put the arms around him from behind and clench a fist with the right hand",
+        "Give him a glass of water to drink"
+      ],
+      "answer": "C",
+      "explanation": "After bending the victim forward, the rescuer puts the arms around him from behind and clenches a fist, then places it between the navel and the ribs.",
+      "diagram": true
+    },
+    {
+      "id": "28",
+      "source": "204c16bd-9e70-4508-98cd-414dc71bd892",
+      "topic": "2.2 Heimlich Manoeuvre",
+      "question": "Which of the following is a sign that a person is choking?",
+      "choices": [
+        "The body temperature is 38.5 °C",
+        "The pulse rate is 72 beats per minute",
+        "The person keeps sneezing",
+        "The skin, lips and nails look bluish"
+      ],
+      "answer": "D",
+      "explanation": "A choking person cannot get enough oxygen, so the skin, lips and nails may turn bluish. They may also hold the neck, be unable to speak and have difficulty breathing.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "204c16bd-9e70-4508-98cd-414dc71bd892",
+      "topic": "2.2 Heimlich Manoeuvre",
+      "question": "What causes a person to choke?",
+      "choices": [
+        "Food or a foreign object blocks the trachea",
+        "The epiglottis closes the trachea when food is swallowed",
+        "Food moves down the oesophagus to the stomach",
+        "The heart stops beating"
+      ],
+      "answer": "A",
+      "explanation": "Normally the epiglottis covers the trachea during swallowing. Choking happens when food or an object gets into and blocks the trachea.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "a79a8a5d-24b3-4d8c-a5e0-b3650c13aad2",
+      "topic": "2.2 Heimlich Manoeuvre",
+      "question": "The diagram shows Puan Siti, who is heavily pregnant, choking while alone at home.\n\nWhy should she avoid using abdominal thrusts?",
+      "choices": [
+        "Abdominal thrusts only work on children",
+        "Thrusts on the abdomen could harm the unborn baby",
+        "Her heart has stopped beating",
+        "Abdominal thrusts make choking worse in every adult"
+      ],
+      "answer": "B",
+      "explanation": "A pregnant woman's enlarged abdomen holds the baby, so abdominal thrusts are not used. Chest thrusts are used instead.",
+      "diagram": true
+    },
+    {
+      "id": "31",
+      "source": "a79a8a5d-24b3-4d8c-a5e0-b3650c13aad2",
+      "topic": "2.2 Heimlich Manoeuvre",
+      "question": "A man is choking and nobody is around to help him. What can he do to save himself?",
+      "choices": [
+        "Lie down on his back and wait for the object to move",
+        "Drink plenty of water to wash the object down",
+        "Bend over the back of a chair at waist height and push his abdomen hard against it",
+        "Give himself chest compressions at 100 to 120 per minute"
+      ],
+      "answer": "C",
+      "explanation": "Alone, a choking person can thrust the area between the navel and the ribs against a waist-high object such as a chair, forcing air out of the lungs.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "326b29ee-0f5d-41e0-aeb0-14133bbad777",
+      "topic": "2.2 Heimlich Manoeuvre",
+      "question": "During the Heimlich manoeuvre, how are the rescuer's hands placed?",
+      "choices": [
+        "Both hands lie flat, one on top of the other, on the centre of the chest",
+        "One hand pinches the nose while the other lifts the chin",
+        "Both hands pat the victim's upper back",
+        "One hand makes a fist and the other hand is placed over the fist"
+      ],
+      "answer": "D",
+      "explanation": "The rescuer clenches a fist, puts it between the navel and the ribs, and covers it with the other hand before thrusting upwards.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "326b29ee-0f5d-41e0-aeb0-14133bbad777",
+      "topic": "2.2 Heimlich Manoeuvre",
+      "question": "In the Heimlich manoeuvre, why is the victim's body bent slightly forward?",
+      "choices": [
+        "So the object that is forced up leaves through the mouth",
+        "So the rescuer can reach the victim's mouth",
+        "So the victim can breathe through the nose",
+        "So the heart pumps more blood"
+      ],
+      "answer": "A",
+      "explanation": "Leaning forward lets the dislodged object come out of the mouth instead of falling back into the airway.",
+      "diagram": false
+    }
+  ]
+}

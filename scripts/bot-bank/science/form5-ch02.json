@@ -1,0 +1,877 @@
+{
+  "bot": "science",
+  "active": false,
+  "chapter": "Form 5|2",
+  "questions": [
+    {
+      "id": "01",
+      "source": "5cfda45e-a689-4ed3-a442-50b3f62fe071",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The table shows the calorific values of three types of food.\n\nAina makes a sandwich with 60 g of white bread, 50 g of chicken meat and 10 g of cucumber. What is the calorific value of her sandwich?",
+      "choices": [
+        "1055.0 kJ",
+        "1049.5 kJ",
+        "1155.0 kJ",
+        "1505.0 kJ"
+      ],
+      "answer": "A",
+      "explanation": "(60 × 10.6) + (50 × 8.27) + (10 × 0.55) = 636 + 413.5 + 5.5 = 1055.0 kJ. Leaving out the cucumber gives 1049.5 kJ.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "5cfda45e-a689-4ed3-a442-50b3f62fe071",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The table shows the calorific values of three types of food.\n\nWhich portion of food gives the most energy?",
+      "choices": [
+        "80 g of white bread",
+        "100 g of chicken meat",
+        "1 kg of cucumber",
+        "50 g of white bread and 10 g of cucumber"
+      ],
+      "answer": "A",
+      "explanation": "80 × 10.6 = 848 kJ; 100 × 8.27 = 827 kJ; 1000 × 0.55 = 550 kJ; (50 × 10.6) + (10 × 0.55) = 535.5 kJ. The bread gives the most.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "c6781189-2600-4db4-b367-18beb367f1a6",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The first table shows the calorific values of several foods. The second table shows the breakfast menus of four people.\n\nWhat is the calorific value of Ayden's breakfast?",
+      "choices": [
+        "3086.5 kJ",
+        "3706.7 kJ",
+        "3813.5 kJ",
+        "4518.0 kJ"
+      ],
+      "answer": "A",
+      "explanation": "(130 × 10.60) + (15 × 31.20) + (150 × 8.27) = 1378 + 468 + 1240.5 = 3086.5 kJ.",
+      "diagram": true
+    },
+    {
+      "id": "04",
+      "source": "c6781189-2600-4db4-b367-18beb367f1a6",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The first table shows the calorific values of several foods. The second table shows the breakfast menus of four people.\n\nIzzul replaces his 200 g of chicken with 200 g of beef. By how much does the calorific value of his breakfast increase?",
+      "choices": [
+        "968 kJ",
+        "484 kJ",
+        "1654 kJ",
+        "2622 kJ"
+      ],
+      "answer": "A",
+      "explanation": "200 × (13.11 − 8.27) = 200 × 4.84 = 968 kJ. 1654 kJ and 2622 kJ are the energy of the chicken and of the beef on their own.",
+      "diagram": true
+    },
+    {
+      "id": "05",
+      "source": "c6781189-2600-4db4-b367-18beb367f1a6",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The first table shows the calorific values of several foods. The second table shows the breakfast menus of four people.\n\nWhich food supplies the most energy in Firman's breakfast?",
+      "choices": [
+        "Beef",
+        "White bread",
+        "Butter",
+        "The three foods supply the same energy"
+      ],
+      "answer": "A",
+      "explanation": "Beef: 200 × 13.11 = 2622 kJ; white bread: 120 × 10.60 = 1272 kJ; butter: 20 × 31.20 = 624 kJ.",
+      "diagram": true
+    },
+    {
+      "id": "06",
+      "source": "eea355e7-03f5-4639-af0c-ae5ac798411e",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The table shows the calorific values of some foods.\n\nSiti has a bowl of rice, a banana and a glass of orange juice for lunch. What is the calorific value of her lunch?",
+      "choices": [
+        "655 kJ",
+        "630 kJ",
+        "505 kJ",
+        "175 kJ"
+      ],
+      "answer": "A",
+      "explanation": "480 + 25 + 150 = 655 kJ.",
+      "diagram": true
+    },
+    {
+      "id": "07",
+      "source": "eea355e7-03f5-4639-af0c-ae5ac798411e",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The table shows the calorific values of some foods.\n\nAli usually has a bowl of rice with a glass of plain water. One day he has two glasses of orange juice instead of the water. How much more energy does he take in?",
+      "choices": [
+        "300 kJ",
+        "150 kJ",
+        "480 kJ",
+        "780 kJ"
+      ],
+      "answer": "A",
+      "explanation": "Plain water gives 0 kJ; two glasses of orange juice give 2 × 150 = 300 kJ more. 780 kJ is the whole meal.",
+      "diagram": true
+    },
+    {
+      "id": "08",
+      "source": "5cfda45e-a689-4ed3-a442-50b3f62fe071",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "One gram of fat gives 37 kJ, one gram of carbohydrate gives 17 kJ and one gram of protein gives 17 kJ. A snack contains 10 g of fat, 20 g of carbohydrate and 5 g of protein. What is its calorific value?",
+      "choices": [
+        "795 kJ",
+        "710 kJ",
+        "595 kJ",
+        "1295 kJ"
+      ],
+      "answer": "A",
+      "explanation": "(10 × 37) + (20 × 17) + (5 × 17) = 370 + 340 + 85 = 795 kJ. Leaving out the protein gives 710 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "eea355e7-03f5-4639-af0c-ae5ac798411e",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "Which class of food gives the most energy per gram?",
+      "choices": [
+        "Fats",
+        "Carbohydrates",
+        "Proteins",
+        "Vitamins"
+      ],
+      "answer": "A",
+      "explanation": "Fats give about 37 kJ per gram, more than twice as much as carbohydrates or proteins (about 17 kJ per gram). Vitamins give no energy.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "c6781189-2600-4db4-b367-18beb367f1a6",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "Which person is likely to need the most energy each day?",
+      "choices": [
+        "A construction worker",
+        "An office clerk",
+        "A 70-year-old retiree",
+        "A five-year-old child"
+      ],
+      "answer": "A",
+      "explanation": "Energy needs depend on activity, age, body size and sex. Heavy physical work needs the most energy.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "eea355e7-03f5-4639-af0c-ae5ac798411e",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "A teenager needs 10 000 kJ of energy a day. Her breakfast gives 2500 kJ and her lunch gives 3800 kJ. How much energy should her other meals that day give?",
+      "choices": [
+        "3700 kJ",
+        "6300 kJ",
+        "4700 kJ",
+        "1300 kJ"
+      ],
+      "answer": "A",
+      "explanation": "10 000 − (2500 + 3800) = 10 000 − 6300 = 3700 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "7612347c-cc82-48df-b968-d7ceaa80ff2c",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "The diagram shows a plant with brown spots on its older leaves.\n\nWhich fertiliser should the farmer add to the soil?",
+      "choices": [
+        "A fertiliser rich in potassium",
+        "A fertiliser rich in calcium",
+        "A fertiliser rich in iron",
+        "A fertiliser rich in sulphur"
+      ],
+      "answer": "A",
+      "explanation": "Brown spots on older leaves are a sign of potassium deficiency, so a potassium-rich fertiliser is needed.",
+      "diagram": true
+    },
+    {
+      "id": "13",
+      "source": "7612347c-cc82-48df-b968-d7ceaa80ff2c",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "A plant grows slowly and its older leaves turn yellow. Which nutrient is it most likely lacking?",
+      "choices": [
+        "Nitrogen",
+        "Potassium",
+        "Calcium",
+        "Iron"
+      ],
+      "answer": "A",
+      "explanation": "Nitrogen is needed to make proteins for growth. Without it, growth is stunted and the older leaves turn yellow.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "9a1c1622-6adc-44d9-8fae-c67ce95d33b8",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "Which of the following is a macronutrient for plants?",
+      "choices": [
+        "Phosphorus",
+        "Iron",
+        "Zinc",
+        "Copper"
+      ],
+      "answer": "A",
+      "explanation": "Macronutrients such as nitrogen, phosphorus and potassium are needed in large amounts. Iron, zinc and copper are micronutrients.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "9a1c1622-6adc-44d9-8fae-c67ce95d33b8",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "A seedling has purplish leaves and poorly developed roots. Which nutrient is it most likely lacking?",
+      "choices": [
+        "Phosphorus",
+        "Nitrogen",
+        "Magnesium",
+        "Potassium"
+      ],
+      "answer": "A",
+      "explanation": "Phosphorus is needed for root growth; lack of it gives poor roots and purplish leaves.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "627b7474-ddd2-4f81-b5f6-b0309ea2e1ee",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "The diagram shows a seedling growing in a culture solution.\n\nWhy is a culture solution used instead of soil in this study?",
+      "choices": [
+        "So that the nutrients the seedling receives can be controlled",
+        "So that the seedling gets more sunlight",
+        "So that the seedling does not need water",
+        "So that the seedling grows without oxygen"
+      ],
+      "answer": "A",
+      "explanation": "Soil contains unknown amounts of nutrients. A culture solution lets the scientist choose exactly which nutrients the plant gets.",
+      "diagram": true
+    },
+    {
+      "id": "17",
+      "source": "b439e11d-9817-48af-808d-7b0f204fa27a",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The diagram shows part of the nitrogen cycle.\n\nIn which soil condition does process M happen most?",
+      "choices": [
+        "Waterlogged soil with little oxygen",
+        "Dry, well-aerated soil",
+        "Soil with many legume root nodules",
+        "Soil that has just been ploughed"
+      ],
+      "answer": "A",
+      "explanation": "Process M is denitrification. Denitrifying bacteria work best when there is little oxygen, such as in waterlogged soil.",
+      "diagram": true
+    },
+    {
+      "id": "18",
+      "source": "76cb4747-745c-4e42-9a51-1f5832c6ded5",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The diagram shows part of the nitrogen cycle.\n\nWhat is process K?",
+      "choices": [
+        "Nitrification",
+        "Denitrification",
+        "Nitrogen fixation",
+        "Decomposition"
+      ],
+      "answer": "A",
+      "explanation": "Process K turns ammonium compounds into nitrite ions. This is part of nitrification by nitrifying bacteria.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "76cb4747-745c-4e42-9a51-1f5832c6ded5",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "Which bacteria turn nitrite ions into nitrate ions in the soil?",
+      "choices": [
+        "Nitrobacter",
+        "Rhizobium",
+        "Lactobacillus",
+        "Pseudomonas"
+      ],
+      "answer": "A",
+      "explanation": "Nitrobacter are nitrifying bacteria that change nitrites into nitrates. Rhizobium fixes nitrogen and Pseudomonas can denitrify.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "9e995dd6-3ea7-44d6-bf0e-3e65450e7022",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The diagram shows the roots of a leguminous plant.\n\nWhere do bacteria R live?",
+      "choices": [
+        "In the root nodules",
+        "In the leaves",
+        "In the xylem vessels",
+        "In the flowers"
+      ],
+      "answer": "A",
+      "explanation": "Nitrogen-fixing bacteria such as Rhizobium live in the swellings on the roots called root nodules.",
+      "diagram": true
+    },
+    {
+      "id": "21",
+      "source": "9e995dd6-3ea7-44d6-bf0e-3e65450e7022",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The diagram shows the roots of a plant that contain bacteria R.\n\nWhich crop has roots like these?",
+      "choices": [
+        "Groundnut",
+        "Paddy",
+        "Maize",
+        "Oil palm"
+      ],
+      "answer": "A",
+      "explanation": "Root nodules with nitrogen-fixing bacteria are found in leguminous plants such as groundnuts, beans and peas.",
+      "diagram": true
+    },
+    {
+      "id": "22",
+      "source": "60d8b9ed-cbbc-4da0-b2ef-98336b91594f",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "Which natural event can fix atmospheric nitrogen without bacteria?",
+      "choices": [
+        "Lightning",
+        "Photosynthesis",
+        "Respiration",
+        "Evaporation"
+      ],
+      "answer": "A",
+      "explanation": "The energy of lightning makes nitrogen combine with oxygen; the compounds dissolve in rain and form nitrates in the soil.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "f500cda6-b0d5-4a06-a851-e63896f2171b",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "How do plants obtain the nitrogen they need?",
+      "choices": [
+        "By absorbing nitrate ions from the soil through their roots",
+        "By taking in nitrogen gas through their stomata",
+        "By eating other organisms",
+        "By producing nitrogen during photosynthesis"
+      ],
+      "answer": "A",
+      "explanation": "Plants cannot use nitrogen gas directly. They absorb nitrate ions from the soil and use them to make proteins.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "1f00ab5f-e285-4522-acc4-a03fbe4af50e",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "Which process turns the proteins in dead plants and animals into ammonium compounds?",
+      "choices": [
+        "Decomposition by bacteria and fungi",
+        "Nitrogen fixation by lightning",
+        "Denitrification",
+        "Absorption by plant roots"
+      ],
+      "answer": "A",
+      "explanation": "Decomposing bacteria and fungi break down proteins in dead organisms and waste into ammonium compounds.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "fe5924df-99b1-4d8f-befa-ade57e60ab21",
+      "topic": "2.4 Food Production Technology",
+      "question": "The diagram shows a modern method used in food production.\n\nWhat is this method?",
+      "choices": [
+        "Fertigation",
+        "Aeroponics",
+        "Tissue culture",
+        "Selective breeding"
+      ],
+      "answer": "A",
+      "explanation": "Fertiliser from the tank is mixed into the irrigation water and delivered to the plants, controlled from a tablet. This is fertigation.",
+      "diagram": true
+    },
+    {
+      "id": "26",
+      "source": "97e3b7a0-af7f-43b9-8744-03da96c36e0f",
+      "topic": "2.4 Food Production Technology",
+      "question": "Barn owls are kept in oil palm plantations. What is their purpose?",
+      "choices": [
+        "To control the rat population by biological control",
+        "To pollinate the oil palm flowers",
+        "To add fertiliser to the soil",
+        "To scare away birds that eat the fruit"
+      ],
+      "answer": "A",
+      "explanation": "Barn owls eat rats, which damage oil palm fruit. Using a natural predator instead of poison is biological control.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "ca99cb02-27c0-47c9-992f-5adb42a2be7a",
+      "topic": "2.4 Food Production Technology",
+      "question": "What is hydroponics?",
+      "choices": [
+        "Growing plants in a nutrient solution without soil",
+        "Growing plants with their roots sprayed with a nutrient mist",
+        "Growing plants from tiny pieces of tissue in a laboratory",
+        "Growing different crops on the same land in turn"
+      ],
+      "answer": "A",
+      "explanation": "In hydroponics, plant roots grow in a solution containing all the nutrients they need. Spraying the roots with mist is aeroponics.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "0c8a6dc6-5bf0-42f6-9271-41e33994b425",
+      "topic": "2.4 Food Production Technology",
+      "question": "A farm wants to produce thousands of identical, disease-free banana plantlets quickly. Which technology is most suitable?",
+      "choices": [
+        "Tissue culture",
+        "Crop rotation",
+        "Fertigation",
+        "Biological control"
+      ],
+      "answer": "A",
+      "explanation": "Tissue culture grows many identical plantlets from small pieces of the parent plant in sterile conditions.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "97e3b7a0-af7f-43b9-8744-03da96c36e0f",
+      "topic": "2.4 Food Production Technology",
+      "question": "What is an advantage of using compost instead of chemical fertilisers?",
+      "choices": [
+        "It improves soil structure without polluting the soil",
+        "It kills all pests in the soil",
+        "It acts faster than any chemical fertiliser",
+        "It makes the soil more acidic"
+      ],
+      "answer": "A",
+      "explanation": "Compost adds nutrients and organic matter slowly and improves soil structure, without the runoff pollution of excess chemical fertiliser.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "259cef34-be92-4dba-854e-871429ce731f",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a basket of strawberries with a symbol on it.\n\nWhat does the symbol tell consumers?",
+      "choices": [
+        "The fruit has been treated by irradiation",
+        "The fruit was grown without fertilisers",
+        "The basket can be recycled",
+        "The fruit has been canned"
+      ],
+      "answer": "A",
+      "explanation": "The symbol is the Radura symbol, which shows that the food has been irradiated to kill microorganisms.",
+      "diagram": true
+    },
+    {
+      "id": "31",
+      "source": "259cef34-be92-4dba-854e-871429ce731f",
+      "topic": "2.5 Food Processing Technology",
+      "question": "Which radiation is used to irradiate food?",
+      "choices": [
+        "Gamma rays",
+        "Infrared rays",
+        "Radio waves",
+        "Microwaves"
+      ],
+      "answer": "A",
+      "explanation": "Food irradiation uses gamma rays to kill microorganisms and insects without making the food radioactive.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "0c72d618-31c8-4798-bc27-81c416ec8a26",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a substance added to food.\n\nWhat type of food additive is it?",
+      "choices": [
+        "Flavouring",
+        "Preservative",
+        "Colouring",
+        "Stabiliser"
+      ],
+      "answer": "A",
+      "explanation": "Monosodium glutamate is a flavouring that enhances the taste of food.",
+      "diagram": true
+    },
+    {
+      "id": "33",
+      "source": "489eca4c-9b7c-44f5-92ff-0f6120261c85",
+      "topic": "2.5 Food Processing Technology",
+      "question": "Which food additive is an artificial sweetener?",
+      "choices": [
+        "Aspartame",
+        "Sodium benzoate",
+        "Tartrazine",
+        "Pectin"
+      ],
+      "answer": "A",
+      "explanation": "Aspartame is a sweetener. Sodium benzoate is a preservative, tartrazine is a colouring and pectin is a thickener.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "273b31ac-908f-45f9-8bd7-7b68fe433dd6",
+      "topic": "2.5 Food Processing Technology",
+      "question": "What is the function of an emulsifier such as lecithin in salad dressing?",
+      "choices": [
+        "It lets the oil and water mix evenly",
+        "It kills microorganisms in the dressing",
+        "It gives the dressing a brighter colour",
+        "It makes the dressing sweeter"
+      ],
+      "answer": "A",
+      "explanation": "Emulsifiers stop the oil and water from separating so the mixture stays smooth and even.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "6b9bd72a-2375-41bc-853a-f70e6c6d2233",
+      "topic": "2.5 Food Processing Technology",
+      "question": "Sodium nitrite is added to sausages and burgers. What is its function?",
+      "choices": [
+        "Preservative",
+        "Sweetener",
+        "Emulsifier",
+        "Thickener"
+      ],
+      "answer": "A",
+      "explanation": "Sodium nitrite is a preservative that stops the growth of bacteria in processed meat.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "937de15c-bd3d-4ad9-8ad8-423828f35605",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows an apple slice before and after being left in the air for 2 hours.\n\nWhat causes this change?",
+      "choices": [
+        "The cut surface reacts with oxygen in the air",
+        "The apple loses all its sugar",
+        "Mould grows over the apple",
+        "The apple absorbs water from the air"
+      ],
+      "answer": "A",
+      "explanation": "The cut surface is oxidised by oxygen in the air and turns brown. An antioxidant such as lime juice can prevent this.",
+      "diagram": true
+    },
+    {
+      "id": "37",
+      "source": "718a4401-08cd-438d-ad77-28924b7979de",
+      "topic": "2.5 Food Processing Technology",
+      "question": "Which food additive is an antioxidant?",
+      "choices": [
+        "Ascorbic acid (vitamin C)",
+        "Sodium benzoate",
+        "Monosodium glutamate",
+        "Tartrazine"
+      ],
+      "answer": "A",
+      "explanation": "Ascorbic acid prevents food from being oxidised. The others are a preservative, a flavouring and a colouring.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "e9097c2f-79c4-4636-b8e9-b862cfa294e3",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows food being processed by a fisherman.\n\nWhich food processing method is shown?",
+      "choices": [
+        "Drying",
+        "Canning",
+        "Pickling",
+        "Freezing"
+      ],
+      "answer": "A",
+      "explanation": "Fish and squid are laid out in the sun on a rack so the water evaporates from them. This is drying.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "edfda313-37c2-4b16-8cd4-f1496b6a63fb",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows fish being dried in the sun at a fishing village.\n\nIn which weather does this method work best?",
+      "choices": [
+        "Hot, sunny and dry",
+        "Cool and rainy",
+        "Cloudy and humid",
+        "Cold and windless"
+      ],
+      "answer": "A",
+      "explanation": "The fish dry fastest when it is hot, sunny and dry, so bacteria have less time to grow.",
+      "diagram": true
+    },
+    {
+      "id": "40",
+      "source": "edfda313-37c2-4b16-8cd4-f1496b6a63fb",
+      "topic": "2.5 Food Processing Technology",
+      "question": "Fish is soaked in salt before it is dried. How does the salt help to preserve the fish?",
+      "choices": [
+        "It draws water out of the fish and out of microorganisms by osmosis",
+        "It adds nutrients that kill bacteria",
+        "It raises the temperature of the fish",
+        "It coats the fish so that air cannot reach it"
+      ],
+      "answer": "A",
+      "explanation": "Salt draws water out by osmosis, so microorganisms lose water and cannot grow.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "c4b248fd-e955-4d46-9c4b-8e99dfbefaeb",
+      "topic": "2.5 Food Processing Technology",
+      "question": "How is fresh milk pasteurised?",
+      "choices": [
+        "It is heated to about 72 °C for 15 seconds and then cooled quickly",
+        "It is boiled at 100 °C for 30 minutes",
+        "It is frozen at −18 °C for one week",
+        "It is exposed to gamma rays"
+      ],
+      "answer": "A",
+      "explanation": "Pasteurisation heats milk briefly at a moderate temperature (72 °C for 15 s or 63 °C for 30 min) and cools it quickly, killing most microorganisms while keeping the nutrients.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "68b52ec9-1b5a-4766-91c6-d71618e3932c",
+      "topic": "2.5 Food Processing Technology",
+      "question": "How is UHT milk processed?",
+      "choices": [
+        "It is heated to about 135 °C for a few seconds and packed in sterile containers",
+        "It is heated to 63 °C for 30 minutes and kept in a refrigerator",
+        "It is dried into a powder",
+        "It is fermented with bacteria"
+      ],
+      "answer": "A",
+      "explanation": "Ultra-high temperature treatment kills all microorganisms in a few seconds, so sealed UHT milk keeps for months without a refrigerator.",
+      "diagram": false
+    },
+    {
+      "id": "43",
+      "source": "5165e66a-c9b7-4f9d-8434-44a7aa8ffa0b",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a bottle of fresh milk.\n\nWhy must the milk be kept refrigerated?",
+      "choices": [
+        "The low temperature slows down the growth of microorganisms",
+        "The low temperature kills all microorganisms",
+        "The low temperature increases the fat content",
+        "The low temperature removes water from the milk"
+      ],
+      "answer": "A",
+      "explanation": "Refrigeration slows the growth of microorganisms but does not kill them, so the milk keeps longer but still has an expiry date.",
+      "diagram": true
+    },
+    {
+      "id": "44",
+      "source": "df6a804f-d6ba-4924-8402-d0745d67bd89",
+      "topic": "2.5 Food Processing Technology",
+      "question": "Which microorganism is used to make tempeh from soya beans?",
+      "choices": [
+        "Rhizopus",
+        "Lactobacillus",
+        "Penicillium",
+        "Acetobacter"
+      ],
+      "answer": "A",
+      "explanation": "Tempeh is made by fermenting soya beans with Rhizopus, a fungus. Acetobacter is used for vinegar.",
+      "diagram": false
+    },
+    {
+      "id": "45",
+      "source": "df6a804f-d6ba-4924-8402-d0745d67bd89",
+      "topic": "2.5 Food Processing Technology",
+      "question": "Which food is made by fermentation using yeast?",
+      "choices": [
+        "Bread",
+        "Dried shrimp",
+        "Canned sardines",
+        "Pasteurised milk"
+      ],
+      "answer": "A",
+      "explanation": "Yeast ferments sugar in dough, releasing carbon dioxide that makes bread rise.",
+      "diagram": false
+    },
+    {
+      "id": "46",
+      "source": "7f949601-ccc6-46c5-9d3a-4a14060558bc",
+      "topic": "2.5 Food Processing Technology",
+      "question": "How does canning preserve food?",
+      "choices": [
+        "The food is heated to kill microorganisms and sealed in an airtight can",
+        "The food is frozen inside the can",
+        "Salt in the can draws water out of the food",
+        "Gamma rays pass through the can to kill microorganisms"
+      ],
+      "answer": "A",
+      "explanation": "Canned food is sterilised by heat and sealed, so no microorganisms remain or can enter.",
+      "diagram": false
+    },
+    {
+      "id": "47",
+      "source": "7f949601-ccc6-46c5-9d3a-4a14060558bc",
+      "topic": "2.5 Food Processing Technology",
+      "question": "How does vacuum packing help to preserve food?",
+      "choices": [
+        "Removing the air stops aerobic microorganisms from growing",
+        "Removing the air lowers the temperature of the food",
+        "The plastic releases preservatives into the food",
+        "The pressure kills all microorganisms"
+      ],
+      "answer": "A",
+      "explanation": "Without air there is no oxygen for aerobic microorganisms, and oxidation of the food is slowed.",
+      "diagram": false
+    },
+    {
+      "id": "48",
+      "source": "53024e7c-8d6b-4e35-92b6-9bd2a93b4c51",
+      "topic": "2.5 Food Processing Technology",
+      "question": "Why does freezing help to preserve meat?",
+      "choices": [
+        "The low temperature slows down microorganisms and enzyme activity",
+        "The low temperature kills all microorganisms",
+        "Freezing adds salt to the meat",
+        "Freezing removes the protein from the meat"
+      ],
+      "answer": "A",
+      "explanation": "Freezing makes microorganisms and enzymes inactive but does not kill them, so thawed meat can spoil quickly.",
+      "diagram": false
+    },
+    {
+      "id": "49",
+      "source": "b1f08b5a-a047-40d7-b5a6-8d838cd46ab5",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a jar of mayonnaise and its ingredients.\n\nWhich ingredient acts as a preservative?",
+      "choices": [
+        "Vinegar",
+        "Water",
+        "Vegetable oil",
+        "Pectin"
+      ],
+      "answer": "A",
+      "explanation": "Vinegar is acidic; its low pH stops microorganisms from growing. Pectin is a thickener.",
+      "diagram": true
+    },
+    {
+      "id": "50",
+      "source": "b1f08b5a-a047-40d7-b5a6-8d838cd46ab5",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a jar of mayonnaise.\n\nWhat type of food additive is pectin?",
+      "choices": [
+        "Thickener",
+        "Preservative",
+        "Colouring",
+        "Flavouring"
+      ],
+      "answer": "A",
+      "explanation": "Pectin is a thickener and stabiliser that gives the mayonnaise a thick, smooth texture.",
+      "diagram": true
+    },
+    {
+      "id": "51",
+      "source": "41630e92-fcfa-482f-9ee3-7de576ce9b34",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows the label of a bottle of chili sauce.\n\nWhich ingredient on the label is a chemical preservative?",
+      "choices": [
+        "Sodium benzoate",
+        "Chili paste",
+        "Colouring",
+        "Water"
+      ],
+      "answer": "A",
+      "explanation": "Sodium benzoate is a chemical preservative that stops the growth of microorganisms.",
+      "diagram": true
+    },
+    {
+      "id": "52",
+      "source": "ab7fcd1d-50e1-47ec-941e-ef1816a385e9",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows the label on a can of mangoes. The ingredients are fresh mango, sugar, salt, benzoic acid, flavouring and sunset yellow.\n\nWhich ingredient is a colouring?",
+      "choices": [
+        "Sunset yellow",
+        "Benzoic acid",
+        "Salt",
+        "Sugar"
+      ],
+      "answer": "A",
+      "explanation": "Sunset yellow is a synthetic food colouring. Benzoic acid is a preservative.",
+      "diagram": true
+    },
+    {
+      "id": "53",
+      "source": "98515066-66e6-4ef1-be50-e98b27af569d",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "The diagram shows the Malaysian Healthy Plate.\n\nWhat fraction of the plate should be fruits and vegetables?",
+      "choices": [
+        "One half",
+        "One quarter",
+        "Three quarters",
+        "One third"
+      ],
+      "answer": "A",
+      "explanation": "The Malaysian Healthy Plate is half fruits and vegetables, a quarter protein and a quarter carbohydrates.",
+      "diagram": true
+    },
+    {
+      "id": "54",
+      "source": "761cf0ff-5278-40f3-ba3f-41c2fe82529c",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "Following the Malaysian Healthy Plate, which food should fill a quarter of the plate?",
+      "choices": [
+        "Grilled fish",
+        "Spinach",
+        "Papaya",
+        "Cabbage"
+      ],
+      "answer": "A",
+      "explanation": "Protein such as fish fills a quarter of the plate. Fruits and vegetables like spinach, papaya and cabbage fill half.",
+      "diagram": false
+    },
+    {
+      "id": "55",
+      "source": "cce4cff9-fdbb-41ed-916e-2798b449d086",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "The diagram shows a thin girl looking at herself in a mirror.\n\nWhich eating disorder does she have?",
+      "choices": [
+        "Anorexia nervosa",
+        "Obesity",
+        "Diabetes mellitus",
+        "Hypertension"
+      ],
+      "answer": "A",
+      "explanation": "She is very thin but sees herself as fat. People with anorexia nervosa fear gaining weight and eat too little.",
+      "diagram": true
+    },
+    {
+      "id": "56",
+      "source": "97ebf983-5ef8-4cba-ae8f-78d1b6a8e808",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "The diagram shows a teenage girl's favourite foods.\n\nWhich substance are these foods especially high in?",
+      "choices": [
+        "Sugar",
+        "Protein",
+        "Fibre",
+        "Iron"
+      ],
+      "answer": "A",
+      "explanation": "Cupcakes, sweets and ice cream contain a lot of sugar, which raises the risk of obesity and diabetes mellitus.",
+      "diagram": true
+    },
+    {
+      "id": "57",
+      "source": "0c72d618-31c8-4798-bc27-81c416ec8a26",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "Eating too much salt over many years increases the risk of which health problem?",
+      "choices": [
+        "Hypertension",
+        "Anorexia nervosa",
+        "Scurvy",
+        "Rickets"
+      ],
+      "answer": "A",
+      "explanation": "Too much sodium raises blood pressure, causing hypertension. Scurvy and rickets are caused by lack of vitamins C and D.",
+      "diagram": false
+    },
+    {
+      "id": "58",
+      "source": "761cf0ff-5278-40f3-ba3f-41c2fe82529c",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "Which person is usually advised to take a folic acid supplement?",
+      "choices": [
+        "A pregnant woman",
+        "A healthy teenage boy",
+        "A marathon runner after a race",
+        "A baby on breast milk"
+      ],
+      "answer": "A",
+      "explanation": "Folic acid helps the baby's nervous system develop properly, so it is recommended for pregnant women.",
+      "diagram": false
+    }
+  ]
+}
