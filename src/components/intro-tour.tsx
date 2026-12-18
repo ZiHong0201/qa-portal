@@ -59,6 +59,12 @@ type Box = { top: number; left: number; width: number; height: number };
 const PAD = 8;
 const GAP = 12;
 const MARGIN = 12;
+/** Room left at the top for the sticky nav bar when a tall part is scrolled up. */
+const BAR_CLEAR = 72;
+/** The card's height before it has been measured. */
+const CARD_GUESS = 200;
+/** The least of a tall part worth lighting above the card. */
+const MIN_CROPPED = 120;
 
 export function IntroTour({ userId, homePath }: { userId: string; homePath: string }) {
   const t = tourText[useUiLang()];
@@ -163,7 +169,18 @@ export function IntroTour({ userId, homePath }: { userId: string; homePath: stri
       }
       return false;
     })();
-    if (!fixed) el.scrollIntoView({ block: "center", behavior: "smooth" });
+    if (!fixed) {
+      // Centred if it fits on screen with the card; a taller part (the
+      // subjects on a phone) goes to the top, under the bar, so its start is
+      // what shows - centring it put its heading off the top of the screen.
+      const r = el.getBoundingClientRect();
+      const room = window.innerHeight - BAR_CLEAR - (cardRef.current?.offsetHeight ?? CARD_GUESS) - GAP - MARGIN;
+      if (r.height + PAD * 2 > room) {
+        window.scrollTo({ top: window.scrollY + r.top - BAR_CLEAR - PAD, behavior: "smooth" });
+      } else {
+        el.scrollIntoView({ block: "center", behavior: "smooth" });
+      }
+    }
     let frame = 0;
     let last = "";
     const follow = () => {
@@ -202,21 +219,29 @@ export function IntroTour({ userId, homePath }: { userId: string; homePath: stri
   const text = t.steps[step.id];
   const isFirst = current === "welcome";
   const isLast = current === "done";
-  const spotlit = step.targets ? box : null;
+  let spotlit = step.targets ? box : null;
 
-  // The card goes below the lit part if it fits, else above, else at the
-  // bottom of the screen; with nothing lit, in the middle.
+  // The card goes below the lit part if it fits, else above. A part too tall
+  // for either is lit only down to where the card begins, so the card sits
+  // under what shows of it rather than on top; with nothing lit, the card is
+  // in the middle.
   const cardWidth = Math.min(360, (viewport.w || 400) - MARGIN * 2);
   let cardStyle: React.CSSProperties;
   if (spotlit && viewport.w) {
     const below = spotlit.top + spotlit.height + GAP;
     const above = spotlit.top - GAP - cardHeight;
-    const top =
-      below + cardHeight <= viewport.h - MARGIN
-        ? below
-        : above >= MARGIN
-          ? above
-          : viewport.h - cardHeight - MARGIN;
+    const cropped = viewport.h - MARGIN - cardHeight - GAP - spotlit.top;
+    let top: number;
+    if (below + cardHeight <= viewport.h - MARGIN) {
+      top = below;
+    } else if (above >= MARGIN) {
+      top = above;
+    } else if (cropped >= MIN_CROPPED) {
+      spotlit = { ...spotlit, height: cropped };
+      top = spotlit.top + cropped + GAP;
+    } else {
+      top = viewport.h - cardHeight - MARGIN;
+    }
     const left = Math.min(
       Math.max(spotlit.left + spotlit.width / 2 - cardWidth / 2, MARGIN),
       viewport.w - cardWidth - MARGIN,
