@@ -215,6 +215,8 @@ export async function deleteDraftAnswerPhoto(url: string): Promise<void> {
   await del(url).catch(() => {});
 }
 
+const MAX_TEACHER_COMMENT = 1000;
+
 export async function reviewSubmission(submissionId: string, formData: FormData) {
   // Marking is the teaching job, so teachers do it too. The reviewer is
   // recorded on the submission either way, which is what makes it answerable
@@ -244,6 +246,10 @@ export async function reviewSubmission(submissionId: string, formData: FormData)
       ? Math.min(Math.max(Number.isFinite(rawPoints) ? rawPoints : 0, 0), submission.question.points)
       : 0;
 
+  // Optional note to the student, shown with their marks.
+  const comment =
+    String(formData.get("comment") ?? "").trim().slice(0, MAX_TEACHER_COMMENT) || null;
+
   const markedAt = new Date();
   await prisma.$transaction([
     prisma.submission.update({
@@ -253,6 +259,7 @@ export async function reviewSubmission(submissionId: string, formData: FormData)
         pointsAwarded: points,
         reviewedAt: markedAt,
         reviewerId: session.user.id,
+        teacherComment: comment,
       },
     }),
     // Photos of the working are kept for a month after marking, so the

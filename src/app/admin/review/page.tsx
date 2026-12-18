@@ -149,7 +149,16 @@ export default async function ReviewPage({
                 <span className="font-medium">Scheme:</span> {schemeNote(s.question.explanation)}
               </p>
             )}
-            <form action={reviewSubmission.bind(null, s.id)} className="flex items-center gap-3">
+            <form action={reviewSubmission.bind(null, s.id)} className="flex flex-col gap-2">
+              <textarea
+                name="comment"
+                rows={2}
+                maxLength={1000}
+                placeholder="Comment for the student (optional), e.g. Show the formula before substituting."
+                aria-label="Comment for the student"
+                className="w-full rounded-md border border-gray-300 px-2 py-1.5 text-sm"
+              />
+              <div className="flex items-center gap-3">
               <input
                 type="number"
                 name="points"
@@ -174,6 +183,7 @@ export default async function ReviewPage({
               >
                 Reject
               </SubmitButton>
+              </div>
             </form>
             </div>
             </div>

@@ -78,6 +78,7 @@ export default async function StudentSetPage({
             // you are still thinking is pressure, not feedback.
             secondsTaken: submission.secondsTaken,
             photos: submission.photos.map((p) => p.url),
+            teacherComment: submission.teacherComment,
           }
         : null,
       correctAnswerText: submission ? (q.choices.find((c) => c.isCorrect)?.text ?? null) : null,

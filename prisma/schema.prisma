@@ -712,6 +712,8 @@ model Submission {
   reviewedAt DateTime?
   reviewer   User?     @relation("SubmissionReviewer", fields: [reviewerId], references: [id])
   reviewerId String?
+  // What the teacher wrote to the student when marking; shown with the marks.
+  teacherComment String?
 
   // Photos of the student's working, for a PHOTO or BOTH question.
   photos SubmissionPhoto[]
