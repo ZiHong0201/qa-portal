@@ -87,3 +87,66 @@ export async function noteSeen(user: { id: string; name: string; role: string; l
     console.error("lastSeenAt update failed", error);
   }
 }
+
+type SessionRow = { id: string; actorId: string | null; actorRole: string; action: string; createdAt: Date };
+
+/**
+ * Points each student session on the page earned, keyed by the row that
+ * began it. A session begins at a sign-in or a day's first visit and lasts
+ * until the student's next one, or the end of that Malaysian day. It counts
+ * what the student earned themself: quiz marks (by when they answered, so an
+ * answer approved later still counts toward the session it was written in),
+ * quiz bot marks and check-in bonuses - not admin adjustments.
+ */
+export async function pointsPerSession(rows: SessionRow[]): Promise<Map<string, number>> {
+  const starts = rows.filter(
+    (r) => r.actorRole === "STUDENT" && r.actorId && (r.action === "login" || r.action === "visit")
+  );
+  const result = new Map<string, number>();
+  if (starts.length === 0) return result;
+
+  const ids = [...new Set(starts.map((r) => r.actorId as string))];
+  const endOfDay = (at: Date) => new Date(startOfDay(dayKey(at)).getTime() + 24 * 60 * 60_000);
+  const from = new Date(Math.min(...starts.map((r) => r.createdAt.getTime())));
+  const to = new Date(Math.max(...starts.map((r) => endOfDay(r.createdAt).getTime())));
+
+  const [boundaries, submissions, bots, checkIns] = await Promise.all([
+    prisma.activityLog.findMany({
+      where: { actorId: { in: ids }, action: { in: ["login", "visit"] }, createdAt: { gt: from, lt: to } },
+      select: { actorId: true, createdAt: true },
+      orderBy: { createdAt: "asc" },
+    }),
+    prisma.submission.findMany({
+      where: { studentId: { in: ids }, status: { in: ["CORRECT", "APPROVED"] }, createdAt: { gte: from, lt: to } },
+      select: { studentId: true, createdAt: true, pointsAwarded: true },
+    }),
+    prisma.botQuestion.findMany({
+      where: { studentId: { in: ids }, pointsAwarded: { gt: 0 }, answeredAt: { gte: from, lt: to } },
+      select: { studentId: true, answeredAt: true, pointsAwarded: true },
+    }),
+    prisma.checkIn.findMany({
+      where: { studentId: { in: ids }, createdAt: { gte: from, lt: to } },
+      select: { studentId: true, createdAt: true, pointsAwarded: true },
+    }),
+  ]);
+
+  const earned = [
+    ...submissions.map((s) => ({ who: s.studentId, at: s.createdAt, points: s.pointsAwarded })),
+    ...bots.map((b) => ({ who: b.studentId, at: b.answeredAt as Date, points: b.pointsAwarded })),
+    ...checkIns.map((c) => ({ who: c.studentId, at: c.createdAt, points: c.pointsAwarded })),
+  ];
+
+  for (const start of starts) {
+    const who = start.actorId as string;
+    const begin = start.createdAt.getTime();
+    const next = boundaries.find((b) => b.actorId === who && b.createdAt.getTime() > begin);
+    const end = Math.min(next ? next.createdAt.getTime() : Infinity, endOfDay(start.createdAt).getTime());
+    let points = 0;
+    for (const e of earned) {
+      const t = e.at.getTime();
+      if (e.who === who && t >= begin && t < end) points += e.points;
+    }
+    result.set(start.id, points);
+  }
+  return result;
+}

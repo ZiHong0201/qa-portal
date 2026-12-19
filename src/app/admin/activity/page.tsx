@@ -5,6 +5,7 @@ import { isSuperAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { dayKey, startOfDay, weekStartKey, CHECK_IN_TIME_ZONE } from "@/lib/check-in";
 import type { Prisma } from "@/generated/prisma/client";
+import { pointsPerSession } from "@/lib/activity.server";
 
 /**
  * The activity log, for the super admin alone: who signed in, who was on each
@@ -130,6 +131,7 @@ export default async function ActivityPage({
     }),
     prisma.activityLog.findFirst({ orderBy: { createdAt: "asc" }, select: { createdAt: true } }),
   ]);
+  const sessionPoints = await pointsPerSession(rows);
   // Until the log is a week old, "not seen in 7 days" includes everyone who
   // simply has not come back since it started.
   const trackingSince = firstEntry && firstEntry.createdAt > sevenDaysAgo ? firstEntry.createdAt : null;
@@ -249,12 +251,18 @@ export default async function ActivityPage({
               <th className="px-4 py-2 font-medium">When</th>
               <th className="px-4 py-2 font-medium">Who</th>
               <th className="px-4 py-2 font-medium">What</th>
+              <th
+                className="px-4 py-2 text-right font-medium"
+                title="Points a student earned from this sign-in or visit until their next one, or the end of that day: quiz marks, quiz bot marks and check-in bonuses."
+              >
+                Points this session
+              </th>
             </tr>
           </thead>
           <tbody className="divide-y divide-gray-100">
             {rows.length === 0 && (
               <tr>
-                <td colSpan={3} className="px-4 py-8 text-center text-gray-400">
+                <td colSpan={4} className="px-4 py-8 text-center text-gray-400">
                   {filtered
                     ? "Nothing matches these filters."
                     : "Nothing has been recorded yet. Sign-ins, visits and staff changes appear here from now on."}
@@ -278,6 +286,14 @@ export default async function ActivityPage({
                 </td>
                 <td className={`px-4 py-2 ${r.action === "login" || r.action === "visit" ? "text-gray-500" : "text-gray-900"}`}>
                   {r.summary}
+                </td>
+                <td className="whitespace-nowrap px-4 py-2 text-right tabular-nums">
+                  {sessionPoints.has(r.id) &&
+                    (sessionPoints.get(r.id)! > 0 ? (
+                      <span className="font-medium text-green-700">+{sessionPoints.get(r.id)}</span>
+                    ) : (
+                      <span className="text-gray-400">0</span>
+                    ))}
                 </td>
               </tr>
             ))}
