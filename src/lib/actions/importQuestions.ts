@@ -32,7 +32,7 @@ export async function importQuestionsFromFile(
 
   const defaultMarksRaw = Number(formData.get("defaultMarks"));
   const defaultMarks =
-    Number.isFinite(defaultMarksRaw) && defaultMarksRaw > 0 ? Math.round(defaultMarksRaw) : 10;
+    Number.isFinite(defaultMarksRaw) && defaultMarksRaw > 0 ? Math.round(defaultMarksRaw) : 1;
 
   const buffer = Buffer.from(await file.arrayBuffer());
 

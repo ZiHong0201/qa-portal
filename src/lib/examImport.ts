@@ -91,7 +91,7 @@ function parseToolResult(content: unknown[]): ExtractedQuestion[] {
       typeof r.correctIndex === "number" && r.correctIndex >= 0 && r.correctIndex < options.length
         ? r.correctIndex
         : null;
-    const marks = typeof r.marks === "number" && r.marks > 0 ? Math.round(r.marks) : 10;
+    const marks = typeof r.marks === "number" && r.marks > 0 ? Math.round(r.marks) : 1;
     const explanation =
       typeof r.explanation === "string" && r.explanation.trim().length > 0
         ? r.explanation.trim()

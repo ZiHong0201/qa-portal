@@ -131,7 +131,7 @@ export function QuestionForm({
           min={1}
           max={1000}
           required
-          defaultValue={initial?.points ?? 10}
+          defaultValue={initial?.points ?? 1}
           className="w-32 rounded-md border border-gray-300 px-3 py-2"
         />
       </div>
