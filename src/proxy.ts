@@ -10,24 +10,20 @@ import {
   frontDoorOfPath,
   isDoorAppPath,
 } from "@/lib/front-door";
-import {
-  MAINTENANCE_PATH,
-  maintenanceDoor,
-  maintenanceOn,
-  openDuringMaintenance,
-} from "@/lib/maintenance";
+import { MAINTENANCE_PATH, maintenanceDoor, openDuringMaintenance } from "@/lib/maintenance";
+import { getMaintenanceState } from "@/lib/maintenance.server";
 
 /**
  * Maintenance mode (lib/maintenance.ts): everything but the staff side shows
- * the maintenance page. Checked before auth() so that nothing - not even the
- * session check, which reads the database - stands between a visitor and the
- * notice. Null when the request should carry on as usual.
+ * the maintenance page. Checked before auth(), and the switch is read only
+ * when the path is one maintenance would close, so the staff side never waits
+ * on it. Null when the request should carry on as usual.
  */
-function underMaintenance(req: NextRequest): NextResponse | null {
-  if (!maintenanceOn()) return null;
+async function underMaintenance(req: NextRequest): Promise<NextResponse | null> {
   if (isPaymentHost(req.headers.get("host"))) return null;
   const { pathname } = req.nextUrl;
   if (openDuringMaintenance(pathname)) return null;
+  if (!(await getMaintenanceState()).on) return null;
 
   // A form or server action sent from a page that was open before maintenance
   // began: refuse it plainly rather than render a page in its place.
@@ -43,10 +39,10 @@ function underMaintenance(req: NextRequest): NextResponse | null {
   return NextResponse.rewrite(url);
 }
 
-export default function proxy(req: NextRequest, event: NextFetchEvent) {
+export default async function proxy(req: NextRequest, event: NextFetchEvent) {
   // Next calls a proxy with (request, event); auth() is typed for route
   // handlers but passes the event through untouched, as before this wrapper.
-  return underMaintenance(req) ?? withAuth(req, event as unknown as Parameters<typeof withAuth>[1]);
+  return (await underMaintenance(req)) ?? withAuth(req, event as unknown as Parameters<typeof withAuth>[1]);
 }
 
 const withAuth = auth((req) => {

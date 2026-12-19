@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import { cookies } from "next/headers";
 import { BRANDS, type Brand } from "@/lib/brand";
 import { FRONT_DOORS, isFrontDoorSlug } from "@/lib/front-door";
-import { MAINTENANCE_PATH, SESSION_COOKIES, maintenanceOn, maintenanceUntil } from "@/lib/maintenance";
+import { MAINTENANCE_PATH, SESSION_COOKIES, formatMaintenanceUntil } from "@/lib/maintenance";
+import { getMaintenanceState } from "@/lib/maintenance.server";
 import { MaintenanceArt } from "@/components/maintenance-art";
 
 // Shown in place of every student and parent page while maintenance mode is on
-// (lib/maintenance.ts). Reads nothing from the database - no session check,
-// no brand lookup - so it still shows when the database is what is down. The
-// brand comes from the address or the front-door cookie instead.
+// (lib/maintenance.ts). The only database read is the switch, which falls back
+// to its last answer if the database is down - no session check, no brand
+// lookup. The brand comes from the address or the front-door cookie instead.
 
 export const metadata: Metadata = {
   title: "Under maintenance · 系统维护中",
@@ -25,13 +26,13 @@ export default async function MaintenancePage({
 }: {
   searchParams: Promise<{ door?: string }>;
 }) {
-  const [{ door }, jar] = await Promise.all([searchParams, cookies()]);
+  const [{ door }, jar, state] = await Promise.all([searchParams, cookies(), getMaintenanceState()]);
   const { slug, brand, path } = brandOfDoor(door);
   // Signed in, as far as a cookie can tell without asking the database: enough
   // to decide whether to offer the log-out button.
   const signedIn = jar.getAll().some((c) => SESSION_COOKIES.some((name) => c.name.startsWith(name)));
-  const until = maintenanceUntil();
-  const on = maintenanceOn();
+  const until = formatMaintenanceUntil(state.until);
+  const on = state.on;
 
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-b from-sky-50 to-white px-5 py-10">

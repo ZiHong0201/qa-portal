@@ -2,15 +2,19 @@
 // see the maintenance page instead of the portal; staff still reach /admin
 // through their own login (/mrtan/admin, /yhidealacademy/admin).
 //
-// Switched with environment variables in Vercel, then a redeploy (Vercel
-// gives a deployment the variables it had when it was built):
-//   MAINTENANCE_MODE=on              turns it on; remove it, or set "off", to end it
-//   MAINTENANCE_UNTIL=12 Dec, 11pm   optional: when the portal is expected back,
-//                                    shown on the page exactly as written
+// Switched by the super admin on the Master data page, which saves it in
+// PortalSetting - no commit or redeploy. Either straight away, or for a one-off
+// window (a start and end in Malaysian time) that opens and closes by itself.
+// Read by maintenance.server.ts.
 //
-// Decided in the proxy before anything signs the visitor in, and the page
-// itself reads nothing from the database, so the notice still shows when the
-// database is the thing being worked on.
+// The Vercel variables still work, as the way to turn it on when the database
+// itself is what is being worked on (they need a redeploy, since Vercel gives
+// a deployment the variables it had when it was built):
+//   MAINTENANCE_MODE=on              forces it on, whatever the switch says
+//   MAINTENANCE_UNTIL=12 Dec, 11pm   when the portal is expected back, shown
+//                                    while MAINTENANCE_MODE forces it on
+//
+// Decided in the proxy before anything signs the visitor in.
 
 import { FRONT_DOORS, type FrontDoorSlug, isFrontDoorSlug } from "@/lib/front-door";
 
@@ -19,8 +23,41 @@ export const MAINTENANCE_PATH = "/maintenance";
 /** The session cookies (and their .0, .1... chunks), as Auth.js names them. */
 export const SESSION_COOKIES = ["authjs.session-token", "__Secure-authjs.session-token"];
 
-export function maintenanceOn(): boolean {
-  return ["on", "1", "true", "yes"].includes((process.env.MAINTENANCE_MODE ?? "").trim().toLowerCase());
+/** The PortalSetting keys: "on" or "off", and the expected-back text. */
+export const MAINTENANCE_MODE_KEY = "maintenanceMode";
+export const MAINTENANCE_UNTIL_KEY = "maintenanceUntil";
+/** A one-off window, as ISO instants: on from start until end, by itself. */
+export const MAINTENANCE_START_KEY = "maintenanceStart";
+export const MAINTENANCE_END_KEY = "maintenanceEnd";
+
+const MY_OFFSET_MS = 8 * 60 * 60 * 1000;
+
+/** A datetime-local value ("2026-12-22T23:00") read as Malaysian time; null if not one. */
+export function parseMalaysianLocal(value: string | null | undefined): Date | null {
+  const m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/.exec((value ?? "").trim());
+  if (!m) return null;
+  const [y, mo, d, h, mi] = m.slice(1).map(Number);
+  const date = new Date(Date.UTC(y, mo - 1, d, h, mi) - MY_OFFSET_MS);
+  return Number.isNaN(date.getTime()) ? null : date;
+}
+
+/** A moment as Malaysian datetime-local text, for an input's value. */
+export function toMalaysianLocal(date: Date): string {
+  return new Date(date.getTime() + MY_OFFSET_MS).toISOString().slice(0, 16);
+}
+
+/** A moment as YYYYMMDDHHmm in Malaysian time, which formatMaintenanceUntil shows as a date. */
+export function toMaintenanceUntil(date: Date): string {
+  return toMalaysianLocal(date).replace(/\D/g, "");
+}
+
+export function switchedOn(value: string | null | undefined): boolean {
+  return ["on", "1", "true", "yes"].includes((value ?? "").trim().toLowerCase());
+}
+
+/** Whether the Vercel variable forces maintenance on, whatever the switch says. */
+export function forcedOnByEnv(): boolean {
+  return switchedOn(process.env.MAINTENANCE_MODE);
 }
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -28,12 +65,12 @@ const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "
 /**
  * When the portal is expected back, in English and Chinese; null if not given.
  *
- * MAINTENANCE_UNTIL may be a Malaysian time written YYYYMMDDHHmm
- * (202612142359 is 14 Dec 2026, 11:59 pm), which is shown as a date in each
- * language. Anything else is shown exactly as written, in both.
+ * It may be a Malaysian time written YYYYMMDDHHmm (202612142359 is
+ * 14 Dec 2026, 11:59 pm), which is shown as a date in each language.
+ * Anything else is shown exactly as written, in both.
  */
-export function maintenanceUntil(): { en: string; zh: string } | null {
-  const until = process.env.MAINTENANCE_UNTIL?.trim();
+export function formatMaintenanceUntil(raw: string | null | undefined): { en: string; zh: string } | null {
+  const until = raw?.trim();
   if (!until) return null;
   const m = /^(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})$/.exec(until);
   if (!m) return { en: until, zh: until };

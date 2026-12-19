@@ -15,12 +15,16 @@ import { CentreName } from "./centre-row";
 import { SubmitButton } from "@/components/submit-button";
 import { switchMinigame } from "@/lib/actions/minigame";
 import { isMinigameEnabled } from "@/lib/minigame.server";
+import { cancelMaintenanceWindow, switchMaintenance } from "@/lib/actions/maintenance";
+import { getMaintenanceState } from "@/lib/maintenance.server";
+import { formatMaintenanceUntil, toMaintenanceUntil, toMalaysianLocal } from "@/lib/maintenance";
+import { MaintenanceScheduleForm } from "./maintenance-schedule-form";
 
 export default async function MasterDataPage() {
   // Checked here as well as in the layout: Next renders the two side by side,
   // so the layout's redirect alone would still send this page's data along.
   if (!(await isSuperAdmin(await auth()))) redirect("/admin");
-  const [grades, subjects, centres, gameOn] = await Promise.all([
+  const [grades, subjects, centres, gameOn, maintenance] = await Promise.all([
     prisma.grade.findMany({ orderBy: [{ order: "asc" }, { name: "asc" }] }),
     prisma.subject.findMany({ orderBy: { name: "asc" } }),
     prisma.centre.findMany({
@@ -32,7 +36,9 @@ export default async function MasterDataPage() {
       },
     }),
     isMinigameEnabled(),
+    getMaintenanceState(),
   ]);
+  const backAt = formatMaintenanceUntil(maintenance.until);
 
   const [setGradeCounts, studentGradeCounts, setSubjectCounts, studentSubjectCounts] =
     await Promise.all([
@@ -60,6 +66,94 @@ export default async function MasterDataPage() {
         Manage the grades, subjects and centres available when creating question sets and student
         accounts.
       </p>
+
+      <div
+        className={`mb-3 rounded-lg border p-4 ${
+          maintenance.on ? "border-amber-300 bg-amber-50" : "border-gray-200 bg-white"
+        }`}
+      >
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <p className="text-sm font-medium text-gray-800">
+            Maintenance mode is{" "}
+            <span className={maintenance.on ? "text-amber-700" : "text-gray-500"}>
+              {maintenance.on ? "on" : "off"}
+            </span>
+            {maintenance.on && backAt && <span className="font-normal text-gray-600"> · back {backAt.en}</span>}
+          </p>
+          <p className="mt-1 text-xs text-gray-500">
+            {maintenance.forcedByEnv
+              ? "Forced on by the MAINTENANCE_MODE variable in Vercel. Remove it there and redeploy to end it."
+              : maintenance.on
+                ? `Students and parents at every centre see the maintenance page${
+                    maintenance.inWindow && !maintenance.switchOn ? " until the scheduled window ends" : ""
+                  }. Staff can still use /admin.`
+                : "Turning it on shows every centre's students and parents the maintenance page, within about 20 seconds."}
+          </p>
+        </div>
+        {!maintenance.forcedByEnv &&
+          (maintenance.switchOn ? (
+            <form action={switchMaintenance.bind(null, false)}>
+              <SubmitButton
+                pendingText="Saving…"
+                className="rounded-md bg-sky-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-sky-700"
+              >
+                Turn off
+              </SubmitButton>
+            </form>
+          ) : (
+            <form action={switchMaintenance.bind(null, true)} className="flex flex-wrap items-center gap-2">
+              <input
+                name="until"
+                maxLength={60}
+                placeholder="Back at (optional), e.g. 202612222330"
+                className="w-64 rounded-md border border-gray-300 px-2 py-1.5 text-xs"
+              />
+              <SubmitButton
+                pendingText="Saving…"
+                className="rounded-md border border-amber-400 bg-amber-100 px-3 py-1.5 text-xs font-medium text-amber-900 hover:bg-amber-200"
+              >
+                Turn on
+              </SubmitButton>
+            </form>
+          ))}
+      </div>
+      {!maintenance.forcedByEnv && (
+        <div className="mt-4 border-t border-gray-200 pt-3">
+          <p className="mb-2 text-xs font-medium text-gray-700">
+            Scheduled window (Malaysian time)
+            {maintenance.window && (
+              <span className="font-normal text-gray-500">
+                {" "}
+                · {maintenance.inWindow ? "on now, " : ""}
+                {formatMaintenanceUntil(toMaintenanceUntil(maintenance.window.start))?.en} to{" "}
+                {formatMaintenanceUntil(toMaintenanceUntil(maintenance.window.end))?.en}
+              </span>
+            )}
+          </p>
+          <div className="flex flex-wrap items-end gap-3">
+            <MaintenanceScheduleForm
+              start={maintenance.window ? toMalaysianLocal(maintenance.window.start) : undefined}
+              end={maintenance.window ? toMalaysianLocal(maintenance.window.end) : undefined}
+            />
+            {maintenance.window && (
+              <form action={cancelMaintenanceWindow}>
+                <SubmitButton
+                  pendingText="Saving…"
+                  className="rounded-md px-2 py-1.5 text-xs font-medium text-red-600 hover:underline"
+                >
+                  {maintenance.inWindow ? "End now" : "Cancel schedule"}
+                </SubmitButton>
+              </form>
+            )}
+          </div>
+          <p className="mt-2 text-xs text-gray-500">
+            Maintenance turns on and off by itself at these times. The end time is shown on the
+            maintenance page as when the portal is back.
+          </p>
+        </div>
+      )}
+      </div>
 
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-gray-200 bg-white p-4">
         <div>
