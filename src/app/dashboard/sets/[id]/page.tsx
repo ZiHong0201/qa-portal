@@ -7,6 +7,7 @@ import { getUiLang } from "@/lib/i18n.server";
 import { setsText } from "@/lib/text/sets";
 import { FlashcardDeck, type FlashcardQuestion } from "./flashcard-deck";
 import { viewerBase } from "@/lib/front-door.server";
+import { parseExamPaper } from "@/lib/exam-paper";
 
 export default async function StudentSetPage({
   params,
@@ -87,13 +88,26 @@ export default async function StudentSetPage({
     };
   });
 
+  // Back to the list this set sits in: its subject, paper and Bahagian.
+  const paper = parseExamPaper(set.paper);
+  const backQuery = new URLSearchParams({
+    subject: set.subject,
+    ...(paper === "P1" && { paper: "P1" }),
+    ...(paper && paper !== "P1" && { paper: "P2", section: paper.slice(2) }),
+  }).toString();
+  const backLabel = !paper
+    ? t.allSubjectSets(set.subject)
+    : paper === "P1"
+      ? `${set.subject} · ${t.paper1}`
+      : `${set.subject} · ${t.paper2} · ${t.section(paper.slice(2))}`;
+
   return (
     <div className="mx-auto max-w-2xl rounded-2xl border border-sky-100 bg-gradient-to-b from-sky-50 to-white p-6 shadow-sm">
       <Link
-        href={`${base}/dashboard/sets?subject=${encodeURIComponent(set.subject)}`}
+        href={`${base}/dashboard/sets?${backQuery}`}
         className="text-sm font-medium text-sky-600 hover:text-sky-800 hover:underline"
       >
-        &larr; {t.allSubjectSets(set.subject)}
+        &larr; {backLabel}
       </Link>
       <h1 className="mt-2 mb-1 text-2xl font-bold text-sky-950">{set.title}</h1>
       {set.description && <p className="mb-4 text-sky-700/80">{set.description}</p>}

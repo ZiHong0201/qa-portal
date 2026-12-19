@@ -37,6 +37,18 @@ export const setsText = defineText({
     noSets: (grade: string, subjects: string) =>
       `No question sets yet for ${grade} ${subjects}. Check back soon.`,
     notReleasedBadge: "🔒 Not released yet",
+    mySets: "My sets",
+    continueTitle: "Continue",
+    subjectsTitle: "Subjects",
+    setsDone: (done: number, total: number) => `${done}/${total} done`,
+    setsCount: (done: number, total: number) => `${done} / ${total} sets`,
+    startBadge: "Start",
+    soonBadge: "Soon",
+    paper1: "Paper 1",
+    paper2: "Paper 2",
+    mcq: "MCQ",
+    subjective: "Subjective",
+    section: (s: string) => `Bahagian ${s}`,
 
     // One set
     allSubjectSets: (subject: string) => `All ${subject} sets`,
@@ -131,6 +143,18 @@ export const setsText = defineText({
     noSets: (grade: string, subjects: string) =>
       `${grade} ${subjects} 暂时还没有练习，请迟些再来看看。`,
     notReleasedBadge: "🔒 尚未开放",
+    mySets: "我的练习",
+    continueTitle: "继续",
+    subjectsTitle: "科目",
+    setsDone: (done: number, total: number) => `已完成 ${done}/${total}`,
+    setsCount: (done: number, total: number) => `${done} / ${total} 套`,
+    startBadge: "开始",
+    soonBadge: "即将开放",
+    paper1: "试卷一",
+    paper2: "试卷二",
+    mcq: "选择题",
+    subjective: "主观题",
+    section: (s: string) => `Bahagian ${s}`,
 
     // One set
     allSubjectSets: (subject: string) => `所有 ${subject} 练习`,
