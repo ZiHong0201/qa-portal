@@ -70,6 +70,14 @@ html[data-theme="dark"] .to-white {
   --font-mono: var(--font-geist-mono);
 }
 
+/* A soft sky flash on every tapped link and button on phones, instead of the
+   browser's grey box or (on some Androids) nothing, so a tap feels taken. */
+a,
+button,
+[role="button"] {
+  -webkit-tap-highlight-color: rgb(14 165 233 / 0.18);
+}
+
 body {
   background: var(--background);
   color: var(--foreground);

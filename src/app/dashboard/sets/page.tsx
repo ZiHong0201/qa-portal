@@ -6,6 +6,8 @@ import { getUiLang } from "@/lib/i18n.server";
 import { setsText } from "@/lib/text/sets";
 import { viewerBase } from "@/lib/front-door.server";
 import { parseExamPaper, type ExamPaper } from "@/lib/exam-paper";
+import { PressFeedback } from "@/components/press-feedback";
+import { PRESSABLE } from "@/lib/pressable";
 
 // The student's sets, one step at a time: subject, then paper (Paper 1 or
 // Paper 2), then for Paper 2 its Bahagian. Each step is its own address
@@ -146,8 +148,9 @@ export default async function StudentSetsPage({
                 <li key={r.id}>
                   <Link
                     href={`${base}/dashboard/sets/${r.id}`}
-                    className="flex items-center justify-between gap-3 rounded-xl border border-sky-200 bg-sky-50 px-4 py-3 hover:border-sky-300"
+                    className={`${PRESSABLE} flex items-center justify-between gap-3 rounded-xl border border-sky-200 bg-sky-50 px-4 py-3 hover:border-sky-300`}
                   >
+                    <PressFeedback />
                     <span className="min-w-0">
                       <span className="block truncate font-medium text-sky-900">{r.title}</span>
                       <span className="block text-xs text-sky-700">
@@ -174,8 +177,9 @@ export default async function StudentSetsPage({
               <Link
                 key={name}
                 href={href({ subject: name })}
-                className={`rounded-xl border border-gray-200 bg-white p-4 ${theme.ring}`}
+                className={`${PRESSABLE} block rounded-xl border border-gray-200 bg-white p-4 ${theme.ring}`}
               >
+                <PressFeedback />
                 <span className={`mb-2 block h-1.5 w-8 rounded-full ${theme.bar}`} aria-hidden="true" />
                 <span className="block font-semibold text-gray-900">{name}</span>
                 <span className="block text-xs text-gray-500">{t.setsDone(done, mine.length)}</span>
@@ -212,8 +216,9 @@ export default async function StudentSetsPage({
         <Link
           key={p}
           href={href({ subject, paper: p })}
-          className={`block rounded-2xl border border-gray-200 bg-white p-5 ${theme.ring}`}
+          className={`${PRESSABLE} block rounded-2xl border border-gray-200 bg-white p-5 ${theme.ring}`}
         >
+          <PressFeedback />
           <span className="flex items-baseline justify-between gap-3">
             <span className="text-2xl font-bold text-gray-900">{paperName(p)}</span>
             <span className="text-sm text-gray-500">{p === "P1" ? t.mcq : t.subjective}</span>
@@ -240,8 +245,9 @@ export default async function StudentSetsPage({
         {others > 0 && (
           <Link
             href={href({ subject, paper: "other" })}
-            className="mt-3 flex items-center justify-between rounded-xl border border-gray-200 bg-white px-4 py-3 text-gray-600 hover:bg-gray-50"
+            className={`${PRESSABLE} mt-3 flex items-center justify-between rounded-xl border border-gray-200 bg-white px-4 py-3 text-gray-600 hover:bg-gray-50`}
           >
+            <PressFeedback />
             <span>{t.otherSets}</span>
             <span className="text-sm text-gray-400">{others} ›</span>
           </Link>
@@ -274,10 +280,11 @@ export default async function StudentSetsPage({
               href={href({ subject, paper, section: s })}
               replace
               aria-current={s === section ? "page" : undefined}
-              className={`rounded-lg py-2 font-medium ${
+              className={`${PRESSABLE} rounded-lg py-2 font-medium ${
                 s === section ? "bg-white text-sky-900 shadow-sm" : "text-gray-500 hover:text-gray-800"
               }`}
             >
+              <PressFeedback />
               {t.section(s)}
             </Link>
           ))}
@@ -353,8 +360,9 @@ function SetRow({
     <li>
       <Link
         href={`${base}/dashboard/sets/${r.id}`}
-        className="flex items-center justify-between gap-3 rounded-xl border border-gray-200 bg-white px-4 py-3 hover:border-sky-300"
+        className={`${PRESSABLE} flex items-center justify-between gap-3 rounded-xl border border-gray-200 bg-white px-4 py-3 hover:border-sky-300`}
       >
+        <PressFeedback />
         <span className="min-w-0 flex-1">
           <span className="line-clamp-2 block font-medium text-gray-900">{r.title}</span>
           {r.state === "progress" && (
