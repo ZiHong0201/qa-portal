@@ -3,6 +3,7 @@ import { auth } from "@/auth";
 import { centreKeptWithin, feedbackWithin, isAdmin, studentsIn, visibleCentreIds } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { unreadFeedbackCount } from "@/lib/feedback.server";
+import { getPointsDistributed } from "@/lib/points";
 
 export default async function AdminHome() {
   // Teachers share this page. They see the same teaching figures and lose the
@@ -34,6 +35,7 @@ export default async function AdminHome() {
     catalogueCount,
     liveNoticeCount,
     unreadFeedback,
+    points,
   ] = await Promise.all([
     prisma.user.count({ where: students }),
     prisma.questionSet.count(),
@@ -46,6 +48,8 @@ export default async function AdminHome() {
     ]).then(([a, p]) => a + p),
     // Not counted for a teacher, who has no card to show it on.
     admin ? unreadFeedbackCount(feedbackWithin(visible)) : 0,
+    // The points economy is the admin's to run, like the gifts it pays for.
+    admin ? getPointsDistributed(visible) : null,
   ]);
 
   return (
@@ -80,6 +84,24 @@ export default async function AdminHome() {
           </>
         )}
       </div>
+      {points && (
+        <section className="mt-8">
+          <h2 className="mb-3 text-lg font-semibold">Points</h2>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+            <StatCard label="Distributed to students" value={points.given} />
+            <StatCard label="Spent" value={points.spent} />
+            <StatCard label="Still in balances" value={points.held} />
+          </div>
+          <dl className="mt-3 grid grid-cols-1 gap-x-6 gap-y-1 text-sm text-gray-600 sm:grid-cols-3">
+            <PointsLine label="Quiz marks" value={points.quizMarks} />
+            <PointsLine label="Quiz bot marks" value={points.botMarks} />
+            <PointsLine label="Check-in bonuses" value={points.checkInBonus} />
+            <PointsLine label="Adjustments & quests" value={points.adjustments} />
+            <PointsLine label="Gift exchanges" value={points.redeemed} />
+            <PointsLine label="Recordings watched" value={points.recordings} />
+          </dl>
+        </section>
+      )}
       <div className="mt-8 flex flex-wrap gap-2">
         <Link
           href="/admin/sets/new"
@@ -106,6 +128,15 @@ export default async function AdminHome() {
   );
 }
 
+function PointsLine({ label, value }: { label: string; value: number }) {
+  return (
+    <div className="flex justify-between gap-2">
+      <dt>{label}</dt>
+      <dd className="font-medium text-gray-900">{value.toLocaleString("en-MY")}</dd>
+    </div>
+  );
+}
+
 function StatCard({
   label,
   value,
@@ -122,7 +153,7 @@ function StatCard({
       }`}
     >
       <p className="text-xs font-medium text-gray-500">{label}</p>
-      <p className="mt-0.5 text-2xl font-bold text-sky-900">{value}</p>
+      <p className="mt-0.5 text-2xl font-bold text-sky-900">{value.toLocaleString("en-MY")}</p>
     </div>
   );
 }

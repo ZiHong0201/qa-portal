@@ -229,3 +229,64 @@ export const getStudentNav = cache(
     };
   }
 );
+
+export type PointsDistributed = {
+  /** Marks from quizzes answered correctly or approved by a teacher. */
+  quizMarks: number;
+  botMarks: number;
+  checkInBonus: number;
+  /** Manual admin credits and deductions, class quest rewards included. */
+  adjustments: number;
+  /** Everything above: the points students have been given in all. */
+  given: number;
+  /** Gift exchanges not rejected, and class recordings watched. */
+  redeemed: number;
+  recordings: number;
+  spent: number;
+  /** Given minus spent: points still sitting in students' balances. */
+  held: number;
+};
+
+/**
+ * The portal's points economy in total, for the students of the given centres
+ * (null: every centre). The same sums as a single student's balance above, in
+ * one round trip for the same reason.
+ */
+export async function getPointsDistributed(visible: string[] | null): Promise<PointsDistributed> {
+  const zero: PointsDistributed = {
+    quizMarks: 0, botMarks: 0, checkInBonus: 0, adjustments: 0, given: 0,
+    redeemed: 0, recordings: 0, spent: 0, held: 0,
+  };
+  if (visible !== null && visible.length === 0) return zero;
+  const everyCentre = visible === null ? 1 : 0;
+  const centres = JSON.stringify(visible ?? []);
+  const rows = await prisma.$queryRaw<Record<string, number | bigint | null>[]>`
+    WITH s AS (
+      SELECT id FROM User WHERE role = 'STUDENT'
+        AND (${everyCentre} = 1 OR centreId IN (SELECT value FROM json_each(${centres})))
+    )
+    SELECT
+      (SELECT COALESCE(SUM(pointsAwarded), 0) FROM Submission
+        WHERE studentId IN s AND status IN ('CORRECT', 'APPROVED')) AS quizMarks,
+      (SELECT COALESCE(SUM(pointsAwarded), 0) FROM BotQuestion WHERE studentId IN s) AS botMarks,
+      (SELECT COALESCE(SUM(pointsAwarded), 0) FROM CheckIn WHERE studentId IN s) AS checkInBonus,
+      (SELECT COALESCE(SUM(amount), 0) FROM PointAdjustment WHERE studentId IN s) AS adjustments,
+      (SELECT COALESCE(SUM(cost), 0) FROM Redemption
+        WHERE studentId IN s AND rejectedAt IS NULL) AS redeemed,
+      (SELECT COALESCE(SUM(cost), 0) FROM RecordingPurchase WHERE studentId IN s) AS recordings
+  `;
+  const r = rows[0];
+  if (!r) return zero;
+  const quizMarks = n(r.quizMarks);
+  const botMarks = n(r.botMarks);
+  const checkInBonus = n(r.checkInBonus);
+  const adjustments = n(r.adjustments);
+  const redeemed = n(r.redeemed);
+  const recordings = n(r.recordings);
+  const given = quizMarks + botMarks + checkInBonus + adjustments;
+  const spent = redeemed + recordings;
+  return {
+    quizMarks, botMarks, checkInBonus, adjustments, given,
+    redeemed, recordings, spent, held: given - spent,
+  };
+}
