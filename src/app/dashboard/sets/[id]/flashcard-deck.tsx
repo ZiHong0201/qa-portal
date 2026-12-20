@@ -178,12 +178,6 @@ export function FlashcardDeck({
   });
   const [justCompleted, setJustCompleted] = useState(false);
   const [showCelebration, setShowCelebration] = useState(false);
-  const [leaving, setLeaving] = useState(false);
-  // The id of the card that was just answered correctly, and so should slide
-  // on by itself. Holding the id rather than a boolean means revisiting an
-  // answered card with Previous never re-triggers the advance - the student
-  // can go back and reread the explanation for as long as they like.
-  const [autoAdvanceId, setAutoAdvanceId] = useState<string | null>(null);
   // True while an answer is being submitted; navigation is held until it
   // lands, so the result can never be stranded on the server (see AnswerForm).
   const [submitting, setSubmitting] = useState(false);
@@ -207,24 +201,6 @@ export function FlashcardDeck({
     setHint(q.hints.length > 0 ? { questionId: q.id, hints: q.hints } : null);
     return () => setHint(null);
   }, [q.id, q.hints, setHint]);
-
-  // Only a card just answered correctly advances on its own. A wrong answer
-  // stays put so the student can read why, and moves on when they press Next.
-  useEffect(() => {
-    if (autoAdvanceId !== q.id || safeIndex >= total - 1) return;
-    const advanceDelay = 1400;
-    const fadeDuration = 220;
-    const startFade = setTimeout(() => setLeaving(true), advanceDelay);
-    const advance = setTimeout(() => {
-      setIndex((i) => Math.min(total - 1, i + 1));
-      setLeaving(false);
-      setAutoAdvanceId(null);
-    }, advanceDelay + fadeDuration);
-    return () => {
-      clearTimeout(startFade);
-      clearTimeout(advance);
-    };
-  }, [autoAdvanceId, q.id, safeIndex, total]);
 
   // Hold the overlay back for a beat so the student reads the result of the
   // answer that finished the set before the curtain comes down on it.
@@ -258,8 +234,8 @@ export function FlashcardDeck({
     );
     setCards(next);
 
-    // Correct answers carry straight on; a wrong one waits for the student.
-    if (isCorrect(result.status)) setAutoAdvanceId(questionId);
+    // Right or wrong, the card stays put with its result and explanation
+    // showing until the student presses Next themselves.
 
     const wasComplete = cards.every((c) => c.submission);
     const nowComplete = next.every((c) => c.submission);
@@ -296,9 +272,7 @@ export function FlashcardDeck({
 
       <div
         key={q.id}
-        className={`rounded-xl border border-sky-100 bg-white p-4 shadow-sm transition-opacity duration-200 ease-in ${
-          leaving ? "opacity-0" : "animate-card-enter opacity-100"
-        }`}
+        className="animate-card-enter rounded-xl border border-sky-100 bg-white p-4 opacity-100 shadow-sm"
       >
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
           <span className="inline-flex items-center gap-1 whitespace-nowrap rounded-full bg-sky-50 px-2.5 py-0.5 text-xs font-semibold text-sky-700">
@@ -406,7 +380,7 @@ export function FlashcardDeck({
                   {view.correctAnswerText ? <ChoiceText text={view.correctAnswerText} /> : "—"}
                 </div>
                 {view.explanation && <QuestionText text={view.explanation} className="mt-1" />}
-                {!isCorrect(submission.status) && safeIndex < total - 1 && (
+                {safeIndex < total - 1 && (
                   <p className="mt-2 text-xs font-medium text-sky-600">
                     {t.takeYourTime}
                   </p>
@@ -448,10 +422,6 @@ export function FlashcardDeck({
         <button
           type="button"
           onClick={() => {
-            setLeaving(false);
-            // Cancels any advance still pending on the card being left, so
-            // stepping back doesn't get yanked forward a moment later.
-            setAutoAdvanceId(null);
             setIndex((i) => Math.max(0, i - 1));
           }}
           disabled={safeIndex === 0 || submitting}
@@ -462,8 +432,6 @@ export function FlashcardDeck({
         <button
           type="button"
           onClick={() => {
-            setLeaving(false);
-            setAutoAdvanceId(null);
             setIndex((i) => Math.min(total - 1, i + 1));
           }}
           disabled={safeIndex === total - 1 || !submission || submitting}
