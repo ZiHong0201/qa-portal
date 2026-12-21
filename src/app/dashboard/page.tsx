@@ -20,6 +20,7 @@ import { getLiveAnnouncements, type LiveAnnouncement } from "@/lib/announcements
 import { getStudentTimetable } from "@/lib/timetable.server";
 import { formatTime, upcomingOrder, WEEKDAYS_SHORT, type TimetableSlot } from "@/lib/timetable";
 import type { UiLang } from "@/lib/i18n";
+import { markedText } from "@/lib/text/marked";
 
 type SubjectSummary = {
   subject: string;
@@ -55,11 +56,15 @@ export default async function DashboardPage() {
     />
   );
   const banner = nav.feedbackEnabled && <FeedbackBanner text={t.feedbackBanner} base={base} />;
+  // Above everything, the wallet included: the one thing on this page that
+  // is about work the student already handed in.
+  const marked = nav.newMarks > 0 && <MarkedBanner count={nav.newMarks} base={base} lang={lang} />;
   const subjectNames = (student?.subjects.map((s) => s.subject) ?? []).sort();
 
   if (!student?.grade || subjectNames.length === 0) {
     return (
       <div className="flex flex-col gap-6">
+        {marked}
         {launcher}
         {banner}
         <div className="rounded-2xl border border-sky-100 bg-white p-8 text-center">
@@ -150,6 +155,7 @@ export default async function DashboardPage() {
 
   return (
     <div className="flex flex-col gap-6">
+      {marked}
       {launcher}
 
       {/* On a computer: learning down the main column, and a rail beside it
@@ -265,6 +271,31 @@ export default async function DashboardPage() {
 }
 
 /** The way in to /dashboard/feedback, first thing on the home page. */
+/** "Your teacher has marked N of your answers", leading to the marks. */
+function MarkedBanner({ count, base, lang }: { count: number; base: string; lang: UiLang }) {
+  const t = markedText[lang];
+  return (
+    <Link
+      href={`${base}/dashboard/marked`}
+      className="flex items-center gap-3 rounded-2xl border-2 border-red-300 bg-red-50 px-4 py-3 shadow-sm transition-colors hover:bg-red-100"
+    >
+      <span className="relative text-2xl" aria-hidden>
+        📝
+        <span className="absolute -top-1 -right-2 inline-flex min-w-[1.25rem] items-center justify-center rounded-full bg-red-600 px-1 text-[11px] leading-5 font-bold text-white">
+          {count > 99 ? "99+" : count}
+        </span>
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block font-bold text-red-900">{t.bannerTitle(count)}</span>
+        <span className="block text-sm text-red-700">{t.bannerAction}</span>
+      </span>
+      <span className="shrink-0 text-red-700" aria-hidden="true">
+        →
+      </span>
+    </Link>
+  );
+}
+
 function FeedbackBanner({ text, base }: { text: string; base: string }) {
   return (
     <Link

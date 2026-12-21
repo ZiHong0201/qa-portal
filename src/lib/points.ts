@@ -67,6 +67,8 @@ type BalanceRow = {
   mustChangePassword?: number | bigint | boolean | null;
   // The latest check-in, as "day|streak", for the streak shown in the bar.
   lastCheckIn?: string | null;
+  // Written answers a teacher has marked that the student has not opened yet.
+  newMarks?: number | bigint | null;
 };
 
 const n = (v: number | bigint | null | undefined) => Number(v ?? 0);
@@ -109,6 +111,8 @@ async function balanceRow(
         WHERE centreId = (SELECT centreId FROM User WHERE id = ${studentId}) AND enabled = 1) AS hasRecordings,
       (SELECT day || '|' || streak FROM CheckIn
         WHERE studentId = ${studentId} ORDER BY day DESC LIMIT 1) AS lastCheckIn,
+      (SELECT COUNT(*) FROM Submission
+        WHERE studentId = ${studentId} AND markUnseen = 1) AS newMarks,
       p.element AS petElement,
       p.name AS petName,
       p.rare AS petRare,
@@ -211,6 +215,8 @@ export const getStudentNav = cache(
     mustChangePassword: boolean;
     /** Check-in days in a row, still alive today; 0 once a day is missed. */
     checkInStreak: number;
+    /** Marked written answers the student has not opened yet. */
+    newMarks: number;
   }> => {
     const row = await balanceRow(studentId);
     return {
@@ -218,6 +224,7 @@ export const getStudentNav = cache(
       centreId: row.centreId ?? null,
       mustChangePassword: !!Number(row.mustChangePassword ?? 0),
       checkInStreak: liveStreak(row.lastCheckIn),
+      newMarks: n(row.newMarks),
       pet: petLookOf(row),
       // Open unless an admin closed it, as isFeedbackEnabled reads it.
       feedbackEnabled: row.feedbackSetting !== "false",

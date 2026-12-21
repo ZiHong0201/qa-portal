@@ -3,13 +3,15 @@ import { auth, signOut } from "@/auth";
 import { getStudentNav } from "@/lib/points";
 import { canManageRecordings } from "@/lib/recordings.server";
 import { SubmitButton } from "@/components/submit-button";
-import { NavDrawer, type NavLink } from "@/components/nav-drawer";
+import { CountBadge, NavDrawer, type NavLink } from "@/components/nav-drawer";
 import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { shellText } from "@/lib/text/shell";
 import { BRANDS, hasIntroTour } from "@/lib/brand";
 import { brandForCentreId, brandForParent, brandForStaff, staffLoginPath } from "@/lib/brand.server";
-import { isSuperAdmin } from "@/lib/permissions";
+import { currentVisibleStudentsWhere, isSuperAdmin } from "@/lib/permissions";
+import { prisma } from "@/lib/prisma";
+import { MarkedChip } from "@/components/marked-badge";
 import { viewerBase } from "@/lib/front-door.server";
 import { getTheme } from "@/lib/theme.server";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -84,6 +86,8 @@ export async function Nav() {
 
   let balance: number | null = null;
   let streak = 0;
+  // A student's marked answers they have not opened yet: the red chip.
+  let newMarks = 0;
   // A student's pages in their three menus; null for staff and parents,
   // who keep the plain row of links.
   let groups: StudentNavGroup[] | null = null;
@@ -118,6 +122,7 @@ export async function Nav() {
     const nav = await getStudentNav(session.user.id);
     balance = nav.balance.balance;
     streak = nav.checkInStreak;
+    newMarks = nav.newMarks;
     brand = await brandForCentreId(nav.centreId);
     groups = studentNavGroups(t, base, nav);
     tour = hasIntroTour(brand);
@@ -139,6 +144,17 @@ export async function Nav() {
     links = [...links, { href: `${base}/dashboard/pet`, label: t.myPet }];
     // The daily game, once the super admin has switched it on.
     if (nav.minigameEnabled) links = [...links, { href: `${base}/dashboard/game`, label: t.dailyGame }];
+  }
+
+  // Staff: answers waiting to be marked, as a red count on the Review link.
+  // The same students the Review page lists, so the two always agree.
+  if (isStaff) {
+    const pending = await prisma.submission.count({
+      where: { status: "PENDING", student: await currentVisibleStudentsWhere() },
+    });
+    if (pending > 0) {
+      links = links.map((l) => (l.href === "/admin/review" ? { ...l, badge: pending } : l));
+    }
   }
 
   // Everyone can change their own password; on a phone it is in the menu.
@@ -202,7 +218,12 @@ export async function Nav() {
 
         {/* Phone, students: the Day / Night switch, so the bar stays one tidy
           row. Their points are on the home wallet card and the account sheet. */}
-        {balance !== null && <ThemeToggle initial={theme} className="ml-auto md:hidden" />}
+        {groups && newMarks > 0 && (
+          <MarkedChip count={newMarks} href={`${base}/dashboard/marked`} className="ml-auto md:hidden" />
+        )}
+        {balance !== null && (
+          <ThemeToggle initial={theme} className={`md:hidden ${groups && newMarks > 0 ? "" : "ml-auto"}`} />
+        )}
         {/* Phone: the language switch sits at the right end of the bar. */}
         {!isStaff && <LanguageToggle className={`md:hidden ${balance === null ? "ml-auto" : ""}`} />}
         {/* Phone, students: their account behind their avatar. */}
@@ -225,6 +246,7 @@ export async function Nav() {
               <StudentMenus homeHref={`${base}/dashboard`} groups={groups} />
             </div>
             <div className="ml-auto hidden items-center gap-2 md:flex">
+              <MarkedChip count={newMarks} href={`${base}/dashboard/marked`} />
               <StreakChip days={streak} />
               <span
                 data-tour="points"
@@ -258,8 +280,9 @@ export async function Nav() {
         {/* Desktop, staff and parents: the full row of links. */}
         <nav className={`ml-auto hidden flex-wrap items-center gap-x-4 gap-y-1 text-sm ${groups ? "" : "md:flex"}`}>
           {links.map((link) => (
-            <Link key={link.href} href={link.href} className="whitespace-nowrap hover:underline">
+            <Link key={link.href} href={link.href} className="inline-flex items-center gap-1 whitespace-nowrap hover:underline">
               {link.label}
+              {!!link.badge && <CountBadge count={link.badge} />}
             </Link>
           ))}
           {balance !== null && (

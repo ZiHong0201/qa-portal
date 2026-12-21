@@ -260,6 +260,8 @@ export async function reviewSubmission(submissionId: string, formData: FormData)
         reviewedAt: markedAt,
         reviewerId: session.user.id,
         teacherComment: comment,
+        // Shows the student a "marked" badge until they open their marks.
+        markUnseen: true,
       },
     }),
     // Photos of the working are kept for a month after marking, so the
@@ -288,4 +290,22 @@ export async function reviewSubmission(submissionId: string, formData: FormData)
 
   revalidatePath("/admin/review");
   revalidatePath("/dashboard");
+}
+
+/**
+ * The student has opened their marked answers: the ones shown to them stop
+ * counting as new, and the badge on their bar and home page goes. Only the
+ * answers that were on the page, so one marked a moment later still shows.
+ */
+export async function markMarksSeen(submissionIds: string[]): Promise<void> {
+  const session = await auth();
+  if (!session || session.user.role !== "STUDENT") return;
+  const ids = (Array.isArray(submissionIds) ? submissionIds : [])
+    .filter((id): id is string => typeof id === "string")
+    .slice(0, 200);
+  if (ids.length === 0) return;
+  await prisma.submission.updateMany({
+    where: { id: { in: ids }, studentId: session.user.id, markUnseen: true },
+    data: { markUnseen: false },
+  });
 }

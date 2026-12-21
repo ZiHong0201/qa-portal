@@ -8,7 +8,23 @@ import { shellText } from "@/lib/text/shell";
 import type { Brand } from "@/lib/brand";
 import { BrandLogo } from "@/components/brand-avatar";
 
-export type NavLink = { href: string; label: string };
+export type NavLink = {
+  href: string;
+  label: string;
+  /** A red count beside the link, e.g. answers waiting on the Review page. */
+  badge?: number;
+};
+
+/** A small red pill with a number, for something waiting on this page. */
+export function CountBadge({ count, className = "" }: { count: number; className?: string }) {
+  return (
+    <span
+      className={`inline-flex min-w-[1.25rem] items-center justify-center rounded-full bg-red-600 px-1.5 text-[11px] leading-5 font-bold text-white no-underline ${className}`}
+    >
+      {count > 99 ? "99+" : count}
+    </span>
+  );
+}
 
 /**
  * One small glyph per destination, so the drawer scans as a menu. Chosen by
@@ -207,6 +223,8 @@ export function NavDrawer({
   const pathname = usePathname();
   const lang = useUiLang();
   const t = shellText[lang];
+  // Shown on the menu button too, so a waiting count is seen before opening it.
+  const waiting = links.reduce((sum, l) => sum + (l.badge ?? 0), 0);
 
   // Close on navigation. Compared during render rather than in an effect:
   // the drawer lives in the layout, so it survives the route change and would
@@ -239,8 +257,9 @@ export function NavDrawer({
         onClick={() => setOpen(true)}
         aria-label={t.openMenu}
         aria-expanded={open}
-        className="-ml-1 rounded-lg p-2 text-sky-800 hover:bg-sky-50 active:scale-95 md:hidden"
+        className="relative -ml-1 rounded-lg p-2 text-sky-800 hover:bg-sky-50 active:scale-95 md:hidden"
       >
+        {waiting > 0 && <CountBadge count={waiting} className="absolute -top-0.5 -right-1" />}
         <svg
           viewBox="0 0 24 24"
           width={22}
@@ -331,6 +350,7 @@ export function NavDrawer({
                       <LinkIcon href={page} />
                     </span>
                     {link.label}
+                    {!!link.badge && <CountBadge count={link.badge} className="ml-auto" />}
                   </Link>
                 );
               })}

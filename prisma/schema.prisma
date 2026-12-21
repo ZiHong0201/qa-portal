@@ -714,6 +714,10 @@ model Submission {
   reviewerId String?
   // What the teacher wrote to the student when marking; shown with the marks.
   teacherComment String?
+  // Set when a teacher marks a written answer, cleared once the student has
+  // opened their marked answers. Drives the "marked" badge on the student's
+  // bar and home page, so they learn their work came back without a message.
+  markUnseen Boolean @default(false)
 
   // Photos of the student's working, for a PHOTO or BOTH question.
   photos SubmissionPhoto[]
@@ -727,6 +731,9 @@ model Submission {
   // The marking page asks for the oldest PENDING answers. Without this it
   // read every answer ever given on each load.
   @@index([status, createdAt])
+  // The badge counts one student's unseen marks on every page; this finds
+  // them without reading the student's other answers.
+  @@index([studentId, markUnseen])
 }
 
 // One photo of a student's written working, stored in the public Blob store
