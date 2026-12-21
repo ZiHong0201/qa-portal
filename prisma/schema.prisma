@@ -1512,8 +1512,11 @@ model FeedbackAnswer {
 
 // How a student agreed to be named if their words are quoted on the website.
 enum FeedbackCredit {
+  // Offered before 22 Dec 2026, and kept for the messages sent with them.
   FULL_NAME
   FIRST_NAME_GRADE // "Aisyah, Form 2"
+  // The first word of the name, the rest as stars: "Wong *** ****".
+  MASKED_NAME
   ANONYMOUS
 }
 

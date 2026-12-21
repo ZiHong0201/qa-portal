@@ -135,8 +135,17 @@ export function answerIn(
 
 // ---- sending -------------------------------------------------------------------
 
-export const FEEDBACK_CREDITS = ["FULL_NAME", "FIRST_NAME_GRADE", "ANONYMOUS"] as const;
+export const FEEDBACK_CREDITS = ["FULL_NAME", "FIRST_NAME_GRADE", "MASKED_NAME", "ANONYMOUS"] as const;
 export type FeedbackCredit = (typeof FEEDBACK_CREDITS)[number];
+
+/**
+ * The ways a student may be named on a new message: part of their name, or
+ * not at all. A full name, or one they typed, is no longer offered - the
+ * website is public, and these are children. The older credits stay in
+ * FEEDBACK_CREDITS only because messages already sent carry them.
+ */
+export const OFFERED_CREDITS = ["MASKED_NAME", "ANONYMOUS"] as const satisfies readonly FeedbackCredit[];
+export type OfferedCredit = (typeof OFFERED_CREDITS)[number];
 
 export const MIN_MESSAGE = 10;
 export const MAX_MESSAGE = 1000;
@@ -170,6 +179,23 @@ export function guessFirstName(fullName: string): string {
 }
 
 /**
+ * A name with all but its first word starred out, a star per letter:
+ * "Wong Fei Hong" becomes "Wong *** ****". A name of one word - "王小明" is
+ * typed without spaces - keeps only its first character ("王**"), or the
+ * whole name would show.
+ */
+export function maskedName(fullName: string): string {
+  const words = fullName.trim().split(/\s+/).filter(Boolean);
+  const hide = (w: string) => "*".repeat(Array.from(w).length);
+  if (words.length === 0) return "";
+  if (words.length === 1) {
+    const [first, ...rest] = Array.from(words[0]);
+    return first + "*".repeat(rest.length);
+  }
+  return [words[0], ...words.slice(1).map(hide)].join(" ");
+}
+
+/**
  * The line printed under a quote on the website, exactly as the student chose
  * it. Grade is left off when the account has none rather than printing
  * "Aisyah, null".
@@ -179,6 +205,7 @@ export function creditLine(
   student: { name: string; grade: string | null },
   shortName: string
 ): string {
+  if (credit === "MASKED_NAME") return maskedName(student.name);
   if (credit === "FULL_NAME") return student.name.trim();
   if (credit === "FIRST_NAME_GRADE") {
     const name = shortName.trim();

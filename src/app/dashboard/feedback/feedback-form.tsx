@@ -9,11 +9,10 @@ import {
   ANONYMOUS_CREDIT,
   MAX_MESSAGE,
   MAX_SHORT_ANSWER,
-  MAX_SHORT_NAME,
   creditLine,
-  guessFirstName,
+  maskedName,
   stars,
-  type FeedbackCredit,
+  type OfferedCredit,
   type FormQuestion,
 } from "@/lib/feedback";
 import type { Result } from "@/lib/password.server";
@@ -40,8 +39,7 @@ export function FeedbackForm({
   // question id; a missing key is unanswered.
   const [answers, setAnswers] = useState<Record<string, string>>({});
   // Every message may go on the website, so nobody is named unless they pick it.
-  const [credit, setCredit] = useState<FeedbackCredit>("ANONYMOUS");
-  const [shortName, setShortName] = useState(guessFirstName(name));
+  const [credit, setCredit] = useState<OfferedCredit>("ANONYMOUS");
   const [state, action, pending] = useActionState(async (prev: Result, f: FormData) => {
     const r = await sendMyFeedback(prev, f);
     if (r.success) {
@@ -65,7 +63,7 @@ export function FeedbackForm({
     if (!q.required && answers[q.id] === value) set(q.id, null);
   };
 
-  const shownAs = creditLine(credit, { name, grade }, shortName);
+  const shownAs = creditLine(credit, { name, grade }, "");
 
   return (
     // Sent from onSubmit rather than action={...}: React resets a form after
@@ -206,37 +204,14 @@ export function FeedbackForm({
             <input
               type="radio"
               name="credit"
-              value="FULL_NAME"
-              checked={credit === "FULL_NAME"}
-              onChange={() => setCredit("FULL_NAME")}
+              value="MASKED_NAME"
+              checked={credit === "MASKED_NAME"}
+              onChange={() => setCredit("MASKED_NAME")}
               className="mt-0.5"
             />
             <span>
-              {t.fullName} <span className="text-gray-500">({name})</span>
-            </span>
-          </label>
-          <label className="flex items-start gap-2">
-            <input
-              type="radio"
-              name="credit"
-              value="FIRST_NAME_GRADE"
-              checked={credit === "FIRST_NAME_GRADE"}
-              onChange={() => setCredit("FIRST_NAME_GRADE")}
-              className="mt-0.5"
-            />
-            <span className="flex-1">
-              {t.nameIGoBy(!!grade)}
-              {credit === "FIRST_NAME_GRADE" && (
-                <input
-                  name="shortName"
-                  value={shortName}
-                  onChange={(e) => setShortName(e.target.value)}
-                  maxLength={MAX_SHORT_NAME}
-                  required
-                  aria-label={t.nameToShow}
-                  className="mt-1 block w-full max-w-xs rounded-md border border-gray-300 bg-white px-3 py-1.5"
-                />
-              )}
+              {/* The first word only, the rest starred out - "Wong *** ****". */}
+              {t.partName} <span className="text-gray-500">({maskedName(name)})</span>
             </span>
           </label>
           <label className="flex items-start gap-2">

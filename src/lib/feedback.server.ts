@@ -4,7 +4,7 @@ import type { Prisma } from "@/generated/prisma/client";
 import type { Result } from "@/lib/password.server";
 import { dayKey } from "@/lib/check-in";
 import {
-  FEEDBACK_CREDITS,
+  OFFERED_CREDITS,
   FEEDBACK_ENABLED_KEY,
   FEEDBACK_PER_DAY,
   MAX_MESSAGE,
@@ -29,11 +29,11 @@ const creditSchemaIn = (t: (typeof feedbackText)[UiLang]) =>
   z
     .object({
       mayQuote: z.boolean(),
-      credit: z.enum(FEEDBACK_CREDITS).nullable(),
+      // Only what the form offers now: a forged "FULL_NAME" is refused.
+      credit: z.enum(OFFERED_CREDITS).nullable(),
       shortName: z.string().trim().max(MAX_SHORT_NAME, t.nameTooLong),
     })
-    .refine((v) => !v.mayQuote || v.credit !== null, t.chooseCredit)
-    .refine((v) => !v.mayQuote || v.credit !== "FIRST_NAME_GRADE" || v.shortName.length > 0, t.typeShortName);
+    .refine((v) => !v.mayQuote || v.credit !== null, t.chooseCredit);
 
 const creditSchemas = { en: creditSchemaIn(feedbackText.en), zh: creditSchemaIn(feedbackText.zh) };
 
