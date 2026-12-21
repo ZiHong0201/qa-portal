@@ -1,6 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import { currentVisibleCentreIds, studentsIn } from "@/lib/permissions";
-import { classKey, classLabel, classSubmissionWhere, pendingClasses } from "./classes.server";
+import { classKey, classLabel, classSubmissionWhere, reviewClasses } from "./classes.server";
 import { CHECK_IN_TIME_ZONE } from "@/lib/check-in";
 import { MarkingToasts, MarkForm, RemarkForm } from "./marking";
 import Link from "next/link";
@@ -57,7 +57,7 @@ export default async function ReviewPage({
   // A teacher marks their own centres' students; an admin marks everyone's.
   const centres = await currentVisibleCentreIds();
   const visible = studentsIn(centres);
-  const classes = await pendingClasses(centres);
+  const classes = await reviewClasses(centres);
   // The class picked above the list, if it still has answers waiting.
   const chosen = classes.find((c) => c.key === rawClass) ?? null;
   const inClass = chosen ? classSubmissionWhere(chosen) : {};
@@ -148,11 +148,15 @@ export default async function ReviewPage({
     (a, b) => (classOrder.get(a.key) ?? classes.length) - (classOrder.get(b.key) ?? classes.length)
   );
 
-  const tab = (active: boolean) =>
+  // A class with nothing waiting stays as a tab, greyed, so the classes are
+  // always there to see - but it does not draw the eye.
+  const tab = (active: boolean, empty = false) =>
     `rounded-full border px-3 py-1 text-sm ${
       active
         ? "border-sky-700 bg-sky-700 text-white"
-        : "border-gray-300 bg-white text-gray-700 hover:border-sky-400"
+        : empty
+          ? "border-gray-200 bg-gray-50 text-gray-400 hover:border-sky-300"
+          : "border-gray-300 bg-white text-gray-700 hover:border-sky-400"
     }`;
 
   return (
@@ -164,7 +168,12 @@ export default async function ReviewPage({
         Pick a class to mark just its answers. Oldest first, {PAGE_SIZE} at a time; marked answers
         leave the list, so the next ones move up.
       </p>
-      {classes.length > 0 && (
+      {classes.length === 0 ? (
+        <p className="mb-6 text-sm text-gray-500">
+          Answers are split by class - centre, form and subject. The classes come from the
+          timetable, and from any answer waiting to be marked.
+        </p>
+      ) : (
         <nav aria-label="Classes" className="mb-6 flex flex-wrap gap-2">
           <Link href={hrefFor(null)} className={tab(!chosen)} aria-current={!chosen ? "page" : undefined}>
             All classes <span className="opacity-70">{totalWaiting}</span>
@@ -173,7 +182,7 @@ export default async function ReviewPage({
             <Link
               key={c.key}
               href={hrefFor(c.key)}
-              className={tab(chosen?.key === c.key)}
+              className={tab(chosen?.key === c.key, c.waiting === 0)}
               aria-current={chosen?.key === c.key ? "page" : undefined}
             >
               {classLabel(c)} <span className="opacity-70">{c.waiting}</span>
@@ -188,7 +197,11 @@ export default async function ReviewPage({
       )}
       {pending.length === 0 && (
         <p className="text-gray-500">
-          {page > 1 ? "No more answers on this page." : "Nothing to review right now."}
+          {page > 1
+            ? "No more answers on this page."
+            : chosen
+              ? "Nothing waiting from this class."
+              : "Nothing to review right now."}
         </p>
       )}
       {groups.map((g) => (
