@@ -1,7 +1,7 @@
 import { prisma } from "@/lib/prisma";
 import { currentVisibleStudentsWhere } from "@/lib/permissions";
-import { reviewSubmission } from "@/lib/actions/submissions";
-import { SubmitButton } from "@/components/submit-button";
+import { CHECK_IN_TIME_ZONE } from "@/lib/check-in";
+import { MarkingToasts, MarkForm, RemarkForm } from "./marking";
 import Link from "next/link";
 
 /**
@@ -10,6 +10,18 @@ import Link from "next/link";
  * would be thousands of rows per load and a page too long to use.
  */
 const PAGE_SIZE = 20;
+
+/**
+ * The marks listed under "Recently marked", where a wrong one can be changed
+ * or undone. Recent only: a mark from last month is better changed with the
+ * student in the room than from a list.
+ */
+const RECENT_COUNT = 15;
+const RECENT_DAYS = 7;
+
+function recentSince(): Date {
+  return new Date(Date.now() - RECENT_DAYS * 86_400_000);
+}
 
 /**
  * The question's own stem, without any passage stacked above it.
@@ -41,25 +53,51 @@ export default async function ReviewPage({
 }) {
   const { page: rawPage } = await searchParams;
   const page = Math.max(1, Math.floor(Number(rawPage)) || 1);
-  const rows = await prisma.submission.findMany({
-    // A teacher marks their own centres' students; an admin marks everyone's.
-    where: { status: "PENDING", student: await currentVisibleStudentsWhere() },
-    include: {
-      question: { include: { stem: { select: { body: true, diagramUrl: true } } } },
-      student: true,
-      photos: { orderBy: { order: "asc" }, select: { url: true } },
-    },
-    // Oldest first, so nobody's answer waits behind newer ones.
-    orderBy: { createdAt: "asc" },
-    skip: (page - 1) * PAGE_SIZE,
-    // One extra, only to know whether there is a next page.
-    take: PAGE_SIZE + 1,
-  });
+  // A teacher marks their own centres' students; an admin marks everyone's.
+  const visible = await currentVisibleStudentsWhere();
+  const [recent, rows] = await Promise.all([
+    prisma.submission.findMany({
+      // Newest marks first, through the reviewedAt index, so only a handful of
+      // rows are read. Only written answers ever get a reviewedAt.
+      where: {
+        reviewedAt: { gte: recentSince() },
+        status: { in: ["APPROVED", "REJECTED"] },
+        student: visible,
+      },
+      select: {
+        id: true,
+        status: true,
+        pointsAwarded: true,
+        teacherComment: true,
+        reviewedAt: true,
+        answerText: true,
+        reviewer: { select: { name: true } },
+        student: { select: { name: true } },
+        question: { select: { body: true, partLabel: true, points: true } },
+        _count: { select: { photos: true } },
+      },
+      orderBy: { reviewedAt: "desc" },
+      take: RECENT_COUNT,
+    }),
+    prisma.submission.findMany({
+      where: { status: "PENDING", student: visible },
+      include: {
+        question: { include: { stem: { select: { body: true, diagramUrl: true } } } },
+        student: true,
+        photos: { orderBy: { order: "asc" }, select: { url: true } },
+      },
+      // Oldest first, so nobody's answer waits behind newer ones.
+      orderBy: { createdAt: "asc" },
+      skip: (page - 1) * PAGE_SIZE,
+      // One extra, only to know whether there is a next page.
+      take: PAGE_SIZE + 1,
+    }),
+  ]);
   const hasMore = rows.length > PAGE_SIZE;
   const pending = rows.slice(0, PAGE_SIZE);
 
   return (
-    <div>
+    <MarkingToasts>
       <h1 className="mb-1 text-2xl font-bold">Pending review</h1>
       <p className="mb-6 text-sm text-gray-500">
         Oldest first, {PAGE_SIZE} at a time. Marked answers leave the list, so the next ones move
@@ -149,42 +187,7 @@ export default async function ReviewPage({
                 <span className="font-medium">Scheme:</span> {schemeNote(s.question.explanation)}
               </p>
             )}
-            <form action={reviewSubmission.bind(null, s.id)} className="flex flex-col gap-2">
-              <textarea
-                name="comment"
-                rows={2}
-                maxLength={1000}
-                placeholder="Comment for the student (optional), e.g. Show the formula before substituting."
-                aria-label="Comment for the student"
-                className="w-full rounded-md border border-gray-300 px-2 py-1.5 text-sm"
-              />
-              <div className="flex items-center gap-3">
-              <input
-                type="number"
-                name="points"
-                min={0}
-                max={s.question.points}
-                defaultValue={s.question.points}
-                className="w-20 rounded-md border border-gray-300 px-2 py-1"
-              />
-              <SubmitButton
-                name="decision"
-                value="APPROVED"
-                pendingText="..."
-                className="rounded-md bg-green-600 px-3 py-1.5 text-sm text-white hover:bg-green-700"
-              >
-                Approve
-              </SubmitButton>
-              <SubmitButton
-                name="decision"
-                value="REJECTED"
-                pendingText="..."
-                className="rounded-md bg-red-600 px-3 py-1.5 text-sm text-white hover:bg-red-700"
-              >
-                Reject
-              </SubmitButton>
-              </div>
-            </form>
+            <MarkForm submissionId={s.id} maxPoints={s.question.points} />
             </div>
             </div>
           </li>
@@ -206,6 +209,74 @@ export default async function ReviewPage({
           )}
         </div>
       )}
-    </div>
+
+      {/* Where a wrong mark is put right after the Undo has gone: change the
+          verdict, marks or comment, or send the answer back to be marked
+          again. The student's points follow, since every total is summed
+          from the answers when it is shown. */}
+      {recent.length > 0 && (
+        <section className="mt-10">
+          <h2 className="mb-1 text-lg font-semibold">Recently marked</h2>
+          <p className="mb-4 text-sm text-gray-500">
+            The last {RECENT_COUNT} marks from the past {RECENT_DAYS} days. Open one to change it;
+            the student&apos;s points are corrected and they are told the mark changed.
+          </p>
+          <ul className="flex flex-col gap-2">
+            {recent.map((r) => (
+              <li key={r.id} className="rounded-lg border border-gray-200 bg-white px-4 py-2.5">
+                <details>
+                  <summary className="cursor-pointer text-sm">
+                    <span
+                      className={`font-semibold ${
+                        r.status === "APPROVED" ? "text-green-700" : "text-red-700"
+                      }`}
+                    >
+                      {r.status === "APPROVED"
+                        ? `${r.pointsAwarded}/${r.question.points}`
+                        : `Wrong (0/${r.question.points})`}
+                    </span>{" "}
+                    · {r.student.name} ·{" "}
+                    {r.question.partLabel && (
+                      <span className="font-semibold text-gray-700">{r.question.partLabel} </span>
+                    )}
+                    <span className="text-gray-600">&ldquo;{stemOf(r.question.body, 80)}&rdquo;</span>
+                    <span className="text-gray-400">
+                      {" "}
+                      · {r.reviewer?.name ?? "staff"},{" "}
+                      {r.reviewedAt!.toLocaleString("en-GB", {
+                        day: "numeric",
+                        month: "short",
+                        hour: "2-digit",
+                        minute: "2-digit",
+                        timeZone: CHECK_IN_TIME_ZONE,
+                      })}
+                    </span>
+                  </summary>
+                  {r.answerText && (
+                    <p className="mt-2 whitespace-pre-wrap rounded-md bg-gray-50 p-3 text-sm">
+                      {r.answerText}
+                    </p>
+                  )}
+                  {r._count.photos > 0 && (
+                    <p className="mt-2 text-xs text-gray-500">
+                      {r._count.photos} photo{r._count.photos === 1 ? "" : "s"} of working -
+                      undo the mark to see them in the pending list.
+                    </p>
+                  )}
+                  <RemarkForm
+                    submissionId={r.id}
+                    maxPoints={r.question.points}
+                    // A rejected answer turned right usually deserves full
+                    // marks, not the 0 it was given.
+                    points={r.status === "APPROVED" ? r.pointsAwarded : r.question.points}
+                    comment={r.teacherComment}
+                  />
+                </details>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </MarkingToasts>
   );
 }

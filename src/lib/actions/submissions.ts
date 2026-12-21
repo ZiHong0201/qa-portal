@@ -20,6 +20,7 @@ import {
 import { photoDeleteAfter } from "@/lib/answer-photos.server";
 import type { FormState } from "./auth";
 import { logActivity } from "@/lib/activity.server";
+import type { Session } from "next-auth";
 
 /**
  * The second of two answers to the same question, refused by the unique index
@@ -217,49 +218,105 @@ export async function deleteDraftAnswerPhoto(url: string): Promise<void> {
 
 const MAX_TEACHER_COMMENT = 1000;
 
-export async function reviewSubmission(submissionId: string, formData: FormData) {
+/** A verdict on a written answer, as a marking form sends it. */
+type Mark = { decision: "APPROVED" | "REJECTED"; points: number; comment: string | null };
+
+/**
+ * The verdict, marks and comment a marking form sent, with the marks clamped
+ * to what the question is worth. A rejected answer is worth nothing, whatever
+ * the marks box said.
+ */
+function readMark(formData: FormData, maxPoints: number): Mark | null {
+  const decision = formData.get("decision");
+  if (decision !== "APPROVED" && decision !== "REJECTED") return null;
+  const rawPoints = Number(formData.get("points"));
+  const points =
+    decision === "APPROVED"
+      ? Math.min(Math.max(Number.isFinite(rawPoints) ? Math.round(rawPoints) : 0, 0), maxPoints)
+      : 0;
+  // Optional note to the student, shown with their marks.
+  const comment =
+    String(formData.get("comment") ?? "").trim().slice(0, MAX_TEACHER_COMMENT) || null;
+  return { decision, points, comment };
+}
+
+/** "3/4" or "wrong (0/4)", for the activity log and the marking page. */
+function markLabel(decision: string, points: number, max: number): string {
+  return decision === "APPROVED" ? `${points}/${max}` : `wrong (0/${max})`;
+}
+
+/** What a marking action reports back to the marking page. */
+export type MarkResult =
+  | { ok: true; submissionId: string; message: string }
+  | { ok: false; error: string };
+
+/**
+ * A written answer by a student this person may mark: a teacher marks their
+ * own centres' answers. Multiple-choice answers mark themselves and are never
+ * touched here. Null when there is no such answer.
+ */
+async function findMarkable(submissionId: string, session: Session) {
+  if (typeof submissionId !== "string") return null;
+  return prisma.submission.findFirst({
+    where: {
+      id: submissionId,
+      student: await visibleStudentsWhere(session),
+      question: { type: "FREE_RESPONSE" },
+    },
+    include: {
+      question: {
+        select: { points: true, questionSet: { select: { title: true } } },
+      },
+      student: { select: { name: true } },
+    },
+  });
+}
+
+/**
+ * Every page that shows the answer's marks. Points are never stored as a
+ * running total: the balance, scoreboard, student list and set pages all sum
+ * pointsAwarded when they render, so refreshing them (the dashboard layout
+ * covers the nav balance, home, sets and Marked pages) is all a change of marks
+ * needs to come out right everywhere.
+ */
+function revalidateMarks() {
+  revalidatePath("/admin/review");
+  revalidatePath("/dashboard", "layout");
+}
+
+const ALREADY_MARKED = "Someone has already marked that answer. Change it under Recently marked.";
+
+export async function reviewSubmission(
+  submissionId: string,
+  formData: FormData
+): Promise<MarkResult> {
   // Marking is the teaching job, so teachers do it too. The reviewer is
   // recorded on the submission either way, which is what makes it answerable
   // later for who awarded the marks.
   const session = await requireStaff();
 
-  const decision = formData.get("decision");
-  if (decision !== "APPROVED" && decision !== "REJECTED") {
-    throw new Error("Invalid decision");
-  }
+  const submission = await findMarkable(submissionId, session);
+  if (!submission) return { ok: false, error: "That answer could not be found." };
+  // Two teachers on the same pile, or a double click: the first mark stands,
+  // and changing it is a separate, deliberate step.
+  if (submission.status !== "PENDING") return { ok: false, error: ALREADY_MARKED };
 
-  // Only the work of students this person may see: a teacher marks their own
-  // centres' answers.
-  const submission = await prisma.submission.findFirst({
-    where: { id: submissionId, student: await visibleStudentsWhere(session) },
-    include: {
-      question: { include: { questionSet: { select: { title: true } } } },
-      student: { select: { name: true } },
-    },
-  });
-  if (!submission) throw new Error("Submission not found");
-  if (submission.status !== "PENDING") throw new Error("Already reviewed");
-
-  const rawPoints = Number(formData.get("points"));
-  const points =
-    decision === "APPROVED"
-      ? Math.min(Math.max(Number.isFinite(rawPoints) ? rawPoints : 0, 0), submission.question.points)
-      : 0;
-
-  // Optional note to the student, shown with their marks.
-  const comment =
-    String(formData.get("comment") ?? "").trim().slice(0, MAX_TEACHER_COMMENT) || null;
+  const max = submission.question.points;
+  const mark = readMark(formData, max);
+  if (!mark) return { ok: false, error: "Choose Approve or Reject." };
 
   const markedAt = new Date();
-  await prisma.$transaction([
-    prisma.submission.update({
-      where: { id: submissionId },
+  // Updates only while the answer is still pending, so of two marks racing
+  // the second finds nothing to change instead of overwriting the first.
+  const [updated] = await prisma.$transaction([
+    prisma.submission.updateMany({
+      where: { id: submission.id, status: "PENDING" },
       data: {
-        status: decision,
-        pointsAwarded: points,
+        status: mark.decision,
+        pointsAwarded: mark.points,
         reviewedAt: markedAt,
         reviewerId: session.user.id,
-        teacherComment: comment,
+        teacherComment: mark.comment,
         // Shows the student a "marked" badge until they open their marks.
         markUnseen: true,
       },
@@ -268,28 +325,163 @@ export async function reviewSubmission(submissionId: string, formData: FormData)
     // student can look back at them with their marks, then deleted by the
     // daily cron (lib/answer-photos.server).
     prisma.submissionPhoto.updateMany({
-      where: { submissionId },
+      where: { submissionId: submission.id },
       data: { deleteAfter: photoDeleteAfter(markedAt) },
     }),
   ]);
+  if (updated.count === 0) return { ok: false, error: ALREADY_MARKED };
 
+  const label = markLabel(mark.decision, mark.points, max);
   await logActivity(
     session,
-    decision === "APPROVED" ? "grading.approve" : "grading.reject",
-    decision === "APPROVED"
-      ? `Marked ${submission.student.name}'s answer in "${submission.question.questionSet.title}" (${points}/${submission.question.points})`
-      : `Marked ${submission.student.name}'s answer in "${submission.question.questionSet.title}" wrong (0/${submission.question.points})`,
+    mark.decision === "APPROVED" ? "grading.approve" : "grading.reject",
+    `Marked ${submission.student.name}'s answer in "${submission.question.questionSet.title}" ${mark.decision === "APPROVED" ? `(${label})` : label}`,
     submission.studentId
   );
 
   // An approved answer grows the pet on the day it is marked, which is the
   // day the student learns it counted.
-  if (decision === "APPROVED") {
+  if (mark.decision === "APPROVED") {
     after(() => recordCorrectAnswer(submission.studentId));
   }
 
-  revalidatePath("/admin/review");
-  revalidatePath("/dashboard");
+  revalidateMarks();
+  return {
+    ok: true,
+    submissionId: submission.id,
+    message: `Marked ${submission.student.name}'s answer ${label}.`,
+  };
+}
+
+/**
+ * Puts a mark right: a new verdict, marks or comment for an answer that was
+ * already marked.
+ *
+ * The answer's pointsAwarded is replaced, not added to, and every total in
+ * the portal is summed from it when it renders, so the first mark's points
+ * are taken back and the new ones given in the same write. A student who has
+ * already spent the first mark's points may be left with a smaller balance
+ * than they expected - the same as when a teacher clears their answers.
+ */
+export async function remarkSubmission(
+  submissionId: string,
+  formData: FormData
+): Promise<MarkResult> {
+  const session = await requireStaff();
+
+  const submission = await findMarkable(submissionId, session);
+  if (!submission) return { ok: false, error: "That answer could not be found." };
+  if (submission.status !== "APPROVED" && submission.status !== "REJECTED") {
+    return { ok: false, error: "That answer is not marked yet." };
+  }
+
+  const max = submission.question.points;
+  const mark = readMark(formData, max);
+  if (!mark) return { ok: false, error: "Choose Approve or Reject." };
+
+  const changed =
+    mark.decision !== submission.status ||
+    mark.points !== submission.pointsAwarded ||
+    mark.comment !== submission.teacherComment;
+  if (!changed) return { ok: true, submissionId: submission.id, message: "Nothing changed." };
+
+  // Only while the answer still carries the mark this teacher was looking
+  // at: if someone changed or undid it meanwhile, theirs stands.
+  const updated = await prisma.submission.updateMany({
+    where: {
+      id: submission.id,
+      status: submission.status,
+      pointsAwarded: submission.pointsAwarded,
+    },
+    data: {
+      status: mark.decision,
+      pointsAwarded: mark.points,
+      reviewedAt: new Date(),
+      reviewerId: session.user.id,
+      teacherComment: mark.comment,
+      // The student is told again, so they see the corrected mark rather
+      // than remembering the wrong one.
+      markUnseen: true,
+    },
+  });
+  if (updated.count === 0) {
+    return { ok: false, error: "That mark changed while you were editing it. Reload and try again." };
+  }
+
+  const before = markLabel(submission.status, submission.pointsAwarded, max);
+  const now = markLabel(mark.decision, mark.points, max);
+  await logActivity(
+    session,
+    "grading.remark",
+    `Changed the mark on ${submission.student.name}'s answer in "${submission.question.questionSet.title}" from ${before} to ${now}`,
+    submission.studentId
+  );
+
+  // The pet grows from a correct answer once. A rejected answer turned
+  // right grows it now; one that was already right grew it the first time.
+  // Pets never shrink, so a right answer turned wrong keeps its growth.
+  if (submission.status === "REJECTED" && mark.decision === "APPROVED") {
+    after(() => recordCorrectAnswer(submission.studentId));
+  }
+
+  revalidateMarks();
+  return {
+    ok: true,
+    submissionId: submission.id,
+    message: `Changed ${submission.student.name}'s mark from ${before} to ${now}.`,
+  };
+}
+
+/**
+ * Undoes a mark: the answer goes back to the pending pile as if it had never
+ * been marked, its points are taken back, and the student's "newly marked"
+ * notice for it goes, since there is no mark left to see.
+ *
+ * Meant for the moment just after a misclick - the marking page offers it for
+ * a few seconds after each mark - but it works on any marked written answer.
+ */
+export async function undoReview(submissionId: string): Promise<MarkResult> {
+  const session = await requireStaff();
+
+  const submission = await findMarkable(submissionId, session);
+  if (!submission) return { ok: false, error: "That answer could not be found." };
+  if (submission.status !== "APPROVED" && submission.status !== "REJECTED") {
+    return { ok: false, error: "That answer is not marked." };
+  }
+
+  const [updated] = await prisma.$transaction([
+    prisma.submission.updateMany({
+      where: { id: submission.id, status: { in: ["APPROVED", "REJECTED"] } },
+      data: {
+        status: "PENDING",
+        pointsAwarded: 0,
+        reviewedAt: null,
+        reviewerId: null,
+        teacherComment: null,
+        markUnseen: false,
+      },
+    }),
+    // Back to waiting for a mark, so the working is kept until it gets one.
+    prisma.submissionPhoto.updateMany({
+      where: { submissionId: submission.id },
+      data: { deleteAfter: null },
+    }),
+  ]);
+  if (updated.count === 0) return { ok: false, error: "That answer is not marked." };
+
+  await logActivity(
+    session,
+    "grading.undo",
+    `Undid the mark on ${submission.student.name}'s answer in "${submission.question.questionSet.title}" (was ${markLabel(submission.status, submission.pointsAwarded, submission.question.points)}); it is back in Pending review`,
+    submission.studentId
+  );
+
+  revalidateMarks();
+  return {
+    ok: true,
+    submissionId: submission.id,
+    message: `Undone. ${submission.student.name}'s answer is back in the pending list.`,
+  };
 }
 
 /**

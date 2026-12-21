@@ -734,6 +734,9 @@ model Submission {
   // The badge counts one student's unseen marks on every page; this finds
   // them without reading the student's other answers.
   @@index([studentId, markUnseen])
+  // The marking page lists the newest marks so a wrong one can be put right;
+  // this finds them without reading every answer ever marked.
+  @@index([reviewedAt])
 }
 
 // One photo of a student's written working, stored in the public Blob store
