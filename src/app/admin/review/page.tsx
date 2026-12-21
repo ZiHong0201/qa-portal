@@ -1,5 +1,6 @@
 import { prisma } from "@/lib/prisma";
-import { currentVisibleStudentsWhere } from "@/lib/permissions";
+import { currentVisibleCentreIds, studentsIn } from "@/lib/permissions";
+import { classKey, classLabel, classSubmissionWhere, pendingClasses } from "./classes.server";
 import { CHECK_IN_TIME_ZONE } from "@/lib/check-in";
 import { MarkingToasts, MarkForm, RemarkForm } from "./marking";
 import Link from "next/link";
@@ -49,12 +50,27 @@ function schemeNote(explanation: string): string {
 export default async function ReviewPage({
   searchParams,
 }: {
-  searchParams: Promise<{ page?: string }>;
+  searchParams: Promise<{ page?: string; class?: string }>;
 }) {
-  const { page: rawPage } = await searchParams;
+  const { page: rawPage, class: rawClass } = await searchParams;
   const page = Math.max(1, Math.floor(Number(rawPage)) || 1);
   // A teacher marks their own centres' students; an admin marks everyone's.
-  const visible = await currentVisibleStudentsWhere();
+  const centres = await currentVisibleCentreIds();
+  const visible = studentsIn(centres);
+  const classes = await pendingClasses(centres);
+  // The class picked above the list, if it still has answers waiting.
+  const chosen = classes.find((c) => c.key === rawClass) ?? null;
+  const inClass = chosen ? classSubmissionWhere(chosen) : {};
+  const classOrder = new Map(classes.map((c, i) => [c.key, i]));
+  const totalWaiting = classes.reduce((n, c) => n + c.waiting, 0);
+  const hrefFor = (cls: string | null, p = 1) => {
+    const params = new URLSearchParams();
+    if (cls) params.set("class", cls);
+    if (p > 1) params.set("page", String(p));
+    const qs = params.toString();
+    return qs ? `/admin/review?${qs}` : "/admin/review";
+  };
+
   const [recent, rows] = await Promise.all([
     prisma.submission.findMany({
       // Newest marks first, through the reviewedAt index, so only a handful of
@@ -62,7 +78,9 @@ export default async function ReviewPage({
       where: {
         reviewedAt: { gte: recentSince() },
         status: { in: ["APPROVED", "REJECTED"] },
-        student: visible,
+        // AND, not a spread: the class filter has its own `student` part,
+        // which would otherwise replace the visibility one.
+        AND: [{ student: visible }, inClass],
       },
       select: {
         id: true,
@@ -80,9 +98,14 @@ export default async function ReviewPage({
       take: RECENT_COUNT,
     }),
     prisma.submission.findMany({
-      where: { status: "PENDING", student: visible },
+      where: { status: "PENDING", AND: [{ student: visible }, inClass] },
       include: {
-        question: { include: { stem: { select: { body: true, diagramUrl: true } } } },
+        question: {
+          include: {
+            stem: { select: { body: true, diagramUrl: true } },
+            questionSet: { select: { subject: true } },
+          },
+        },
         student: true,
         photos: { orderBy: { order: "asc" }, select: { url: true } },
       },
@@ -96,20 +119,90 @@ export default async function ReviewPage({
   const hasMore = rows.length > PAGE_SIZE;
   const pending = rows.slice(0, PAGE_SIZE);
 
+  // The page's answers under a heading per class, classes in the order of the
+  // tabs and oldest first within each, so a teacher always knows whose work
+  // they are marking. An answer whose class is not in the list (it arrived
+  // after the counts were read) still shows, under its own heading.
+  const groups: { key: string; label: string; items: typeof pending }[] = [];
+  for (const s of pending) {
+    const key = classKey(s.student.centreId, s.student.grade, s.question.questionSet.subject);
+    let group = groups.find((g) => g.key === key);
+    if (!group) {
+      const cls = classes.find((c) => c.key === key);
+      group = {
+        key,
+        label: cls
+          ? classLabel(cls)
+          : classLabel({
+              centreName: null,
+              grade: s.student.grade,
+              subject: s.question.questionSet.subject,
+            }),
+        items: [],
+      };
+      groups.push(group);
+    }
+    group.items.push(s);
+  }
+  groups.sort(
+    (a, b) => (classOrder.get(a.key) ?? classes.length) - (classOrder.get(b.key) ?? classes.length)
+  );
+
+  const tab = (active: boolean) =>
+    `rounded-full border px-3 py-1 text-sm ${
+      active
+        ? "border-sky-700 bg-sky-700 text-white"
+        : "border-gray-300 bg-white text-gray-700 hover:border-sky-400"
+    }`;
+
   return (
     <MarkingToasts>
-      <h1 className="mb-1 text-2xl font-bold">Pending review</h1>
-      <p className="mb-6 text-sm text-gray-500">
-        Oldest first, {PAGE_SIZE} at a time. Marked answers leave the list, so the next ones move
-        up.
+      <h1 className="mb-1 text-2xl font-bold">
+        Pending review{chosen && <span className="text-sky-800"> · {classLabel(chosen)}</span>}
+      </h1>
+      <p className="mb-4 text-sm text-gray-500">
+        Pick a class to mark just its answers. Oldest first, {PAGE_SIZE} at a time; marked answers
+        leave the list, so the next ones move up.
       </p>
+      {classes.length > 0 && (
+        <nav aria-label="Classes" className="mb-6 flex flex-wrap gap-2">
+          <Link href={hrefFor(null)} className={tab(!chosen)} aria-current={!chosen ? "page" : undefined}>
+            All classes <span className="opacity-70">{totalWaiting}</span>
+          </Link>
+          {classes.map((c) => (
+            <Link
+              key={c.key}
+              href={hrefFor(c.key)}
+              className={tab(chosen?.key === c.key)}
+              aria-current={chosen?.key === c.key ? "page" : undefined}
+            >
+              {classLabel(c)} <span className="opacity-70">{c.waiting}</span>
+            </Link>
+          ))}
+        </nav>
+      )}
+      {rawClass && !chosen && (
+        <p className="mb-4 rounded-md bg-green-50 px-3 py-2 text-sm text-green-800">
+          That class has nothing left to mark.
+        </p>
+      )}
       {pending.length === 0 && (
         <p className="text-gray-500">
           {page > 1 ? "No more answers on this page." : "Nothing to review right now."}
         </p>
       )}
+      {groups.map((g) => (
+      <section key={g.key} className="mb-6">
+      {/* Every group is headed, even with one class picked: the heading is
+          what a teacher glances at to check whose answers these are. */}
+      <h2 className="mb-2 flex items-baseline gap-2 text-base font-semibold text-sky-900">
+        {g.label}
+        <span className="text-xs font-normal text-gray-500">
+          {g.items.length} on this page
+        </span>
+      </h2>
       <ul className="flex flex-col gap-4">
-        {pending.map((s) => (
+        {g.items.map((s) => (
           <li key={s.id} className="rounded-lg border border-gray-200 bg-white p-4">
             <p className="text-sm text-gray-500">
               {/* Only the last line of the body: a reading-comprehension
@@ -193,17 +286,19 @@ export default async function ReviewPage({
           </li>
         ))}
       </ul>
+      </section>
+      ))}
       {(page > 1 || hasMore) && (
         <div className="mt-6 flex justify-between text-sm">
           {page > 1 ? (
-            <Link href={`/admin/review?page=${page - 1}`} className="text-blue-600 hover:underline">
+            <Link href={hrefFor(chosen?.key ?? null, page - 1)} className="text-blue-600 hover:underline">
               &larr; Previous {PAGE_SIZE}
             </Link>
           ) : (
             <span />
           )}
           {hasMore && (
-            <Link href={`/admin/review?page=${page + 1}`} className="text-blue-600 hover:underline">
+            <Link href={hrefFor(chosen?.key ?? null, page + 1)} className="text-blue-600 hover:underline">
               Next {PAGE_SIZE} &rarr;
             </Link>
           )}
