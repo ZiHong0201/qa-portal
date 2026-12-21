@@ -34,7 +34,9 @@ export const homeText = defineText({
     notices: "Notices",
     noNotices: "No notices right now.",
     classes: "This week's classes",
+    classesShort: "Classes",
     noClasses: "Your class times will show here once your centre puts them up.",
+    noClassesShort: "No classes yet.",
     today: "Today",
     yourStats: "Your stats",
 
@@ -169,7 +171,9 @@ export const homeText = defineText({
     notices: "公告",
     noNotices: "目前没有公告。",
     classes: "本周上课时间",
+    classesShort: "上课时间",
     noClasses: "补习中心排好上课时间后，就会显示在这里。",
+    noClassesShort: "暂时没有课。",
     today: "今天",
     yourStats: "我的成绩",
 

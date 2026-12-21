@@ -30,19 +30,11 @@ function StreakDots({ streak, dayTitle }: { streak: number; dayTitle: (n: number
   );
 }
 
-export function CheckInCard({ state }: { state: CheckInState }) {
-  const t = homeText[useUiLang()];
+/** Today's claim, shared by the full card and the phone's small button. */
+function useCheckIn(state: CheckInState) {
   const [claimed, setClaimed] = useState(state.todayCheckIn);
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
-
-  // Days already banked, versus what the streak becomes if they claim now.
-  const streak = claimed ? claimed.streak : state.currentStreak;
-  const streakIfClaimed = claimed ? claimed.streak : state.currentStreak + 1;
-  const remainder = streakIfClaimed % CHECK_IN_MILESTONE_EVERY;
-  // 0 means claiming right now IS the weekly milestone, so the marks on offer
-  // already include the bonus and the "N days to go" hint would contradict it.
-  const daysToMilestone = remainder === 0 ? 0 : CHECK_IN_MILESTONE_EVERY - remainder;
 
   function claim() {
     setError(null);
@@ -57,6 +49,58 @@ export function CheckInCard({ state }: { state: CheckInState }) {
       }
     });
   }
+
+  return { claimed, error, pending, claim };
+}
+
+/**
+ * The phone home page's top row: the greeting, the streak under it, and a
+ * one-tap check-in beside it. The full card with the rules is for wider
+ * screens.
+ */
+export function PhoneGreeting({ state, greeting }: { state: CheckInState; greeting: string }) {
+  const t = homeText[useUiLang()];
+  const { claimed, error, pending, claim } = useCheckIn(state);
+  const streak = claimed ? claimed.streak : state.currentStreak;
+
+  return (
+    <section className="flex items-center justify-between gap-3 px-1 md:hidden">
+      <div className="min-w-0">
+        <h1 className="text-xl leading-tight font-bold text-sky-950">{greeting}</h1>
+        <p className="mt-0.5 text-xs text-gray-500">{streak > 0 ? t.streakInARow(streak) : t.startStreak}</p>
+        {error && <p className="mt-1 text-xs font-medium text-red-600">{error}</p>}
+      </div>
+      <div className="shrink-0" data-tour="check-in">
+        {claimed ? (
+          <span className="inline-flex items-center gap-1 rounded-full bg-sky-50 px-3 py-1.5 text-sm font-semibold text-sky-700 ring-1 ring-sky-200">
+            ✓ {t.doneToday}
+          </span>
+        ) : (
+          <button
+            type="button"
+            onClick={claim}
+            disabled={pending}
+            className="rounded-full bg-sky-600 px-4 py-2 text-sm font-semibold text-white shadow-sm active:scale-95 disabled:opacity-60"
+          >
+            {pending ? t.checkingIn : t.checkInButton(state.marksAvailable)}
+          </button>
+        )}
+      </div>
+    </section>
+  );
+}
+
+export function CheckInCard({ state }: { state: CheckInState }) {
+  const t = homeText[useUiLang()];
+  const { claimed, error, pending, claim } = useCheckIn(state);
+
+  // Days already banked, versus what the streak becomes if they claim now.
+  const streak = claimed ? claimed.streak : state.currentStreak;
+  const streakIfClaimed = claimed ? claimed.streak : state.currentStreak + 1;
+  const remainder = streakIfClaimed % CHECK_IN_MILESTONE_EVERY;
+  // 0 means claiming right now IS the weekly milestone, so the marks on offer
+  // already include the bonus and the "N days to go" hint would contradict it.
+  const daysToMilestone = remainder === 0 ? 0 : CHECK_IN_MILESTONE_EVERY - remainder;
 
   return (
     <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-sky-600 to-indigo-700 p-5 text-white shadow-md">

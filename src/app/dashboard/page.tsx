@@ -4,7 +4,7 @@ import { prisma } from "@/lib/prisma";
 import { getCheckInState } from "@/lib/check-in.server";
 import { getRankedStudents } from "@/lib/leaderboard";
 import { getStudentNav } from "@/lib/points";
-import { CheckInCard } from "@/components/check-in-card";
+import { CheckInCard, PhoneGreeting } from "@/components/check-in-card";
 import { ClassQuestCard } from "@/components/class-quest-card";
 import { getStudentQuests } from "@/lib/class-quests.server";
 import { SubjectArt, themeFor } from "@/components/subject-art";
@@ -51,7 +51,6 @@ export default async function DashboardPage() {
       lang={lang}
       base={base}
       balance={nav.balance.balance}
-      streak={nav.checkInStreak}
       groups={studentNavGroups(shellText[lang], base, nav)}
     />
   );
@@ -153,8 +152,15 @@ export default async function DashboardPage() {
     />
   );
 
+  const continueHref = nextUp ? `${base}/dashboard/sets/${nextUp.id}` : `${base}/dashboard/sets`;
+  const continueLabel = nextUp && nextUp.answered > 0 ? t.continueJourney : t.startJourney;
+
   return (
     <div className="flex flex-col gap-6">
+      {/* Phone: the greeting and the check-in, first thing on the page. The
+        full hero and check-in card below are for wider screens. */}
+      <PhoneGreeting state={checkIn} greeting={t.welcomeBack(firstName)} />
+
       {marked}
       {launcher}
 
@@ -162,15 +168,23 @@ export default async function DashboardPage() {
         with what the centre has to say - notices and the week's classes -
         and the student's numbers. Wider than the other pages (the rail needs
         the room), so it reaches out past the usual column on a wide screen.
-        On a phone the rail's notices and classes come first, under the
-        wallet, and the numbers sit further down. */}
+        On a phone the rail's notices and classes come first, side by side
+        under the app tiles, and the numbers sit further down. */}
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] xl:-mx-16 xl:grid-cols-[minmax(0,1fr)_21rem]">
-        <aside className="flex flex-col gap-4 lg:sticky lg:top-24 lg:col-start-2 lg:row-start-1 lg:self-start">
-          <div data-tour="notices">
+        <aside className="grid grid-cols-2 gap-3 md:flex md:flex-col md:gap-4 lg:sticky lg:top-24 lg:col-start-2 lg:row-start-1 lg:self-start">
+          <div data-tour="notices" className="min-w-0">
             <NoticesCard notices={notices} title={t.notices} empty={t.noNotices} />
           </div>
-          <div data-tour="classes">
-            <ClassesCard slots={timetable} lang={lang} title={t.classes} empty={t.noClasses} todayLabel={t.today} />
+          <div data-tour="classes" className="min-w-0">
+            <ClassesCard
+              slots={timetable}
+              lang={lang}
+              title={t.classes}
+              shortTitle={t.classesShort}
+              empty={t.noClasses}
+              shortEmpty={t.noClassesShort}
+              todayLabel={t.today}
+            />
           </div>
           <div className="hidden lg:block">{stats}</div>
         </aside>
@@ -179,7 +193,7 @@ export default async function DashboardPage() {
           {banner}
 
           {/* Hero */}
-          <section className="relative overflow-hidden rounded-2xl border border-sky-100 bg-gradient-to-br from-sky-50 via-white to-indigo-50 p-6">
+          <section className="relative hidden overflow-hidden rounded-2xl border border-sky-100 bg-gradient-to-br from-sky-50 via-white to-indigo-50 p-6 md:block">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div className="min-w-0">
                 <p className="text-xs font-semibold tracking-wide text-sky-500 uppercase">
@@ -196,11 +210,11 @@ export default async function DashboardPage() {
 
                 <div className="mt-4 flex flex-wrap items-center gap-3">
                   <Link
-                    href={nextUp ? `${base}/dashboard/sets/${nextUp.id}` : `${base}/dashboard/sets`}
+                    href={continueHref}
                     data-tour="continue"
                     className="rounded-xl bg-sky-600 px-5 py-2.5 font-semibold text-white shadow-sm hover:bg-sky-700 active:scale-[0.98]"
                   >
-                    {nextUp && nextUp.answered > 0 ? t.continueJourney : t.startJourney}
+                    {continueLabel}
                   </Link>
                   <Link
                     href={`${base}/dashboard/sets`}
@@ -219,7 +233,7 @@ export default async function DashboardPage() {
             </div>
           </section>
 
-          <div data-tour="check-in">
+          <div data-tour="check-in" className="hidden md:block">
             <CheckInCard state={checkIn} />
           </div>
 
@@ -342,10 +356,10 @@ function StatsPanel({ title, items }: { title: string; items: StatItem[] }) {
   );
 }
 
-function RailCard({ icon, title, children }: { icon: React.ReactNode; title: string; children: React.ReactNode }) {
+function RailCard({ icon, title, children }: { icon: React.ReactNode; title: React.ReactNode; children: React.ReactNode }) {
   return (
-    <section className="rounded-2xl border border-gray-200 bg-white p-4">
-      <h2 className="mb-3 flex items-center gap-2 text-sm font-bold text-sky-950">
+    <section className="h-full rounded-2xl border border-gray-200 bg-white p-3 md:p-4">
+      <h2 className="mb-2 flex items-center gap-2 text-sm font-bold text-sky-950 md:mb-3">
         <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-sky-50 text-sky-600">{icon}</span>
         {title}
       </h2>
@@ -372,7 +386,7 @@ const iconProps = {
  */
 function NoticesCard({ notices, title, empty }: { notices: LiveAnnouncement[]; title: string; empty: string }) {
   return (
-    <div className={notices.length === 0 ? "hidden lg:block" : ""}>
+    <div className={notices.length === 0 ? "h-full md:hidden lg:block" : "h-full"}>
       <RailCard
         title={title}
         icon={
@@ -406,20 +420,29 @@ function ClassesCard({
   slots,
   lang,
   title,
+  shortTitle,
   empty,
+  shortEmpty,
   todayLabel,
 }: {
   slots: TimetableSlot[];
   lang: UiLang;
   title: string;
+  shortTitle: string;
   empty: string;
+  shortEmpty: string;
   todayLabel: string;
 }) {
   const ordered = upcomingOrder(slots);
   return (
-    <div className={slots.length === 0 ? "hidden lg:block" : ""}>
+    <div className={slots.length === 0 ? "h-full md:hidden lg:block" : "h-full"}>
       <RailCard
-        title={title}
+        title={
+          <>
+            <span className="md:hidden">{shortTitle}</span>
+            <span className="hidden md:inline">{title}</span>
+          </>
+        }
         icon={
           <svg {...iconProps}>
             <rect x="4" y="5" width="16" height="15" rx="2" />
@@ -428,11 +451,14 @@ function ClassesCard({
         }
       >
         {ordered.length === 0 ? (
-          <p className="text-sm text-gray-500">{empty}</p>
+          <p className="text-sm text-gray-500">
+            <span className="md:hidden">{shortEmpty}</span>
+            <span className="hidden md:inline">{empty}</span>
+          </p>
         ) : (
           <ul className="flex flex-col divide-y divide-gray-100">
             {ordered.map((slot) => (
-              <li key={slot.id} className="flex items-start gap-3 py-2 first:pt-0 last:pb-0">
+              <li key={slot.id} className="flex flex-col items-start gap-1 py-2 first:pt-0 last:pb-0 md:flex-row md:gap-3">
                 <span
                   className={`w-11 shrink-0 rounded-lg py-1 text-center text-xs font-bold ${
                     slot.today ? "bg-sky-600 text-white" : "bg-gray-100 text-gray-600"
