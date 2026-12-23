@@ -1,0 +1,666 @@
+{
+  "bot": "biology",
+  "chapter": "Form 4|5",
+  "questions": [
+    {
+      "id": "01",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.1 Metabolism",
+      "question": "What is meant by metabolism?",
+      "choices": [
+        "All chemical reactions in a living organism",
+        "All digestive reactions in the alimentary canal",
+        "The release of energy from glucose in a cell",
+        "The movement of substances in and out of a cell"
+      ],
+      "answer": "A",
+      "explanation": "Metabolism covers all the chemical reactions in a living organism, both building up (anabolism) and breaking down (catabolism).",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.1 Metabolism",
+      "question": "Which process is an example of anabolism?",
+      "choices": [
+        "Breakdown of starch into maltose",
+        "Digestion of fat into fatty acids",
+        "Synthesis of protein from amino acids",
+        "Breakdown of glucose in respiration"
+      ],
+      "answer": "C",
+      "explanation": "Anabolism builds complex molecules from simple ones. The other three processes break molecules down.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.1 Metabolism",
+      "question": "A reaction in the small intestine is shown by this equation:\n\nMaltose + water → glucose + glucose\n\nWhat type of reaction is this?",
+      "choices": [
+        "Transcription",
+        "Condensation",
+        "Anabolism",
+        "Catabolism"
+      ],
+      "answer": "D",
+      "explanation": "A complex molecule is broken down into simpler ones, so the reaction is catabolic. It is also a hydrolysis because water is used.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.1 Metabolism",
+      "question": "Which statement compares the energy changes in anabolism and catabolism correctly?",
+      "choices": [
+        "Anabolism and catabolism both release energy",
+        "Anabolism uses energy, catabolism releases energy",
+        "Anabolism releases energy, catabolism uses energy",
+        "Anabolism and catabolism both use up energy"
+      ],
+      "answer": "B",
+      "explanation": "Building complex molecules needs energy, while breaking them down releases energy.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "At which cell component are protein enzymes synthesised?",
+      "choices": [
+        "Golgi apparatus",
+        "Ribosome",
+        "Smooth endoplasmic reticulum",
+        "Lysosome"
+      ],
+      "answer": "B",
+      "explanation": "Proteins are synthesised at ribosomes.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.2 Enzymes",
+      "question": "An enzyme is usually named after its substrate. Which enzyme hydrolyses sucrose?",
+      "choices": [
+        "Maltase",
+        "Lactase",
+        "Sucrase",
+        "Lipase"
+      ],
+      "answer": "C",
+      "explanation": "The name is formed by adding \"-ase\" to the name of the substrate, so sucrose is hydrolysed by sucrase.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "In the \"lock and key\" hypothesis, what does the key represent?",
+      "choices": [
+        "Active site",
+        "Enzyme",
+        "Product",
+        "Substrate"
+      ],
+      "answer": "D",
+      "explanation": "The substrate is the key, which fits into the active site of the enzyme (the lock).",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "Maltase breaks down maltose but has no effect on lactose. What is the reason?",
+      "choices": [
+        "Lactose does not fit the active site of maltase",
+        "Lactose changes the shape of maltase permanently",
+        "Lactose lowers the optimum temperature of maltase",
+        "Lactose is a larger molecule than the enzyme maltase"
+      ],
+      "answer": "A",
+      "explanation": "Enzymes are specific. Only a substrate with a shape complementary to the active site can bind to it.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "What happens to an enzyme at the end of the reaction it catalyses?",
+      "choices": [
+        "It is broken down into its amino acids",
+        "It is unchanged and can be used again",
+        "It changes into a different type of enzyme",
+        "It becomes part of the product formed"
+      ],
+      "answer": "B",
+      "explanation": "Enzymes are not used up. After the products leave, the active site is free to bind another substrate molecule.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "The same enzyme can break down substance M into N, and can also combine N to form M. Which property of enzymes does this show?",
+      "choices": [
+        "They are destroyed after reacting",
+        "They act on every type of substrate",
+        "They are needed in large amounts",
+        "Their reactions are reversible"
+      ],
+      "answer": "D",
+      "explanation": "An enzyme can catalyse a reaction in both directions, so many enzyme reactions are reversible.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "The diagram shows the effect of pH on the rate of reaction of two human digestive enzymes, R and S.\n\nWhich enzyme is most likely to be R?",
+      "choices": [
+        "Pepsin",
+        "Lipase",
+        "Trypsin",
+        "Maltase"
+      ],
+      "answer": "A",
+      "explanation": "R works best at pH 2.0, the acidic condition in the stomach where pepsin acts.",
+      "diagram": true
+    },
+    {
+      "id": "12",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "The diagram shows the effect of pH on the rate of reaction of two human digestive enzymes, R and S.\n\nWhich enzyme is most likely to be S?",
+      "choices": [
+        "Pepsin",
+        "Salivary amylase",
+        "Trypsin",
+        "Rennin"
+      ],
+      "answer": "C",
+      "explanation": "S works best at pH 8.5, the alkaline condition in the duodenum where trypsin acts. Pepsin and rennin work in the acidic stomach, and salivary amylase works at about pH 7.",
+      "diagram": true
+    },
+    {
+      "id": "13",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "The diagram shows the effect of pH on the rate of reaction of two human digestive enzymes, R and S.\n\nAt which pH do both enzymes show no activity?",
+      "choices": [
+        "3",
+        "7",
+        "10",
+        "5"
+      ],
+      "answer": "D",
+      "explanation": "R stops working at pH 4 and S only starts at about pH 5.5, so at pH 5 neither enzyme is active.",
+      "diagram": true
+    },
+    {
+      "id": "14",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "The diagram shows the effect of pH on the rate of reaction of two human digestive enzymes, R and S.\n\nWhat happens to the rate of reaction of S when the pH is increased from 7 to 10?",
+      "choices": [
+        "It decreases all the way",
+        "It increases, then decreases",
+        "It increases all the way",
+        "It decreases, then increases"
+      ],
+      "answer": "B",
+      "explanation": "The rate rises until the optimum of pH 8.5, then falls as the pH moves further away from the optimum.",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "The diagram shows the effect of pH on the rate of reaction of two human digestive enzymes, R and S.\n\nFood containing R passes from the stomach into the duodenum at pH 8. What happens to R?",
+      "choices": [
+        "It works faster because the medium is alkaline",
+        "It keeps working because pH does not affect it",
+        "It stops working because its active site is altered",
+        "It stops working because it runs out of substrate"
+      ],
+      "answer": "C",
+      "explanation": "R has no activity above pH 4. At pH 8 the charges on its active site change, so the substrate no longer fits.",
+      "diagram": true
+    },
+    {
+      "id": "16",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "Why does an enzyme from the human body stop working at 70 °C?",
+      "choices": [
+        "Its active site has changed shape",
+        "Its substrate has become an inhibitor",
+        "Its activation energy has become zero",
+        "Its molecules have stopped moving"
+      ],
+      "answer": "A",
+      "explanation": "High temperature breaks the bonds that hold the enzyme in shape. The active site changes and the enzyme is denatured.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "Amylase is kept at 4 °C for one day and then warmed to 37 °C with starch. What is the likely result?",
+      "choices": [
+        "It has no effect because the starch was denatured",
+        "It has no effect because it was denatured by the cold",
+        "It joins starch molecules because it was reversed",
+        "It breaks down starch because it was only inactive"
+      ],
+      "answer": "D",
+      "explanation": "Low temperature makes an enzyme inactive but does not denature it. It works again when it is warmed.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "The rate of an enzyme reaction doubles for every 10 °C rise until the optimum temperature of 40 °C. The rate at 10 °C is 4 units. What is the rate at 30 °C?",
+      "choices": [
+        "16 units",
+        "12 units",
+        "32 units",
+        "8 units"
+      ],
+      "answer": "A",
+      "explanation": "From 10 °C to 30 °C there are two rises of 10 °C, so the rate doubles twice: 4 → 8 → 16 units.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "The rates of an enzyme reaction at different temperatures are:\n\n20 °C: 4 units\n30 °C: 8 units\n40 °C: 15 units\n50 °C: 6 units\n60 °C: 0 units\n\nWhich conclusion is correct?",
+      "choices": [
+        "The rate always rises with temperature",
+        "The optimum temperature is near 40 °C",
+        "The enzyme is most active near 50 °C",
+        "The enzyme is denatured fully at 20 °C"
+      ],
+      "answer": "B",
+      "explanation": "The highest rate recorded is at 40 °C, so the optimum is near this value. The rate then falls to zero as the enzyme is denatured.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "The concentration of enzyme is fixed. As more substrate is added, the rate rises and then becomes constant. Why does the rate become constant?",
+      "choices": [
+        "All the substrate has been used up",
+        "All the products act as cofactors",
+        "All the active sites are occupied",
+        "All the enzymes have been denatured"
+      ],
+      "answer": "C",
+      "explanation": "At high substrate concentration, every active site is filled. The enzyme concentration then limits the rate.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "An enzyme reaction has reached its maximum rate because the enzyme is saturated with substrate. The temperature and pH are at the optimum. How can the rate be increased?",
+      "choices": [
+        "Raise the temperature",
+        "Add more enzyme",
+        "Lower the pH value",
+        "Add more substrate"
+      ],
+      "answer": "B",
+      "explanation": "The active sites are all in use, so more enzyme is needed. Moving the temperature or pH away from the optimum would slow the reaction.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "With excess substrate, 2 cm³ of an enzyme solution forms 6 mg of product per minute. What is the rate if 5 cm³ of the same enzyme solution is used under the same conditions?",
+      "choices": [
+        "15 mg per minute",
+        "12 mg per minute",
+        "30 mg per minute",
+        "6 mg per minute"
+      ],
+      "answer": "A",
+      "explanation": "With excess substrate, the rate is proportional to the amount of enzyme. 6 / 2 x 5 = 15 mg per minute.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "47e41928-c273-4dd6-a62b-436d38bf8109",
+      "topic": "5.2 Enzymes",
+      "question": "Some water-soluble B vitamins help enzymes to work. What are these organic helpers called?",
+      "choices": [
+        "Products",
+        "Substrates",
+        "Inhibitors",
+        "Coenzymes"
+      ],
+      "answer": "D",
+      "explanation": "Coenzymes are organic cofactors, and many come from B vitamins. Metal ions are inorganic cofactors.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "47e41928-c273-4dd6-a62b-436d38bf8109",
+      "topic": "5.2 Enzymes",
+      "question": "A little mercury salt is added to a mixture of enzyme and substrate. The reaction stops. What is the role of mercury?",
+      "choices": [
+        "Coenzyme",
+        "Catalyst",
+        "Inhibitor",
+        "Cofactor"
+      ],
+      "answer": "C",
+      "explanation": "Mercury is a heavy metal that binds to enzymes and stops them from working, so it is an inhibitor.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "47e41928-c273-4dd6-a62b-436d38bf8109",
+      "topic": "5.2 Enzymes",
+      "question": "An enzyme is inactive in pure water but becomes active when a few zinc ions are added. What does this show?",
+      "choices": [
+        "The enzyme was denatured by the water",
+        "The zinc ions act as an inhibitor",
+        "The enzyme needs a cofactor to work",
+        "The zinc ions are the substrate used"
+      ],
+      "answer": "C",
+      "explanation": "Zinc ions are inorganic cofactors. Some enzymes cannot work until their cofactor is present.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "98f92897-0012-4226-a35a-7365bba21929",
+      "topic": "5.2 Enzymes",
+      "question": "How does an enzyme speed up a reaction?",
+      "choices": [
+        "By lowering the activation energy",
+        "By giving energy to the products",
+        "By raising the activation energy",
+        "By raising the temperature of the cell"
+      ],
+      "answer": "A",
+      "explanation": "With an enzyme, less energy is needed to start the reaction, so more substrate molecules can react in a given time.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "98f92897-0012-4226-a35a-7365bba21929",
+      "topic": "5.2 Enzymes",
+      "question": "A reaction has an activation energy of 75 kJ without an enzyme and 30 kJ with an enzyme. By how much does the enzyme reduce the activation energy?",
+      "choices": [
+        "75 kJ",
+        "45 kJ",
+        "30 kJ",
+        "105 kJ"
+      ],
+      "answer": "B",
+      "explanation": "Reduction = 75 - 30 = 45 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "Which enzyme acts as an extracellular enzyme?",
+      "choices": [
+        "Respiratory enzymes in the mitochondria",
+        "Enzymes for photosynthesis in chloroplasts",
+        "Enzymes that copy DNA inside the nucleus",
+        "Trypsin that digests protein in the duodenum"
+      ],
+      "answer": "D",
+      "explanation": "Extracellular enzymes are secreted and work outside the cell. Trypsin is secreted by the pancreas and works in the duodenum.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "In an experiment, amylase takes 4 minutes to break down all the starch in a tube. The rate of reaction is calculated as 1/time. What is the rate?",
+      "choices": [
+        "4.00 per minute",
+        "0.40 per minute",
+        "2.50 per minute",
+        "0.25 per minute"
+      ],
+      "answer": "D",
+      "explanation": "Rate = 1 / time = 1 / 4 = 0.25 per minute.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "Amylase is boiled, cooled to 37 °C and then mixed with starch. After 20 minutes, iodine solution is added. What is observed?",
+      "choices": [
+        "A brick-red precipitate forms",
+        "The iodine stays yellowish-brown",
+        "The mixture turns blue-black",
+        "Bubbles of oxygen gas appear"
+      ],
+      "answer": "C",
+      "explanation": "Boiling denatures amylase, so the starch is not broken down and still turns iodine blue-black.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "In an experiment on pepsin, dilute hydrochloric acid is added to a suspension of egg white. What is the purpose of the acid?",
+      "choices": [
+        "To give the optimum pH for pepsin",
+        "To keep the temperature constant",
+        "To act as the substrate for pepsin",
+        "To stop pepsin from working"
+      ],
+      "answer": "A",
+      "explanation": "Pepsin works best in a strongly acidic medium of about pH 2, as in the stomach.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "A student studies the effect of pH on the action of trypsin. Which variable must be kept constant?",
+      "choices": [
+        "pH of the mixture",
+        "Temperature of the mixture",
+        "Rate of the enzyme reaction",
+        "Time for the mixture to clear"
+      ],
+      "answer": "B",
+      "explanation": "pH is the manipulated variable, and time or rate is the responding variable. Temperature also affects enzymes, so it must be fixed.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "Fresh liver contains the enzyme catalase. A piece of liver is dropped into hydrogen peroxide solution. What is observed?",
+      "choices": [
+        "Bubbles that relight a glowing splint",
+        "Bubbles that turn limewater cloudy",
+        "A blue-black colour on the liver",
+        "A brick-red precipitate in the solution"
+      ],
+      "answer": "A",
+      "explanation": "Catalase breaks down hydrogen peroxide into water and oxygen. Oxygen relights a glowing wooden splint.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "What is an immobilised enzyme?",
+      "choices": [
+        "An enzyme that has been denatured by heating",
+        "An enzyme that is frozen to keep it inactive",
+        "An enzyme fixed to an inert, insoluble material",
+        "An enzyme dissolved in its liquid substrate"
+      ],
+      "answer": "C",
+      "explanation": "Immobilised enzymes are attached to an inert, insoluble material, and they can still catalyse reactions.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "A factory uses immobilised enzymes instead of free enzymes. What is one advantage?",
+      "choices": [
+        "The enzyme works on all types of substrate",
+        "The enzyme is used up in every reaction",
+        "The enzyme mixes completely with the product",
+        "The enzyme is easily separated and reused"
+      ],
+      "answer": "D",
+      "explanation": "The enzyme stays on its support, so the product is free of enzyme and the same enzyme can be used many times.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "Which enzyme is used to produce milk for people who cannot digest milk sugar?",
+      "choices": [
+        "Cellulase",
+        "Lactase",
+        "Pectinase",
+        "Lipase"
+      ],
+      "answer": "B",
+      "explanation": "Lactase breaks down lactose, the sugar in milk, into glucose and galactose, giving lactose-free milk.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "Mango pulp is treated with pectinase before it is pressed. Which part of the mango cells does the enzyme act on?",
+      "choices": [
+        "Nucleus",
+        "Cell wall",
+        "Mitochondrion",
+        "Plasma membrane"
+      ],
+      "answer": "B",
+      "explanation": "Pectin is found in plant cell walls. Breaking it down lets more juice come out and makes the juice clearer.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "00286d4e-033c-43c8-a5da-80e3feef5f5c",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "Meat is wrapped in papaya leaves before cooking so that it becomes tender. Which type of enzyme in the leaves causes this?",
+      "choices": [
+        "Lactase",
+        "Amylase",
+        "Lipase",
+        "Protease"
+      ],
+      "answer": "D",
+      "explanation": "Papaya leaves contain papain, a protease. It breaks down the proteins in meat and makes it softer.",
+      "diagram": false
+    },
+    {
+      "id": "39",
+      "source": "00286d4e-033c-43c8-a5da-80e3feef5f5c",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "A tablecloth is stained with butter. Which enzyme in a detergent removes this stain best?",
+      "choices": [
+        "Protease",
+        "Pectinase",
+        "Lipase",
+        "Amylase"
+      ],
+      "answer": "C",
+      "explanation": "Butter is a fat, and lipase breaks fats down into fatty acids and glycerol, which wash away more easily.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "00286d4e-033c-43c8-a5da-80e3feef5f5c",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "Clothes are washed with a detergent containing ordinary enzymes in water at 90 °C. The protein stains remain. Why?",
+      "choices": [
+        "The enzymes were denatured",
+        "The stains used up the enzymes",
+        "The enzymes became inhibitors",
+        "The stains lost their substrate"
+      ],
+      "answer": "A",
+      "explanation": "At 90 °C most enzymes lose the shape of their active site, so they can no longer break down the stain.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "00286d4e-033c-43c8-a5da-80e3feef5f5c",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "In the leather industry, hair is removed from animal hides with an enzyme. Which enzyme is suitable?",
+      "choices": [
+        "Protease",
+        "Amylase",
+        "Cellulase",
+        "Lactase"
+      ],
+      "answer": "A",
+      "explanation": "Hair is held in the hide by protein, so a protease can loosen and remove it.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "Which enzyme is used to extract agar from seaweed by breaking down the cell walls?",
+      "choices": [
+        "Lipase",
+        "Protease",
+        "Maltase",
+        "Cellulase"
+      ],
+      "answer": "D",
+      "explanation": "The cell walls contain cellulose. Cellulase breaks it down and releases the agar.",
+      "diagram": false
+    },
+    {
+      "id": "43",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "Yeast is added to dough so that the bread rises. Which enzyme in yeast produces the carbon dioxide?",
+      "choices": [
+        "Pectinase",
+        "Lipase",
+        "Zymase",
+        "Trypsin"
+      ],
+      "answer": "C",
+      "explanation": "Zymase in yeast converts glucose into ethanol and carbon dioxide. The gas makes the dough rise.",
+      "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "A factory makes sugar syrup from corn starch. Which enzyme is used in the first step?",
+      "choices": [
+        "Protease",
+        "Amylase",
+        "Lactase",
+        "Lipase"
+      ],
+      "answer": "B",
+      "explanation": "Amylase breaks down starch into maltose and other smaller sugars, which are used to make syrup.",
+      "diagram": false
+    }
+  ]
+}

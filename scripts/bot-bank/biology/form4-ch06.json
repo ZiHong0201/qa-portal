@@ -1,0 +1,711 @@
+{
+  "bot": "biology",
+  "chapter": "Form 4|6",
+  "questions": [
+    {
+      "id": "01",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.1 Cell Division",
+      "question": "What is karyokinesis?",
+      "choices": [
+        "Replication of the DNA",
+        "Division of the nucleus",
+        "Division of the cytoplasm",
+        "Fusion of two nuclei"
+      ],
+      "answer": "B",
+      "explanation": "Karyokinesis is the division of the nucleus. It is followed by cytokinesis, the division of the cytoplasm.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "07af1b45-fd55-4c7d-958d-048dafaae4bf",
+      "topic": "6.1 Cell Division",
+      "question": "Which human cell is a haploid cell?",
+      "choices": [
+        "Neurone",
+        "Zygote",
+        "Skin cell",
+        "Ovum"
+      ],
+      "answer": "D",
+      "explanation": "An ovum is a gamete with only one set of chromosomes (n = 23). The other cells are diploid.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "214c6411-2348-43e5-bd18-bfd4ba828171",
+      "topic": "6.1 Cell Division",
+      "question": "What are homologous chromosomes?",
+      "choices": [
+        "Two chromosomes that are found together only in a gamete",
+        "Two chromosomes of different sizes from the same parent",
+        "A pair of matching chromosomes, one from each parent",
+        "A pair of identical chromatids joined at the centromere"
+      ],
+      "answer": "C",
+      "explanation": "Homologous chromosomes have the same size and gene arrangement. One comes from the father and one from the mother.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "214c6411-2348-43e5-bd18-bfd4ba828171",
+      "topic": "6.1 Cell Division",
+      "question": "A body cell of a dog has 78 chromosomes. How many chromosomes are in its sperm cell?",
+      "choices": [
+        "39",
+        "156",
+        "78",
+        "19"
+      ],
+      "answer": "A",
+      "explanation": "A sperm cell is haploid, so it has half the diploid number: 78 / 2 = 39.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.1 Cell Division",
+      "question": "In what form is the genetic material seen in a cell during interphase?",
+      "choices": [
+        "Short, thick pairs of chromatids",
+        "Paired homologous chromosomes",
+        "Chromosomes lined up at the equator",
+        "Long, thin threads of chromatin"
+      ],
+      "answer": "D",
+      "explanation": "During interphase the chromosomes are not condensed. They appear as fine threads called chromatin.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "During which phase of the cell cycle is DNA replicated?",
+      "choices": [
+        "S phase",
+        "G2 phase",
+        "G1 phase",
+        "M phase"
+      ],
+      "answer": "A",
+      "explanation": "DNA is synthesised (replicated) in the S phase, so each chromosome then has two identical sister chromatids.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "Which is the correct order of phases in the cell cycle?",
+      "choices": [
+        "G2 → S → G1 → M",
+        "G1 → S → G2 → M",
+        "G1 → G2 → S → M",
+        "S → G1 → M → G2"
+      ],
+      "answer": "B",
+      "explanation": "The cell grows in G1, copies its DNA in S, prepares for division in G2, then divides in the M phase.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "A cell cycle takes 20 hours. The M phase takes 2 hours. What percentage of the cycle is spent in interphase?",
+      "choices": [
+        "80%",
+        "95%",
+        "90%",
+        "10%"
+      ],
+      "answer": "C",
+      "explanation": "Interphase = 20 - 2 = 18 hours. 18 / 20 x 100% = 90%.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "A cell has 6 units of DNA in the G1 phase. How much DNA does it have in the G2 phase?",
+      "choices": [
+        "12 units",
+        "3 units",
+        "24 units",
+        "6 units"
+      ],
+      "answer": "A",
+      "explanation": "DNA is replicated in the S phase, which comes between G1 and G2, so the amount doubles from 6 to 12 units.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "What is the correct order of the stages of mitosis?",
+      "choices": [
+        "Metaphase, prophase, telophase, anaphase",
+        "Prophase, metaphase, anaphase, telophase",
+        "Prophase, anaphase, metaphase, telophase",
+        "Telophase, metaphase, anaphase, prophase"
+      ],
+      "answer": "B",
+      "explanation": "Mitosis starts with prophase, followed by metaphase, anaphase and telophase.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "Which event takes place during prophase of mitosis?",
+      "choices": [
+        "Nuclear membrane forms around chromosomes",
+        "Chromosomes line up at the equator",
+        "Chromatin condenses into chromosomes",
+        "Sister chromatids move to opposite poles"
+      ],
+      "answer": "C",
+      "explanation": "In prophase the chromatin shortens and thickens into visible chromosomes, and the nuclear membrane starts to break down.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "33fecc90-9af2-4269-9b10-9b54d564605e",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "A cell seen under a microscope has all its chromosomes in a single row at the equator. The cell is dividing by mitosis. Which stage is this?",
+      "choices": [
+        "Telophase",
+        "Anaphase",
+        "Prophase",
+        "Metaphase"
+      ],
+      "answer": "D",
+      "explanation": "At metaphase the spindle fibres hold the chromosomes in a line at the equator (metaphase plate) of the cell.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "3781e181-87ff-406c-977a-59a913dc59b0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "A chemical stops spindle fibres from forming in dividing root cells. What is the direct effect on mitosis?",
+      "choices": [
+        "Organelles cannot be produced during the G1 phase",
+        "Chromatin cannot condense into chromosomes",
+        "DNA cannot be replicated during the S phase",
+        "Sister chromatids cannot be pulled to the poles"
+      ],
+      "answer": "D",
+      "explanation": "Spindle fibres pull sister chromatids to opposite poles during anaphase. Without them, the chromatids are not separated.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "Which event takes place during telophase of mitosis?",
+      "choices": [
+        "The chromosomes shorten, thicken and become visible",
+        "The homologous chromosomes pair up and cross over",
+        "A nuclear membrane forms around each set of chromosomes",
+        "The centromeres divide and the sister chromatids separate"
+      ],
+      "answer": "C",
+      "explanation": "In telophase the chromosomes reach the poles, uncoil into chromatin, and a new nuclear membrane forms around each set.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "How does cytokinesis take place in a plant cell?",
+      "choices": [
+        "Vesicles join to form a cell plate",
+        "The nucleus splits by a cleavage furrow",
+        "The cell wall breaks into two halves",
+        "The plasma membrane pinches inwards"
+      ],
+      "answer": "A",
+      "explanation": "Vesicles gather at the equator and join to form a cell plate, which grows outwards. A rigid cell wall prevents pinching.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "A constriction called a cleavage furrow appears around the middle of a dividing cell. Which cell is this?",
+      "choices": [
+        "A maize shoot tip cell",
+        "A human skin cell",
+        "A palisade mesophyll cell",
+        "An onion root tip cell"
+      ],
+      "answer": "B",
+      "explanation": "A cleavage furrow forms in animal cells, where microfilaments pull the plasma membrane inwards. Plant cells form a cell plate.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "Which structures are present during mitosis in an animal cell but not in a cell of a flowering plant?",
+      "choices": [
+        "Spindle fibres",
+        "Centrioles",
+        "Chromosomes",
+        "Centromeres"
+      ],
+      "answer": "B",
+      "explanation": "Animal cells have centrioles at the poles. Cells of flowering plants form spindle fibres without centrioles.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "A cell culture starts with one animal cell. Every cell divides by mitosis once every 12 hours. How many cells are there after 60 hours?",
+      "choices": [
+        "32",
+        "64",
+        "5",
+        "10"
+      ],
+      "answer": "A",
+      "explanation": "Number of divisions = 60 / 12 = 5. Number of cells = 2 x 2 x 2 x 2 x 2 = 32.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "An onion body cell has 16 chromosomes. How many chromosomes move to each pole during anaphase of mitosis?",
+      "choices": [
+        "8",
+        "32",
+        "4",
+        "16"
+      ],
+      "answer": "D",
+      "explanation": "Each of the 16 chromosomes splits into two chromatids, and one of each goes to each pole. Each pole receives 16, now called daughter chromosomes.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "A cut on the finger heals after a few days. How does mitosis help?",
+      "choices": [
+        "It makes varied cells to replace the damaged tissue",
+        "It makes haploid cells to replace the dead ones",
+        "It makes identical cells to replace the dead ones",
+        "It makes each remaining cell much larger in size"
+      ],
+      "answer": "C",
+      "explanation": "Mitosis produces new diploid cells that are genetically identical to the original skin cells, so the damaged tissue is replaced.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "A farmer produces many banana plants from the tissue of one good plant. All the new plants have the same features. Why?",
+      "choices": [
+        "The new plants exchange genes by crossing over",
+        "The new plants grow from fertilised ovules",
+        "The new plants grow from cells made by mitosis",
+        "The new plants grow from cells made by meiosis"
+      ],
+      "answer": "C",
+      "explanation": "Tissue culture uses mitosis, which gives genetically identical cells, so all the plants are clones of the parent.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "In a slide of 200 root tip cells, 6 cells are in metaphase. The cell cycle takes 20 hours. Estimate the time spent in metaphase.",
+      "choices": [
+        "36 minutes",
+        "72 minutes",
+        "6 minutes",
+        "60 minutes"
+      ],
+      "answer": "A",
+      "explanation": "The fraction of cells in a stage shows the fraction of time spent in it. 6 / 200 x 20 hours = 0.6 hour = 36 minutes.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "Which part of a plant should be used to observe many stages of mitosis?",
+      "choices": [
+        "Ripe fruit skin",
+        "Root tip",
+        "Old stem bark",
+        "Mature leaf"
+      ],
+      "answer": "B",
+      "explanation": "The root tip has a meristem, where cells divide actively by mitosis.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.3 Meiosis",
+      "question": "The diagram shows the number of chromosomes in cells P and Q before and after cell division.\n\nWhere does the type of division shown by cell Q take place?",
+      "choices": [
+        "Liver",
+        "Skin",
+        "Bone marrow",
+        "Testis"
+      ],
+      "answer": "D",
+      "explanation": "The number of chromosomes in Q is halved, so Q divides by meiosis. In humans, meiosis takes place in the testes and ovaries.",
+      "diagram": true
+    },
+    {
+      "id": "25",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.3 Meiosis",
+      "question": "The diagram shows the number of chromosomes in cells P and Q before and after cell division.\n\nCell Q has 46 chromosomes before it divides. How many chromosomes are in each daughter cell?",
+      "choices": [
+        "92",
+        "12",
+        "23",
+        "46"
+      ],
+      "answer": "C",
+      "explanation": "The bar for Q after division is half the height of the bar before division: 46 / 2 = 23.",
+      "diagram": true
+    },
+    {
+      "id": "26",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "The diagram shows the number of chromosomes in cells P and Q before and after cell division.\n\nWhich statement about the daughter cells of P is correct?",
+      "choices": [
+        "They are different because of crossing over",
+        "They fuse with each other at fertilisation",
+        "They have half the chromosomes of P",
+        "They are genetically identical to P"
+      ],
+      "answer": "D",
+      "explanation": "The number of chromosomes in P does not change, so P divides by mitosis. The daughter cells are identical to the parent cell.",
+      "diagram": true
+    },
+    {
+      "id": "27",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.3 Meiosis",
+      "question": "The diagram shows the number of chromosomes in cells P and Q before and after cell division.\n\nWhat is the number of daughter cells formed from one cell P and from one cell Q?",
+      "choices": [
+        "P: 2, Q: 4",
+        "P: 4, Q: 2",
+        "P: 2, Q: 2",
+        "P: 4, Q: 4"
+      ],
+      "answer": "A",
+      "explanation": "P keeps its number of chromosomes, so it divides by mitosis into 2 cells. Q halves its number, so it divides by meiosis into 4 cells.",
+      "diagram": true
+    },
+    {
+      "id": "28",
+      "source": "33fecc90-9af2-4269-9b10-9b54d564605e",
+      "topic": "6.3 Meiosis",
+      "question": "The diagram shows an animal cell at metaphase II of meiosis.\n\nWhat happens in the next stage?",
+      "choices": [
+        "Homologous chromosomes separate",
+        "Sister chromatids separate",
+        "DNA of the chromosomes replicates",
+        "Homologous chromosomes pair up"
+      ],
+      "answer": "B",
+      "explanation": "Metaphase II is followed by anaphase II, when the centromeres divide and the sister chromatids are pulled to opposite poles.",
+      "diagram": true
+    },
+    {
+      "id": "29",
+      "source": "33fecc90-9af2-4269-9b10-9b54d564605e",
+      "topic": "6.3 Meiosis",
+      "question": "The diagram shows an animal cell at metaphase II of meiosis.\n\nHow many chromatids are there in this cell?",
+      "choices": [
+        "2",
+        "8",
+        "16",
+        "4"
+      ],
+      "answer": "B",
+      "explanation": "There are 4 chromosomes at the equator, and each has 2 sister chromatids: 4 x 2 = 8.",
+      "diagram": true
+    },
+    {
+      "id": "30",
+      "source": "33fecc90-9af2-4269-9b10-9b54d564605e",
+      "topic": "6.3 Meiosis",
+      "question": "The diagram shows an animal cell at metaphase II of meiosis.\n\nWhat is the diploid number of chromosomes (2n) of this animal?",
+      "choices": [
+        "4",
+        "16",
+        "2",
+        "8"
+      ],
+      "answer": "D",
+      "explanation": "A cell at metaphase II is already haploid. It has 4 chromosomes, so n = 4 and 2n = 8.",
+      "diagram": true
+    },
+    {
+      "id": "31",
+      "source": "33fecc90-9af2-4269-9b10-9b54d564605e",
+      "topic": "6.3 Meiosis",
+      "question": "The diagram shows an animal cell at metaphase II of meiosis.\n\nWhich feature shows that this is not a plant cell?",
+      "choices": [
+        "It has no cell wall",
+        "It has cytoplasm",
+        "It has chromosomes",
+        "It has spindle fibres"
+      ],
+      "answer": "A",
+      "explanation": "The cell is surrounded only by a thin membrane, with no cell wall. Spindle fibres, chromosomes and cytoplasm are found in dividing plant cells too.",
+      "diagram": true
+    },
+    {
+      "id": "32",
+      "source": "c0342d02-117b-47cb-8cf3-84bb69d5f72b",
+      "topic": "6.3 Meiosis",
+      "question": "During which stage does crossing over take place?",
+      "choices": [
+        "Metaphase I",
+        "Anaphase II",
+        "Prophase I",
+        "Prophase II"
+      ],
+      "answer": "C",
+      "explanation": "In prophase I, homologous chromosomes pair up (synapsis) and exchange segments between non-sister chromatids.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "c0342d02-117b-47cb-8cf3-84bb69d5f72b",
+      "topic": "6.3 Meiosis",
+      "question": "How are the chromosomes arranged at metaphase I of meiosis?",
+      "choices": [
+        "In homologous pairs at the equator",
+        "In two groups at opposite poles",
+        "In loose threads inside the nucleus",
+        "In a single row at the equator"
+      ],
+      "answer": "A",
+      "explanation": "At metaphase I the homologous chromosomes line up side by side in pairs. A single row is seen at metaphase II and in mitosis.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "c0342d02-117b-47cb-8cf3-84bb69d5f72b",
+      "topic": "6.3 Meiosis",
+      "question": "What separates during anaphase I of meiosis?",
+      "choices": [
+        "Sister chromatids",
+        "Homologous chromosomes",
+        "Strands of a DNA molecule",
+        "Pairs of centrioles"
+      ],
+      "answer": "B",
+      "explanation": "Homologous chromosomes move to opposite poles in anaphase I. Their sister chromatids stay joined until anaphase II.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "2ad4d46e-3cf7-49cb-8893-90ff92328ac7",
+      "topic": "6.3 Meiosis",
+      "question": "Two brothers have the same parents but look different. Which event in meiosis contributes to this?",
+      "choices": [
+        "Separation of the cytoplasm into two parts",
+        "Replication of DNA before the cell divides",
+        "Formation of a nuclear membrane at the poles",
+        "Crossing over between homologous chromosomes"
+      ],
+      "answer": "D",
+      "explanation": "Crossing over makes new combinations of genes, so each gamete is genetically different.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "2ad4d46e-3cf7-49cb-8893-90ff92328ac7",
+      "topic": "6.3 Meiosis",
+      "question": "Why is meiosis important for keeping the chromosome number of a species constant?",
+      "choices": [
+        "It forms haploid gametes that grow into haploid body cells",
+        "It forms diploid gametes that fuse into a haploid zygote",
+        "It forms haploid gametes that fuse into a diploid zygote",
+        "It forms diploid gametes that fuse into a diploid zygote"
+      ],
+      "answer": "C",
+      "explanation": "Gametes have half the chromosome number (n). At fertilisation n + n = 2n, so the number stays the same in every generation.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "2ad4d46e-3cf7-49cb-8893-90ff92328ac7",
+      "topic": "6.3 Meiosis",
+      "question": "Ten cells in a testis each complete meiosis. How many sperm cells are formed?",
+      "choices": [
+        "40",
+        "20",
+        "10",
+        "80"
+      ],
+      "answer": "A",
+      "explanation": "Each cell that completes meiosis gives four haploid cells, so 10 x 4 = 40 sperm cells.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "2ad4d46e-3cf7-49cb-8893-90ff92328ac7",
+      "topic": "6.3 Meiosis",
+      "question": "Which process takes place in meiosis but not in mitosis?",
+      "choices": [
+        "Formation of spindle fibres",
+        "Pairing of homologous chromosomes",
+        "Separation of sister chromatids",
+        "Breakdown of the nuclear membrane"
+      ],
+      "answer": "B",
+      "explanation": "Homologous chromosomes pair up (synapsis) only in prophase I of meiosis. The other events take place in both.",
+      "diagram": false
+    },
+    {
+      "id": "39",
+      "source": "214c6411-2348-43e5-bd18-bfd4ba828171",
+      "topic": "6.3 Meiosis",
+      "question": "In which part of a flower does meiosis take place to form pollen grains?",
+      "choices": [
+        "Petal",
+        "Stigma",
+        "Sepal",
+        "Anther"
+      ],
+      "answer": "D",
+      "explanation": "Pollen grains carry the male gametes. They are formed after meiosis in the anther.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "214c6411-2348-43e5-bd18-bfd4ba828171",
+      "topic": "6.3 Meiosis",
+      "question": "A gamete of a chimpanzee has 24 chromosomes. How many chromosomes are in its zygote and in its muscle cell nucleus?",
+      "choices": [
+        "Zygote: 24, muscle: 48",
+        "Zygote: 48, muscle: 24",
+        "Zygote: 48, muscle: 48",
+        "Zygote: 24, muscle: 24"
+      ],
+      "answer": "C",
+      "explanation": "Two gametes fuse to give 24 + 24 = 48 in the zygote. Body cells form from the zygote by mitosis, so they also have 48.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "c0342d02-117b-47cb-8cf3-84bb69d5f72b",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "A person has Down syndrome. How many chromosomes are in each of his body cells?",
+      "choices": [
+        "45",
+        "46",
+        "23",
+        "47"
+      ],
+      "answer": "D",
+      "explanation": "A person with Down syndrome has three copies of chromosome 21, giving 47 chromosomes in place of 46.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "c0342d02-117b-47cb-8cf3-84bb69d5f72b",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "One pair of homologous chromosomes fails to separate in anaphase I of a human cell. Meiosis II is normal. How many chromosomes are in the gametes formed?",
+      "choices": [
+        "All of the gametes have 23",
+        "All of the gametes have 24",
+        "Some have 24 and some have 22",
+        "Some have 23 and some have 22"
+      ],
+      "answer": "C",
+      "explanation": "Both chromosomes of the pair go into one cell. This leads to gametes with 23 + 1 = 24 and gametes with 23 - 1 = 22.",
+      "diagram": false
+    },
+    {
+      "id": "43",
+      "source": "24dd8a0a-cc3c-4484-ba37-b8d60f9d181e",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "What is the cause of cancer?",
+      "choices": [
+        "Failure of cells to replicate DNA",
+        "Uncontrolled mitosis of cells",
+        "Uncontrolled meiosis of cells",
+        "Failure of gametes to fuse together"
+      ],
+      "answer": "B",
+      "explanation": "Cancer starts when the control of the cell cycle fails, so cells divide by mitosis again and again to form a tumour.",
+      "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "24dd8a0a-cc3c-4484-ba37-b8d60f9d181e",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "Cells from a lung tumour are later found growing in the liver of the same patient. Which statement is correct?",
+      "choices": [
+        "The tumour is malignant and has spread",
+        "The tumour is benign and has spread",
+        "The tumour is malignant and stays in place",
+        "The tumour is benign and stays in place"
+      ],
+      "answer": "A",
+      "explanation": "Only malignant tumours spread through the blood or lymph to other organs. This spread is called metastasis.",
+      "diagram": false
+    },
+    {
+      "id": "45",
+      "source": "24dd8a0a-cc3c-4484-ba37-b8d60f9d181e",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "Which habit increases the risk of cancer the most?",
+      "choices": [
+        "Sleeping eight hours a night",
+        "Drinking plenty of plain water",
+        "Smoking cigarettes every day",
+        "Eating fresh fruit every day"
+      ],
+      "answer": "C",
+      "explanation": "Cigarette smoke contains carcinogens such as tar, which damage DNA and can upset the control of cell division.",
+      "diagram": false
+    },
+    {
+      "id": "46",
+      "source": "3781e181-87ff-406c-977a-59a913dc59b0",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "Two dishes each start with 1000 cancer cells. After 48 hours, the dish without a drug has 4000 cells and the dish with the drug has 1000 cells, all alive. What is the effect of the drug?",
+      "choices": [
+        "It turns the cancer cells into gametes",
+        "It makes the cancer cells divide faster",
+        "It kills most of the cancer cells",
+        "It stops the cancer cells from dividing"
+      ],
+      "answer": "D",
+      "explanation": "The number of cells stays at 1000 and all are alive, so the drug stops cell division without killing the cells.",
+      "diagram": false
+    },
+    {
+      "id": "47",
+      "source": "3781e181-87ff-406c-977a-59a913dc59b0",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "How does radiotherapy treat a tumour?",
+      "choices": [
+        "A surgeon cuts out the cancer cells and nearby tissue",
+        "High-energy radiation destroys the DNA of cancer cells",
+        "A drug in the blood blocks the division of cancer cells",
+        "High-energy radiation supplies oxygen to cancer cells"
+      ],
+      "answer": "B",
+      "explanation": "Radiotherapy aims high-energy radiation at the tumour. It damages the DNA so the cancer cells die or stop dividing. Using drugs is chemotherapy.",
+      "diagram": false
+    }
+  ]
+}
