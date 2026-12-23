@@ -198,6 +198,69 @@ export async function approveAccountRequest(
   return { studentId: made.studentId, unsent };
 }
 
+/**
+ * Subjects switched on when a request is approved automatically, by grade.
+ * A grade not listed here (Year 6, or any new one) is not auto-approved and
+ * waits in the Requests list for a teacher, as before.
+ */
+const AUTO_APPROVE_SUBJECTS: Record<string, string[]> = {
+  "Form 1": ["Science", "Geography", "Mathematics"],
+  "Form 2": ["Science", "Geography", "Mathematics"],
+  "Form 3": ["Science", "Geography", "Mathematics"],
+  "Form 4": ["Biology", "Physics", "Chemistry", "Science", "Add Math"],
+  "Form 5": ["Biology", "Physics", "Chemistry", "Science", "Add Math"],
+};
+
+/**
+ * Auto approvals in any 24 hours, at most. Each approval sends two emails
+ * (student and parent) and the mail service allows 100 a day on its free
+ * plan, so past this the requests wait in the Requests list for a teacher
+ * instead of sending emails that would not arrive.
+ */
+const AUTO_APPROVE_PER_DAY = 40;
+
+/** On unless AUTO_APPROVE_ACCOUNT_REQUESTS is set to "off" on the server. */
+export function autoApproveEnabled(): boolean {
+  return (process.env.AUTO_APPROVE_ACCOUNT_REQUESTS ?? "").trim().toLowerCase() !== "off";
+}
+
+/**
+ * Approves the waiting request for this email straight away, with the
+ * default subjects for its grade, the parent it names and the centre it
+ * chose: the same as a teacher pressing "Approve and email link". Leaves the
+ * request waiting (and says why) when its grade has no defaults, the day's
+ * auto approvals are used up, or the approval fails for any reason.
+ */
+export async function autoApproveRequest(
+  email: string,
+  portalOrigin: string
+): Promise<{ studentId: string; unsent: Unsent[] } | { skipped: string }> {
+  if (!autoApproveEnabled()) return { skipped: "auto approval is off" };
+  const request = await prisma.accountRequest.findUnique({ where: { email: email.trim().toLowerCase() } });
+  if (!request) return { skipped: "no waiting request" };
+  const subjects = request.grade ? AUTO_APPROVE_SUBJECTS[request.grade] : undefined;
+  if (!subjects) return { skipped: `no default subjects for ${request.grade ?? "no grade"}` };
+
+  const since = new Date(Date.now() - 24 * 60 * 60 * 1000);
+  const recent = await prisma.activityLog.count({ where: { action: "account-request.auto-approve", createdAt: { gte: since } } });
+  if (recent >= AUTO_APPROVE_PER_DAY) return { skipped: "daily auto approval limit reached" };
+
+  const result = await approveAccountRequest(
+    request.id,
+    {
+      name: request.name,
+      grade: request.grade,
+      subjects,
+      centreId: request.centreId,
+      parentName: "",
+      parentEmail: request.parentEmail ?? "",
+    },
+    portalOrigin
+  );
+  if ("error" in result) return { skipped: result.error };
+  return result;
+}
+
 export async function rejectAccountRequest(requestId: string): Promise<void> {
   await prisma.accountRequest.deleteMany({ where: { id: requestId } });
 }

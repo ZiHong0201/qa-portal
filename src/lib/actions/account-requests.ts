@@ -6,22 +6,46 @@ import { redirect } from "next/navigation";
 import { canAssignCentre, requireStaff, visibleCentreIds } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { type Result, authLang, resetLinkOrigin } from "@/lib/password.server";
-import { approveAccountRequest, rejectAccountRequest, requestAccount } from "@/lib/account-request.server";
-import { logActivity } from "@/lib/activity.server";
+import { approveAccountRequest, autoApproveRequest, rejectAccountRequest, requestAccount } from "@/lib/account-request.server";
+import { logActivity, logSystemActivity } from "@/lib/activity.server";
 
 const text = (v: FormDataEntryValue | null) => (typeof v === "string" ? v : "");
 
 export async function requestStudentAccount(_prev: Result, formData: FormData): Promise<Result> {
-  return requestAccount(
+  const email = text(formData.get("email"));
+  const result = await requestAccount(
     {
       name: text(formData.get("name")),
-      email: text(formData.get("email")),
+      email,
       centreId: text(formData.get("centreId")),
       grade: text(formData.get("grade")),
       parentEmail: text(formData.get("parentEmail")),
     },
     await authLang()
   );
+  if (result.success) {
+    // Approve it at once with the grade's default subjects, where we can.
+    // The visitor sees the same answer either way (see requestAccount), and
+    // anything that cannot be auto-approved simply waits for a teacher.
+    try {
+      const h = await headers();
+      const auto = await autoApproveRequest(email, resetLinkOrigin(h.get("host"), h.get("x-forwarded-proto")));
+      if ("studentId" in auto) {
+        const made = await prisma.user.findUnique({ where: { id: auto.studentId }, select: { name: true, email: true, grade: true } });
+        const unsent = auto.unsent.length ? ` (email not sent to: ${auto.unsent.join(", ")})` : "";
+        await logSystemActivity(
+          "account-request.auto-approve",
+          `Auto-approved account request from ${made ? `${made.name} (${made.email}), ${made.grade ?? "no grade"}` : "a student"}${unsent}`,
+          auto.studentId
+        );
+        revalidatePath("/admin/students");
+        revalidatePath("/admin/students/requests");
+      }
+    } catch (e) {
+      console.error("auto approval failed:", e instanceof Error ? e.message : e);
+    }
+  }
+  return result;
 }
 
 /**

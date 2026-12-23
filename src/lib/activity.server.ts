@@ -54,6 +54,21 @@ export async function logActivity(session: Session, action: string, summary: str
   await write({ id: session.user.id, name: session.user.name, role: session.user.role }, action, summary, targetId);
 }
 
+/**
+ * Records something the portal did by itself, with nobody signed in behind
+ * it (for example approving an account request automatically). Shown on the
+ * page as done by "Portal".
+ */
+export async function logSystemActivity(action: string, summary: string, targetId?: string | null) {
+  try {
+    await prisma.activityLog.create({
+      data: { actorId: null, actorName: "Portal", actorRole: "SYSTEM", action, summary: summary.slice(0, 500), targetId: targetId ?? null },
+    });
+  } catch (error) {
+    console.error("Activity log write failed", action, error);
+  }
+}
+
 /** Records a successful sign-in. */
 export async function logLogin(user: { id: string; name: string; role: string }) {
   await write(user, "login", "Signed in", user.id);
