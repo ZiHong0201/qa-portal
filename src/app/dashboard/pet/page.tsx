@@ -4,7 +4,7 @@ import { auth } from "@/auth";
 import { dayKey } from "@/lib/check-in";
 import { getPetRow } from "@/lib/study-pet.server";
 import { getStudentNav } from "@/lib/points";
-import { getPetPricing, getPetThings } from "@/lib/pet-house.server";
+import { getPetCollectionOn, getPetPricing, getPetThings } from "@/lib/pet-house.server";
 import { PET_ITEMS, SNACKS_A_DAY, petPrice, type PetItem, type PetPrice } from "@/lib/pet-house";
 import {
   DAILY_GOAL,
@@ -20,6 +20,7 @@ import { PetArt } from "@/components/pet-art";
 import { PetHouse } from "./pet-house";
 import { EggPicker } from "./egg-picker";
 import { HatchForm } from "./hatch-form";
+import { RulesScroll } from "./rules-scroll";
 import { viewerBase } from "@/lib/front-door.server";
 
 // How long after hatching the pet page still plays the hatching animation -
@@ -47,10 +48,12 @@ export default async function PetPage() {
   if (look.stage === "egg") {
     const toHatch = Math.max(0, HATCH_GROWTH - row.growth);
     const elementName = t.elements[look.element].name;
+    const collecting = await getPetCollectionOn();
     return (
       <div className="mx-auto max-w-lg">
         <h1 className="mb-6 text-2xl font-bold text-sky-950">{t.eggTitle(elementName)}</h1>
-        <div className="rounded-2xl border border-sky-100 bg-gradient-to-b from-sky-50 to-white p-6 text-center shadow-sm">
+        <div className="rounded-2xl border border-sky-100 bg-gradient-to-b from-sky-50 to-white p-6 text-center shadow-sm relative">
+          {collecting && <RulesScroll className="absolute top-3 right-3 z-10" />}
           <PetArt
             look={look}
             warmth={row.growth / HATCH_GROWTH}
@@ -80,10 +83,11 @@ export default async function PetPage() {
     );
   }
 
-  const [nav, pricing, things] = await Promise.all([
+  const [nav, pricing, things, collecting] = await Promise.all([
     getStudentNav(session.user.id),
     getPetPricing(),
     getPetThings(session.user.id),
+    getPetCollectionOn(),
   ]);
   // Only what is on sale: an unreleased item never reaches the browser.
   const prices: Partial<Record<PetItem, PetPrice>> = {};
@@ -107,6 +111,7 @@ export default async function PetPage() {
         snacksLeft={things.snacksLeft}
         status={statusOf(row, today, SNACKS_A_DAY - things.snacksLeft)}
         justHatched={justHatched}
+        rules={collecting ? t.rules.progress(name, row.growth) : null}
       >
         <section className="grid grid-cols-2 gap-4">
           <div className="rounded-2xl border border-sky-100 bg-white p-5 shadow-sm">

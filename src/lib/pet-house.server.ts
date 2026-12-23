@@ -1,5 +1,6 @@
 import { Prisma } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
+import { PET_COLLECTION_KEY } from "@/lib/pet-collection";
 import { dayKey } from "@/lib/check-in";
 import { getStudentBalance } from "@/lib/points";
 import {
@@ -18,6 +19,12 @@ import {
 export async function getPetPricing(): Promise<PetPricing> {
   const row = await prisma.portalSetting.findUnique({ where: { key: PET_ITEMS_KEY } });
   return parsePetPricing(row?.value);
+}
+
+/** Whether students are shown evolving and collecting: see pet-collection.ts. */
+export async function getPetCollectionOn(): Promise<boolean> {
+  const row = await prisma.portalSetting.findUnique({ where: { key: PET_COLLECTION_KEY } });
+  return row?.value === "true";
 }
 
 export async function savePetPricing(pricing: PetPricing): Promise<void> {

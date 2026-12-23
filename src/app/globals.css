@@ -632,3 +632,25 @@ select {
     animation: none;
   }
 }
+
+/* The rules scroll on the pet page, unrolling as it opens. */
+@keyframes scroll-open {
+  from {
+    grid-template-rows: 0fr;
+  }
+  to {
+    grid-template-rows: 1fr;
+  }
+}
+.scroll-open {
+  grid-template-rows: 1fr;
+  animation: scroll-open 0.7s ease-out;
+}
+.scroll-open > * {
+  min-height: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .scroll-open {
+    animation: none;
+  }
+}

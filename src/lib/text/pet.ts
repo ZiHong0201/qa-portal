@@ -3,8 +3,9 @@
 // secondary students, so its voice is a little dry rather than babyish.
 
 import { SNACKS_A_DAY, type ClothesKind, type PetItem } from "@/lib/pet-house";
+import { EVOLVE_GROWTH, PETS_IN_ALL, PETS_PER_ELEMENT } from "@/lib/pet-collection";
 import type { PetRefusal } from "@/lib/pet-house.server";
-import type { Element, Mood, Status } from "@/lib/study-pet";
+import { DAILY_GROWTH_CAP, HATCH_GROWTH, type Element, type Mood, type Status } from "@/lib/study-pet";
 
 export const petText = {
   title: "Pet",
@@ -148,6 +149,24 @@ export const petText = {
     cannotAfford: "You don't have enough points for that.",
     priceChanged: "The price has just changed. Check it and try again.",
   } satisfies Record<PetRefusal, string>,
+
+  // The scroll behind the "?".
+  rules: {
+    open: "How pets evolve",
+    title: "How pets evolve",
+    steps: [
+      { title: "Hatch", body: `Get ${HATCH_GROWTH} questions right and your egg hatches.`, picture: "/pet/eggs/fire.png" },
+      { title: "Grow", body: `Every right answer is 1 growth, up to ${DAILY_GROWTH_CAP} a day.`, picture: "/pet/pets/fire-content.png" },
+      { title: "Evolve", body: `At ${EVOLVE_GROWTH} growth, your pet evolves.`, picture: "/pet/scroll/evolved.png" },
+      { title: "Catch a new one", body: "Then pick another egg. Extra answers carry over to it.", picture: "/pet/eggs/water.png" },
+      { title: "Collect them all", body: `${PETS_PER_ELEMENT} pets in each element, ${PETS_IN_ALL} in all. No repeats until you have all ${PETS_PER_ELEMENT}.`, picture: "/pet/pets/gravity-content.png" },
+      { title: "Get lucky", body: "About 1 egg in 20 hatches in rare, shiny colours.", picture: "/pet/pets/earth-rare-happy.png" },
+    ],
+    note: "Points can't buy growth. Only right answers count.",
+    progress: (name: string, growth: number) =>
+      growth >= EVOLVE_GROWTH ? `${name} is ready to evolve!` : `${name}: ${growth} of ${EVOLVE_GROWTH} growth`,
+    close: "Got it",
+  },
 
   // What the actions send back.
   mustBeStudent: "You must be signed in as a student.",

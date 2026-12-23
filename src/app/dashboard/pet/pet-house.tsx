@@ -18,6 +18,7 @@ import {
 } from "@/lib/pet-house";
 import { PET_NAME_MAX_LENGTH, STATUSES, STATUS_FULL, type PetLook, type Status } from "@/lib/study-pet";
 import { petText as t } from "@/lib/text/pet";
+import { RulesScroll } from "./rules-scroll";
 
 type Doing = { what: "hug" | "ball" } | { what: "eat"; food: Food };
 
@@ -52,6 +53,7 @@ export function PetHouse({
   snacksLeft,
   status,
   justHatched,
+  rules,
   children,
 }: {
   look: PetLook;
@@ -63,6 +65,8 @@ export function PetHouse({
   snacksLeft: number;
   status: Record<Status, number>;
   justHatched: boolean;
+  /** How far it is from evolving, for the rules scroll. Null hides the scroll. */
+  rules: string | null;
   /** Goes under the pet, or after the shop on a phone. */
   children: ReactNode;
 }) {
@@ -187,7 +191,8 @@ export function PetHouse({
               </span>
             )}
           </div>
-          <div className="p-5">
+          <div className="relative p-5">
+            {rules && <RulesScroll progress={rules} className="absolute top-3 right-3" />}
             <h1 className="text-2xl font-bold text-sky-950">
               {name}
               {look.rare && (
