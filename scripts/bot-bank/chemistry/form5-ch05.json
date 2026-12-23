@@ -1501,6 +1501,1401 @@
       "answer": "A",
       "explanation": "Green technology removes the pollutants (here, toxic heavy metal ions) before the effluent is released. Diluting or hiding waste does not remove them.",
       "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "What is the IUPAC name of glycerol?",
+      "choices": [
+        "Propane-1,2-diol",
+        "Propan-1-ol",
+        "Propane-1,2,3-triol",
+        "Propanoic acid"
+      ],
+      "answer": "C",
+      "explanation": "Glycerol has three carbon atoms, each carrying one hydroxyl group, so it is propane-1,2,3-triol.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "Which linkage joins the fatty acid units to the glycerol unit in a molecule of fat?",
+      "choices": [
+        "–C=C–",
+        "–CONH–",
+        "–O–O–",
+        "–COO–"
+      ],
+      "answer": "D",
+      "explanation": "Fats are esters, so each fatty acid unit is joined to glycerol by an ester (carboxylate) linkage, –COO–.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "How many ester linkages are there in one molecule of a fat?",
+      "choices": [
+        "1",
+        "3",
+        "2",
+        "6"
+      ],
+      "answer": "B",
+      "explanation": "Each of the three –OH groups of glycerol forms one ester linkage with a fatty acid, giving three linkages.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "Glycerol reacts with fatty acids to form a fat and water. What type of reaction is this?",
+      "choices": [
+        "Saponification",
+        "Hydrogenation",
+        "Neutralisation",
+        "Esterification"
+      ],
+      "answer": "D",
+      "explanation": "An alcohol (glycerol) reacts with carboxylic acids (fatty acids) to form an ester and water. This is esterification.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "A saturated fatty acid has the general formula CₙH₂ₙ₊₁COOH. Which of these fatty acids is unsaturated?",
+      "choices": [
+        "C₁₇H₃₃COOH",
+        "C₁₅H₃₁COOH",
+        "C₁₁H₂₃COOH",
+        "C₁₇H₃₅COOH"
+      ],
+      "answer": "A",
+      "explanation": "For n = 17, a saturated acid has 2(17) + 1 = 35 hydrogen atoms in the chain. C₁₇H₃₃COOH (oleic acid) has two fewer, so it has one C=C bond.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "A few drops of acidified potassium manganate(VII) solution are shaken with sunflower oil. What is observed?",
+      "choices": [
+        "The purple colour is decolourised",
+        "A brown gas is given off",
+        "A white precipitate forms",
+        "The purple colour turns green"
+      ],
+      "answer": "A",
+      "explanation": "Sunflower oil is unsaturated. The C=C bonds are oxidised by acidified potassium manganate(VII), so its purple colour disappears.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "Each molecule of an oil has two C=C double bonds. What mass of bromine, Br₂, reacts completely with 0.1 mol of the oil? [Relative atomic mass: Br = 80]",
+      "choices": [
+        "64 g",
+        "16 g",
+        "8 g",
+        "32 g"
+      ],
+      "answer": "D",
+      "explanation": "Each C=C bond adds one Br₂ molecule. Moles of Br₂ = 0.1 × 2 = 0.2 mol. Mass = 0.2 × 160 = 32 g.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "A cloth is stained with cooking oil. Which liquid dissolves the oil best?",
+      "choices": [
+        "Dilute sulphuric acid",
+        "Distilled water",
+        "Salt solution",
+        "Hexane"
+      ],
+      "answer": "D",
+      "explanation": "Oils are covalent, non-polar compounds. They dissolve in organic solvents such as hexane but not in water or aqueous solutions.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "Cooking oil is poured into a beaker of water and stirred. After a while, the oil forms a separate layer on top. Which pair of properties explains this?",
+      "choices": [
+        "Insoluble in water and denser than water",
+        "Soluble in water and denser than water",
+        "Insoluble in water and less dense than water",
+        "Soluble in water and less dense than water"
+      ],
+      "answer": "C",
+      "explanation": "Oil does not dissolve in water, so two layers form. It floats because its density is lower than that of water.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "Whales and seals have a thick layer of fat under the skin. What is the main function of this layer?",
+      "choices": [
+        "To help the muscles contract",
+        "To reduce the loss of heat from the body",
+        "To absorb oxygen from the water",
+        "To make vitamins for the body"
+      ],
+      "answer": "B",
+      "explanation": "Fat is a poor conductor of heat, so a layer of fat under the skin acts as a heat insulator.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "Which class of food supplies the most energy per gram?",
+      "choices": [
+        "Carbohydrates",
+        "Vitamins",
+        "Proteins",
+        "Fats"
+      ],
+      "answer": "D",
+      "explanation": "One gram of fat releases about 37 kJ, roughly twice the energy from one gram of carbohydrate or protein (about 17 kJ).",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "8b9e276f-c23c-48ce-8c39-950309c67348",
+      "topic": "5.1 Oils and Fats",
+      "question": "A patient has a high level of cholesterol in the blood. Which change of diet is the most helpful?",
+      "choices": [
+        "Replace corn oil with ghee",
+        "Replace butter with olive oil",
+        "Replace olive oil with butter",
+        "Replace sunflower oil with lard"
+      ],
+      "answer": "B",
+      "explanation": "Butter, ghee and lard are rich in saturated fats, which raise blood cholesterol. Olive oil is mostly unsaturated.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "A bottle of cooking oil is left open for several months and develops an unpleasant smell. What has happened to the oil?",
+      "choices": [
+        "It has been neutralised by carbon dioxide",
+        "It has been polymerised by sunlight",
+        "It has been oxidised by oxygen in the air",
+        "It has been hydrogenated by the air"
+      ],
+      "answer": "C",
+      "explanation": "Oils turn rancid when oxygen attacks their molecules, especially at the C=C bonds, forming substances with a bad smell.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "Which of the following is an animal fat?",
+      "choices": [
+        "Corn oil",
+        "Cocoa butter",
+        "Ghee",
+        "Palm olein"
+      ],
+      "answer": "C",
+      "explanation": "Ghee is made from the fat in milk. Palm olein, corn oil and cocoa butter all come from plants.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "Glycerol has the molecular formula C₃H₈O₃. What mass of glycerol is needed to produce 0.5 mol of a fat? [Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "23 g",
+        "92 g",
+        "138 g",
+        "46 g"
+      ],
+      "answer": "D",
+      "explanation": "One mole of glycerol gives one mole of fat. Mᵣ of glycerol = 3(12) + 8(1) + 3(16) = 92. Mass = 0.5 × 92 = 46 g.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "Molecules of fats and oils are also called triglycerides. What does this name tell us about their structure?",
+      "choices": [
+        "Three glycerol units are joined to one fatty acid unit",
+        "Three carbon atoms are found in each fatty acid chain",
+        "Three C=C double bonds are found in each molecule",
+        "Three fatty acid units are joined to one glycerol unit"
+      ],
+      "answer": "D",
+      "explanation": "\"Tri\" refers to the three fatty acid units and \"glyceride\" to the single glycerol unit they are attached to.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "The percentage of unsaturated fatty acids in four oils is given below.\n\nOil W: 12%\nOil X: 50%\nOil Y: 73%\nOil Z: 91%\n\nEqual masses of the oils are shaken with bromine water. Which oil decolourises the largest volume of bromine water?",
+      "choices": [
+        "Oil Y",
+        "Oil Z",
+        "Oil W",
+        "Oil X"
+      ],
+      "answer": "B",
+      "explanation": "Bromine adds to C=C bonds. Oil Z has the highest percentage of unsaturated fatty acids, so it reacts with the most bromine.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "The melting points of four fats and oils are given below.\n\nP: −18 °C\nQ: 6 °C\nR: 35 °C\nS: 44 °C\n\nWhich of them are liquids at a room temperature of 27 °C?",
+      "choices": [
+        "P, Q and R only",
+        "P and Q only",
+        "Q, R and S only",
+        "R and S only"
+      ],
+      "answer": "B",
+      "explanation": "A substance is a liquid when the temperature is above its melting point. Only P and Q melt below 27 °C.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "a8cbc345-5282-4704-a1bb-1e6ad73edc32",
+      "topic": "5.1 Oils and Fats",
+      "question": "A food label states that an oil is \"polyunsaturated\". What does this mean?",
+      "choices": [
+        "Its fatty acid chains have more than one C=C double bond",
+        "Its molecules have more than three ester linkages",
+        "Its molecules are joined into long polymer chains",
+        "Its fatty acid chains have only C–C single bonds"
+      ],
+      "answer": "A",
+      "explanation": "\"Poly\" means many. Polyunsaturated fatty acids, such as linoleic acid, have two or more C=C double bonds in the chain.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "16c1445c-3313-4272-a9af-45586109649f",
+      "topic": "5.2 Cleaning Agents",
+      "question": "Which phrase best describes saponification?",
+      "choices": [
+        "Acidic hydrolysis of an ester",
+        "Alkaline hydrolysis of an ester",
+        "Addition of hydrogen to an oil",
+        "Dehydration of an alcohol"
+      ],
+      "answer": "B",
+      "explanation": "In saponification an oil or fat (an ester) is hydrolysed by a hot concentrated alkali to give soap and glycerol.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "f96f7912-70ab-4c99-9636-1c90a0eb46e3",
+      "topic": "5.2 Cleaning Agents",
+      "question": "Palm oil contains esters of palmitic acid, C₁₅H₃₁COOH. The oil is boiled with concentrated potassium hydroxide solution. What is the formula of the soap formed?",
+      "choices": [
+        "C₁₅H₃₁COOH",
+        "C₁₅H₃₁COONa",
+        "C₁₅H₃₁OSO₃K",
+        "C₁₅H₃₁COOK"
+      ],
+      "answer": "D",
+      "explanation": "The alkali supplies K⁺ ions, so the soap is the potassium salt of palmitic acid, C₁₅H₃₁COOK (potassium palmitate).",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "16c1445c-3313-4272-a9af-45586109649f",
+      "topic": "5.2 Cleaning Agents",
+      "question": "In the preparation of soap, the solid soap is filtered off and then rinsed with a little distilled water. What is the purpose of rinsing?",
+      "choices": [
+        "To remove unreacted palm oil",
+        "To make the soap more soluble",
+        "To remove excess alkali and glycerol",
+        "To turn the soap into a detergent"
+      ],
+      "answer": "C",
+      "explanation": "Sodium hydroxide and glycerol are soluble in water, so rinsing washes them off the soap. Excess alkali would be harmful to the skin.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "99a78bfd-8e91-4f68-9286-461a7eea06d9",
+      "topic": "5.2 Cleaning Agents",
+      "question": "The anion of a detergent is CH₃(CH₂)₁₁OSO₃⁻. Which part of the anion dissolves in water?",
+      "choices": [
+        "–(CH₂)₁₁–",
+        "–OSO₃⁻",
+        "CH₃–",
+        "CH₃(CH₂)₁₁–"
+      ],
+      "answer": "B",
+      "explanation": "The charged sulphate group is hydrophilic and dissolves in water. The hydrocarbon chain is hydrophobic and dissolves in grease.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "285ca1f7-7f40-444d-ac3c-b9831a155bfa",
+      "topic": "5.2 Cleaning Agents",
+      "question": "A greasy plate is soaked in detergent solution, and then scrubbed with a sponge. How does scrubbing help the cleaning?",
+      "choices": [
+        "It turns the grease into soap and glycerol",
+        "It makes the grease dissolve in the water",
+        "It increases the surface tension of water",
+        "It breaks the loosened grease into small droplets"
+      ],
+      "answer": "D",
+      "explanation": "Mechanical agitation pulls the grease, already surrounded by detergent anions, off the surface and breaks it into small droplets that are rinsed away.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "938597dc-5c06-422e-bc64-f7ac5cfe429b",
+      "topic": "5.2 Cleaning Agents",
+      "question": "A piece of red litmus paper and a piece of blue litmus paper are dipped into a solution of bath soap. What is observed?",
+      "choices": [
+        "Neither paper changes colour",
+        "Both papers are bleached white",
+        "Red litmus turns blue; blue litmus stays blue",
+        "Blue litmus turns red; red litmus stays red"
+      ],
+      "answer": "C",
+      "explanation": "Soap is the salt of a strong alkali and a weak acid, so its solution is slightly alkaline and turns red litmus blue.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "f323f86a-de50-4c64-9630-5388de00d29f",
+      "topic": "5.2 Cleaning Agents",
+      "question": "A white tablecloth has a tea stain. Which additive in a detergent turns the coloured stain into a colourless substance?",
+      "choices": [
+        "Sodium tripolyphosphate",
+        "Sodium silicate",
+        "Sodium sulphate",
+        "Sodium perborate"
+      ],
+      "answer": "D",
+      "explanation": "Sodium perborate is a whitening (bleaching) agent. It releases oxygen that oxidises coloured stains to colourless substances.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "a313c477-8c7b-44ef-9a31-fab0cd1ca0d0",
+      "topic": "5.2 Cleaning Agents",
+      "question": "Sodium sulphate is added to detergent powder. What is its function?",
+      "choices": [
+        "To keep the powder dry so that it flows freely",
+        "To remove protein stains such as egg",
+        "To make the detergent produce more foam",
+        "To give the washed clothes a pleasant smell"
+      ],
+      "answer": "A",
+      "explanation": "Sodium sulphate and sodium silicate are drying agents. They stop the detergent powder from absorbing moisture and forming lumps.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "a313c477-8c7b-44ef-9a31-fab0cd1ca0d0",
+      "topic": "5.2 Cleaning Agents",
+      "question": "The instructions on a biological detergent say \"Do not use in very hot water\". What is the reason?",
+      "choices": [
+        "The detergent forms scum in hot water",
+        "The fragrance turns into a toxic gas",
+        "The detergent anions lose their charge",
+        "The enzymes are denatured at high temperatures"
+      ],
+      "answer": "D",
+      "explanation": "Biological enzymes such as protease and lipase are proteins. High temperatures change their shape, so they can no longer break down stains.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "285ca1f7-7f40-444d-ac3c-b9831a155bfa",
+      "topic": "5.2 Cleaning Agents",
+      "question": "A thick layer of detergent foam covers the surface of a river near a laundry. How does this harm aquatic life?",
+      "choices": [
+        "The foam raises the temperature of the water",
+        "The water becomes too hard for fish",
+        "Less oxygen from the air dissolves in the water",
+        "The foam makes the water strongly acidic"
+      ],
+      "answer": "C",
+      "explanation": "Foam from non-biodegradable detergents covers the surface and reduces the oxygen dissolving in the water, so aquatic organisms may die.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "5953a846-5fb6-471e-908d-4d6861878ce9",
+      "topic": "5.3 Food Additives",
+      "question": "Dried apricots and raisins keep their colour and do not turn mouldy for months. Which preservative is commonly used for dried fruits?",
+      "choices": [
+        "Tartrazine",
+        "Sulphur dioxide",
+        "Aspartame",
+        "Sodium nitrite"
+      ],
+      "answer": "B",
+      "explanation": "Sulphur dioxide stops the growth of microorganisms and prevents dried fruits from browning. Sodium nitrite is used for processed meat.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "e9f7014e-a64b-4880-9ac1-beac0553f370",
+      "topic": "5.3 Food Additives",
+      "question": "A packet of potato crisps lists butylated hydroxytoluene (BHT) as an ingredient. What is the function of BHT?",
+      "choices": [
+        "To give the crisps a golden yellow colour",
+        "To stop the crisps from sticking together",
+        "To slow down the oil in the crisps turning rancid",
+        "To give the crisps a stronger salty taste"
+      ],
+      "answer": "C",
+      "explanation": "BHT is an antioxidant. It slows the oxidation of the oil in fried food, which would otherwise turn rancid.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "e95d365f-d432-44a3-b042-bc8f8e02f7c6",
+      "topic": "5.3 Food Additives",
+      "question": "Slices of apple turn brown soon after they are cut. A cook dips the slices in lemon juice and they stay pale. Which substance in lemon juice prevents the browning?",
+      "choices": [
+        "Ascorbic acid",
+        "Pectin",
+        "Lecithin",
+        "Sucrose"
+      ],
+      "answer": "A",
+      "explanation": "Browning is an oxidation. Ascorbic acid (vitamin C) in lemon juice is an antioxidant, so it slows the oxidation of the cut fruit.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "e4bd81b8-525c-411e-b612-fbba9e7255af",
+      "topic": "5.3 Food Additives",
+      "question": "Which natural substance is used to give curry and yellow rice their yellow colour?",
+      "choices": [
+        "Turmeric",
+        "Butterfly pea flowers",
+        "Pandan leaves",
+        "Caramel"
+      ],
+      "answer": "A",
+      "explanation": "Turmeric contains the yellow pigment curcumin. Pandan gives green, butterfly pea flowers give blue and caramel gives brown.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "e4bd81b8-525c-411e-b612-fbba9e7255af",
+      "topic": "5.3 Food Additives",
+      "question": "A blue sports drink contains a synthetic dye. To which class of dyes does it most likely belong?",
+      "choices": [
+        "Triphenyl compounds",
+        "Azo compounds",
+        "Benzoate compounds",
+        "Nitrite compounds"
+      ],
+      "answer": "A",
+      "explanation": "Triphenyl compounds give blue, green and purple colours. Azo compounds give yellow, red, brown and black colours.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "d5b8f5e6-6581-416b-9fe7-d40f00aed250",
+      "topic": "5.3 Food Additives",
+      "question": "A factory makes pineapple-flavoured sweets without using any real pineapple. Which ester gives the pineapple flavour?",
+      "choices": [
+        "Pentyl ethanoate",
+        "Octyl ethanoate",
+        "Ethyl butanoate",
+        "Methyl salicylate"
+      ],
+      "answer": "C",
+      "explanation": "Ethyl butanoate smells of pineapple. Pentyl ethanoate smells of banana and octyl ethanoate of orange.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "e4bd81b8-525c-411e-b612-fbba9e7255af",
+      "topic": "5.3 Food Additives",
+      "question": "How does an emulsifier keep oil and water mixed in a salad dressing?",
+      "choices": [
+        "It reacts with the oil to form a substance that is soluble in water",
+        "One part of its molecule dissolves in oil and the other part in water",
+        "It lowers the density of the water until it is equal to that of the oil",
+        "It evaporates the water so that only the oil is left in the dressing"
+      ],
+      "answer": "B",
+      "explanation": "An emulsifier molecule has an oil-loving part and a water-loving part, so it holds tiny oil droplets spread evenly through the water.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "e4bd81b8-525c-411e-b612-fbba9e7255af",
+      "topic": "5.3 Food Additives",
+      "question": "A cook stirs corn starch into a thin chilli sauce, and the sauce becomes more viscous. What type of food additive is the corn starch?",
+      "choices": [
+        "Preservative",
+        "Emulsifier",
+        "Thickener",
+        "Antioxidant"
+      ],
+      "answer": "C",
+      "explanation": "A thickener, such as starch or gelatin, increases the viscosity of a liquid food.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "5953a846-5fb6-471e-908d-4d6861878ce9",
+      "topic": "5.3 Food Additives",
+      "question": "A man eats salted eggs, salted fish and pickled vegetables every day. Which health problem is he most likely to develop?",
+      "choices": [
+        "Tooth decay",
+        "Night blindness",
+        "High blood pressure",
+        "Hyperactivity"
+      ],
+      "answer": "C",
+      "explanation": "Too much salt in the diet raises the blood pressure. Tooth decay is linked to sugar and hyperactivity to some synthetic dyes.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "e4bd81b8-525c-411e-b612-fbba9e7255af",
+      "topic": "5.3 Food Additives",
+      "question": "In the paper chromatography of a food dye, the starting line on the paper is drawn with a pencil and not with a pen. Why?",
+      "choices": [
+        "Pen ink stops the solvent from rising",
+        "Pen ink evaporates from the paper",
+        "Pencil lead does not dissolve in the solvent",
+        "Pencil lead reacts with the food dye"
+      ],
+      "answer": "C",
+      "explanation": "Pen ink is itself a mixture of dyes that would dissolve and move up the paper with the solvent, spoiling the result. Graphite stays in place.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "e4bd81b8-525c-411e-b612-fbba9e7255af",
+      "topic": "5.3 Food Additives",
+      "question": "Which sweetener is obtained from the leaves of a plant and is much sweeter than sugar?",
+      "choices": [
+        "Sorbitol",
+        "Aspartame",
+        "Glucose",
+        "Stevia"
+      ],
+      "answer": "D",
+      "explanation": "Stevia is a natural sweetener extracted from the leaves of the stevia plant. Aspartame is synthetic.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "04759bb5-a7f4-4886-923c-4a0028f27bc1",
+      "topic": "5.3 Food Additives",
+      "question": "Which statement about food additives is NOT correct?",
+      "choices": [
+        "All food additives are synthetic substances",
+        "Food additives are safe only within permitted amounts",
+        "Some food additives improve the texture of food",
+        "Some food additives extend the shelf life of food"
+      ],
+      "answer": "A",
+      "explanation": "Many additives are natural, for example salt, sugar, vinegar, turmeric and lecithin. The other three statements are true.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "b1c19d17-2097-4bbc-98c5-995c017eb9aa",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "The diagram shows a plant used in traditional medicine.\n\nWhat is the plant?",
+      "choices": [
+        "Pandan",
+        "Lemongrass",
+        "Aloe vera",
+        "Ginger"
+      ],
+      "answer": "C",
+      "explanation": "The thick, fleshy, pointed leaves with small spines along the edges growing from the base are those of aloe vera.",
+      "diagram": true
+    },
+    {
+      "id": "146",
+      "source": "b1c19d17-2097-4bbc-98c5-995c017eb9aa",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "The diagram shows a plant used in traditional medicine.\n\nWhich problem is traditionally treated with this plant?",
+      "choices": [
+        "A fever caused by malaria",
+        "A minor burn on the skin",
+        "High blood pressure",
+        "Wind in the stomach"
+      ],
+      "answer": "B",
+      "explanation": "The plant is aloe vera. Its cooling gel is applied to soothe burns and scalds on the skin.",
+      "diagram": true
+    },
+    {
+      "id": "147",
+      "source": "a7ae77f5-dd78-4d73-94ef-0c17d46b23dc",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "The diagram shows a cosmetic being applied to the eyelashes.\n\nWhat is the main purpose of this product?",
+      "choices": [
+        "To treat an infection of the eyelids",
+        "To beautify the appearance of the eyes",
+        "To remove dirt from around the eyes",
+        "To protect the eyes from ultraviolet rays"
+      ],
+      "answer": "B",
+      "explanation": "Mascara is a makeup cosmetic. It darkens and thickens the eyelashes to improve appearance; it does not treat or clean.",
+      "diagram": true
+    },
+    {
+      "id": "148",
+      "source": "a7ae77f5-dd78-4d73-94ef-0c17d46b23dc",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "The diagram shows a cosmetic being applied to the eyelashes. The product is black.\n\nWhich basic ingredient of cosmetics gives it this colour?",
+      "choices": [
+        "Moisturiser",
+        "Preservative",
+        "Dye",
+        "Emulsifier"
+      ],
+      "answer": "C",
+      "explanation": "Dyes (pigments), such as iron oxides, give makeup cosmetics their colour.",
+      "diagram": true
+    },
+    {
+      "id": "150",
+      "source": "ca8b98f9-8c48-479d-8dc8-fc456f7196bb",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "From which type of organism was penicillin first obtained?",
+      "choices": [
+        "A fungus",
+        "A virus",
+        "A flowering plant",
+        "An insect"
+      ],
+      "answer": "A",
+      "explanation": "Penicillin was discovered in the mould Penicillium, which is a fungus.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "337d568c-081f-4e86-b22b-aae44d787158",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "Which plant root is taken in traditional medicine to increase energy and strengthen the immune system?",
+      "choices": [
+        "Aloe vera",
+        "Tamarind",
+        "Ginseng",
+        "Hibiscus"
+      ],
+      "answer": "C",
+      "explanation": "Ginseng root is used to restore energy and build immunity against infections.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "337d568c-081f-4e86-b22b-aae44d787158",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "Which traditional medicine is made into a paste and applied to the skin to treat pimples?",
+      "choices": [
+        "Tamarind",
+        "Turmeric",
+        "Ginseng",
+        "Garlic"
+      ],
+      "answer": "B",
+      "explanation": "Turmeric has antiseptic properties and is traditionally applied to the skin to treat pimples.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "04759bb5-a7f4-4886-923c-4a0028f27bc1",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "Substance P is used to kill microorganisms on hospital floors and toilet bowls, but it is too harsh to be used on skin. What type of substance is P?",
+      "choices": [
+        "Antiseptic",
+        "Antibiotic",
+        "Analgesic",
+        "Disinfectant"
+      ],
+      "answer": "D",
+      "explanation": "Disinfectants kill microorganisms on non-living surfaces. Antiseptics are mild enough to be used on living tissue.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "f8591b6a-9f2b-465d-8de9-770533d072fc",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "Soon after eating prawns, a girl has an itchy red rash and a runny nose. Which medicine should she be given?",
+      "choices": [
+        "Antihistamine",
+        "Paracetamol",
+        "Penicillin",
+        "Chlorpromazine"
+      ],
+      "answer": "A",
+      "explanation": "The symptoms are an allergic reaction. Antihistamines block the action of histamine, which causes the itching, rash and runny nose.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "a5511dfc-0cb8-4673-822c-ee5f98f8ec55",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "A patient hears voices that are not real and believes that strangers are following him. Which type of medicine is suitable?",
+      "choices": [
+        "Antibiotic",
+        "Analgesic",
+        "Antiallergy",
+        "Antipsychotic"
+      ],
+      "answer": "D",
+      "explanation": "Hallucinations and delusions are symptoms of psychosis, such as in schizophrenia. They are treated with antipsychotic medicines such as chlorpromazine.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "32674804-2298-4088-a757-a5b0a4fe531c",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "A patient with asthma has inflamed and swollen airways. Which type of medicine reduces the inflammation?",
+      "choices": [
+        "Analgesic",
+        "Corticosteroid",
+        "Antibiotic",
+        "Antiseptic"
+      ],
+      "answer": "B",
+      "explanation": "Corticosteroids, such as prednisolone, reduce inflammation. Antibiotics only kill bacteria and analgesics only relieve pain.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "e9e6cffc-97ce-4ea3-a3e9-0f4844b4426d",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "Which statement describes analgesics?",
+      "choices": [
+        "They relieve pain by making the patient unconscious",
+        "They kill the bacteria that cause infectious diseases",
+        "They reduce swelling caused by allergic reactions",
+        "They relieve pain without causing loss of consciousness"
+      ],
+      "answer": "D",
+      "explanation": "Analgesics such as aspirin, paracetamol and codeine relieve pain while the patient stays conscious.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "dac014b6-b016-429e-acbb-2308ed5cc59c",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "Sodium hydroxide neutralises acids, yet it is never used in antacid tablets. Why?",
+      "choices": [
+        "It is a weak alkali that reacts too slowly",
+        "It is insoluble and cannot react in the stomach",
+        "It produces a gas that causes bloating",
+        "It is a strong alkali that is corrosive to the body"
+      ],
+      "answer": "D",
+      "explanation": "Sodium hydroxide is a strong, corrosive alkali that would burn the mouth and gullet. Antacids use weak bases such as magnesium hydroxide.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "365c8f02-65d6-4daa-bdb4-71e2b055778e",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "Parabens are added to many lotions and creams as preservatives. What is the function of a preservative in a cosmetic?",
+      "choices": [
+        "To stop the skin from losing water",
+        "To stop microorganisms from growing in the product",
+        "To give the product a pleasant smell",
+        "To stop the oil and water from separating"
+      ],
+      "answer": "B",
+      "explanation": "Preservatives prevent bacteria and fungi from spoiling the cosmetic, so that it lasts longer.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "9041cf5b-bb28-4d8c-aae4-5c0a0d7e6a34",
+      "topic": "5.4 Medicines and Cosmetics",
+      "question": "Which pair of products are both fragrances?",
+      "choices": [
+        "Facial cleanser and toner",
+        "Lipstick and eyeliner",
+        "Face powder and blusher",
+        "Perfume and deodorant"
+      ],
+      "answer": "D",
+      "explanation": "Fragrances give a pleasant smell or remove body odour. Lipstick, eyeliner, powder and blusher are makeup; cleanser and toner are treatment cosmetics.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "What is nanoscience?",
+      "choices": [
+        "The study of how to process materials at the nanoscale",
+        "The study of the particles found inside an atom",
+        "The study of living things that are too small to be seen",
+        "The study of materials at very low temperatures"
+      ],
+      "answer": "A",
+      "explanation": "Nanoscience is the study of the processing of substances at the nanoscale, that is 1 to 100 nanometres.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "Which of the following particles is a nanoparticle?",
+      "choices": [
+        "A particle of diameter 5 × 10⁻¹¹ m",
+        "A particle of diameter 5 × 10⁻⁴ m",
+        "A particle of diameter 5 × 10⁻⁶ m",
+        "A particle of diameter 5 × 10⁻⁸ m"
+      ],
+      "answer": "D",
+      "explanation": "1 nm = 10⁻⁹ m, so 5 × 10⁻⁸ m = 50 nm, which is within the nanoscale. 5 × 10⁻¹¹ m is 0.05 nm, smaller than an atom.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "A cube of side 2 cm is cut into eight cubes of side 1 cm. How does the total surface area change?",
+      "choices": [
+        "It stays the same at 24 cm²",
+        "It increases from 24 cm² to 48 cm²",
+        "It increases from 8 cm² to 48 cm²",
+        "It decreases from 48 cm² to 24 cm²"
+      ],
+      "answer": "B",
+      "explanation": "Original area = 6 × 2 × 2 = 24 cm². Eight small cubes: 8 × 6 × 1 × 1 = 48 cm². Cutting a solid into smaller pieces increases the total surface area.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "Which substance is the raw material from which graphene is obtained?",
+      "choices": [
+        "Graphite",
+        "Silicon",
+        "Diamond",
+        "Charcoal"
+      ],
+      "answer": "A",
+      "explanation": "Graphite is made of flat sheets of atoms held together by weak forces, so the sheets can be separated to give graphene.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "fd5370d4-2253-49a0-9f3d-bb995de0d5dd",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "In graphene, how many other atoms is each atom covalently bonded to?",
+      "choices": [
+        "2",
+        "6",
+        "3",
+        "4"
+      ],
+      "answer": "C",
+      "explanation": "Each carbon atom forms covalent bonds with three others, leaving one valence electron free to move.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "fd5370d4-2253-49a0-9f3d-bb995de0d5dd",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "Why is graphene a good conductor of electricity?",
+      "choices": [
+        "It has delocalised electrons that can move across the sheet",
+        "Its carbon atoms are free to move across the sheet",
+        "It has free-moving ions between its layers of atoms",
+        "It has a very high melting point and density"
+      ],
+      "answer": "A",
+      "explanation": "Each carbon atom uses three of its four valence electrons for bonding. The fourth is delocalised and carries the current.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "A membrane made from graphene is used to obtain drinking water from sea water. How does the membrane work?",
+      "choices": [
+        "It heats the sea water so that the water evaporates quickly",
+        "It attracts the salt ions with its strong magnetic field",
+        "It reacts with the salt ions to form an insoluble solid",
+        "Its tiny pores let water molecules through but block salt ions"
+      ],
+      "answer": "D",
+      "explanation": "Graphene membranes have nano-sized pores. Water molecules pass through but larger hydrated ions are held back, so the membrane filters out the salt.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "A tennis racket frame is made of a polymer mixed with graphene. Which properties of graphene improve the racket?",
+      "choices": [
+        "Thin and a good conductor of heat",
+        "Impermeable and hard",
+        "Strong and light",
+        "Transparent and elastic"
+      ],
+      "answer": "C",
+      "explanation": "Graphene has very high mechanical strength and very low mass, so the composite frame is stronger without being heavier.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "fd5370d4-2253-49a0-9f3d-bb995de0d5dd",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "Graphene is used in sensors that can detect very small amounts of a toxic gas. Which property makes it suitable?",
+      "choices": [
+        "Very high melting point",
+        "Very high transparency",
+        "Very high surface area",
+        "Very high tensile strength"
+      ],
+      "answer": "C",
+      "explanation": "Every atom of a graphene sheet is on the surface, so even a few gas molecules landing on it change its electrical properties and are detected.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "Which statement about graphene is NOT correct?",
+      "choices": [
+        "It is a good conductor of heat",
+        "It is much stronger than steel",
+        "It is almost fully transparent",
+        "It is brittle and breaks when bent"
+      ],
+      "answer": "D",
+      "explanation": "Graphene is elastic and flexible, not brittle. It is also very strong, transparent and a good conductor of heat and electricity.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "A shirt made of fabric treated with nanotechnology is splashed with coffee. The coffee forms beads and rolls off without leaving a stain. What does the nano-coating do?",
+      "choices": [
+        "It dissolves the coffee in the fabric",
+        "It makes the fabric repel water",
+        "It bleaches the colour of the stain",
+        "It makes the fabric absorb water"
+      ],
+      "answer": "B",
+      "explanation": "Nanoparticles on the fibres make the fabric water-repellent and stain-resistant, so liquids do not soak in.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "A plastic food wrap contains silver nanoparticles. How does this help to keep food fresh for longer?",
+      "choices": [
+        "The nanoparticles absorb water from the food",
+        "The nanoparticles kill microorganisms on the food surface",
+        "The nanoparticles keep the food at a low temperature",
+        "The nanoparticles add nutrients to the food"
+      ],
+      "answer": "B",
+      "explanation": "Silver nanoparticles are antimicrobial. In packaging they slow the growth of the bacteria and fungi that spoil food.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "A farmer changes from an ordinary fertiliser to a nano-fertiliser. What is the main advantage?",
+      "choices": [
+        "Plants no longer need water or sunlight in order to grow well",
+        "The fertiliser kills all of the insects and weeds in the field",
+        "The fertiliser stays in the soil and is never taken in by plants",
+        "Plants absorb the nutrients more efficiently, so less is needed"
+      ],
+      "answer": "D",
+      "explanation": "Nano-sized particles are taken up by plants more easily, so a smaller amount is needed and less is washed into rivers.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "fd5370d4-2253-49a0-9f3d-bb995de0d5dd",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "How has nanotechnology changed the semiconductor chips used in computers and smartphones?",
+      "choices": [
+        "The chips are larger but faster",
+        "The chips are larger and use more energy",
+        "The chips are smaller but faster",
+        "The chips are smaller but slower"
+      ],
+      "answer": "C",
+      "explanation": "Nano-sized transistors allow far more components to fit on a chip, so devices become smaller, faster and more energy-efficient.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "A hospital uses a test kit that contains nanoparticles. What is the main advantage of such a kit?",
+      "choices": [
+        "It can detect a disease at a very early stage",
+        "It can cure the disease during the test",
+        "It can be used without any blood sample",
+        "It can replace all the medicines needed"
+      ],
+      "answer": "A",
+      "explanation": "Nanoparticles make testing devices far more sensitive, so very small amounts of a disease marker can be detected early and quickly.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "Some anti-ageing creams contain active ingredients in the form of nanoparticles. Why are nanoparticles used?",
+      "choices": [
+        "They stay on the surface of the skin",
+        "They make the cream last longer in the jar",
+        "They penetrate deeper into the skin",
+        "They give the cream a stronger fragrance"
+      ],
+      "answer": "C",
+      "explanation": "Nanoparticles are small enough to pass through the outer layer of the skin, so the active ingredients reach the deeper layers.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "Workers in a factory that makes nanoparticle powders must wear special masks. What is the main concern?",
+      "choices": [
+        "The particles are radioactive and give off harmful rays",
+        "The particles are small enough to enter the lungs and the blood",
+        "The particles are very heavy and can damage the machines",
+        "The particles react with oxygen and use up the air in the room"
+      ],
+      "answer": "B",
+      "explanation": "Nanoparticles can be inhaled deep into the lungs and may pass into the bloodstream and cells. Their long-term effects on health are not fully known.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "Four samples of the same solid catalyst have these particle diameters.\n\nSample J: 80 nm\nSample K: 0.5 μm\nSample L: 2 μm\nSample M: 0.01 mm\n\nEqual masses are used in the same reaction. Which sample gives the highest rate of reaction? [1 μm = 1000 nm]",
+      "choices": [
+        "Sample K",
+        "Sample L",
+        "Sample J",
+        "Sample M"
+      ],
+      "answer": "C",
+      "explanation": "In nanometres the sizes are 80, 500, 2000 and 10 000. Sample J has the smallest particles, so the largest total surface area.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "5.5 Application of Nanotechnology in Industry",
+      "question": "Which list is arranged in order of increasing size?",
+      "choices": [
+        "Atom, nanoparticle, bacterium, grain of sand",
+        "Atom, bacterium, nanoparticle, grain of sand",
+        "Bacterium, atom, nanoparticle, grain of sand",
+        "Nanoparticle, atom, bacterium, grain of sand"
+      ],
+      "answer": "A",
+      "explanation": "An atom is about 0.1 nm, a nanoparticle 1 to 100 nm, a bacterium about 1000 nm and a grain of sand far larger.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "Leachate from a landfill contains ions of lead, mercury and cadmium. Why are these pollutants especially dangerous?",
+      "choices": [
+        "They are flammable and may cause fires",
+        "They use up the oxygen dissolved in water",
+        "They are toxic and build up in living things",
+        "They make the water strongly alkaline"
+      ],
+      "answer": "C",
+      "explanation": "Lead, mercury and cadmium are heavy metals. They are toxic, do not break down and accumulate along the food chain.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "In the electrocoagulation of muddy waste water with aluminium electrodes, the current is increased. What is the effect?",
+      "choices": [
+        "The mud particles dissolve in the water",
+        "The water takes a longer time to clear",
+        "The water becomes clear in a shorter time",
+        "The anode gains mass at a faster rate"
+      ],
+      "answer": "C",
+      "explanation": "A larger current releases metal ions from the anode at a faster rate, so the coagulant forms and removes the mud more quickly.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "In a leachate treatment plant, air is bubbled through the leachate in a large pond. What is the purpose?",
+      "choices": [
+        "To blow the heavy metal ions out of the leachate as a gas",
+        "To cool the leachate before it is released into a river",
+        "To turn the organic matter in the leachate into methane",
+        "To supply oxygen to bacteria that break down organic matter"
+      ],
+      "answer": "D",
+      "explanation": "Aerobic bacteria need oxygen to decompose the organic pollutants in the leachate. This is the biological treatment process.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "After biological treatment, leachate is still brown and smelly. It is then passed through a bed of activated carbon. What does the activated carbon do?",
+      "choices": [
+        "It precipitates the metal ions",
+        "It neutralises acidic substances",
+        "It adsorbs coloured and smelly substances",
+        "It kills the harmful bacteria"
+      ],
+      "answer": "C",
+      "explanation": "Activated carbon has a very large surface area. Organic molecules that cause colour and odour stick to its surface (adsorption).",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "What is meant by effluent in a waste water treatment plant?",
+      "choices": [
+        "Gas that is given off during the treatment",
+        "Treated water that is released into the environment",
+        "Solid waste that settles at the bottom of a tank",
+        "Chemicals that are added to the waste water"
+      ],
+      "answer": "B",
+      "explanation": "Effluent is the liquid that flows out of the plant after treatment. It must meet the required standard before it is released into a river.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "During electrocoagulation, water molecules receive electrons at the cathode. Which ion is produced there?",
+      "choices": [
+        "O²⁻",
+        "H⁺",
+        "OH⁻",
+        "Cl⁻"
+      ],
+      "answer": "C",
+      "explanation": "At the cathode: 2H₂O + 2e⁻ → H₂ + 2OH⁻. The hydroxide ions then combine with the metal ions from the anode to form the coagulant.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "In an electrocoagulation tank, an aluminium plate is connected to the positive terminal of the power supply. What happens to this plate after many hours of use?",
+      "choices": [
+        "It becomes thicker",
+        "It is coated with copper",
+        "It does not change",
+        "It becomes thinner"
+      ],
+      "answer": "D",
+      "explanation": "The plate is the anode. Aluminium atoms are oxidised to ions that go into the water, so the plate corrodes away and must be replaced.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "Electrocoagulation is described as greener than adding coagulating chemicals such as alum to waste water. What is one reason?",
+      "choices": [
+        "No electricity is needed and no sludge is produced",
+        "No extra chemicals are added and less sludge is produced",
+        "The electrodes never need to be replaced",
+        "The treated water needs no further checking"
+      ],
+      "answer": "B",
+      "explanation": "The coagulant is made in the water from the electrodes, so no chemicals need to be added and the volume of sludge is smaller.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "Electrocoagulation of waste water is an application of which process?",
+      "choices": [
+        "Electrolysis",
+        "Neutralisation",
+        "Distillation",
+        "Fermentation"
+      ],
+      "answer": "A",
+      "explanation": "A direct current is passed through the waste water between two metal electrodes, causing reactions at the electrodes. This is electrolysis.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "Sludge from the waste water of a food factory is dried and sold to farmers. What is it used for?",
+      "choices": [
+        "As an organic fertiliser",
+        "As a feed for cattle",
+        "As a selective weedkiller",
+        "As a chemical pesticide"
+      ],
+      "answer": "A",
+      "explanation": "Sludge from organic waste water is rich in nutrients such as nitrogen and phosphorus, so it can be processed into fertiliser.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "Sludge from the waste water of a metal-plating factory should not be used as fertiliser on vegetable farms. Why?",
+      "choices": [
+        "It contains too many nutrients for the crops to absorb",
+        "It contains bacteria that turn the soil alkaline",
+        "It contains toxic heavy metals that the crops can absorb",
+        "It contains methane that can burn the crops"
+      ],
+      "answer": "C",
+      "explanation": "Plating waste contains metals such as chromium, nickel and cadmium. These would enter the crops and then the people who eat them.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "In an electrocoagulation cell with aluminium electrodes, 0.6 mol of electrons flows through the circuit. What mass of aluminium dissolves from the anode? [Relative atomic mass: Al = 27]",
+      "choices": [
+        "5.4 g",
+        "8.1 g",
+        "2.7 g",
+        "16.2 g"
+      ],
+      "answer": "A",
+      "explanation": "Al → Al³⁺ + 3e⁻. Moles of Al = 0.6 ÷ 3 = 0.2 mol. Mass = 0.2 × 27 = 5.4 g.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "a62bf32d-b8b4-44f1-b5b1-d881a54b0d2f",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "A biogas plant burns 48 dm³ of methane, measured at room conditions.\n\nCH₄ + 2O₂ → CO₂ + 2H₂O\n\nWhat mass of carbon dioxide is produced? [Relative atomic mass: C = 12, O = 16; molar volume = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "32 g",
+        "44 g",
+        "176 g",
+        "88 g"
+      ],
+      "answer": "D",
+      "explanation": "Moles of CH₄ = 48 ÷ 24 = 2 mol, giving 2 mol of CO₂. Mass = 2 × 44 = 88 g.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "a62bf32d-b8b4-44f1-b5b1-d881a54b0d2f",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "Which of the following is NOT an aim of green technology?",
+      "choices": [
+        "To increase the use of fossil fuels",
+        "To promote cleaner sources of energy",
+        "To conserve natural resources",
+        "To reduce the release of pollutants"
+      ],
+      "answer": "A",
+      "explanation": "Green technology aims to reduce pollution, conserve resources and use cleaner energy. Burning more fossil fuels does the opposite.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "a62bf32d-b8b4-44f1-b5b1-d881a54b0d2f",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "Which action best reduces the amount of solid waste that a town sends to its landfill?",
+      "choices": [
+        "Burning the waste in the open at night",
+        "Composting food waste and recycling plastics",
+        "Dumping part of the waste far out at sea",
+        "Digging the landfill deeper into the ground"
+      ],
+      "answer": "B",
+      "explanation": "Composting and recycling turn waste into useful materials, so less is buried. The other actions only move or hide the pollution.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "Waste water from a factory contains copper(II) ions. Sodium hydroxide solution is added to remove them. What is observed?",
+      "choices": [
+        "A blue precipitate forms",
+        "A brown precipitate forms",
+        "A white precipitate forms",
+        "A green precipitate forms"
+      ],
+      "answer": "A",
+      "explanation": "Cu²⁺ + 2OH⁻ → Cu(OH)₂. Copper(II) hydroxide is an insoluble blue solid that can be filtered off.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "A student passes a direct current through muddy water in two beakers. Beaker 1 has aluminium electrodes and beaker 2 has carbon electrodes. Only the water in beaker 1 becomes clear. What is the reason?",
+      "choices": [
+        "Aluminium electrodes filter out the mud particles",
+        "Carbon electrodes are inert and release no metal ions",
+        "Carbon electrodes do not conduct electricity",
+        "Aluminium electrodes heat the water more strongly"
+      ],
+      "answer": "B",
+      "explanation": "Only an active metal anode such as aluminium dissolves to give metal ions, which form the hydroxide that coagulates the mud. Carbon is inert.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "3fbb6a2f-0e76-4cee-b7bd-f9cdd09679e0",
+      "topic": "5.6 Application of Green Technology in Industrial Waste Management",
+      "question": "Waste water from a factory has a pH of 2. Which substance is added to treat it before it is released into a river?",
+      "choices": [
+        "Calcium hydroxide",
+        "Sodium chloride",
+        "Activated carbon",
+        "Sulphuric acid"
+      ],
+      "answer": "A",
+      "explanation": "The waste water is acidic. Calcium hydroxide (slaked lime) is a cheap base that neutralises the acid.",
+      "diagram": false
     }
   ]
 }
