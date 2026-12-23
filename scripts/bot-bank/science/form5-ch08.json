@@ -1501,6 +1501,1506 @@
       "answer": "D",
       "explanation": "Faster propellers move air faster and give a bigger pressure difference, so the lift increases. The drone rises when lift is greater than its weight.",
       "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "81a2a849-0f7b-4e44-a39c-b7e1e81798d1",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The diagram shows the operation of a fluid in a closed system. Piston X is pushed down through a distance of 20 cm.\n\n[Volume of liquid moved = Area of piston × Distance moved]\n\nHow far does piston Y rise?",
+      "choices": [
+        "20 cm",
+        "2 cm",
+        "4 cm",
+        "200 cm"
+      ],
+      "answer": "B",
+      "explanation": "Volume pushed out by X = 5 × 20 = 100 cm³. The same volume enters under Y, so Y rises 100 ÷ 50 = 2 cm.",
+      "diagram": true
+    },
+    {
+      "id": "102",
+      "source": "e8d2c6c0-6bf2-4569-b35f-f42db3a9c998",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The small piston of a hydraulic jack has an area of 2 cm². It is pushed down through 15 cm in one stroke.\n\n[Volume = Area × Distance moved]\n\nWhat volume of oil is pushed into the large cylinder?",
+      "choices": [
+        "30 cm³",
+        "17 cm³",
+        "13 cm³",
+        "7.5 cm³"
+      ],
+      "answer": "A",
+      "explanation": "Volume = 2 × 15 = 30 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "e6776961-f0ce-440e-afd2-673362f945d2",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "In one stroke, 40 cm³ of oil is pushed into the large cylinder of a hydraulic jack. The large piston has an area of 80 cm².\n\n[Volume = Area × Distance moved]\n\nHow far does the large piston rise?",
+      "choices": [
+        "0.5 cm",
+        "2 cm",
+        "120 cm",
+        "40 cm"
+      ],
+      "answer": "A",
+      "explanation": "Distance = volume ÷ area = 40 ÷ 80 = 0.5 cm.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "e6776961-f0ce-440e-afd2-673362f945d2",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "In a hydraulic jack, the large piston always moves a shorter distance than the small piston.\n\nWhat is the reason?",
+      "choices": [
+        "The pressure under the large piston is lower",
+        "Some of the oil is compressed in the pipe",
+        "The large piston is heavier than the small one",
+        "The same volume of oil spreads over a larger area"
+      ],
+      "answer": "D",
+      "explanation": "The oil cannot be compressed, so the volume leaving the small cylinder equals the volume entering the large one. Over a larger area, that volume gives a smaller rise.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "ec4f68e3-4ca1-4287-a16e-3b6e5b030e33",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The large piston of a hydraulic system has an area 20 times that of the small piston. The small piston is pushed down 10 cm.\n\nHow far does the large piston move up?",
+      "choices": [
+        "0.5 cm",
+        "2 cm",
+        "30 cm",
+        "200 cm"
+      ],
+      "answer": "A",
+      "explanation": "The same volume of liquid moves, so the distance is 20 times smaller: 10 ÷ 20 = 0.5 cm.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "d3fe8ead-6b4b-4d9e-9b33-5cb003328338",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Each stroke of the handle of a hydraulic jack raises a car by 0.2 cm. A mechanic needs to raise the car by 12 cm.\n\nHow many strokes are needed?",
+      "choices": [
+        "6",
+        "60",
+        "120",
+        "24"
+      ],
+      "answer": "B",
+      "explanation": "Number of strokes = 12 ÷ 0.2 = 60.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "133642de-beff-434a-aa8d-b385c2c56cfb",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A hydraulic lift has a small piston of area 4 cm² and a large piston of area 100 cm².\n\n[Volume = Area × Distance moved]\n\nWhat total distance must the small piston be pushed to raise the large piston by 2 cm?",
+      "choices": [
+        "8 cm",
+        "50 cm",
+        "25 cm",
+        "200 cm"
+      ],
+      "answer": "B",
+      "explanation": "Volume needed = 100 × 2 = 200 cm³. Distance moved by the small piston = 200 ÷ 4 = 50 cm.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "e6776961-f0ce-440e-afd2-673362f945d2",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A hydraulic jack lets a small force lift a heavy load.\n\nWhat is given up in return for the larger force?",
+      "choices": [
+        "The pressure in the oil becomes much smaller",
+        "The oil in the jack is slowly used up",
+        "The load moves a longer distance than the effort",
+        "The load moves a shorter distance than the effort"
+      ],
+      "answer": "D",
+      "explanation": "The force is multiplied, but the large piston moves a much shorter distance than the small piston, so many strokes are needed.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "e8d2c6c0-6bf2-4569-b35f-f42db3a9c998",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Two syringes filled with water are joined by a tube. The small syringe has a piston of area 2 cm² and the large one has a piston of area 6 cm². The small piston is pushed in by 6 cm.\n\nHow far does the large piston move out?",
+      "choices": [
+        "3 cm",
+        "18 cm",
+        "2 cm",
+        "12 cm"
+      ],
+      "answer": "C",
+      "explanation": "Volume moved = 2 × 6 = 12 cm³. Distance moved by the large piston = 12 ÷ 6 = 2 cm.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "133642de-beff-434a-aa8d-b385c2c56cfb",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A force pushes the small piston of a working hydraulic system filled with oil.\n\nWhich two quantities are the same at the small piston and at the large piston?",
+      "choices": [
+        "Force on the piston and distance moved",
+        "Pressure in the oil and volume of oil moved",
+        "Force on the piston and pressure in the oil",
+        "Distance moved and volume of oil moved"
+      ],
+      "answer": "B",
+      "explanation": "The pressure is transmitted equally, and the volume of oil leaving one cylinder equals the volume entering the other. The forces and distances are different.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "ec4f68e3-4ca1-4287-a16e-3b6e5b030e33",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The large piston of a hydraulic system has a diameter two times that of the small piston.\n\nHow does the output force compare with the input force?",
+      "choices": [
+        "It is the same size",
+        "It is 2 times larger",
+        "It is 4 times larger",
+        "It is 8 times larger"
+      ],
+      "answer": "C",
+      "explanation": "Area depends on diameter × diameter. Doubling the diameter gives 2 × 2 = 4 times the area, so the force is 4 times larger.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "ec4f68e3-4ca1-4287-a16e-3b6e5b030e33",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Both pistons of a hydraulic press are circular. The diameter of the large piston is 3 times the diameter of the small piston. A force of 20 N is applied to the small piston.\n\nWhat is the force on the large piston?",
+      "choices": [
+        "60 N",
+        "180 N",
+        "540 N",
+        "120 N"
+      ],
+      "answer": "B",
+      "explanation": "The area is 3 × 3 = 9 times larger, so the force = 20 × 9 = 180 N.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "23cbd3c0-2424-4746-a4d7-98b52377da1e",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A circular piston has a radius of 2 cm.\n\n[Area of circle = π × radius × radius, π = 3.14]\n\nWhat is the area of the piston?",
+      "choices": [
+        "3.14 cm²",
+        "25.12 cm²",
+        "6.28 cm²",
+        "12.56 cm²"
+      ],
+      "answer": "D",
+      "explanation": "Area = 3.14 × 2 × 2 = 12.56 cm².",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "23cbd3c0-2424-4746-a4d7-98b52377da1e",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The large piston of a car lift is circular with a diameter of 10 cm.\n\n[Area of circle = π × radius × radius, π = 3.14]\n\nWhat is the area of the piston?",
+      "choices": [
+        "314 cm²",
+        "31.4 cm²",
+        "78.5 cm²",
+        "15.7 cm²"
+      ],
+      "answer": "C",
+      "explanation": "Radius = 10 ÷ 2 = 5 cm. Area = 3.14 × 5 × 5 = 78.5 cm².",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "e8d2c6c0-6bf2-4569-b35f-f42db3a9c998",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A hydraulic system has a small piston of diameter 1 cm and a large piston of diameter 5 cm. Hakim says a 10 N input force gives a 50 N output force.\n\nWhat is the correct output force, and what was his mistake?",
+      "choices": [
+        "250 N; he compared areas instead of diameters",
+        "2 N; he divided instead of multiplying",
+        "250 N; he compared diameters instead of areas",
+        "500 N; he forgot to change cm to m"
+      ],
+      "answer": "C",
+      "explanation": "The area ratio is 5 × 5 = 25, not 5. Output force = 10 × 25 = 250 N.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "ec4f68e3-4ca1-4287-a16e-3b6e5b030e33",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The same force acts on a circular piston. The piston is then replaced with one that has two times the radius.\n\nWhat happens to the pressure the piston exerts on the liquid?",
+      "choices": [
+        "It becomes one half",
+        "It becomes two times",
+        "It becomes one quarter",
+        "It becomes four times"
+      ],
+      "answer": "C",
+      "explanation": "Twice the radius gives 4 times the area. Pressure = force ÷ area, so the pressure becomes one quarter.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "e6776961-f0ce-440e-afd2-673362f945d2",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "An engineer needs an output force of 600 N from an input force of 30 N. The table lists four pairs of pistons.\n\nPair W: small 2 cm², large 20 cm²\nPair X: small 3 cm², large 60 cm²\nPair Y: small 5 cm², large 150 cm²\nPair Z: small 4 cm², large 40 cm²\n\nWhich pair should be chosen?",
+      "choices": [
+        "Pair Y",
+        "Pair X",
+        "Pair Z",
+        "Pair W"
+      ],
+      "answer": "B",
+      "explanation": "The force must be multiplied 600 ÷ 30 = 20 times, so the large piston must have 20 times the area. Only pair X does (60 ÷ 3 = 20).",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "23cbd3c0-2424-4746-a4d7-98b52377da1e",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Which change makes a hydraulic jack multiply the input force by a SMALLER amount?",
+      "choices": [
+        "Using a longer pipe between the pistons",
+        "Using a small piston with a bigger area",
+        "Using a large piston with a bigger area",
+        "Using a thicker type of hydraulic oil"
+      ],
+      "answer": "B",
+      "explanation": "The force is multiplied by (area of large piston ÷ area of small piston). A bigger small piston makes this ratio smaller.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "133642de-beff-434a-aa8d-b385c2c56cfb",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A hydraulic lift must raise a load of 9 000 N when a force of 150 N is applied to the small piston.\n\nHow many times larger than the small piston must the area of the large piston be?",
+      "choices": [
+        "6 times",
+        "600 times",
+        "15 times",
+        "60 times"
+      ],
+      "answer": "D",
+      "explanation": "Area ratio = force ratio = 9 000 ÷ 150 = 60.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "133642de-beff-434a-aa8d-b385c2c56cfb",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A student builds a model hydraulic system with two pistons of exactly the same area.\n\nWhat can be said about the output force?",
+      "choices": [
+        "It is equal to the input force",
+        "It is double the input force",
+        "It is zero, so nothing moves",
+        "It is half the input force"
+      ],
+      "answer": "A",
+      "explanation": "The pressure is the same at both pistons. With equal areas, force = pressure × area is also the same, so the force is not multiplied.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "ec4f68e3-4ca1-4287-a16e-3b6e5b030e33",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A hydraulic system has a small piston of area 4 cm² and a large piston of area 80 cm². A force of 400 N pushes down on the LARGE piston.\n\n[Pressure = Force ÷ Area]\n\nWhat force is produced at the small piston?",
+      "choices": [
+        "20 N",
+        "100 N",
+        "8 000 N",
+        "1 600 N"
+      ],
+      "answer": "A",
+      "explanation": "Pressure = 400 ÷ 80 = 5 N cm⁻². Force at the small piston = 5 × 4 = 20 N. Used this way, the system makes the force smaller.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "e8d2c6c0-6bf2-4569-b35f-f42db3a9c998",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A force of 60 N is applied in turn to four pistons.\n\nPiston K: area 2 cm²\nPiston L: area 5 cm²\nPiston M: area 10 cm²\nPiston N: area 20 cm²\n\nWhich piston exerts the greatest pressure on the liquid, and what is that pressure?",
+      "choices": [
+        "Piston N, 1 200 N cm⁻²",
+        "Piston N, 3 N cm⁻²",
+        "Piston K, 30 N cm⁻²",
+        "Piston K, 120 N cm⁻²"
+      ],
+      "answer": "C",
+      "explanation": "For the same force, the smallest area gives the greatest pressure: 60 ÷ 2 = 30 N cm⁻².",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "1aedf18b-0166-4bf2-b5a5-145795707138",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "One small piston of area 3 cm² is joined by oil-filled pipes to two identical large pistons, each of area 30 cm². A force of 20 N is applied to the small piston.\n\n[Pressure = Force ÷ Area]\n\nWhat force acts on EACH large piston?",
+      "choices": [
+        "200 N",
+        "400 N",
+        "20 N",
+        "100 N"
+      ],
+      "answer": "A",
+      "explanation": "The same pressure reaches every piston. Each large piston has 10 times the area, so the force on each is 20 × 10 = 200 N.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "1aedf18b-0166-4bf2-b5a5-145795707138",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "One small piston is joined by oil-filled pipes to two other pistons. Piston P has an area of 10 cm² and piston Q has an area of 20 cm². The small piston is pushed.\n\nHow do the forces on P and Q compare?",
+      "choices": [
+        "The force on P is two times the force on Q",
+        "The force on Q is two times the force on P",
+        "The force on Q is four times the force on P",
+        "The forces on P and Q are the same size"
+      ],
+      "answer": "B",
+      "explanation": "The pressure at P and Q is the same. Force = pressure × area, so the piston with twice the area gets twice the force.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "d3fe8ead-6b4b-4d9e-9b33-5cb003328338",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A hydraulic jack has a small piston of area 5 cm² and a large piston of area 200 cm². It must lift a load of 2 500 N.\n\n[Input force ÷ Area of small piston = Output force ÷ Area of large piston]\n\nWhat is the smallest force needed on the small piston?",
+      "choices": [
+        "500 N",
+        "40 N",
+        "12.5 N",
+        "62.5 N"
+      ],
+      "answer": "D",
+      "explanation": "Force ÷ 5 = 2 500 ÷ 200 = 12.5 N cm⁻², so force = 12.5 × 5 = 62.5 N.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "d3fe8ead-6b4b-4d9e-9b33-5cb003328338",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A hydraulic jack has a long handle that the user pushes down to move the small piston.\n\nWhat is the purpose of the long handle?",
+      "choices": [
+        "It reduces the pressure needed to lift the load",
+        "It increases the area of the small piston in the oil",
+        "It acts as a valve to stop the oil from flowing back",
+        "It acts as a lever to increase the force on the small piston"
+      ],
+      "answer": "D",
+      "explanation": "The handle is a lever. A small effort far from the pivot gives a larger force on the small piston, and the hydraulic system then multiplies it again.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "ec4f68e3-4ca1-4287-a16e-3b6e5b030e33",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Piston areas are often given in cm², but the pascal is based on m².\n\nHow many cm² are there in 1 m²?",
+      "choices": [
+        "100 cm²",
+        "10 000 cm²",
+        "1 000 cm²",
+        "1 000 000 cm²"
+      ],
+      "answer": "B",
+      "explanation": "1 m = 100 cm, so 1 m² = 100 cm × 100 cm = 10 000 cm².",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "ec4f68e3-4ca1-4287-a16e-3b6e5b030e33",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A piston has an area of 50 cm².\n\n[1 m² = 10 000 cm²]\n\nWhat is this area in m²?",
+      "choices": [
+        "0.0005 m²",
+        "0.005 m²",
+        "0.5 m²",
+        "0.05 m²"
+      ],
+      "answer": "B",
+      "explanation": "50 ÷ 10 000 = 0.005 m².",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "133642de-beff-434a-aa8d-b385c2c56cfb",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A force of 300 N acts on a piston of area 20 cm².\n\n[1 m² = 10 000 cm²]\n[Pressure = Force ÷ Area]\n\nWhat is the pressure on the liquid in pascals?",
+      "choices": [
+        "6 000 Pa",
+        "1 500 Pa",
+        "15 Pa",
+        "150 000 Pa"
+      ],
+      "answer": "D",
+      "explanation": "Area = 20 ÷ 10 000 = 0.002 m². Pressure = 300 ÷ 0.002 = 150 000 Pa.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "bc8e777b-36e8-4fa5-a3cd-65c2ed04a5ab",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The pressure in a hydraulic jack is 1 N cm⁻².\n\n[1 m² = 10 000 cm²]\n\nWhat is this pressure in N m⁻²?",
+      "choices": [
+        "0.0001 N m⁻²",
+        "100 N m⁻²",
+        "10 000 N m⁻²",
+        "0.01 N m⁻²"
+      ],
+      "answer": "C",
+      "explanation": "A force of 1 N on every cm² means 10 000 N on every m², so the pressure is 10 000 N m⁻².",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "133642de-beff-434a-aa8d-b385c2c56cfb",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The oil in a hydraulic lift is at a pressure of 2 kPa. It pushes on a piston of area 0.3 m².\n\n[1 kPa = 1 000 Pa]\n[Force = Pressure × Area]\n\nWhat force acts on the piston?",
+      "choices": [
+        "6 000 N",
+        "0.6 N",
+        "600 N",
+        "60 N"
+      ],
+      "answer": "C",
+      "explanation": "Pressure = 2 000 Pa. Force = 2 000 × 0.3 = 600 N.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "23cbd3c0-2424-4746-a4d7-98b52377da1e",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A man of mass 80 kg stands on a piston of area 0.04 m².\n\n[1 kg = 10 N]\n[Pressure = Force ÷ Area]\n\nWhat pressure does he exert on the liquid under the piston?",
+      "choices": [
+        "32 Pa",
+        "20 000 Pa",
+        "3 200 Pa",
+        "2 000 Pa"
+      ],
+      "answer": "B",
+      "explanation": "Weight = 80 × 10 = 800 N. Pressure = 800 ÷ 0.04 = 20 000 Pa.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "e6776961-f0ce-440e-afd2-673362f945d2",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The liquid in a hydraulic system is at a pressure of 5 N cm⁻². It pushes on a piston of area 0.01 m².\n\n[1 m² = 10 000 cm²]\n[Force = Pressure × Area]\n\nWhat force acts on the piston?",
+      "choices": [
+        "500 N",
+        "5 000 N",
+        "50 N",
+        "0.05 N"
+      ],
+      "answer": "A",
+      "explanation": "Area = 0.01 × 10 000 = 100 cm². Force = 5 × 100 = 500 N.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "bc8e777b-36e8-4fa5-a3cd-65c2ed04a5ab",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A gauge on a hydraulic machine reads 200 kPa.\n\nWhich value is the same pressure?",
+      "choices": [
+        "2 000 N m⁻²",
+        "200 000 N m⁻²",
+        "200 N m⁻²",
+        "20 000 N m⁻²"
+      ],
+      "answer": "B",
+      "explanation": "200 kPa = 200 × 1 000 Pa = 200 000 Pa, and 1 Pa = 1 N m⁻².",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "23cbd3c0-2424-4746-a4d7-98b52377da1e",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A hydraulic lift produces an output force of 4 500 N.\n\n[1 kg = 10 N]\n\nWhat is the largest mass it can lift?",
+      "choices": [
+        "45 kg",
+        "4 500 kg",
+        "45 000 kg",
+        "450 kg"
+      ],
+      "answer": "D",
+      "explanation": "Mass = 4 500 ÷ 10 = 450 kg.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "d3fe8ead-6b4b-4d9e-9b33-5cb003328338",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A hydraulic jack has one-way valves between its cylinders.\n\nWhat do these valves do when the handle is lifted up again?",
+      "choices": [
+        "Release the oil so that the load comes down",
+        "Let air into the oil to make it lighter",
+        "Increase the pressure of oil in the reservoir",
+        "Stop oil flowing back from the large cylinder"
+      ],
+      "answer": "D",
+      "explanation": "A one-way valve closes when the handle is raised, so the oil already under the large piston cannot flow back and the load stays up.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "d3fe8ead-6b4b-4d9e-9b33-5cb003328338",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "After a tyre has been changed, the mechanic wants to lower the car that is on a hydraulic jack.\n\nWhat should the mechanic do?",
+      "choices": [
+        "Close the release valve so that more oil enters the large cylinder",
+        "Pump the handle faster so that oil returns to the reservoir",
+        "Pull the large piston up by hand to draw the oil out",
+        "Open the release valve so that oil returns to the reservoir"
+      ],
+      "answer": "D",
+      "explanation": "Opening the release valve lets the oil under the large piston flow back to the reservoir, so the large piston and the car come down slowly.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "d3fe8ead-6b4b-4d9e-9b33-5cb003328338",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The handle of a hydraulic jack is pulled up, so the small piston rises.\n\nWhat happens to the oil at this moment?",
+      "choices": [
+        "Oil is drawn from the reservoir into the small cylinder",
+        "Oil is forced from the large cylinder into the small one",
+        "Oil flows from the large cylinder back to the reservoir",
+        "Oil is forced from the small cylinder into the large one"
+      ],
+      "answer": "A",
+      "explanation": "Raising the small piston draws oil in from the reservoir. On the next downstroke this oil is pushed into the large cylinder.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "d3fe8ead-6b4b-4d9e-9b33-5cb003328338",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Which sequence shows what happens when the handle of a hydraulic jack is pushed down?",
+      "choices": [
+        "Small piston pushes oil → pressure is reduced → large piston falls",
+        "Large piston pushes oil → pressure is transmitted → small piston rises",
+        "Small piston pushes oil → pressure is transmitted → large piston rises",
+        "Release valve opens → oil enters reservoir → large piston rises"
+      ],
+      "answer": "C",
+      "explanation": "The small piston applies pressure to the oil. The pressure is transmitted through the oil to the large piston, which is pushed up with a larger force.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "d3fe8ead-6b4b-4d9e-9b33-5cb003328338",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The cylinders and pipes of a hydraulic machine are made of thick, strong steel.\n\nWhy is this necessary?",
+      "choices": [
+        "Steel makes the oil flow at a higher speed",
+        "Steel makes the oil much easier to compress",
+        "The oil inside them becomes a gas when in use",
+        "The oil inside them is at a very high pressure"
+      ],
+      "answer": "D",
+      "explanation": "A hydraulic system works by transmitting high pressure through the oil. Weak walls would stretch or burst and the pressure would be lost.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "d3fe8ead-6b4b-4d9e-9b33-5cb003328338",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A mechanic has to pump the handle of a hydraulic jack many times to raise a car a few centimetres.\n\nWhy are so many strokes needed?",
+      "choices": [
+        "The oil is compressed a little by each stroke",
+        "Each stroke moves only a small volume of oil",
+        "The oil pressure falls after every stroke",
+        "Each stroke lets some of the oil leak out"
+      ],
+      "answer": "B",
+      "explanation": "The small piston pushes only a small volume of oil per stroke, and this raises the wide large piston by a very small distance.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "1aedf18b-0166-4bf2-b5a5-145795707138",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Brake fluid, not water, is used in the hydraulic brakes of a car.\n\nWhich reason is correct?",
+      "choices": [
+        "Brake fluid turns to vapour easily and cools the brake parts",
+        "Brake fluid has a low boiling point and is easy to compress",
+        "Brake fluid has a high boiling point and does not rust the metal parts",
+        "Brake fluid is much lighter than water and flows more slowly"
+      ],
+      "answer": "C",
+      "explanation": "Braking produces heat. Water would boil into compressible steam and would rust the pipes, so a fluid with a high boiling point is used.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "1aedf18b-0166-4bf2-b5a5-145795707138",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Brake fluid is leaking from a pipe in the brake system of a car.\n\nWhat is the effect when the driver presses the brake pedal?",
+      "choices": [
+        "Pressure becomes too high, so the wheels lock at once",
+        "Pressure is not transmitted fully, so the brakes are weak",
+        "Pressure reaches only the front wheels of the car",
+        "Pressure is transmitted faster, so the brakes are stronger"
+      ],
+      "answer": "B",
+      "explanation": "Pascal's principle needs an enclosed fluid. If the fluid can escape, the pressure cannot build up and less force reaches the wheels.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "1aedf18b-0166-4bf2-b5a5-145795707138",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Which statement correctly compares a disc brake and a drum brake?",
+      "choices": [
+        "Disc brake: shoes push outwards on a disc | Drum brake: pads squeeze a drum",
+        "Disc brake: pads squeeze a disc | Drum brake: shoes push outwards on a drum",
+        "Disc brake: works by friction | Drum brake: works without any friction",
+        "Disc brake: uses brake fluid | Drum brake: uses compressed air only"
+      ],
+      "answer": "B",
+      "explanation": "In a disc brake the brake pads clamp the spinning disc. In a drum brake the brake shoes are pushed outwards against the inside of the drum. Both use friction.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "1aedf18b-0166-4bf2-b5a5-145795707138",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The pipes that carry brake fluid are made of material that does not stretch easily.\n\nWhy is this important?",
+      "choices": [
+        "Pipes that swell would waste the pressure meant for the wheels",
+        "Pipes that swell would raise the boiling point of the fluid",
+        "Pipes that swell would increase the force at the wheels",
+        "Pipes that swell would make the fluid flow too quickly"
+      ],
+      "answer": "A",
+      "explanation": "If the pipes swelled when the pedal was pressed, part of the pedal movement would go into stretching them instead of pushing the wheel pistons.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "1aedf18b-0166-4bf2-b5a5-145795707138",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A driver presses the brake pedal. The front and rear wheel cylinders are joined to the same master cylinder.\n\nHow does the fluid pressure at the front cylinders compare with that at the rear cylinders?",
+      "choices": [
+        "It is the same at the front and at the rear",
+        "It is higher at the front, nearer the pedal",
+        "It is zero at the rear until the car stops",
+        "It is higher at the rear, at the end of the pipe"
+      ],
+      "answer": "A",
+      "explanation": "Pressure applied to an enclosed fluid is transmitted equally to every part of the fluid, however far it is from the master cylinder.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "1aedf18b-0166-4bf2-b5a5-145795707138",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "In a car brake system, the master piston has an area of 2 cm² and each wheel cylinder piston has an area of 6 cm². The pedal pushes the master piston with a force of 80 N.\n\n[Pressure = Force ÷ Area]\n\nWhat force acts on each wheel cylinder piston?",
+      "choices": [
+        "240 N",
+        "160 N",
+        "27 N",
+        "960 N"
+      ],
+      "answer": "A",
+      "explanation": "Pressure = 80 ÷ 2 = 40 N cm⁻². Force on each wheel piston = 40 × 6 = 240 N.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "1aedf18b-0166-4bf2-b5a5-145795707138",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A mechanic \"bleeds\" the brakes of a car by letting a little brake fluid run out of each wheel cylinder.\n\nWhat is the purpose?",
+      "choices": [
+        "To make the brake fluid easier to compress",
+        "To cool the brake fluid after a long journey",
+        "To remove air bubbles trapped in the brake fluid",
+        "To lower the pressure in the brake fluid for good"
+      ],
+      "answer": "C",
+      "explanation": "Air bubbles can be compressed, so they stop the pressure being transmitted fully. Bleeding pushes the trapped air out with the fluid.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "1aedf18b-0166-4bf2-b5a5-145795707138",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "There are air bubbles in the brake fluid of a car.\n\nWhat does the driver notice about the brake pedal?",
+      "choices": [
+        "It must be pushed further down before the car slows",
+        "It makes the car stop in a shorter distance",
+        "It springs back up before the car slows",
+        "It becomes too hard to push down at all"
+      ],
+      "answer": "A",
+      "explanation": "Part of the pedal movement is used up squeezing the air bubbles, so the pedal travels further before enough pressure reaches the wheels.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "1aedf18b-0166-4bf2-b5a5-145795707138",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A moving car is stopped by its brakes.\n\nWhat energy change takes place at the brake pads?",
+      "choices": [
+        "Heat energy to kinetic energy",
+        "Kinetic energy to heat energy",
+        "Potential energy to kinetic energy",
+        "Kinetic energy to chemical energy"
+      ],
+      "answer": "B",
+      "explanation": "Friction between the brake pads and the disc changes the kinetic energy of the car into heat, which is why brakes become hot.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "3bc7ace3-38fe-4325-9a70-fb01741dc610",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The arm of an excavator digs and lifts a heavy load of soil.\n\nWhat moves the arm?",
+      "choices": [
+        "Springs that are stretched by the weight of the soil",
+        "Fast-moving air that lowers the pressure above the arm",
+        "Pistons in cylinders pushed by oil under pressure",
+        "Wings that produce lift when the engine runs"
+      ],
+      "answer": "C",
+      "explanation": "An excavator has hydraulic cylinders. A pump puts the oil under pressure, and the oil pushes the pistons that move the arm.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "3bc7ace3-38fe-4325-9a70-fb01741dc610",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "In an excavator, an engine-driven pump takes the place of the hand-operated small piston of a jack.\n\nWhat is the job of the pump?",
+      "choices": [
+        "To blow air at high speed over the bucket",
+        "To put the hydraulic oil under high pressure",
+        "To turn the hydraulic oil into a vapour",
+        "To cool the engine with the hydraulic oil"
+      ],
+      "answer": "B",
+      "explanation": "The pump pressurises the oil. The pressure is transmitted through the hoses to the pistons that move the arm and bucket.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "90136482-8499-4659-a74a-a924851b44e9",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A dentist wants to lower the chair that a patient is sitting on.\n\nHow is the chair lowered?",
+      "choices": [
+        "The oil under the piston is compressed by the patient",
+        "A valve is closed and more oil is pumped under the piston",
+        "A valve is opened and oil flows out from under the piston",
+        "Air is blown at high speed under the seat of the chair"
+      ],
+      "answer": "C",
+      "explanation": "When the valve is opened, the weight of the chair and patient pushes the oil back to the reservoir, so the piston and chair come down.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "90136482-8499-4659-a74a-a924851b44e9",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Which of these machines does NOT use a hydraulic system?",
+      "choices": [
+        "Insecticide sprayer",
+        "Workshop car lift",
+        "Forklift truck",
+        "Dental treatment chair"
+      ],
+      "answer": "A",
+      "explanation": "An insecticide sprayer uses Bernoulli's principle. The others raise loads using pressure transmitted through oil (Pascal's principle).",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "d3fe8ead-6b4b-4d9e-9b33-5cb003328338",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "In a workshop, a car of weight 15 000 N stands on the large piston of a hydraulic lift. The large piston has an area of 0.5 m².\n\n[Pressure = Force ÷ Area]\n\nWhat oil pressure is needed to support the car?",
+      "choices": [
+        "75 000 Pa",
+        "7 500 Pa",
+        "30 000 Pa",
+        "3 000 Pa"
+      ],
+      "answer": "C",
+      "explanation": "Pressure = 15 000 ÷ 0.5 = 30 000 Pa.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "90136482-8499-4659-a74a-a924851b44e9",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A hydraulic press is used to crush scrap cars into small blocks.\n\nWhich statement explains how it produces a very large crushing force?",
+      "choices": [
+        "Pressure in the oil is highest at the largest piston",
+        "Pressure in the oil acts on a piston with a very large area",
+        "Fast-moving oil has a lower pressure than still oil",
+        "The oil is squeezed into a much smaller volume"
+      ],
+      "answer": "B",
+      "explanation": "The pressure is the same everywhere in the oil. Force = pressure × area, so a very large piston gives a very large force.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "3bc7ace3-38fe-4325-9a70-fb01741dc610",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The landing wheels of a large aeroplane are lowered before landing.\n\nWhich system is used to move the heavy wheels?",
+      "choices": [
+        "An aerofoil system using Bernoulli's principle",
+        "A Venturi system using Bernoulli's principle",
+        "A jet system using Pascal's principle",
+        "A hydraulic system using Pascal's principle"
+      ],
+      "answer": "D",
+      "explanation": "Aeroplanes use hydraulic systems, in which pressure is transmitted through oil, to move heavy parts such as the landing gear.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "bc8e777b-36e8-4fa5-a3cd-65c2ed04a5ab",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Oil, not water, is used as the liquid in most hydraulic machines.\n\nWhich is an advantage of oil?",
+      "choices": [
+        "It transmits a higher pressure than is applied",
+        "It can be compressed much more easily than water",
+        "It boils at a much lower temperature than water",
+        "It lubricates the pistons and does not rust them"
+      ],
+      "answer": "D",
+      "explanation": "Oil reduces friction between the moving parts and protects the metal from rusting. Like water, it cannot be compressed easily.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "bc8e777b-36e8-4fa5-a3cd-65c2ed04a5ab",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A student seals the nozzles of two syringes. One is filled with air and one with water. She pushes each plunger with the same force.\n\nWhat does she observe?",
+      "choices": [
+        "Only the plunger of the air syringe moves in",
+        "Both plungers move in by the same distance",
+        "Only the plunger of the water syringe moves in",
+        "Neither of the two plungers moves in at all"
+      ],
+      "answer": "A",
+      "explanation": "Air can be compressed easily but water cannot. This is why a liquid, not a gas, is used to transmit pressure in a hydraulic system.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "bc8e777b-36e8-4fa5-a3cd-65c2ed04a5ab",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Pascal's principle is applied in a hydraulic system.\n\nWhich condition must be met for the principle to apply?",
+      "choices": [
+        "The fluid must be in an enclosed system",
+        "The fluid must be flowing at high speed",
+        "The fluid must be heated until it boils",
+        "The fluid must be open to the atmosphere"
+      ],
+      "answer": "A",
+      "explanation": "Pascal's principle is about pressure applied to an enclosed fluid. If the fluid can escape, the pressure is not transmitted fully.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "bc8e777b-36e8-4fa5-a3cd-65c2ed04a5ab",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The two cylinders of a hydraulic system are joined by a long, bent pipe instead of a short, straight one. The same force is applied to the small piston.\n\nWhat happens to the pressure transmitted to the large piston?",
+      "choices": [
+        "It becomes zero",
+        "It becomes smaller",
+        "It stays the same",
+        "It becomes greater"
+      ],
+      "answer": "C",
+      "explanation": "Pressure in an enclosed liquid is transmitted equally throughout the liquid. The shape and length of the pipe do not change it.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "ec4f68e3-4ca1-4287-a16e-3b6e5b030e33",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Pressure = Force ÷ Area.\n\nWhich pair of formulae is rearranged correctly?",
+      "choices": [
+        "Force = Area ÷ Pressure | Area = Pressure ÷ Force",
+        "Force = Pressure × Area | Area = Force ÷ Pressure",
+        "Force = Pressure ÷ Area | Area = Force × Pressure",
+        "Force = Pressure × Area | Area = Pressure ÷ Force"
+      ],
+      "answer": "B",
+      "explanation": "Multiplying both sides by area gives force = pressure × area. Dividing force by pressure then gives the area.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "bc8e777b-36e8-4fa5-a3cd-65c2ed04a5ab",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A sealed plastic bottle is completely filled with water. A student squeezes the bottle at the middle with her hand.\n\nWhere does the water pressure inside the bottle increase?",
+      "choices": [
+        "Only in the water next to her hand",
+        "Equally in every part of the water",
+        "Only in the water near the bottom",
+        "Only in the water at the bottle cap"
+      ],
+      "answer": "B",
+      "explanation": "By Pascal's principle, pressure applied to an enclosed liquid is transmitted equally in all directions to every part of the liquid.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "133642de-beff-434a-aa8d-b385c2c56cfb",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The following statements are about a working hydraulic jack.\n\nI The pressure is the same at both pistons\nII The force is the same at both pistons\nIII The large piston moves a shorter distance than the small piston\n\nWhich statements are correct?",
+      "choices": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": "B",
+      "explanation": "The pressure is transmitted equally (I) and the large piston moves less (III). The force on the large piston is bigger, so II is wrong.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "5253e37f-ddff-4982-8b11-2de9a960eee0",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Water fills a horizontal glass tube of uniform width. Three vertical tubes stand on it. The outlet is closed, so the water is not flowing.\n\nHow do the water levels in the three vertical tubes compare?",
+      "choices": [
+        "The levels rise towards the outlet",
+        "The levels fall towards the outlet",
+        "All three levels are the same",
+        "The level is lowest in the middle tube"
+      ],
+      "answer": "C",
+      "explanation": "When the water is not moving, the pressure is the same all along the horizontal tube, so the levels are equal.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "283cb9ef-60b9-48ab-99ce-ee06934d0d09",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Air is blown through a horizontal Venturi tube. Three narrow tubes hang down from it into a trough of coloured water. Tube K is at a wide part, L at the narrow middle part and M at the other wide part.\n\nIn which tube does the coloured water rise the highest?",
+      "choices": [
+        "Tube L, where the air pressure is lowest",
+        "Tube K, where the air pressure is lowest",
+        "Tube L, where the air pressure is highest",
+        "Tube M, where the air pressure is highest"
+      ],
+      "answer": "A",
+      "explanation": "Air moves fastest through the narrow part, so its pressure is lowest there. Atmospheric pressure pushes the coloured water highest up tube L.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "ea7089cd-3dd7-4b36-96d0-0a1ab5264e8a",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Water flows through a Venturi tube with vertical tubes above the wide parts and the narrow part. The tap is then opened more so that the water flows faster.\n\nWhat happens to the difference between the water levels above the wide part and the narrow part?",
+      "choices": [
+        "It becomes bigger",
+        "It stays the same",
+        "It becomes zero",
+        "It becomes smaller"
+      ],
+      "answer": "A",
+      "explanation": "A faster flow gives a bigger difference in speed between the wide and narrow parts, and so a bigger difference in pressure.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "283cb9ef-60b9-48ab-99ce-ee06934d0d09",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Water flows steadily from a wide pipe into a narrow section.\n\nWhy must the water move faster in the narrow section?",
+      "choices": [
+        "The water becomes lighter in the narrow section",
+        "The same volume of water must pass through each second",
+        "The water has a higher pressure in the narrow section",
+        "The water is compressed into a smaller volume there"
+      ],
+      "answer": "B",
+      "explanation": "Water cannot be compressed, so the amount passing each point every second is the same. Through a smaller cross-section it must travel faster.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "283cb9ef-60b9-48ab-99ce-ee06934d0d09",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The speed of water is measured at three points in a horizontal pipe.\n\nPoint X: 2 m s⁻¹\nPoint Y: 6 m s⁻¹\nPoint Z: 3 m s⁻¹\n\nWhich statement is correct?",
+      "choices": [
+        "The pressure is lowest at X and the pipe is narrowest there",
+        "The pressure is lowest at Y and the pipe is narrowest there",
+        "The pressure is highest at Z and the pipe is widest there",
+        "The pressure is highest at Y and the pipe is widest there"
+      ],
+      "answer": "B",
+      "explanation": "Water flows fastest where the pipe is narrowest. By Bernoulli's principle the pressure is lowest where the speed is highest, at Y.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "ea7089cd-3dd7-4b36-96d0-0a1ab5264e8a",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Water flows through a horizontal tube with three vertical tubes, P, Q and R. The heights of the water columns are recorded.\n\nP: 12 cm\nQ: 4 cm\nR: 9 cm\n\nWhat can be concluded about the horizontal tube?",
+      "choices": [
+        "It is narrowest below Q",
+        "It is widest below Q",
+        "It is uniform in width",
+        "It is narrowest below P"
+      ],
+      "answer": "A",
+      "explanation": "The shortest column shows the lowest pressure. The pressure is lowest where the water flows fastest, in the narrowest part.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "ea7089cd-3dd7-4b36-96d0-0a1ab5264e8a",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A horizontal tube becomes narrower in two steps from the inlet to the outlet. Vertical tube J stands on the widest part, K on the middle part and L on the narrowest part. Water flows through from the inlet.\n\nWhich shows the water levels in order from highest to lowest?",
+      "choices": [
+        "K, J, L",
+        "J, K, L",
+        "L, K, J",
+        "J, L, K"
+      ],
+      "answer": "B",
+      "explanation": "The water speeds up each time the tube narrows, so the pressure, and the water level, falls from J to K to L.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "283cb9ef-60b9-48ab-99ce-ee06934d0d09",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A student uses Venturi tubes with narrow parts of different diameters to study how the width of a tube affects water pressure. The same tap setting is used each time.\n\nWhat are the manipulated and responding variables?",
+      "choices": [
+        "Manipulated: rate of flow from tap | Responding: diameter of narrow part",
+        "Manipulated: diameter of narrow part | Responding: height of water column",
+        "Manipulated: diameter of narrow part | Responding: rate of flow from tap",
+        "Manipulated: height of water column | Responding: diameter of narrow part"
+      ],
+      "answer": "B",
+      "explanation": "The student changes the diameter of the narrow part and measures the height of the water column, which shows the pressure. The flow from the tap is kept constant.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "ea7089cd-3dd7-4b36-96d0-0a1ab5264e8a",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "In a Venturi tube experiment, the water column above the narrow part is the shortest.\n\nWhich inference is correct?",
+      "choices": [
+        "Water in the narrow part flows slower and has a lower pressure",
+        "Water in the narrow part flows faster and has a lower pressure",
+        "Water in the narrow part flows faster and has a higher pressure",
+        "Water in the narrow part has stopped and has no pressure"
+      ],
+      "answer": "B",
+      "explanation": "A short column means a low pressure. This is caused by the high speed of the water in the narrow part (Bernoulli's principle).",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "283cb9ef-60b9-48ab-99ce-ee06934d0d09",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Why are the vertical tubes of a Venturi tube left open at the top?",
+      "choices": [
+        "So that the water in each tube is kept at the same level",
+        "So that air can be pumped in to speed up the water",
+        "So that the water can flow out of the top of each tube",
+        "So that water can rise freely to show the pressure"
+      ],
+      "answer": "D",
+      "explanation": "With the top open to the atmosphere, the water in each tube rises until its height matches the water pressure below it.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "d312d15b-2e50-4676-9646-1183415e832a",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A perfume atomiser has a rubber bulb and a narrow tube that dips into the perfume.\n\nWhat happens when the bulb is squeezed?",
+      "choices": [
+        "Fast air over the tube raises the pressure and perfume rises",
+        "Air is pushed down the tube and perfume is heated",
+        "Air is pushed down the tube and perfume is compressed",
+        "Fast air over the tube lowers the pressure and perfume rises"
+      ],
+      "answer": "D",
+      "explanation": "Air rushing across the top of the tube creates a region of low pressure. The higher pressure on the perfume in the bottle pushes it up the tube.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "283cb9ef-60b9-48ab-99ce-ee06934d0d09",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "In the carburettor of a motorcycle engine, air passes through a narrow section of a tube.\n\nWhat happens in the narrow section?",
+      "choices": [
+        "Air speeds up, pressure rises and petrol is pushed back",
+        "Air slows down, pressure rises and petrol is drawn in",
+        "Air slows down, pressure falls and petrol is burnt",
+        "Air speeds up, pressure falls and petrol is drawn in"
+      ],
+      "answer": "D",
+      "explanation": "The narrow section works like a Venturi tube. Fast-moving air has a low pressure, so petrol is pushed out of the jet into the air stream.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "283cb9ef-60b9-48ab-99ce-ee06934d0d09",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "What is the function of a carburettor in an engine?",
+      "choices": [
+        "To raise the pressure of the brake fluid",
+        "To cool the engine with a spray of water",
+        "To remove waste gases from the engine",
+        "To mix petrol with air before it is burnt"
+      ],
+      "answer": "D",
+      "explanation": "A carburettor uses Bernoulli's principle to draw petrol into a stream of air, giving a petrol-air mixture that burns in the engine.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "283cb9ef-60b9-48ab-99ce-ee06934d0d09",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "In a carburettor, the petrol jet opens into the air tube.\n\nWhere should the jet be placed, and why?",
+      "choices": [
+        "At the widest part, where the air pressure is lowest",
+        "At the narrowest part, where the air pressure is lowest",
+        "At the narrowest part, where the air pressure is highest",
+        "At the widest part, where the air moves the fastest"
+      ],
+      "answer": "B",
+      "explanation": "Air moves fastest through the narrowest part, so the pressure there is lowest and the petrol is drawn out most easily.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "d312d15b-2e50-4676-9646-1183415e832a",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "In a laboratory filter pump, tap water rushes through a narrow jet inside a tube that has a side arm joined to a flask.\n\nWhat does the fast-moving water do?",
+      "choices": [
+        "It creates a low pressure that draws air out of the flask",
+        "It creates a low pressure that stops the water flowing",
+        "It creates a high pressure that pushes water into the flask",
+        "It creates a high pressure that pushes air into the flask"
+      ],
+      "answer": "A",
+      "explanation": "By Bernoulli's principle, the fast jet of water is a region of low pressure, so air is drawn from the flask through the side arm.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "d312d15b-2e50-4676-9646-1183415e832a",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A paint spray gun uses compressed air to spray paint.\n\nHow does the paint leave its container?",
+      "choices": [
+        "Fast air across the nozzle raises the pressure, and paint is sucked up",
+        "Fast air across the nozzle lowers the pressure, and paint is pushed up",
+        "Compressed air heats the paint until it turns into a vapour",
+        "Compressed air squeezes the paint into a smaller volume"
+      ],
+      "answer": "B",
+      "explanation": "The high-speed air creates a low-pressure region at the nozzle. The higher pressure in the container pushes paint into the air stream.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "ebb37104-a02d-4a82-9dad-32a9e5d7c806",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Wind blows across the top of a tall factory chimney.\n\nHow does the wind affect the smoke in the chimney?",
+      "choices": [
+        "Smoke rises less easily as pressure at the top is raised",
+        "Smoke rises more easily as pressure at the top is lowered",
+        "Smoke is not affected as the pressure does not change",
+        "Smoke is pushed back down as pressure at the top is raised"
+      ],
+      "answer": "B",
+      "explanation": "Moving air at the top of the chimney has a lower pressure than the air at the bottom, so the smoke is pushed up and out.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "ebb37104-a02d-4a82-9dad-32a9e5d7c806",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Two boats travel fast, side by side and close together. They tend to drift towards each other.\n\nWhat is the cause?",
+      "choices": [
+        "Water between the boats flows faster and has a lower pressure",
+        "Water between the boats flows faster and has a higher pressure",
+        "Water between the boats flows slower and has a lower pressure",
+        "Water between the boats is compressed into a smaller space"
+      ],
+      "answer": "A",
+      "explanation": "The fast-flowing water between the boats has a lower pressure than the water on their outer sides, which pushes the boats together.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "d312d15b-2e50-4676-9646-1183415e832a",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A drinking straw stands upright in a glass of water. A student blows hard through a second straw across the open top of the first straw.\n\nWhat is observed?",
+      "choices": [
+        "Water rises up the upright straw",
+        "Bubbles come out below the upright straw",
+        "Water is pushed down the upright straw",
+        "The water level in the straw does not change"
+      ],
+      "answer": "A",
+      "explanation": "The fast air across the top has a low pressure. Atmospheric pressure on the water in the glass pushes water up the straw.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "d312d15b-2e50-4676-9646-1183415e832a",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A ping pong ball stays floating in the stream of air above a hair dryer that points upwards. When the ball drifts towards the edge of the stream, it moves back to the centre.\n\nWhat pushes it back?",
+      "choices": [
+        "Fast air inside the stream, which has a higher pressure",
+        "The weight of the ball, which acts towards the centre",
+        "Still air outside the stream, which has a lower pressure",
+        "Still air outside the stream, which has a higher pressure"
+      ],
+      "answer": "D",
+      "explanation": "The fast-moving air in the stream has a lower pressure than the still air around it, so the surrounding air pushes the ball back in.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "90136482-8499-4659-a74a-a924851b44e9",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Which of the following is NOT an application of Bernoulli's principle?",
+      "choices": [
+        "Hydraulic press",
+        "Aerofoil",
+        "Carburettor",
+        "Perfume atomiser"
+      ],
+      "answer": "A",
+      "explanation": "A hydraulic press works by transmitting pressure through an enclosed liquid (Pascal's principle). The others depend on fast-moving fluid having a low pressure.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "90136482-8499-4659-a74a-a924851b44e9",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The following pairs match a device with the principle it uses.\n\nI Carburettor – Bernoulli's principle\nII Excavator arm – Pascal's principle\nIII Filter pump – Pascal's principle\n\nWhich pairs are correct?",
+      "choices": [
+        "I and III only",
+        "II and III only",
+        "I, II and III",
+        "I and II only"
+      ],
+      "answer": "D",
+      "explanation": "A filter pump uses a fast jet of water to create low pressure, which is Bernoulli's principle, so III is wrong.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "beef87c2-4f15-478a-9927-e858a71c9afa",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The air pressure below the wings of an aeroplane is 500 Pa greater than the pressure above them. The total wing area is 40 m².\n\n[Force = Pressure × Area]\n\nWhat is the lift on the wings?",
+      "choices": [
+        "20 000 N",
+        "2 000 N",
+        "540 N",
+        "12.5 N"
+      ],
+      "answer": "A",
+      "explanation": "Lift = pressure difference × area = 500 × 40 = 20 000 N.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "beef87c2-4f15-478a-9927-e858a71c9afa",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "An aeroplane of weight 600 000 N has a total wing area of 300 m². It flies at a constant height.\n\n[Pressure = Force ÷ Area]\n\nWhat is the difference in air pressure between the lower and upper surfaces of the wings?",
+      "choices": [
+        "200 Pa",
+        "180 000 Pa",
+        "2 000 Pa",
+        "20 000 Pa"
+      ],
+      "answer": "C",
+      "explanation": "At a constant height, lift = weight = 600 000 N. Pressure difference = 600 000 ÷ 300 = 2 000 Pa.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "beef87c2-4f15-478a-9927-e858a71c9afa",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The following changes are made to an aeroplane.\n\nI Using wings with a larger area\nII Flying at a higher speed\nIII Painting the wings a darker colour\n\nWhich changes increase the lift?",
+      "choices": [
+        "I and III only",
+        "I, II and III",
+        "II and III only",
+        "I and II only"
+      ],
+      "answer": "D",
+      "explanation": "A larger wing area and a higher air speed both increase the lift. The colour of the wings has no effect on lift.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "beef87c2-4f15-478a-9927-e858a71c9afa",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A model wing is a thin flat board with identical upper and lower surfaces. It is held level in a steady wind.\n\nWhy does it produce almost no lift?",
+      "choices": [
+        "Air moves at the same speed above and below it",
+        "Air cannot flow past a board that is flat",
+        "Air has no pressure when it is moving",
+        "Air moves much faster below it than above it"
+      ],
+      "answer": "A",
+      "explanation": "Lift needs a pressure difference. With the same air speed above and below, the pressures are equal and there is no resultant upward force.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "beef87c2-4f15-478a-9927-e858a71c9afa",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "During take-off, flaps at the back of an aeroplane's wings are extended.\n\nWhat is the purpose?",
+      "choices": [
+        "To increase the lift while the aeroplane is still slow",
+        "To reduce the lift so that the wheels grip the runway",
+        "To increase the weight while the aeroplane is still slow",
+        "To reduce the thrust that the engines must produce"
+      ],
+      "answer": "A",
+      "explanation": "Extended flaps make the wing larger and more curved, so more lift is produced at the low speeds of take-off and landing.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "96df33c1-4fb0-4fdc-a711-73e62e4303a2",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "One of the four propellers of a hovering drone suddenly spins more slowly than the others.\n\nWhat happens?",
+      "choices": [
+        "Lift at that corner increases, so the drone tilts",
+        "Lift at all four corners increases, so the drone rises",
+        "Lift stays the same at all four corners of the drone",
+        "Lift at that corner decreases, so the drone tilts"
+      ],
+      "answer": "D",
+      "explanation": "A slower propeller moves air more slowly, so the pressure difference and the lift it produces are smaller. That corner drops.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "beef87c2-4f15-478a-9927-e858a71c9afa",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A hydrofoil boat has wing-shaped blades under its hull. At high speed the hull rises out of the water.\n\nWhat lifts the hull?",
+      "choices": [
+        "Water flows slower over the top of the blades, where pressure is lower",
+        "Oil under pressure pushes pistons that raise the hull",
+        "Air trapped under the hull is heated and expands",
+        "Water flows faster over the top of the blades, where pressure is lower"
+      ],
+      "answer": "D",
+      "explanation": "The blades are aerofoil-shaped. Water moves faster over their upper surface, so the pressure there is lower and a lifting force is produced.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "96df33c1-4fb0-4fdc-a711-73e62e4303a2",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "An aeroplane begins to descend to land.\n\nWhich statement about the forces on it is correct at that moment?",
+      "choices": [
+        "The drag is equal to the weight",
+        "The lift is equal to the thrust",
+        "The lift is smaller than the weight",
+        "The lift is greater than the weight"
+      ],
+      "answer": "C",
+      "explanation": "For the aeroplane to start moving downwards, the downward force (weight) must be greater than the upward force (lift).",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "96df33c1-4fb0-4fdc-a711-73e62e4303a2",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "An aeroplane flying at a constant height increases its speed.\n\nWhich statement is correct while it is speeding up?",
+      "choices": [
+        "The drag is greater than the thrust",
+        "The weight is greater than the lift",
+        "The thrust is greater than the drag",
+        "The thrust is equal to the drag"
+      ],
+      "answer": "C",
+      "explanation": "To speed up, the forward force (thrust) must be greater than the backward force (drag). At a constant height, lift still equals weight.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "96df33c1-4fb0-4fdc-a711-73e62e4303a2",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "The body of an aeroplane has a smooth, streamlined shape.\n\nWhich force does this shape reduce?",
+      "choices": [
+        "Lift",
+        "Weight",
+        "Drag",
+        "Thrust"
+      ],
+      "answer": "C",
+      "explanation": "A streamlined shape lets air flow smoothly past the aeroplane, which reduces air resistance (drag).",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "beef87c2-4f15-478a-9927-e858a71c9afa",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A model aerofoil is fixed on an electronic balance. A fan then blows air horizontally across it.\n\nWhat happens to the reading on the balance?",
+      "choices": [
+        "It decreases, because an upward force acts on the aerofoil",
+        "It increases, because a downward force acts on the aerofoil",
+        "It decreases, because the aerofoil loses some of its mass",
+        "It stays the same, because moving air has no pressure"
+      ],
+      "answer": "A",
+      "explanation": "Air flows faster over the curved upper surface, so the pressure above is lower. The lift partly supports the aerofoil, so the reading falls.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "beef87c2-4f15-478a-9927-e858a71c9afa",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A student places a model aerofoil on a balance and blows air across it with a fan at three different fan speeds. She records the balance reading each time.\n\nWhat is the manipulated variable?",
+      "choices": [
+        "Speed of the air",
+        "Shape of the aerofoil",
+        "Mass of the aerofoil",
+        "Reading on the balance"
+      ],
+      "answer": "A",
+      "explanation": "The student changes the speed of the air on purpose. The balance reading responds, and the same aerofoil is used throughout.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "d1506d7a-4800-4ec0-9d05-3dbc8e4cbca9",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "Rice takes longer to cook at the top of a high mountain than at sea level.\n\nWhat is the reason?",
+      "choices": [
+        "Higher air pressure makes water boil above 100 °C",
+        "Higher air pressure makes water boil below 100 °C",
+        "Lower air pressure makes water boil below 100 °C",
+        "Lower air pressure makes water boil above 100 °C"
+      ],
+      "answer": "C",
+      "explanation": "Air pressure is lower on a mountain, so water boils at a lower temperature and the food cooks more slowly. A pressure cooker solves this.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "d1506d7a-4800-4ec0-9d05-3dbc8e4cbca9",
+      "topic": "8.1 Pressure in Fluids",
+      "question": "A pressure cooker has a safety valve on its lid.\n\nWhat is the function of the valve?",
+      "choices": [
+        "To let cold air in when the pressure becomes too low",
+        "To lower the boiling point of the water inside",
+        "To release steam when the pressure becomes too high",
+        "To keep the water inside from boiling at all"
+      ],
+      "answer": "C",
+      "explanation": "The valve lets some steam escape if the pressure rises too far, which prevents the cooker from bursting.",
+      "diagram": false
     }
   ]
 }
