@@ -69,6 +69,8 @@ type BalanceRow = {
   lastCheckIn?: string | null;
   // Written answers a teacher has marked that the student has not opened yet.
   newMarks?: number | bigint | null;
+  // Feedback the teacher has answered since the student last looked.
+  newReplies?: number | bigint | null;
 };
 
 const n = (v: number | bigint | null | undefined) => Number(v ?? 0);
@@ -113,6 +115,8 @@ async function balanceRow(
         WHERE studentId = ${studentId} ORDER BY day DESC LIMIT 1) AS lastCheckIn,
       (SELECT COUNT(*) FROM Submission
         WHERE studentId = ${studentId} AND markUnseen = 1) AS newMarks,
+      (SELECT COUNT(*) FROM Feedback
+        WHERE studentId = ${studentId} AND replyUnseen = 1) AS newReplies,
       p.element AS petElement,
       p.name AS petName,
       p.rare AS petRare,
@@ -217,6 +221,8 @@ export const getStudentNav = cache(
     checkInStreak: number;
     /** Marked written answers the student has not opened yet. */
     newMarks: number;
+    /** Feedback the teacher has replied to that the student has not opened yet. */
+    newReplies: number;
   }> => {
     const row = await balanceRow(studentId);
     return {
@@ -225,6 +231,7 @@ export const getStudentNav = cache(
       mustChangePassword: !!Number(row.mustChangePassword ?? 0),
       checkInStreak: liveStreak(row.lastCheckIn),
       newMarks: n(row.newMarks),
+      newReplies: n(row.newReplies),
       pet: petLookOf(row),
       // Open unless an admin closed it, as isFeedbackEnabled reads it.
       feedbackEnabled: row.feedbackSetting !== "false",

@@ -4,6 +4,43 @@
 // The queries live in feedback.server.ts and feedback-questions.server.ts.
 
 import type { UiLang } from "@/lib/i18n";
+import type { BrandKey } from "@/lib/brand";
+
+// ---- whose students -------------------------------------------------------------
+
+/**
+ * Who the form talks about, by the student's brand. The questions are shared
+ * by every centre, so a question names the teacher as {teacher} (or {Teacher}
+ * to start a sentence) and each student reads their own: Mr Tan's students
+ * "Mr Tan", YH Ideal Academy's "your teacher". In Chinese it is 老师 for both,
+ * which is what the Chinese wording already called him.
+ */
+export const TEACHER: Record<BrandKey, Record<UiLang, { lower: string; upper: string }>> = {
+  mrtan: { en: { lower: "Mr Tan", upper: "Mr Tan" }, zh: { lower: "老师", upper: "老师" } },
+  yhideal: { en: { lower: "your teacher", upper: "Your teacher" }, zh: { lower: "老师", upper: "老师" } },
+};
+
+/** Where a shared message may be printed, by brand. */
+export const QUOTE_SITE: Record<BrandKey, Record<UiLang, string>> = {
+  mrtan: { en: "his website", zh: "他的网站" },
+  yhideal: { en: "the YH Ideal Academy website", zh: "YH Ideal Academy 的网站" },
+};
+
+/**
+ * Text with {teacher}, {Teacher} and {website} filled in for this brand. In
+ * Chinese the spaces around them go too: "你会把 {teacher} 推荐" reads
+ * "你会把老师推荐".
+ */
+export function withTeacher(text: string, lang: UiLang, brand: BrandKey): string {
+  const who = TEACHER[brand][lang];
+  const site = QUOTE_SITE[brand][lang];
+  if (lang === "zh") {
+    return text
+      .replace(/\s*\{teacher\}\s*/gi, who.lower)
+      .replace(/\s*\{website\}\s*/g, site);
+  }
+  return text.replace(/\{Teacher\}/g, who.upper).replace(/\{teacher\}/g, who.lower).replace(/\{website\}/g, site);
+}
 
 // ---- the admin's questions ------------------------------------------------------
 
@@ -107,14 +144,15 @@ export function toFormQuestion(
     choices: string | null;
     required: boolean;
   },
-  lang: UiLang
+  lang: UiLang,
+  brand: BrandKey
 ): FormQuestion {
   return {
     id: q.id,
     type: q.type as QuestionType,
     role: isRole(q.role) ? q.role : null,
-    label: inLang(q.labelEn, q.labelZh, lang),
-    hint: q.hintEn ? inLang(q.hintEn, q.hintZh, lang) : null,
+    label: withTeacher(inLang(q.labelEn, q.labelZh, lang), lang, brand),
+    hint: q.hintEn ? withTeacher(inLang(q.hintEn, q.hintZh, lang), lang, brand) : null,
     // The message is what a testimonial quotes, so it can never be skipped.
     required: q.role === "QUOTE" || q.required,
     choices: parseChoices(q.choices).map((c) => ({ value: c.en, label: inLang(c.en, c.zh, lang) })),
@@ -146,6 +184,22 @@ export type FeedbackCredit = (typeof FEEDBACK_CREDITS)[number];
  */
 export const OFFERED_CREDITS = ["MASKED_NAME", "ANONYMOUS"] as const satisfies readonly FeedbackCredit[];
 export type OfferedCredit = (typeof OFFERED_CREDITS)[number];
+
+/**
+ * What the form's "Can we share this?" sends: keep it private (not quoted
+ * at all), or share it named one of the offered ways. Private comes first
+ * and is chosen to start with, so nothing reaches the website unless the
+ * student picks it.
+ */
+export const PRIVATE_CHOICE = "PRIVATE";
+export type ShareChoice = typeof PRIVATE_CHOICE | OfferedCredit;
+
+// ---- the teacher's reply ---------------------------------------------------------
+
+export const FEEDBACK_STATUSES = ["SEEN", "TRYING", "DONE"] as const;
+export type FeedbackStatus = (typeof FEEDBACK_STATUSES)[number];
+export const isFeedbackStatus = (v: unknown): v is FeedbackStatus => FEEDBACK_STATUSES.includes(v as FeedbackStatus);
+export const MAX_REPLY = 1000;
 
 export const MIN_MESSAGE = 10;
 export const MAX_MESSAGE = 1000;

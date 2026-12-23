@@ -22,6 +22,8 @@ import { getStudentTimetable } from "@/lib/timetable.server";
 import { formatTime, upcomingOrder, WEEKDAYS_SHORT, type TimetableSlot } from "@/lib/timetable";
 import type { UiLang } from "@/lib/i18n";
 import { markedText } from "@/lib/text/marked";
+import { feedbackTextFor } from "@/lib/text/feedback";
+import { brandForCentreId } from "@/lib/brand.server";
 
 type SubjectSummary = {
   subject: string;
@@ -56,7 +58,20 @@ export default async function DashboardPage() {
       christmas={inSeason(CHRISTMAS_2026)}
     />
   );
-  const banner = nav.feedbackEnabled && <FeedbackBanner text={t.feedbackBanner} base={base} />;
+  // A reply from the teacher takes the banner's place, and shows even while
+  // the form is closed: it is about something the student already sent.
+  const replies = feedbackTextFor(lang, (await brandForCentreId(nav.centreId)).key);
+  const banner =
+    nav.newReplies > 0 ? (
+      <FeedbackBanner
+        text={replies.newReplies(nav.newReplies)}
+        action={replies.seeReply}
+        count={nav.newReplies}
+        base={base}
+      />
+    ) : (
+      nav.feedbackEnabled && <FeedbackBanner text={t.feedbackBanner} base={base} />
+    );
   // Above everything, the wallet included: the one thing on this page that
   // is about work the student already handed in.
   const marked = nav.newMarks > 0 && <MarkedBanner count={nav.newMarks} base={base} lang={lang} />;
@@ -301,14 +316,29 @@ function MarkedBanner({ count, base, lang }: { count: number; base: string; lang
   );
 }
 
-function FeedbackBanner({ text, base }: { text: string; base: string }) {
+/** The way in to the Feedback page; with `count`, the teacher's new replies. */
+function FeedbackBanner({ text, base, action, count = 0 }: { text: string; base: string; action?: string; count?: number }) {
   return (
     <Link
       href={`${base}/dashboard/feedback`}
-      className="flex items-center gap-3 rounded-2xl border border-violet-200 bg-violet-50 px-4 py-3 transition-colors hover:bg-violet-100"
+      className={`flex items-center gap-3 rounded-2xl border px-4 py-3 transition-colors ${
+        count > 0
+          ? "border-2 border-violet-300 bg-violet-50 shadow-sm hover:bg-violet-100"
+          : "border-violet-200 bg-violet-50 hover:bg-violet-100"
+      }`}
     >
-      <span className="text-2xl">💬</span>
-      <span className="min-w-0 flex-1 font-semibold text-violet-900">{text}</span>
+      <span className="relative text-2xl" aria-hidden>
+        💬
+        {count > 0 && (
+          <span className="absolute -top-1 -right-2 inline-flex min-w-[1.25rem] items-center justify-center rounded-full bg-red-600 px-1 text-[11px] leading-5 font-bold text-white">
+            {count > 99 ? "99+" : count}
+          </span>
+        )}
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block font-semibold text-violet-900">{text}</span>
+        {action && <span className="block text-sm text-violet-700">{action}</span>}
+      </span>
       <span className="shrink-0 text-violet-700" aria-hidden="true">
         →
       </span>

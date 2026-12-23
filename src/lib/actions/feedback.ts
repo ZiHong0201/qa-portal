@@ -7,13 +7,17 @@ import { auth } from "@/auth";
 import { currentFeedbackScope, requireAdmin, requireSuperAdmin } from "@/lib/permissions";
 import { isSuspended, suspendedError } from "@/lib/suspension";
 import { getUiLang } from "@/lib/i18n.server";
-import { feedbackText } from "@/lib/text/feedback";
+import { feedbackTextFor } from "@/lib/text/feedback";
+import { viewerBrand } from "@/lib/brand.server";
+import { PRIVATE_CHOICE, isFeedbackStatus } from "@/lib/feedback";
 import { prisma } from "@/lib/prisma";
 import { logActivity } from "@/lib/activity.server";
 import type { Result } from "@/lib/password.server";
 import {
   markAllFeedbackRead,
+  markRepliesSeen,
   sendFeedback,
+  setFeedbackReply,
   setFeedbackArchived,
   setFeedbackEnabled,
   setFeedbackRead,
@@ -26,7 +30,9 @@ import {
 export async function sendMyFeedback(_prev: Result, formData: FormData): Promise<Result> {
   const session = await auth();
   const lang = await getUiLang();
-  const t = feedbackText[lang];
+  // Errors and the thank-you name the teacher the way the student's centre does.
+  const brand = (await viewerBrand()).key;
+  const t = feedbackTextFor(lang, brand);
   if (!session) return { error: t.needLogin };
   if (session.user.role !== "STUDENT") return { error: t.studentsOnly };
   if (await isSuspended(session.user.id)) return { error: suspendedError(lang) };
@@ -37,18 +43,20 @@ export async function sendMyFeedback(_prev: Result, formData: FormData): Promise
     if (key.startsWith("a_")) answers[key.slice(2)] = value;
   }
 
+  // "Can we share this?": private, the choice the form starts on, is not
+  // quoted at all; either other answer is permission to quote, named that way.
+  // A student can still take a shared one back with "Don't quote this".
+  const credit = formData.get("credit");
   const result = await sendFeedback(
     session.user.id,
     {
       answers,
-      // No opt-in box any more: the form says every message may be quoted and
-      // asks how to name them, starting on anonymous. A student can still take
-      // one back afterwards with "Don't quote this".
-      mayQuote: true,
-      credit: formData.get("credit"),
+      mayQuote: credit !== PRIVATE_CHOICE,
+      credit,
       shortName: formData.get("shortName"),
     },
-    lang
+    lang,
+    brand
   );
   if (result.success) {
     revalidatePath("/dashboard/feedback");
@@ -68,7 +76,31 @@ export async function stopQuotingMine(feedbackId: string) {
   revalidatePath("/admin/feedback");
 }
 
+/** The student opened their Feedback page and saw these replies: the 💬 chip goes. */
+export async function seeMyReplies(feedbackIds: string[]): Promise<void> {
+  const session = await auth();
+  if (!session || session.user.role !== "STUDENT") return;
+  await markRepliesSeen(session.user.id, feedbackIds);
+  revalidatePath("/dashboard", "layout");
+}
+
 // ---- admin ----------------------------------------------------------------------
+
+/** The teacher's reply and status on one message, from the reply box under it. */
+export async function replyToFeedback(id: string, _prev: Result, formData: FormData): Promise<Result> {
+  const session = await requireAdmin();
+  const rawStatus = formData.get("status");
+  const status = isFeedbackStatus(rawStatus) ? rawStatus : null;
+  const reply = typeof formData.get("reply") === "string" ? String(formData.get("reply")) : "";
+  const result = await setFeedbackReply(id, { status, reply }, await currentFeedbackScope());
+  if (result.error) return result;
+  const fb = await prisma.feedback.findUnique({ where: { id }, select: { studentName: true } });
+  await logActivity(session, "feedback.update", `Replied to feedback from ${fb?.studentName ?? "a student"}`, id);
+  revalidatePath("/admin/feedback");
+  revalidatePath("/admin");
+  revalidatePath("/dashboard", "layout");
+  return { success: "Saved. The student sees it under their message." };
+}
 
 export async function markFeedbackRead(id: string, read: boolean) {
   await requireAdmin();

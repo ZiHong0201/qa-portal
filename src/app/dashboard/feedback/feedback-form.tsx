@@ -4,15 +4,17 @@ import { startTransition, useActionState, useState } from "react";
 import { sendMyFeedback, stopQuotingMine } from "@/lib/actions/feedback";
 import { SubmitButton } from "@/components/submit-button";
 import { useUiLang } from "@/components/ui-language";
-import { feedbackText } from "@/lib/text/feedback";
+import { feedbackTextFor } from "@/lib/text/feedback";
+import type { BrandKey } from "@/lib/brand";
 import {
   ANONYMOUS_CREDIT,
   MAX_MESSAGE,
   MAX_SHORT_ANSWER,
+  PRIVATE_CHOICE,
   creditLine,
   maskedName,
   stars,
-  type OfferedCredit,
+  type ShareChoice,
   type FormQuestion,
 } from "@/lib/feedback";
 import type { Result } from "@/lib/password.server";
@@ -25,27 +27,31 @@ export function FeedbackForm({
   name,
   grade,
   remaining,
+  brand,
   questions,
 }: {
   name: string;
   grade: string | null;
   remaining: number;
+  /** Whose students: decides how the teacher and the website are named. */
+  brand: BrandKey;
   /** The admin's questions, in order and in the student's language. */
   questions: FormQuestion[];
 }) {
-  const t = feedbackText[useUiLang()];
+  const t = feedbackTextFor(useUiLang(), brand);
   // Held in state: React resets an uncontrolled form once its action returns,
   // which would wipe a long message when the answer is an error. Keyed by
   // question id; a missing key is unanswered.
   const [answers, setAnswers] = useState<Record<string, string>>({});
-  // Every message may go on the website, so nobody is named unless they pick it.
-  const [credit, setCredit] = useState<OfferedCredit>("ANONYMOUS");
+  // Private until the student chooses to share, so nothing reaches the
+  // website, and nobody is named, unless they pick it.
+  const [credit, setCredit] = useState<ShareChoice>(PRIVATE_CHOICE);
   const [state, action, pending] = useActionState(async (prev: Result, f: FormData) => {
     const r = await sendMyFeedback(prev, f);
     if (r.success) {
       setAnswers({});
-      // How to be named is asked afresh each time, never carried over.
-      setCredit("ANONYMOUS");
+      // Whether to share is asked afresh each time, never carried over.
+      setCredit(PRIVATE_CHOICE);
     }
     return r;
   }, {});
@@ -63,7 +69,7 @@ export function FeedbackForm({
     if (!q.required && answers[q.id] === value) set(q.id, null);
   };
 
-  const shownAs = creditLine(credit, { name, grade }, "");
+  const shownAs = credit === PRIVATE_CHOICE ? "" : creditLine(credit, { name, grade }, "");
 
   return (
     // Sent from onSubmit rather than action={...}: React resets a form after
@@ -195,44 +201,57 @@ export function FeedbackForm({
         );
       })}
 
-      <div className="rounded-md border border-gray-200 bg-gray-50 p-3">
-        <p className="text-xs text-gray-600">{t.quoteNotice}</p>
-        <fieldset className="mt-3 flex flex-col gap-2 border-t border-gray-200 pt-3 text-sm">
-          <legend className="sr-only">{t.howName}</legend>
-          <p className="font-medium">{t.howName}</p>
-          <label className="flex items-start gap-2">
-            <input
-              type="radio"
-              name="credit"
-              value="MASKED_NAME"
-              checked={credit === "MASKED_NAME"}
-              onChange={() => setCredit("MASKED_NAME")}
-              className="mt-0.5"
-            />
-            <span>
-              {/* The first word only, the rest starred out - "Wong *** ****". */}
-              {t.partName} <span className="text-gray-500">({maskedName(name)})</span>
-            </span>
-          </label>
-          <label className="flex items-start gap-2">
-            <input
-              type="radio"
-              name="credit"
-              value="ANONYMOUS"
-              checked={credit === "ANONYMOUS"}
-              onChange={() => setCredit("ANONYMOUS")}
-              className="mt-0.5"
-            />
-            <span>
-              {/* The anonymous credit stays in English: it is what the website prints. */}
-              {t.dontName} <span className="text-gray-500">(&ldquo;{ANONYMOUS_CREDIT}&rdquo;)</span>
-            </span>
-          </label>
+      <fieldset className="flex flex-col gap-2 rounded-md border border-gray-200 bg-gray-50 p-3 text-sm">
+        <legend className="sr-only">{t.howShare}</legend>
+        <p className="font-medium">{t.howShare}</p>
+        <label className="flex items-start gap-2">
+          <input
+            type="radio"
+            name="credit"
+            value={PRIVATE_CHOICE}
+            checked={credit === PRIVATE_CHOICE}
+            onChange={() => setCredit(PRIVATE_CHOICE)}
+            className="mt-0.5"
+          />
+          <span>
+            {t.keepPrivate} <span className="text-gray-500">({t.keepPrivateNote})</span>
+          </span>
+        </label>
+        <label className="flex items-start gap-2">
+          <input
+            type="radio"
+            name="credit"
+            value="ANONYMOUS"
+            checked={credit === "ANONYMOUS"}
+            onChange={() => setCredit("ANONYMOUS")}
+            className="mt-0.5"
+          />
+          <span>
+            {/* The anonymous credit stays in English: it is what the website prints. */}
+            {t.dontName} <span className="text-gray-500">(&ldquo;{ANONYMOUS_CREDIT}&rdquo;)</span>
+          </span>
+        </label>
+        <label className="flex items-start gap-2">
+          <input
+            type="radio"
+            name="credit"
+            value="MASKED_NAME"
+            checked={credit === "MASKED_NAME"}
+            onChange={() => setCredit("MASKED_NAME")}
+            className="mt-0.5"
+          />
+          <span>
+            {/* The first word only, the rest starred out - "Wong *** ****". */}
+            {t.partName} <span className="text-gray-500">({maskedName(name)})</span>
+          </span>
+        </label>
+        <p className="mt-1 text-xs text-gray-600">{t.quoteNotice}</p>
+        {shownAs && (
           <p className="rounded-md bg-white px-3 py-2 text-xs text-gray-600">
-            {t.shownAs} <span className="font-medium text-gray-900">— {shownAs || "…"}</span>
+            {t.shownAs} <span className="font-medium text-gray-900">— {shownAs}</span>
           </p>
-        </fieldset>
-      </div>
+        )}
+      </fieldset>
 
       <div className="flex flex-wrap items-center gap-3">
         <button
@@ -250,8 +269,8 @@ export function FeedbackForm({
   );
 }
 
-export function StopQuotingButton({ feedbackId }: { feedbackId: string }) {
-  const t = feedbackText[useUiLang()];
+export function StopQuotingButton({ feedbackId, brand }: { feedbackId: string; brand: BrandKey }) {
+  const t = feedbackTextFor(useUiLang(), brand);
   return (
     <form
       action={stopQuotingMine.bind(null, feedbackId)}
