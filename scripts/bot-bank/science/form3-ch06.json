@@ -1,0 +1,1956 @@
+{
+  "bot": "science",
+  "chapter": "Form 3|6",
+  "questions": [
+    {
+      "id": "001",
+      "source": "3dab26fa-efba-4fbf-864d-0f0b28b4abdc",
+      "topic": "6.1 Generation of Electricity",
+      "question": "Which pair consists only of non-renewable energy sources?",
+      "choices": [
+        "Petroleum and sunlight",
+        "Coal and uranium",
+        "Coal and biomass",
+        "Natural gas and wind"
+      ],
+      "answer": "B",
+      "explanation": "Coal and uranium cannot be replaced once they are used up. Biomass, wind and sunlight are renewable.",
+      "diagram": false
+    },
+    {
+      "id": "002",
+      "source": "3dab26fa-efba-4fbf-864d-0f0b28b4abdc",
+      "topic": "6.1 Generation of Electricity",
+      "question": "Why is biomass classified as a renewable energy source?",
+      "choices": [
+        "Plant and animal waste releases no gases when burnt",
+        "It is found deep under the ground like petroleum",
+        "It produces electricity without using a generator",
+        "Plant and animal waste can be replaced in a short time"
+      ],
+      "answer": "D",
+      "explanation": "Biomass comes from plants and animal waste, which are produced again continuously. Burning it still releases gases, and a generator is still needed.",
+      "diagram": false
+    },
+    {
+      "id": "003",
+      "source": "cfbbb0c8-bc5a-493f-9108-56d55aa6daaa",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A thermal power station burns coal. Which energy change is correct?",
+      "choices": [
+        "Chemical energy → Kinetic energy → Heat energy → Electrical energy",
+        "Heat energy → Chemical energy → Kinetic energy → Electrical energy",
+        "Chemical energy → Heat energy → Kinetic energy → Electrical energy",
+        "Nuclear energy → Heat energy → Kinetic energy → Electrical energy"
+      ],
+      "answer": "C",
+      "explanation": "Coal stores chemical energy. Burning it gives heat that boils water; the steam turns the turbine (kinetic energy) and the generator produces electrical energy.",
+      "diagram": false
+    },
+    {
+      "id": "004",
+      "source": "cfbbb0c8-bc5a-493f-9108-56d55aa6daaa",
+      "topic": "6.1 Generation of Electricity",
+      "question": "What is the energy change in a wind turbine generator?",
+      "choices": [
+        "Chemical energy → Electrical energy",
+        "Light energy → Electrical energy",
+        "Kinetic energy → Electrical energy",
+        "Heat energy → Electrical energy"
+      ],
+      "answer": "C",
+      "explanation": "Moving air has kinetic energy. It turns the blades, which turn the generator to produce electrical energy.",
+      "diagram": false
+    },
+    {
+      "id": "005",
+      "source": "cfbbb0c8-bc5a-493f-9108-56d55aa6daaa",
+      "topic": "6.1 Generation of Electricity",
+      "question": "Solar cells on a roof supply electricity to a house. What energy change takes place in the solar cells?",
+      "choices": [
+        "Light energy → Electrical energy",
+        "Kinetic energy → Electrical energy",
+        "Light energy → Chemical energy",
+        "Heat energy → Kinetic energy"
+      ],
+      "answer": "A",
+      "explanation": "A solar cell changes light energy from the Sun directly into electrical energy. No turbine or generator is needed.",
+      "diagram": false
+    },
+    {
+      "id": "006",
+      "source": "64b48453-3240-46ea-9f8c-4acb912bec0f",
+      "topic": "6.1 Generation of Electricity",
+      "question": "Which energy change takes place in a nuclear power station?",
+      "choices": [
+        "Nuclear energy → Heat energy → Kinetic energy → Electrical energy",
+        "Nuclear energy → Kinetic energy → Heat energy → Electrical energy",
+        "Nuclear energy → Light energy → Kinetic energy → Electrical energy",
+        "Chemical energy → Heat energy → Kinetic energy → Electrical energy"
+      ],
+      "answer": "A",
+      "explanation": "Nuclear fission of uranium releases heat. The heat boils water into steam, the steam turns the turbine and the generator produces electricity.",
+      "diagram": false
+    },
+    {
+      "id": "007",
+      "source": "0e17c1f6-cbb4-4718-9969-6b49202fb9c8",
+      "topic": "6.1 Generation of Electricity",
+      "question": "The diagram shows how electricity is generated in a nuclear power station.\n\nWhat is the function of the condenser?",
+      "choices": [
+        "To cool the used steam back into water",
+        "To change kinetic energy into electricity",
+        "To turn the turbine at high speed",
+        "To heat the water at X into steam"
+      ],
+      "answer": "A",
+      "explanation": "After the steam has turned the turbine, the condenser cools it so that it condenses into water, which is pumped back to be heated again.",
+      "diagram": true
+    },
+    {
+      "id": "008",
+      "source": "0e17c1f6-cbb4-4718-9969-6b49202fb9c8",
+      "topic": "6.1 Generation of Electricity",
+      "question": "The diagram shows how electricity is generated in a nuclear power station.\n\nWhat energy change takes place in the generator?",
+      "choices": [
+        "Nuclear energy → Heat energy",
+        "Kinetic energy → Electrical energy",
+        "Electrical energy → Kinetic energy",
+        "Heat energy → Kinetic energy"
+      ],
+      "answer": "B",
+      "explanation": "The turbine turns the generator. The generator changes this kinetic energy into electrical energy.",
+      "diagram": true
+    },
+    {
+      "id": "009",
+      "source": "0e17c1f6-cbb4-4718-9969-6b49202fb9c8",
+      "topic": "6.1 Generation of Electricity",
+      "question": "The diagram shows how electricity is generated in a nuclear power station.\n\nWhere does the heat that boils the water at X come from?",
+      "choices": [
+        "Electric current from the generator",
+        "Burning of fuel in the condenser",
+        "Friction in the spinning turbine",
+        "Nuclear fission in the nuclear reactor"
+      ],
+      "answer": "D",
+      "explanation": "Nuclear fission of a radioactive substance such as uranium in the reactor releases a large amount of heat. This heat is carried to the water at X.",
+      "diagram": true
+    },
+    {
+      "id": "010",
+      "source": "6ce481b0-7eb1-492f-a6a0-5a57137300a1",
+      "topic": "6.1 Generation of Electricity",
+      "question": "Which power station produces electricity without using a turbine?",
+      "choices": [
+        "Solar power station using solar cells",
+        "Geothermal power station",
+        "Hydroelectric power station",
+        "Biomass power station"
+      ],
+      "answer": "A",
+      "explanation": "Solar cells change light energy directly into electrical energy. The other stations all use a turbine to turn a generator.",
+      "diagram": false
+    },
+    {
+      "id": "011",
+      "source": "cfbbb0c8-bc5a-493f-9108-56d55aa6daaa",
+      "topic": "6.1 Generation of Electricity",
+      "question": "Why is a dam built at a hydroelectric power station?",
+      "choices": [
+        "To store water at a height so that it has gravitational potential energy",
+        "To cool the generator so that it does not become too hot",
+        "To heat the water so that it turns into high-pressure steam",
+        "To filter the river water before it enters the generator"
+      ],
+      "answer": "A",
+      "explanation": "Water stored high behind the dam has gravitational potential energy. When it flows down, this changes into kinetic energy that turns the turbines.",
+      "diagram": false
+    },
+    {
+      "id": "012",
+      "source": "6ce481b0-7eb1-492f-a6a0-5a57137300a1",
+      "topic": "6.1 Generation of Electricity",
+      "question": "What do thermal, nuclear and biomass power stations have in common?",
+      "choices": [
+        "They all use energy sources that can be replaced",
+        "They all produce direct current for the National Grid",
+        "They all use heat to change water into steam that turns a turbine",
+        "They all burn fossil fuels to produce heat for the turbine"
+      ],
+      "answer": "C",
+      "explanation": "All three heat water to produce steam for the turbine. Only the thermal station burns fossil fuels, and nuclear fuel is not renewable.",
+      "diagram": false
+    },
+    {
+      "id": "013",
+      "source": "3dab26fa-efba-4fbf-864d-0f0b28b4abdc",
+      "topic": "6.1 Generation of Electricity",
+      "question": "In a geothermal power station, what is the source of the heat used to produce steam?",
+      "choices": [
+        "Sunlight falling on mirrors",
+        "Decay of plant waste",
+        "Burning of natural gas",
+        "Hot rocks deep inside the Earth"
+      ],
+      "answer": "D",
+      "explanation": "Geothermal energy is heat from hot rocks and magma inside the Earth. Water pumped down turns into steam that drives the turbines.",
+      "diagram": false
+    },
+    {
+      "id": "014",
+      "source": "3dab26fa-efba-4fbf-864d-0f0b28b4abdc",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A power station is built across a river mouth. Sea water is trapped at high tide and is released through turbines at low tide.\n\nWhich energy source is used?",
+      "choices": [
+        "Geothermal energy",
+        "Biomass energy",
+        "Tidal energy",
+        "Wave energy"
+      ],
+      "answer": "C",
+      "explanation": "The station uses the rise and fall of the sea level, which is tidal energy. Wave energy uses the up-and-down movement of waves on the sea surface.",
+      "diagram": false
+    },
+    {
+      "id": "015",
+      "source": "6ce481b0-7eb1-492f-a6a0-5a57137300a1",
+      "topic": "6.1 Generation of Electricity",
+      "question": "What is one advantage of a hydroelectric power station compared with a coal power station?",
+      "choices": [
+        "It does not need a generator to produce electricity",
+        "It can be built in any town at a low cost",
+        "It does not release carbon dioxide when generating electricity",
+        "It does not change the natural environment at all"
+      ],
+      "answer": "C",
+      "explanation": "No fuel is burnt, so no carbon dioxide is released. However, a dam is costly and floods a large area of forest.",
+      "diagram": false
+    },
+    {
+      "id": "016",
+      "source": "64b48453-3240-46ea-9f8c-4acb912bec0f",
+      "topic": "6.1 Generation of Electricity",
+      "question": "What is the main disadvantage of generating electricity in a nuclear power station?",
+      "choices": [
+        "It needs a very large amount of fuel to produce a little energy",
+        "It releases large amounts of smoke and soot into the air",
+        "It can only work during the day when there is sunlight",
+        "It produces radioactive waste that is dangerous for a very long time"
+      ],
+      "answer": "D",
+      "explanation": "Radioactive waste must be stored safely for a very long time. A small amount of uranium gives a lot of energy and no smoke is produced.",
+      "diagram": false
+    },
+    {
+      "id": "017",
+      "source": "3dab26fa-efba-4fbf-864d-0f0b28b4abdc",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A village uses only solar panels for electricity. What problem is the village most likely to face?",
+      "choices": [
+        "Less electricity is generated on cloudy days and none at night",
+        "The fuel for the solar panels will run out in a few years",
+        "The solar panels release gases that pollute the air",
+        "The solar panels make a lot of noise when working"
+      ],
+      "answer": "A",
+      "explanation": "Solar cells need sunlight, so the output depends on the weather and the time of day. They use no fuel and release no gases.",
+      "diagram": false
+    },
+    {
+      "id": "018",
+      "source": "cfbbb0c8-bc5a-493f-9108-56d55aa6daaa",
+      "topic": "6.1 Generation of Electricity",
+      "question": "The Bakun power station in Sarawak uses water stored behind a large dam to turn its turbines. What type of power station is it?",
+      "choices": [
+        "Thermal power station",
+        "Hydroelectric power station",
+        "Tidal power station",
+        "Geothermal power station"
+      ],
+      "answer": "B",
+      "explanation": "A power station that uses water flowing down from a dam to turn turbines is a hydroelectric power station.",
+      "diagram": false
+    },
+    {
+      "id": "019",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A bar magnet is pushed into a solenoid connected to a galvanometer and the pointer deflects. The magnet is then held still inside the solenoid.\n\nWhat happens to the pointer?",
+      "choices": [
+        "It returns to zero",
+        "It deflects further",
+        "It stays deflected",
+        "It swings left and right"
+      ],
+      "answer": "A",
+      "explanation": "A current is induced only when the magnetic field lines are cut. When the magnet is not moving, no field lines are cut, so there is no current.",
+      "diagram": false
+    },
+    {
+      "id": "020",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A bar magnet is pushed into a solenoid and the galvanometer pointer deflects to the right. What happens when the magnet is pulled out of the solenoid?",
+      "choices": [
+        "The pointer stays at the far right",
+        "The pointer deflects to the left",
+        "The pointer deflects to the right again",
+        "The pointer stays at zero"
+      ],
+      "answer": "B",
+      "explanation": "Reversing the direction of movement reverses the direction of the induced current, so the pointer deflects the opposite way.",
+      "diagram": false
+    },
+    {
+      "id": "021",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A magnet is moved in and out of a solenoid connected to a galvanometer. Which change produces a larger induced current?",
+      "choices": [
+        "Using a solenoid with fewer turns",
+        "Using a weaker magnet",
+        "Moving the magnet faster",
+        "Moving the magnet more slowly"
+      ],
+      "answer": "C",
+      "explanation": "Moving the magnet faster cuts the magnetic field lines at a higher rate, so a larger current is induced.",
+      "diagram": false
+    },
+    {
+      "id": "022",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.1 Generation of Electricity",
+      "question": "What is an induced current?",
+      "choices": [
+        "A current produced when two different metals are heated",
+        "A current produced by a chemical reaction in a dry cell",
+        "A current produced when light falls on a solar cell",
+        "A current produced when a conductor cuts magnetic field lines"
+      ],
+      "answer": "D",
+      "explanation": "When a wire cuts magnetic field lines, or the magnetic field through a coil changes, a current is induced in it. Generators work on this principle.",
+      "diagram": false
+    },
+    {
+      "id": "023",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.1 Generation of Electricity",
+      "question": "Which two parts are needed in a generator to produce electricity?",
+      "choices": [
+        "A magnet and a fuse",
+        "A dry cell and a turbine",
+        "A magnet and a coil of wire",
+        "A dry cell and a coil of wire"
+      ],
+      "answer": "C",
+      "explanation": "In a generator, a coil rotates in a magnetic field (or a magnet rotates near a coil), so the field lines are cut and a current is induced.",
+      "diagram": false
+    },
+    {
+      "id": "024",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.1 Generation of Electricity",
+      "question": "In a bicycle dynamo, the turning wheel spins a magnet near a coil and the lamp lights up. Why does the lamp go off when the bicycle stops?",
+      "choices": [
+        "The lamp can only work with direct current",
+        "The magnet stops moving, so no magnetic field lines are cut",
+        "The magnet loses all of its magnetism when the wheel stops",
+        "The coil of wire melts and breaks the circuit"
+      ],
+      "answer": "B",
+      "explanation": "A current is induced only while the magnetic field lines are being cut by the coil. When the magnet stops, no current is induced.",
+      "diagram": false
+    },
+    {
+      "id": "025",
+      "source": "ebb555d8-3eba-40df-955c-b80669183a5e",
+      "topic": "6.1 Generation of Electricity",
+      "question": "Which statement describes a direct current?",
+      "choices": [
+        "It changes direction continuously",
+        "It flows in one direction only",
+        "It flows only through transformers",
+        "It is produced by power stations"
+      ],
+      "answer": "B",
+      "explanation": "A direct current flows in one direction only. An alternating current changes its direction continuously.",
+      "diagram": false
+    },
+    {
+      "id": "026",
+      "source": "ebb555d8-3eba-40df-955c-b80669183a5e",
+      "topic": "6.1 Generation of Electricity",
+      "question": "Which sources supply direct current?\n\nI Dry cell\nII Solar cell\nIII Generator in a power station",
+      "choices": [
+        "II and III only",
+        "I, II and III",
+        "I and III only",
+        "I and II only"
+      ],
+      "answer": "D",
+      "explanation": "Dry cells and solar cells supply direct current. Generators in power stations produce alternating current.",
+      "diagram": false
+    },
+    {
+      "id": "027",
+      "source": "ebb555d8-3eba-40df-955c-b80669183a5e",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A dry cell is connected to a cathode ray oscilloscope (C.R.O.). What is seen on the screen?",
+      "choices": [
+        "A straight horizontal line above the centre line",
+        "A wave that goes above and below the centre line",
+        "A bright spot moving in a circle",
+        "A straight vertical line through the centre"
+      ],
+      "answer": "A",
+      "explanation": "A dry cell gives a steady direct current, so the trace is a straight horizontal line displaced from the centre line. A wave is seen for alternating current.",
+      "diagram": false
+    },
+    {
+      "id": "028",
+      "source": "ebb555d8-3eba-40df-955c-b80669183a5e",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A low-voltage alternating current supply is connected to a cathode ray oscilloscope (C.R.O.). Which trace is seen on the screen?",
+      "choices": [
+        "A straight horizontal line below the centre line",
+        "A straight horizontal line above the centre line",
+        "A single bright spot at the centre of the screen",
+        "A wave that rises above and falls below the centre line"
+      ],
+      "answer": "D",
+      "explanation": "An alternating current keeps changing direction, so the trace goes above and below the centre line in a wave shape.",
+      "diagram": false
+    },
+    {
+      "id": "029",
+      "source": "ebb555d8-3eba-40df-955c-b80669183a5e",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A dry cell connected to a cathode ray oscilloscope (C.R.O.) gives a straight line above the centre line. What is seen when the connections to the dry cell are reversed?",
+      "choices": [
+        "A straight line above the centre line",
+        "A straight line below the centre line",
+        "A wave across the centre line",
+        "A straight line exactly on the centre line"
+      ],
+      "answer": "B",
+      "explanation": "Reversing the connections makes the direct current flow the opposite way, so the line moves to the other side of the centre line.",
+      "diagram": false
+    },
+    {
+      "id": "030",
+      "source": "af266ba5-1ce9-43a8-80f9-227baaddbbdd",
+      "topic": "6.1 Generation of Electricity",
+      "question": "Which appliance works on direct current?",
+      "choices": [
+        "Refrigerator",
+        "Washing machine",
+        "Ceiling fan",
+        "Television remote control"
+      ],
+      "answer": "D",
+      "explanation": "A remote control uses dry cells, which supply direct current. The other appliances are connected to the mains, which is alternating current.",
+      "diagram": false
+    },
+    {
+      "id": "031",
+      "source": "016f39cc-243f-416b-a167-f515a2e3f7ef",
+      "topic": "6.1 Generation of Electricity",
+      "question": "The diagram shows the label on an electric oven.\n\nWhat does \"240 V ~ 50 Hz\" tell us about the oven?",
+      "choices": [
+        "It uses direct current that flows for 50 seconds at a time",
+        "It uses alternating current with a power of 50 watts",
+        "It uses alternating current that completes 50 cycles every second",
+        "It uses direct current with a voltage of 50 volts"
+      ],
+      "answer": "C",
+      "explanation": "The symbol ~ means alternating current. 50 Hz is the frequency: the current completes 50 cycles every second.",
+      "diagram": true
+    },
+    {
+      "id": "032",
+      "source": "6ce481b0-7eb1-492f-a6a0-5a57137300a1",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A highland village far from the National Grid has a fast-flowing river all year round but is cloudy most of the time. Which way of generating electricity is most suitable?",
+      "choices": [
+        "Solar panels on every roof",
+        "A coal thermal power station",
+        "A nuclear power station",
+        "A mini hydroelectric generator"
+      ],
+      "answer": "D",
+      "explanation": "The fast-flowing river can turn a small turbine all year. Solar panels work poorly in cloudy weather, and coal and nuclear stations are not practical for a small village.",
+      "diagram": false
+    },
+    {
+      "id": "033",
+      "source": "3dab26fa-efba-4fbf-864d-0f0b28b4abdc",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A palm oil mill burns empty fruit bunches to boil water. The steam turns a turbine to generate electricity for the mill. Which energy source is used?",
+      "choices": [
+        "Geothermal energy",
+        "Nuclear energy",
+        "Fossil fuel",
+        "Biomass energy"
+      ],
+      "answer": "D",
+      "explanation": "Empty fruit bunches are plant waste, so this is biomass energy, a renewable source.",
+      "diagram": false
+    },
+    {
+      "id": "034",
+      "source": "6ce481b0-7eb1-492f-a6a0-5a57137300a1",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A coal power station releases sulphur dioxide into the air. What effect does this gas have on the environment?",
+      "choices": [
+        "It causes thermal pollution of rivers",
+        "It thins the ozone layer",
+        "It causes radioactive pollution",
+        "It causes acid rain"
+      ],
+      "answer": "D",
+      "explanation": "Sulphur dioxide dissolves in rainwater to form acid rain, which damages buildings, plants and aquatic life.",
+      "diagram": false
+    },
+    {
+      "id": "035",
+      "source": "5de7740b-1682-422f-9528-679fc33d24f1",
+      "topic": "6.2 Transformer",
+      "question": "What is the core of a transformer made of?",
+      "choices": [
+        "Laminated soft iron",
+        "Solid steel",
+        "Solid plastic",
+        "Laminated copper"
+      ],
+      "answer": "A",
+      "explanation": "The core is made of laminated soft iron because soft iron is easily magnetised and demagnetised.",
+      "diagram": false
+    },
+    {
+      "id": "036",
+      "source": "d5eff6c5-3866-4877-94d5-576a92b0142d",
+      "topic": "6.2 Transformer",
+      "question": "To which part of a transformer is the input alternating current supply connected?",
+      "choices": [
+        "Primary coil",
+        "Soft iron core",
+        "Secondary coil",
+        "Output terminals"
+      ],
+      "answer": "A",
+      "explanation": "The input supply is connected to the primary coil. The output is taken from the secondary coil.",
+      "diagram": false
+    },
+    {
+      "id": "037",
+      "source": "9bc6d6c2-a71f-4c5e-b12a-0f864e6526f7",
+      "topic": "6.2 Transformer",
+      "question": "Four transformers are each connected to a 12 V alternating current supply.\n\nP: primary 100 turns, secondary 200 turns\nQ: primary 200 turns, secondary 100 turns\nR: primary 50 turns, secondary 200 turns\nS: primary 300 turns, secondary 300 turns\n\nWhich transformer gives the highest output voltage?",
+      "choices": [
+        "Q",
+        "P",
+        "S",
+        "R"
+      ],
+      "answer": "D",
+      "explanation": "Output = 12 V × Ns ÷ Np. P: 24 V, Q: 6 V, R: 12 × 200 ÷ 50 = 48 V, S: 12 V. R is the highest.",
+      "diagram": false
+    },
+    {
+      "id": "038",
+      "source": "9bc6d6c2-a71f-4c5e-b12a-0f864e6526f7",
+      "topic": "6.2 Transformer",
+      "question": "A transformer has 600 turns on its primary coil and 30 turns on its secondary coil. The primary coil is connected to a 240 V alternating current supply. What is the output voltage?",
+      "choices": [
+        "120 V",
+        "4 800 V",
+        "20 V",
+        "12 V"
+      ],
+      "answer": "D",
+      "explanation": "Vs = Vp × Ns ÷ Np = 240 V × 30 ÷ 600 = 12 V.",
+      "diagram": false
+    },
+    {
+      "id": "039",
+      "source": "210e008f-0cc8-4244-bff4-eb9dfa496a9c",
+      "topic": "6.2 Transformer",
+      "question": "A transformer changes 240 V to 12 V. Its primary coil has 1 000 turns. How many turns are there on the secondary coil?",
+      "choices": [
+        "20",
+        "200",
+        "50",
+        "20 000"
+      ],
+      "answer": "C",
+      "explanation": "Ns = Np × Vs ÷ Vp = 1 000 × 12 ÷ 240 = 50 turns.",
+      "diagram": false
+    },
+    {
+      "id": "040",
+      "source": "9bc6d6c2-a71f-4c5e-b12a-0f864e6526f7",
+      "topic": "6.2 Transformer",
+      "question": "A transformer has 80 turns on its primary coil and 400 turns on its secondary coil. Its output voltage is 60 V. What is the input voltage?",
+      "choices": [
+        "12 V",
+        "300 V",
+        "15 V",
+        "480 V"
+      ],
+      "answer": "A",
+      "explanation": "Vp = Vs × Np ÷ Ns = 60 V × 80 ÷ 400 = 12 V.",
+      "diagram": false
+    },
+    {
+      "id": "041",
+      "source": "210e008f-0cc8-4244-bff4-eb9dfa496a9c",
+      "topic": "6.2 Transformer",
+      "question": "A radio adapter contains a transformer that changes 240 V to 9 V. The secondary coil has 30 turns. How many turns are there on the primary coil?",
+      "choices": [
+        "270",
+        "800",
+        "2 160",
+        "720"
+      ],
+      "answer": "B",
+      "explanation": "Np = Ns × Vp ÷ Vs = 30 × 240 ÷ 9 = 800 turns.",
+      "diagram": false
+    },
+    {
+      "id": "042",
+      "source": "ffa64dc0-73e2-47ea-9dd2-877d41961772",
+      "topic": "6.2 Transformer",
+      "question": "The diagram shows the circuit diagram of a transformer.\n\nWhat type of transformer is it, and why?",
+      "choices": [
+        "Step-up, because the output voltage is lower than the input voltage",
+        "Step-up, because the primary coil has more turns than the secondary coil",
+        "Step-down, because the output voltage is lower than the input voltage",
+        "Step-down, because the secondary coil has more turns than the primary coil"
+      ],
+      "answer": "C",
+      "explanation": "The voltage falls from 240 V to 5 V, so it is a step-down transformer. Its primary coil has more turns than its secondary coil.",
+      "diagram": true
+    },
+    {
+      "id": "043",
+      "source": "ffa64dc0-73e2-47ea-9dd2-877d41961772",
+      "topic": "6.2 Transformer",
+      "question": "The diagram shows the circuit diagram of a transformer.\n\nThe secondary coil is replaced with a coil of 20 turns. What is the new output voltage?",
+      "choices": [
+        "25 V",
+        "2.5 V",
+        "10 V",
+        "20 V"
+      ],
+      "answer": "C",
+      "explanation": "First, Np = 10 × 240 ÷ 5 = 480 turns. New Vs = 240 V × 20 ÷ 480 = 10 V. Doubling the secondary turns doubles the output voltage.",
+      "diagram": true
+    },
+    {
+      "id": "044",
+      "source": "ffa64dc0-73e2-47ea-9dd2-877d41961772",
+      "topic": "6.2 Transformer",
+      "question": "The diagram shows the circuit diagram of a transformer.\n\nWhat is the ratio of the number of turns in the primary coil to the number of turns in the secondary coil?",
+      "choices": [
+        "48 : 1",
+        "24 : 1",
+        "1 : 48",
+        "1 : 24"
+      ],
+      "answer": "A",
+      "explanation": "Np : Ns = Vp : Vs = 240 : 5 = 48 : 1.",
+      "diagram": true
+    },
+    {
+      "id": "045",
+      "source": "ea4dabde-8d73-4fc4-950f-bab264a15acf",
+      "topic": "6.2 Transformer",
+      "question": "The diagram shows the symbol of a transformer.\n\nWhat type of transformer is it?",
+      "choices": [
+        "Step-down, because the secondary coil has more turns",
+        "Step-up, because the secondary coil has more turns",
+        "Step-down, because the primary coil has more turns",
+        "Step-up, because the primary coil has more turns"
+      ],
+      "answer": "C",
+      "explanation": "The primary coil has more turns than the secondary coil, so the output voltage is lower than the input voltage: a step-down transformer.",
+      "diagram": true
+    },
+    {
+      "id": "046",
+      "source": "ea4dabde-8d73-4fc4-950f-bab264a15acf",
+      "topic": "6.2 Transformer",
+      "question": "The diagram shows the symbol of a transformer.\n\nWhat do the two vertical lines between the coils represent?",
+      "choices": [
+        "The earth wire of the transformer",
+        "The fuse of the transformer",
+        "The laminated soft iron core",
+        "The alternating current supply"
+      ],
+      "answer": "C",
+      "explanation": "In the symbol of a transformer, the lines between the primary and secondary coils represent the laminated soft iron core.",
+      "diagram": true
+    },
+    {
+      "id": "047",
+      "source": "ea4dabde-8d73-4fc4-950f-bab264a15acf",
+      "topic": "6.2 Transformer",
+      "question": "The diagram shows the symbol of a transformer.\n\nHow can the same transformer be used to increase a voltage?",
+      "choices": [
+        "Connect the alternating current supply to the coil with fewer turns",
+        "Connect both coils to the same alternating current supply",
+        "Connect a direct current supply to the coil with more turns",
+        "Remove the soft iron core from between the two coils"
+      ],
+      "answer": "A",
+      "explanation": "If the coil with fewer turns is used as the primary coil, the secondary coil has more turns, so the transformer steps the voltage up.",
+      "diagram": true
+    },
+    {
+      "id": "048",
+      "source": "2bea05f7-a80e-485c-be42-9c0b4a2a87c0",
+      "topic": "6.2 Transformer",
+      "question": "The primary coil of a transformer is connected to a 6 V dry cell. A bulb connected to the secondary coil does not light up. Which change will make the bulb light up?",
+      "choices": [
+        "Replace the dry cell with two 6 V dry cells in series",
+        "Add more turns of wire to the secondary coil",
+        "Replace the dry cell with a 6 V alternating current supply",
+        "Replace the soft iron core with a thicker one"
+      ],
+      "answer": "C",
+      "explanation": "A transformer works only with alternating current, because only a changing magnetic field induces a voltage in the secondary coil.",
+      "diagram": false
+    },
+    {
+      "id": "049",
+      "source": "2bea05f7-a80e-485c-be42-9c0b4a2a87c0",
+      "topic": "6.2 Transformer",
+      "question": "The two coils of a transformer are not joined to each other by a wire. How is energy transferred from the primary coil to the secondary coil?",
+      "choices": [
+        "By heat conducted through the soft iron core",
+        "By an electric current flowing through the iron core",
+        "By sparks jumping across the gap between the coils",
+        "By the changing magnetic field in the soft iron core"
+      ],
+      "answer": "D",
+      "explanation": "The alternating current in the primary coil produces a changing magnetic field in the core. This induces a voltage in the secondary coil.",
+      "diagram": false
+    },
+    {
+      "id": "050",
+      "source": "fff168cb-6d6c-4a76-95d1-fa2d00743aac",
+      "topic": "6.2 Transformer",
+      "question": "A doorbell works at 12 V and is connected to the 240 V mains through a transformer. Which transformer is suitable?",
+      "choices": [
+        "Step-up, with turns ratio primary : secondary = 1 : 20",
+        "Step-down, with turns ratio primary : secondary = 20 : 1",
+        "Step-down, with turns ratio primary : secondary = 1 : 20",
+        "Step-up, with turns ratio primary : secondary = 20 : 1"
+      ],
+      "answer": "B",
+      "explanation": "The voltage must be lowered, so a step-down transformer is needed. Np : Ns = 240 : 12 = 20 : 1.",
+      "diagram": false
+    },
+    {
+      "id": "051",
+      "source": "5c0dd341-6ab1-4a77-85fd-13fc003b327d",
+      "topic": "6.2 Transformer",
+      "question": "A step-up transformer has a turns ratio of primary : secondary = 1 : 5. The input voltage is 48 V. What is the output voltage?",
+      "choices": [
+        "240 V",
+        "53 V",
+        "9.6 V",
+        "1 200 V"
+      ],
+      "answer": "A",
+      "explanation": "Vs = Vp × Ns ÷ Np = 48 V × 5 ÷ 1 = 240 V.",
+      "diagram": false
+    },
+    {
+      "id": "052",
+      "source": "d5eff6c5-3866-4877-94d5-576a92b0142d",
+      "topic": "6.2 Transformer",
+      "question": "Which statement about a transformer is NOT correct?",
+      "choices": [
+        "It has a core made of soft iron",
+        "It has a primary coil and a secondary coil",
+        "It can lower the voltage of the mains supply",
+        "It can raise the voltage of a dry cell"
+      ],
+      "answer": "D",
+      "explanation": "A dry cell gives direct current, and a transformer does not work with direct current. The other statements are correct.",
+      "diagram": false
+    },
+    {
+      "id": "053",
+      "source": "886c9402-3c0b-44dc-ad4b-7751db145f15",
+      "topic": "6.2 Transformer",
+      "question": "A student builds a transformer and connects identical bulbs to the primary circuit and the secondary circuit. The bulb in the secondary circuit is brighter. What can be concluded?",
+      "choices": [
+        "The two coils have the same number of turns",
+        "The secondary coil has more turns than the primary coil",
+        "The secondary coil has fewer turns than the primary coil",
+        "The transformer is connected to a direct current supply"
+      ],
+      "answer": "B",
+      "explanation": "A brighter bulb shows a higher voltage across the secondary coil. This is a step-up transformer, which has more turns on the secondary coil.",
+      "diagram": false
+    },
+    {
+      "id": "054",
+      "source": "886c9402-3c0b-44dc-ad4b-7751db145f15",
+      "topic": "6.2 Transformer",
+      "question": "A student investigates how the number of turns in the secondary coil affects the output voltage of a transformer. What is the manipulated variable?",
+      "choices": [
+        "Input voltage of the transformer",
+        "Output voltage of the transformer",
+        "Number of turns in the secondary coil",
+        "Number of turns in the primary coil"
+      ],
+      "answer": "C",
+      "explanation": "The student changes the number of secondary turns (manipulated), measures the output voltage (responding) and keeps the input voltage and primary turns constant.",
+      "diagram": false
+    },
+    {
+      "id": "055",
+      "source": "fff168cb-6d6c-4a76-95d1-fa2d00743aac",
+      "topic": "6.2 Transformer",
+      "question": "A rice cooker bought in Japan is rated 110 V. What is needed to use it safely with the 240 V mains supply in Malaysia?",
+      "choices": [
+        "A 2-pin plug adapter only",
+        "A step-down transformer",
+        "A step-up transformer",
+        "A fuse with a higher rating"
+      ],
+      "answer": "B",
+      "explanation": "The mains voltage is higher than the voltage the appliance needs, so a step-down transformer must lower 240 V to 110 V.",
+      "diagram": false
+    },
+    {
+      "id": "056",
+      "source": "1c8646b5-d897-450b-9b27-c4a8056becd3",
+      "topic": "6.2 Transformer",
+      "question": "The output voltage of a transformer is one quarter of its input voltage. The primary coil has 800 turns. How many turns does the secondary coil have?",
+      "choices": [
+        "200",
+        "400",
+        "3 200",
+        "804"
+      ],
+      "answer": "A",
+      "explanation": "The voltage ratio equals the turns ratio, so Ns = 800 ÷ 4 = 200 turns.",
+      "diagram": false
+    },
+    {
+      "id": "057",
+      "source": "210e008f-0cc8-4244-bff4-eb9dfa496a9c",
+      "topic": "6.2 Transformer",
+      "question": "The following information is about a transformer.\n\nInput voltage: 240 V\nOutput voltage: 24 V\nNumber of turns in secondary coil: 50\n\nHow many turns are there in the primary coil?",
+      "choices": [
+        "500",
+        "120",
+        "5",
+        "1 200"
+      ],
+      "answer": "A",
+      "explanation": "Np = Ns × Vp ÷ Vs = 50 × 240 ÷ 24 = 500 turns.",
+      "diagram": false
+    },
+    {
+      "id": "058",
+      "source": "5c0dd341-6ab1-4a77-85fd-13fc003b327d",
+      "topic": "6.2 Transformer",
+      "question": "The primary coil and the secondary coil of a transformer both have 150 turns. The input voltage is 20 V. What is the output voltage?",
+      "choices": [
+        "150 V",
+        "0 V",
+        "40 V",
+        "20 V"
+      ],
+      "answer": "D",
+      "explanation": "When both coils have the same number of turns, the output voltage equals the input voltage: 20 V × 150 ÷ 150 = 20 V.",
+      "diagram": false
+    },
+    {
+      "id": "059",
+      "source": "b0f50315-6302-48ea-a110-d3e3d08d2ac4",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows how electricity is transmitted from a power station to consumers.\n\nBy how many times does the step-up transformer increase the voltage?",
+      "choices": [
+        "3 025 times",
+        "11 times",
+        "25 times",
+        "264 times"
+      ],
+      "answer": "C",
+      "explanation": "275 kV ÷ 11 kV = 25. The step-up transformer increases the voltage 25 times.",
+      "diagram": true
+    },
+    {
+      "id": "060",
+      "source": "b0f50315-6302-48ea-a110-d3e3d08d2ac4",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows how electricity is transmitted from a power station to consumers.\n\nWhich statement is correct?",
+      "choices": [
+        "The voltage is highest at the power station",
+        "The voltage is the same at every stage of transmission",
+        "The voltage is lowest in the cables between the pylons",
+        "The voltage is highest in the cables between the pylons"
+      ],
+      "answer": "D",
+      "explanation": "The step-up transformer raises 11 kV to 275 kV for transmission through the pylon cables. It is stepped down to 240 V before reaching the houses.",
+      "diagram": true
+    },
+    {
+      "id": "061",
+      "source": "b0f50315-6302-48ea-a110-d3e3d08d2ac4",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows how electricity is transmitted from a power station to consumers.\n\nWhy must the voltage be stepped down before the electricity reaches the houses?",
+      "choices": [
+        "A low voltage reduces the energy lost in the pylon cables",
+        "Home appliances are designed to work safely at 240 V",
+        "Home appliances can only work with direct current",
+        "A low voltage travels faster in the house wiring"
+      ],
+      "answer": "B",
+      "explanation": "A voltage of 275 kV is far too dangerous and would destroy home appliances, which are made for 240 V.",
+      "diagram": true
+    },
+    {
+      "id": "062",
+      "source": "584ca6ab-1e11-4890-a7d9-0275b3a353bb",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows the electricity transmission and distribution system.\n\nWhat does the transformer next to the power station do?",
+      "choices": [
+        "It steps down the voltage to 11 kV or 25 kV",
+        "It measures the electrical energy that is generated",
+        "It steps up the voltage to 132 kV, 275 kV or 500 kV",
+        "It changes the alternating current to direct current"
+      ],
+      "answer": "C",
+      "explanation": "The power station generates electricity at 11 kV or 25 kV. The transformer steps it up to 132 kV, 275 kV or 500 kV for long-distance transmission.",
+      "diagram": true
+    },
+    {
+      "id": "063",
+      "source": "584ca6ab-1e11-4890-a7d9-0275b3a353bb",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows the electricity transmission and distribution system.\n\nWhich consumer receives electricity at the highest voltage?",
+      "choices": [
+        "House",
+        "Heavy industry",
+        "Light industry",
+        "City"
+      ],
+      "answer": "B",
+      "explanation": "Heavy industry is supplied straight after the main branch substation. The voltage is stepped down further for light industry, and again at the branch substation for the city and houses.",
+      "diagram": true
+    },
+    {
+      "id": "064",
+      "source": "584ca6ab-1e11-4890-a7d9-0275b3a353bb",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows the electricity transmission and distribution system.\n\nWhich consumers receive electricity from the branch substation?",
+      "choices": [
+        "House and heavy industry",
+        "House and city",
+        "City and light industry",
+        "Light industry and heavy industry"
+      ],
+      "answer": "B",
+      "explanation": "The cables leaving the branch substation go to the house and the city. The industries are supplied before the branch substation.",
+      "diagram": true
+    },
+    {
+      "id": "065",
+      "source": "584ca6ab-1e11-4890-a7d9-0275b3a353bb",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows the electricity transmission and distribution system.\n\nWhy are the cables at Q hung high above the ground on pylons?",
+      "choices": [
+        "They carry a very high voltage that is dangerous to people",
+        "They carry direct current that must be cooled by wind",
+        "They must be kept away from the transformers",
+        "They need sunlight to keep the voltage high"
+      ],
+      "answer": "A",
+      "explanation": "The cables of the National Grid Network carry electricity at up to 500 kV, so they are kept high above the ground for safety.",
+      "diagram": true
+    },
+    {
+      "id": "066",
+      "source": "c89e101c-8cee-4ce9-858f-69950e566bb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows electricity leaving a power station.\n\nWhat happens to the voltage and the current when the electricity passes through transformer P?",
+      "choices": [
+        "The voltage and the current both increase",
+        "The voltage decreases and the current increases",
+        "The voltage and the current both decrease",
+        "The voltage increases and the current decreases"
+      ],
+      "answer": "D",
+      "explanation": "P is a step-up transformer. It raises the voltage, and the current becomes smaller, so less energy is lost as heat in the cables.",
+      "diagram": true
+    },
+    {
+      "id": "067",
+      "source": "c89e101c-8cee-4ce9-858f-69950e566bb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows electricity leaving a power station.\n\nWhich description of transformer P is correct?",
+      "choices": [
+        "Step-down; the secondary coil has more turns than the primary coil",
+        "Step-up; the primary coil has more turns than the secondary coil",
+        "Step-down; the primary coil has more turns than the secondary coil",
+        "Step-up; the secondary coil has more turns than the primary coil"
+      ],
+      "answer": "D",
+      "explanation": "The voltage is raised before it enters the National Grid Network, so P is a step-up transformer with more turns on its secondary coil.",
+      "diagram": true
+    },
+    {
+      "id": "068",
+      "source": "c89e101c-8cee-4ce9-858f-69950e566bb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows electricity leaving a power station.\n\nWhich is a possible output voltage of transformer P?",
+      "choices": [
+        "240 V",
+        "132 kV",
+        "6 kV",
+        "415 V"
+      ],
+      "answer": "B",
+      "explanation": "P steps the 12 kV from the power station up to a very high voltage such as 132 kV, 275 kV or 500 kV for the National Grid Network.",
+      "diagram": true
+    },
+    {
+      "id": "069",
+      "source": "9624da83-e6e2-4cff-a0b9-8225756c0819",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows an electricity distribution system with four transformers, P, Q, R and S.\n\nWhich transformer is a step-up transformer?",
+      "choices": [
+        "R",
+        "P",
+        "S",
+        "Q"
+      ],
+      "answer": "B",
+      "explanation": "P is the first transformer after the power station. It steps the voltage up for transmission. Q, R and S step the voltage down for consumers.",
+      "diagram": true
+    },
+    {
+      "id": "070",
+      "source": "9624da83-e6e2-4cff-a0b9-8225756c0819",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows an electricity distribution system with four transformers, P, Q, R and S.\n\nIn which part of the system is the voltage the highest?",
+      "choices": [
+        "Between Q and R",
+        "Between Q and S",
+        "Between the power station and P",
+        "Between P and Q"
+      ],
+      "answer": "D",
+      "explanation": "P steps the voltage up and Q is the first step-down transformer, so the voltage is highest between P and Q.",
+      "diagram": true
+    },
+    {
+      "id": "071",
+      "source": "9624da83-e6e2-4cff-a0b9-8225756c0819",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows an electricity distribution system with four transformers, P, Q, R and S.\n\nWhat is the function of transformer R?",
+      "choices": [
+        "To step the voltage down to 415 V for factories",
+        "To step the voltage down to 240 V for houses",
+        "To step the voltage up to 240 V for houses",
+        "To step the voltage up for the National Grid Network"
+      ],
+      "answer": "B",
+      "explanation": "R is the last transformer before the houses. It steps the voltage down to 240 V, which is the voltage used by home appliances.",
+      "diagram": true
+    },
+    {
+      "id": "072",
+      "source": "870519ab-57f8-486b-b63d-b94c12554ead",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug.\n\nWhat is the colour of wire L?",
+      "choices": [
+        "Yellow and green",
+        "Red",
+        "Blue",
+        "Brown"
+      ],
+      "answer": "C",
+      "explanation": "L is connected to the left pin, the neutral pin. The neutral wire is blue.",
+      "diagram": true
+    },
+    {
+      "id": "073",
+      "source": "870519ab-57f8-486b-b63d-b94c12554ead",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug.\n\nTo which part of an electric iron is the other end of wire K connected?",
+      "choices": [
+        "The heating element",
+        "The fuse",
+        "The switch",
+        "The metal body"
+      ],
+      "answer": "D",
+      "explanation": "K is the earth wire (top pin). It is connected to the metal body so that any leaked current flows safely to the earth.",
+      "diagram": true
+    },
+    {
+      "id": "074",
+      "source": "870519ab-57f8-486b-b63d-b94c12554ead",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug.\n\nThe third wire, which is not labelled, is connected to the pin beside the fuse. What is this wire and its colour?",
+      "choices": [
+        "Live wire, blue",
+        "Neutral wire, blue",
+        "Live wire, brown",
+        "Neutral wire, brown"
+      ],
+      "answer": "C",
+      "explanation": "The pin beside the fuse is the live pin. The live wire is brown.",
+      "diagram": true
+    },
+    {
+      "id": "075",
+      "source": "5386adc2-b78d-46d0-b46d-b483f1c123b2",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug.\n\nWhat are wires P, Q and R?",
+      "choices": [
+        "P: Neutral wire | Q: Earth wire | R: Live wire",
+        "P: Earth wire | Q: Neutral wire | R: Live wire",
+        "P: Earth wire | Q: Live wire | R: Neutral wire",
+        "P: Live wire | Q: Neutral wire | R: Earth wire"
+      ],
+      "answer": "B",
+      "explanation": "P goes to the top pin (earth). R goes to the pin beside the fuse (live). Q goes to the remaining pin (neutral).",
+      "diagram": true
+    },
+    {
+      "id": "076",
+      "source": "5386adc2-b78d-46d0-b46d-b483f1c123b2",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug.\n\nThe appliance is working normally. Which wires carry current?",
+      "choices": [
+        "P and R only",
+        "P and Q only",
+        "Q and R only",
+        "P, Q and R"
+      ],
+      "answer": "C",
+      "explanation": "Current flows in through the live wire R and back through the neutral wire Q. The earth wire P carries current only when there is a leakage.",
+      "diagram": true
+    },
+    {
+      "id": "077",
+      "source": "5386adc2-b78d-46d0-b46d-b483f1c123b2",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug.\n\nTo which wire is the fuse connected?",
+      "choices": [
+        "R, the live wire",
+        "P, the earth wire",
+        "Q, the live wire",
+        "Q, the neutral wire"
+      ],
+      "answer": "A",
+      "explanation": "The fuse is connected to the live wire R, so that the appliance is cut off from the high voltage when the fuse blows.",
+      "diagram": true
+    },
+    {
+      "id": "078",
+      "source": "432977b7-3c63-43ab-8e22-e0120f121fbb",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug and the wires in an electric cable.\n\nWhich wire must be connected to R, and what is its function?",
+      "choices": [
+        "Y; it carries current from the supply to the appliance",
+        "X; it carries leaked current to the earth",
+        "Z; it carries current back to the supply",
+        "X; it carries current from the supply to the appliance"
+      ],
+      "answer": "D",
+      "explanation": "R is the live pin beside the fuse. The brown wire X is the live wire, which carries current from the supply to the appliance.",
+      "diagram": true
+    },
+    {
+      "id": "079",
+      "source": "432977b7-3c63-43ab-8e22-e0120f121fbb",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug and the wires in an electric cable.\n\nA hair dryer with a plastic body uses a 2-pin plug. Which wire is not found in its cable?",
+      "choices": [
+        "Z only",
+        "X only",
+        "X and Z",
+        "Y only"
+      ],
+      "answer": "A",
+      "explanation": "A 2-pin plug has only the live wire and the neutral wire. It has no earth wire, which is the green and yellow wire Z.",
+      "diagram": true
+    },
+    {
+      "id": "080",
+      "source": "432977b7-3c63-43ab-8e22-e0120f121fbb",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug and the wires in an electric cable.\n\nBy mistake, wire Y is connected to R and wire X is connected to P. Why is this dangerous?",
+      "choices": [
+        "The fuse is no longer in the earth wire, so leaked current cannot flow to the ground",
+        "The current flows through the earth wire all the time and heats up the plug",
+        "The appliance receives a voltage that is twice as high as the mains voltage",
+        "The fuse is no longer in the live wire, so the appliance stays live after the fuse blows"
+      ],
+      "answer": "D",
+      "explanation": "The live wire X must be connected to the fuse at R. If it is connected to P, a blown fuse only breaks the neutral wire and the appliance is still connected to the live wire.",
+      "diagram": true
+    },
+    {
+      "id": "081",
+      "source": "a14792d1-e958-4092-b575-f60b87c26fce",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug on an electric kettle with a metal body.\n\nThe live wire inside the kettle becomes loose and touches the metal body. What does wire P do?",
+      "choices": [
+        "It carries the leaked current back to the power station safely",
+        "It lowers the voltage of the metal body to 240 V",
+        "It melts at once and so breaks the circuit of the kettle",
+        "It carries the large leaked current to the earth, and the fuse blows"
+      ],
+      "answer": "D",
+      "explanation": "P is the earth wire. It gives the leaked current an easy path to the earth; the large current blows the fuse, so the user does not get an electric shock.",
+      "diagram": true
+    },
+    {
+      "id": "082",
+      "source": "a14792d1-e958-4092-b575-f60b87c26fce",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug.\n\nWhich appliance can work safely without wire P?",
+      "choices": [
+        "An electric iron with a metal base plate",
+        "A refrigerator with a metal body and door",
+        "A hair dryer with a double-insulated plastic body",
+        "An electric kettle with a stainless steel body"
+      ],
+      "answer": "C",
+      "explanation": "P is the earth wire. An appliance with a double-insulated plastic body has no exposed metal that can become live, so it does not need an earth wire.",
+      "diagram": true
+    },
+    {
+      "id": "083",
+      "source": "735e7146-431e-4a8b-9698-e07ddd38dcb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a safety component used in home electrical wiring.\n\nWhich property must the wire inside it have?",
+      "choices": [
+        "A coating of plastic",
+        "A very large thickness",
+        "A high melting point",
+        "A low melting point"
+      ],
+      "answer": "D",
+      "explanation": "The component is a cartridge fuse. Its thin wire has a low melting point so that it melts quickly when the current is too large.",
+      "diagram": true
+    },
+    {
+      "id": "084",
+      "source": "735e7146-431e-4a8b-9698-e07ddd38dcb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a safety component used in home electrical wiring.\n\nThe wire inside it has melted. What should be done?",
+      "choices": [
+        "Replace it with a new one of the same rating",
+        "Replace it with a new one of a much higher rating",
+        "Wrap it in aluminium foil and use it again",
+        "Join the two ends with a piece of copper wire"
+      ],
+      "answer": "A",
+      "explanation": "A blown fuse must be replaced with a new fuse of the same rating after the fault is repaired. Copper wire, foil or a higher rating would not protect the circuit.",
+      "diagram": true
+    },
+    {
+      "id": "085",
+      "source": "8abae41b-53be-43d6-b63f-233faadfe75e",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a safety component in a house wiring system.\n\nTo which wire is this component connected?",
+      "choices": [
+        "Live wire",
+        "Lightning conductor",
+        "Neutral wire",
+        "Earth wire"
+      ],
+      "answer": "A",
+      "explanation": "The component is a fuse. It is connected to the live wire so that the appliance is cut off from the high voltage when the fuse blows.",
+      "diagram": true
+    },
+    {
+      "id": "086",
+      "source": "8abae41b-53be-43d6-b63f-233faadfe75e",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a safety component in a house wiring system.\n\nWhich effect of an electric current makes this component work?",
+      "choices": [
+        "Magnetic effect",
+        "Lighting effect",
+        "Chemical effect",
+        "Heating effect"
+      ],
+      "answer": "D",
+      "explanation": "The component is a fuse. A current that is too large heats the fuse wire until it melts and breaks the circuit.",
+      "diagram": true
+    },
+    {
+      "id": "087",
+      "source": "8abae41b-53be-43d6-b63f-233faadfe75e",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a safety component in a house wiring system.\n\nHow is it different from a miniature circuit breaker (MCB)?",
+      "choices": [
+        "It must be replaced after it breaks the circuit, but an MCB can be reset",
+        "It is connected to the earth wire, but an MCB is connected to the live wire",
+        "It can be reset after it breaks the circuit, but an MCB must be replaced",
+        "It breaks the circuit when the current is too large, but an MCB does not"
+      ],
+      "answer": "A",
+      "explanation": "A fuse wire melts and the fuse must be replaced. An MCB only trips, so it can be switched on again after the fault is repaired.",
+      "diagram": true
+    },
+    {
+      "id": "088",
+      "source": "0ee4487a-aa59-48b5-8032-ba4b70f4c84d",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "An electric iron is rated 900 W, 240 V. Fuses of 1 A, 3 A, 5 A and 13 A are available. Which fuse is the most suitable?",
+      "choices": [
+        "5 A",
+        "1 A",
+        "3 A",
+        "13 A"
+      ],
+      "answer": "A",
+      "explanation": "Current = 900 W ÷ 240 V = 3.75 A. The fuse rating should be slightly higher than the normal current, so 5 A is the most suitable.",
+      "diagram": false
+    },
+    {
+      "id": "089",
+      "source": "2a08e100-3d6c-47db-95d3-577ffe7fcb9f",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "A water heater is rated 2 800 W, 240 V. Which fuse is the most suitable for it?",
+      "choices": [
+        "13 A",
+        "3 A",
+        "10 A",
+        "5 A"
+      ],
+      "answer": "A",
+      "explanation": "Current = 2 800 W ÷ 240 V = 11.7 A. The fuse rating must be slightly higher than this, so a 13 A fuse is used.",
+      "diagram": false
+    },
+    {
+      "id": "090",
+      "source": "2a08e100-3d6c-47db-95d3-577ffe7fcb9f",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "Four appliances are connected to the 240 V mains.\n\nTelevision: 480 W\nRice cooker: 960 W\nElectric iron: 1 200 W\nElectric kettle: 2 000 W\n\nWhich appliance can work normally with a 3 A fuse?",
+      "choices": [
+        "Electric kettle",
+        "Television",
+        "Electric iron",
+        "Rice cooker"
+      ],
+      "answer": "B",
+      "explanation": "Television: 480 ÷ 240 = 2 A, which is below 3 A. The others draw 4 A, 5 A and 8.3 A, so a 3 A fuse would blow.",
+      "diagram": false
+    },
+    {
+      "id": "091",
+      "source": "0ee4487a-aa59-48b5-8032-ba4b70f4c84d",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "A table lamp draws a normal current of 0.5 A. Why should a 13 A fuse NOT be fitted in its plug?",
+      "choices": [
+        "A faulty current of up to 13 A could flow without the fuse melting",
+        "The lamp would become much brighter than it should be",
+        "The fuse would melt every time the lamp is switched on",
+        "The lamp would use 13 A of current and waste energy"
+      ],
+      "answer": "A",
+      "explanation": "A fuse melts only when the current exceeds its rating. A 13 A fuse would let a dangerous current of several amperes flow and overheat the lamp and its cable.",
+      "diagram": false
+    },
+    {
+      "id": "092",
+      "source": "0ee4487a-aa59-48b5-8032-ba4b70f4c84d",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "Which component cuts off the electricity supply when a small current leaks to the earth, for example through a person's body?",
+      "choices": [
+        "Main switch",
+        "Electric meter",
+        "Miniature circuit breaker (MCB)",
+        "Earth leakage circuit breaker (ELCB)"
+      ],
+      "answer": "D",
+      "explanation": "The ELCB detects a leakage of current to the earth and cuts off the supply very quickly. An MCB trips when the current in a circuit is too large.",
+      "diagram": false
+    },
+    {
+      "id": "093",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "What does the electric meter in a house measure?",
+      "choices": [
+        "The electrical energy used, in kilowatt-hours",
+        "The current flowing in the house, in amperes",
+        "The power of each appliance, in watts",
+        "The voltage supplied to the house, in volts"
+      ],
+      "answer": "A",
+      "explanation": "The electric meter records the electrical energy used in kilowatt-hours (kWh), also called units.",
+      "diagram": false
+    },
+    {
+      "id": "094",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The mains cable enters a house. Which component does the electricity pass through first?",
+      "choices": [
+        "Main switch",
+        "Electric meter",
+        "Mains fuse box",
+        "Circuit breaker"
+      ],
+      "answer": "C",
+      "explanation": "The usual order is: mains fuse box → electric meter → main switch → circuit breakers → the circuits in the house.",
+      "diagram": false
+    },
+    {
+      "id": "095",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "A factory uses many large machines that need a 415 V supply. Which wiring system does it need?",
+      "choices": [
+        "Single-phase wiring",
+        "Three-phase wiring",
+        "Two-pin wiring",
+        "Direct current wiring"
+      ],
+      "answer": "B",
+      "explanation": "Three-phase wiring supplies 415 V and is used in factories and commercial areas with high energy use. Single-phase wiring supplies 240 V for ordinary homes.",
+      "diagram": false
+    },
+    {
+      "id": "096",
+      "source": "735e7146-431e-4a8b-9698-e07ddd38dcb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The insulation of an old cable is damaged and the live wire touches the neutral wire. What happens?",
+      "choices": [
+        "The alternating current changes to direct current",
+        "The voltage of the mains supply rises to 415 V",
+        "The current stops flowing and the cable becomes cold",
+        "A short circuit occurs and a very large current flows"
+      ],
+      "answer": "D",
+      "explanation": "When the live wire touches the neutral wire, the current takes a path of very low resistance. The very large current can overheat the cable and cause a fire.",
+      "diagram": false
+    },
+    {
+      "id": "097",
+      "source": "735e7146-431e-4a8b-9698-e07ddd38dcb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "A kettle, an iron, a rice cooker and a heater are all plugged into one socket through an extension lead and switched on. What is the danger?",
+      "choices": [
+        "The total current is too large and the wires may overheat",
+        "The earth wire stops carrying leaked current",
+        "The voltage at the socket becomes much too high",
+        "The appliances receive direct current instead"
+      ],
+      "answer": "A",
+      "explanation": "Each appliance draws its own current, so the total current through the socket is too large. The overloaded wires can overheat and start a fire.",
+      "diagram": false
+    },
+    {
+      "id": "098",
+      "source": "c61713cb-ef32-4372-9133-8aeab2540c06",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "Why must a switch not be touched with wet hands?",
+      "choices": [
+        "Water raises the voltage of the mains supply",
+        "Water changes the alternating current to direct current",
+        "Water makes the switch use more electrical energy",
+        "Water conducts electricity, so the person may get an electric shock"
+      ],
+      "answer": "D",
+      "explanation": "Water that is not pure conducts electricity. Current can flow through the water and the body to the earth, causing an electric shock.",
+      "diagram": false
+    },
+    {
+      "id": "099",
+      "source": "c61713cb-ef32-4372-9133-8aeab2540c06",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "A man is lying on the floor still holding a faulty electric drill. What is the first thing a helper should do?",
+      "choices": [
+        "Pour water over the electric drill",
+        "Switch off the main switch",
+        "Cut the cable with metal scissors",
+        "Pull the man away by his arm"
+      ],
+      "answer": "B",
+      "explanation": "The supply must be switched off first. Touching the victim, using water or using metal tools could give the helper an electric shock too.",
+      "diagram": false
+    },
+    {
+      "id": "100",
+      "source": "735e7146-431e-4a8b-9698-e07ddd38dcb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "What is the function of a lightning conductor on a tall building?",
+      "choices": [
+        "It provides a path for the electric charges of lightning to flow to the earth",
+        "It breaks the circuits in the building when lightning strikes",
+        "It stores the electrical energy of lightning for use in the building",
+        "It prevents lightning from forming in the clouds above the building"
+      ],
+      "answer": "A",
+      "explanation": "A lightning conductor is a metal rod joined by a thick metal strip to the ground. It carries the charges safely to the earth without damaging the building.",
+      "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "c61713cb-ef32-4372-9133-8aeab2540c06",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "In house wiring, a switch is always connected to the live wire. Why?",
+      "choices": [
+        "So that the leaked current can flow through the switch to the earth",
+        "So that the appliance uses less electrical energy when it is switched on",
+        "So that the appliance is cut off from the high voltage when it is switched off",
+        "So that the current flowing through the neutral wire becomes larger"
+      ],
+      "answer": "C",
+      "explanation": "If the switch were in the neutral wire, the appliance would still be connected to the live wire when switched off, and touching it could cause an electric shock.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "584ca6ab-1e11-4890-a7d9-0275b3a353bb",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "What is one function of the switch zone in the electricity transmission system?",
+      "choices": [
+        "It generates extra electricity during the day",
+        "It allows electricity to be sent to the places where it is needed",
+        "It changes the alternating current to direct current",
+        "It steps up the voltage before the electricity enters the pylons"
+      ],
+      "answer": "B",
+      "explanation": "The switch zone lets electricity be directed to different substations when needed, and lets a power station or part of the grid be closed for maintenance without cutting the supply.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "42f4b33e-18ca-4a91-b919-c5449acaac9e",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "Power stations across the country are linked together by the National Grid Network. What is one advantage of this?",
+      "choices": [
+        "The cables no longer lose any energy as heat",
+        "If one power station breaks down, the others can still supply electricity",
+        "Consumers receive direct current instead of alternating current",
+        "Each power station can use a lower voltage for transmission"
+      ],
+      "answer": "B",
+      "explanation": "Because the stations are linked, electricity from other stations can be sent to an area when one station is shut down or under repair.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "016f39cc-243f-416b-a167-f515a2e3f7ef",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The diagram shows the label on an electric oven.\n\nWhich fuse is the most suitable for the oven?",
+      "choices": [
+        "10 A",
+        "5 A",
+        "2 A",
+        "8 A"
+      ],
+      "answer": "A",
+      "explanation": "Current = 2 000 W ÷ 240 V = 8.3 A. The fuse rating should be slightly higher than the normal current, so 10 A is suitable. An 8 A fuse would blow.",
+      "diagram": true
+    },
+    {
+      "id": "105",
+      "source": "016f39cc-243f-416b-a167-f515a2e3f7ef",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The diagram shows the label on an electric oven.\n\nHow much electrical energy does the oven use in 45 minutes?",
+      "choices": [
+        "2.7 kWh",
+        "90 kWh",
+        "0.9 kWh",
+        "1.5 kWh"
+      ],
+      "answer": "D",
+      "explanation": "Energy = power × time = 2 kW × 0.75 h = 1.5 kWh.",
+      "diagram": true
+    },
+    {
+      "id": "106",
+      "source": "6a91629d-90ea-45c4-98b0-8210868a43fe",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The diagram shows the label on an electric iron.\n\nThe iron is used for 30 minutes every day. What is the cost of using it for 30 days if one unit of electricity costs 25 sen?",
+      "choices": [
+        "RM9.00",
+        "RM4.50",
+        "RM0.45",
+        "RM45.00"
+      ],
+      "answer": "B",
+      "explanation": "Energy = 1.2 kW × 0.5 h × 30 = 18 kWh. Cost = 18 × RM0.25 = RM4.50.",
+      "diagram": true
+    },
+    {
+      "id": "107",
+      "source": "6a91629d-90ea-45c4-98b0-8210868a43fe",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The diagram shows the label on an electric iron.\n\nHow much electrical energy does the iron use in 20 minutes?",
+      "choices": [
+        "1 440 000 J",
+        "144 000 J",
+        "288 000 J",
+        "24 000 J"
+      ],
+      "answer": "A",
+      "explanation": "Energy = power × time = 1 200 W × (20 × 60) s = 1 440 000 J.",
+      "diagram": true
+    },
+    {
+      "id": "108",
+      "source": "6a91629d-90ea-45c4-98b0-8210868a43fe",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The diagram shows the label on an electric iron.\n\nA blender has a power of 600 W. Both are used for the same length of time. Which statement is correct?",
+      "choices": [
+        "The iron uses four times as much energy as the blender",
+        "The iron and the blender use the same amount of energy",
+        "The iron uses twice as much energy as the blender",
+        "The iron uses half as much energy as the blender"
+      ],
+      "answer": "C",
+      "explanation": "The iron has a power of 1.2 kW = 1 200 W, which is twice 600 W. For the same time, it uses twice as much energy.",
+      "diagram": true
+    },
+    {
+      "id": "109",
+      "source": "f2d554c2-585c-4a9d-84a8-5e84aee4aca6",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The diagram shows the label on a hair dryer.\n\nHow much electrical energy does the hair dryer use in 15 minutes?",
+      "choices": [
+        "0.20 kWh",
+        "0.75 kWh",
+        "12 kWh",
+        "45 kWh"
+      ],
+      "answer": "B",
+      "explanation": "Energy = power × time = 3 kW × 0.25 h = 0.75 kWh.",
+      "diagram": true
+    },
+    {
+      "id": "110",
+      "source": "f2d554c2-585c-4a9d-84a8-5e84aee4aca6",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The diagram shows the label on a hair dryer.\n\nWhy is a 13 A fuse NOT suitable for this hair dryer?",
+      "choices": [
+        "Its normal current of 0.07 A is too small to melt a 13 A fuse",
+        "Its voltage of 220 V is too low for a 13 A fuse to work",
+        "Its normal current of 13.64 A is too small to melt a 13 A fuse",
+        "Its normal current of 13.64 A is higher than 13 A, so the fuse would blow"
+      ],
+      "answer": "D",
+      "explanation": "Current = 3 000 W ÷ 220 V = 13.64 A. This is more than 13 A, so the fuse would melt in normal use.",
+      "diagram": true
+    },
+    {
+      "id": "111",
+      "source": "f2d554c2-585c-4a9d-84a8-5e84aee4aca6",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The diagram shows the label on a hair dryer.\n\nThe hair dryer is used for 20 minutes every day. What is the cost of using it for 30 days if one unit of electricity costs 40 sen?",
+      "choices": [
+        "RM12.00",
+        "RM1.20",
+        "RM24.00",
+        "RM720.00"
+      ],
+      "answer": "A",
+      "explanation": "Energy = 3 kW × (20 ÷ 60) h × 30 = 30 kWh. Cost = 30 × RM0.40 = RM12.00.",
+      "diagram": true
+    },
+    {
+      "id": "112",
+      "source": "a9ff1e66-9a9c-49ae-a5b5-b27ebbf16d02",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "What is meant by an electric power of 1 watt?",
+      "choices": [
+        "1 volt is supplied to the appliance in 1 second",
+        "1 joule of electrical energy is used in 1 second",
+        "1 joule of electrical energy is used in 1 hour",
+        "1 ampere of current flows in 1 second"
+      ],
+      "answer": "B",
+      "explanation": "Power is the rate at which electrical energy is used. 1 W = 1 J s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "a9ff1e66-9a9c-49ae-a5b5-b27ebbf16d02",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "An electric motor uses 36 000 J of electrical energy in 2 minutes. What is its power?",
+      "choices": [
+        "300 W",
+        "18 000 W",
+        "4 320 000 W",
+        "72 000 W"
+      ],
+      "answer": "A",
+      "explanation": "Power = energy ÷ time = 36 000 J ÷ 120 s = 300 W.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "a9ff1e66-9a9c-49ae-a5b5-b27ebbf16d02",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "A 60 W lamp is switched on for 5 minutes. How much electrical energy does it use?",
+      "choices": [
+        "3 600 J",
+        "18 000 J",
+        "12 J",
+        "300 J"
+      ],
+      "answer": "B",
+      "explanation": "Energy = power × time = 60 W × 300 s = 18 000 J.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "a9ff1e66-9a9c-49ae-a5b5-b27ebbf16d02",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "A current of 0.25 A flows through a lamp connected to the 240 V mains. What is the power of the lamp?",
+      "choices": [
+        "60 W",
+        "960 W",
+        "6 W",
+        "96 W"
+      ],
+      "answer": "A",
+      "explanation": "Power = voltage × current = 240 V × 0.25 A = 60 W.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "3da3b71e-d74d-482a-b7bd-baa4f459ad8d",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "A car headlamp has a power of 48 W. The current flowing through it is 4 A. What is the voltage across the headlamp?",
+      "choices": [
+        "192 V",
+        "44 V",
+        "52 V",
+        "12 V"
+      ],
+      "answer": "D",
+      "explanation": "Voltage = power ÷ current = 48 W ÷ 4 A = 12 V.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "1714f0ca-9170-4132-a5cc-167d3fd555d4",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "How much energy is 1 kilowatt-hour (1 unit) of electricity?",
+      "choices": [
+        "3 600 000 J",
+        "3 600 J",
+        "1 000 J",
+        "60 000 J"
+      ],
+      "answer": "A",
+      "explanation": "1 kWh = 1 000 W × 3 600 s = 3 600 000 J. It is the energy used by a 1 kW appliance in 1 hour.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "e145aa24-01f9-45a9-9ce5-d00425c167ee",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The electric meter of a house read 4 520 units last month and 4 870 units this month.\n\nTariff:\nFirst 200 units: 22 sen per unit\nEvery additional unit: 34 sen per unit\n\nWhat is the electricity bill for this month?",
+      "choices": [
+        "RM77.00",
+        "RM196.00",
+        "RM95.00",
+        "RM119.00"
+      ],
+      "answer": "C",
+      "explanation": "Units used = 4 870 − 4 520 = 350. Cost = (200 × RM0.22) + (150 × RM0.34) = RM44.00 + RM51.00 = RM95.00.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "cdef3ad2-53d7-4588-9d91-7a9aa1f2e4fc",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "A 150 W refrigerator is switched on 24 hours a day. What is the cost of the electricity it uses in 30 days if one unit costs 30 sen?",
+      "choices": [
+        "RM32.40",
+        "RM1.08",
+        "RM324.00",
+        "RM10.80"
+      ],
+      "answer": "A",
+      "explanation": "Energy = 0.15 kW × 24 h × 30 = 108 kWh. Cost = 108 × RM0.30 = RM32.40.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "cdef3ad2-53d7-4588-9d91-7a9aa1f2e4fc",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "A 60 W filament lamp is replaced with a 9 W LED lamp of the same brightness. How much money is saved after 1 000 hours of use if one unit of electricity costs 25 sen?",
+      "choices": [
+        "RM17.25",
+        "RM15.00",
+        "RM12.75",
+        "RM2.25"
+      ],
+      "answer": "C",
+      "explanation": "Energy saved = (0.060 − 0.009) kW × 1 000 h = 51 kWh. Money saved = 51 × RM0.25 = RM12.75.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "1714f0ca-9170-4132-a5cc-167d3fd555d4",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The use of four appliances in one day is as follows.\n\nFan: 75 W for 8 hours\nKettle: 2 000 W for 15 minutes\nTelevision: 150 W for 5 hours\nIron: 1 000 W for 30 minutes\n\nWhich appliance uses the most electrical energy?",
+      "choices": [
+        "Iron",
+        "Fan",
+        "Television",
+        "Kettle"
+      ],
+      "answer": "C",
+      "explanation": "Fan: 0.075 × 8 = 0.6 kWh. Kettle: 2 × 0.25 = 0.5 kWh. Television: 0.15 × 5 = 0.75 kWh. Iron: 1 × 0.5 = 0.5 kWh. The television uses the most.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "6d802b42-a171-4bee-9ecf-a279f550ba21",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "An electric motor is supplied with 500 J of electrical energy and does 350 J of useful work. What is the energy efficiency of the motor?",
+      "choices": [
+        "150%",
+        "30%",
+        "143%",
+        "70%"
+      ],
+      "answer": "D",
+      "explanation": "Efficiency = useful energy output ÷ energy input × 100% = 350 ÷ 500 × 100% = 70%.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "6d802b42-a171-4bee-9ecf-a279f550ba21",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "A water pump has an energy efficiency of 80%. It is supplied with 2 000 J of electrical energy. How much useful energy does it give out?",
+      "choices": [
+        "400 J",
+        "2 500 J",
+        "1 600 J",
+        "1 920 J"
+      ],
+      "answer": "C",
+      "explanation": "Useful energy = 80 ÷ 100 × 2 000 J = 1 600 J. The other 400 J is wasted, mainly as heat.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "6d802b42-a171-4bee-9ecf-a279f550ba21",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "A filament lamp changes only about 10% of the electrical energy supplied into light. What happens to most of the remaining energy?",
+      "choices": [
+        "It flows back to the power station",
+        "It is changed into sound energy",
+        "It is changed into heat energy",
+        "It is stored in the lamp as chemical energy"
+      ],
+      "answer": "C",
+      "explanation": "The filament becomes very hot, so most of the electrical energy is wasted as heat. This is why a filament lamp has a low energy efficiency.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "56178dfc-7656-4d91-9600-918d19a5f050",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "Two refrigerators of the same size have energy efficiency labels. Model X has 2 stars and model Y has 5 stars. Which statement is correct?",
+      "choices": [
+        "Model Y cools food five times faster than model X",
+        "Model Y uses less electrical energy to do the same job",
+        "Model X uses less electrical energy to do the same job",
+        "Model X and model Y have the same electricity cost"
+      ],
+      "answer": "B",
+      "explanation": "More stars on the energy efficiency label mean the appliance is more energy efficient, so it uses less electricity and costs less to run.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "56178dfc-7656-4d91-9600-918d19a5f050",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "Which practice wastes electrical energy?",
+      "choices": [
+        "Ironing many clothes at one time",
+        "Switching off the lights when leaving a room",
+        "Using a fan instead of an air conditioner on a cool day",
+        "Leaving the television on standby mode all night"
+      ],
+      "answer": "D",
+      "explanation": "An appliance on standby still uses electricity. The other practices reduce the use of electrical energy.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "56178dfc-7656-4d91-9600-918d19a5f050",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "Why does an LED lamp use less electricity than a filament lamp of the same brightness?",
+      "choices": [
+        "It changes more of the electrical energy into light and less into heat",
+        "It can be switched on for only a short time",
+        "It changes more of the electrical energy into heat and less into light",
+        "It works on a higher voltage than a filament lamp"
+      ],
+      "answer": "A",
+      "explanation": "An LED lamp has a higher energy efficiency: less energy is wasted as heat, so less electrical energy is needed for the same amount of light.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "56178dfc-7656-4d91-9600-918d19a5f050",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "A school wants its new building to follow the green building concept. Which feature reduces the use of electricity?",
+      "choices": [
+        "Air conditioners in every corridor and staircase",
+        "Large windows and skylights that let in daylight",
+        "Filament lamps that are left on in all the rooms",
+        "Dark walls and ceilings that absorb more light"
+      ],
+      "answer": "B",
+      "explanation": "Using natural daylight means fewer lamps are needed during the day. Green buildings also use solar panels and good ventilation to save energy.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "cdef3ad2-53d7-4588-9d91-7a9aa1f2e4fc",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "A 500 W water pump uses 2 kWh of electrical energy. For how long was the pump switched on?",
+      "choices": [
+        "1 hour",
+        "250 hours",
+        "4 hours",
+        "2.5 hours"
+      ],
+      "answer": "C",
+      "explanation": "Time = energy ÷ power = 2 kWh ÷ 0.5 kW = 4 hours.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "1714f0ca-9170-4132-a5cc-167d3fd555d4",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "One unit of electricity costs 30 sen. The electricity bill of a shop is RM45.00. How many units of electricity were used?",
+      "choices": [
+        "150 units",
+        "15 units",
+        "135 units",
+        "1 350 units"
+      ],
+      "answer": "A",
+      "explanation": "Units used = RM45.00 ÷ RM0.30 = 150 units (150 kWh).",
+      "diagram": false
+    }
+  ]
+}
