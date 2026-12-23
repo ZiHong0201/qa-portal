@@ -53,7 +53,7 @@ export function YhShell({
     <main
       className={`${display.variable} ${body.variable} relative flex min-h-dvh flex-col bg-[#1B2B4B] font-[family-name:var(--font-yh-body)] md:flex-row`}
     >
-      <aside className="relative flex flex-col items-center bg-white px-6 pt-12 pb-16 text-center md:w-[46%] md:max-w-2xl md:justify-center md:px-14 md:py-16">
+      <aside className="relative flex flex-col items-center bg-white px-6 pt-16 pb-16 text-center md:w-[46%] md:max-w-2xl md:justify-center md:px-14 md:py-16">
         {/* Faint navy circles, for the site's airy hero rather than a flat
           slab. Clipped in their own layer rather than by the panel, so the
           curve can overlap the panel's edge by a pixel: at a fractional width
@@ -67,11 +67,13 @@ export function YhShell({
           <LanguageToggle />
         </div>
 
-        {/* The logo says the centre's name, so it is the page's main heading. */}
+        {/* The logo says the centre's name, so it is the page's main heading.
+          Multiplied onto the panel so its white melts into the faint circles
+          behind it rather than showing as a box. */}
         <h1 className="relative w-full max-w-[17rem] md:max-w-md">
           {wordmark ? (
             // eslint-disable-next-line @next/next/no-img-element -- a static file; next/image would ask the server to resize it
-            <img src={wordmark} alt={brand.name} width={880} height={431} className="h-auto w-full" />
+            <img src={wordmark} alt={brand.name} width={880} height={431} className="h-auto w-full mix-blend-multiply" />
           ) : (
             brand.name
           )}
