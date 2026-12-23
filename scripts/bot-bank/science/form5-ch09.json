@@ -1,0 +1,1506 @@
+{
+  "bot": "science",
+  "chapter": "Form 5|9",
+  "questions": [
+    {
+      "id": "01",
+      "source": "39a4c82d-1eb7-4016-882b-b62f2d7a537c",
+      "topic": "9.1 Satellite",
+      "question": "What is meant by the orbit of a satellite?",
+      "choices": [
+        "The curved path it follows around the Earth",
+        "The height it reaches above the Earth",
+        "The time it takes to circle the Earth",
+        "The speed at which it leaves the Earth"
+      ],
+      "answer": "A",
+      "explanation": "An orbit is the curved path of a satellite around a body such as the Earth.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "131eecb4-fc21-47ef-9bdb-750d567e3a7d",
+      "topic": "9.1 Satellite",
+      "question": "The diagram shows a table of the orbital heights of four satellites.\n\nWhich satellite takes the longest time to complete one orbit?",
+      "choices": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "answer": "D",
+      "explanation": "S is in the highest orbit (35 780 km). The higher the orbit, the slower the satellite and the longer its path, so it takes the longest time.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "51d0511e-cc49-4d15-aa4e-579dd76a3f0d",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Besides location, which information can a GPS receiver give?",
+      "choices": [
+        "Speed of travel and accurate time",
+        "Air pressure and humidity",
+        "Rainfall and wind direction",
+        "Soil type and temperature"
+      ],
+      "answer": "A",
+      "explanation": "A GPS receiver works out position, and from this the speed of travel. It also gets very accurate time from the satellites' clocks.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "39a4c82d-1eb7-4016-882b-b62f2d7a537c",
+      "topic": "9.1 Satellite",
+      "question": "Which force keeps a satellite moving in its orbit around the Earth?",
+      "choices": [
+        "Gravitational force of the Earth",
+        "Magnetic force of the Earth",
+        "Thrust from the satellite's engine",
+        "Frictional force of the air"
+      ],
+      "answer": "A",
+      "explanation": "The Earth's gravity pulls the satellite towards the Earth all the time, which bends its path into an orbit.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "1ee654f9-3df7-44f4-8d51-dccbac309828",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "What is the smallest number of GPS satellites that a receiver needs signals from to fix its position accurately?",
+      "choices": [
+        "1",
+        "2",
+        "4",
+        "24"
+      ],
+      "answer": "C",
+      "explanation": "A receiver needs signals from at least four satellites to work out its position accurately.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "39511401-2d3a-4246-afb0-876440211761",
+      "topic": "9.1 Satellite",
+      "question": "Which range of heights above the Earth's surface is a Low Earth Orbit (LEO)?",
+      "choices": [
+        "180 km to 2 000 km",
+        "2 000 km to 20 200 km",
+        "20 200 km to 35 786 km",
+        "More than 35 786 km"
+      ],
+      "answer": "A",
+      "explanation": "A Low Earth Orbit is from about 180 km to 2 000 km above the Earth's surface.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "416270d6-715a-4af2-b3c9-da5ca5121cde",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows the latitude of a place.\n\nWhich other information is needed to find the exact position of the place?",
+      "choices": [
+        "Its longitude",
+        "Its altitude",
+        "Its time zone",
+        "Its distance from the Equator"
+      ],
+      "answer": "A",
+      "explanation": "A position on the Earth needs two coordinates: latitude and longitude. Latitude alone only gives a line around the Earth.",
+      "diagram": true
+    },
+    {
+      "id": "08",
+      "source": "39511401-2d3a-4246-afb0-876440211761",
+      "topic": "9.1 Satellite",
+      "question": "The satellites of the Global Positioning System orbit at a height of about 20 200 km.\n\nWhich type of orbit is this?",
+      "choices": [
+        "Low Earth Orbit",
+        "Medium Earth Orbit",
+        "High Earth Orbit",
+        "Geostationary Orbit"
+      ],
+      "answer": "B",
+      "explanation": "A height of 20 200 km is between 2 000 km and 35 786 km, so it is a Medium Earth Orbit (MEO).",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "82da4087-34fe-4a47-9e06-bd2cbfdb4068",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Which of the following is NOT a segment of the Global Positioning System?",
+      "choices": [
+        "Launch segment",
+        "Space segment",
+        "Control segment",
+        "User segment"
+      ],
+      "answer": "A",
+      "explanation": "GPS has three segments: the space segment (satellites), the control segment (ground stations) and the user segment (receivers).",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "4cffad16-493a-43c0-9682-03fe8e1d2fc3",
+      "topic": "9.1 Satellite",
+      "question": "The diagram shows two positions, X and Y, of a satellite in an elliptical orbit around the Earth.\n\nWhat is position Y?",
+      "choices": [
+        "Apogee",
+        "Perigee",
+        "Low Earth Orbit",
+        "Transfer orbit"
+      ],
+      "answer": "A",
+      "explanation": "Y is the position farthest from the Earth, which is the apogee. X, the nearest position, is the perigee.",
+      "diagram": true
+    },
+    {
+      "id": "11",
+      "source": "39511401-2d3a-4246-afb0-876440211761",
+      "topic": "9.1 Satellite",
+      "question": "Which list arranges these orbits from the lowest to the highest?",
+      "choices": [
+        "LEO, MEO, HEO",
+        "LEO, HEO, MEO",
+        "MEO, LEO, HEO",
+        "HEO, MEO, LEO"
+      ],
+      "answer": "A",
+      "explanation": "Low Earth Orbit is the lowest, Medium Earth Orbit is in the middle and High Earth Orbit is the highest.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "416270d6-715a-4af2-b3c9-da5ca5121cde",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "What does the latitude of a place show?",
+      "choices": [
+        "How far north or south of the Equator it is",
+        "How far east or west of Greenwich it is",
+        "How high above the sea level it is",
+        "How far from the nearest satellite it is"
+      ],
+      "answer": "A",
+      "explanation": "Latitude is the angular distance of a place north or south of the Equator.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "1bc59dec-76d3-47ce-a570-8410ef91408e",
+      "topic": "9.1 Satellite",
+      "question": "What is the difference between a geostationary orbit (GEO) and a geosynchronous orbit (GSO)?",
+      "choices": [
+        "GEO lies in the equatorial plane but GSO may be tilted",
+        "GEO is much higher above the Earth's surface than GSO",
+        "GEO has a much longer orbital period than GSO",
+        "GEO is elliptical in shape but GSO is always circular"
+      ],
+      "answer": "A",
+      "explanation": "Both are at the same height with a 24-hour period. A GEO lies exactly in the plane of the Equator, while a GSO can be tilted to it.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "d18cfb4c-9107-41a8-b431-1402f99500a9",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows a table of the GPS coordinates of four locations.\n\nWhich locations are west of the Greenwich Meridian?",
+      "choices": [
+        "K and L",
+        "L and M",
+        "M and N",
+        "K and N"
+      ],
+      "answer": "B",
+      "explanation": "A negative longitude means west of the Greenwich Meridian. L (−43.1824) and M (−0.1278) have negative longitudes.",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "1bc59dec-76d3-47ce-a570-8410ef91408e",
+      "topic": "9.1 Satellite",
+      "question": "Which characteristic is the same for a satellite in a geostationary orbit and a satellite in a geosynchronous orbit?",
+      "choices": [
+        "An orbit above the Equator only",
+        "A fixed position in the sky",
+        "An orbital height of 2 000 km",
+        "An orbital period of 24 hours"
+      ],
+      "answer": "D",
+      "explanation": "Both take 24 hours for one orbit, the same as one rotation of the Earth. Only the geostationary satellite must be above the Equator and looks fixed in the sky.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "2080df7d-38a6-4aa5-ba2a-10bf5663d188",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "From which line is longitude measured?",
+      "choices": [
+        "The Equator",
+        "The Greenwich Meridian",
+        "The Tropic of Cancer",
+        "The Arctic Circle"
+      ],
+      "answer": "B",
+      "explanation": "Longitude is the angular distance east or west of the Greenwich Meridian (0°).",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "1bc59dec-76d3-47ce-a570-8410ef91408e",
+      "topic": "9.1 Satellite",
+      "question": "A geostationary satellite seems to stay at one point in the sky.\n\nWhy?",
+      "choices": [
+        "It orbits in the same direction and time as the Earth rotates",
+        "It is too far away for the Earth's gravity to act on it",
+        "It has stopped moving after it reached its orbit",
+        "It moves much faster than the Earth's surface rotates"
+      ],
+      "answer": "A",
+      "explanation": "The satellite goes round once in 24 hours in the same direction as the Earth's rotation, so it stays above the same place.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "82da4087-34fe-4a47-9e06-bd2cbfdb4068",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows a communication satellite system.\n\nWhich correctly describes U and V?",
+      "choices": [
+        "Ground stations in the control segment",
+        "Receivers in the user segment",
+        "Rockets in the launch stage",
+        "Satellites in the space segment"
+      ],
+      "answer": "D",
+      "explanation": "U and V are the satellites in orbit, so they form the space segment. T and W are ground stations on the Earth.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "1bc59dec-76d3-47ce-a570-8410ef91408e",
+      "topic": "9.1 Satellite",
+      "question": "In which direction does a geostationary satellite move around the Earth?",
+      "choices": [
+        "From north to south",
+        "From east to west",
+        "From west to east",
+        "From south to north"
+      ],
+      "answer": "C",
+      "explanation": "The Earth rotates from west to east, and a geostationary satellite moves in the same direction above the Equator.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "416270d6-715a-4af2-b3c9-da5ca5121cde",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Which pair shows the largest possible values of latitude and longitude?",
+      "choices": [
+        "Latitude 90°, longitude 180°",
+        "Latitude 180°, longitude 90°",
+        "Latitude 90°, longitude 360°",
+        "Latitude 180°, longitude 360°"
+      ],
+      "answer": "A",
+      "explanation": "Latitude goes from 0° at the Equator to 90° at the poles. Longitude goes from 0° to 180° east or west of the Greenwich Meridian.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "39511401-2d3a-4246-afb0-876440211761",
+      "topic": "9.1 Satellite",
+      "question": "A satellite TV dish on the roof of a house is fixed to point in one direction all the time.\n\nWhich orbit is the TV satellite in?",
+      "choices": [
+        "Low Earth Orbit",
+        "Medium Earth Orbit",
+        "Hohmann transfer orbit",
+        "Geostationary Orbit"
+      ],
+      "answer": "D",
+      "explanation": "A geostationary satellite stays above the same place on the Earth, so the dish does not need to turn to follow it.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "372662b0-ba0e-474a-a8af-1ce261be2b22",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "In the DMS format, 1 degree = 60 minutes and 1 minute = 60 seconds.\n\nHow many seconds are there in 1 degree?",
+      "choices": [
+        "60",
+        "120",
+        "360",
+        "3 600"
+      ],
+      "answer": "D",
+      "explanation": "1° = 60 minutes = 60 × 60 seconds = 3 600 seconds.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "efca1c51-dce3-4330-b5f5-ec637a55b877",
+      "topic": "9.1 Satellite",
+      "question": "Why is a Low Earth Orbit suitable for satellites that take detailed images of the Earth's surface?",
+      "choices": [
+        "The satellite stays above one place only",
+        "The satellite moves slowly along its orbit",
+        "The satellite sees a third of the Earth",
+        "The satellite is close to the Earth's surface"
+      ],
+      "answer": "D",
+      "explanation": "A satellite in a Low Earth Orbit is near the Earth's surface, so its cameras can record fine detail.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "a02bca3b-eced-4b74-a5a4-b4ee9e29170a",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows a navigation application planning a drive from Chukai to Kuantan.\n\nA driver wants the quickest route that has no tolls. How long will the journey take?",
+      "choices": [
+        "59 min",
+        "1 hr 8 min",
+        "1 hr 11 min",
+        "1 hr 16 min"
+      ],
+      "answer": "C",
+      "explanation": "The 59 min route has tolls. Of the two routes with no tolls, 1 hr 11 min is quicker than 1 hr 16 min.",
+      "diagram": true
+    },
+    {
+      "id": "25",
+      "source": "2046f504-596a-4e3e-ad81-cda1de700873",
+      "topic": "9.1 Satellite",
+      "question": "The International Space Station (ISS) orbits about 400 km above the Earth's surface.\n\nWhich type of orbit is this?",
+      "choices": [
+        "Low Earth Orbit",
+        "Medium Earth Orbit",
+        "High Earth Orbit",
+        "Geosynchronous Orbit"
+      ],
+      "answer": "A",
+      "explanation": "400 km is between 180 km and 2 000 km, so the ISS is in a Low Earth Orbit.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "372662b0-ba0e-474a-a8af-1ce261be2b22",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The latitude of a place is 2° 45' 36\" N.\n\nWhat is this latitude in DD format?",
+      "choices": [
+        "2.0225",
+        "2.4536",
+        "2.7600",
+        "3.3500"
+      ],
+      "answer": "C",
+      "explanation": "DD = 2 + 45 ÷ 60 + 36 ÷ 3600 = 2 + 0.75 + 0.01 = 2.76.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "2046f504-596a-4e3e-ad81-cda1de700873",
+      "topic": "9.1 Satellite",
+      "question": "The International Space Station goes around the Earth 16 times in 24 hours.\n\nHow long does it take to complete one orbit?",
+      "choices": [
+        "45 minutes",
+        "90 minutes",
+        "150 minutes",
+        "384 minutes"
+      ],
+      "answer": "B",
+      "explanation": "24 hours = 1 440 minutes. 1 440 ÷ 16 = 90 minutes.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "f5c5e5be-81e4-4cc4-b223-172179a4c20c",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The longitude of a place is 73° 15' 00\" W.\n\nWhat is this longitude in DD format?",
+      "choices": [
+        "−73.25",
+        "73.25",
+        "−73.15",
+        "73.15"
+      ],
+      "answer": "A",
+      "explanation": "15' = 15 ÷ 60 = 0.25°, so the size is 73.25. A west longitude is written as a negative value.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "2046f504-596a-4e3e-ad81-cda1de700873",
+      "topic": "9.1 Satellite",
+      "question": "Astronauts float inside the International Space Station.\n\nWhy?",
+      "choices": [
+        "They and the station are falling freely around the Earth",
+        "There is no gravity at all at the height of the station",
+        "The air inside the station pushes them up from the floor",
+        "The Moon's gravity cancels the gravity of the Earth"
+      ],
+      "answer": "A",
+      "explanation": "Gravity still acts at that height, but the station and everything in it are in free fall around the Earth, so the astronauts feel weightless (microgravity).",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "fb4061d3-b24b-4a60-909b-aebce2022089",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows the coordinates of Kuala Lumpur.\n\nWhich statement about Kuala Lumpur is correct?",
+      "choices": [
+        "It is north of the Equator and west of the Greenwich Meridian",
+        "It is south of the Equator and east of the Greenwich Meridian",
+        "It is north of the Equator and east of the Greenwich Meridian",
+        "It is south of the Equator and west of the Greenwich Meridian"
+      ],
+      "answer": "C",
+      "explanation": "N means north of the Equator and E means east of the Greenwich Meridian.",
+      "diagram": true
+    },
+    {
+      "id": "31",
+      "source": "1d8f5cc6-87a5-46b2-82c4-d8110589e5c9",
+      "topic": "9.1 Satellite",
+      "question": "What is the apogee of a satellite's orbit?",
+      "choices": [
+        "The point nearest to the Earth",
+        "The point farthest from the Earth",
+        "The point above the Equator",
+        "The point above the North Pole"
+      ],
+      "answer": "B",
+      "explanation": "The apogee is the point in an orbit that is farthest from the Earth. The nearest point is the perigee.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "372662b0-ba0e-474a-a8af-1ce261be2b22",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The latitude of a town is 5.42° N.\n\nWhat is this latitude in DMS format?",
+      "choices": [
+        "5° 04' 12\" N",
+        "5° 25' 12\" N",
+        "5° 25' 20\" N",
+        "5° 42' 00\" N"
+      ],
+      "answer": "B",
+      "explanation": "0.42 × 60 = 25.2 minutes, so 25'. 0.2 × 60 = 12 seconds. The latitude is 5° 25' 12\" N.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "1d8f5cc6-87a5-46b2-82c4-d8110589e5c9",
+      "topic": "9.1 Satellite",
+      "question": "A satellite in an elliptical orbit is 600 km above the Earth at point J and 39 000 km above the Earth at point K.\n\nWhich statement is correct?",
+      "choices": [
+        "J is the apogee, where the satellite is fastest",
+        "K is the perigee, where the satellite is slowest",
+        "K is the apogee, where the satellite is fastest",
+        "J is the perigee, where the satellite is fastest"
+      ],
+      "answer": "D",
+      "explanation": "J is the nearest point to the Earth, so it is the perigee, where gravity is strongest and the satellite moves fastest. K is the apogee, where it is slowest.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "131eecb4-fc21-47ef-9bdb-750d567e3a7d",
+      "topic": "9.1 Satellite",
+      "question": "The diagram shows a table of the orbital heights of four satellites.\n\nWhich satellite is most likely to be a GPS satellite?",
+      "choices": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "answer": "C",
+      "explanation": "GPS satellites are in a Medium Earth Orbit at a height of about 20 200 km, which is satellite R.",
+      "diagram": true
+    },
+    {
+      "id": "35",
+      "source": "2080df7d-38a6-4aa5-ba2a-10bf5663d188",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The GPS coordinates of a city are 40.7128, −74.0060.\n\nWhere is the city?",
+      "choices": [
+        "North of the Equator, east of the Greenwich Meridian",
+        "North of the Equator, west of the Greenwich Meridian",
+        "South of the Equator, east of the Greenwich Meridian",
+        "South of the Equator, west of the Greenwich Meridian"
+      ],
+      "answer": "B",
+      "explanation": "The latitude is positive, so the city is north of the Equator. The longitude is negative, so it is west of the Greenwich Meridian.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "39a4c82d-1eb7-4016-882b-b62f2d7a537c",
+      "topic": "9.1 Satellite",
+      "question": "A satellite moves in a circular orbit.\n\nWhich statement about its motion is correct?",
+      "choices": [
+        "Its speed and its height both stay the same",
+        "Its speed is highest when it is above the Equator",
+        "Its height changes but its speed stays the same",
+        "Its speed changes but its height stays the same"
+      ],
+      "answer": "A",
+      "explanation": "In a circular orbit the satellite is always the same distance from the Earth, so the pull of gravity and its speed stay constant.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "f5c5e5be-81e4-4cc4-b223-172179a4c20c",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "A city is at latitude 12.05° S and longitude 77.04° W.\n\nWhat are its coordinates in DD format?",
+      "choices": [
+        "12.05, 77.04",
+        "−12.05, 77.04",
+        "12.05, −77.04",
+        "−12.05, −77.04"
+      ],
+      "answer": "D",
+      "explanation": "South latitudes and west longitudes are both written as negative values.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "131eecb4-fc21-47ef-9bdb-750d567e3a7d",
+      "topic": "9.1 Satellite",
+      "question": "How does the velocity of a satellite change with its orbital height?",
+      "choices": [
+        "The higher the orbit, the higher the velocity",
+        "The velocity is the same at every orbital height",
+        "The higher the orbit, the lower the velocity",
+        "The velocity depends only on the satellite's mass"
+      ],
+      "answer": "C",
+      "explanation": "The pull of gravity is weaker in a higher orbit, so the satellite needs a lower velocity to stay in orbit.",
+      "diagram": false
+    },
+    {
+      "id": "39",
+      "source": "4cffad16-493a-43c0-9682-03fe8e1d2fc3",
+      "topic": "9.1 Satellite",
+      "question": "The diagram shows two positions, X and Y, of a satellite in an elliptical orbit around the Earth.\n\nWhich statement about the speed of the satellite is correct?",
+      "choices": [
+        "It is fastest at Y and slowest at X",
+        "It has the same speed at X and at Y",
+        "It stops for a moment when it is at Y",
+        "It is fastest at X and slowest at Y"
+      ],
+      "answer": "D",
+      "explanation": "X is nearest to the Earth (perigee), where gravity is strongest and the satellite is fastest. Y is farthest (apogee), where it is slowest.",
+      "diagram": true
+    },
+    {
+      "id": "40",
+      "source": "d18cfb4c-9107-41a8-b431-1402f99500a9",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Town P is at (2.50, 102.00) and town Q is at (6.50, 102.00) in DD format.\n\nIn which direction is Q from P?",
+      "choices": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "answer": "A",
+      "explanation": "Both towns have the same longitude. Q has the larger positive latitude, so it is farther north.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "131eecb4-fc21-47ef-9bdb-750d567e3a7d",
+      "topic": "9.1 Satellite",
+      "question": "Three satellites move in circular orbits around the Earth.\n\nJ: 7.7 km s⁻¹\nK: 3.9 km s⁻¹\nL: 3.1 km s⁻¹\n\nWhich statement is correct?",
+      "choices": [
+        "J is in the highest orbit",
+        "K is in the lowest orbit",
+        "L is in the highest orbit",
+        "All are at the same height"
+      ],
+      "answer": "C",
+      "explanation": "The higher the orbit, the lower the velocity. L is the slowest, so it is in the highest orbit.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "d18cfb4c-9107-41a8-b431-1402f99500a9",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Two towns have the same longitude. Their latitudes are 1.50 and 4.50 in DD format. One degree of latitude is about 111 km on the ground.\n\nAbout how far apart are the two towns?",
+      "choices": [
+        "111 km",
+        "333 km",
+        "500 km",
+        "666 km"
+      ],
+      "answer": "B",
+      "explanation": "Difference in latitude = 4.50 − 1.50 = 3.00°. Distance = 3 × 111 = 333 km.",
+      "diagram": false
+    },
+    {
+      "id": "43",
+      "source": "131eecb4-fc21-47ef-9bdb-750d567e3a7d",
+      "topic": "9.1 Satellite",
+      "question": "Satellites X, Y and Z take 1.5 hours, 12 hours and 24 hours to complete one orbit.\n\nWhich shows their orbits correctly?",
+      "choices": [
+        "X: LEO, Y: MEO, Z: GEO",
+        "X: GEO, Y: MEO, Z: LEO",
+        "X: MEO, Y: LEO, Z: GEO",
+        "X: LEO, Y: GEO, Z: MEO"
+      ],
+      "answer": "A",
+      "explanation": "The higher the orbit, the longer the orbital period. LEO takes about 1.5 hours, a GPS satellite in MEO takes 12 hours and GEO takes 24 hours.",
+      "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "82da4087-34fe-4a47-9e06-bd2cbfdb4068",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows a communication satellite system. A call is made from the telephone joined to T to the telephone joined to W.\n\nWhich is the correct path of the signal?",
+      "choices": [
+        "T → V → U → W",
+        "T → W → V → U",
+        "T → U → V → W",
+        "T → U → W → V"
+      ],
+      "answer": "C",
+      "explanation": "Station T sends the signal up to satellite U, U passes it to satellite V, and V sends it down to station W.",
+      "diagram": true
+    },
+    {
+      "id": "45",
+      "source": "131eecb4-fc21-47ef-9bdb-750d567e3a7d",
+      "topic": "9.1 Satellite",
+      "question": "Why must a satellite in a low orbit move faster than a satellite in a high orbit?",
+      "choices": [
+        "The air around it is much thicker",
+        "Its solar panels receive more light",
+        "Its mass becomes smaller near Earth",
+        "The pull of gravity on it is stronger"
+      ],
+      "answer": "D",
+      "explanation": "Gravity is stronger nearer to the Earth, so a low satellite must move faster to stay in orbit and not fall back.",
+      "diagram": false
+    },
+    {
+      "id": "46",
+      "source": "2080df7d-38a6-4aa5-ba2a-10bf5663d188",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The GPS coordinates of a town are written as (5.4164, 100.3327).\n\nWhat does 100.3327 represent?",
+      "choices": [
+        "Latitude north of the Equator",
+        "Latitude south of the Equator",
+        "Longitude east of the Greenwich Meridian",
+        "Longitude west of the Greenwich Meridian"
+      ],
+      "answer": "C",
+      "explanation": "Coordinates are written as latitude first, then longitude. A positive longitude is east of the Greenwich Meridian.",
+      "diagram": false
+    },
+    {
+      "id": "47",
+      "source": "131eecb4-fc21-47ef-9bdb-750d567e3a7d",
+      "topic": "9.1 Satellite",
+      "question": "A satellite in a very low orbit is slowed down slightly by the thin outer layer of the atmosphere.\n\nWhat happens to the satellite over time?",
+      "choices": [
+        "It drops to lower orbits and finally falls towards the Earth",
+        "It rises to higher orbits and finally escapes from the Earth",
+        "It stays at the same height but orbits in the other direction",
+        "It stops moving and stays above one place on the Earth"
+      ],
+      "answer": "A",
+      "explanation": "When it loses speed, the satellite can no longer stay at that height. It sinks lower and finally falls into the atmosphere, where it burns up.",
+      "diagram": false
+    },
+    {
+      "id": "48",
+      "source": "f5c5e5be-81e4-4cc4-b223-172179a4c20c",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Which pair of GPS coordinates is NOT possible?",
+      "choices": [
+        "−45.0000, 170.0000",
+        "95.0000, 100.0000",
+        "0.0000, −120.0000",
+        "89.0000, −179.0000"
+      ],
+      "answer": "B",
+      "explanation": "Latitude cannot be more than 90° north or south, so a latitude of 95 does not exist. Longitude can be up to 180° east or west.",
+      "diagram": false
+    },
+    {
+      "id": "49",
+      "source": "131eecb4-fc21-47ef-9bdb-750d567e3a7d",
+      "topic": "9.1 Satellite",
+      "question": "A satellite travels 42 000 km in each orbit and takes 1.5 hours to complete one orbit.\n\nWhat is the speed of the satellite?",
+      "choices": [
+        "14 000 km h⁻¹",
+        "28 000 km h⁻¹",
+        "42 000 km h⁻¹",
+        "63 000 km h⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Speed = distance ÷ time = 42 000 ÷ 1.5 = 28 000 km h⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "50",
+      "source": "a02bca3b-eced-4b74-a5a4-b4ee9e29170a",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows a navigation application planning a drive from Chukai to Kuantan.\n\nWhat is the average speed of the car on the fastest route shown?",
+      "choices": [
+        "About 57 km h⁻¹",
+        "About 61 km h⁻¹",
+        "About 73 km h⁻¹",
+        "About 122 km h⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "The fastest route is 72 km in 59 minutes. Speed = 72 ÷ (59 ÷ 60) = 73 km h⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "51",
+      "source": "2046f504-596a-4e3e-ad81-cda1de700873",
+      "topic": "9.1 Satellite",
+      "question": "How is a satellite carried from the Earth's surface into space?",
+      "choices": [
+        "On a jet aircraft",
+        "On a weather balloon",
+        "On a space telescope",
+        "On a rocket"
+      ],
+      "answer": "D",
+      "explanation": "A rocket (launch vehicle) gives the satellite the height and the speed it needs to go into orbit.",
+      "diagram": false
+    },
+    {
+      "id": "52",
+      "source": "2080df7d-38a6-4aa5-ba2a-10bf5663d188",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Which place has the GPS coordinates 0.0000, 0.0000?",
+      "choices": [
+        "Where the Equator crosses the 180° meridian",
+        "The North Pole of the Earth",
+        "Where the Equator crosses the Greenwich Meridian",
+        "The centre of the Earth"
+      ],
+      "answer": "C",
+      "explanation": "Latitude 0° is the Equator and longitude 0° is the Greenwich Meridian, so the point is where the two lines cross.",
+      "diagram": false
+    },
+    {
+      "id": "53",
+      "source": "efca1c51-dce3-4330-b5f5-ec637a55b877",
+      "topic": "9.1 Satellite",
+      "question": "What is the Hohmann transfer orbit used for?",
+      "choices": [
+        "Bringing astronauts from the space station back to Earth",
+        "Keeping a satellite above one place on the Earth",
+        "Removing space junk from the geostationary orbit",
+        "Moving a satellite from a low orbit to a higher orbit"
+      ],
+      "answer": "D",
+      "explanation": "The Hohmann transfer orbit is the path that takes a satellite from a low orbit up to a higher orbit using little fuel.",
+      "diagram": false
+    },
+    {
+      "id": "54",
+      "source": "d18cfb4c-9107-41a8-b431-1402f99500a9",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows a table of the GPS coordinates of four locations.\n\nWhich location is nearest to the Equator?",
+      "choices": [
+        "K",
+        "L",
+        "M",
+        "N"
+      ],
+      "answer": "A",
+      "explanation": "The Equator is latitude 0°. K has the latitude closest to zero (3.1395).",
+      "diagram": true
+    },
+    {
+      "id": "55",
+      "source": "39a4c82d-1eb7-4016-882b-b62f2d7a537c",
+      "topic": "9.1 Satellite",
+      "question": "What is the shape of the Hohmann transfer orbit?",
+      "choices": [
+        "Circular",
+        "Spiral",
+        "Figure of eight",
+        "Elliptical"
+      ],
+      "answer": "D",
+      "explanation": "The transfer orbit is an ellipse. Its perigee touches the low orbit and its apogee touches the higher orbit.",
+      "diagram": false
+    },
+    {
+      "id": "56",
+      "source": "82da4087-34fe-4a47-9e06-bd2cbfdb4068",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The GPS has 24 main satellites shared equally among 6 orbital planes.\n\nHow many satellites are there in each orbital plane?",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": "B",
+      "explanation": "24 ÷ 6 = 4 satellites in each orbital plane.",
+      "diagram": false
+    },
+    {
+      "id": "57",
+      "source": "efca1c51-dce3-4330-b5f5-ec637a55b877",
+      "topic": "9.1 Satellite",
+      "question": "The following are stages in placing a satellite in a geostationary orbit.\n\nP – The engine is fired at the apogee to make the orbit circular\nQ – A rocket carries the satellite to a low Earth orbit\nR – The engine is fired to put the satellite into an elliptical transfer orbit\n\nWhat is the correct sequence?",
+      "choices": [
+        "P, Q, R",
+        "Q, P, R",
+        "Q, R, P",
+        "R, Q, P"
+      ],
+      "answer": "C",
+      "explanation": "The rocket first reaches a low Earth orbit (Q). An engine burn sends the satellite into the transfer orbit (R), and a second burn at the apogee makes the orbit circular (P).",
+      "diagram": false
+    },
+    {
+      "id": "58",
+      "source": "82da4087-34fe-4a47-9e06-bd2cbfdb4068",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "What is the function of the control segment of the GPS?",
+      "choices": [
+        "To monitor the satellites and correct their orbits and clocks",
+        "To receive the signals and display the position of the user",
+        "To send out signals with time and position data from orbit",
+        "To carry the satellites from the Earth up into their orbits"
+      ],
+      "answer": "A",
+      "explanation": "The control segment is the ground stations that track the GPS satellites and send corrections to their orbits and clocks.",
+      "diagram": false
+    },
+    {
+      "id": "59",
+      "source": "4cffad16-493a-43c0-9682-03fe8e1d2fc3",
+      "topic": "9.1 Satellite",
+      "question": "A satellite is moved from a low circular orbit to a higher circular orbit along a Hohmann transfer orbit.\n\nAt which point of the transfer orbit does the satellite reach the higher orbit?",
+      "choices": [
+        "At the perigee",
+        "At the apogee",
+        "Halfway from the perigee to the apogee",
+        "At the point above the North Pole"
+      ],
+      "answer": "B",
+      "explanation": "The apogee is the farthest point of the transfer orbit from the Earth, and it touches the higher orbit.",
+      "diagram": false
+    },
+    {
+      "id": "60",
+      "source": "fb4061d3-b24b-4a60-909b-aebce2022089",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows the coordinates of Kuala Lumpur. A town has the same longitude as Kuala Lumpur but is 2° farther north.\n\nWhat is the latitude of the town?",
+      "choices": [
+        "1°09'N",
+        "3°07'N",
+        "3°11'N",
+        "5°09'N"
+      ],
+      "answer": "D",
+      "explanation": "The latitude of Kuala Lumpur is 3°09'N. Moving 2° north adds 2 to the degrees: 5°09'N.",
+      "diagram": true
+    },
+    {
+      "id": "61",
+      "source": "efca1c51-dce3-4330-b5f5-ec637a55b877",
+      "topic": "9.1 Satellite",
+      "question": "Many rockets are launched towards the east from sites near the Equator.\n\nWhat is the advantage?",
+      "choices": [
+        "The gravity of the Earth is zero near the Equator",
+        "The rotation of the Earth gives the rocket extra speed",
+        "The air is thickest at the Equator and lifts the rocket",
+        "The rocket avoids all the space junk above the poles"
+      ],
+      "answer": "B",
+      "explanation": "The Earth rotates from west to east and its surface moves fastest at the Equator, so the rocket starts with extra speed and uses less fuel.",
+      "diagram": false
+    },
+    {
+      "id": "62",
+      "source": "82da4087-34fe-4a47-9e06-bd2cbfdb4068",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Which statement about a GPS receiver in the user segment is correct?",
+      "choices": [
+        "It sends its position up to the satellites",
+        "It controls the orbits of the satellites",
+        "It only receives signals from the satellites",
+        "It works only when it is not moving"
+      ],
+      "answer": "C",
+      "explanation": "A GPS receiver does not transmit to the satellites. It only receives their signals and uses them to calculate its own position.",
+      "diagram": false
+    },
+    {
+      "id": "63",
+      "source": "efca1c51-dce3-4330-b5f5-ec637a55b877",
+      "topic": "9.1 Satellite",
+      "question": "Which of the following is NOT space junk?",
+      "choices": [
+        "A satellite that has stopped working",
+        "A weather satellite that is still working",
+        "An empty rocket stage left in orbit",
+        "Fragments from a satellite collision"
+      ],
+      "answer": "B",
+      "explanation": "Space junk is any man-made object in orbit that no longer has a use. A working satellite is not junk.",
+      "diagram": false
+    },
+    {
+      "id": "64",
+      "source": "131eecb4-fc21-47ef-9bdb-750d567e3a7d",
+      "topic": "9.1 Satellite",
+      "question": "The diagram shows a table of the orbital heights of four satellites.\n\nWhich list shows the satellites in order of increasing velocity?",
+      "choices": [
+        "P, Q, R, S",
+        "Q, P, S, R",
+        "R, S, P, Q",
+        "S, R, Q, P"
+      ],
+      "answer": "D",
+      "explanation": "The higher the orbit, the lower the velocity. S is the highest and slowest, and P is the lowest and fastest.",
+      "diagram": true
+    },
+    {
+      "id": "65",
+      "source": "82da4087-34fe-4a47-9e06-bd2cbfdb4068",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "What do the satellites in the space segment of the GPS do?",
+      "choices": [
+        "Take photographs of every user on the ground",
+        "Store maps of all the roads on the Earth",
+        "Track the phone number of each user",
+        "Broadcast signals with their position and time"
+      ],
+      "answer": "D",
+      "explanation": "Each GPS satellite continuously sends out radio signals that carry its position and the exact time the signal was sent.",
+      "diagram": false
+    },
+    {
+      "id": "66",
+      "source": "2046f504-596a-4e3e-ad81-cda1de700873",
+      "topic": "9.1 Satellite",
+      "question": "Why is space junk a danger to the International Space Station?",
+      "choices": [
+        "A collision can damage the station and harm the crew",
+        "It blocks the sunlight from the station's solar panels",
+        "Its gravity slowly pulls the station out of its orbit",
+        "It makes the air in the station unsafe to breathe"
+      ],
+      "answer": "A",
+      "explanation": "Space junk moves at very high speed, so even a small piece can make a hole in the station or damage its equipment.",
+      "diagram": false
+    },
+    {
+      "id": "67",
+      "source": "1ee654f9-3df7-44f4-8d51-dccbac309828",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "GPS signals are radio waves.\n\nAt what speed do they travel?",
+      "choices": [
+        "330 m s⁻¹",
+        "1 500 m s⁻¹",
+        "7.8 × 10³ m s⁻¹",
+        "3.0 × 10⁸ m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Radio waves are electromagnetic waves, so they travel at the speed of light, 3.0 × 10⁸ m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "68",
+      "source": "131eecb4-fc21-47ef-9bdb-750d567e3a7d",
+      "topic": "9.1 Satellite",
+      "question": "A piece of space junk as small as a bolt can badly damage a satellite.\n\nWhy?",
+      "choices": [
+        "It has a very high temperature",
+        "It moves at a very high speed",
+        "It has a very strong magnetic field",
+        "It gives out harmful radiation"
+      ],
+      "answer": "B",
+      "explanation": "Objects in orbit move at thousands of kilometres per hour, so even a small piece has a lot of kinetic energy.",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "416270d6-715a-4af2-b3c9-da5ca5121cde",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows the latitude of a place.\n\nWhat is this latitude in DMS format?",
+      "choices": [
+        "5° 46' 47.88\" N",
+        "5° 46' 47.88\" S",
+        "5° 47' 46.88\" N",
+        "5° 77' 99.66\" N"
+      ],
+      "answer": "A",
+      "explanation": "0.779966 × 60 = 46.79796, so 46'. 0.79796 × 60 = 47.88\". A positive latitude is north, so it is 5° 46' 47.88\" N.",
+      "diagram": true
+    },
+    {
+      "id": "70",
+      "source": "efca1c51-dce3-4330-b5f5-ec637a55b877",
+      "topic": "9.1 Satellite",
+      "question": "Which step helps to reduce space junk?",
+      "choices": [
+        "Launching more satellites into the same crowded orbit",
+        "Leaving the empty rocket stages in low Earth orbit",
+        "Steering old satellites down to burn up in the atmosphere",
+        "Destroying old satellites in orbit by using missiles"
+      ],
+      "answer": "C",
+      "explanation": "A satellite that is steered down burns up in the atmosphere and leaves nothing in orbit. Blowing one up makes thousands of new fragments.",
+      "diagram": false
+    },
+    {
+      "id": "71",
+      "source": "1ee654f9-3df7-44f4-8d51-dccbac309828",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "A signal from a GPS satellite takes 0.07 s to reach a receiver. The signal travels at 300 000 km s⁻¹.\n\nHow far is the satellite from the receiver?",
+      "choices": [
+        "2 100 km",
+        "21 000 km",
+        "42 000 km",
+        "210 000 km"
+      ],
+      "answer": "B",
+      "explanation": "Distance = speed × time = 300 000 × 0.07 = 21 000 km.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "39511401-2d3a-4246-afb0-876440211761",
+      "topic": "9.1 Satellite",
+      "question": "Four pieces of space junk orbit the Earth at heights of 300 km, 800 km, 1 500 km and 36 000 km.\n\nWhich piece is likely to stay in orbit for the longest time?",
+      "choices": [
+        "The piece at 300 km",
+        "The piece at 800 km",
+        "The piece at 1 500 km",
+        "The piece at 36 000 km"
+      ],
+      "answer": "D",
+      "explanation": "Low pieces are slowed by traces of the atmosphere and fall back in time. At 36 000 km there is no air to slow the piece, so it stays in orbit.",
+      "diagram": false
+    },
+    {
+      "id": "73",
+      "source": "1ee654f9-3df7-44f4-8d51-dccbac309828",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "How does a GPS receiver work out its distance from a satellite?",
+      "choices": [
+        "By measuring the brightness of the satellite",
+        "By measuring the time the signal takes to arrive",
+        "By measuring the temperature of the signal",
+        "By counting the satellites that are above it"
+      ],
+      "answer": "B",
+      "explanation": "Distance = speed of the signal × time taken. The receiver compares the time the signal was sent with the time it arrived.",
+      "diagram": false
+    },
+    {
+      "id": "74",
+      "source": "39511401-2d3a-4246-afb0-876440211761",
+      "topic": "9.1 Satellite",
+      "question": "Which Malaysian satellites are used for television broadcasting and telecommunications?",
+      "choices": [
+        "RazakSAT",
+        "TiungSAT-1",
+        "MEASAT",
+        "InnoSAT-2"
+      ],
+      "answer": "C",
+      "explanation": "The MEASAT satellites are communication satellites in geostationary orbit. RazakSAT and TiungSAT-1 were built to observe the Earth.",
+      "diagram": false
+    },
+    {
+      "id": "75",
+      "source": "82da4087-34fe-4a47-9e06-bd2cbfdb4068",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows a communication satellite system.\n\nWhich type of wave carries the signals between T and U?",
+      "choices": [
+        "Sound waves",
+        "Ultraviolet rays",
+        "Microwaves",
+        "Gamma rays"
+      ],
+      "answer": "C",
+      "explanation": "Ground stations and satellites communicate using microwaves, a type of radio wave that can pass through the atmosphere and travel through space.",
+      "diagram": true
+    },
+    {
+      "id": "76",
+      "source": "1ee654f9-3df7-44f4-8d51-dccbac309828",
+      "topic": "9.1 Satellite",
+      "question": "Which type of satellite is used to detect forest fires, haze and floods from space?",
+      "choices": [
+        "Navigation satellite",
+        "Communication satellite",
+        "Earth observation satellite",
+        "Space telescope"
+      ],
+      "answer": "C",
+      "explanation": "Earth observation satellites carry cameras and sensors that record images of the Earth's surface and atmosphere.",
+      "diagram": false
+    },
+    {
+      "id": "77",
+      "source": "1ee654f9-3df7-44f4-8d51-dccbac309828",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "A GPS receiver knows its distance from several satellites whose positions are known.\n\nWhat does it do with these distances?",
+      "choices": [
+        "It adds them to get the height of the satellites",
+        "It averages them to get the speed of the signal",
+        "It sends them to the satellites to be checked",
+        "It finds the one point that fits all the distances"
+      ],
+      "answer": "D",
+      "explanation": "Only one point on the Earth is at the right distance from all the satellites at once. That point is the receiver's position.",
+      "diagram": false
+    },
+    {
+      "id": "78",
+      "source": "39511401-2d3a-4246-afb0-876440211761",
+      "topic": "9.1 Satellite",
+      "question": "One geostationary satellite can send signals to about one third of the Earth's surface.\n\nWhat is the smallest number of geostationary satellites needed to cover almost the whole Earth?",
+      "choices": [
+        "2",
+        "3",
+        "6",
+        "24"
+      ],
+      "answer": "B",
+      "explanation": "Each satellite covers about one third of the Earth, so three satellites spaced equally above the Equator cover almost all of it.",
+      "diagram": false
+    },
+    {
+      "id": "79",
+      "source": "1ee654f9-3df7-44f4-8d51-dccbac309828",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Why do GPS satellites carry very accurate atomic clocks?",
+      "choices": [
+        "A tiny error in time gives a large error in position",
+        "The clocks supply electrical power to the satellites",
+        "The clocks keep the satellites in the correct orbits",
+        "The clocks show the users their local time zones"
+      ],
+      "answer": "A",
+      "explanation": "The signal travels at 300 000 km s⁻¹, so an error of only a millionth of a second gives a distance error of about 300 m.",
+      "diagram": false
+    },
+    {
+      "id": "80",
+      "source": "1bc59dec-76d3-47ce-a570-8410ef91408e",
+      "topic": "9.1 Satellite",
+      "question": "Above which place can a geostationary satellite stay all the time?",
+      "choices": [
+        "A point at the North Pole",
+        "A point on the Arctic Circle",
+        "A point on the Tropic of Cancer",
+        "A point on the Equator"
+      ],
+      "answer": "D",
+      "explanation": "A geostationary orbit lies in the plane of the Equator, so the satellite can only stay above a point on the Equator.",
+      "diagram": false
+    },
+    {
+      "id": "81",
+      "source": "a02bca3b-eced-4b74-a5a4-b4ee9e29170a",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows a navigation application planning a drive from Chukai to Kuantan.\n\nHow does the phone know where the car is during the journey?",
+      "choices": [
+        "It reads the road signs with its camera",
+        "It receives signals from GPS satellites",
+        "It measures how much petrol the car uses",
+        "It counts the turns of the car's wheels"
+      ],
+      "answer": "B",
+      "explanation": "The phone has a GPS receiver. It uses signals from GPS satellites to work out its position and shows it on the map.",
+      "diagram": true
+    },
+    {
+      "id": "82",
+      "source": "39a4c82d-1eb7-4016-882b-b62f2d7a537c",
+      "topic": "9.1 Satellite",
+      "question": "Which statement about satellite orbits is NOT correct?",
+      "choices": [
+        "A satellite orbit can be circular or elliptical",
+        "A satellite is fastest at the perigee of its orbit",
+        "A Low Earth Orbit satellite takes 24 hours per orbit",
+        "A geostationary orbit lies in the equatorial plane"
+      ],
+      "answer": "C",
+      "explanation": "A satellite in a Low Earth Orbit takes only about 1.5 to 2 hours for one orbit. A 24-hour period belongs to geostationary and geosynchronous orbits.",
+      "diagram": false
+    },
+    {
+      "id": "83",
+      "source": "1ead93f2-1044-47c9-bb8e-f915aa89635d",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The GPS in a car loses the car's position inside a long tunnel through a hill.\n\nWhy?",
+      "choices": [
+        "Satellites stop working when it is dark",
+        "Satellite signals cannot pass through thick rock",
+        "The receiver needs sunlight to make it work",
+        "The car is moving too slowly to be found"
+      ],
+      "answer": "B",
+      "explanation": "A GPS receiver needs a clear path to the satellites. The signals are blocked by the rock and concrete around a tunnel.",
+      "diagram": false
+    },
+    {
+      "id": "84",
+      "source": "131eecb4-fc21-47ef-9bdb-750d567e3a7d",
+      "topic": "9.1 Satellite",
+      "question": "A GPS satellite takes 12 hours to complete one orbit.\n\nHow many orbits does it complete in 3 days?",
+      "choices": [
+        "2",
+        "4",
+        "6",
+        "36"
+      ],
+      "answer": "C",
+      "explanation": "3 days = 72 hours. 72 ÷ 12 = 6 orbits.",
+      "diagram": false
+    },
+    {
+      "id": "85",
+      "source": "1ead93f2-1044-47c9-bb8e-f915aa89635d",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Why can the GPS be used on a cloudy, rainy night?",
+      "choices": [
+        "Its satellites fly below the clouds during the night",
+        "Its receivers use the light reflected from the Moon",
+        "Its radio signals pass through clouds and need no light",
+        "Its signals are sent to the user through undersea cables"
+      ],
+      "answer": "C",
+      "explanation": "GPS uses radio signals, which pass through clouds and rain and do not depend on daylight, so it works at any time and in any weather.",
+      "diagram": false
+    },
+    {
+      "id": "86",
+      "source": "4cffad16-493a-43c0-9682-03fe8e1d2fc3",
+      "topic": "9.1 Satellite",
+      "question": "The diagram shows two positions, X and Y, of a satellite in an elliptical orbit around the Earth.\n\nWhy does the satellite slow down as it moves from X to Y?",
+      "choices": [
+        "It is using up all of the fuel in its engine",
+        "It is moving away from the Earth against gravity",
+        "It meets more air resistance as it nears Y",
+        "It gains more mass as it travels towards Y"
+      ],
+      "answer": "B",
+      "explanation": "From X to Y the satellite moves away from the Earth, and gravity pulls it back, so it loses speed until it reaches the apogee at Y.",
+      "diagram": true
+    },
+    {
+      "id": "87",
+      "source": "d18cfb4c-9107-41a8-b431-1402f99500a9",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows a table of the GPS coordinates of four locations.\n\nWhich location is in the southern hemisphere and east of the Greenwich Meridian?",
+      "choices": [
+        "K",
+        "L",
+        "M",
+        "N"
+      ],
+      "answer": "D",
+      "explanation": "N has a negative latitude (−33.8688), so it is in the south, and a positive longitude (151.2093), so it is in the east.",
+      "diagram": true
+    },
+    {
+      "id": "88",
+      "source": "131eecb4-fc21-47ef-9bdb-750d567e3a7d",
+      "topic": "9.1 Satellite",
+      "question": "The diagram shows a table of the orbital heights of four satellites.\n\nWhich statement about satellites P and S is correct?",
+      "choices": [
+        "P is in a Low Earth Orbit and moves slower than S",
+        "P is in a Medium Earth Orbit and moves faster than S",
+        "P is in a High Earth Orbit and moves slower than S",
+        "P is in a Low Earth Orbit and moves faster than S"
+      ],
+      "answer": "D",
+      "explanation": "P is at 705 km, which is a Low Earth Orbit (180 km to 2 000 km). The lower the orbit, the higher the velocity, so P moves faster than S.",
+      "diagram": true
+    },
+    {
+      "id": "89",
+      "source": "a02bca3b-eced-4b74-a5a4-b4ee9e29170a",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "How does the GPS help a passenger who books an e-hailing car?",
+      "choices": [
+        "It lowers the fare during the peak hours",
+        "It lets the passenger pay without cash",
+        "It shows where the driver's car is on a map",
+        "It checks that the driver has a licence"
+      ],
+      "answer": "C",
+      "explanation": "The application uses the GPS position of the driver's phone to show the car on a map and to guide the driver to the passenger.",
+      "diagram": false
+    },
+    {
+      "id": "90",
+      "source": "416270d6-715a-4af2-b3c9-da5ca5121cde",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows the latitude of a place. One degree of latitude is about 111 km on the ground.\n\nHow far is the place from the Equator?",
+      "choices": [
+        "About 64 km to the north",
+        "About 640 km to the north",
+        "About 640 km to the south",
+        "About 6 400 km to the north"
+      ],
+      "answer": "B",
+      "explanation": "5.779966 × 111 = 642 km, which is about 640 km. The latitude is positive, so the place is north of the Equator.",
+      "diagram": true
+    },
+    {
+      "id": "91",
+      "source": "1ead93f2-1044-47c9-bb8e-f915aa89635d",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Why is the GPS important to a ship in the open sea?",
+      "choices": [
+        "It gives the ship's position where there are no landmarks",
+        "It measures the depth of the water below the ship",
+        "It warns the crew when a storm is starting to form",
+        "It shows the crew where the fish are under the ship"
+      ],
+      "answer": "A",
+      "explanation": "There are no landmarks at sea. GPS gives the ship's latitude and longitude so that it can follow its planned route.",
+      "diagram": false
+    },
+    {
+      "id": "92",
+      "source": "51d0511e-cc49-4d15-aa4e-579dd76a3f0d",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "A wildlife officer fits a GPS collar on a wild elephant.\n\nWhat is the collar used for?",
+      "choices": [
+        "To measure the elephant's body mass",
+        "To record the elephant's heart rate",
+        "To keep the elephant away from rivers",
+        "To track the elephant's movements"
+      ],
+      "answer": "D",
+      "explanation": "The collar records the elephant's position at regular times, so the officer can follow where it goes.",
+      "diagram": false
+    },
+    {
+      "id": "93",
+      "source": "82da4087-34fe-4a47-9e06-bd2cbfdb4068",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows a communication satellite system.\n\nWhat is the function of T?",
+      "choices": [
+        "To supply the electrical energy that satellite U needs",
+        "To send signals to satellite U and receive signals from it",
+        "To hold satellite U in its orbit by the pull of gravity",
+        "To launch satellite U from the ground into its orbit"
+      ],
+      "answer": "B",
+      "explanation": "T is a ground station with a dish antenna. It sends signals up to the satellite and receives signals coming down from it.",
+      "diagram": true
+    },
+    {
+      "id": "94",
+      "source": "51d0511e-cc49-4d15-aa4e-579dd76a3f0d",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Which task does NOT use the GPS?",
+      "choices": [
+        "Tracking a parcel on a delivery lorry",
+        "Measuring a patient's body temperature",
+        "Guiding an aeroplane along its route",
+        "Finding the nearest petrol station"
+      ],
+      "answer": "B",
+      "explanation": "GPS gives location. Body temperature is measured with a thermometer and has nothing to do with position.",
+      "diagram": false
+    },
+    {
+      "id": "95",
+      "source": "fb4061d3-b24b-4a60-909b-aebce2022089",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows the coordinates of Kuala Lumpur.\n\nWhat does 09' in the latitude mean?",
+      "choices": [
+        "9 seconds, which is 9 ÷ 3600 of a degree",
+        "9 hundredths, which is 0.09 of a degree",
+        "9 minutes, which is 9 ÷ 60 of a degree",
+        "9 kilometres to the north of the Equator"
+      ],
+      "answer": "C",
+      "explanation": "The symbol ' stands for minutes. One degree has 60 minutes, so 09' is 9 ÷ 60 = 0.15 of a degree.",
+      "diagram": true
+    },
+    {
+      "id": "96",
+      "source": "1ead93f2-1044-47c9-bb8e-f915aa89635d",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Which of the following is also a satellite navigation system, like the GPS?",
+      "choices": [
+        "Hubble",
+        "Apollo",
+        "MEASAT",
+        "Galileo"
+      ],
+      "answer": "D",
+      "explanation": "Galileo is the satellite navigation system of the European Union. Hubble is a space telescope, Apollo was a Moon programme and MEASAT is a communication satellite.",
+      "diagram": false
+    },
+    {
+      "id": "97",
+      "source": "d18cfb4c-9107-41a8-b431-1402f99500a9",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows a table of the GPS coordinates of four locations.\n\nWhich location is nearest to the Greenwich Meridian?",
+      "choices": [
+        "K",
+        "L",
+        "M",
+        "N"
+      ],
+      "answer": "C",
+      "explanation": "The Greenwich Meridian is longitude 0°. M has the longitude closest to zero (−0.1278).",
+      "diagram": true
+    },
+    {
+      "id": "98",
+      "source": "a02bca3b-eced-4b74-a5a4-b4ee9e29170a",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "A navigation application uses the GPS and also mobile internet.\n\nWhat is the internet needed for?",
+      "choices": [
+        "To receive the signals from the GPS satellites",
+        "To send the phone's position up to the satellites",
+        "To correct the clocks on the GPS satellites",
+        "To download maps and live traffic information"
+      ],
+      "answer": "D",
+      "explanation": "The GPS only gives the phone's position. Maps, traffic reports and route updates come through the internet.",
+      "diagram": false
+    },
+    {
+      "id": "99",
+      "source": "a02bca3b-eced-4b74-a5a4-b4ee9e29170a",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "A GPS receiver in a car records two positions that are 500 m apart. The readings are taken 20 s apart.\n\nWhat is the average speed of the car?",
+      "choices": [
+        "2.5 m s⁻¹",
+        "25 m s⁻¹",
+        "40 m s⁻¹",
+        "250 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Speed = distance ÷ time = 500 ÷ 20 = 25 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "100",
+      "source": "a02bca3b-eced-4b74-a5a4-b4ee9e29170a",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The diagram shows a navigation application planning a drive from Chukai to Kuantan. It labels one route as the fastest because of the traffic conditions.\n\nWhat does this show about the application?",
+      "choices": [
+        "It always chooses the route with the shortest distance",
+        "It always avoids every road that has a toll",
+        "It uses live traffic information to choose a route",
+        "It can control the traffic lights along the route"
+      ],
+      "answer": "C",
+      "explanation": "The application combines the GPS position with live traffic information to pick the route that takes the least time.",
+      "diagram": true
+    }
+  ]
+}
