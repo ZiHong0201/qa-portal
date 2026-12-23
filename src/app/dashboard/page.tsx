@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CHRISTMAS_2026, inSeason } from "@/lib/seasons";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { getCheckInState } from "@/lib/check-in.server";
@@ -52,6 +53,7 @@ export default async function DashboardPage() {
       base={base}
       balance={nav.balance.balance}
       groups={studentNavGroups(shellText[lang], base, nav)}
+      christmas={inSeason(CHRISTMAS_2026)}
     />
   );
   const banner = nav.feedbackEnabled && <FeedbackBanner text={t.feedbackBanner} base={base} />;

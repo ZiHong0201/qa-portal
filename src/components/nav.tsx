@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { SantaHat } from "@/components/santa-hat";
+import { CHRISTMAS_2026, inSeason } from "@/lib/seasons";
 import { auth, signOut } from "@/auth";
 import { getStudentNav } from "@/lib/points";
 import { canManageRecordings } from "@/lib/recordings.server";
@@ -250,8 +252,12 @@ export async function Nav() {
               <StreakChip days={streak} />
               <span
                 data-tour="points"
-                className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-sm font-semibold whitespace-nowrap text-amber-800 ring-1 ring-amber-100"
+                className="relative inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-sm font-semibold whitespace-nowrap text-amber-800 ring-1 ring-amber-100"
               >
+                {/* Over Christmas (lib/seasons) the coin wears a Santa hat. */}
+                {inSeason(CHRISTMAS_2026) && (
+                  <SantaHat id="coin-hat" className="absolute -top-4 -left-2 w-[30px] -rotate-[22deg]" />
+                )}
                 <span aria-hidden>🪙</span>
                 {(balance ?? 0).toLocaleString()}
                 <span className="sr-only">{t.points}</span>

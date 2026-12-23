@@ -3,6 +3,7 @@ import { NavTileIcon } from "@/components/student-nav";
 import type { StudentNavGroup } from "@/lib/student-nav";
 import { shellText } from "@/lib/text/shell";
 import type { UiLang } from "@/lib/i18n";
+import { SantaHat } from "@/components/santa-hat";
 
 /**
  * The top of a student's home page on a phone, the way a super-app opens: a
@@ -14,11 +15,14 @@ export function PhoneHomeLauncher({
   base,
   balance,
   groups,
+  christmas = false,
 }: {
   lang: UiLang;
   base: string;
   balance: number;
   groups: StudentNavGroup[];
+  /** Over Christmas (lib/seasons) the wallet wears a Santa hat. */
+  christmas?: boolean;
 }) {
   const t = shellText[lang];
   // The password page is in the menu; the grid keeps to things to do.
@@ -28,9 +32,11 @@ export function PhoneHomeLauncher({
     <section className="flex flex-col gap-4 md:hidden">
       <div
         data-tour="wallet"
-        className="flex items-center justify-between gap-3 rounded-2xl bg-gradient-to-br from-sky-600 to-indigo-600 px-4 py-3 text-white shadow-sm"
+        className="relative flex items-center justify-between gap-3 rounded-2xl bg-gradient-to-br from-sky-600 to-indigo-600 px-4 py-3 text-white shadow-sm"
       >
-        <div className="min-w-0">
+        {/* Tilted over the top-left corner; the label moves over to make room. */}
+        {christmas && <SantaHat id="wallet-hat" className="absolute -top-[30px] -left-4 w-14 -rotate-[22deg]" />}
+        <div className={`min-w-0 ${christmas ? "pl-[30px]" : ""}`}>
           <p className="text-xs text-sky-100">{t.yourPoints}</p>
           <p className="text-2xl font-bold tracking-tight">{balance.toLocaleString()}</p>
         </div>
