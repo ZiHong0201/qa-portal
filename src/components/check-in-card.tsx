@@ -2,12 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { claimDailyCheckIn } from "@/lib/actions/check-in";
-import {
-  CHECK_IN_MILESTONE_EVERY,
-  CHECK_IN_MILESTONE_BONUS,
-  CHECK_IN_MAX_DAILY_MARKS,
-  type CheckInState,
-} from "@/lib/check-in";
+import { CHECK_IN_MILESTONE_EVERY, type CheckInState } from "@/lib/check-in";
 import { useUiLang } from "@/components/ui-language";
 import { homeText } from "@/lib/text/home";
 
@@ -96,18 +91,13 @@ export function CheckInCard({ state }: { state: CheckInState }) {
 
   // Days already banked, versus what the streak becomes if they claim now.
   const streak = claimed ? claimed.streak : state.currentStreak;
-  const streakIfClaimed = claimed ? claimed.streak : state.currentStreak + 1;
-  const remainder = streakIfClaimed % CHECK_IN_MILESTONE_EVERY;
-  // 0 means claiming right now IS the weekly milestone, so the marks on offer
-  // already include the bonus and the "N days to go" hint would contradict it.
-  const daysToMilestone = remainder === 0 ? 0 : CHECK_IN_MILESTONE_EVERY - remainder;
 
   return (
     <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-sky-600 to-indigo-700 p-5 text-white shadow-md">
       {/* soft glow, purely decorative */}
       <div className="pointer-events-none absolute -top-10 -right-10 h-40 w-40 rounded-full bg-white/10" />
 
-      <div className="relative flex flex-wrap items-center justify-between gap-4">
+      <div className="relative flex items-center justify-between gap-4">
         <div className="min-w-0">
           <p className="text-xs font-semibold tracking-wide text-sky-200 uppercase">{t.dailyCheckIn}</p>
           <p className="mt-1 text-xl font-bold">
@@ -118,23 +108,6 @@ export function CheckInCard({ state }: { state: CheckInState }) {
             <StreakDots streak={streak} dayTitle={t.dayOfWeek} />
           </div>
 
-          <p className="mt-2 text-sm text-sky-100">
-            {claimed ? (
-              <>
-                {t.claimedBefore}
-                <span className="font-semibold text-white">{t.bonusMarks(claimed.pointsAwarded)}</span>
-                {t.claimedAfter(daysToMilestone === 0, CHECK_IN_MILESTONE_BONUS)}
-              </>
-            ) : (
-              <>
-                {t.offerBefore}
-                <span className="font-semibold text-white">{t.bonusMarks(state.marksAvailable)}</span>
-                {daysToMilestone === 0
-                  ? t.offerFullWeek(CHECK_IN_MILESTONE_BONUS)
-                  : t.offerToGo(daysToMilestone, CHECK_IN_MILESTONE_BONUS)}
-              </>
-            )}
-          </p>
           {error && <p className="mt-2 text-sm font-medium text-amber-200">{error}</p>}
         </div>
 
@@ -156,10 +129,6 @@ export function CheckInCard({ state }: { state: CheckInState }) {
           )}
         </div>
       </div>
-
-      <p className="relative mt-3 text-xs text-sky-200/80">
-        {t.checkInRules(CHECK_IN_MAX_DAILY_MARKS, CHECK_IN_MILESTONE_BONUS, CHECK_IN_MILESTONE_EVERY)}
-      </p>
     </div>
   );
 }

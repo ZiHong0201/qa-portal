@@ -12,10 +12,6 @@ export const homeText = defineText({
     welcomeBack: (name: string) => `Welcome back, ${name}!`,
     notSetUp:
       "Your grade and subjects haven't been set yet. Ask your teacher to set them and your journey will show up here.",
-    pickUp: (title: string, left: number) =>
-      `Pick up ${title} where you left off — ${left} card${left === 1 ? "" : "s"} to go.`,
-    nextReady: "Your next set is ready when you are.",
-    allDone: "You've finished every set available. Nicely done!",
     continueJourney: "Continue journey →",
     startJourney: "Start your journey →",
     allSets: "All sets",
@@ -45,19 +41,9 @@ export const homeText = defineText({
     streakInARow: (n: number) => `${n} day${n === 1 ? "" : "s"} in a row`,
     startStreak: "Start your streak today",
     dayOfWeek: (n: number) => `Day ${n} of this week`,
-    claimedBefore: "Checked in — ",
-    bonusMarks: (n: number) => `+${n} bonus marks`,
-    claimedAfter: (weekly: boolean, bonus: number) =>
-      ` added${weekly ? `, including the +${bonus} weekly bonus` : ""}. Come back tomorrow to keep the streak.`,
-    offerBefore: "Check in for ",
-    offerFullWeek: (bonus: number) => ` — a full week, so the +${bonus} weekly bonus is included!`,
-    offerToGo: (days: number, bonus: number) =>
-      ` · ${days} more day${days === 1 ? "" : "s"} for a +${bonus} weekly bonus`,
     doneToday: "Done today",
     checkingIn: "Checking in…",
     checkInButton: (n: number) => `Check in +${n}`,
-    checkInRules: (max: number, bonus: number, every: number) =>
-      `Daily marks grow with your streak, up to ${max} a day, plus +${bonus} every ${every}th day. Bonus marks are spendable in the gift exchange — the scoreboard still ranks marks you earn from questions.`,
 
     // Check-in action
     checkInLoggedOut: "You need to be logged in to check in.",
@@ -150,9 +136,6 @@ export const homeText = defineText({
     welcome: (name: string) => `欢迎，${name}！`,
     welcomeBack: (name: string) => `欢迎回来，${name}！`,
     notSetUp: "老师还没为你设定年级和科目。请老师设定好后，你的学习进度就会出现在这里。",
-    pickUp: (title: string, left: number) => `接着完成「${title}」吧，还剩 ${left} 张题卡。`,
-    nextReady: "下一份练习已经准备好，随时可以开始。",
-    allDone: "所有练习都完成了，真棒！",
     continueJourney: "继续练习 →",
     startJourney: "开始练习 →",
     allSets: "全部练习",
@@ -182,18 +165,9 @@ export const homeText = defineText({
     streakInARow: (n: number) => `已连续签到 ${n} 天`,
     startStreak: "今天就开始连续签到吧",
     dayOfWeek: (n: number) => `本周第 ${n} 天`,
-    claimedBefore: "签到成功，获得 ",
-    bonusMarks: (n: number) => `+${n} 奖励分`,
-    claimedAfter: (weekly: boolean, bonus: number) =>
-      `${weekly ? `（含每周 +${bonus} 奖励）` : ""}。明天记得再来，保持连续签到！`,
-    offerBefore: "签到可获得 ",
-    offerFullWeek: (bonus: number) => `，满一周了，含每周 +${bonus} 奖励！`,
-    offerToGo: (days: number, bonus: number) => ` · 再签 ${days} 天可得每周 +${bonus} 奖励`,
     doneToday: "今日已签到",
     checkingIn: "正在签到…",
     checkInButton: (n: number) => `签到 +${n}`,
-    checkInRules: (max: number, bonus: number, every: number) =>
-      `连续签到越久，每日奖励分越多，每天最多 ${max} 分；每满 ${every} 天再加 ${bonus} 分。奖励分可在礼品兑换中使用，排行榜仍只按答题所得的分数排名。`,
 
     // Check-in action
     checkInLoggedOut: "请先登录再签到。",

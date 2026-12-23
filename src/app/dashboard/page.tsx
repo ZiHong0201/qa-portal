@@ -194,20 +194,9 @@ export default async function DashboardPage() {
 
           {/* Hero */}
           <section className="relative hidden overflow-hidden rounded-2xl border border-sky-100 bg-gradient-to-br from-sky-50 via-white to-indigo-50 p-6 md:block">
-            <div className="flex flex-wrap items-center justify-between gap-4">
+            <div className="flex items-center justify-between gap-4">
               <div className="min-w-0">
-                <p className="text-xs font-semibold tracking-wide text-sky-500 uppercase">
-                  {student.grade} · {subjectNames.join(" · ")}
-                </p>
-                <h1 className="mt-1 text-3xl font-bold text-sky-950">{t.welcomeBack(firstName)}</h1>
-                <p className="mt-1 text-sm text-gray-600">
-                  {nextUp
-                    ? nextUp.answered > 0
-                      ? t.pickUp(nextUp.title, nextUp.total - nextUp.answered)
-                      : t.nextReady
-                    : t.allDone}
-                </p>
-
+                <h1 className="text-3xl font-bold text-sky-950">{t.welcomeBack(firstName)}</h1>
                 <div className="mt-4 flex flex-wrap items-center gap-3">
                   <Link
                     href={continueHref}
