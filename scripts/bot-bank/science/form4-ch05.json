@@ -1,0 +1,621 @@
+{
+  "bot": "science",
+  "chapter": "Form 4|5",
+  "questions": [
+    {
+      "id": "01",
+      "source": "e8ab08c8-626d-49db-97fa-28611f177f68",
+      "topic": "5.1 Cell Division",
+      "question": "The diagram shows a structure found in the nucleus of a cell.\n\nWhat is the basic unit that makes up this structure?",
+      "choices": [
+        "Nucleotide",
+        "Amino acid",
+        "Glucose",
+        "Chromatid"
+      ],
+      "answer": "A",
+      "explanation": "The double helix is DNA. DNA is made up of basic units called nucleotides.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "e8ab08c8-626d-49db-97fa-28611f177f68",
+      "topic": "5.1 Cell Division",
+      "question": "What are the three components of a nucleotide?",
+      "choices": [
+        "Glucose, an amino acid and a phosphate group",
+        "Deoxyribose sugar, a nitrogenous base and a phosphate group",
+        "Deoxyribose sugar, a fatty acid and a nitrate group",
+        "A protein molecule, a nitrogenous base and a water molecule"
+      ],
+      "answer": "B",
+      "explanation": "Each nucleotide in DNA has a deoxyribose sugar, a nitrogenous base and a phosphate group.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "e8ab08c8-626d-49db-97fa-28611f177f68",
+      "topic": "5.1 Cell Division",
+      "question": "Which of the following is arranged from the largest to the smallest?",
+      "choices": [
+        "Gene, DNA, chromosome",
+        "DNA, chromosome, gene",
+        "Chromosome, DNA, gene",
+        "Chromosome, gene, DNA"
+      ],
+      "answer": "C",
+      "explanation": "A chromosome contains a long DNA molecule, and genes are segments along the DNA.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "baed7b31-830f-498a-8448-faa372e63aca",
+      "topic": "5.1 Cell Division",
+      "question": "The diagram shows the karyotype of a human.\n\nWhat type of chromosomes are P, Q and R?",
+      "choices": [
+        "Sex chromosomes",
+        "Extra chromosomes",
+        "Mutated chromosomes",
+        "Autosomes"
+      ],
+      "answer": "D",
+      "explanation": "Humans have 22 pairs of autosomes and one pair of sex chromosomes. P, Q and R are autosomes, while S is the sex chromosomes.",
+      "diagram": true
+    },
+    {
+      "id": "05",
+      "source": "baed7b31-830f-498a-8448-faa372e63aca",
+      "topic": "5.1 Cell Division",
+      "question": "The diagram shows the karyotype of a human. The two chromosomes in S have the same size and shape.\n\nWhat is the gender and genotype of this person?",
+      "choices": [
+        "Female, 44 + XX",
+        "Female, 44 + XY",
+        "Male, 44 + XX",
+        "Male, 44 + XY"
+      ],
+      "answer": "A",
+      "explanation": "Two sex chromosomes of the same size are XX, so the person is female. In a male, the Y chromosome is much smaller than the X chromosome.",
+      "diagram": true
+    },
+    {
+      "id": "06",
+      "source": "081fce6d-0dbc-4268-8755-1d43cec0cc11",
+      "topic": "5.1 Cell Division",
+      "question": "The diagram shows a cell during cell division.\n\nWhat is the function of structure X?",
+      "choices": [
+        "To make copies of the DNA in the nucleus",
+        "To divide the cytoplasm into two parts",
+        "To form a new nuclear membrane",
+        "To pull chromosomes to the poles"
+      ],
+      "answer": "D",
+      "explanation": "X is the spindle fibres. They are attached to the centromeres and pull the chromatids to opposite poles.",
+      "diagram": true
+    },
+    {
+      "id": "07",
+      "source": "d41e1898-1d35-47c5-b260-68d4eafa483c",
+      "topic": "5.1 Cell Division",
+      "question": "The diagram shows a stage of mitosis in an animal cell.\n\nWhat happens in the next stage?",
+      "choices": [
+        "Chromosomes shorten, thicken and become visible",
+        "Sister chromatids separate and move to opposite poles",
+        "The nuclear membrane and nucleolus disappear",
+        "Homologous chromosomes pair up and cross over"
+      ],
+      "answer": "B",
+      "explanation": "The diagram shows metaphase. The next stage is anaphase, when the centromeres split and the sister chromatids move to opposite poles.",
+      "diagram": true
+    },
+    {
+      "id": "08",
+      "source": "d41e1898-1d35-47c5-b260-68d4eafa483c",
+      "topic": "5.1 Cell Division",
+      "question": "The diagram shows a cell with four chromosomes undergoing mitosis.\n\nHow many chromosomes will each daughter cell have?",
+      "choices": [
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": "B",
+      "explanation": "Mitosis produces two daughter cells with the same number of chromosomes as the parent cell.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "4da59315-d083-42c1-8407-eaa152da9716",
+      "topic": "5.1 Cell Division",
+      "question": "The diagram shows a stage of mitosis in an animal cell.\n\nWhich stage comes immediately after this stage?",
+      "choices": [
+        "Prophase",
+        "Metaphase",
+        "Telophase",
+        "Interphase"
+      ],
+      "answer": "C",
+      "explanation": "The chromatids are moving to opposite poles, which is anaphase. When they reach the poles, telophase begins.",
+      "diagram": true
+    },
+    {
+      "id": "10",
+      "source": "c3318672-5549-45f6-85a5-7e79a1759bae",
+      "topic": "5.1 Cell Division",
+      "question": "The diagram shows a stage of meiosis. Some chromatids have a small part in a different colour.\n\nWhich process caused this?",
+      "choices": [
+        "Fertilisation",
+        "DNA replication",
+        "Crossing over",
+        "Cytoplasm division"
+      ],
+      "answer": "C",
+      "explanation": "During prophase I, homologous chromosomes pair up and exchange parts. This is crossing over.",
+      "diagram": true
+    },
+    {
+      "id": "11",
+      "source": "c3318672-5549-45f6-85a5-7e79a1759bae",
+      "topic": "5.1 Cell Division",
+      "question": "A human testis cell with 46 chromosomes completes meiosis. What is produced?",
+      "choices": [
+        "Two cells with 46 chromosomes each",
+        "Four cells with 23 chromosomes each",
+        "Two cells with 23 chromosomes each",
+        "Four cells with 46 chromosomes each"
+      ],
+      "answer": "B",
+      "explanation": "Meiosis produces four daughter cells, each with half the number of chromosomes of the parent cell: 46 ÷ 2 = 23.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "8c6ef513-cff5-477b-8885-74284706bae6",
+      "topic": "5.1 Cell Division",
+      "question": "Ravi cuts his finger and the wound heals after a few days. Which process replaces his damaged skin cells?",
+      "choices": [
+        "Meiosis",
+        "Fertilisation",
+        "Mutation",
+        "Mitosis"
+      ],
+      "answer": "D",
+      "explanation": "Mitosis produces new cells that are identical to the parent cells, so it replaces damaged cells.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "31540d67-c17e-4abf-a826-1096bdda122e",
+      "topic": "5.2 Inheritance",
+      "question": "The diagram shows the genotypes of two parent cats. H is the allele for black fur and h is the allele for white fur.\n\nWhat is the allele in the gametes of the female cat?",
+      "choices": [
+        "h only",
+        "H only",
+        "Hh only",
+        "H or h"
+      ],
+      "answer": "A",
+      "explanation": "The female cat is hh. After meiosis, every gamete carries one allele, which must be h.",
+      "diagram": true
+    },
+    {
+      "id": "14",
+      "source": "31540d67-c17e-4abf-a826-1096bdda122e",
+      "topic": "5.2 Inheritance",
+      "question": "The diagram shows the genotypes of two parent cats. H is the dominant allele for black fur and h is the recessive allele for white fur.\n\nWhat is the ratio of black kittens to white kittens?",
+      "choices": [
+        "3 : 1",
+        "1 : 3",
+        "4 : 0",
+        "1 : 1"
+      ],
+      "answer": "D",
+      "explanation": "Hh × hh gives Hh, Hh, hh and hh. Half are black (Hh) and half are white (hh), so the ratio is 1 : 1.",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "a32abb6e-0a12-4580-a5a8-2b6cc52c3ed0",
+      "topic": "5.2 Inheritance",
+      "question": "In pea plants, the allele for tall (T) is dominant over the allele for dwarf (t). Two Tt plants are crossed and 200 seeds are planted.\n\nHow many dwarf plants are expected?",
+      "choices": [
+        "25",
+        "50",
+        "100",
+        "150"
+      ],
+      "answer": "B",
+      "explanation": "Tt × Tt gives TT, Tt, Tt and tt. One out of four is dwarf, so ¼ × 200 = 50 plants.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "a32abb6e-0a12-4580-a5a8-2b6cc52c3ed0",
+      "topic": "5.2 Inheritance",
+      "question": "A pure-breeding tall pea plant (TT) is crossed with a dwarf pea plant (tt).\n\nWhat are the genotype and phenotype of the first filial generation (F1)?",
+      "choices": [
+        "All TT, tall",
+        "All tt, dwarf",
+        "All Tt, tall",
+        "Half Tt, half tt"
+      ],
+      "answer": "C",
+      "explanation": "Each F1 plant gets T from one parent and t from the other. T is dominant, so all the plants are tall.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "7d8fd25d-303e-42d0-80bd-e11e8df293ea",
+      "topic": "5.2 Inheritance",
+      "question": "The allele for black hair (H) is dominant over the allele for blonde hair (h). A man and a woman both have black hair, but their first child has blonde hair.\n\nWhat are the genotypes of the parents?",
+      "choices": [
+        "HH and HH",
+        "Hh and Hh",
+        "HH and Hh",
+        "Hh and hh"
+      ],
+      "answer": "B",
+      "explanation": "A blonde child is hh, so each parent must pass on one h allele. Both parents have black hair, so both must be Hh.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "44a13990-dd69-44a4-a312-9ecd94b0b938",
+      "topic": "5.2 Inheritance",
+      "question": "A person has two alleles for each trait. When does a recessive trait appear in the person?",
+      "choices": [
+        "When both alleles are recessive",
+        "When both alleles are dominant",
+        "When only one allele is recessive",
+        "When the person is an adult"
+      ],
+      "answer": "A",
+      "explanation": "A dominant allele covers the effect of a recessive allele. A recessive trait appears only when no dominant allele is present.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "44a13990-dd69-44a4-a312-9ecd94b0b938",
+      "topic": "5.2 Inheritance",
+      "question": "Which of the following pairs shows two recessive traits in humans?",
+      "choices": [
+        "Blonde hair and attached earlobes",
+        "Black hair and free earlobes",
+        "Black hair and attached earlobes",
+        "Able to roll the tongue and blonde hair"
+      ],
+      "answer": "A",
+      "explanation": "Blonde hair, attached earlobes and being unable to roll the tongue are recessive traits. Black hair and free earlobes are dominant traits.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "baed7b31-830f-498a-8448-faa372e63aca",
+      "topic": "5.2 Inheritance",
+      "question": "What determines the gender of a baby?",
+      "choices": [
+        "The size of the ovum that is fertilised",
+        "The age of the mother during pregnancy",
+        "The number of autosomes in the ovum",
+        "The type of sperm that fertilises the ovum"
+      ],
+      "answer": "D",
+      "explanation": "All ova carry X, but a sperm carries either X or Y. An X sperm gives a girl and a Y sperm gives a boy.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "baed7b31-830f-498a-8448-faa372e63aca",
+      "topic": "5.2 Inheritance",
+      "question": "A couple has three daughters. What is the chance that their next child is a son?",
+      "choices": [
+        "25%",
+        "50%",
+        "75%",
+        "100%"
+      ],
+      "answer": "B",
+      "explanation": "Each pregnancy has an equal chance of a boy or a girl. The gender of the earlier children does not affect it.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "d6063df9-eaeb-4374-af7e-f9ecf16420ab",
+      "topic": "5.3 Mutation",
+      "question": "The diagram shows the karyotype of a baby.\n\nHow many chromosomes does each body cell of the baby have?",
+      "choices": [
+        "44",
+        "45",
+        "46",
+        "47"
+      ],
+      "answer": "D",
+      "explanation": "The baby has 44 autosomes and three sex chromosomes (XXY), so the total is 44 + 3 = 47.",
+      "diagram": true
+    },
+    {
+      "id": "23",
+      "source": "6d4acc64-bb56-40a8-9193-d1991cbe0fe2",
+      "topic": "5.3 Mutation",
+      "question": "The diagram shows the karyotype of a person with a genetic disorder.\n\nWhat causes the disorder?",
+      "choices": [
+        "A missing X chromosome",
+        "An extra chromosome number 21",
+        "An extra X chromosome",
+        "A missing chromosome number 21"
+      ],
+      "answer": "B",
+      "explanation": "There are three copies of chromosome 21 instead of two. This causes Down syndrome.",
+      "diagram": true
+    },
+    {
+      "id": "24",
+      "source": "6d4acc64-bb56-40a8-9193-d1991cbe0fe2",
+      "topic": "5.3 Mutation",
+      "question": "The diagram shows the karyotype of a person with a genetic disorder.\n\nWhich characteristics is this person likely to have?",
+      "choices": [
+        "Sickle-shaped red blood cells",
+        "White hair and very pale skin",
+        "Slanted eyes and a short neck",
+        "Blood that does not clot"
+      ],
+      "answer": "C",
+      "explanation": "The three copies of chromosome 21 show Down syndrome. People with it have slanted eyes, a short neck and a short stocky body.",
+      "diagram": true
+    },
+    {
+      "id": "25",
+      "source": "18956f7e-4a49-44b8-b093-2cff7802c207",
+      "topic": "5.3 Mutation",
+      "question": "A 17-year-old girl has not developed secondary sexual characteristics. Tests show that she has only 45 chromosomes.\n\nWhat is her condition?",
+      "choices": [
+        "Down syndrome",
+        "Turner syndrome",
+        "Klinefelter syndrome",
+        "Haemophilia"
+      ],
+      "answer": "B",
+      "explanation": "A female with Turner syndrome has one X chromosome missing (44 + XO), so she has 45 chromosomes.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "3544b0b0-1ed9-45a5-a45c-30bd6b825284",
+      "topic": "5.3 Mutation",
+      "question": "The diagram shows the inheritance of colour blindness in a family.\n\nWhich of the following describes offspring P?",
+      "choices": [
+        "A daughter who is colour blind",
+        "A son who is colour blind",
+        "A daughter who is a carrier",
+        "A son with normal vision"
+      ],
+      "answer": "C",
+      "explanation": "P gets Xᵇ from the father and Xᴮ from the mother (XᴮXᵇ). She has normal vision but carries the allele for colour blindness.",
+      "diagram": true
+    },
+    {
+      "id": "27",
+      "source": "3544b0b0-1ed9-45a5-a45c-30bd6b825284",
+      "topic": "5.3 Mutation",
+      "question": "The diagram shows the inheritance of colour blindness in a family.\n\nWhat is the genotype of offspring R?",
+      "choices": [
+        "XᴮY",
+        "XᵇY",
+        "XᴮXᵇ",
+        "XᵇXᵇ"
+      ],
+      "answer": "A",
+      "explanation": "R gets Y from the father and Xᴮ from the mother, so R is a son with normal vision.",
+      "diagram": true
+    },
+    {
+      "id": "28",
+      "source": "3544b0b0-1ed9-45a5-a45c-30bd6b825284",
+      "topic": "5.3 Mutation",
+      "question": "Why is colour blindness more common in males than in females?",
+      "choices": [
+        "A male has two X chromosomes",
+        "The gene is on the Y chromosome",
+        "A male has more autosomes",
+        "A male has only one X chromosome"
+      ],
+      "answer": "D",
+      "explanation": "The recessive gene is on the X chromosome. A male has only one X chromosome, so a single recessive allele makes him colour blind.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "0d1ede6f-d672-4e1a-a0c7-60b409fd4b40",
+      "topic": "5.3 Mutation",
+      "question": "Why do people with sickle cell anaemia often feel tired?",
+      "choices": [
+        "Their red blood cells carry less oxygen",
+        "Their blood clots too slowly",
+        "Their white blood cells are too large",
+        "Their heart has an extra chamber"
+      ],
+      "answer": "A",
+      "explanation": "The red blood cells are sickle-shaped, which affects the transport of oxygen around the body.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "8c1ac750-c4d7-4f6e-bb70-6a9dcf4fce04",
+      "topic": "5.3 Mutation",
+      "question": "Which of the following are factors that can cause mutation?\n\nI  X-rays\nII  Ultraviolet rays\nIII  Carcinogens\nIV  Vitamin C",
+      "choices": [
+        "I, II and IV only",
+        "I, II and III only",
+        "I, III and IV only",
+        "II, III and IV only"
+      ],
+      "answer": "B",
+      "explanation": "X-rays, ultraviolet rays and carcinogens are mutagens. Vitamin C is a nutrient that the body needs.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "7e91479f-28c1-4f68-b677-cfb7441cc1d3",
+      "topic": "5.3 Mutation",
+      "question": "A doctor takes amniotic fluid from a pregnant woman to check the chromosomes of her foetus.\n\nWhat is this procedure called?",
+      "choices": [
+        "Gene therapy",
+        "Fermentation",
+        "Amniocentesis",
+        "Tissue culture"
+      ],
+      "answer": "C",
+      "explanation": "In amniocentesis, a needle is used to take amniotic fluid containing foetal cells. The cells are then used to make a karyotype.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "b459cf75-3ac4-41a7-b4ef-755d44ab2f9f",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "The diagram shows the steps in producing insulin using bacteria.\n\nWhat is the function of the restriction enzyme?",
+      "choices": [
+        "To join the bacteria",
+        "To digest the insulin",
+        "To kill the bacteria",
+        "To cut the DNA"
+      ],
+      "answer": "D",
+      "explanation": "A restriction enzyme cuts DNA so that the insulin gene can be taken out and put into the plasmid.",
+      "diagram": true
+    },
+    {
+      "id": "33",
+      "source": "b459cf75-3ac4-41a7-b4ef-755d44ab2f9f",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "The diagram shows the steps in producing insulin using bacteria.\n\nWhy are the bacteria allowed to multiply in the fermentation tank?",
+      "choices": [
+        "To produce a large amount of plastic",
+        "To change the bacteria into human cells",
+        "To produce a large amount of insulin",
+        "To remove the insulin gene from the bacteria"
+      ],
+      "answer": "C",
+      "explanation": "Each new bacterium also has the human insulin gene, so more bacteria make more insulin.",
+      "diagram": true
+    },
+    {
+      "id": "34",
+      "source": "9c63dfbf-06c0-42ee-9442-eb0d8cd53232",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "Insulin made by recombinant DNA technology is used to treat patients with a certain disease. Which disease is it?",
+      "choices": [
+        "Haemophilia",
+        "Diabetes mellitus",
+        "Thalassemia",
+        "Colour blindness"
+      ],
+      "answer": "B",
+      "explanation": "People with diabetes mellitus may need insulin to control their blood glucose level.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "9c63dfbf-06c0-42ee-9442-eb0d8cd53232",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "A normal gene is put into a patient's cells to replace a defective gene. What is this technique called?",
+      "choices": [
+        "Gene therapy",
+        "Karyotyping",
+        "Forensic science",
+        "Genetic genealogy"
+      ],
+      "answer": "A",
+      "explanation": "Gene therapy repairs the effect of a defective gene by introducing a normal gene into the cells of the patient.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "8c5d58a0-10eb-4f0c-8894-62c0ad366e57",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "Which of the following is a disadvantage of genetically modified food?",
+      "choices": [
+        "It takes a longer time to be harvested",
+        "It is attacked by more pests and diseases",
+        "It always has a lower nutritional value",
+        "It may cause allergies in some consumers"
+      ],
+      "answer": "D",
+      "explanation": "Some consumers may have allergic reactions to genetically modified food. The crops usually resist pests and can be harvested sooner.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "211c8ef8-55fa-495c-a9d3-a213cd2e70c8",
+      "topic": "5.5 Variation",
+      "question": "The diagram shows two traits of the tongue in humans.\n\nWhat type of graph should be used to show the number of students with each trait?",
+      "choices": [
+        "Bell-shaped curve",
+        "Straight-line graph",
+        "Histogram with joined bars",
+        "Bar chart with separate bars"
+      ],
+      "answer": "D",
+      "explanation": "Tongue-rolling is a discontinuous variation, which has distinct groups. It is shown using a bar chart with separate bars.",
+      "diagram": true
+    },
+    {
+      "id": "38",
+      "source": "a4fc415d-15b9-42f4-8c25-39aff473c4e3",
+      "topic": "5.5 Variation",
+      "question": "The diagram shows a chart for a type of variation.\n\nWhich statement about this type of variation is correct?",
+      "choices": [
+        "It is caused by food and exercise only",
+        "It can be measured in centimetres",
+        "It is determined by genetic factors only",
+        "It shows small and unclear differences"
+      ],
+      "answer": "C",
+      "explanation": "Separate bars show discontinuous variation. It is determined by genes only and is not influenced by the environment.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "a940578e-ed41-422d-bc7c-66f1594194f5",
+      "topic": "5.5 Variation",
+      "question": "The heights of 40 students are measured. Most of the students are between 155 cm and 164 cm, and only a few are very short or very tall.\n\nWhich type of curve will be obtained when a graph is plotted?",
+      "choices": [
+        "S-shaped",
+        "Bell-shaped",
+        "Step-shaped",
+        "Straight line"
+      ],
+      "answer": "B",
+      "explanation": "Height is a continuous variation. Most values are near the middle, so the graph is a bell-shaped normal distribution curve.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "7401a9eb-300d-4949-a876-ed3f45e168d4",
+      "topic": "5.5 Variation",
+      "question": "Plants of the same Hydrangea species have blue flowers in acidic soil and pink flowers in alkaline soil.\n\nWhich factor causes this variation?",
+      "choices": [
+        "pH of the soil",
+        "Crossing over",
+        "Random fertilisation",
+        "Gene mutation"
+      ],
+      "answer": "A",
+      "explanation": "The plants are of the same species but grow in soils with different pH. This is an environmental factor.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "e5c2d70e-e173-4240-accf-2188f6817cae",
+      "topic": "5.5 Variation",
+      "question": "How does variation help a species when the environment changes suddenly?",
+      "choices": [
+        "All individuals become exactly the same",
+        "All individuals stop reproducing at once",
+        "Some individuals change into a new species at once",
+        "Some individuals have traits that help them survive"
+      ],
+      "answer": "D",
+      "explanation": "When individuals are different, some can withstand the change and survive. If they were all the same, the species might become extinct.",
+      "diagram": false
+    }
+  ]
+}
