@@ -104,7 +104,7 @@ export function YhShell({
         <div className="relative flex w-full max-w-sm items-center justify-center gap-12 lg:max-w-4xl">
           <div className="w-full max-w-sm">
             {images.length > 0 && (
-              <LoginImages images={images} className="mb-5 lg:hidden" imgClassName="max-h-[25dvh]" />
+              <LoginImages images={images} tone="dark" className="mb-5 lg:hidden" imgClassName="max-h-[25dvh]" />
             )}
             <h2 className="font-[family-name:var(--font-yh-display)] text-3xl tracking-wide text-white md:text-4xl">
               {heading}
@@ -115,7 +115,7 @@ export function YhShell({
             </div>
           </div>
           {images.length > 0 && (
-            <LoginImages images={images} className="hidden w-[26rem] shrink-0 lg:flex" imgClassName="max-h-[75dvh]" />
+            <LoginImages images={images} tone="dark" className="hidden w-[26rem] shrink-0 lg:flex" imgClassName="max-h-[75dvh]" />
           )}
         </div>
       </section>

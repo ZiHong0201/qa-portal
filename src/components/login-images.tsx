@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import type { LivePopupAd } from "@/lib/announcements.server";
 import { useUiLang } from "@/components/ui-language";
+import { SWIPE_ROW, SwipeControls, useSwipe } from "@/components/swipe-cards";
 
 /** How long each image stays up when several are live, in milliseconds. */
 const ROTATE_MS = 6000;
@@ -15,8 +16,8 @@ const TEXT = {
 
 /**
  * The images an admin set to show beside the login form: a pop-up ad's
- * picture, caption and link, read before signing in. One at a time; when
- * several are live they take turns, and the dots underneath pick one.
+ * picture, caption and link, read before signing in. When several are live
+ * they are cards to swipe through, turning on their own until touched.
  *
  * `imgClassName` sizes the picture, since each login page has its own room
  * for it (Mr Tan's cannot scroll, YH Ideal's panel can). That room is small
@@ -32,41 +33,58 @@ export function LoginImages({
   images: LivePopupAd[];
   className?: string;
   imgClassName?: string;
-  /** "dark" on YH Ideal's navy panel, for the caption and dots. */
+  /** "dark" on the centres' coloured panels, for the caption and dots. */
   tone?: "light" | "dark";
 }) {
   const t = TEXT[useUiLang()] ?? TEXT.en;
-  const [index, setIndex] = useState(0);
-  const [open, setOpen] = useState(false);
   const count = images.length;
+  const { index, go, track } = useSwipe(count);
+  const [open, setOpen] = useState(false);
+  // Once someone turns the cards themselves, they stop turning on their own.
+  const [touched, setTouched] = useState(false);
 
-  // No turning while the picture is open: it would swap under the reader.
+  // Nor while the picture is open: it would swap under the reader.
   useEffect(() => {
-    if (count < 2 || open) return;
-    const timer = setInterval(() => setIndex((i) => (i + 1) % count), ROTATE_MS);
-    return () => clearInterval(timer);
-  }, [count, open]);
+    if (count < 2 || open || touched) return;
+    const timer = setTimeout(() => go((index + 1) % count), ROTATE_MS);
+    return () => clearTimeout(timer);
+  }, [count, index, open, touched, go]);
 
   if (count === 0) return null;
-  const ad = images[index % count];
+  const ad = images[index];
 
   return (
     <figure className={`flex flex-col items-center ${className}`}>
-      <button
-        key={ad.id}
-        type="button"
-        onClick={() => setOpen(true)}
-        aria-label={`${t.enlarge}${ad.title ? `: ${ad.title}` : ""}`}
-        // As wide as the picture, so the badge sits on its corner.
-        className="animate-fade-in group relative mx-auto block w-fit max-w-full cursor-zoom-in"
+      <div
+        {...track}
+        onPointerDown={() => setTouched(true)}
+        onWheel={() => setTouched(true)}
+        className={`w-full gap-4 ${SWIPE_ROW}`}
       >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={ad.imageUrl} alt={ad.title ?? ""} className={`block max-w-full rounded-2xl object-contain ${imgClassName}`} />
-        <span className="pointer-events-none absolute right-2 bottom-2 flex items-center gap-1 rounded-full bg-black/60 px-2.5 py-1 text-xs font-medium text-white shadow transition-colors group-hover:bg-black/75">
-          <ZoomIcon />
-          {t.enlarge}
-        </span>
-      </button>
+        {images.map((img) => (
+          <div key={img.id} className="w-full shrink-0 snap-center">
+            <button
+              type="button"
+              onClick={() => setOpen(true)}
+              aria-label={`${t.enlarge}${img.title ? `: ${img.title}` : ""}`}
+              // As wide as the picture, so the badge sits on its corner.
+              className="group relative mx-auto block w-fit max-w-full cursor-zoom-in"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={img.imageUrl}
+                alt={img.title ?? ""}
+                draggable={false}
+                className={`block max-w-full rounded-2xl object-contain ${imgClassName}`}
+              />
+              <span className="pointer-events-none absolute right-2 bottom-2 flex items-center gap-1 rounded-full bg-black/60 px-2.5 py-1 text-xs font-medium text-white shadow transition-colors group-hover:bg-black/75">
+                <ZoomIcon />
+                {t.enlarge}
+              </span>
+            </button>
+          </div>
+        ))}
+      </div>
       {ad.title && (
         <figcaption
           className={`mt-2 text-center text-sm ${tone === "dark" ? "text-[#DDE1E7]" : "text-slate-600"}`}
@@ -74,24 +92,15 @@ export function LoginImages({
           {ad.title}
         </figcaption>
       )}
-      {count > 1 && (
-        <div className="mt-2 flex gap-1.5">
-          {images.map((img, i) => (
-            <button
-              key={img.id}
-              type="button"
-              aria-label={`Image ${i + 1} of ${count}`}
-              aria-current={i === index % count}
-              onClick={() => setIndex(i)}
-              className={`h-2 w-2 rounded-full transition-colors ${
-                i === index % count
-                  ? tone === "dark" ? "bg-white" : "bg-slate-600"
-                  : tone === "dark" ? "bg-white/30" : "bg-slate-300"
-              }`}
-            />
-          ))}
-        </div>
-      )}
+      <SwipeControls
+        count={count}
+        index={index}
+        tone={tone}
+        go={(i) => {
+          setTouched(true);
+          go(i);
+        }}
+      />
       {/* On <body>, so no blurred or animated panel above can clip the overlay. */}
       {open && createPortal(<ImageViewer ad={ad} text={t} onClose={() => setOpen(false)} />, document.body)}
     </figure>

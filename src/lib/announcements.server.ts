@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { CACHE_TAGS } from "@/lib/cache-tags";
 import {
   LOGIN_SWITCHES,
+  POPUP_ORDER,
   type LoginSwitch,
   showsAsPopup,
   showsBesideLogin,
@@ -73,9 +74,8 @@ const getSwitchedOn = unstable_cache(
       }),
       prisma.popupAd.findMany({
         where: { isActive: true },
-        // Newest first so the most recent campaign is the first thing a
-        // student sees after logging in.
-        orderBy: { createdAt: "desc" },
+        // In the admin's order; any not yet moved come newest first.
+        orderBy: POPUP_ORDER,
         select: {
           id: true,
           title: true,
@@ -115,7 +115,7 @@ const getSwitchedOn = unstable_cache(
   { tags: [CACHE_TAGS.announcements], revalidate: 3600 }
 );
 
-/** The pop-up ads running right now for `viewer`, newest first. */
+/** The pop-up ads running right now for `viewer`, in the admin's order. */
 export async function getLivePopupAds(viewer: NoticeViewer): Promise<LivePopupAd[]> {
   const now = Date.now();
   const { popupAds } = await getSwitchedOn();

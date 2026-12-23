@@ -41,6 +41,13 @@ export function isPopupPlacement(value: unknown): value is PopupPlacement {
   return typeof value === "string" && value in POPUP_PLACEMENTS;
 }
 
+/** The order images show in, for students and in the admin's list alike. */
+export const POPUP_ORDER: ({ position: "asc" } | { createdAt: "desc" } | { id: "asc" })[] = [
+  { position: "asc" },
+  { createdAt: "desc" },
+  { id: "asc" },
+];
+
 export const showsAsPopup = (placement: string) => placement !== "login";
 export const showsBesideLogin = (placement: string) => placement !== "popup";
 

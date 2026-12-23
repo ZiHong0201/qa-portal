@@ -8,6 +8,7 @@ import {
   isPlacement,
   isPopupPlacement,
   LOGIN_SWITCHES,
+  POPUP_ORDER,
   type LoginSwitch,
   POPUP_PLACEMENTS,
 } from "@/lib/announcements";
@@ -18,6 +19,7 @@ import {
   deleteAnnouncement,
   toggleAnnouncementActive,
   deletePopupAd,
+  movePopupAd,
   togglePopupAdActive,
   switchLoginContent,
 } from "@/lib/actions/announcements";
@@ -98,6 +100,24 @@ function StatusBadge({
 
 const forCentres = { centres: { select: { centreId: true, centre: { select: { name: true } } } } };
 
+/** Moves an image one place in the order; faint, and no button, at an end. */
+function MoveButton({ id, direction, atEnd }: { id: string; direction: "up" | "down"; atEnd: boolean }) {
+  const arrow = direction === "up" ? "▲" : "▼";
+  const box = "flex h-6 w-7 items-center justify-center rounded";
+  if (atEnd) return <span aria-hidden className={`${box} opacity-25`}>{arrow}</span>;
+  return (
+    <form action={movePopupAd.bind(null, id, direction)}>
+      <SubmitButton
+        pendingText="…"
+        aria-label={direction === "up" ? "Show earlier" : "Show later"}
+        className={`${box} text-blue-600 hover:bg-blue-50`}
+      >
+        {arrow}
+      </SubmitButton>
+    </form>
+  );
+}
+
 /** What a centre's admin may not change: shown, but the super admin's. */
 function SetBySuperAdmin() {
   return <span className="text-xs text-gray-400">Set by the super admin</span>;
@@ -111,7 +131,7 @@ export default async function AdminAnnouncementsPage() {
     canManageCentreKept(visible, item.centres.map((c) => c.centreId));
   const [announcements, popups, centres, loginSwitches] = await Promise.all([
     prisma.announcement.findMany({ where: centreKeptWithin(visible), orderBy: { createdAt: "desc" }, include: forCentres }),
-    prisma.popupAd.findMany({ where: centreKeptWithin(visible), orderBy: { createdAt: "desc" }, include: forCentres }),
+    prisma.popupAd.findMany({ where: centreKeptWithin(visible), orderBy: POPUP_ORDER, include: forCentres }),
     getCentres(),
     getLoginSwitches(),
   ]);
@@ -190,15 +210,20 @@ export default async function AdminAnnouncementsPage() {
         </div>
         <p className="mb-4 text-sm text-gray-500">
           Shown to students over the page once per sign-in, or beside the login form before they
-          sign in - each image says which. If several pop-ups are live, they appear one after
-          another as each is closed; several login images take turns.
+          sign in - each image says which. When several are live, students swipe left and right
+          through them in the order below. Use the arrows to change it; a new image goes first.
         </p>
 
         <ul className="flex flex-col gap-3">
-          {popups.map((ad) => (
+          {popups.map((ad, i) => (
             <li key={ad.id} className="rounded-lg border border-gray-200 bg-white p-4">
               <div className="flex items-start justify-between gap-4">
                 <div className="flex min-w-0 gap-3">
+                  <div className="flex w-7 shrink-0 flex-col items-center justify-center text-sm text-gray-500">
+                    {mayChange(ad) && <MoveButton id={ad.id} direction="up" atEnd={i === 0} />}
+                    <span>{i + 1}</span>
+                    {mayChange(ad) && <MoveButton id={ad.id} direction="down" atEnd={i === popups.length - 1} />}
+                  </div>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={ad.imageUrl}

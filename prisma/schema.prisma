@@ -254,6 +254,10 @@ model PopupAd {
   // lib/announcements.ts.
   placement String @default("popup")
 
+  // The order they show in, lowest first; equal ones newest first, so a new
+  // image leads until an admin moves it. See movePopupAd.
+  position Int @default(0)
+
   startsAt DateTime?
   endsAt   DateTime?
   isActive Boolean   @default(true)

@@ -5,7 +5,7 @@ import { revalidatePath, updateTag } from "next/cache";
 import { CACHE_TAGS } from "@/lib/cache-tags";
 import { redirect } from "next/navigation";
 import type { Session } from "next-auth";
-import { canManageCentreKept, CENTRE_KEPT_ERROR, requireAdmin, requireSuperAdmin, visibleCentreIds } from "@/lib/permissions";
+import { canManageCentreKept, CENTRE_KEPT_ERROR, centreKeptWithin, requireAdmin, requireSuperAdmin, visibleCentreIds } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { savePopupImage, deletePopupImage } from "@/lib/uploads";
 import {
@@ -14,6 +14,7 @@ import {
   isPlacement,
   isPopupPlacement,
   LOGIN_SWITCHES,
+  POPUP_ORDER,
   type LoginSwitch,
 } from "@/lib/announcements";
 import type { FormState } from "./auth";
@@ -320,6 +321,44 @@ export async function togglePopupAdActive(id: string, isActive: boolean) {
   if (!(await mayChange(session, "popup", id))) return;
   const updated = await prisma.popupAd.update({ where: { id }, data: { isActive } });
   await logActivity(session, "popup.update", `${isActive ? "Switched on" : "Switched off"} ${popupName(updated.title)}`, id);
+  updateTag(CACHE_TAGS.announcements);
+  revalidatePath("/admin/announcements");
+}
+
+/**
+ * Moves an image one place up or down the list the admin is looking at. A
+ * centre's admin does not see every image, so it moves past its neighbour in
+ * their own list, and past any hidden from them on the way. The rest keep
+ * their order among themselves.
+ */
+export async function movePopupAd(id: string, direction: "up" | "down") {
+  const session = await requireAdmin();
+  if (!(await mayChange(session, "popup", id))) return;
+
+  const [all, listed] = await Promise.all([
+    prisma.popupAd.findMany({ orderBy: POPUP_ORDER, select: { id: true, title: true, position: true } }),
+    prisma.popupAd.findMany({
+      where: centreKeptWithin(await visibleCentreIds(session)),
+      orderBy: POPUP_ORDER,
+      select: { id: true },
+    }),
+  ]);
+  const step = direction === "up" ? -1 : 1;
+  const neighbour = listed[listed.findIndex((p) => p.id === id) + step];
+  const moving = all.find((p) => p.id === id);
+  if (!neighbour || !moving) return;
+
+  const order = all.filter((p) => p.id !== id);
+  const at = order.findIndex((p) => p.id === neighbour.id);
+  order.splice(direction === "up" ? at : at + 1, 0, moving);
+
+  // Numbered from 1, so an image added later (0) leads.
+  await prisma.$transaction(
+    order.flatMap((p, i) =>
+      p.position === i + 1 ? [] : [prisma.popupAd.update({ where: { id: p.id }, data: { position: i + 1 } })]
+    )
+  );
+  await logActivity(session, "popup.update", `Moved ${popupName(moving.title)} ${direction} the order`, id);
   updateTag(CACHE_TAGS.announcements);
   revalidatePath("/admin/announcements");
 }
