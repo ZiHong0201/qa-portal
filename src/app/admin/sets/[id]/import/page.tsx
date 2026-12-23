@@ -23,7 +23,7 @@ export default async function ImportQuestionsPage({
     <div className="mx-auto max-w-xl">
       <h1 className="mb-1 text-2xl font-bold">Import from exam paper</h1>
       <p className="mb-6 text-sm text-gray-500">Into &ldquo;{set.title}&rdquo;</p>
-      <ImportForm action={action} />
+      <ImportForm action={action} setId={set.id} />
     </div>
   );
 }

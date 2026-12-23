@@ -9,9 +9,9 @@ const nextConfig: NextConfig = {
   ],
   experimental: {
     serverActions: {
-      // Exam paper import allows files up to 30MB; leave headroom for
-      // multipart/form-data overhead (boundaries, part headers, other fields).
-      bodySizeLimit: "35mb",
+      // Vercel refuses anything over about 4.5 MB whatever is set here, so
+      // bigger files go from the browser straight to Blob storage.
+      bodySizeLimit: "5mb",
     },
   },
 };

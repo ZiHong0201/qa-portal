@@ -1,18 +1,39 @@
 "use server";
 
+import { del, get } from "@vercel/blob";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { requireSetAccess } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { extractFromDocx, extractFromPdf, type ExtractedQuestion } from "@/lib/examImport";
+import { importKind, isImportBlobUrl, MAX_IMPORT_BYTES } from "@/lib/exam-import-files";
+import { papersBlobToken } from "@/lib/papers.server";
 import type { FormState } from "./auth";
 import { logActivity } from "@/lib/activity.server";
 
-const MAX_FILE_SIZE = 30 * 1024 * 1024;
-
-const DOCX_MIME =
-  "application/vnd.openxmlformats-officedocument.wordprocessingml.document";
-
+/**
+ * Reads an uploaded exam paper out of the private store and deletes it there:
+ * it is only needed this once. Null if it cannot be read.
+ */
+async function takeUpload(url: string): Promise<Buffer | null> {
+  const token = papersBlobToken();
+  try {
+    // A file can take a moment to be readable after the browser has sent it.
+    for (const wait of [0, 800, 2000]) {
+      if (wait) await new Promise((resolve) => setTimeout(resolve, wait));
+      try {
+        const blob = await get(url, { access: "private", token });
+        if (blob?.statusCode !== 200) continue;
+        return Buffer.from(await new Response(blob.stream).arrayBuffer());
+      } catch (error) {
+        console.error("Exam import: could not read the uploaded file", error);
+      }
+    }
+    return null;
+  } finally {
+    await del(url, { token }).catch((error) => console.error("Exam import: file not deleted", error));
+  }
+}
 
 export async function importQuestionsFromFile(
   setId: string,
@@ -22,29 +43,29 @@ export async function importQuestionsFromFile(
   const { session, set } = await requireSetAccess(setId);
   if (!set) return { error: "Question set not found." };
 
-  const file = formData.get("examFile");
-  if (!(file instanceof File) || file.size === 0) {
+  // The browser has already put the file in the private store; only its
+  // address and name come with the form.
+  const url = formData.get("fileUrl");
+  const fileName = String(formData.get("fileName") ?? "").trim().slice(0, 200);
+  const kind = importKind(fileName);
+  if (typeof url !== "string" || !isImportBlobUrl(url, setId) || !kind) {
     return { error: "Choose a PDF or Word (.docx) file." };
-  }
-  if (file.size > MAX_FILE_SIZE) {
-    return { error: "That file is too large (max 30MB)." };
   }
 
   const defaultMarksRaw = Number(formData.get("defaultMarks"));
   const defaultMarks =
     Number.isFinite(defaultMarksRaw) && defaultMarksRaw > 0 ? Math.round(defaultMarksRaw) : 1;
 
-  const buffer = Buffer.from(await file.arrayBuffer());
+  const buffer = await takeUpload(url);
+  if (!buffer) return { error: "The upload didn't go through. Try again." };
+  if (buffer.length > MAX_IMPORT_BYTES) return { error: "That file is too large (max 30MB)." };
 
   let extracted: ExtractedQuestion[];
   try {
-    if (file.type === "application/pdf" || file.name.toLowerCase().endsWith(".pdf")) {
-      extracted = await extractFromPdf(buffer, defaultMarks);
-    } else if (file.type === DOCX_MIME || file.name.toLowerCase().endsWith(".docx")) {
-      extracted = await extractFromDocx(buffer, defaultMarks);
-    } else {
-      return { error: "Unsupported file type. Upload a PDF or Word (.docx) file." };
-    }
+    extracted =
+      kind === "pdf"
+        ? await extractFromPdf(buffer, defaultMarks)
+        : await extractFromDocx(buffer, defaultMarks);
   } catch (e) {
     return { error: e instanceof Error ? e.message : "Could not process that file." };
   }
@@ -79,7 +100,7 @@ export async function importQuestionsFromFile(
   await logActivity(
     session,
     "set.import",
-    `Imported ${extracted.length} questions from "${file.name}" into set "${set.title}"`,
+    `Imported ${extracted.length} questions from "${fileName}" into set "${set.title}"`,
     setId
   );
   revalidatePath(`/admin/sets/${setId}`);

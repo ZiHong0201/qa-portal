@@ -137,7 +137,9 @@ export async function extractFromDocx(
   buffer: Buffer,
   defaultMarks: number
 ): Promise<ExtractedQuestion[]> {
-  const { value: text } = await mammoth.extractRawText({ buffer });
+  const { value: text } = await mammoth.extractRawText({ buffer }).catch(() => {
+    throw new Error("That Word file could not be opened. Save it again as .docx and try once more.");
+  });
   if (!text.trim()) {
     throw new Error("Could not read any text from that document.");
   }
