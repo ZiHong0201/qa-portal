@@ -10,6 +10,7 @@ import {
   MAX_PET_DISCOUNT,
   MAX_PET_PRICE,
   PET_ITEMS,
+  SERVICES,
   discounted,
   isClothing,
   isFood,
@@ -23,9 +24,17 @@ const GROUPS: [string, readonly PetItem[]][] = [
   ["Snacks", FOODS],
   ["Clothes", CLOTHES],
   ["Furniture", FURNITURE],
+  ["Other", SERVICES],
 ];
 
 function Picture({ item }: { item: PetItem }) {
+  if (item === "rename") {
+    return (
+      <span aria-hidden className="flex h-9 w-9 shrink-0 items-center justify-center text-xl">
+        ✏️
+      </span>
+    );
+  }
   // Clothes are drawn in place on a pet-sized picture, so they need the pet.
   if (isClothing(item)) return <PetArt look={{ ...DEFAULT_LOOK, wearing: [item] }} still className="h-9 w-9 shrink-0" />;
   return (

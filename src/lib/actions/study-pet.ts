@@ -102,10 +102,23 @@ export type PetHouseResult = { ok: true } | { ok: false; error: string };
 export async function buyPetItem(item: string, seenPrice: number): Promise<PetHouseResult> {
   const guard = await requireStudent();
   if ("error" in guard) return { ok: false, error: guard.error };
-  if (!isPetItem(item)) return { ok: false, error: t.badItem };
+  // A rename needs the new name: see renamePet.
+  if (!isPetItem(item) || item === "rename") return { ok: false, error: t.badItem };
 
   const result = await buyForPet(guard.studentId, item, seenPrice);
   // Also after a refusal: whatever the page showed was out of date.
+  revalidatePath("/dashboard", "layout");
+  return result.ok ? { ok: true } : { ok: false, error: t.refused[result.reason] };
+}
+
+/** Spends points on a new name for the pet, at the price the student was shown. */
+export async function renamePet(name: string, seenPrice: number): Promise<PetHouseResult> {
+  const guard = await requireStudent();
+  if ("error" in guard) return { ok: false, error: guard.error };
+  const parsed = nameSchema().safeParse(name);
+  if (!parsed.success) return { ok: false, error: parsed.error.issues[0].message };
+
+  const result = await buyForPet(guard.studentId, "rename", seenPrice, parsed.data);
   revalidatePath("/dashboard", "layout");
   return result.ok ? { ok: true } : { ok: false, error: t.refused[result.reason] };
 }

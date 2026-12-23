@@ -24,8 +24,12 @@ export const FURNITURE = [
 ] as const;
 export type Furniture = (typeof FURNITURE)[number];
 
-export type PetItem = Food | Clothing | Furniture;
-export const PET_ITEMS: readonly PetItem[] = [...FOODS, ...CLOTHES, ...FURNITURE];
+/** Paid for each time, with nothing to eat or keep: a new name for the pet. */
+export const SERVICES = ["rename"] as const;
+export type Service = (typeof SERVICES)[number];
+
+export type PetItem = Food | Clothing | Furniture | Service;
+export const PET_ITEMS: readonly PetItem[] = [...FOODS, ...CLOTHES, ...FURNITURE, ...SERVICES];
 
 const isIn = <T extends string>(list: readonly T[], v: unknown): v is T =>
   (list as readonly unknown[]).includes(v);
@@ -75,8 +79,9 @@ export const SNACKS_A_DAY = 3;
 // What is on sale, and for how much. The super admin decides on the Master data
 // page; it is stored as one JSON value in PortalSetting.
 //
-// An item starts unreleased: releasing late costs nobody anything, while one
-// sold by accident or at the wrong price has already taken a student's points.
+// Food, clothes and furniture start unreleased: releasing late costs nobody
+// anything, while one sold by accident or at the wrong price has already taken
+// a student's points.
 // Releasing is only about buying. What a student owns stays theirs to use,
 // whatever happens to the item afterwards.
 //
@@ -110,7 +115,11 @@ export const DEFAULT_PRICES: Record<PetItem, number> = {
   bookshelf: 600,
   desk: 800,
   bed: 1000,
+  rename: 500,
 };
+
+// The one thing on sale from the start, at a price the super admin asked for.
+const startsReleased = (item: PetItem) => item === "rename";
 
 export type PetPricing = {
   items: Record<PetItem, { released: boolean; price: number; discount: number }>;
@@ -137,7 +146,7 @@ export function parsePetPricing(stored: string | null | undefined): PetPricing {
       PET_ITEMS.map((item) => [
         item,
         {
-          released: saved.items?.[item]?.released === true,
+          released: typeof saved.items?.[item]?.released === "boolean" ? !!saved.items[item].released : startsReleased(item),
           price: whole(saved.items?.[item]?.price, MAX_PET_PRICE) ?? DEFAULT_PRICES[item],
           discount: whole(saved.items?.[item]?.discount, MAX_PET_DISCOUNT) ?? 0,
         },

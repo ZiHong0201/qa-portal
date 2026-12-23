@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { dayKey } from "@/lib/check-in";
 import { getStudentBalance } from "@/lib/points";
 import {
+  FOODS,
   PET_ITEMS_KEY,
   SNACKS_A_DAY,
   isFood,
@@ -37,7 +38,7 @@ export async function getPetThings(
       where: { studentId, keptItem: { not: null } },
       select: { item: true, inUse: true },
     }),
-    prisma.petPurchase.count({ where: { studentId, keptItem: null, day: dayKey() } }),
+    prisma.petPurchase.count({ where: { studentId, item: { in: [...FOODS] }, day: dayKey() } }),
   ]);
   return {
     owned: Object.fromEntries(kept.filter((k) => isPetItem(k.item)).map((k) => [k.item, { inUse: k.inUse }])),
@@ -45,7 +46,7 @@ export async function getPetThings(
   };
 }
 
-export type PetRefusal = "notReleased" | "noPet" | "owned" | "full" | "cannotAfford" | "priceChanged";
+export type PetRefusal = "notReleased" | "noPet" | "owned" | "full" | "cannotAfford" | "priceChanged" | "sameName";
 
 class PetRefused extends Error {
   constructor(readonly reason: PetRefusal) {
@@ -55,8 +56,9 @@ class PetRefused extends Error {
 
 /**
  * A student spending points on something for their pet. A snack is eaten there
- * and then, and leaves the pet happy for the day; anything else is theirs for
- * good and goes straight on, or into the room.
+ * and then, and leaves the pet happy for the day; a rename (which needs
+ * `newName`) changes its name; anything else is theirs for good and goes
+ * straight on, or into the room.
  *
  * `seen` is the price the student was shown: if it has gone up or down since,
  * they are asked again rather than charged something they did not agree to.
@@ -69,7 +71,8 @@ class PetRefused extends Error {
 export async function buyForPet(
   studentId: string,
   item: PetItem,
-  seen: number
+  seen: number,
+  newName?: string
 ): Promise<{ ok: true; cost: number } | { ok: false; reason: PetRefusal }> {
   const today = dayKey();
   const price = petPrice(await getPetPricing(), item, today);
@@ -77,6 +80,8 @@ export async function buyForPet(
   const { cost } = price;
   if (cost !== seen) return { ok: false, reason: "priceChanged" };
   const food = isFood(item);
+  const kept = !food && item !== "rename";
+  if (item === "rename" && !newName) throw new Error("A rename needs the new name");
 
   try {
     await prisma.$transaction(async (tx) => {
@@ -84,12 +89,15 @@ export async function buyForPet(
       if (!pet?.name) throw new PetRefused("noPet");
 
       await tx.petPurchase.create({
-        data: { studentId, item, cost, day: today, keptItem: food ? null : item, inUse: !food },
+        data: { studentId, item, cost, day: today, keptItem: kept ? item : null, inUse: kept },
       });
       if (food) {
-        const eaten = await tx.petPurchase.count({ where: { studentId, keptItem: null, day: today } });
+        const eaten = await tx.petPurchase.count({ where: { studentId, item: { in: [...FOODS] }, day: today } });
         if (eaten > SNACKS_A_DAY) throw new PetRefused("full");
         await tx.studyPet.update({ where: { ownerId: studentId }, data: { treatDay: today } });
+      } else if (item === "rename") {
+        if (newName === pet.name) throw new PetRefused("sameName");
+        await tx.studyPet.update({ where: { ownerId: studentId }, data: { name: newName } });
       } else {
         await takeOff(tx, studentId, item);
       }

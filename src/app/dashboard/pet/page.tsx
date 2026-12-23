@@ -96,7 +96,7 @@ export default async function PetPage() {
   const justHatched = hatchedRecently(row.hatchedAt);
 
   return (
-    <div className="mx-auto flex max-w-lg flex-col gap-4">
+    <div className="mx-auto flex max-w-lg flex-col gap-4 md:max-w-none">
       <PetHouse
         look={look}
         name={name}
@@ -105,35 +105,35 @@ export default async function PetPage() {
         owned={things.owned}
         snacksLeft={things.snacksLeft}
         justHatched={justHatched}
-      />
-
-      <section className="grid grid-cols-2 gap-4">
-        <div className="rounded-2xl border border-sky-100 bg-white p-5 shadow-sm">
-          <h2 className="text-sm font-semibold text-gray-500">{t.todayGoal}</h2>
-          <p className="mt-1 text-xl font-bold text-sky-950">
-            {todayCount >= DAILY_GOAL ? t.goalDone : t.todayOf(todayCount, DAILY_GOAL)}
-          </p>
-          <div className="mt-2 flex gap-1.5" aria-hidden>
-            {Array.from({ length: DAILY_GOAL }, (_, i) => (
-              <span
-                key={i}
-                className={`h-2 flex-1 rounded-full ${i < todayCount ? "bg-emerald-500" : "bg-gray-200"}`}
-              />
-            ))}
+      >
+        <section className="grid grid-cols-2 gap-4">
+          <div className="rounded-2xl border border-sky-100 bg-white p-5 shadow-sm">
+            <h2 className="text-sm font-semibold text-gray-500">{t.todayGoal}</h2>
+            <p className="mt-1 text-xl font-bold text-sky-950">
+              {todayCount >= DAILY_GOAL ? t.goalDone : t.todayOf(todayCount, DAILY_GOAL)}
+            </p>
+            <div className="mt-2 flex gap-1.5" aria-hidden>
+              {Array.from({ length: DAILY_GOAL }, (_, i) => (
+                <span
+                  key={i}
+                  className={`h-2 flex-1 rounded-full ${i < todayCount ? "bg-emerald-500" : "bg-gray-200"}`}
+                />
+              ))}
+            </div>
           </div>
-        </div>
-        <div className="rounded-2xl border border-sky-100 bg-white p-5 shadow-sm">
-          <h2 className="text-sm font-semibold text-gray-500">{t.streak}</h2>
-          <p className="mt-1 text-xl font-bold text-sky-950">
-            {streak > 0 && "🔥 "}
-            {t.streakDays(streak)}
-          </p>
-        </div>
-        <div className="col-span-2 flex items-baseline justify-between gap-3 rounded-2xl border border-sky-100 bg-white px-5 py-4 shadow-sm">
-          <h2 className="text-sm font-semibold text-gray-500">{t.growth}</h2>
-          <p className="font-bold text-sky-950">{t.growthTotal(row.growth)}</p>
-        </div>
-      </section>
+          <div className="rounded-2xl border border-sky-100 bg-white p-5 shadow-sm">
+            <h2 className="text-sm font-semibold text-gray-500">{t.streak}</h2>
+            <p className="mt-1 text-xl font-bold text-sky-950">
+              {streak > 0 && "🔥 "}
+              {t.streakDays(streak)}
+            </p>
+          </div>
+          <div className="col-span-2 flex items-baseline justify-between gap-3 rounded-2xl border border-sky-100 bg-white px-5 py-4 shadow-sm">
+            <h2 className="text-sm font-semibold text-gray-500">{t.growth}</h2>
+            <p className="font-bold text-sky-950">{t.growthTotal(row.growth)}</p>
+          </div>
+        </section>
+      </PetHouse>
 
       {todayCount >= DAILY_GROWTH_CAP && (
         <p className="rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-900">{t.capReached}</p>

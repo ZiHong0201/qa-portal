@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useState, useTransition, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useRef, useState, useTransition, type CSSProperties, type ReactNode } from "react";
 import { EatingPet, PetArt } from "@/components/pet-art";
-import { buyPetItem, setPetItemInUse, type PetHouseResult } from "@/lib/actions/study-pet";
+import { buyPetItem, renamePet, setPetItemInUse, type PetHouseResult } from "@/lib/actions/study-pet";
 import {
   CLOTHES,
   FOODS,
@@ -17,7 +17,7 @@ import {
   type PetItem,
   type PetPrice,
 } from "@/lib/pet-house";
-import type { PetLook } from "@/lib/study-pet";
+import { PET_NAME_MAX_LENGTH, type PetLook } from "@/lib/study-pet";
 import { petText as t } from "@/lib/text/pet";
 
 type Doing = { what: "hug" | "ball" } | { what: "eat"; food: Food };
@@ -37,8 +37,12 @@ const at = ({ x, y, w, h }: { x: number; y: number; w: number; h: number }): CSS
 
 /**
  * The pet at home: its room with whatever furniture the student has bought,
- * and below it the things to do - play, and spend points on snacks, clothes
+ * and the things to do - play, and spend points on snacks, clothes
  * and furniture. Playing is free and only for fun; nothing here grows the pet.
+ *
+ * The two sit side by side, the pet staying put while the shop scrolls, so a
+ * student sees what they bought. A phone has no room for that: there the shop
+ * is under the pet, and buying something brings the pet back into view.
  */
 export function PetHouse({
   look,
@@ -48,6 +52,7 @@ export function PetHouse({
   owned,
   snacksLeft,
   justHatched,
+  children,
 }: {
   look: PetLook;
   name: string;
@@ -57,7 +62,10 @@ export function PetHouse({
   owned: Partial<Record<PetItem, { inUse: boolean }>>;
   snacksLeft: number;
   justHatched: boolean;
+  /** Goes under the pet, or after the shop on a phone. */
+  children: ReactNode;
 }) {
+  const room = useRef<HTMLDivElement>(null);
   const [doing, setDoing] = useState<Doing | null>(null);
   const [tab, setTab] = useState<(typeof TABS)[number]>("play");
   const [asking, setAsking] = useState<PetItem | null>(null);
@@ -77,8 +85,10 @@ export function PetHouse({
     startTransition(async () => {
       const result = await action();
       setAsking(null);
-      if (!result.ok) setError(result.error);
-      else if (isFood(item)) setDoing({ what: "eat", food: item });
+      if (!result.ok) return setError(result.error);
+      if (isFood(item)) setDoing({ what: "eat", food: item });
+      // Does nothing when the pet is already in view.
+      room.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
     });
   }
 
@@ -133,62 +143,67 @@ export function PetHouse({
   };
 
   return (
-    <>
-      <section className="overflow-hidden rounded-2xl border border-sky-100 bg-white text-center shadow-sm">
-        <div className="relative w-full overflow-hidden" style={{ aspectRatio: `${ROOM.width} / ${ROOM.height}` }}>
-          <Piece name="room" style={{ inset: 0, width: "100%", height: "100%" }} />
-          {FURNITURE.filter((f) => owned[f]?.inUse).map((f) => (
-            <Piece key={f} name={f} style={at(PLACES[f])} />
-          ))}
-          <div className={`absolute ${justHatched ? "animate-pet-hatch" : ""}`} style={at(PET_PLACE)}>
-            {doing?.what === "eat" ? (
-              <EatingPet look={look} food={doing.food} className="h-full w-full" />
-            ) : (
-              <div className={`h-full w-full ${doing?.what === "hug" ? "pet-hug" : doing?.what === "ball" ? "pet-header" : ""}`}>
-                <PetArt
-                  look={doing ? { ...look, mood: "happy" } : look}
-                  still={!!doing}
-                  className="h-full w-full"
-                  title={`${name}, your ${t.elements[look.element].name} pet`}
-                />
-              </div>
+    <div className="flex flex-col gap-4 md:grid md:grid-cols-[4fr_5fr] md:items-start">
+      {/* On a phone this wrapper steps aside, so the shop can come before the children. */}
+      <div className="contents md:sticky md:top-20 md:flex md:flex-col md:gap-4">
+        <section className="overflow-hidden rounded-2xl border border-sky-100 bg-white text-center shadow-sm">
+          <div ref={room} className="relative w-full scroll-mt-20 overflow-hidden" style={{ aspectRatio: `${ROOM.width} / ${ROOM.height}` }}>
+            <Piece name="room" style={{ inset: 0, width: "100%", height: "100%" }} />
+            {FURNITURE.filter((f) => owned[f]?.inUse).map((f) => (
+              <Piece key={f} name={f} style={at(PLACES[f])} />
+            ))}
+            <div className={`absolute ${justHatched ? "animate-pet-hatch" : ""}`} style={at(PET_PLACE)}>
+              {doing?.what === "eat" ? (
+                <EatingPet look={look} food={doing.food} className="h-full w-full" />
+              ) : (
+                <div className={`h-full w-full ${doing?.what === "hug" ? "pet-hug" : doing?.what === "ball" ? "pet-header" : ""}`}>
+                  <PetArt
+                    look={doing ? { ...look, mood: "happy" } : look}
+                    still={!!doing}
+                    className="h-full w-full"
+                    title={`${name}, your ${t.elements[look.element].name} pet`}
+                  />
+                </div>
+              )}
+            </div>
+            {doing?.what === "hug" &&
+              [
+                [68, 72, 0],
+                [108, 66, 0.35],
+                [88, 56, 0.7],
+                [62, 60, 1.05],
+                [114, 78, 1.2],
+              ].map(([x, y, delay]) => (
+                <span key={x} className="pet-heart absolute" style={{ ...at({ x, y, w: 11, h: 10 }), animationDelay: `${delay}s` }}>
+                  <Piece name="heart" style={{ inset: 0, width: "100%", height: "100%" }} />
+                </span>
+              ))}
+            {doing?.what === "ball" && (
+              <span className="pet-ball-across absolute" style={at({ x: 122, y: 106, w: 16, h: 16 })}>
+                <span className="pet-ball-up absolute inset-0">
+                  <Piece name="ball" style={{ inset: 0, width: "100%", height: "100%" }} />
+                </span>
+              </span>
             )}
           </div>
-          {doing?.what === "hug" &&
-            [
-              [68, 72, 0],
-              [108, 66, 0.35],
-              [88, 56, 0.7],
-              [62, 60, 1.05],
-              [114, 78, 1.2],
-            ].map(([x, y, delay]) => (
-              <span key={x} className="pet-heart absolute" style={{ ...at({ x, y, w: 11, h: 10 }), animationDelay: `${delay}s` }}>
-                <Piece name="heart" style={{ inset: 0, width: "100%", height: "100%" }} />
-              </span>
-            ))}
-          {doing?.what === "ball" && (
-            <span className="pet-ball-across absolute" style={at({ x: 122, y: 106, w: 16, h: 16 })}>
-              <span className="pet-ball-up absolute inset-0">
-                <Piece name="ball" style={{ inset: 0, width: "100%", height: "100%" }} />
-              </span>
-            </span>
-          )}
-        </div>
-        <div className="p-5">
-          <h1 className="text-2xl font-bold text-sky-950">
-            {name}
-            {look.rare && (
-              <span className="ml-2 inline-block rounded-full bg-amber-100 px-2 py-0.5 align-middle text-xs font-semibold text-amber-800">
-                ✦ {t.rare}
-              </span>
-            )}
-          </h1>
-          <p className="text-sm text-gray-500">{t.elements[look.element].name}</p>
-          <p className="mt-2 text-sky-900" aria-live="polite">
-            {says}
-          </p>
-        </div>
-      </section>
+          <div className="p-5">
+            <h1 className="text-2xl font-bold text-sky-950">
+              {name}
+              {look.rare && (
+                <span className="ml-2 inline-block rounded-full bg-amber-100 px-2 py-0.5 align-middle text-xs font-semibold text-amber-800">
+                  ✦ {t.rare}
+                </span>
+              )}
+            </h1>
+            <p className="text-sm text-gray-500">{t.elements[look.element].name}</p>
+            {prices.rename && <Rename key={name} name={name} price={prices.rename} balance={balance} />}
+            <p className="mt-2 text-sky-900" aria-live="polite">
+              {says}
+            </p>
+          </div>
+        </section>
+        <div className="order-last md:order-none">{children}</div>
+      </div>
 
       <section className="rounded-2xl border border-sky-100 bg-white p-5 shadow-sm">
         <div className="flex flex-wrap items-center justify-between gap-3">
@@ -293,7 +308,69 @@ export function PetHouse({
           </>
         )}
       </section>
-    </>
+    </div>
+  );
+}
+
+/**
+ * Under the pet's name: a small button that opens a box for a new one. Keyed by
+ * the name where it is used, so it closes itself once the new name arrives.
+ */
+function Rename({ name, price, balance }: { name: string; price: PetPrice; balance: number }) {
+  const [open, setOpen] = useState(false);
+  const [value, setValue] = useState(name);
+  const [error, setError] = useState<string | null>(null);
+  const [pending, startTransition] = useTransition();
+  const typed = value.trim();
+  const short = price.cost - balance;
+
+  if (!open) {
+    return (
+      <button type="button" onClick={() => setOpen(true)} className="mt-1 text-sm font-medium text-sky-700 hover:underline">
+        ✏️ {t.rename}
+      </button>
+    );
+  }
+  return (
+    <form
+      onSubmit={(e) => {
+        e.preventDefault();
+        setError(null);
+        startTransition(async () => {
+          const result = await renamePet(typed, price.cost);
+          if (!result.ok) setError(result.error);
+        });
+      }}
+      className="mx-auto mt-3 flex max-w-xs flex-col gap-2"
+    >
+      <input
+        value={value}
+        onChange={(e) => setValue(e.target.value)}
+        maxLength={PET_NAME_MAX_LENGTH}
+        aria-label={t.renameLabel(name)}
+        autoFocus
+        className="w-full rounded-lg border border-sky-200 px-3 py-2 text-center text-sky-950"
+      />
+      {(price.was != null || short > 0) && (
+        <p className="text-xs text-gray-500">
+          {price.was != null && <s>{t.points(price.was)}</s>} {t.points(price.cost)}{" "}
+          {price.was != null && <span className="font-bold text-rose-700">{t.off(price.discount)}</span>}
+        </p>
+      )}
+      {error && (
+        <p role="alert" className="rounded-lg bg-rose-50 px-3 py-2 text-sm text-rose-800">
+          {error}
+        </p>
+      )}
+      <span className="grid grid-cols-[2fr_1fr] gap-2">
+        <Button tight primary submit disabled={pending || short > 0 || !typed || typed === name}>
+          {pending ? t.renaming : short > 0 ? t.needMore(short) : t.renameFor(price.cost === 0 ? t.free : t.points(price.cost))}
+        </Button>
+        <Button tight disabled={pending} onClick={() => setOpen(false)}>
+          {t.keepName}
+        </Button>
+      </span>
+    </form>
   );
 }
 
@@ -318,7 +395,7 @@ function Picture({ src, strip }: { src: string; strip?: boolean }) {
 }
 
 function Shelf({ children }: { children: ReactNode }) {
-  return <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">{children}</ul>;
+  return <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-2 lg:grid-cols-3">{children}</ul>;
 }
 
 function Card({
@@ -356,6 +433,7 @@ function Card({
 function Button({
   primary,
   tight,
+  submit,
   disabled,
   onClick,
   children,
@@ -363,13 +441,15 @@ function Button({
   primary?: boolean;
   /** One of a pair, sharing a row. */
   tight?: boolean;
+  /** Sends the form it is in. */
+  submit?: boolean;
   disabled?: boolean;
   onClick?: () => void;
   children: ReactNode;
 }) {
   return (
     <button
-      type="button"
+      type={submit ? "submit" : "button"}
       disabled={disabled}
       onClick={onClick}
       className={`w-full rounded-lg py-1.5 text-sm font-semibold disabled:cursor-not-allowed disabled:bg-gray-100 disabled:text-gray-500 ${
