@@ -1,0 +1,1506 @@
+{
+  "bot": "science",
+  "chapter": "Form 3|7",
+  "questions": [
+    {
+      "id": "001",
+      "source": "eae4fddf-dfdc-4c80-822f-c49fed3f3cd5",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "In science, when is work done?",
+      "choices": [
+        "When a force moves an object in the direction of the force",
+        "Whenever a force acts, even if the object stays still",
+        "Whenever energy is stored inside an object at rest",
+        "Whenever an object is kept at rest for a long time"
+      ],
+      "answer": "A",
+      "explanation": "Work is done only when a force makes an object move through a distance in the direction of the force.",
+      "diagram": false
+    },
+    {
+      "id": "002",
+      "source": "eae4fddf-dfdc-4c80-822f-c49fed3f3cd5",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "Which situation shows NO work being done?",
+      "choices": [
+        "A woman pushing a pram up a sloping ramp",
+        "A boy holding a heavy bag still at a bus stop",
+        "A man pulling a loaded cart along a road",
+        "A girl lifting a heavy bag onto a high shelf"
+      ],
+      "answer": "B",
+      "explanation": "The bag does not move, so no work is done on it even though the boy feels tired. In the other cases a force moves an object.",
+      "diagram": false
+    },
+    {
+      "id": "003",
+      "source": "eae4fddf-dfdc-4c80-822f-c49fed3f3cd5",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "A weightlifter lifts a barbell and then holds it still above his head for 3 s. How much work is done on the barbell during these 3 s?",
+      "choices": [
+        "Zero, because the barbell does not move",
+        "The same as the work done in lifting it",
+        "A large amount, because the force is large",
+        "Three times the work done in lifting it"
+      ],
+      "answer": "A",
+      "explanation": "Work = force × distance. While the barbell is held still the distance moved is zero, so the work done is zero.",
+      "diagram": false
+    },
+    {
+      "id": "004",
+      "source": "eae4fddf-dfdc-4c80-822f-c49fed3f3cd5",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "A waiter carries a tray at a constant height while walking across a level floor. Why does the upward force of his hand do no work on the tray?",
+      "choices": [
+        "The tray is too light to need any energy to carry it",
+        "The waiter is walking at a steady speed across the floor",
+        "The floor is level and smooth, so there is no friction",
+        "The tray does not move in the direction of the upward force"
+      ],
+      "answer": "D",
+      "explanation": "Work is done only when the object moves in the direction of the force. The force is upwards but the tray moves sideways.",
+      "diagram": false
+    },
+    {
+      "id": "005",
+      "source": "d90e7ab5-ae67-49b5-8036-88ba0b19a561",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "What is meant by 1 joule of work?",
+      "choices": [
+        "A force of 1 N acts on an object for a time of 1 s",
+        "A force of 1 N moves an object 1 m in the direction of the force",
+        "A mass of 1 kg is lifted through a height of 1 m",
+        "A force of 1 N acts on an object of mass 1 kg"
+      ],
+      "answer": "B",
+      "explanation": "Work = force × distance, so 1 J = 1 N × 1 m. Lifting 1 kg through 1 m needs about 10 J.",
+      "diagram": false
+    },
+    {
+      "id": "006",
+      "source": "d90e7ab5-ae67-49b5-8036-88ba0b19a561",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "The diagram shows Irfan pushing his broken car to a workshop.\n\nHe pushes the car with a steady force of 300 N through the distance marked. How much work does he do?",
+      "choices": [
+        "60 J",
+        "305 J",
+        "1 500 J",
+        "3 000 J"
+      ],
+      "answer": "C",
+      "explanation": "Work = force × distance = 300 N × 5 m = 1 500 J.",
+      "diagram": true
+    },
+    {
+      "id": "007",
+      "source": "d90e7ab5-ae67-49b5-8036-88ba0b19a561",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "The diagram shows Irfan pushing his broken car through the distance marked.\n\nHe uses a force of 250 N and takes 10 s. What is his power?",
+      "choices": [
+        "1 250 W",
+        "125 W",
+        "12 500 W",
+        "25 W"
+      ],
+      "answer": "B",
+      "explanation": "Work = 250 N × 5 m = 1 250 J. Power = work ÷ time = 1 250 J ÷ 10 s = 125 W.",
+      "diagram": true
+    },
+    {
+      "id": "008",
+      "source": "77626243-be14-4ab0-a874-7e3130f33a47",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "The diagram shows Irfan pushing his car through the distance marked.\n\nThe work done is 1 750 J. What force does Irfan use?",
+      "choices": [
+        "8 750 N",
+        "1 745 N",
+        "35 N",
+        "350 N"
+      ],
+      "answer": "D",
+      "explanation": "Force = work ÷ distance = 1 750 J ÷ 5 m = 350 N.",
+      "diagram": true
+    },
+    {
+      "id": "009",
+      "source": "77626243-be14-4ab0-a874-7e3130f33a47",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "The diagram shows Irfan pushing his car so that it starts to move.\n\nWhat is the main energy change?",
+      "choices": [
+        "Gravitational potential energy of the car → kinetic energy",
+        "Kinetic energy of the car → chemical energy in Irfan's body",
+        "Elastic potential energy of the car → kinetic energy of the car",
+        "Chemical energy in Irfan's body → kinetic energy of the car"
+      ],
+      "answer": "D",
+      "explanation": "Irfan does work on the car. Chemical energy from his food is transferred to the car as kinetic energy.",
+      "diagram": true
+    },
+    {
+      "id": "010",
+      "source": "d90e7ab5-ae67-49b5-8036-88ba0b19a561",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "A force of 40 N pushes a box 50 cm across a table. How much work is done?",
+      "choices": [
+        "90 J",
+        "0.8 J",
+        "20 J",
+        "2 000 J"
+      ],
+      "answer": "C",
+      "explanation": "Change the distance to metres: 50 cm = 0.5 m. Work = 40 N × 0.5 m = 20 J.",
+      "diagram": false
+    },
+    {
+      "id": "011",
+      "source": "16024185-8a5f-40bc-9fc8-0fd56e54b626",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "A worker lifts a bag of cement of mass 8 kg onto a platform 1.5 m high. How much work is done against gravity? [g = 10 m s⁻²]",
+      "choices": [
+        "120 J",
+        "53 J",
+        "80 J",
+        "12 J"
+      ],
+      "answer": "A",
+      "explanation": "Weight = 8 kg × 10 = 80 N. Work = weight × height = 80 N × 1.5 m = 120 J.",
+      "diagram": false
+    },
+    {
+      "id": "012",
+      "source": "d90d964c-e783-46db-95f3-a7662ee7a0a2",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "450 J of work is done in pulling a crate 15 m along a floor. What force is used?",
+      "choices": [
+        "6 750 N",
+        "30 N",
+        "3 N",
+        "465 N"
+      ],
+      "answer": "B",
+      "explanation": "Force = work ÷ distance = 450 J ÷ 15 m = 30 N.",
+      "diagram": false
+    },
+    {
+      "id": "013",
+      "source": "c10ff8ca-c6cb-4e87-8cbe-39020af86b89",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "Four workers push crates along a floor.\n\nWorker W: force 20 N, distance 6 m\nWorker X: force 15 N, distance 10 m\nWorker Y: force 40 N, distance 2 m\nWorker Z: force 25 N, distance 5 m\n\nWho does the most work?",
+      "choices": [
+        "Worker W",
+        "Worker Y",
+        "Worker X",
+        "Worker Z"
+      ],
+      "answer": "C",
+      "explanation": "Work = force × distance. W: 120 J, X: 150 J, Y: 80 J, Z: 125 J. Worker X does the most work even though his force is the smallest.",
+      "diagram": false
+    },
+    {
+      "id": "014",
+      "source": "99f9a175-646a-49ca-a267-fd64b2bac29f",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "Aina has a weight of 450 N and Bala has a weight of 600 N. Both climb the same staircase, which is 4 m high. Which statement is correct?",
+      "choices": [
+        "Both of them do 1 800 J of work",
+        "Bala does 600 J more work than Aina",
+        "Aina does 600 J more work than Bala",
+        "Both of them do 2 400 J of work"
+      ],
+      "answer": "B",
+      "explanation": "Work = weight × height. Aina: 450 N × 4 m = 1 800 J. Bala: 600 N × 4 m = 2 400 J. The difference is 600 J.",
+      "diagram": false
+    },
+    {
+      "id": "015",
+      "source": "16024185-8a5f-40bc-9fc8-0fd56e54b626",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "A boy of mass 40 kg carries a bag of mass 5 kg up stairs 6 m high. What is the total work done against gravity? [g = 10 m s⁻²]",
+      "choices": [
+        "2 700 J",
+        "300 J",
+        "2 400 J",
+        "270 J"
+      ],
+      "answer": "A",
+      "explanation": "Total weight = (40 + 5) kg × 10 = 450 N. Work = 450 N × 6 m = 2 700 J.",
+      "diagram": false
+    },
+    {
+      "id": "016",
+      "source": "04a724c6-2a9e-42eb-93b4-af9a039b53ab",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "The diagram shows Mary rowing a boat with the force shown.\n\nHow much work is done when the boat moves 12 m?",
+      "choices": [
+        "600 J",
+        "38 J",
+        "62 J",
+        "4.2 J"
+      ],
+      "answer": "A",
+      "explanation": "Work = force × distance = 50 N × 12 m = 600 J.",
+      "diagram": true
+    },
+    {
+      "id": "017",
+      "source": "04a724c6-2a9e-42eb-93b4-af9a039b53ab",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "The diagram shows Mary rowing a boat with the force shown.\n\nThe boat moves 20 m in 40 s. What is Mary's power?",
+      "choices": [
+        "100 W",
+        "2.5 W",
+        "1 000 W",
+        "25 W"
+      ],
+      "answer": "D",
+      "explanation": "Work = 50 N × 20 m = 1 000 J. Power = 1 000 J ÷ 40 s = 25 W.",
+      "diagram": true
+    },
+    {
+      "id": "018",
+      "source": "04a724c6-2a9e-42eb-93b4-af9a039b53ab",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "The diagram shows Mary rowing a boat with the force shown.\n\nShe keeps the same force but rows the boat twice as far. What happens to the work done?",
+      "choices": [
+        "It becomes four times as much",
+        "It is halved",
+        "It is doubled",
+        "It stays the same"
+      ],
+      "answer": "C",
+      "explanation": "Work = force × distance. With the same force, twice the distance means twice the work.",
+      "diagram": true
+    },
+    {
+      "id": "019",
+      "source": "a57505cf-2227-4cc4-affb-8d97d3af51e5",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "What is power?",
+      "choices": [
+        "The energy stored in an object",
+        "The total work done by a force",
+        "The force needed to move an object",
+        "The rate at which work is done"
+      ],
+      "answer": "D",
+      "explanation": "Power is the rate of doing work: power = work ÷ time.",
+      "diagram": false
+    },
+    {
+      "id": "020",
+      "source": "a57505cf-2227-4cc4-affb-8d97d3af51e5",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "Which of the following is equal to 1 watt?",
+      "choices": [
+        "1 joule of work done in 1 hour",
+        "1 joule of work done in 1 second",
+        "1 newton moved through 1 metre",
+        "1 newton acting for 1 second"
+      ],
+      "answer": "B",
+      "explanation": "Power = work ÷ time, so 1 W = 1 J ÷ 1 s = 1 J s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "021",
+      "source": "a57505cf-2227-4cc4-affb-8d97d3af51e5",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "An engine is rated at 2 horsepower. What is its power in watts? [1 hp = 746 W]",
+      "choices": [
+        "373 W",
+        "748 W",
+        "1 492 W",
+        "2 746 W"
+      ],
+      "answer": "C",
+      "explanation": "2 hp = 2 × 746 W = 1 492 W.",
+      "diagram": false
+    },
+    {
+      "id": "022",
+      "source": "48637a78-37cc-4138-8ce6-ebcaa99b87bb",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "An electric motor lifts a load of 400 N through a height of 6 m in 8 s. What is the power of the motor?",
+      "choices": [
+        "2 400 W",
+        "300 W",
+        "50 W",
+        "19 200 W"
+      ],
+      "answer": "B",
+      "explanation": "Work = 400 N × 6 m = 2 400 J. Power = 2 400 J ÷ 8 s = 300 W.",
+      "diagram": false
+    },
+    {
+      "id": "023",
+      "source": "9bd94efa-1240-42e3-8451-80314cc8ef43",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "A pump with a power of 500 W has to do 6 000 J of work. How long does it take?",
+      "choices": [
+        "12 s",
+        "120 s",
+        "30 s",
+        "83 s"
+      ],
+      "answer": "A",
+      "explanation": "Time = work ÷ power = 6 000 J ÷ 500 W = 12 s.",
+      "diagram": false
+    },
+    {
+      "id": "024",
+      "source": "8ed33b94-4533-46e5-ab5f-e1f048d265c5",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "A cyclist produces a steady power of 60 W for 2 minutes. How much work does the cyclist do?",
+      "choices": [
+        "30 J",
+        "120 J",
+        "3 600 J",
+        "7 200 J"
+      ],
+      "answer": "D",
+      "explanation": "Time = 2 × 60 s = 120 s. Work = power × time = 60 W × 120 s = 7 200 J.",
+      "diagram": false
+    },
+    {
+      "id": "025",
+      "source": "9bd94efa-1240-42e3-8451-80314cc8ef43",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "A student of mass 45 kg runs up a staircase 4 m high in 6 s. What is the student's power? [g = 10 m s⁻²]",
+      "choices": [
+        "300 W",
+        "1 800 W",
+        "30 W",
+        "270 W"
+      ],
+      "answer": "A",
+      "explanation": "Work = weight × height = (45 × 10) N × 4 m = 1 800 J. Power = 1 800 J ÷ 6 s = 300 W.",
+      "diagram": false
+    },
+    {
+      "id": "026",
+      "source": "8ed33b94-4533-46e5-ab5f-e1f048d265c5",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "Crane A lifts a load to a roof in 10 s. Crane B lifts an identical load to the same roof in 20 s. Which statement is correct?",
+      "choices": [
+        "Both do the same work, but A has twice the power of B",
+        "Both do the same work and both have the same power",
+        "B does twice the work of A, but B has half the power",
+        "A does twice the work of B, but both have the same power"
+      ],
+      "answer": "A",
+      "explanation": "The load and height are the same, so the work is the same. A does it in half the time, so its power is twice as large.",
+      "diagram": false
+    },
+    {
+      "id": "027",
+      "source": "8ed33b94-4533-46e5-ab5f-e1f048d265c5",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "Four machines are tested.\n\nMachine P: 900 J of work in 30 s\nMachine Q: 800 J of work in 20 s\nMachine R: 1 500 J of work in 60 s\nMachine S: 350 J of work in 10 s\n\nWhich machine has the greatest power?",
+      "choices": [
+        "Machine S",
+        "Machine R",
+        "Machine Q",
+        "Machine P"
+      ],
+      "answer": "C",
+      "explanation": "Power = work ÷ time. P: 30 W, Q: 40 W, R: 25 W, S: 35 W. Machine R does the most work but is the least powerful.",
+      "diagram": false
+    },
+    {
+      "id": "028",
+      "source": "9bd94efa-1240-42e3-8451-80314cc8ef43",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "A student wants to find her own power when she runs up a staircase. Which measurements does she need?",
+      "choices": [
+        "Her weight, the length of the handrail and her running speed",
+        "Her weight, the vertical height of the stairs and the time taken",
+        "Her mass, the width of each step and the time she has taken",
+        "Her height, the number of steps and the time she has taken"
+      ],
+      "answer": "B",
+      "explanation": "Power = (weight × vertical height) ÷ time. The work is done against gravity, so the vertical height is used, not the length of the stairs.",
+      "diagram": false
+    },
+    {
+      "id": "029",
+      "source": "8ed33b94-4533-46e5-ab5f-e1f048d265c5",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "What is energy?",
+      "choices": [
+        "The rate of doing work",
+        "A push or pull on an object",
+        "The amount of matter in an object",
+        "The ability to do work"
+      ],
+      "answer": "D",
+      "explanation": "Energy is the ability to do work. It has the same unit as work, the joule (J).",
+      "diagram": false
+    },
+    {
+      "id": "030",
+      "source": "48637a78-37cc-4138-8ce6-ebcaa99b87bb",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "The diagram shows Mazlan exercising on a machine in a gym.\n\nHe pulls the bar down through 0.6 m with a force of 250 N. How much work does he do in one pull?",
+      "choices": [
+        "150 J",
+        "1 500 J",
+        "417 J",
+        "15 J"
+      ],
+      "answer": "A",
+      "explanation": "Work = force × distance = 250 N × 0.6 m = 150 J.",
+      "diagram": true
+    },
+    {
+      "id": "031",
+      "source": "48637a78-37cc-4138-8ce6-ebcaa99b87bb",
+      "topic": "7.1 Work, Energy and Power",
+      "question": "The diagram shows Mazlan exercising on a machine in a gym.\n\nEach pull needs 150 J of work. He does 20 pulls in 60 s. What is his average power?",
+      "choices": [
+        "50 W",
+        "3 000 W",
+        "150 W",
+        "7.5 W"
+      ],
+      "answer": "A",
+      "explanation": "Total work = 20 × 150 J = 3 000 J. Power = 3 000 J ÷ 60 s = 50 W.",
+      "diagram": true
+    },
+    {
+      "id": "032",
+      "source": "aea3634a-5433-43b8-981d-2d03de3cdd54",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "Which object has gravitational potential energy relative to the ground?",
+      "choices": [
+        "A durian hanging from a high branch",
+        "A coin lying flat on the ground",
+        "A ball lying on a football field",
+        "A car parked on a level road"
+      ],
+      "answer": "A",
+      "explanation": "An object has gravitational potential energy when it is at a height above the ground. Only the durian is raised above the ground.",
+      "diagram": false
+    },
+    {
+      "id": "033",
+      "source": "2a682d99-8696-44e5-abcb-4de0301bddc5",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "A crane lifts a load. Which pair of changes would both increase the gravitational potential energy gained by the load?",
+      "choices": [
+        "A heavier load and a greater height",
+        "A faster lift and a shorter time",
+        "A heavier load and a smaller height",
+        "A lighter load and a greater height"
+      ],
+      "answer": "A",
+      "explanation": "Gravitational potential energy = mgh. It increases with mass and with height. The time taken does not affect it.",
+      "diagram": false
+    },
+    {
+      "id": "034",
+      "source": "2a682d99-8696-44e5-abcb-4de0301bddc5",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "A flowerpot of mass 5 kg on a balcony has 150 J of gravitational potential energy. How high is the balcony above the ground? [g = 10 m s⁻²]",
+      "choices": [
+        "750 m",
+        "0.3 m",
+        "3 m",
+        "30 m"
+      ],
+      "answer": "C",
+      "explanation": "h = energy ÷ (mg) = 150 ÷ (5 × 10) = 3 m.",
+      "diagram": false
+    },
+    {
+      "id": "035",
+      "source": "a0861d96-64f3-472d-869d-c98c93afe345",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "A monkey sitting 8 m up a tree has 400 J of gravitational potential energy. What is the mass of the monkey? [g = 10 m s⁻²]",
+      "choices": [
+        "50 kg",
+        "5 kg",
+        "32 kg",
+        "0.5 kg"
+      ],
+      "answer": "B",
+      "explanation": "m = energy ÷ (gh) = 400 ÷ (10 × 8) = 5 kg.",
+      "diagram": false
+    },
+    {
+      "id": "036",
+      "source": "a0861d96-64f3-472d-869d-c98c93afe345",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "Four objects are placed at different heights above the ground.\n\nBrick: 2 kg at 6 m\nPot: 5 kg at 2 m\nBox: 8 kg at 1 m\nBag: 3 kg at 3 m\n\nWhich object has the most gravitational potential energy?",
+      "choices": [
+        "The box",
+        "The pot",
+        "The bag",
+        "The brick"
+      ],
+      "answer": "D",
+      "explanation": "Energy = mgh. Brick: 120 J, pot: 100 J, box: 80 J, bag: 90 J. The brick is not the heaviest, but mass × height is greatest for it.",
+      "diagram": false
+    },
+    {
+      "id": "037",
+      "source": "aea3634a-5433-43b8-981d-2d03de3cdd54",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "An astronaut on the Moon lifts a rock of mass 10 kg through a height of 2 m. How much gravitational potential energy does the rock gain? [g on the Moon = 1.6 m s⁻²]",
+      "choices": [
+        "16 J",
+        "32 J",
+        "200 J",
+        "20 J"
+      ],
+      "answer": "B",
+      "explanation": "Energy = mgh = 10 × 1.6 × 2 = 32 J. On Earth the same lift would need 200 J because g is larger.",
+      "diagram": false
+    },
+    {
+      "id": "038",
+      "source": "2a682d99-8696-44e5-abcb-4de0301bddc5",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows four books stacked on a table.\n\nEach book has a mass of 0.5 kg. What is the total gravitational potential energy of the books on the table, relative to the floor? [g = 10 m s⁻²]",
+      "choices": [
+        "20 J",
+        "1.6 J",
+        "16 J",
+        "4 J"
+      ],
+      "answer": "C",
+      "explanation": "Total mass = 4 × 0.5 kg = 2 kg. Energy = mgh = 2 × 10 × 0.8 = 16 J.",
+      "diagram": true
+    },
+    {
+      "id": "039",
+      "source": "2a682d99-8696-44e5-abcb-4de0301bddc5",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows books on a table.\n\nA book of mass 0.25 kg is lifted from the floor onto the table top. How much work is done on the book? [g = 10 m s⁻²]",
+      "choices": [
+        "2 J",
+        "20 J",
+        "2.5 J",
+        "0.2 J"
+      ],
+      "answer": "A",
+      "explanation": "Work = weight × height = (0.25 × 10) N × 0.8 m = 2 J. This is the gravitational potential energy the book gains.",
+      "diagram": true
+    },
+    {
+      "id": "040",
+      "source": "2a682d99-8696-44e5-abcb-4de0301bddc5",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows books on a table.\n\nOne book slides off the edge of the table and falls to the floor. Ignoring air resistance, what is its speed just before it hits the floor? [g = 10 m s⁻²]",
+      "choices": [
+        "4 m s⁻¹",
+        "16 m s⁻¹",
+        "8 m s⁻¹",
+        "2 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "mgh = ½mv², so v² = 2gh = 2 × 10 × 0.8 = 16 and v = 4 m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "041",
+      "source": "a0861d96-64f3-472d-869d-c98c93afe345",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows two coconut trees, P and Q.\n\nA coconut of mass 2 kg hangs on tree P at the height shown. What is its gravitational potential energy? [g = 10 m s⁻²]",
+      "choices": [
+        "110 J",
+        "11 J",
+        "27.5 J",
+        "100 J"
+      ],
+      "answer": "A",
+      "explanation": "Energy = mgh = 2 × 10 × 5.5 = 110 J.",
+      "diagram": true
+    },
+    {
+      "id": "042",
+      "source": "a0861d96-64f3-472d-869d-c98c93afe345",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows two coconut trees, P and Q.\n\nCoconuts of equal mass hang on both trees. Which statement is correct?",
+      "choices": [
+        "The coconut on Q has more potential energy because Q leans",
+        "Both have the same potential energy because the mass is equal",
+        "Neither has potential energy because they are not moving",
+        "The coconut on P has more potential energy because it is higher"
+      ],
+      "answer": "D",
+      "explanation": "Gravitational potential energy = mgh. With the same mass, the coconut at the greater height (P, 5.5 m) has more.",
+      "diagram": true
+    },
+    {
+      "id": "043",
+      "source": "a0861d96-64f3-472d-869d-c98c93afe345",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows two coconut trees, P and Q.\n\nA coconut falls from tree Q from the height shown. Ignoring air resistance, what is its speed just before it hits the ground? [g = 10 m s⁻²]",
+      "choices": [
+        "5 m s⁻¹",
+        "100 m s⁻¹",
+        "50 m s⁻¹",
+        "10 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "mgh = ½mv², so v² = 2gh = 2 × 10 × 5 = 100 and v = 10 m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "044",
+      "source": "a0861d96-64f3-472d-869d-c98c93afe345",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows two coconut trees, P and Q.\n\nA coconut of mass 1.2 kg falls from tree Q. Ignoring air resistance, what is its kinetic energy just before it hits the ground? [g = 10 m s⁻²]",
+      "choices": [
+        "66 J",
+        "60 J",
+        "6 J",
+        "12 J"
+      ],
+      "answer": "B",
+      "explanation": "All its gravitational potential energy becomes kinetic energy: mgh = 1.2 × 10 × 5 = 60 J.",
+      "diagram": true
+    },
+    {
+      "id": "045",
+      "source": "ccb0e738-14ae-4d1a-a586-f9dfc6a55f1c",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a boy kicking a ball.\n\nThe ball, of mass 0.4 kg, rises to a height of 3 m. How much gravitational potential energy has it gained? [g = 10 m s⁻²]",
+      "choices": [
+        "120 J",
+        "7.5 J",
+        "1.2 J",
+        "12 J"
+      ],
+      "answer": "D",
+      "explanation": "Energy = mgh = 0.4 × 10 × 3 = 12 J.",
+      "diagram": true
+    },
+    {
+      "id": "046",
+      "source": "58bf39f9-6f82-4907-a9e8-641ecd74151e",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "Which object stores elastic potential energy?",
+      "choices": [
+        "A wound-up spring inside a toy car",
+        "A hot cup of tea on a table",
+        "A book resting on a high shelf",
+        "A marble rolling across the floor"
+      ],
+      "answer": "A",
+      "explanation": "Elastic potential energy is stored in an object that is stretched, compressed or wound up, such as a spring.",
+      "diagram": false
+    },
+    {
+      "id": "047",
+      "source": "54168301-7d8f-4d1f-8392-c53775926293",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "A force of 30 N stretches a spring by 0.1 m. How much elastic potential energy is stored in the spring?",
+      "choices": [
+        "300 J",
+        "0.15 J",
+        "3 J",
+        "1.5 J"
+      ],
+      "answer": "D",
+      "explanation": "Elastic potential energy = ½Fx = ½ × 30 N × 0.1 m = 1.5 J.",
+      "diagram": false
+    },
+    {
+      "id": "048",
+      "source": "54168301-7d8f-4d1f-8392-c53775926293",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "A spring 12 cm long is compressed to a length of 8 cm by a force of 50 N. How much elastic potential energy is stored in the spring?",
+      "choices": [
+        "100 J",
+        "3 J",
+        "1 J",
+        "2 J"
+      ],
+      "answer": "C",
+      "explanation": "Compression = 12 cm − 8 cm = 4 cm = 0.04 m. Energy = ½Fx = ½ × 50 N × 0.04 m = 1 J.",
+      "diagram": false
+    },
+    {
+      "id": "049",
+      "source": "fe94d74c-b404-4bdf-8f3c-37c0bededeef",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "Elastic potential energy = ½Fx. Why is there a ½ in the formula?",
+      "choices": [
+        "Half of the energy put in is always lost to the air as heat",
+        "The force rises steadily from zero to F, so the average force is ½F",
+        "The spring can only be stretched to half of its full length",
+        "Only half of the coils in a spring are able to store energy"
+      ],
+      "answer": "B",
+      "explanation": "The stretching force is not constant. It grows from 0 to F, so the work done is average force × extension = ½F × x.",
+      "diagram": false
+    },
+    {
+      "id": "050",
+      "source": "54168301-7d8f-4d1f-8392-c53775926293",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a spring before and after a load is hung on it.\n\nWhat is the extension of the spring in metres?",
+      "choices": [
+        "0.16 m",
+        "0.6 m",
+        "0.06 m",
+        "0.26 m"
+      ],
+      "answer": "C",
+      "explanation": "Extension = stretched length − original length = 16 cm − 10 cm = 6 cm = 0.06 m.",
+      "diagram": true
+    },
+    {
+      "id": "051",
+      "source": "54168301-7d8f-4d1f-8392-c53775926293",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a spring before and after a load is hung on it.\n\nWhich calculation gives the elastic potential energy stored in the stretched spring, in joules?",
+      "choices": [
+        "½ × 20 × 0.06",
+        "½ × 20 × 0.16",
+        "½ × 20 × 6",
+        "20 × 0.16"
+      ],
+      "answer": "A",
+      "explanation": "Energy = ½Fx, where F = 20 N and x is the extension in metres: 16 cm − 10 cm = 6 cm = 0.06 m.",
+      "diagram": true
+    },
+    {
+      "id": "052",
+      "source": "54168301-7d8f-4d1f-8392-c53775926293",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a spring before and after a load is hung on it.\n\nThe load is then removed and the spring is not damaged. What happens?",
+      "choices": [
+        "It returns to 10 cm but keeps all of its stored energy",
+        "It stays at 16 cm and keeps all of its stored energy",
+        "It returns to 10 cm and its stored energy is released",
+        "It shortens to 6 cm and stores even more energy"
+      ],
+      "answer": "C",
+      "explanation": "A spring that is not over-stretched goes back to its original length. With no extension, it no longer stores elastic potential energy.",
+      "diagram": true
+    },
+    {
+      "id": "053",
+      "source": "54168301-7d8f-4d1f-8392-c53775926293",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a spring before and after a load is hung on it.\n\nWhere does the energy stored in the stretched spring come from?",
+      "choices": [
+        "Chemical energy stored in the metal of the spring",
+        "Work done on the spring by the load pulling it down",
+        "Kinetic energy of the particles inside the metal",
+        "Heat taken in by the spring from the air around it"
+      ],
+      "answer": "B",
+      "explanation": "The load pulls the spring down through a distance, so work is done on the spring. This work is stored as elastic potential energy.",
+      "diagram": true
+    },
+    {
+      "id": "054",
+      "source": "fe94d74c-b404-4bdf-8f3c-37c0bededeef",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a force–extension graph for a spring.\n\nWhich expression gives the area of the shaded region?",
+      "choices": [
+        "F ÷ x",
+        "½ × F × x",
+        "2 × F × x",
+        "F × x"
+      ],
+      "answer": "B",
+      "explanation": "The shaded region is a triangle with base x and height F, so its area is ½Fx. This is the elastic potential energy.",
+      "diagram": true
+    },
+    {
+      "id": "055",
+      "source": "fe94d74c-b404-4bdf-8f3c-37c0bededeef",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a force–extension graph for a spring.\n\nA spring is stretched until F = 8 N and x = 0.2 m. How much elastic potential energy is stored?",
+      "choices": [
+        "1.6 J",
+        "0.8 J",
+        "40 J",
+        "0.4 J"
+      ],
+      "answer": "B",
+      "explanation": "Energy = area under the graph = ½Fx = ½ × 8 N × 0.2 m = 0.8 J.",
+      "diagram": true
+    },
+    {
+      "id": "056",
+      "source": "fe94d74c-b404-4bdf-8f3c-37c0bededeef",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a force–extension graph for a spring.\n\nWhat does the straight line through the origin tell us?",
+      "choices": [
+        "The extension is directly proportional to the force",
+        "The extension stays the same as the force increases",
+        "The extension becomes smaller as the force increases",
+        "The extension does not depend on the force applied"
+      ],
+      "answer": "A",
+      "explanation": "A straight line through the origin shows direct proportion: doubling the force doubles the extension.",
+      "diagram": true
+    },
+    {
+      "id": "057",
+      "source": "fe94d74c-b404-4bdf-8f3c-37c0bededeef",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a force–extension graph for a spring.\n\nThe spring is stretched further, until the force is 2F and the extension is 2x. How does the energy stored compare with the shaded area?",
+      "choices": [
+        "It is 2 times as large",
+        "It is 4 times as large",
+        "It is the same size",
+        "It is half as large"
+      ],
+      "answer": "B",
+      "explanation": "New energy = ½ × 2F × 2x = 4 × ½Fx. Doubling the extension gives four times the stored energy.",
+      "diagram": true
+    },
+    {
+      "id": "058",
+      "source": "68595168-e0b8-47e3-99c1-86a55eba2bd9",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows an archer about to shoot an arrow. W is the stretched bowstring.\n\nHow can the archer store more energy in W?",
+      "choices": [
+        "Use a lighter arrow",
+        "Hold the bow higher up",
+        "Let go of the string slowly",
+        "Pull the string further back"
+      ],
+      "answer": "D",
+      "explanation": "Pulling the string further back increases both the force and the stretch, so more elastic potential energy is stored.",
+      "diagram": true
+    },
+    {
+      "id": "059",
+      "source": "68595168-e0b8-47e3-99c1-86a55eba2bd9",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows an archer about to shoot an arrow. W is the stretched bowstring.\n\nThe archer pulls the string back 0.5 m, and the final pulling force is 120 N. How much elastic potential energy is stored?",
+      "choices": [
+        "60 J",
+        "240 J",
+        "30 J",
+        "15 J"
+      ],
+      "answer": "C",
+      "explanation": "Elastic potential energy = ½Fx = ½ × 120 N × 0.5 m = 30 J.",
+      "diagram": true
+    },
+    {
+      "id": "060",
+      "source": "68595168-e0b8-47e3-99c1-86a55eba2bd9",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows an archer about to shoot an arrow. W is the stretched bowstring.\n\nWhat is the energy change when the archer lets go of the string?",
+      "choices": [
+        "Elastic potential energy → gravitational potential energy",
+        "Gravitational potential energy → kinetic energy",
+        "Elastic potential energy → kinetic energy",
+        "Kinetic energy → elastic potential energy"
+      ],
+      "answer": "C",
+      "explanation": "The elastic potential energy stored in the stretched string is transferred to the arrow as kinetic energy.",
+      "diagram": true
+    },
+    {
+      "id": "061",
+      "source": "68595168-e0b8-47e3-99c1-86a55eba2bd9",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows an archer about to shoot an arrow. W is the stretched bowstring.\n\nW stores 30 J of energy, and all of it is transferred to an arrow of mass 0.15 kg. What is the speed of the arrow as it leaves the bow?",
+      "choices": [
+        "400 m s⁻¹",
+        "10 m s⁻¹",
+        "20 m s⁻¹",
+        "200 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "½mv² = 30 J, so v² = 2 × 30 ÷ 0.15 = 400 and v = 20 m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "062",
+      "source": "8187b1ce-6f19-4ccb-9cfc-7d894678308f",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "A trolley of mass 4 kg moves at 5 m s⁻¹. What is its kinetic energy?",
+      "choices": [
+        "100 J",
+        "50 J",
+        "20 J",
+        "10 J"
+      ],
+      "answer": "B",
+      "explanation": "Kinetic energy = ½mv² = ½ × 4 × 5² = 50 J.",
+      "diagram": false
+    },
+    {
+      "id": "063",
+      "source": "7db77a4e-9678-490c-8197-c4bb8a43d488",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "A ball of mass 200 g moves at 20 m s⁻¹. What is its kinetic energy?",
+      "choices": [
+        "2 J",
+        "40 J",
+        "80 J",
+        "40 000 J"
+      ],
+      "answer": "B",
+      "explanation": "Change the mass to kilograms: 200 g = 0.2 kg. Kinetic energy = ½ × 0.2 × 20² = 40 J.",
+      "diagram": false
+    },
+    {
+      "id": "064",
+      "source": "8291c777-aee2-4af3-9eb6-d79fb4ee044b",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "A ball of mass 2 kg has 100 J of kinetic energy. How fast is it moving?",
+      "choices": [
+        "10 m s⁻¹",
+        "100 m s⁻¹",
+        "50 m s⁻¹",
+        "25 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "½mv² = 100 J, so v² = 2 × 100 ÷ 2 = 100 and v = 10 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "065",
+      "source": "7db77a4e-9678-490c-8197-c4bb8a43d488",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "A dog running at 6 m s⁻¹ has 90 J of kinetic energy. What is the mass of the dog?",
+      "choices": [
+        "5 kg",
+        "15 kg",
+        "2.5 kg",
+        "30 kg"
+      ],
+      "answer": "A",
+      "explanation": "½mv² = 90 J, so m = 2 × 90 ÷ 6² = 180 ÷ 36 = 5 kg.",
+      "diagram": false
+    },
+    {
+      "id": "066",
+      "source": "31a6063a-1c2f-4da5-908d-448850c28fb8",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "Four moving objects are compared.\n\nRunner: 60 kg at 8 m s⁻¹\nCyclist with bicycle: 80 kg at 6 m s⁻¹\nBall: 0.5 kg at 40 m s⁻¹\nTrolley: 200 kg at 4 m s⁻¹\n\nWhich has the most kinetic energy?",
+      "choices": [
+        "The cyclist with bicycle",
+        "The trolley",
+        "The ball",
+        "The runner"
+      ],
+      "answer": "D",
+      "explanation": "Kinetic energy = ½mv². Runner: 1 920 J, cyclist: 1 440 J, ball: 400 J, trolley: 1 600 J.",
+      "diagram": false
+    },
+    {
+      "id": "067",
+      "source": "8291c777-aee2-4af3-9eb6-d79fb4ee044b",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "A car slows down from 20 m s⁻¹ to 10 m s⁻¹. What fraction of its original kinetic energy does it still have?",
+      "choices": [
+        "One eighth",
+        "One half",
+        "Three quarters",
+        "One quarter"
+      ],
+      "answer": "D",
+      "explanation": "Kinetic energy depends on v². Halving the speed gives (½)² = ¼ of the kinetic energy.",
+      "diagram": false
+    },
+    {
+      "id": "068",
+      "source": "aea3634a-5433-43b8-981d-2d03de3cdd54",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "Which of the following has both kinetic energy and gravitational potential energy?",
+      "choices": [
+        "An eagle gliding high above a valley",
+        "A lorry parked at the foot of a hill",
+        "A stone lying still on a river bed",
+        "A cat asleep on the ground floor"
+      ],
+      "answer": "A",
+      "explanation": "The eagle is moving (kinetic energy) and is high above the ground (gravitational potential energy). The others are at rest at ground level.",
+      "diagram": false
+    },
+    {
+      "id": "069",
+      "source": "e96d3850-07ea-4992-bef9-db6aeabaa90a",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "Why is a car travelling at very high speed much harder to stop safely?",
+      "choices": [
+        "Its kinetic energy rises sharply with speed, so the brakes must remove far more energy",
+        "Its gravitational potential energy rises with speed, so the brakes must lower the car",
+        "Its tyres lose all friction with the road at high speed, so the brakes stop working",
+        "Its mass becomes greater as its speed rises, so the brakes must push a heavier car"
+      ],
+      "answer": "A",
+      "explanation": "Kinetic energy = ½mv². Doubling the speed gives four times the kinetic energy, so the stopping distance becomes much longer.",
+      "diagram": false
+    },
+    {
+      "id": "070",
+      "source": "ccb0e738-14ae-4d1a-a586-f9dfc6a55f1c",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a boy kicking a ball.\n\nThe ball, of mass 0.4 kg, leaves his foot at 5 m s⁻¹. What is its kinetic energy?",
+      "choices": [
+        "5 J",
+        "2 J",
+        "1 J",
+        "10 J"
+      ],
+      "answer": "A",
+      "explanation": "Kinetic energy = ½mv² = ½ × 0.4 × 5² = 5 J.",
+      "diagram": true
+    },
+    {
+      "id": "071",
+      "source": "e96d3850-07ea-4992-bef9-db6aeabaa90a",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a lorry and a car moving at the same speed.\n\nThe kinetic energy of the lorry is about how many times that of the car?",
+      "choices": [
+        "About 6.7 times",
+        "About 44 times",
+        "Exactly the same",
+        "About 2.6 times"
+      ],
+      "answer": "A",
+      "explanation": "At the same speed, kinetic energy is proportional to mass. 8 000 kg ÷ 1 200 kg ≈ 6.7.",
+      "diagram": true
+    },
+    {
+      "id": "072",
+      "source": "e96d3850-07ea-4992-bef9-db6aeabaa90a",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a lorry and a car moving at the same speed.\n\nBoth vehicles speed up to 120 km/h. What happens to the kinetic energy of each vehicle?",
+      "choices": [
+        "It becomes four times as large",
+        "It becomes eight times as large",
+        "It becomes twice as large",
+        "It stays the same as before"
+      ],
+      "answer": "A",
+      "explanation": "The speed doubles from 60 km/h to 120 km/h. Kinetic energy depends on v², so it becomes 2² = 4 times as large.",
+      "diagram": true
+    },
+    {
+      "id": "073",
+      "source": "e96d3850-07ea-4992-bef9-db6aeabaa90a",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a lorry and a car moving at the same speed.\n\nThe lorry unloads its goods, so its mass becomes 4 000 kg, and it again moves at 60 km/h. What happens to its kinetic energy?",
+      "choices": [
+        "It does not change",
+        "It becomes a quarter",
+        "It is doubled",
+        "It is halved"
+      ],
+      "answer": "D",
+      "explanation": "At the same speed, kinetic energy is proportional to mass. The mass is halved from 8 000 kg to 4 000 kg, so the kinetic energy is halved.",
+      "diagram": true
+    },
+    {
+      "id": "074",
+      "source": "e96d3850-07ea-4992-bef9-db6aeabaa90a",
+      "topic": "7.2 Potential Energy and Kinetic Energy",
+      "question": "The diagram shows a lorry and a car moving at the same speed.\n\nBoth drivers brake with the same braking force. Which statement is correct?",
+      "choices": [
+        "The lorry stops in a shorter distance, as it is the heavier vehicle",
+        "The lorry travels further before stopping, as it has more kinetic energy",
+        "The car travels further before stopping, as it has a much smaller mass",
+        "Both stop in the same distance, as they started at the same speed"
+      ],
+      "answer": "B",
+      "explanation": "The brakes must do work equal to the kinetic energy. Work = force × distance, so with the same force the lorry needs a longer distance.",
+      "diagram": true
+    },
+    {
+      "id": "075",
+      "source": "32261b5c-33ae-4f44-b276-143a82a950ad",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "Which statement goes against the Principle of Conservation of Energy?",
+      "choices": [
+        "A lamp changes electrical energy into light and heat",
+        "A falling stone changes potential energy into kinetic energy",
+        "The total energy of a closed system stays the same",
+        "A battery creates new energy that did not exist before"
+      ],
+      "answer": "D",
+      "explanation": "Energy cannot be created or destroyed. A battery only changes stored chemical energy into electrical energy.",
+      "diagram": false
+    },
+    {
+      "id": "076",
+      "source": "32261b5c-33ae-4f44-b276-143a82a950ad",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "In the study of energy, what is a closed system?",
+      "choices": [
+        "A system in which no energy change of any kind takes place",
+        "A system that is kept inside a tightly locked container",
+        "A system in which none of the objects are able to move",
+        "A system that does not exchange energy with its surroundings"
+      ],
+      "answer": "D",
+      "explanation": "In a closed system no energy enters or leaves, so the total energy stays constant while it changes from one form to another.",
+      "diagram": false
+    },
+    {
+      "id": "077",
+      "source": "0eded941-aeb0-486a-8429-f527a01a871e",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "A stone is dropped from the top of a cliff 20 m high. Ignoring air resistance, what is its speed just before it hits the ground? [g = 10 m s⁻²]",
+      "choices": [
+        "10 m s⁻¹",
+        "20 m s⁻¹",
+        "200 m s⁻¹",
+        "400 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "mgh = ½mv², so v² = 2gh = 2 × 10 × 20 = 400 and v = 20 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "078",
+      "source": "0eded941-aeb0-486a-8429-f527a01a871e",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "A ball is thrown straight up at 10 m s⁻¹. Ignoring air resistance, what is the greatest height it reaches? [g = 10 m s⁻²]",
+      "choices": [
+        "5 m",
+        "10 m",
+        "0.5 m",
+        "50 m"
+      ],
+      "answer": "A",
+      "explanation": "½mv² = mgh, so h = v² ÷ (2g) = 100 ÷ 20 = 5 m.",
+      "diagram": false
+    },
+    {
+      "id": "079",
+      "source": "0eded941-aeb0-486a-8429-f527a01a871e",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "A ball of mass 3 kg is dropped from a height of 10 m. Ignoring air resistance, what is its kinetic energy when it is 4 m above the ground? [g = 10 m s⁻²]",
+      "choices": [
+        "120 J",
+        "60 J",
+        "180 J",
+        "300 J"
+      ],
+      "answer": "C",
+      "explanation": "It has fallen 6 m. Kinetic energy gained = potential energy lost = 3 × 10 × 6 = 180 J. (120 J is the potential energy it still has.)",
+      "diagram": false
+    },
+    {
+      "id": "080",
+      "source": "9e9507c5-7661-4af4-8771-0c7130cc56f8",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "A swinging pendulum bob has a total of 0.8 J of kinetic and gravitational potential energy. At one point its gravitational potential energy is 0.3 J. Ignoring air resistance, what is its kinetic energy at that point?",
+      "choices": [
+        "1.1 J",
+        "0.5 J",
+        "0.3 J",
+        "0.8 J"
+      ],
+      "answer": "B",
+      "explanation": "The total stays the same: kinetic energy = 0.8 J − 0.3 J = 0.5 J.",
+      "diagram": false
+    },
+    {
+      "id": "081",
+      "source": "59e32b37-228b-4aa3-9670-d478702d4624",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "Why is the first hill of a roller coaster always the highest one?",
+      "choices": [
+        "The pull of gravity on the coaster becomes weaker on each of the later hills",
+        "The coaster loses some of its mass as it travels along the rest of the track",
+        "The coaster makes extra kinetic energy by itself each time it goes downhill",
+        "The coaster can never have more energy than it has at the top of the first hill"
+      ],
+      "answer": "D",
+      "explanation": "The coaster's energy comes from its gravitational potential energy at the first hill. Some is lost as heat, so later hills must be lower.",
+      "diagram": false
+    },
+    {
+      "id": "082",
+      "source": "3ab5b14c-96ce-486f-b092-18f3f16dcf4e",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "A rubber ball dropped from a height of 2 m bounces back up to only 1.5 m. What has happened to the missing energy?",
+      "choices": [
+        "It was destroyed completely when the ball hit the floor",
+        "It was changed into extra mass inside the rubber ball",
+        "It is stored in the floor as gravitational potential energy",
+        "It was changed into heat and sound when the ball hit the floor"
+      ],
+      "answer": "D",
+      "explanation": "Energy is never destroyed. On hitting the floor, some of the ball's energy becomes heat and sound, so it cannot rise as high.",
+      "diagram": false
+    },
+    {
+      "id": "083",
+      "source": "59e32b37-228b-4aa3-9670-d478702d4624",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "In a hydroelectric power station, water falls from a high dam and turns turbines that drive generators. What are the energy changes?",
+      "choices": [
+        "Electrical energy → kinetic energy → gravitational potential energy",
+        "Elastic potential energy → kinetic energy → electrical energy",
+        "Gravitational potential energy → kinetic energy → electrical energy",
+        "Kinetic energy → gravitational potential energy → electrical energy"
+      ],
+      "answer": "C",
+      "explanation": "Water stored high up has gravitational potential energy. As it falls this becomes kinetic energy, which the generator changes into electrical energy.",
+      "diagram": false
+    },
+    {
+      "id": "084",
+      "source": "58bf39f9-6f82-4907-a9e8-641ecd74151e",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "A spring is compressed by 0.1 m with a force of 40 N. It is then released and pushes a ball of mass 0.04 kg along a smooth table. If all the stored energy goes to the ball, what is the speed of the ball?",
+      "choices": [
+        "5 m s⁻¹",
+        "100 m s⁻¹",
+        "10 m s⁻¹",
+        "50 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "Stored energy = ½Fx = ½ × 40 × 0.1 = 2 J. ½mv² = 2 J, so v² = 2 × 2 ÷ 0.04 = 100 and v = 10 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "085",
+      "source": "59e32b37-228b-4aa3-9670-d478702d4624",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "A child of mass 20 kg slides from rest down a slide 2 m high and reaches the bottom with 300 J of kinetic energy. How much energy was changed into heat by friction? [g = 10 m s⁻²]",
+      "choices": [
+        "100 J",
+        "700 J",
+        "300 J",
+        "400 J"
+      ],
+      "answer": "A",
+      "explanation": "Potential energy at the top = 20 × 10 × 2 = 400 J. Energy changed into heat = 400 J − 300 J = 100 J.",
+      "diagram": false
+    },
+    {
+      "id": "086",
+      "source": "a66519c7-ff8f-492e-b7c0-18f209ad41ba",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "A gymnast lands on a trampoline and pushes the mat down to its lowest point, where she stops for an instant. In what form is most of the energy at that instant?",
+      "choices": [
+        "Sound energy given out by the trampoline mat",
+        "Elastic potential energy in the stretched mat",
+        "Kinetic energy of the gymnast's moving body",
+        "Gravitational potential energy of the gymnast"
+      ],
+      "answer": "B",
+      "explanation": "At the lowest point the gymnast is not moving, and her energy has been stored as elastic potential energy in the stretched mat and springs.",
+      "diagram": false
+    },
+    {
+      "id": "087",
+      "source": "83c420d7-40e3-4d37-98e4-0575c04e9ffd",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a swinging pendulum. X is the highest position reached by the bob.\n\nWhat energy change takes place as the bob swings from X down to the lowest position?",
+      "choices": [
+        "Gravitational potential energy → kinetic energy",
+        "Kinetic energy → elastic potential energy",
+        "Kinetic energy → gravitational potential energy",
+        "Elastic potential energy → kinetic energy"
+      ],
+      "answer": "A",
+      "explanation": "As the bob moves down from X it loses height and gains speed, so gravitational potential energy changes into kinetic energy.",
+      "diagram": true
+    },
+    {
+      "id": "088",
+      "source": "83c420d7-40e3-4d37-98e4-0575c04e9ffd",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a swinging pendulum. X is the highest position reached by the bob.\n\nWhere does the bob have its maximum kinetic energy?",
+      "choices": [
+        "Halfway between X and the middle of the swing",
+        "At the lowest position, in the middle of the swing",
+        "At position X, at the right-hand end of the swing",
+        "At the highest position on the left of the swing"
+      ],
+      "answer": "B",
+      "explanation": "The bob moves fastest at the lowest position, where all the gravitational potential energy it had at X has become kinetic energy.",
+      "diagram": true
+    },
+    {
+      "id": "089",
+      "source": "83c420d7-40e3-4d37-98e4-0575c04e9ffd",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a swinging pendulum. X is the highest position reached by the bob.\n\nAt X the bob has 0.6 J more gravitational potential energy than at the lowest position. Ignoring air resistance, what is its kinetic energy at the lowest position?",
+      "choices": [
+        "0 J",
+        "1.2 J",
+        "0.3 J",
+        "0.6 J"
+      ],
+      "answer": "D",
+      "explanation": "Energy is conserved. All 0.6 J of gravitational potential energy lost between X and the lowest position becomes kinetic energy.",
+      "diagram": true
+    },
+    {
+      "id": "090",
+      "source": "3ab5b14c-96ce-486f-b092-18f3f16dcf4e",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a child on a swing moving from P to Q to R.\n\nAt which position is the child moving fastest?",
+      "choices": [
+        "At Q",
+        "At P",
+        "At R",
+        "The speed is the same at P, Q and R"
+      ],
+      "answer": "A",
+      "explanation": "Q is the lowest position. The gravitational potential energy is smallest there, so the kinetic energy and the speed are greatest.",
+      "diagram": true
+    },
+    {
+      "id": "091",
+      "source": "3ab5b14c-96ce-486f-b092-18f3f16dcf4e",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a child on a swing moving from P to Q to R.\n\nWhat energy change takes place as the swing moves from Q to R?",
+      "choices": [
+        "Kinetic energy → gravitational potential energy",
+        "Kinetic energy → elastic potential energy",
+        "Gravitational potential energy → kinetic energy",
+        "Elastic potential energy → kinetic energy"
+      ],
+      "answer": "A",
+      "explanation": "From Q to R the swing rises and slows down, so kinetic energy changes into gravitational potential energy.",
+      "diagram": true
+    },
+    {
+      "id": "092",
+      "source": "3ab5b14c-96ce-486f-b092-18f3f16dcf4e",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a child on a swing moving from P to Q to R.\n\nThe child has a mass of 30 kg and P is 0.8 m higher than Q. Ignoring friction, what is the child's kinetic energy at Q? [g = 10 m s⁻²]",
+      "choices": [
+        "24 J",
+        "240 J",
+        "120 J",
+        "300 J"
+      ],
+      "answer": "B",
+      "explanation": "Kinetic energy at Q = potential energy lost from P to Q = mgh = 30 × 10 × 0.8 = 240 J.",
+      "diagram": true
+    },
+    {
+      "id": "093",
+      "source": "3ab5b14c-96ce-486f-b092-18f3f16dcf4e",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a child on a swing moving from P to Q to R.\n\nWhat must be done to keep the swing reaching the same height every time?",
+      "choices": [
+        "Make the child heavier by adding a bag to the seat",
+        "Ask the child to sit completely still on the seat",
+        "Let the swing move on its own without touching it",
+        "Push the swing regularly to replace the energy lost as heat"
+      ],
+      "answer": "D",
+      "explanation": "Friction and air resistance change some energy into heat on every swing. Energy must be supplied from outside to replace it.",
+      "diagram": true
+    },
+    {
+      "id": "094",
+      "source": "bcb4a595-7a6b-495e-91f1-2aff76d32df0",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a pendulum bob released from P that swings across to Q.\n\nIgnoring air resistance, which statement about the total of the bob's kinetic and gravitational potential energy is correct?",
+      "choices": [
+        "It is zero when the bob is at the lowest position",
+        "It is greatest at the lowest position of the swing",
+        "It is the same at P, at the lowest position and at Q",
+        "It is greatest at the two end positions, P and Q"
+      ],
+      "answer": "C",
+      "explanation": "Energy only changes between gravitational potential energy and kinetic energy. The total stays constant throughout the swing.",
+      "diagram": true
+    },
+    {
+      "id": "095",
+      "source": "bcb4a595-7a6b-495e-91f1-2aff76d32df0",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a pendulum bob released from P that swings across to Q.\n\nP is 0.2 m higher than the lowest position. Ignoring air resistance, what is the speed of the bob at the lowest position? [g = 10 m s⁻²]",
+      "choices": [
+        "0.2 m s⁻¹",
+        "4 m s⁻¹",
+        "20 m s⁻¹",
+        "2 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "mgh = ½mv², so v² = 2gh = 2 × 10 × 0.2 = 4 and v = 2 m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "096",
+      "source": "bcb4a595-7a6b-495e-91f1-2aff76d32df0",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a pendulum bob released from P that swings across to Q.\n\nIn a real experiment, Q is slightly lower than P. Why?",
+      "choices": [
+        "The bob gains a little mass while it is swinging across",
+        "The string stores the energy as elastic potential energy",
+        "The pull of gravity is weaker on the right-hand side",
+        "Air resistance changes some of the bob's energy into heat"
+      ],
+      "answer": "D",
+      "explanation": "Air resistance and friction at the support change some of the bob's energy into heat, so it has less energy to rise with.",
+      "diagram": true
+    },
+    {
+      "id": "097",
+      "source": "bcb4a595-7a6b-495e-91f1-2aff76d32df0",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a pendulum bob released from P that swings across to Q.\n\nThe bob is replaced by a heavier one and released from the same position P. Ignoring air resistance, which statement is correct?",
+      "choices": [
+        "Same potential energy at P, same speed at the lowest position",
+        "More potential energy at P, higher speed at the lowest position",
+        "More potential energy at P, same speed at the lowest position",
+        "Less potential energy at P, lower speed at the lowest position"
+      ],
+      "answer": "C",
+      "explanation": "Energy = mgh is larger for a larger mass. But mgh = ½mv² gives v² = 2gh, which does not depend on mass, so the speed is unchanged.",
+      "diagram": true
+    },
+    {
+      "id": "098",
+      "source": "59e32b37-228b-4aa3-9670-d478702d4624",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a trolley at the top of a runway that is raised on blocks.\n\nWhich change makes the trolley reach the bottom of the runway at a higher speed?",
+      "choices": [
+        "Adding more blocks under the raised end",
+        "Covering the runway with rough cloth",
+        "Laying the runway flat on the bench",
+        "Taking away one of the blocks"
+      ],
+      "answer": "A",
+      "explanation": "A higher starting point gives the trolley more gravitational potential energy, so it has more kinetic energy and speed at the bottom.",
+      "diagram": true
+    },
+    {
+      "id": "099",
+      "source": "59e32b37-228b-4aa3-9670-d478702d4624",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a trolley at the top of a runway that is raised on blocks.\n\nThe trolley is released from a height of 0.45 m above the bench. Ignoring friction, what is its speed at the bottom of the runway? [g = 10 m s⁻²]",
+      "choices": [
+        "0.9 m s⁻¹",
+        "3 m s⁻¹",
+        "4.5 m s⁻¹",
+        "9 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "mgh = ½mv², so v² = 2gh = 2 × 10 × 0.45 = 9 and v = 3 m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "100",
+      "source": "59e32b37-228b-4aa3-9670-d478702d4624",
+      "topic": "7.3 Principle of Conservation of Energy",
+      "question": "The diagram shows a trolley at the top of a runway that is raised on blocks.\n\nA student finds that the trolley has 9 J of gravitational potential energy at the top and 7.5 J of kinetic energy at the bottom. How much energy was changed into heat by friction?",
+      "choices": [
+        "7.5 J",
+        "16.5 J",
+        "1.5 J",
+        "9 J"
+      ],
+      "answer": "C",
+      "explanation": "Energy is conserved: 9 J = 7.5 J + heat, so the heat produced is 9 J − 7.5 J = 1.5 J.",
+      "diagram": true
+    }
+  ]
+}
