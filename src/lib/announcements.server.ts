@@ -11,6 +11,7 @@ import {
 } from "@/lib/announcements";
 import { centreForLink } from "@/lib/centres";
 import type { FrontDoorSlug } from "@/lib/front-door";
+import { seasonalNotices } from "@/lib/seasons";
 
 export type LiveAnnouncement = { id: string; message: string };
 
@@ -127,9 +128,13 @@ export async function getLivePopupAds(viewer: NoticeViewer): Promise<LivePopupAd
 export async function getLiveAnnouncements(viewer: NoticeViewer): Promise<LiveAnnouncement[]> {
   const now = Date.now();
   const { announcements } = await getSwitchedOn();
-  return announcements
-    .filter((a) => showsInBar(a.placement) && isLive(a, now) && shownTo(viewer, a.centreIds))
-    .map(({ id, message }) => ({ id, message }));
+  return [
+    ...announcements
+      .filter((a) => showsInBar(a.placement) && isLive(a, now) && shownTo(viewer, a.centreIds))
+      .map(({ id, message }) => ({ id, message })),
+    // Holiday wishes (lib/seasons), to everyone, after the admins' notices.
+    ...seasonalNotices(now),
+  ];
 }
 
 /** The super admin's master switches for the login page. */
@@ -153,9 +158,12 @@ export async function getLoginPageContent(
   const viewer = { centreId: centre?.id ?? null };
   return {
     notices: loginSwitches.text
-      ? announcements
-          .filter((a) => showsOnLogin(a.placement) && isLive(a, now) && shownTo(viewer, a.centreIds))
-          .map(({ id, message }) => ({ id, message }))
+      ? [
+          ...announcements
+            .filter((a) => showsOnLogin(a.placement) && isLive(a, now) && shownTo(viewer, a.centreIds))
+            .map(({ id, message }) => ({ id, message })),
+          ...seasonalNotices(now),
+        ]
       : [],
     images: loginSwitches.image
       ? popupAds

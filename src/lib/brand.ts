@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { UiLang } from "@/lib/i18n";
+import { CHRISTMAS_2026, inSeason, type Season } from "@/lib/seasons";
 
 // Who the portal says it is. Mr Tan's own students, and everyone without a
 // centre, see Mr Tan; a centre listed here gets its own name and logo on its
@@ -30,6 +31,11 @@ export type Brand = {
   /** Square images: small for the phone menu, large for the login page. Null
    * draws a round badge of `initials` until a logo is supplied. */
   logo: { small: string; large: string } | null;
+  /**
+   * Holiday versions of the logo, each shown in place of `logo` for its
+   * season only (lib/seasons). brandLogo() picks the one that applies.
+   */
+  seasonalLogos?: (Season & { small: string; large: string })[];
   initials: string;
   /** The badge's colours, while there is no logo. */
   badge: string;
@@ -72,20 +78,34 @@ export const BRANDS: Record<BrandKey, Brand> = {
     setUpBy: "Your teacher",
     loginPath: "/yhidealacademy",
     signedOutHome: "/yhidealacademy",
-    // Placeholder badge until the logo arrives: put it in public/brands/ and
-    // point these at it.
-    logo: null,
+    // The "YH" of the centre's logo: the small spots are too small for
+    // "IDEAL ACADEMY" to read. Cut from assets/brands/ by
+    // scripts/make-yhideal-logos.py, like the icons below.
+    logo: { small: "/brands/yhideal-logo-small.png", large: "/brands/yhideal-logo-large.png" },
+    // The Christmas logo the centre sent, for 24-26 Dec.
+    seasonalLogos: [
+      {
+        ...CHRISTMAS_2026,
+        small: "/brands/yhideal-logo-christmas-small.png",
+        large: "/brands/yhideal-logo-christmas-large.png",
+      },
+    ],
     initials: "YH",
-    // The logo's silver on its navy.
+    // The logo's navy, for anywhere the initials are drawn as text.
     badge: "bg-[#1B2B4B] text-[#C3CAD5]",
-    // The badge's "YH" in the logo's navy and silver, until the logo itself
-    // replaces these two files.
-    // Made by scripts/generate-brand-icons.mjs; re-run it once the logo arrives.
+    // The logo's "YH" on white, as is: tab, home screen and emails. Not
+    // swapped for the holidays: phones keep the home-screen icon they were
+    // given, and browsers hold on to a tab icon for days.
     icons: { tab: "/brands/yhideal-icon-192.png", apple: "/brands/yhideal-apple-touch-icon.png" },
     manifest: "/brands/yhideal.webmanifest",
     centreName: "YH Ideal Academy",
   },
 };
+
+/** The logo to draw right now: a holiday one while its season runs, else the usual. */
+export function brandLogo(brand: Brand, now: number = Date.now()): { small: string; large: string } | null {
+  return brand.seasonalLogos?.find((l) => inSeason(l, now)) ?? brand.logo;
+}
 
 /**
  * A page's tab title, tab icon, and the name and icon it gets on a home

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
-import { BRANDS, type Brand } from "@/lib/brand";
+import { BRANDS, type Brand, brandLogo } from "@/lib/brand";
 import { FRONT_DOORS, isFrontDoorSlug } from "@/lib/front-door";
 import { MAINTENANCE_PATH, SESSION_COOKIES, formatMaintenanceUntil } from "@/lib/maintenance";
 import { getMaintenanceState } from "@/lib/maintenance.server";
@@ -33,14 +33,15 @@ export default async function MaintenancePage({
   const signedIn = jar.getAll().some((c) => SESSION_COOKIES.some((name) => c.name.startsWith(name)));
   const until = formatMaintenanceUntil(state.until);
   const on = state.on;
+  const logo = brandLogo(brand);
 
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-b from-sky-50 to-white px-5 py-10">
       <div className="w-full max-w-lg rounded-3xl border border-sky-100 bg-white p-6 text-center shadow-sm sm:p-10">
         <div className="mb-4 flex items-center justify-center gap-3">
-          {brand.logo ? (
+          {logo ? (
             // eslint-disable-next-line @next/next/no-img-element -- a static file; next/image would ask the server to resize it
-            <img src={brand.logo.small} alt={brand.name} width={40} height={40} className="h-10 w-10 rounded-xl" />
+            <img src={logo.small} alt={brand.name} width={40} height={40} className="h-10 w-10 rounded-xl" />
           ) : (
             <span className={`flex h-10 w-10 items-center justify-center rounded-xl text-sm font-bold ${brand.badge}`}>
               {brand.initials}
