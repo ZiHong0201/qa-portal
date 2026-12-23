@@ -12,8 +12,6 @@ import {
   ROOM,
   byKind,
   isFood,
-  swapsWith,
-  type Clothing,
   type Food,
   type PetItem,
   type PetPrice,
@@ -288,7 +286,7 @@ export function PetHouse({
                       key={item}
                       item={item}
                       price={(!owned[item] && prices[item]) || null}
-                      picture={<PetArt look={{ ...look, mood: "content", wearing: trying(look.wearing, item) }} still className="h-24 w-24" />}
+                      picture={<Picture src={`/pet/clothes/alone/${item}.png`} />}
                     >
                       {keep(item, t.wear, t.takeOff)}
                     </Card>
@@ -409,12 +407,6 @@ function Rename({ name, price, balance }: { name: string; price: PetPrice; balan
       </span>
     </form>
   );
-}
-
-/** What the pet would have on with this added, the way the server would swap it. */
-function trying(wearing: Clothing[], item: Clothing): Clothing[] {
-  const off = swapsWith(item);
-  return CLOTHES.filter((c) => c === item || (wearing.includes(c) && !off.includes(c)));
 }
 
 function Piece({ name, style }: { name: string; style: CSSProperties }) {

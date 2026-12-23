@@ -1,7 +1,6 @@
 "use client";
 
 import { startTransition, useActionState, useState } from "react";
-import { PetArt } from "@/components/pet-art";
 import { updatePetItems } from "@/lib/actions/pet-items";
 import {
   CLOTHES,
@@ -18,7 +17,6 @@ import {
   type PetItem,
   type PetPricing,
 } from "@/lib/pet-house";
-import { DEFAULT_LOOK } from "@/lib/study-pet";
 import { petText } from "@/lib/text/pet";
 
 type Group = [string, readonly PetItem[]];
@@ -49,11 +47,10 @@ function Picture({ item }: { item: PetItem }) {
       </span>
     );
   }
-  // Clothes are drawn in place on a pet-sized picture, so they need the pet.
-  if (isClothing(item)) return <PetArt look={{ ...DEFAULT_LOOK, wearing: [item] }} still className="h-9 w-9 shrink-0" />;
+  const folder = isFood(item) ? "food" : isClothing(item) ? "clothes/alone" : "house";
   return (
     // eslint-disable-next-line @next/next/no-img-element
-    <img src={`/pet/${isFood(item) ? "food" : "house"}/${item}.png`} alt="" className={`w-9 shrink-0 ${item === "lights" ? "h-4 object-cover object-left" : "h-9 object-contain"}`} />
+    <img src={`/pet/${folder}/${item}.png`} alt="" className={`w-9 shrink-0 ${item === "lights" ? "h-4 object-cover object-left" : "h-9 object-contain"}`} />
   );
 }
 
