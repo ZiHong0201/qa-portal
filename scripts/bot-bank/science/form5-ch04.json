@@ -1,0 +1,1506 @@
+{
+  "bot": "science",
+  "chapter": "Form 5|4",
+  "questions": [
+    {
+      "id": "01",
+      "source": "483dca6b-ddc8-44e7-9b2d-fbf9270caa9a",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a graph of the volume of carbon dioxide gas against time for two reactions, I and II.\n\nWhat is the average rate of reaction for reaction II until it is complete?\n\n[Average rate of reaction = Change in volume of gas ÷ Time taken]",
+      "choices": [
+        "0.60 cm³ s⁻¹",
+        "0.38 cm³ s⁻¹",
+        "1.67 cm³ s⁻¹",
+        "0.30 cm³ s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Reaction II is complete at 50 s with 30 cm³ of gas. Average rate = 30 ÷ 50 = 0.60 cm³ s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "483dca6b-ddc8-44e7-9b2d-fbf9270caa9a",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a graph of the volume of carbon dioxide gas against time for two reactions, I and II.\n\nHow much longer does reaction I take to complete than reaction II?",
+      "choices": [
+        "50 s",
+        "80 s",
+        "30 s",
+        "130 s"
+      ],
+      "answer": "C",
+      "explanation": "Reaction I ends at 80 s and reaction II ends at 50 s, so reaction I takes 80 − 50 = 30 s longer.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "483dca6b-ddc8-44e7-9b2d-fbf9270caa9a",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "The diagram shows a graph of the volume of carbon dioxide gas against time for two reactions, I and II.\n\nWhy do both graphs level off at the same volume of 30 cm³?",
+      "choices": [
+        "The same size of reactant is used in both",
+        "The same amounts of reactants are used in both",
+        "Both reactions take the same time to end",
+        "Both reactions have the same initial rate"
+      ],
+      "answer": "B",
+      "explanation": "The total volume of gas depends on the amounts of reactants, not on how fast they react. The two reactions differ only in rate.",
+      "diagram": true
+    },
+    {
+      "id": "04",
+      "source": "483dca6b-ddc8-44e7-9b2d-fbf9270caa9a",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "The diagram shows a graph of the volume of carbon dioxide gas against time for two reactions, I and II.\n\nGraph I was obtained using marble chips and dilute hydrochloric acid at 30 °C. Which change, made on its own, would give graph II?",
+      "choices": [
+        "Using larger marble chips",
+        "Adding water to the acid",
+        "Using half the mass of marble",
+        "Heating the acid to 50 °C"
+      ],
+      "answer": "D",
+      "explanation": "Graph II is steeper but ends at the same volume, so the reaction is faster with the same amounts of reactants. A higher temperature does this. Larger chips or diluted acid would make it slower.",
+      "diagram": true
+    },
+    {
+      "id": "05",
+      "source": "c43202f4-5b68-48f5-a07b-9e03cd1b7184",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a graph of the volume of gas collected against time for a reaction.\n\nWhat is the average rate of reaction in the first 40 s?\n\n[Average rate of reaction = Change in volume of gas ÷ Time taken]",
+      "choices": [
+        "0.25 cm³ s⁻¹",
+        "0.50 cm³ s⁻¹",
+        "2.00 cm³ s⁻¹",
+        "0.38 cm³ s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "At 40 s the volume of gas is 20 cm³. Average rate = 20 ÷ 40 = 0.50 cm³ s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "06",
+      "source": "c43202f4-5b68-48f5-a07b-9e03cd1b7184",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a graph of the volume of gas collected against time for a reaction.\n\nWhat is the average rate of reaction between 40 s and 60 s?\n\n[Average rate of reaction = Change in volume of gas ÷ Time taken]",
+      "choices": [
+        "0.20 cm³ s⁻¹",
+        "0.40 cm³ s⁻¹",
+        "1.20 cm³ s⁻¹",
+        "0.50 cm³ s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "The volume rises from 20 cm³ to 24 cm³ in 20 s. Average rate = (24 − 20) ÷ 20 = 0.20 cm³ s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "07",
+      "source": "c43202f4-5b68-48f5-a07b-9e03cd1b7184",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a graph of the volume of gas collected against time for a reaction.\n\nIn which time interval is the average rate of reaction the highest?",
+      "choices": [
+        "20 s to 40 s",
+        "40 s to 60 s",
+        "60 s to 80 s",
+        "0 s to 20 s"
+      ],
+      "answer": "D",
+      "explanation": "The gas collected in each 20 s interval is 12 cm³, 8 cm³, 4 cm³ and 6 cm³. The most gas is produced from 0 s to 20 s, where the graph is steepest.",
+      "diagram": true
+    },
+    {
+      "id": "08",
+      "source": "c43202f4-5b68-48f5-a07b-9e03cd1b7184",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a graph of the volume of gas collected against time for a reaction.\n\nWhat is the average rate of reaction from the start until the reaction is complete, when the volume of gas stops increasing?\n\n[Average rate of reaction = Change in volume of gas ÷ Time taken]",
+      "choices": [
+        "0.25 cm³ s⁻¹",
+        "2.67 cm³ s⁻¹",
+        "0.38 cm³ s⁻¹",
+        "0.30 cm³ s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "The reaction is complete at 80 s, when the volume stops at 30 cm³. Average rate = 30 ÷ 80 = 0.375, about 0.38 cm³ s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "6cdd6437-ed57-4763-90f2-20854a5e850f",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a table of results for the reaction between zinc and dilute hydrochloric acid.\n\nWhat is the average rate of reaction in the first 40 s?\n\n[Average rate of reaction = Change in volume of gas ÷ Time taken]",
+      "choices": [
+        "0.22 cm³ s⁻¹",
+        "3.20 cm³ s⁻¹",
+        "0.31 cm³ s⁻¹",
+        "0.17 cm³ s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "In the first 40 s, 12.5 cm³ of gas is collected. Average rate = 12.5 ÷ 40 = 0.3125, about 0.31 cm³ s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "10",
+      "source": "6cdd6437-ed57-4763-90f2-20854a5e850f",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a table of results for the reaction between zinc and dilute hydrochloric acid.\n\nWhat volume of hydrogen gas is released between 80 s and 120 s?",
+      "choices": [
+        "8.3 cm³",
+        "31.8 cm³",
+        "23.5 cm³",
+        "11.0 cm³"
+      ],
+      "answer": "A",
+      "explanation": "Volume released = 31.8 − 23.5 = 8.3 cm³.",
+      "diagram": true
+    },
+    {
+      "id": "11",
+      "source": "6cdd6437-ed57-4763-90f2-20854a5e850f",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a table of results for the reaction between zinc and dilute hydrochloric acid.\n\nWhich statement about this reaction is correct?",
+      "choices": [
+        "The rate of reaction is constant until 160 s",
+        "The reaction is still going on at 200 s",
+        "The rate is highest between 120 s and 160 s",
+        "The rate of reaction decreases as time passes"
+      ],
+      "answer": "D",
+      "explanation": "The gas released in each 40 s is 12.5, 11.0, 8.3, 3.2 and 0 cm³, so the rate falls with time until the reaction stops at 160 s.",
+      "diagram": true
+    },
+    {
+      "id": "12",
+      "source": "6cdd6437-ed57-4763-90f2-20854a5e850f",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a table of results for the reaction between zinc and dilute hydrochloric acid.\n\nWhat is the average rate of reaction between 40 s and 120 s?\n\n[Average rate of reaction = Change in volume of gas ÷ Time taken]",
+      "choices": [
+        "0.27 cm³ s⁻¹",
+        "0.24 cm³ s⁻¹",
+        "0.40 cm³ s⁻¹",
+        "0.16 cm³ s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Change in volume = 31.8 − 12.5 = 19.3 cm³ in 80 s. Average rate = 19.3 ÷ 80 = 0.24 cm³ s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "13",
+      "source": "5783448c-ba70-4b66-b489-39ddef9c7be4",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a table of results for an experiment on the rate of reaction.\n\nWhat is the average rate of reaction in the first minute?\n\n[Average rate of reaction = Change in volume of gas ÷ Time taken]",
+      "choices": [
+        "0.33 cm³ s⁻¹",
+        "0.25 cm³ s⁻¹",
+        "0.60 cm³ s⁻¹",
+        "0.30 cm³ s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "One minute is 60 s, when 18.00 cm³ of gas has been collected. Average rate = 18 ÷ 60 = 0.30 cm³ s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "14",
+      "source": "5783448c-ba70-4b66-b489-39ddef9c7be4",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a table of results for an experiment on the rate of reaction.\n\nWhat is the average rate of reaction from the start until the reaction is complete, when the volume of gas stops increasing?\n\n[Average rate of reaction = Change in volume of gas ÷ Time taken]",
+      "choices": [
+        "0.18 cm³ s⁻¹",
+        "0.21 cm³ s⁻¹",
+        "0.25 cm³ s⁻¹",
+        "0.31 cm³ s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "The volume stops rising at 180 s, so the reaction takes 180 s. Average rate = 37 ÷ 180 = 0.21 cm³ s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "5783448c-ba70-4b66-b489-39ddef9c7be4",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a table of results for an experiment on the rate of reaction.\n\nWhat volume of gas is collected during the second minute of the reaction?",
+      "choices": [
+        "30.00 cm³",
+        "18.00 cm³",
+        "12.00 cm³",
+        "5.00 cm³"
+      ],
+      "answer": "C",
+      "explanation": "The second minute is from 60 s to 120 s. Volume collected = 30.00 − 18.00 = 12.00 cm³.",
+      "diagram": true
+    },
+    {
+      "id": "16",
+      "source": "5783448c-ba70-4b66-b489-39ddef9c7be4",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a table of results for an experiment on the rate of reaction.\n\nWhat is the average rate of reaction during the third minute?\n\n[Average rate of reaction = Change in volume of gas ÷ Time taken]",
+      "choices": [
+        "0.12 cm³ s⁻¹",
+        "0.21 cm³ s⁻¹",
+        "0.31 cm³ s⁻¹",
+        "0.03 cm³ s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "The third minute is from 120 s to 180 s. Average rate = (37 − 30) ÷ 60 = 0.12 cm³ s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "17",
+      "source": "870479d4-8462-45c2-a0fe-5c30191fe017",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "The diagram shows a table of results for a reaction between an acid and a metal.\n\nThe experiment is repeated at a higher temperature with the same quantities of reactants. Which result is expected?",
+      "choices": [
+        "80 cm³ of gas is collected in more than 150 s",
+        "More than 80 cm³ of gas is collected in 150 s",
+        "Less than 80 cm³ of gas is collected in 210 s",
+        "80 cm³ of gas is collected in less than 150 s"
+      ],
+      "answer": "D",
+      "explanation": "A higher temperature increases the rate, so the reaction ends sooner. The amounts of reactants are unchanged, so the total volume of gas is still 80 cm³.",
+      "diagram": true
+    },
+    {
+      "id": "18",
+      "source": "870479d4-8462-45c2-a0fe-5c30191fe017",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a table of results for a reaction between an acid and a metal.\n\nIn which time interval is the most gas produced?",
+      "choices": [
+        "0 s to 30 s",
+        "60 s to 90 s",
+        "30 s to 60 s",
+        "120 s to 150 s"
+      ],
+      "answer": "C",
+      "explanation": "The gas produced in each interval is 15, 25, 15, 13 and 12 cm³. The largest, 25 cm³ (40 − 15), is from 30 s to 60 s.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "870479d4-8462-45c2-a0fe-5c30191fe017",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a table of results for a reaction between an acid and a metal.\n\nWhat is the average rate of reaction in the first 90 s?\n\n[Average rate of reaction = Change in volume of gas ÷ Time taken]",
+      "choices": [
+        "0.61 cm³ s⁻¹",
+        "0.53 cm³ s⁻¹",
+        "1.64 cm³ s⁻¹",
+        "0.50 cm³ s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "At 90 s the volume is 55 cm³. Average rate = 55 ÷ 90 = 0.61 cm³ s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "20",
+      "source": "870479d4-8462-45c2-a0fe-5c30191fe017",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a table of results for a reaction between an acid and a metal.\n\nWhy does the volume of gas stay at 80 cm³ after 150 s?",
+      "choices": [
+        "The gas dissolves back into the acid",
+        "One of the reactants has been used up",
+        "The temperature of the mixture has fallen",
+        "The metal has turned into a catalyst"
+      ],
+      "answer": "B",
+      "explanation": "The volume stops rising when the reaction ends, which happens when at least one reactant is completely used up.",
+      "diagram": true
+    },
+    {
+      "id": "21",
+      "source": "558c07cc-5d39-4a86-9f3f-95ebd46cb0e2",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a reaction between 1.8 g of magnesium tape and excess dilute hydrochloric acid.\n\nCalculate the average rate of reaction.\n\n[Average rate of reaction = Decrease in mass of reactant ÷ Time taken]",
+      "choices": [
+        "0.06 g s⁻¹",
+        "0.04 g s⁻¹",
+        "0.12 g s⁻¹",
+        "25.00 g s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "All the magnesium has reacted at 45 s. Average rate = 1.8 ÷ 45 = 0.04 g s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "22",
+      "source": "558c07cc-5d39-4a86-9f3f-95ebd46cb0e2",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a reaction between magnesium tape and excess dilute hydrochloric acid.\n\nWhich observation shows that the reaction is complete at 45 s?",
+      "choices": [
+        "The acid turns colourless",
+        "The test tube becomes cold",
+        "A white precipitate is formed",
+        "No more gas bubbles are released"
+      ],
+      "answer": "D",
+      "explanation": "At 45 s the magnesium tape has disappeared and no more bubbles of gas form, so the reaction has stopped.",
+      "diagram": true
+    },
+    {
+      "id": "23",
+      "source": "558c07cc-5d39-4a86-9f3f-95ebd46cb0e2",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "The diagram shows a reaction between magnesium tape and excess dilute hydrochloric acid.\n\nThe experiment is repeated using the same mass of magnesium powder in place of the tape. What is expected?",
+      "choices": [
+        "The magnesium disappears in less than 45 s",
+        "The magnesium disappears in more than 45 s",
+        "More gas is produced in total",
+        "No gas bubbles are produced"
+      ],
+      "answer": "A",
+      "explanation": "Powder has a larger total surface area than tape, so the rate is higher and the reaction ends sooner. The total gas is the same because the mass of magnesium is the same.",
+      "diagram": true
+    },
+    {
+      "id": "24",
+      "source": "558c07cc-5d39-4a86-9f3f-95ebd46cb0e2",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a reaction between magnesium tape and excess dilute hydrochloric acid.\n\nWhich quantity can be measured to compare the rate of this reaction with another?",
+      "choices": [
+        "Colour of the gas bubbles released",
+        "Volume of the test tube used",
+        "Time taken for the magnesium to disappear",
+        "Boiling point of the acid used"
+      ],
+      "answer": "C",
+      "explanation": "The shorter the time taken for the same mass of magnesium to react completely, the higher the rate of reaction.",
+      "diagram": true
+    },
+    {
+      "id": "25",
+      "source": "02ed3ddf-89b6-45f7-bde2-49f848dfcb4b",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a test on gas P, which is released when zinc reacts with dilute sulphuric acid.\n\nWhat is observed?",
+      "choices": [
+        "The splinter burns more brightly",
+        "The splinter goes out quietly",
+        "A 'pop' sound is heard",
+        "White fumes fill the test tube"
+      ],
+      "answer": "C",
+      "explanation": "A metal and a dilute acid release hydrogen gas. Hydrogen burns with a 'pop' sound when a burning wooden splinter is brought near.",
+      "diagram": true
+    },
+    {
+      "id": "26",
+      "source": "02ed3ddf-89b6-45f7-bde2-49f848dfcb4b",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a test on gas P. A 'pop' sound is heard.\n\nWhich pair of substances reacts to release gas P?",
+      "choices": [
+        "Marble chips and dilute hydrochloric acid",
+        "Magnesium and dilute hydrochloric acid",
+        "Hydrogen peroxide and manganese(IV) oxide",
+        "Sodium thiosulphate and sulphuric acid"
+      ],
+      "answer": "B",
+      "explanation": "The 'pop' sound shows gas P is hydrogen, released when a metal reacts with a dilute acid. Marble and acid give carbon dioxide; hydrogen peroxide gives oxygen.",
+      "diagram": true
+    },
+    {
+      "id": "27",
+      "source": "9800fc76-22e8-487b-8b34-943ff52a4e57",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "The diagram shows a large piece of meat and small pieces of meat of the same total mass being grilled. The small pieces cook faster.\n\nWhich other practice uses the same idea?",
+      "choices": [
+        "Keeping fish in a freezer so it stays fresh longer",
+        "Using a pressure cooker to soften tough meat",
+        "Using hotter oil so that chicken fries faster",
+        "Chopping firewood into thin sticks so it burns faster"
+      ],
+      "answer": "D",
+      "explanation": "Both use the size of the reactant: smaller pieces have a larger total surface area. The others use temperature or pressure.",
+      "diagram": true
+    },
+    {
+      "id": "28",
+      "source": "9800fc76-22e8-487b-8b34-943ff52a4e57",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "The diagram shows a large piece of meat and small pieces of meat of the same total mass being grilled. The small pieces cook faster.\n\nThe cook wants the large piece to cook faster without cutting it. What should be done?",
+      "choices": [
+        "Make the charcoal fire hotter",
+        "Use a wider grill",
+        "Turn the meat less often",
+        "Use a thicker piece of meat"
+      ],
+      "answer": "A",
+      "explanation": "Without changing the size, the rate can be raised by increasing the temperature.",
+      "diagram": true
+    },
+    {
+      "id": "29",
+      "source": "0f0d558d-ab51-4be9-bdc8-b80939f9090f",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "The diagram shows the same mass of meat prepared in two ways: small pieces on skewers and one large piece. Both are grilled over the same fire.\n\nWhich is cooked first, and why?",
+      "choices": [
+        "The skewered pieces; their total surface area is larger",
+        "The skewered pieces; their total mass is smaller",
+        "The large piece; its total surface area is larger",
+        "The large piece; it takes in heat on fewer sides"
+      ],
+      "answer": "A",
+      "explanation": "For the same mass, small pieces have a larger total surface area exposed to heat, so they cook faster.",
+      "diagram": true
+    },
+    {
+      "id": "30",
+      "source": "183b5b02-a9d4-4c6f-a6a3-e025d37ce71d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "The diagram shows the Haber Process.\n\nWhich catalyst is used in the reactor?",
+      "choices": [
+        "Nickel",
+        "Platinum",
+        "Iron",
+        "Vanadium(V) oxide"
+      ],
+      "answer": "C",
+      "explanation": "Iron is the catalyst in the Haber Process. Vanadium(V) oxide is the catalyst in the Contact Process.",
+      "diagram": true
+    },
+    {
+      "id": "31",
+      "source": "183b5b02-a9d4-4c6f-a6a3-e025d37ce71d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "The diagram shows the Haber Process.\n\nWhat is the function of the cooling chamber?",
+      "choices": [
+        "To cool the catalyst before it is reused",
+        "To condense ammonia gas into a liquid",
+        "To separate nitrogen from hydrogen",
+        "To lower the pressure of the gas mixture"
+      ],
+      "answer": "B",
+      "explanation": "The gases leaving the reactor are cooled so that ammonia condenses and is collected as liquid ammonia.",
+      "diagram": true
+    },
+    {
+      "id": "32",
+      "source": "183b5b02-a9d4-4c6f-a6a3-e025d37ce71d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "The diagram shows the Haber Process.\n\nWhat happens to the nitrogen and hydrogen that have not reacted?",
+      "choices": [
+        "They are released into the air",
+        "They are burnt as fuel for the reactor",
+        "They are dissolved in the liquid ammonia",
+        "They are piped back to be used again"
+      ],
+      "answer": "D",
+      "explanation": "The pipe from the cooling chamber carries the unreacted gases back to the compressor so that they pass through the reactor again.",
+      "diagram": true
+    },
+    {
+      "id": "33",
+      "source": "183b5b02-a9d4-4c6f-a6a3-e025d37ce71d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "The diagram shows the Haber Process.\n\nWhy is the mixture of gases compressed to 200 atm?",
+      "choices": [
+        "To turn the gases into liquids before they react",
+        "To bring the gas particles closer so they react faster",
+        "To cool the gases before they enter the reactor",
+        "To remove impurities from the mixture of gases"
+      ],
+      "answer": "B",
+      "explanation": "High pressure pushes the gas particles closer together, so they collide more often and the rate of reaction increases.",
+      "diagram": true
+    },
+    {
+      "id": "34",
+      "source": "5d1d2286-b6f0-4841-91fc-5d453fbf4077",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "The diagram shows an experiment to study the rate of reaction.\n\nWhich change would decrease the rate of reaction?",
+      "choices": [
+        "Replacing the zinc powder with zinc granules",
+        "Warming the dilute hydrochloric acid",
+        "Using more concentrated hydrochloric acid",
+        "Adding a suitable catalyst to the acid"
+      ],
+      "answer": "A",
+      "explanation": "Granules have a smaller total surface area than powder of the same mass, so the rate is lower. The other changes increase the rate.",
+      "diagram": true
+    },
+    {
+      "id": "35",
+      "source": "5d1d2286-b6f0-4841-91fc-5d453fbf4077",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "The diagram shows an experiment to study the rate of reaction.\n\nWhich factor does not affect the rate of this reaction?",
+      "choices": [
+        "Temperature",
+        "Concentration",
+        "Size of reactant",
+        "Pressure"
+      ],
+      "answer": "D",
+      "explanation": "Pressure affects the rate only when the reactants are gases. Here the reactants are a solid and a solution.",
+      "diagram": true
+    },
+    {
+      "id": "36",
+      "source": "5d1d2286-b6f0-4841-91fc-5d453fbf4077",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "The diagram shows an experiment to study the rate of reaction.\n\nThe acid is warmed from 30 °C to 50 °C before the zinc powder is added. Why is the reaction faster?",
+      "choices": [
+        "The particles of acid become larger in size",
+        "The number of acid particles in the tube increases",
+        "The particles gain kinetic energy and collide more often",
+        "The zinc powder starts to act as a catalyst"
+      ],
+      "answer": "C",
+      "explanation": "At a higher temperature the particles move faster, so they collide more often and with more energy. The number and size of the particles do not change.",
+      "diagram": true
+    },
+    {
+      "id": "37",
+      "source": "5d1d2286-b6f0-4841-91fc-5d453fbf4077",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows an experiment to study the rate of reaction.\n\nWhich apparatus should be connected to the test tube to measure the volume of gas released?",
+      "choices": [
+        "Thermometer",
+        "Electronic balance",
+        "Gas syringe",
+        "Filter funnel"
+      ],
+      "answer": "C",
+      "explanation": "A gas syringe (or a burette filled with water) collects the gas and shows its volume.",
+      "diagram": true
+    },
+    {
+      "id": "38",
+      "source": "6f57f955-d2a0-4352-a68f-c74e4301c100",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a graph of the total volume of hydrogen gas against time when magnesium reacts with dilute hydrochloric acid.\n\nWhat is the rate of reaction between P and Q?",
+      "choices": [
+        "It is zero",
+        "It is at its highest",
+        "It is increasing",
+        "It is decreasing"
+      ],
+      "answer": "A",
+      "explanation": "From P to Q the graph is horizontal, so no more gas is produced. The gradient is zero, so the rate of reaction is zero.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "6f57f955-d2a0-4352-a68f-c74e4301c100",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a graph of the total volume of hydrogen gas against time when magnesium reacts with dilute hydrochloric acid.\n\nAt which part of the graph is the rate of reaction the highest?",
+      "choices": [
+        "Just before reaching P",
+        "Exactly at point P",
+        "Between points P and Q",
+        "At the start of the reaction"
+      ],
+      "answer": "D",
+      "explanation": "The graph is steepest at the start, when the reactants are present in the largest amounts.",
+      "diagram": true
+    },
+    {
+      "id": "40",
+      "source": "6f57f955-d2a0-4352-a68f-c74e4301c100",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows a graph of the total volume of hydrogen gas against time when magnesium reacts with dilute hydrochloric acid.\n\nWhy does the curve become less steep before it reaches P?",
+      "choices": [
+        "The temperature of the mixture is rising",
+        "The amounts of reactants are decreasing",
+        "The hydrogen gas is escaping from the tube",
+        "The amount of product is decreasing"
+      ],
+      "answer": "B",
+      "explanation": "As the reactants are used up, fewer particles are left to react, so the rate falls and the curve becomes less steep.",
+      "diagram": true
+    },
+    {
+      "id": "41",
+      "source": "6f57f955-d2a0-4352-a68f-c74e4301c100",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "The diagram shows a graph of the total volume of hydrogen gas against time when magnesium reacts with dilute hydrochloric acid.\n\nThe experiment is repeated with the same quantities of magnesium and acid, but the acid is warmer. How does the new graph compare with this one?",
+      "choices": [
+        "Steeper at the start, level at a greater height",
+        "Less steep at the start, level at the same height",
+        "Less steep at the start, level at a lower height",
+        "Steeper at the start, level at the same height"
+      ],
+      "answer": "D",
+      "explanation": "Warmer acid gives a higher rate, so the curve is steeper. The same quantities of reactants give the same total volume of gas.",
+      "diagram": true
+    },
+    {
+      "id": "42",
+      "source": "17325f37-3f16-4af2-91fb-dcbc47be0f1d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "The diagram shows two pots, P and Q, used to cook the same amount of beef.\n\nWhy does the beef cook faster in pot Q?",
+      "choices": [
+        "Pot Q is made of a thicker metal",
+        "Water boils at a higher temperature in pot Q",
+        "Pot Q holds more water than pot P",
+        "Steam escapes more easily from pot Q"
+      ],
+      "answer": "B",
+      "explanation": "Q is a pressure cooker. The trapped steam raises the pressure, so water boils above 100 °C and the food cooks at a higher temperature.",
+      "diagram": true
+    },
+    {
+      "id": "43",
+      "source": "17325f37-3f16-4af2-91fb-dcbc47be0f1d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "The diagram shows two pots, P and Q, used to cook the same amount of beef.\n\nWhich two factors make the rate of reaction higher in pot Q?",
+      "choices": [
+        "Size and catalyst",
+        "Concentration and size",
+        "Pressure and temperature",
+        "Catalyst and concentration"
+      ],
+      "answer": "C",
+      "explanation": "The pressure cooker Q has a higher pressure inside, which gives a higher cooking temperature.",
+      "diagram": true
+    },
+    {
+      "id": "44",
+      "source": "17325f37-3f16-4af2-91fb-dcbc47be0f1d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "The diagram shows two pots, P and Q, used to cook the same amount of beef.\n\nWhat is an advantage of using pot Q instead of pot P?",
+      "choices": [
+        "It saves fuel because the cooking time is shorter",
+        "It cooks the food at a lower temperature",
+        "It cooks the food without using any water",
+        "It stops all chemical changes in the food"
+      ],
+      "answer": "A",
+      "explanation": "Food cooks faster in a pressure cooker, so less gas or electricity is used.",
+      "diagram": true
+    },
+    {
+      "id": "45",
+      "source": "8613f020-b83b-4eaf-ae26-1e6342af90c7",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows magnesium tape burning in air.\n\nWhat is observed?",
+      "choices": [
+        "A blue flame and a black powder",
+        "A yellow flame and a brown gas",
+        "A dull red glow and a grey liquid",
+        "A bright white flame and a white ash"
+      ],
+      "answer": "D",
+      "explanation": "Magnesium burns quickly with a dazzling white flame and leaves a white ash.",
+      "diagram": true
+    },
+    {
+      "id": "46",
+      "source": "8613f020-b83b-4eaf-ae26-1e6342af90c7",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows magnesium tape burning in air.\n\nWhy is this classified as a fast reaction?",
+      "choices": [
+        "It gives out heat and light",
+        "It needs oxygen from the air",
+        "It is completed in a short time",
+        "It forms a solid product"
+      ],
+      "answer": "C",
+      "explanation": "A fast reaction takes a short time to complete, so its rate is high. Slow reactions such as rusting can also need oxygen and form solids.",
+      "diagram": true
+    },
+    {
+      "id": "47",
+      "source": "8613f020-b83b-4eaf-ae26-1e6342af90c7",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The diagram shows magnesium tape burning in air.\n\nWhat is the product of this reaction?",
+      "choices": [
+        "Magnesium oxide",
+        "Magnesium chloride",
+        "Magnesium hydroxide",
+        "Magnesium carbonate"
+      ],
+      "answer": "A",
+      "explanation": "Magnesium combines with oxygen in the air to form magnesium oxide, the white ash.",
+      "diagram": true
+    },
+    {
+      "id": "48",
+      "source": "ef6fc4c9-970b-4578-a830-964558cd6fcb",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The mass of a reactant is recorded every minute during a reaction. Which unit is suitable for the rate of reaction?",
+      "choices": [
+        "g cm⁻³",
+        "g min⁻¹",
+        "cm³ g⁻¹",
+        "min g⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Rate of reaction = change in mass ÷ time taken, so the unit is gram per minute, g min⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "49",
+      "source": "53ec27ab-46b7-4cdb-b85c-bb5cf1b2a5ff",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "Which of the following is a slow reaction?",
+      "choices": [
+        "Burning of a matchstick in air",
+        "Formation of stalactites in a limestone cave",
+        "Explosion of firecrackers at a festival",
+        "Reaction of sodium with cold water"
+      ],
+      "answer": "B",
+      "explanation": "Stalactites take thousands of years to form. Burning, explosions and the reaction of sodium with water are over within seconds.",
+      "diagram": false
+    },
+    {
+      "id": "50",
+      "source": "53ec27ab-46b7-4cdb-b85c-bb5cf1b2a5ff",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "Which pair of reactions is classified correctly?",
+      "choices": [
+        "Fast: rusting of iron; Slow: burning of gas",
+        "Fast: fermentation; Slow: explosion of fireworks",
+        "Fast: photosynthesis; Slow: burning of petrol",
+        "Fast: neutralisation; Slow: ripening of fruit"
+      ],
+      "answer": "D",
+      "explanation": "Neutralisation happens at once when acid and alkali are mixed, while fruit takes days to ripen. Rusting, fermentation and photosynthesis are slow reactions.",
+      "diagram": false
+    },
+    {
+      "id": "51",
+      "source": "ef6fc4c9-970b-4578-a830-964558cd6fcb",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "Reaction X is complete in 10 s and reaction Y is complete in 10 minutes. Which statement is correct?",
+      "choices": [
+        "X has a higher rate of reaction than Y",
+        "Y has a higher rate of reaction than X",
+        "X and Y have the same rate of reaction",
+        "X produces more product than Y"
+      ],
+      "answer": "A",
+      "explanation": "The shorter the time taken, the higher the rate of reaction. Time taken says nothing about the amount of product.",
+      "diagram": false
+    },
+    {
+      "id": "52",
+      "source": "ef6fc4c9-970b-4578-a830-964558cd6fcb",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "Marble chips react with dilute hydrochloric acid to release carbon dioxide gas. Which change is not suitable for measuring the rate of this reaction?",
+      "choices": [
+        "Decrease in the mass of marble chips",
+        "Increase in the volume of gas collected",
+        "Change in the colour of the solution",
+        "Decrease in the mass of the flask and contents"
+      ],
+      "answer": "C",
+      "explanation": "The mixture stays colourless, so there is no colour change to follow. The mass of marble, volume of gas and total mass all change with time.",
+      "diagram": false
+    },
+    {
+      "id": "53",
+      "source": "558c07cc-5d39-4a86-9f3f-95ebd46cb0e2",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "2.4 g of calcium carbonate reacts completely with excess acid in 2 minutes. What is the average rate of reaction?",
+      "choices": [
+        "1.20 g s⁻¹",
+        "0.20 g s⁻¹",
+        "0.02 g s⁻¹",
+        "0.83 g s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "2 minutes = 120 s. Average rate = 2.4 ÷ 120 = 0.02 g s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "54",
+      "source": "5783448c-ba70-4b66-b489-39ddef9c7be4",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "A reaction releases gas at an average rate of 0.5 cm³ s⁻¹. What volume of gas is collected in 1 minute 30 seconds?",
+      "choices": [
+        "65 cm³",
+        "45 cm³",
+        "180 cm³",
+        "30 cm³"
+      ],
+      "answer": "B",
+      "explanation": "1 minute 30 seconds = 90 s. Volume = rate × time = 0.5 × 90 = 45 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "55",
+      "source": "6cdd6437-ed57-4763-90f2-20854a5e850f",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "A reaction produces 48 cm³ of gas at an average rate of 0.4 cm³ s⁻¹. How long does the reaction take?",
+      "choices": [
+        "19 s",
+        "100 s",
+        "192 s",
+        "120 s"
+      ],
+      "answer": "D",
+      "explanation": "Time = volume ÷ rate = 48 ÷ 0.4 = 120 s.",
+      "diagram": false
+    },
+    {
+      "id": "56",
+      "source": "558c07cc-5d39-4a86-9f3f-95ebd46cb0e2",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "A flask containing marble chips and acid is placed on a balance. The reading falls from 150.60 g to 149.70 g in 3 minutes. What is the average rate of reaction?",
+      "choices": [
+        "0.30 g min⁻¹",
+        "0.90 g min⁻¹",
+        "3.33 g min⁻¹",
+        "0.03 g min⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Loss in mass = 150.60 − 149.70 = 0.90 g. Average rate = 0.90 ÷ 3 = 0.30 g min⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "57",
+      "source": "483dca6b-ddc8-44e7-9b2d-fbf9270caa9a",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "Marble chips react with acid in an open flask on a balance. Why does the reading on the balance decrease?",
+      "choices": [
+        "Carbon dioxide gas escapes into the air",
+        "The acid evaporates completely",
+        "The marble chips dissolve in the acid",
+        "Water is absorbed by the marble chips"
+      ],
+      "answer": "A",
+      "explanation": "The reaction releases carbon dioxide gas, which leaves the open flask, so the total mass falls. Dissolving alone does not change the mass.",
+      "diagram": false
+    },
+    {
+      "id": "58",
+      "source": "c43202f4-5b68-48f5-a07b-9e03cd1b7184",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "The volume of gas released in a reaction is plotted against time. How is the rate of reaction at the 30th second found?",
+      "choices": [
+        "By dividing the total volume by the total time",
+        "By reading the highest point of the curve",
+        "From the gradient of the tangent at 30 s",
+        "By measuring the area under the curve"
+      ],
+      "answer": "C",
+      "explanation": "The rate at a particular instant is the gradient of the tangent to the curve at that time. Total volume ÷ total time gives the average rate.",
+      "diagram": false
+    },
+    {
+      "id": "59",
+      "source": "a0ab83b3-7821-4246-905b-28dc2f6dc531",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "In two experiments, X and Y, the volume of gas collected is plotted against time. The curve for X is steeper at the start than the curve for Y. What does this show?",
+      "choices": [
+        "X produces more gas in total",
+        "X has a higher initial rate of reaction",
+        "X uses more reactant than Y",
+        "X takes a longer time to finish"
+      ],
+      "answer": "B",
+      "explanation": "The steeper the curve, the more gas is produced per second, so the rate is higher. The total gas is shown by the final height, not the steepness.",
+      "diagram": false
+    },
+    {
+      "id": "60",
+      "source": "affd4b4f-b379-4f88-b419-09c950fa6499",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "Sodium thiosulphate solution reacts with sulphuric acid in a conical flask placed on a mark X. The mark disappears from sight after 25 s. What is the value of 1/t, which represents the rate of reaction?",
+      "choices": [
+        "0.25 s⁻¹",
+        "0.40 s⁻¹",
+        "25.00 s⁻¹",
+        "0.04 s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "1/t = 1 ÷ 25 = 0.04 s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "61",
+      "source": "affd4b4f-b379-4f88-b419-09c950fa6499",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "In experiment A the mark X under a flask of reacting sodium thiosulphate solution disappears in 20 s. In experiment B it disappears in 50 s. Which statement is correct?",
+      "choices": [
+        "The rate in B is 2.5 times the rate in A",
+        "The rate in A is 2.5 times the rate in B",
+        "The rate in A is 30 times the rate in B",
+        "The rates in A and B are the same"
+      ],
+      "answer": "B",
+      "explanation": "Rate is proportional to 1/t. Rate in A ÷ rate in B = (1/20) ÷ (1/50) = 50 ÷ 20 = 2.5.",
+      "diagram": false
+    },
+    {
+      "id": "62",
+      "source": "ef6fc4c9-970b-4578-a830-964558cd6fcb",
+      "topic": "4.1 Introduction to Rate of Reaction",
+      "question": "Which pair of measurements is needed to calculate an average rate of reaction?",
+      "choices": [
+        "Change in quantity of a substance and time taken",
+        "Rise in temperature and mass of catalyst",
+        "Mass of catalyst and volume of gas",
+        "First and last colours of the mixture"
+      ],
+      "answer": "A",
+      "explanation": "Rate of reaction = change in the quantity of a reactant or product ÷ time taken for the change.",
+      "diagram": false
+    },
+    {
+      "id": "63",
+      "source": "affd4b4f-b379-4f88-b419-09c950fa6499",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "A student studies the effect of temperature on the rate of reaction between sodium thiosulphate solution and sulphuric acid. What is the manipulated variable?",
+      "choices": [
+        "Time taken for the mark X to disappear",
+        "Concentration of sodium thiosulphate solution",
+        "Volume of sulphuric acid used",
+        "Temperature of sodium thiosulphate solution"
+      ],
+      "answer": "D",
+      "explanation": "The manipulated variable is the one that is changed on purpose: the temperature. The time taken for X to disappear is the responding variable.",
+      "diagram": false
+    },
+    {
+      "id": "64",
+      "source": "affd4b4f-b379-4f88-b419-09c950fa6499",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "When sodium thiosulphate solution reacts with sulphuric acid in a flask placed on a mark X, why does the mark disappear from sight?",
+      "choices": [
+        "A white precipitate of salt is formed",
+        "A brown gas fills the conical flask",
+        "A yellow precipitate of sulphur is formed",
+        "The paper under the flask is bleached"
+      ],
+      "answer": "C",
+      "explanation": "The reaction produces sulphur, a yellow solid, which makes the mixture cloudy until the mark can no longer be seen.",
+      "diagram": false
+    },
+    {
+      "id": "65",
+      "source": "affd4b4f-b379-4f88-b419-09c950fa6499",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "In an experiment on the effect of temperature using sodium thiosulphate solution and sulphuric acid, which must be kept constant?",
+      "choices": [
+        "Temperature of sodium thiosulphate solution",
+        "Time taken for the mark X to disappear",
+        "Concentration of sodium thiosulphate solution",
+        "Rate of formation of the precipitate"
+      ],
+      "answer": "C",
+      "explanation": "Only temperature is changed. The concentrations and volumes of both solutions are fixed so the test is fair.",
+      "diagram": false
+    },
+    {
+      "id": "66",
+      "source": "affd4b4f-b379-4f88-b419-09c950fa6499",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "Sodium thiosulphate solution at 30 °C, 35 °C, 40 °C and 45 °C is reacted with sulphuric acid. The times taken for a mark X to disappear are 50 s, 40 s, 32 s and 25 s. What can be concluded?",
+      "choices": [
+        "The higher the temperature, the higher the rate",
+        "The higher the temperature, the lower the rate",
+        "The higher the temperature, the longer the time",
+        "The temperature has no effect on the rate"
+      ],
+      "answer": "A",
+      "explanation": "As the temperature rises, the time taken becomes shorter, so the rate of reaction becomes higher.",
+      "diagram": false
+    },
+    {
+      "id": "67",
+      "source": "980650ef-9622-4a9a-8f91-0cb16ba6ab02",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "When the temperature of a reaction mixture is raised, which property of the reactant particles increases?",
+      "choices": [
+        "Particle mass",
+        "Particle size",
+        "Total number",
+        "Kinetic energy"
+      ],
+      "answer": "D",
+      "explanation": "Heating gives the particles more kinetic energy, so they move faster and collide more often. Their mass, size and number do not change.",
+      "diagram": false
+    },
+    {
+      "id": "68",
+      "source": "5d1d2286-b6f0-4841-91fc-5d453fbf4077",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "Identical 1 g pieces of magnesium ribbon are added to four acids at the same temperature. Which acid gives the highest rate of reaction?",
+      "choices": [
+        "150 cm³ of 1.0 mol dm⁻³ hydrochloric acid",
+        "50 cm³ of 2.0 mol dm⁻³ hydrochloric acid",
+        "100 cm³ of 0.5 mol dm⁻³ hydrochloric acid",
+        "200 cm³ of 0.1 mol dm⁻³ hydrochloric acid"
+      ],
+      "answer": "B",
+      "explanation": "The rate depends on the concentration of the acid, not its volume. 2.0 mol dm⁻³ is the most concentrated.",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "980650ef-9622-4a9a-8f91-0cb16ba6ab02",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "Water is added to hydrochloric acid before it is reacted with zinc. How does this affect the reaction?",
+      "choices": [
+        "More acid particles per unit volume; higher rate",
+        "Slower acid particles in the solution; lower rate",
+        "Larger acid particles in the solution; higher rate",
+        "Fewer acid particles per unit volume; lower rate"
+      ],
+      "answer": "D",
+      "explanation": "Adding water lowers the concentration: there are fewer acid particles in the same volume, so collisions with zinc are less frequent.",
+      "diagram": false
+    },
+    {
+      "id": "70",
+      "source": "affd4b4f-b379-4f88-b419-09c950fa6499",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "Sodium thiosulphate solutions of different concentrations are reacted with sulphuric acid, and the time, t, for a mark X to disappear is recorded. Which relationship is correct?",
+      "choices": [
+        "Concentration is directly proportional to t",
+        "Concentration is directly proportional to 1/t",
+        "Concentration is inversely proportional to 1/t",
+        "Concentration is not related to t"
+      ],
+      "answer": "B",
+      "explanation": "The higher the concentration, the shorter the time t, so the rate 1/t increases in direct proportion to the concentration.",
+      "diagram": false
+    },
+    {
+      "id": "71",
+      "source": "bacc3842-bf35-4ec2-8bff-96f608e406c5",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "A solid cube with sides of 2 cm is cut into 8 cubes with sides of 1 cm. How does the total surface area change?",
+      "choices": [
+        "24 cm² to 12 cm²",
+        "8 cm² to 48 cm²",
+        "24 cm² to 48 cm²",
+        "24 cm² to 24 cm²"
+      ],
+      "answer": "C",
+      "explanation": "Large cube: 6 × 2 × 2 = 24 cm². Eight small cubes: 8 × 6 × 1 × 1 = 48 cm². Cutting doubles the total surface area.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "bacc3842-bf35-4ec2-8bff-96f608e406c5",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "5 g of calcium carbonate is added to excess dilute nitric acid. In which form does the calcium carbonate react the fastest?",
+      "choices": [
+        "Fine powder",
+        "Small chips",
+        "Large chips",
+        "A single lump"
+      ],
+      "answer": "A",
+      "explanation": "For the same mass, the finer the solid, the larger its total surface area exposed to the acid and the higher the rate.",
+      "diagram": false
+    },
+    {
+      "id": "73",
+      "source": "8adb6460-21cf-4407-9b2f-41c7987c9d86",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "Flour dust floating in the air of a flour mill can burn explosively, but flour packed in a sack burns slowly. Why?",
+      "choices": [
+        "Dust has a much greater mass than flour in a sack",
+        "Dust is at a much higher temperature than the sack",
+        "Dust contains a catalyst that the sack does not have",
+        "Dust has a very large surface area exposed to oxygen"
+      ],
+      "answer": "D",
+      "explanation": "Tiny particles spread in the air have a very large total surface area in contact with oxygen, so they burn extremely fast.",
+      "diagram": false
+    },
+    {
+      "id": "74",
+      "source": "a0ab83b3-7821-4246-905b-28dc2f6dc531",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "5 g of marble chips and 5 g of marble powder are added separately to equal volumes of the same excess acid. Which quantity is the same in both experiments?",
+      "choices": [
+        "Time taken for the reaction to end",
+        "Rate of reaction at the start",
+        "Total volume of gas produced",
+        "Total surface area of the marble"
+      ],
+      "answer": "C",
+      "explanation": "The same mass of marble reacts completely in both, so the same total volume of carbon dioxide is produced. Only the rate is different.",
+      "diagram": false
+    },
+    {
+      "id": "75",
+      "source": "0f0d558d-ab51-4be9-bdc8-b80939f9090f",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "A patient is told to chew an antacid tablet before swallowing it. Why does this relieve a gastric pain faster?",
+      "choices": [
+        "Smaller pieces neutralise stomach acid faster",
+        "Chewing raises the temperature of the tablet",
+        "Chewing makes the stomach acid more concentrated",
+        "Saliva is a catalyst for the antacid tablet"
+      ],
+      "answer": "A",
+      "explanation": "Chewing breaks the tablet into small pieces with a larger total surface area, so it reacts with the stomach acid at a higher rate.",
+      "diagram": false
+    },
+    {
+      "id": "76",
+      "source": "5d1d2286-b6f0-4841-91fc-5d453fbf4077",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "What is a catalyst?",
+      "choices": [
+        "A substance that increases the amount of product that is formed in a chemical reaction",
+        "A substance that changes the rate of a reaction but is chemically unchanged at the end",
+        "A substance that is used up in order to start a slow chemical reaction going quickly",
+        "A substance that raises the temperature of the reactants during a chemical reaction"
+      ],
+      "answer": "B",
+      "explanation": "A catalyst changes the rate of a reaction without being chemically changed, and it does not change the amount of product.",
+      "diagram": false
+    },
+    {
+      "id": "77",
+      "source": "5d1d2286-b6f0-4841-91fc-5d453fbf4077",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "2 g of manganese(IV) oxide is added to hydrogen peroxide solution to speed up its decomposition. What is the mass of manganese(IV) oxide when the reaction ends?",
+      "choices": [
+        "0 g",
+        "2 g",
+        "1 g",
+        "4 g"
+      ],
+      "answer": "B",
+      "explanation": "Manganese(IV) oxide is a catalyst. It is not used up, so its mass is the same at the end of the reaction.",
+      "diagram": false
+    },
+    {
+      "id": "78",
+      "source": "02ed3ddf-89b6-45f7-bde2-49f848dfcb4b",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "Hydrogen peroxide decomposes quickly when manganese(IV) oxide is added. Which gas is released, and how is it tested?",
+      "choices": [
+        "Oxygen; it gives a 'pop' with a burning splinter",
+        "Hydrogen; it gives a 'pop' with a burning splinter",
+        "Carbon dioxide; it turns limewater cloudy",
+        "Oxygen; it relights a glowing wooden splinter"
+      ],
+      "answer": "D",
+      "explanation": "Hydrogen peroxide decomposes into water and oxygen. Oxygen relights a glowing splinter.",
+      "diagram": false
+    },
+    {
+      "id": "79",
+      "source": "a0ab83b3-7821-4246-905b-28dc2f6dc531",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "Equal volumes of the same hydrogen peroxide solution decompose completely, one with a catalyst and one without. Which statement is correct?",
+      "choices": [
+        "Same total volume of oxygen, produced faster with the catalyst",
+        "Larger total volume of oxygen, produced faster with the catalyst",
+        "Smaller total volume of oxygen, produced faster with the catalyst",
+        "Same total volume of oxygen, produced in the same time in both"
+      ],
+      "answer": "A",
+      "explanation": "A catalyst raises the rate only. The amount of hydrogen peroxide is the same, so the total volume of oxygen is the same.",
+      "diagram": false
+    },
+    {
+      "id": "80",
+      "source": "5d1d2286-b6f0-4841-91fc-5d453fbf4077",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "Which statement about catalysts is not correct?",
+      "choices": [
+        "Only a small amount of catalyst is needed",
+        "A catalyst is chemically unchanged at the end",
+        "One catalyst can speed up every chemical reaction",
+        "A catalyst may change in physical appearance"
+      ],
+      "answer": "C",
+      "explanation": "Catalysts are specific: a catalyst works for certain reactions only. The other three statements are true.",
+      "diagram": false
+    },
+    {
+      "id": "81",
+      "source": "5d1d2286-b6f0-4841-91fc-5d453fbf4077",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "What is the role of enzymes in the digestion of food?",
+      "choices": [
+        "They raise the temperature inside the stomach",
+        "They increase the concentration of the food",
+        "They act as catalysts for the breakdown of food",
+        "They break food into pieces by chewing action"
+      ],
+      "answer": "C",
+      "explanation": "Enzymes are biological catalysts that speed up reactions in living things, such as the breakdown of food.",
+      "diagram": false
+    },
+    {
+      "id": "82",
+      "source": "8adb6460-21cf-4407-9b2f-41c7987c9d86",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "For which reaction does a change in pressure affect the rate of reaction?",
+      "choices": [
+        "Zinc reacting with hydrochloric acid",
+        "Nitrogen gas reacting with hydrogen gas",
+        "Marble chips reacting with nitric acid",
+        "Sodium thiosulphate reacting with sulphuric acid"
+      ],
+      "answer": "B",
+      "explanation": "Pressure affects reactions in which the reactants are gases, because compressing gases brings their particles closer together.",
+      "diagram": false
+    },
+    {
+      "id": "83",
+      "source": "5d1d2286-b6f0-4841-91fc-5d453fbf4077",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "Zinc reacts with dilute hydrochloric acid under four sets of conditions. Which set gives the highest rate of reaction?",
+      "choices": [
+        "Zinc powder, 0.5 mol dm⁻³ acid, 30 °C",
+        "Zinc granules, 1.0 mol dm⁻³ acid, 40 °C",
+        "Zinc granules, 0.5 mol dm⁻³ acid, 30 °C",
+        "Zinc powder, 1.0 mol dm⁻³ acid, 40 °C"
+      ],
+      "answer": "D",
+      "explanation": "Powder (largest surface area), the higher concentration and the higher temperature all increase the rate.",
+      "diagram": false
+    },
+    {
+      "id": "84",
+      "source": "bacc3842-bf35-4ec2-8bff-96f608e406c5",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "Four experiments use marble and hydrochloric acid.\n\nP: chips, 1.0 mol dm⁻³ acid, 30 °C\nQ: powder, 1.0 mol dm⁻³ acid, 30 °C\nR: powder, 2.0 mol dm⁻³ acid, 30 °C\nS: chips, 1.0 mol dm⁻³ acid, 50 °C\n\nWhich two experiments should be compared to study the effect of the size of reactant only?",
+      "choices": [
+        "P and Q",
+        "P and S",
+        "Q and R",
+        "R and S"
+      ],
+      "answer": "A",
+      "explanation": "P and Q differ only in the size of the marble. P and S differ in temperature, and Q and R differ in concentration.",
+      "diagram": false
+    },
+    {
+      "id": "85",
+      "source": "5d1d2286-b6f0-4841-91fc-5d453fbf4077",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "Zinc granules react with excess dilute hydrochloric acid. Which change increases the total volume of hydrogen gas produced?",
+      "choices": [
+        "Using a larger mass of zinc",
+        "Using smaller pieces of zinc",
+        "Warming the acid before use",
+        "Adding a catalyst to the acid"
+      ],
+      "answer": "A",
+      "explanation": "With excess acid, the amount of gas depends on the amount of zinc. Smaller pieces, heat and a catalyst only make the same volume of gas form faster.",
+      "diagram": false
+    },
+    {
+      "id": "86",
+      "source": "5d1d2286-b6f0-4841-91fc-5d453fbf4077",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "Which pair of changes would both slow down the reaction between a metal and an acid?",
+      "choices": [
+        "Heating the mixture and adding water to the acid",
+        "Cooling the mixture and grinding the metal to powder",
+        "Cooling the mixture and adding water to the acid",
+        "Heating the mixture and using more concentrated acid"
+      ],
+      "answer": "C",
+      "explanation": "A lower temperature and a lower concentration both reduce the rate. Heating, grinding and concentrating all increase it.",
+      "diagram": false
+    },
+    {
+      "id": "87",
+      "source": "8adb6460-21cf-4407-9b2f-41c7987c9d86",
+      "topic": "4.2 Factors Affecting Rate of Reaction",
+      "question": "A student adds 5 g of marble chips to one flask of acid and 5 g of marble powder to another to compare the rates. Which action makes the comparison unfair?",
+      "choices": [
+        "Using the same volume of acid in both",
+        "Using acids of different concentrations",
+        "Keeping both flasks at room temperature",
+        "Timing both reactions from the start"
+      ],
+      "answer": "B",
+      "explanation": "Only the size of the marble should differ. If the concentration also differs, the effect of size cannot be identified.",
+      "diagram": false
+    },
+    {
+      "id": "88",
+      "source": "980650ef-9622-4a9a-8f91-0cb16ba6ab02",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "Fanning a charcoal fire makes the charcoal burn faster. Why?",
+      "choices": [
+        "The charcoal breaks into smaller pieces",
+        "The temperature of the charcoal falls",
+        "The moving air acts as a catalyst",
+        "More oxygen reaches the charcoal"
+      ],
+      "answer": "D",
+      "explanation": "Fanning brings fresh air to the charcoal, so the concentration of oxygen around it is higher and the rate of burning increases.",
+      "diagram": false
+    },
+    {
+      "id": "89",
+      "source": "17325f37-3f16-4af2-91fb-dcbc47be0f1d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "Why does food last longer when it is kept in a refrigerator?",
+      "choices": [
+        "Low temperature kills all the bacteria in food",
+        "Low temperature slows the reactions that spoil food",
+        "Cold air removes all the water from the food",
+        "The closed door keeps all oxygen away from food"
+      ],
+      "answer": "B",
+      "explanation": "At a low temperature the reactions that cause decay, and the activity of bacteria, are slowed down. The bacteria are not all killed.",
+      "diagram": false
+    },
+    {
+      "id": "90",
+      "source": "17325f37-3f16-4af2-91fb-dcbc47be0f1d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "Potato slices cook faster when fried in hot oil than when boiled in water. Why?",
+      "choices": [
+        "Hot oil is at a higher temperature than boiling water",
+        "Hot oil has a higher pressure than boiling water",
+        "Hot oil makes the potato slices become smaller",
+        "Hot oil is more concentrated than boiling water"
+      ],
+      "answer": "A",
+      "explanation": "Water boils at 100 °C, but cooking oil can be heated well above that. A higher temperature gives a higher rate of reaction.",
+      "diagram": false
+    },
+    {
+      "id": "91",
+      "source": "0f0d558d-ab51-4be9-bdc8-b80939f9090f",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "Some washing powders contain enzymes that help to remove stains faster. Which factor affecting the rate of reaction is applied?",
+      "choices": [
+        "Pressure",
+        "Size of reactant",
+        "Concentration",
+        "Catalyst"
+      ],
+      "answer": "D",
+      "explanation": "Enzymes are biological catalysts. They speed up the breakdown of stains such as protein and fat.",
+      "diagram": false
+    },
+    {
+      "id": "92",
+      "source": "affd4b4f-b379-4f88-b419-09c950fa6499",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "Why is hydrogen peroxide solution stored in a dark bottle in a cool place?",
+      "choices": [
+        "To speed up its decomposition",
+        "To increase its concentration",
+        "To slow down its decomposition",
+        "To change it into a catalyst"
+      ],
+      "answer": "C",
+      "explanation": "Heat and light speed up the decomposition of hydrogen peroxide into water and oxygen, so it is kept cool and away from light.",
+      "diagram": false
+    },
+    {
+      "id": "93",
+      "source": "183b5b02-a9d4-4c6f-a6a3-e025d37ce71d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "In the Haber Process, in what ratio by volume are nitrogen and hydrogen mixed?",
+      "choices": [
+        "3 : 1",
+        "1 : 1",
+        "1 : 3",
+        "2 : 3"
+      ],
+      "answer": "C",
+      "explanation": "One volume of nitrogen reacts with three volumes of hydrogen to form ammonia: N₂ + 3H₂ → 2NH₃.",
+      "diagram": false
+    },
+    {
+      "id": "94",
+      "source": "183b5b02-a9d4-4c6f-a6a3-e025d37ce71d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "What is the main use of the ammonia made in the Haber Process?",
+      "choices": [
+        "To make nitrogen fertilisers",
+        "To vulcanise natural rubber",
+        "To make margarine from oil",
+        "To make glass from sand"
+      ],
+      "answer": "A",
+      "explanation": "Most ammonia is used to make fertilisers such as ammonium sulphate, ammonium nitrate and urea.",
+      "diagram": false
+    },
+    {
+      "id": "95",
+      "source": "183b5b02-a9d4-4c6f-a6a3-e025d37ce71d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "From which source is the nitrogen for the Haber Process obtained?",
+      "choices": [
+        "Sea water",
+        "Natural gas",
+        "Limestone",
+        "Air"
+      ],
+      "answer": "D",
+      "explanation": "Nitrogen makes up about 78% of air and is separated from liquid air. Hydrogen is obtained from natural gas.",
+      "diagram": false
+    },
+    {
+      "id": "96",
+      "source": "183b5b02-a9d4-4c6f-a6a3-e025d37ce71d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "The Haber Process is carried out at about 450 °C instead of at room temperature. Why?",
+      "choices": [
+        "To condense the ammonia formed",
+        "To make the reaction fast enough",
+        "To melt the iron catalyst used",
+        "To lower the pressure needed"
+      ],
+      "answer": "B",
+      "explanation": "At room temperature nitrogen and hydrogen react far too slowly. A high temperature increases the rate of reaction.",
+      "diagram": false
+    },
+    {
+      "id": "97",
+      "source": "183b5b02-a9d4-4c6f-a6a3-e025d37ce71d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "Which catalyst is used in the Contact Process?",
+      "choices": [
+        "Manganese(IV) oxide",
+        "Iron",
+        "Nickel",
+        "Vanadium(V) oxide"
+      ],
+      "answer": "D",
+      "explanation": "Vanadium(V) oxide speeds up the reaction between sulphur dioxide and oxygen in the Contact Process. Iron is used in the Haber Process.",
+      "diagram": false
+    },
+    {
+      "id": "98",
+      "source": "183b5b02-a9d4-4c6f-a6a3-e025d37ce71d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "Which substance is manufactured by the Contact Process?",
+      "choices": [
+        "Nitric acid",
+        "Sulphuric acid",
+        "Ammonia",
+        "Hydrochloric acid"
+      ],
+      "answer": "B",
+      "explanation": "The Contact Process produces sulphuric acid. Ammonia is produced by the Haber Process.",
+      "diagram": false
+    },
+    {
+      "id": "99",
+      "source": "183b5b02-a9d4-4c6f-a6a3-e025d37ce71d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "In the Contact Process, which gas reacts with oxygen in the presence of a catalyst to form sulphur trioxide?",
+      "choices": [
+        "Nitrogen",
+        "Hydrogen",
+        "Sulphur dioxide",
+        "Carbon dioxide"
+      ],
+      "answer": "C",
+      "explanation": "Sulphur dioxide is oxidised to sulphur trioxide, which is then changed into sulphuric acid.",
+      "diagram": false
+    },
+    {
+      "id": "100",
+      "source": "183b5b02-a9d4-4c6f-a6a3-e025d37ce71d",
+      "topic": "4.3 Applications of the Concept of Rate of Reaction",
+      "question": "Why are catalysts widely used in the chemical industry?",
+      "choices": [
+        "Products are made in a shorter time at a lower cost",
+        "Products are made in larger amounts from less reactant",
+        "Reactions can take place without any heating at all",
+        "Reactants no longer need to be bought or replaced"
+      ],
+      "answer": "A",
+      "explanation": "A catalyst increases the rate, so more product is made per day, and it is not used up. It does not increase the amount of product from a given amount of reactant.",
+      "diagram": false
+    }
+  ]
+}
