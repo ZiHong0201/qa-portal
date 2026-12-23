@@ -4,6 +4,7 @@ import { BRANDS, brandWordmark } from "@/lib/brand";
 import { CHRISTMAS_2026, inSeason } from "@/lib/seasons";
 import type { UiLang } from "@/lib/i18n";
 import { LoginImages } from "@/components/login-images";
+import { Snowfall } from "@/components/snowfall";
 import type { LivePopupAd } from "@/lib/announcements.server";
 
 // YH Ideal's own front door, made to look like yhidealacademy.com rather than
@@ -17,15 +18,6 @@ const display = ZCOOL_QingKe_HuangYou({ weight: "400", subsets: ["latin"], varia
 const body = Nunito({ subsets: ["latin"], variable: "--font-yh-body" });
 
 const brand = BRANDS.yhideal;
-
-// Faint snow on the navy side over Christmas (lib/seasons): two offset grids
-// of dots, so it reads as scattered rather than ruled.
-const SNOW = {
-  backgroundImage:
-    "radial-gradient(circle, rgba(255,255,255,.5) 1.2px, transparent 1.6px), radial-gradient(circle, rgba(255,255,255,.3) 1px, transparent 1.4px)",
-  backgroundSize: "46px 46px, 29px 29px",
-  backgroundPosition: "0 0, 13px 19px",
-};
 
 /**
  * A split page: the centre's whole logo on white at the left, on the ground
@@ -104,7 +96,8 @@ export function YhShell({
       </aside>
 
       <section className="relative flex flex-1 flex-col items-center justify-center px-4 pt-4 pb-8 md:px-10 md:py-12">
-        {christmas && <div aria-hidden className="pointer-events-none absolute inset-0" style={SNOW} />}
+        {/* Snow on the navy side over Christmas (lib/seasons). */}
+        {christmas && <Snowfall />}
         <div className="absolute top-5 right-5 hidden md:block">
           <LanguageToggle />
         </div>
