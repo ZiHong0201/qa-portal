@@ -1,0 +1,726 @@
+{
+  "bot": "chemistry",
+  "chapter": "Form 4|7",
+  "questions": [
+    {
+      "id": "01",
+      "source": "942c96f4-c85d-498d-b104-9ff762003f94",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "Reaction P and reaction Q produce the same volume of gas. Reaction P is complete in 20 s and reaction Q is complete in 80 s. Which statement is correct?",
+      "choices": [
+        "The average rate of P is four times that of Q",
+        "The average rate of P is the same as that of Q",
+        "The average rate of Q is four times that of P",
+        "The average rate of P is one quarter that of Q"
+      ],
+      "answer": "A",
+      "explanation": "Rate is the change in quantity per unit time. For the same volume, a time that is 4 times shorter (80 ÷ 20) means a rate that is 4 times higher.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "0d757546-20c3-4c03-80ea-5ba93361168c",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "Sodium thiosulphate solution reacts with dilute sulphuric acid in a conical flask. Which is the most suitable way to find the rate of this reaction in a school laboratory?",
+      "choices": [
+        "Record the increase in mass of the conical flask every 30 s",
+        "Record the time for the blue colour of the mixture to fade",
+        "Record the time for a mark ‘X’ under the flask to disappear",
+        "Record the volume of hydrogen gas collected every 30 s"
+      ],
+      "answer": "C",
+      "explanation": "The reaction forms a yellow precipitate of sulphur, which slowly hides the mark. No hydrogen gas is produced and the mixture is not blue.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "5b34128b-f236-43ae-978c-190f2fa6d538",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "A pupil places a conical flask containing marble chips and acid on an electronic balance. She records the loss in mass, in grams, every 30 seconds. Which unit should she use for the rate of reaction?",
+      "choices": [
+        "s g⁻¹",
+        "g s⁻¹",
+        "g dm⁻³",
+        "cm³ s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Rate = change in mass ÷ time, so the unit is gram per second, g s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "164359cb-106d-44eb-b37a-4c6ed5c042ee",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "Which list contains fast reactions only?",
+      "choices": [
+        "Fermentation, neutralisation, rusting",
+        "Photosynthesis, precipitation, combustion",
+        "Rusting, photosynthesis, fermentation",
+        "Precipitation, neutralisation, combustion"
+      ],
+      "answer": "D",
+      "explanation": "Precipitation, neutralisation and combustion finish in a very short time. Rusting, photosynthesis and fermentation are slow.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "46d47cbc-ddbc-42a6-b2e5-26241b0597a1",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "The total volume of gas collected in an experiment is recorded.\nTime (s): 0, 20, 40, 60, 80, 100\nVolume of gas (cm³): 0, 18, 30, 38, 42, 42\nWhat is the average rate of reaction between 20 s and 60 s?",
+      "choices": [
+        "0.95 cm³ s⁻¹",
+        "0.33 cm³ s⁻¹",
+        "0.63 cm³ s⁻¹",
+        "0.50 cm³ s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Average rate = (38 − 18) ÷ (60 − 20) = 20 ÷ 40 = 0.50 cm³ s⁻¹. Dividing 38 by 60 gives the rate from the start instead.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "e3509d9e-6d27-4bec-b4ce-a7708d1d5f7f",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "The diagram shows the total volume of hydrogen gas collected at regular intervals when zinc reacts with dilute hydrochloric acid. What is the average rate of reaction in the second minute?",
+      "choices": [
+        "12.00 cm³ min⁻¹",
+        "9.50 cm³ min⁻¹",
+        "24.00 cm³ min⁻¹",
+        "14.50 cm³ min⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "The second minute is from 1.0 min to 2.0 min: (24.00 − 14.50) ÷ 1.0 = 9.50 cm³ min⁻¹. 12.00 cm³ min⁻¹ is the average for the first two minutes.",
+      "diagram": true
+    },
+    {
+      "id": "07",
+      "source": "e3509d9e-6d27-4bec-b4ce-a7708d1d5f7f",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "The diagram shows the total volume of hydrogen gas collected at regular intervals when zinc reacts with dilute hydrochloric acid. In which of these time intervals is the average rate of reaction the lowest?",
+      "choices": [
+        "1.5 min to 2.0 min",
+        "0.5 min to 1.0 min",
+        "1.0 min to 1.5 min",
+        "0.0 min to 0.5 min"
+      ],
+      "answer": "A",
+      "explanation": "The volumes collected in the half-minute intervals are 8.00, 6.50, 6.00 and 3.50 cm³. The smallest increase is from 1.5 min to 2.0 min, because the reactants are being used up.",
+      "diagram": true
+    },
+    {
+      "id": "08",
+      "source": "2e4cd3dc-f228-422e-8a5f-5c10d16a9f48",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "The diagram shows the volume of gas Q released against time, in minutes, when calcium carbonate reacts with dilute hydrochloric acid. What is the average rate of reaction from the second minute to the seventh minute?",
+      "choices": [
+        "20.0 cm³ min⁻¹",
+        "14.0 cm³ min⁻¹",
+        "6.0 cm³ min⁻¹",
+        "10.0 cm³ min⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "The volume is 40 cm³ at 2 min and 70 cm³ at 7 min. Average rate = (70 − 40) ÷ (7 − 2) = 6.0 cm³ min⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "2e4cd3dc-f228-422e-8a5f-5c10d16a9f48",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "The diagram shows the volume of gas Q released against time, in minutes, when calcium carbonate reacts with dilute hydrochloric acid. When is the reaction complete, and what is the total volume of gas released?",
+      "choices": [
+        "At 10 minutes, with 80 cm³ of gas",
+        "At 10 minutes, with 70 cm³ of gas",
+        "At 7 minutes, with 70 cm³ of gas",
+        "At 6 minutes, with 80 cm³ of gas"
+      ],
+      "answer": "C",
+      "explanation": "The curve becomes horizontal at 7 minutes, at a volume of 70 cm³. No more gas is released after that.",
+      "diagram": true
+    },
+    {
+      "id": "10",
+      "source": "2e4cd3dc-f228-422e-8a5f-5c10d16a9f48",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "The diagram shows the volume of gas Q released against time, in minutes, when calcium carbonate reacts with dilute hydrochloric acid. During which period is half of the total volume of gas reached?",
+      "choices": [
+        "Between 1 and 2 minutes",
+        "Between 2 and 3 minutes",
+        "Between 3 and 4 minutes",
+        "Between 5 and 6 minutes"
+      ],
+      "answer": "A",
+      "explanation": "The total volume is 70 cm³, so half is 35 cm³. The curve passes 25 cm³ at 1 minute and 40 cm³ at 2 minutes. Half the gas is released well before half the time because the reaction is fastest at the start.",
+      "diagram": true
+    },
+    {
+      "id": "11",
+      "source": "491ba2c5-c1ab-4e09-bbc5-081eee3181e6",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "0.12 g of magnesium reacts completely with excess dilute hydrochloric acid in 40 s at room conditions. What is the average rate of reaction?\nMg + 2HCl → MgCl₂ + H₂\n[Relative atomic mass: Mg = 24; molar volume = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "0.3 cm³ s⁻¹",
+        "3.0 cm³ s⁻¹",
+        "1.5 cm³ s⁻¹",
+        "6.0 cm³ s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Moles of Mg = 0.12 ÷ 24 = 0.005 mol = moles of H₂. Volume = 0.005 × 24 000 = 120 cm³. Rate = 120 ÷ 40 = 3.0 cm³ s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "4bcc540c-75a9-4baf-b191-5841fbc353c6",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "Excess zinc powder reacts with 50 cm³ of 0.4 mol dm⁻³ sulphuric acid. The reaction stops after 240 s. What is the average rate of reaction?\nZn + H₂SO₄ → ZnSO₄ + H₂\n[Molar volume = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "1.0 cm³ s⁻¹",
+        "0.5 cm³ s⁻¹",
+        "4.0 cm³ s⁻¹",
+        "2.0 cm³ s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Moles of H₂SO₄ = 0.4 × 50 ÷ 1000 = 0.02 mol = moles of H₂. Volume = 0.02 × 24 000 = 480 cm³. Rate = 480 ÷ 240 = 2.0 cm³ s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "a5179cb8-2f99-44cd-b2db-bbcab8e66aaf",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "A flask containing marble chips and hydrochloric acid has a total mass of 205.60 g at the start. After 3 minutes the total mass is 204.28 g. What is the average rate of reaction in the first 3 minutes?",
+      "choices": [
+        "68.09 g min⁻¹",
+        "1.32 g min⁻¹",
+        "3.96 g min⁻¹",
+        "0.44 g min⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Carbon dioxide escapes, so the mass falls by 205.60 − 204.28 = 1.32 g. Rate = 1.32 ÷ 3 = 0.44 g min⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "81692710-600f-4a73-8053-924ae1497b52",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "A pupil plots the volume of gas in cm³ against time in seconds. The tangent drawn to the curve at 40 s passes through the points (10, 14) and (70, 50). What is the rate of reaction at 40 s?",
+      "choices": [
+        "0.71 cm³ s⁻¹",
+        "1.67 cm³ s⁻¹",
+        "0.60 cm³ s⁻¹",
+        "0.80 cm³ s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "The rate at a given time is the gradient of the tangent: (50 − 14) ÷ (70 − 10) = 36 ÷ 60 = 0.60 cm³ s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "1f5a0e25-8a10-47cf-afc7-7e5e7341eafb",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "Metals W, X and Y react separately with excess hydrochloric acid of the same concentration. The times taken to collect 40 cm³ of hydrogen gas are 50 s for W, 20 s for X and 80 s for Y. How many times higher is the average rate for X than for Y?",
+      "choices": [
+        "4 times",
+        "60 times",
+        "1.6 times",
+        "2.5 times"
+      ],
+      "answer": "A",
+      "explanation": "Rate for X = 40 ÷ 20 = 2.0 cm³ s⁻¹. Rate for Y = 40 ÷ 80 = 0.5 cm³ s⁻¹. 2.0 ÷ 0.5 = 4.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "a5179cb8-2f99-44cd-b2db-bbcab8e66aaf",
+      "topic": "7.1 Determining Rate of Reaction",
+      "question": "Marble chips react with hydrochloric acid in a conical flask on an electronic balance. The mouth of the flask is loosely plugged with cotton wool. What is the purpose of the cotton wool?",
+      "choices": [
+        "To absorb the carbon dioxide gas that is released",
+        "To stop acid from splashing out while gas escapes",
+        "To stop carbon dioxide gas from leaving the flask",
+        "To keep the acid at a higher temperature than the room"
+      ],
+      "answer": "B",
+      "explanation": "The loss in mass must be due only to carbon dioxide leaving. Cotton wool lets the gas out but traps drops of acid.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "ce7e2f46-2fa1-4535-8c6b-627cc61f1fe8",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "The diagram shows the volume of oxygen gas against time for Experiment I and Experiment II, in which hydrogen peroxide decomposes in the presence of a catalyst. Which statement is correct?",
+      "choices": [
+        "Experiment I has a lower initial rate and a smaller total volume of gas",
+        "Experiment II has a higher initial rate but the same total volume of gas",
+        "Experiment II has a higher initial rate and a larger total volume of gas",
+        "Experiment I has a higher initial rate but the same total volume of gas"
+      ],
+      "answer": "B",
+      "explanation": "The curve for Experiment II is steeper at the start, so its rate is higher. Both curves level off at the same height, so the total volume of oxygen is the same.",
+      "diagram": true
+    },
+    {
+      "id": "18",
+      "source": "ce7e2f46-2fa1-4535-8c6b-627cc61f1fe8",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "The diagram shows the results of two experiments on the decomposition of hydrogen peroxide. Experiment II used 50 cm³ of 1.0 mol dm⁻³ hydrogen peroxide and 0.5 g of manganese(IV) oxide powder at 30 °C. Which single change to Experiment II would give the curve for Experiment I?",
+      "choices": [
+        "Using 2.0 mol dm⁻³ hydrogen peroxide",
+        "Using 25 cm³ of the same hydrogen peroxide",
+        "Using 0.5 g of manganese(IV) oxide lumps",
+        "Heating the hydrogen peroxide to 40 °C"
+      ],
+      "answer": "C",
+      "explanation": "Experiment I is slower but gives the same volume of oxygen. Lumps of catalyst have a smaller total surface area, so the rate falls while the amount of hydrogen peroxide stays the same.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "65268f51-f7eb-4ddd-80e4-021e15da70c1",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "A marble cube with sides of 2 cm is cut into eight cubes with sides of 1 cm. What happens to the total surface area and to the rate of its reaction with an acid?",
+      "choices": [
+        "Total surface area doubles and the rate increases",
+        "Total surface area is unchanged and the rate increases",
+        "Total surface area halves and the rate decreases",
+        "Total surface area becomes 8 times larger and the rate decreases"
+      ],
+      "answer": "A",
+      "explanation": "Before: 6 × (2 × 2) = 24 cm². After: 8 × 6 × (1 × 1) = 48 cm². A larger total surface area gives a higher rate.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "992b8978-dbcb-4795-a021-2ddb15a0186d",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "Four mixtures of 0.2 mol dm⁻³ sodium thiosulphate solution and distilled water are prepared. 5 cm³ of 1.0 mol dm⁻³ sulphuric acid is added to each at the same temperature. Which mixture takes the longest time to hide a mark ‘X’ under the flask?",
+      "choices": [
+        "20 cm³ of sodium thiosulphate + 30 cm³ of water",
+        "50 cm³ of sodium thiosulphate + 0 cm³ of water",
+        "40 cm³ of sodium thiosulphate + 10 cm³ of water",
+        "10 cm³ of sodium thiosulphate + 40 cm³ of water"
+      ],
+      "answer": "D",
+      "explanation": "All mixtures have the same total volume. The one with the least sodium thiosulphate has the lowest concentration, so its reaction is the slowest.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "992b8978-dbcb-4795-a021-2ddb15a0186d",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "To study the effect of concentration, 30 cm³ of 0.20 mol dm⁻³ sodium thiosulphate solution is mixed with 20 cm³ of distilled water. What is the concentration of the diluted sodium thiosulphate solution?",
+      "choices": [
+        "0.30 mol dm⁻³",
+        "0.08 mol dm⁻³",
+        "0.12 mol dm⁻³",
+        "0.13 mol dm⁻³"
+      ],
+      "answer": "C",
+      "explanation": "M₁V₁ = M₂V₂, so M₂ = (0.20 × 30) ÷ 50 = 0.12 mol dm⁻³. The total volume is 30 + 20 = 50 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "64fdedbf-4f63-4b9f-9354-9e5fbdd0fd91",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "A pupil studies how the concentration of hydrochloric acid affects its rate of reaction with magnesium ribbon. Which of the following must be kept constant?",
+      "choices": [
+        "Temperature of the acid",
+        "Concentration of the acid",
+        "Time taken to collect the gas",
+        "Rate at which gas is produced"
+      ],
+      "answer": "A",
+      "explanation": "Only the concentration should be changed. Temperature also affects the rate, so it must be fixed. The time taken is measured to find the rate.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "834f7ff6-a2d3-45b5-b4fa-b3e23422e3e4",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "1.0 g of manganese(IV) oxide is added to hydrogen peroxide solution. When no more gas is released, the mixture is filtered and the solid is washed and dried. What is the mass of the solid obtained?",
+      "choices": [
+        "2.0 g",
+        "1.0 g",
+        "0.5 g",
+        "0 g"
+      ],
+      "answer": "B",
+      "explanation": "Manganese(IV) oxide is a catalyst. It is chemically unchanged and its mass stays the same at the end of the reaction.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "834f7ff6-a2d3-45b5-b4fa-b3e23422e3e4",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "Which statement about a catalyst is not correct?",
+      "choices": [
+        "It is specific to a particular reaction",
+        "It may change in physical form during a reaction",
+        "It is needed only in a small quantity",
+        "It increases the total quantity of product"
+      ],
+      "answer": "D",
+      "explanation": "A catalyst changes only the rate of reaction, not the quantity of product. A lump of catalyst may turn into powder, which is a physical change.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "6d75f027-ae0b-4206-89c8-3703b8ecec8c",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "Zinc reacts slowly with dilute sulphuric acid. A few drops of which solution would make hydrogen gas form faster, by acting as a catalyst?",
+      "choices": [
+        "Magnesium sulphate solution",
+        "Sodium hydroxide solution",
+        "Copper(II) sulphate solution",
+        "Potassium sulphate solution"
+      ],
+      "answer": "C",
+      "explanation": "Copper(II) sulphate solution acts as a catalyst for the reaction between zinc and dilute acid. Sodium hydroxide would neutralise the acid and slow the reaction.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "1ca09669-00aa-425b-b84c-c122a0597006",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "Excess zinc granules react with 50 cm³ of 1.0 mol dm⁻³ hydrochloric acid. The experiment is repeated with 50 cm³ of 1.0 mol dm⁻³ sulphuric acid. How do the results of the second experiment compare with the first?",
+      "choices": [
+        "Higher initial rate and double the total volume of gas",
+        "Lower initial rate and half the total volume of gas",
+        "Higher initial rate and the same total volume of gas",
+        "Same initial rate and double the total volume of gas"
+      ],
+      "answer": "A",
+      "explanation": "Sulphuric acid is a diprotic acid, so at the same concentration it has more H⁺ ions per unit volume. The moles of H⁺ are doubled, so the volume of hydrogen is doubled too.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "c257fba0-cf76-4d3c-a79d-d70a7ad9e2ec",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "Excess marble chips react with 50 cm³ of 1.0 mol dm⁻³ hydrochloric acid. The experiment is repeated using 50 cm³ of 1.0 mol dm⁻³ ethanoic acid. Which comparison for the ethanoic acid experiment is correct?",
+      "choices": [
+        "Same rate, smaller maximum volume of gas",
+        "Lower rate, same maximum volume of gas",
+        "Lower rate, smaller maximum volume of gas",
+        "Higher rate, same maximum volume of gas"
+      ],
+      "answer": "B",
+      "explanation": "Ethanoic acid is a weak acid with a low concentration of H⁺ ions, so it reacts more slowly. Both acids are monoprotic with equal moles, so the maximum volume of carbon dioxide is the same.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "a2049a85-b4dd-4f40-b0d4-b930c183105b",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "0.24 g of magnesium ribbon reacts with excess hydrochloric acid to give 240 cm³ of hydrogen gas. The experiment is repeated with 0.12 g of magnesium powder and the same excess acid. What is the result?",
+      "choices": [
+        "480 cm³ of gas in a longer time",
+        "120 cm³ of gas in a longer time",
+        "240 cm³ of gas in a shorter time",
+        "120 cm³ of gas in a shorter time"
+      ],
+      "answer": "D",
+      "explanation": "Magnesium is the limiting reactant, so half the mass gives half the volume of gas, 120 cm³. Powder has a larger surface area, so the reaction finishes sooner.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "fa5669ad-33c8-4ad9-8fcc-0d7ddb4edaf0",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "The rate of which reaction is increased by raising the pressure on the reactants?",
+      "choices": [
+        "Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g)",
+        "N₂(g) + 3H₂(g) → 2NH₃(g)",
+        "2H₂O₂(aq) → 2H₂O(l) + O₂(g)",
+        "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)"
+      ],
+      "answer": "B",
+      "explanation": "Pressure affects the rate only when the reactants are gases. In the other reactions the reactants are solids or solutions.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "7d3c69ce-024f-46ee-9cf4-76ec4299c1d3",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "Excess zinc powder reacts with 50 cm³ of 1.0 mol dm⁻³ hydrochloric acid. Which change of acid gives both a higher initial rate and twice the total volume of hydrogen gas?",
+      "choices": [
+        "50 cm³ of 2.0 mol dm⁻³ hydrochloric acid",
+        "25 cm³ of 2.0 mol dm⁻³ hydrochloric acid",
+        "100 cm³ of 1.0 mol dm⁻³ hydrochloric acid",
+        "100 cm³ of 0.5 mol dm⁻³ hydrochloric acid"
+      ],
+      "answer": "A",
+      "explanation": "Original moles of HCl = 0.05 mol. 50 cm³ of 2.0 mol dm⁻³ acid has 0.10 mol, and its higher concentration gives a higher rate. 100 cm³ of 1.0 mol dm⁻³ acid doubles the volume of gas but not the initial rate.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "46d47cbc-ddbc-42a6-b2e5-26241b0597a1",
+      "topic": "7.2 Factors Affecting Rate of Reactions",
+      "question": "Magnesium ribbon reacts with dilute hydrochloric acid at constant temperature. Why does the rate of reaction become lower as time passes?",
+      "choices": [
+        "The total surface area of the metal increases",
+        "The activation energy becomes lower",
+        "The hydrogen gas acts as a catalyst",
+        "The concentration of the acid decreases"
+      ],
+      "answer": "D",
+      "explanation": "The acid and the magnesium are used up as the reaction goes on. Fewer reacting particles remain, so effective collisions happen less often.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "b92e7d14-0b71-4b44-a2f3-a0517fac3f16",
+      "topic": "7.3 Application of Factors that Affect the Rate of Reaction in Daily Life",
+      "question": "A fishmonger covers fresh fish with ice. Why does this keep the fish fresh for longer?",
+      "choices": [
+        "Ice raises the concentration of oxygen around the fish",
+        "Low temperature kills all bacteria in the fish",
+        "Low temperature slows down decay by bacteria",
+        "Melting ice increases the activity of bacteria"
+      ],
+      "answer": "C",
+      "explanation": "At low temperature the bacteria are less active, so the reactions that spoil food are slower. The bacteria are not all killed.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "45f7df11-6d01-4a0f-a63f-6bf030c7e279",
+      "topic": "7.3 Application of Factors that Affect the Rate of Reaction in Daily Life",
+      "question": "A cook cuts potatoes into small cubes before boiling them. Why do they cook faster than whole potatoes?",
+      "choices": [
+        "The total surface area exposed to heat is larger",
+        "The total mass of potatoes becomes smaller",
+        "The activation energy for cooking is higher",
+        "The boiling point of the water becomes higher"
+      ],
+      "answer": "A",
+      "explanation": "Small pieces have a larger total surface area, so they absorb heat faster. Cutting does not change the boiling point of the water.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "69a15bd3-a25a-4b0e-9a2f-634596f763ba",
+      "topic": "7.3 Application of Factors that Affect the Rate of Reaction in Daily Life",
+      "question": "At the top of a high mountain, an egg takes longer to cook in boiling water than at sea level. What is the reason?",
+      "choices": [
+        "Low air pressure makes water boil at a higher temperature",
+        "Low air pressure makes water boil at a lower temperature",
+        "Low air temperature makes water boil at a higher temperature",
+        "Low air pressure makes the egg need less energy to cook"
+      ],
+      "answer": "B",
+      "explanation": "Air pressure is lower on a mountain, so water boils below 100 °C. The egg cooks at a lower temperature, so the reactions are slower.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "fa5669ad-33c8-4ad9-8fcc-0d7ddb4edaf0",
+      "topic": "7.3 Application of Factors that Affect the Rate of Reaction in Daily Life",
+      "question": "In the Haber process, the iron catalyst is used in the form of small pieces or powder instead of one large block. What is the reason?",
+      "choices": [
+        "To allow the iron to be used up completely",
+        "To lower the pressure of the reacting gases",
+        "To provide a larger surface area for the gases",
+        "To increase the total mass of the catalyst"
+      ],
+      "answer": "C",
+      "explanation": "The gases react on the surface of the iron. A larger total surface area lets more gas particles react at one time.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "fa5669ad-33c8-4ad9-8fcc-0d7ddb4edaf0",
+      "topic": "7.3 Application of Factors that Affect the Rate of Reaction in Daily Life",
+      "question": "Which industrial process is correctly matched with its catalyst?",
+      "choices": [
+        "Ostwald process: iron",
+        "Haber process: vanadium(V) oxide",
+        "Contact process: iron",
+        "Contact process: vanadium(V) oxide"
+      ],
+      "answer": "D",
+      "explanation": "The Contact process uses vanadium(V) oxide, V₂O₅. The Haber process uses iron and the Ostwald process uses platinum.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "0d53c5dd-2be6-411e-9ad0-6ca57d2ebe36",
+      "topic": "7.3 Application of Factors that Affect the Rate of Reaction in Daily Life",
+      "question": "The diagram shows a bonfire made from wood logs and a bonfire made from wood twigs. What should be done to the wood logs so that they burn as strongly as the twigs?",
+      "choices": [
+        "Replace them with thicker wood logs",
+        "Pack them into one tight bundle",
+        "Split them into thinner pieces",
+        "Soak them in water before burning"
+      ],
+      "answer": "C",
+      "explanation": "Thinner pieces have a larger total surface area in contact with oxygen, so the rate of combustion increases.",
+      "diagram": true
+    },
+    {
+      "id": "38",
+      "source": "0d53c5dd-2be6-411e-9ad0-6ca57d2ebe36",
+      "topic": "7.3 Application of Factors that Affect the Rate of Reaction in Daily Life",
+      "question": "The diagram shows a bonfire made from wood logs and a bonfire made from wood twigs. If both bonfires start with the same mass of the same dry wood, which statement is correct?",
+      "choices": [
+        "The logs are used up in a shorter time",
+        "The twigs are used up in a shorter time",
+        "The twigs release less heat each second",
+        "Both types of wood are used up at the same time"
+      ],
+      "answer": "B",
+      "explanation": "Twigs have a larger total surface area and burn at a higher rate, so the same mass of wood is used up sooner. They release more heat each second.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "834f7ff6-a2d3-45b5-b4fa-b3e23422e3e4",
+      "topic": "7.3 Application of Factors that Affect the Rate of Reaction in Daily Life",
+      "question": "The catalytic converter in a car exhaust contains platinum. What is the role of the platinum?",
+      "choices": [
+        "To slow down the combustion of petrol inside the car engine",
+        "To cool the exhaust gases before they leave the exhaust pipe",
+        "To react with petrol vapour and be used up in the process",
+        "To speed up the change of harmful gases into less harmful ones"
+      ],
+      "answer": "D",
+      "explanation": "Platinum is a catalyst. It speeds up reactions such as the change of carbon monoxide into carbon dioxide and is not used up.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "e8e06249-0b19-490d-93a7-3a86cb87b919",
+      "topic": "7.4 Collision Theory",
+      "question": "What is meant by activation energy?",
+      "choices": [
+        "The minimum energy colliding particles need for a reaction to occur",
+        "The total energy released when all the reactants form products",
+        "The difference in energy between the reactants and the products",
+        "The average kinetic energy of all the particles in a mixture"
+      ],
+      "answer": "A",
+      "explanation": "Particles must collide with energy equal to or more than the activation energy for the reaction to take place.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "e8e06249-0b19-490d-93a7-3a86cb87b919",
+      "topic": "7.4 Collision Theory",
+      "question": "The diagram shows the energy changes for a reaction by two different pathways, curve I and curve II. Which statement is correct?",
+      "choices": [
+        "The activation energy for curve II is lower than for curve I",
+        "The energy of the reactants is higher for curve I than for curve II",
+        "The activation energy for curve I is lower than for curve II",
+        "The energy of the products is lower for curve II than for curve I"
+      ],
+      "answer": "A",
+      "explanation": "Activation energy is measured from the energy of the reactants to the peak. The peak of curve II is lower. Both curves start and end at the same energy levels.",
+      "diagram": true
+    },
+    {
+      "id": "42",
+      "source": "e8e06249-0b19-490d-93a7-3a86cb87b919",
+      "topic": "7.4 Collision Theory",
+      "question": "The diagram shows the energy changes for a reaction by two different pathways, curve I and curve II. What can be concluded about the heat change?",
+      "choices": [
+        "Heat is released, with more heat for curve I",
+        "Heat is released, in equal amounts for both curves",
+        "Heat is absorbed, in equal amounts for both curves",
+        "Heat is absorbed, with more heat for curve II"
+      ],
+      "answer": "B",
+      "explanation": "The products are at a lower energy level than the reactants, so the reaction is exothermic. The levels are the same for both curves, so the heat released is the same.",
+      "diagram": true
+    },
+    {
+      "id": "43",
+      "source": "fa615849-b73a-48c0-88a6-f32a8faaf226",
+      "topic": "7.4 Collision Theory",
+      "question": "According to collision theory, why does marble react faster with hydrochloric acid of a higher concentration?",
+      "choices": [
+        "The hydrogen ions collide with a smaller surface",
+        "The hydrogen ions have higher kinetic energy",
+        "The activation energy of the reaction is lower",
+        "There are more hydrogen ions per unit volume"
+      ],
+      "answer": "D",
+      "explanation": "More hydrogen ions per unit volume means a higher frequency of collisions, so the frequency of effective collisions also increases. The kinetic energy and activation energy do not change.",
+      "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "65268f51-f7eb-4ddd-80e4-021e15da70c1",
+      "topic": "7.4 Collision Theory",
+      "question": "Zinc powder is used instead of zinc granules of the same mass in a reaction with acid. The following statements are about the effect of this change.\nI. The frequency of collision between zinc atoms and hydrogen ions increases\nII. The kinetic energy of the hydrogen ions increases\nIII. The frequency of effective collision increases\nIV. The activation energy decreases\nWhich statements are correct?",
+      "choices": [
+        "II and IV only",
+        "III and IV only",
+        "I and III only",
+        "I and II only"
+      ],
+      "answer": "C",
+      "explanation": "Powder has a larger total surface area, so collisions and effective collisions are more frequent. Particle size does not change the kinetic energy or the activation energy.",
+      "diagram": false
+    },
+    {
+      "id": "45",
+      "source": "c3254c51-14e8-4a19-8f6c-e5590f8ca667",
+      "topic": "7.4 Collision Theory",
+      "question": "Two reactant particles collide but no product is formed. What is the best explanation?",
+      "choices": [
+        "They had more than the activation energy",
+        "They were moving at too high a speed",
+        "They collided in the wrong orientation",
+        "They were helped by a suitable catalyst"
+      ],
+      "answer": "C",
+      "explanation": "An effective collision needs the correct orientation and energy that is at least equal to the activation energy. If either is missing, no reaction occurs.",
+      "diagram": false
+    },
+    {
+      "id": "46",
+      "source": "e7327c32-a4c6-49a0-a22a-d4ec9bad09d3",
+      "topic": "7.4 Collision Theory",
+      "question": "The temperature of a reaction mixture is raised from 30 °C to 50 °C. Which quantity remains unchanged?",
+      "choices": [
+        "Activation energy of the reaction",
+        "Frequency of effective collision",
+        "Average kinetic energy of the particles",
+        "Frequency of collision between particles"
+      ],
+      "answer": "A",
+      "explanation": "Heating makes the particles move faster and collide more often, and more of them have enough energy to react. The activation energy itself is not changed by temperature.",
+      "diagram": false
+    },
+    {
+      "id": "47",
+      "source": "834f7ff6-a2d3-45b5-b4fa-b3e23422e3e4",
+      "topic": "7.4 Collision Theory",
+      "question": "Lead(IV) oxide is added to hydrogen peroxide solution. According to collision theory, how does it increase the rate of decomposition?",
+      "choices": [
+        "It increases the number of hydrogen peroxide molecules per unit volume",
+        "It raises the activation energy so that the collisions are stronger",
+        "It increases the kinetic energy of the hydrogen peroxide molecules",
+        "It provides an alternative pathway with a lower activation energy"
+      ],
+      "answer": "D",
+      "explanation": "With a lower activation energy, more colliding particles have enough energy to react, so the frequency of effective collisions increases.",
+      "diagram": false
+    },
+    {
+      "id": "48",
+      "source": "69a15bd3-a25a-4b0e-9a2f-634596f763ba",
+      "topic": "7.4 Collision Theory",
+      "question": "Two gases react in a closed container. The volume of the container is halved at constant temperature. Why does the rate of reaction increase?",
+      "choices": [
+        "The gas particles need less energy for an effective collision",
+        "The gas particles are closer together and collide more often",
+        "The gas particles become smaller and collide more easily",
+        "The gas particles gain kinetic energy and move much faster"
+      ],
+      "answer": "B",
+      "explanation": "Halving the volume raises the pressure. There are more gas particles per unit volume, so collisions are more frequent. At constant temperature the kinetic energy does not change.",
+      "diagram": false
+    }
+  ]
+}
