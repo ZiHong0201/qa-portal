@@ -1,0 +1,636 @@
+{
+  "bot": "physics",
+  "chapter": "Form 4|6",
+  "questions": [
+    {
+      "id": "01",
+      "source": "e642a88d-7c64-42cd-b5d4-990a77736016",
+      "topic": "6.1 Refraction of Light",
+      "question": "The diagram shows a glass filled with a liquid to a height of 9 cm. The liquid has a refractive index of 1.50.\n\nBy how much does the base of the glass appear to be raised when seen from above?",
+      "choices": [
+        "4.5 cm",
+        "6.0 cm",
+        "3.0 cm",
+        "13.5 cm"
+      ],
+      "answer": "C",
+      "explanation": "Apparent depth = 9 ÷ 1.50 = 6.0 cm. The base appears raised by 9 − 6.0 = 3.0 cm.",
+      "diagram": true
+    },
+    {
+      "id": "02",
+      "source": "9e41baff-543e-40a0-8452-ecbec33b1c9f",
+      "topic": "6.1 Refraction of Light",
+      "question": "The diagram shows a coin and its image in a liquid. The speed of light in air is 3.00 × 10⁸ m s⁻¹.\n\nWhat is the speed of light in the liquid?",
+      "choices": [
+        "1.85 × 10⁸ m s⁻¹",
+        "2.21 × 10⁸ m s⁻¹",
+        "4.88 × 10⁸ m s⁻¹",
+        "1.15 × 10⁸ m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "n = real depth ÷ apparent depth = 13 ÷ 8 = 1.625. v = c/n = (3.00 × 10⁸) ÷ 1.625 = 1.85 × 10⁸ m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "03",
+      "source": "3d78bed7-6cec-4f8a-bd56-82304ef3b76b",
+      "topic": "6.1 Refraction of Light",
+      "question": "The diagram shows a ray of light passing from medium Q to medium P, and another ray passing from medium R to medium P.\n\nWhich statement about the speed of light is correct?",
+      "choices": [
+        "It is the same in all three media",
+        "It is highest in medium P",
+        "It is highest in medium R",
+        "It is highest in medium Q"
+      ],
+      "answer": "D",
+      "explanation": "The ray bends towards the normal from Q to P, so light is faster in Q than in P. It bends away from the normal from R to P, so light is slowest in R.",
+      "diagram": true
+    },
+    {
+      "id": "04",
+      "source": "cmtvahpef00vbz0wkwthqnafq",
+      "topic": "6.1 Refraction of Light",
+      "question": "The diagram shows a light ray travelling from medium X to medium Y.\n\nWhat happens to the light as it enters medium Y?",
+      "choices": [
+        "Its speed increases and its wavelength decreases",
+        "Its speed increases and its wavelength increases",
+        "Its speed decreases and its wavelength increases",
+        "Its speed decreases and its wavelength decreases"
+      ],
+      "answer": "B",
+      "explanation": "The ray bends away from the normal, so Y is optically less dense. The light speeds up and, as its frequency is constant, its wavelength increases.",
+      "diagram": true
+    },
+    {
+      "id": "05",
+      "source": "554c3622-822e-48c8-837f-a9d62186104f",
+      "topic": "6.1 Refraction of Light",
+      "question": "A light ray in air strikes a glass surface at an angle of incidence of 60°. The refractive index of the glass is 1.50.\n\nWhat is the angle of refraction in the glass?",
+      "choices": [
+        "40.0°",
+        "35.3°",
+        "48.6°",
+        "30.0°"
+      ],
+      "answer": "B",
+      "explanation": "sin r = sin 60° ÷ 1.50 = 0.577, so r = 35.3°. The angle itself is not divided by 1.50.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "d6aed2f3-49e6-4476-af24-c81dd7b8a994",
+      "topic": "6.1 Refraction of Light",
+      "question": "Light travels at 1.97 × 10⁸ m s⁻¹ in a certain type of glass. The speed of light in a vacuum is 3.00 × 10⁸ m s⁻¹.\n\nWhat is the refractive index of the glass?",
+      "choices": [
+        "4.97",
+        "0.66",
+        "1.03",
+        "1.52"
+      ],
+      "answer": "D",
+      "explanation": "n = c/v = (3.00 × 10⁸) ÷ (1.97 × 10⁸) = 1.52. The refractive index of glass cannot be less than 1.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "6b82159f-7f1c-4453-b5ff-5d0f9b0f53a4",
+      "topic": "6.1 Refraction of Light",
+      "question": "A swimming pool looks 1.5 m deep to a person looking straight down from its edge. The refractive index of water is 1.33.\n\nWhat is the real depth of the pool?",
+      "choices": [
+        "2.0 m",
+        "1.1 m",
+        "1.8 m",
+        "2.8 m"
+      ],
+      "answer": "A",
+      "explanation": "Real depth = n × apparent depth = 1.33 × 1.5 = 2.0 m. The pool is deeper than it looks.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "131ceb5d-fd67-4aef-bd73-261f84a67b0c",
+      "topic": "6.1 Refraction of Light",
+      "question": "Stars seen from the Earth appear to twinkle at night.\n\nWhat causes this effect?",
+      "choices": [
+        "Total internal reflection of light inside the stars",
+        "Diffraction of starlight by the edges of the clouds",
+        "Refraction of starlight by moving layers of air",
+        "Reflection of starlight by the surface of the Moon"
+      ],
+      "answer": "C",
+      "explanation": "The layers of air have different optical densities and keep moving, so the direction of the refracted starlight keeps changing.",
+      "diagram": false
+    },
+    {
+      "id": "09",
+      "source": "554c3622-822e-48c8-837f-a9d62186104f",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "The diagram shows a light ray propagating from water to air. The refractive index of water is 1.33. The angle of incidence, 35°, is slowly increased.\n\nAt which angle of incidence does the refracted ray travel along the water surface?",
+      "choices": [
+        "55.0°",
+        "41.2°",
+        "45.0°",
+        "48.8°"
+      ],
+      "answer": "D",
+      "explanation": "This happens at the critical angle. sin c = 1/n = 1 ÷ 1.33 = 0.752, so c = 48.8°.",
+      "diagram": true
+    },
+    {
+      "id": "10",
+      "source": "07a65f5a-445c-4324-bbe6-d6cc33f0f23d",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "The diagram shows a light ray passing through a glass prism. The angle θ is 42°.\n\nWhat is the refractive index of the glass?",
+      "choices": [
+        "0.67",
+        "1.35",
+        "1.49",
+        "2.38"
+      ],
+      "answer": "C",
+      "explanation": "The ray leaves along the surface, so θ is the critical angle. n = 1/sin c = 1 ÷ sin 42° = 1.49.",
+      "diagram": true
+    },
+    {
+      "id": "11",
+      "source": "28b1c916-2411-4ad4-86a5-a09b82f9d43c",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "The diagram shows a light ray propagating from diamond to air. The angle of incidence is then changed from 24.4° to 30°.\n\nWhat happens to the light ray?",
+      "choices": [
+        "It is refracted into the air towards the normal",
+        "It is totally internally reflected in the diamond",
+        "It continues to travel along the boundary",
+        "It is refracted into the air away from the normal"
+      ],
+      "answer": "B",
+      "explanation": "The critical angle is 24.4°. At 30° the angle of incidence is greater than the critical angle, so all the light is reflected back into the diamond.",
+      "diagram": true
+    },
+    {
+      "id": "12",
+      "source": "3368f33a-ab2e-48c9-9f7a-2fb1e20ad4d3",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "The diagram shows a ray of light propagating in a transparent semicircular block.\n\nWhy does the ray not change direction as it enters the curved surface of the block?",
+      "choices": [
+        "It enters along the normal to the curved surface",
+        "It is reflected as soon as it enters the block",
+        "It enters at the critical angle of the block",
+        "It has the same speed in the block as in air"
+      ],
+      "answer": "A",
+      "explanation": "The ray points to the centre of the semicircle, so it travels along a radius, which is the normal. The angle of incidence is 0°, so it does not bend, although it slows down.",
+      "diagram": true
+    },
+    {
+      "id": "13",
+      "source": "6e411738-4835-4853-aba9-3c01bb3119a6",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "The diagram shows a light ray emerging from a Perspex block.\n\nWhat is the angle of refraction in the air?",
+      "choices": [
+        "60.0°",
+        "30.0°",
+        "35.5°",
+        "54.5°"
+      ],
+      "answer": "A",
+      "explanation": "The angle of refraction is measured from the normal. The ray makes 30° with the surface, so r = 90° − 30° = 60°.",
+      "diagram": true
+    },
+    {
+      "id": "14",
+      "source": "b702ceca-6054-4105-af79-50a6251bafcc",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "The diagram shows a section of an optical fibre with an inner core M and an outer cladding N.\n\nWhat happens if the cladding N is replaced with a material of higher refractive index than M?",
+      "choices": [
+        "Light is reflected at a smaller critical angle",
+        "Light escapes from the core into the cladding",
+        "Light stops at the entrance of the fibre",
+        "Light travels along the core with less loss"
+      ],
+      "answer": "B",
+      "explanation": "Total internal reflection needs light to travel from a denser to a less dense medium. If N is denser than M, light is refracted out into the cladding.",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "3cf9b442-e291-4768-b24e-da8ac915145f",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "The critical angle of a type of glass is 41°. A ray in the glass strikes the glass-air boundary.\n\nAt which angle of incidence is there total internal reflection?",
+      "choices": [
+        "40°",
+        "20°",
+        "50°",
+        "30°"
+      ],
+      "answer": "C",
+      "explanation": "The angle of incidence must be greater than the critical angle of 41°. Only 50° is greater.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "468d6a88-87c0-4259-b506-3d51bc29bf3b",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "On a hot day a driver sees what looks like a pool of water on the road ahead.\n\nWhich statement about the air near the road surface is correct?",
+      "choices": [
+        "It is hotter and optically denser than the air above",
+        "It is cooler and optically less dense than the air above",
+        "It is cooler and optically denser than the air above",
+        "It is hotter and optically less dense than the air above"
+      ],
+      "answer": "D",
+      "explanation": "Light from the sky passes from denser to less dense layers, bends away from the normal and is finally totally internally reflected. This forms a mirage.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "4405913b-8b84-48ac-a226-5a43c43b8a42",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "A diamond and a piece of glass are cut into the same shape. The critical angle of diamond is 24° and that of the glass is 42°.\n\nWhy does the diamond sparkle more?",
+      "choices": [
+        "Light travels faster inside the diamond than in the glass",
+        "Light leaves the diamond at any angle of incidence",
+        "Light is more easily totally reflected inside the diamond",
+        "Light is more easily absorbed inside the diamond"
+      ],
+      "answer": "C",
+      "explanation": "A smaller critical angle means that more rays strike the inner faces at angles greater than c, so there are many total internal reflections.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "cmtvahfpr00tkz0wkmb6dcpq5",
+      "topic": "6.3 Image Formation by Lenses",
+      "question": "The diagram shows light rays from source X passing through three lenses, E, F and G.\n\nWhich lens could be used alone as a magnifying glass?",
+      "choices": [
+        "E only",
+        "F and G only",
+        "F only",
+        "G only"
+      ],
+      "answer": "A",
+      "explanation": "A magnifying glass is a convex lens. Lens E makes the rays converge, so it is convex. F and G make the rays diverge, so they are concave.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "9235b950-81c7-4452-93bf-611993dcdded",
+      "topic": "6.3 Image Formation by Lenses",
+      "question": "The diagram shows ray diagrams of an object X at two distances from a concave lens.\n\nWhat happens to the image as the object is moved closer to the lens?",
+      "choices": [
+        "It becomes bigger and is magnified",
+        "It becomes smaller and is inverted",
+        "It becomes smaller but is still upright",
+        "It becomes bigger but is still diminished"
+      ],
+      "answer": "D",
+      "explanation": "The image grows as the object comes nearer, but a concave lens always gives a virtual, upright and diminished image.",
+      "diagram": true
+    },
+    {
+      "id": "20",
+      "source": "be742805-0df8-4b42-9f7d-a8507f6eb2f4",
+      "topic": "6.3 Image Formation by Lenses",
+      "question": "The diagram shows an object in front of a convex lens.\n\nWhat are the characteristics of the image formed?",
+      "choices": [
+        "Virtual, upright and magnified",
+        "Real, inverted and magnified",
+        "Virtual, upright and diminished",
+        "Real, inverted and diminished"
+      ],
+      "answer": "B",
+      "explanation": "The object is between F and 2F (u = 20 cm, f = 15 cm), so the image is real, inverted and magnified, and is formed beyond 2F.",
+      "diagram": true
+    },
+    {
+      "id": "21",
+      "source": "cmtvahdb200t0z0wkai5zw0w7",
+      "topic": "6.3 Image Formation by Lenses",
+      "question": "A light ray parallel to the principal axis enters a concave lens.\n\nHow does the ray travel after passing through the lens?",
+      "choices": [
+        "It turns back towards the light source",
+        "It diverges as if it came from the focal point",
+        "It converges to the focal point on the far side",
+        "It passes straight on without any change"
+      ],
+      "answer": "B",
+      "explanation": "A concave lens is a diverging lens. The refracted ray appears to come from the focal point on the same side as the incident ray.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "f8c49ca0-9c0a-42c2-96ea-ed8582b43e5c",
+      "topic": "6.3 Image Formation by Lenses",
+      "question": "An object is placed at the focal point of a convex lens.\n\nWhere is the image formed?",
+      "choices": [
+        "At the focal point",
+        "At a distance of 2f",
+        "At the optical centre",
+        "At infinity"
+      ],
+      "answer": "D",
+      "explanation": "When u = f the refracted rays are parallel to one another, so they meet only at infinity.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "36940883-74d3-4160-ac78-2c6a44f0f4e1",
+      "topic": "6.3 Image Formation by Lenses",
+      "question": "An object is moved from a distance of 3f to a distance of 1.5f in front of a convex lens of focal length f.\n\nHow does the size of its image change?",
+      "choices": [
+        "From diminished to magnified",
+        "From diminished to the same size",
+        "From the same size to magnified",
+        "From magnified to diminished"
+      ],
+      "answer": "A",
+      "explanation": "Beyond 2f the image is diminished. Between f and 2f it is magnified. It is the same size only at 2f.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "0976cb30-422d-4716-9677-cc30f814a1bc",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "The diagram shows an object in front of a convex lens of focal length 12 cm.\n\nWhat is the linear magnification of the image?",
+      "choices": [
+        "4.0",
+        "0.33",
+        "3.0",
+        "0.75"
+      ],
+      "answer": "C",
+      "explanation": "1/v = 1/12 − 1/16 = 1/48, so v = 48 cm. m = v/u = 48 ÷ 16 = 3.0.",
+      "diagram": true
+    },
+    {
+      "id": "25",
+      "source": "096f8a2c-a60e-4f98-ba99-aa676c0d1a75",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "The diagram shows the formation of an image of an object by a convex lens.\n\nWhat is the focal length of the lens?",
+      "choices": [
+        "7.5 cm",
+        "10.0 cm",
+        "15.0 cm",
+        "6.7 cm"
+      ],
+      "answer": "D",
+      "explanation": "u = 10 cm and v = 30 − 10 = 20 cm. 1/f = 1/10 + 1/20 = 3/20, so f = 6.7 cm. Note that 30 cm is not the image distance.",
+      "diagram": true
+    },
+    {
+      "id": "26",
+      "source": "b0522bb8-43e9-4340-950a-4e2dbb977483",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "The diagram shows a graph of 1/v against 1/u for a convex lens. The intercept on the 1/v axis is 0.08 cm⁻¹.\n\nWhat is the focal length of the lens?",
+      "choices": [
+        "0.08 cm",
+        "25.0 cm",
+        "12.5 cm",
+        "8.0 cm"
+      ],
+      "answer": "C",
+      "explanation": "When 1/u = 0, 1/v = 1/f. So 1/f = 0.08 cm⁻¹ and f = 1 ÷ 0.08 = 12.5 cm.",
+      "diagram": true
+    },
+    {
+      "id": "27",
+      "source": "df44b588-f276-453f-8ca1-9e179135b1af",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "An object is placed 30 cm from a concave lens of focal length 15 cm.\n\nWhere is the image formed?",
+      "choices": [
+        "30 cm from the lens, on the opposite side to the object",
+        "10 cm from the lens, on the same side as the object",
+        "10 cm from the lens, on the opposite side to the object",
+        "30 cm from the lens, on the same side as the object"
+      ],
+      "answer": "B",
+      "explanation": "For a concave lens f = −15 cm. 1/v = −1/15 − 1/30 = −1/10, so v = −10 cm. The negative sign means a virtual image on the same side as the object.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "6e2ccc1d-a15e-4dd7-b9c4-0e9852a654d6",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "A stamp is placed 6 cm from a convex lens of focal length 10 cm.\n\nWhat is the linear magnification of the image?",
+      "choices": [
+        "2.5",
+        "0.40",
+        "0.63",
+        "1.7"
+      ],
+      "answer": "A",
+      "explanation": "1/v = 1/10 − 1/6 = −1/15, so v = −15 cm (a virtual image). m = 15 ÷ 6 = 2.5.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "cmtvagty600oqz0wkzy4qvzjp",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "A small bulb is placed 60 cm from a convex lens. A sharp image of the bulb is formed on a screen 30 cm from the lens.\n\nWhat is the focal length of the lens?",
+      "choices": [
+        "20 cm",
+        "45 cm",
+        "90 cm",
+        "15 cm"
+      ],
+      "answer": "A",
+      "explanation": "1/f = 1/60 + 1/30 = 3/60 = 1/20, so f = 20 cm.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "5f56538c-6acf-4744-93ec-1a688a176efd",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "An object of height 3 cm is placed in front of a convex lens. The object distance is 12 cm and the image distance is 48 cm.\n\nWhat is the height of the image?",
+      "choices": [
+        "16 cm",
+        "12 cm",
+        "0.75 cm",
+        "4 cm"
+      ],
+      "answer": "B",
+      "explanation": "m = v/u = 48 ÷ 12 = 4. Height of image = 4 × 3 = 12 cm.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "62976b08-57f2-4d97-8a2e-8162790b5a4c",
+      "topic": "6.5 Optical Instruments",
+      "question": "The diagram shows the positions of the first image and the final image of an object in a compound microscope.\n\nWhat are the characteristics of the first image?",
+      "choices": [
+        "Real, upright and magnified",
+        "Virtual, inverted and magnified",
+        "Real, inverted and magnified",
+        "Virtual, upright and diminished"
+      ],
+      "answer": "C",
+      "explanation": "The object is between F and 2F of lens S, so S forms a real, inverted and magnified first image. Lens Q then acts as a magnifying glass.",
+      "diagram": true
+    },
+    {
+      "id": "32",
+      "source": "7163d078-3c0c-4cee-807b-1dbfbcad22fc",
+      "topic": "6.5 Optical Instruments",
+      "question": "The diagram shows an astronomical telescope. The focal lengths of its objective lens and eyepiece are 80 cm and 5 cm respectively.\n\nWhat is the distance L at normal adjustment?",
+      "choices": [
+        "75 cm",
+        "400 cm",
+        "16 cm",
+        "85 cm"
+      ],
+      "answer": "D",
+      "explanation": "At normal adjustment L = fₒ + fₑ = 80 + 5 = 85 cm.",
+      "diagram": true
+    },
+    {
+      "id": "33",
+      "source": "c96ad9b9-f4a5-40fa-9dc4-26ec3f7bc6a5",
+      "topic": "6.5 Optical Instruments",
+      "question": "The diagram shows two lenses, P and Q, which are used to make a telescope.\n\nWhich choice of lenses is correct?",
+      "choices": [
+        "Q is the eyepiece because it has the longer focal length",
+        "P is the eyepiece because it has the longer focal length",
+        "P is the eyepiece because it has the shorter focal length",
+        "Q is the eyepiece because it has the shorter focal length"
+      ],
+      "answer": "C",
+      "explanation": "P is thicker, so it has the shorter focal length. In a telescope the eyepiece has the shorter focal length and the objective lens has the longer one.",
+      "diagram": true
+    },
+    {
+      "id": "34",
+      "source": "2578f4aa-ba35-4d86-8033-d569dc6ad1c1",
+      "topic": "6.5 Optical Instruments",
+      "question": "The camera of a smartphone takes a photograph of a tree far away.\n\nWhat are the characteristics of the image formed on the sensor?",
+      "choices": [
+        "Real, inverted and diminished",
+        "Real, upright and diminished",
+        "Virtual, inverted and magnified",
+        "Virtual, upright and diminished"
+      ],
+      "answer": "A",
+      "explanation": "The tree is much farther than 2f from the convex lens, so a real, inverted and diminished image falls on the sensor.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "087856ef-6482-419b-838a-11c064adaf50",
+      "topic": "6.5 Optical Instruments",
+      "question": "Which is a difference between a compound microscope and an astronomical telescope at normal adjustment?",
+      "choices": [
+        "Convex lenses are used only in the microscope",
+        "Convex lenses are used only in the telescope",
+        "L is greater than fₒ + fₑ only in the telescope",
+        "L is greater than fₒ + fₑ only in the microscope"
+      ],
+      "answer": "D",
+      "explanation": "In a microscope L > fₒ + fₑ, but in a telescope L = fₒ + fₑ. Both instruments use two convex lenses.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "7e4aeb9f-70fc-4c9d-810e-4ebdf31438ae",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "The diagram shows light rays reflected by a concave mirror. The focal length of the mirror is 12 cm.\n\nWhat is the distance between point C and the pole of the mirror?",
+      "choices": [
+        "36 cm",
+        "24 cm",
+        "6 cm",
+        "12 cm"
+      ],
+      "answer": "B",
+      "explanation": "C is the centre of curvature. The radius of curvature is twice the focal length: r = 2f = 2 × 12 = 24 cm.",
+      "diagram": true
+    },
+    {
+      "id": "37",
+      "source": "cmtvah9v800sgz0wkbnn8kvf1",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "The diagram shows an object in front of a concave mirror of focal length 5 cm. The object is then moved to a distance of 20 cm from the mirror.\n\nWhat are the characteristics of the new image?",
+      "choices": [
+        "Real, inverted and magnified",
+        "Real, inverted and diminished",
+        "Real, inverted and the same size",
+        "Virtual, upright and magnified"
+      ],
+      "answer": "B",
+      "explanation": "2f = 10 cm, so at 20 cm the object is beyond C. The image is real, inverted and diminished, and is formed between F and C.",
+      "diagram": true
+    },
+    {
+      "id": "38",
+      "source": "b6904b50-fe54-4138-b804-4e797d3d5acd",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "The diagram shows an object O in front of a concave mirror.\n\nWhere is the image formed?",
+      "choices": [
+        "Between C and F",
+        "Beyond C",
+        "Between F and P",
+        "Behind the mirror"
+      ],
+      "answer": "D",
+      "explanation": "The object is between F and P. The reflected rays diverge, and they meet only when they are extended backwards behind the mirror, so the image is virtual.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "cmtvahkay00uez0wkoktqujzp",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "The diagram shows a convex mirror installed at a sharp corner. The mirror is replaced with a plane mirror of the same size.\n\nWhat is the effect of this change?",
+      "choices": [
+        "The drivers see a smaller area of the road",
+        "The image of a car becomes real",
+        "The drivers see a larger area of the road",
+        "The image of a car becomes inverted"
+      ],
+      "answer": "A",
+      "explanation": "A convex mirror gives a wider field of view than a plane mirror of the same size, so a plane mirror would show less of the road.",
+      "diagram": true
+    },
+    {
+      "id": "40",
+      "source": "5ab6955b-d7d7-406f-9fe3-d7473771ce0a",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "In a solar cooker, a large concave mirror faces the Sun.\n\nWhere should the cooking pot be placed to be heated most quickly?",
+      "choices": [
+        "At the centre of curvature",
+        "Behind the mirror",
+        "At the focal point",
+        "Beyond the centre of curvature"
+      ],
+      "answer": "C",
+      "explanation": "The rays from the distant Sun are parallel, so the mirror converges them at its focal point, where the heating is strongest.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "cmtvah6v500rrz0wksdhogxvw",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "An object is moved closer to a convex mirror.\n\nWhich statement about its image is correct?",
+      "choices": [
+        "It becomes bigger and turns real",
+        "It becomes smaller and turns real",
+        "It becomes smaller but stays virtual",
+        "It becomes bigger but stays virtual"
+      ],
+      "answer": "D",
+      "explanation": "The image in a convex mirror is always virtual, upright and diminished. It grows as the object comes closer but is never bigger than the object.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "cmtvah6cm00rmz0wkk7od1j3k",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "A light ray passes through the centre of curvature, C, of a concave mirror and strikes the mirror.\n\nHow is the ray reflected?",
+      "choices": [
+        "At 45° to its own path",
+        "Through the focal point",
+        "Back along its own path",
+        "Parallel to the principal axis"
+      ],
+      "answer": "C",
+      "explanation": "A line through C meets the mirror along the normal. The angle of incidence is 0°, so the ray returns along the same path.",
+      "diagram": false
+    }
+  ]
+}
