@@ -67,6 +67,13 @@ export const liveText = defineText({
     allPlayers: (n: number) => `All ${n} players`,
     thanks: "Thanks for playing!",
 
+    // The background music button, top right of the game screen.
+    musicOn: "Music on",
+    musicOff: "Music off",
+    musicTap: "Tap for music",
+    musicTurnOff: "Turn music off",
+    musicTurnOn: "Turn music on",
+
     // From the join and answer routes.
     errNoQuiz: "There is no quiz with that code.",
     errTypeName: "Type a name to join.",
@@ -134,6 +141,12 @@ export const liveText = defineText({
     players: (n: number) => `共 ${n} 人`,
     allPlayers: (n: number) => `全部 ${n} 人`,
     thanks: "谢谢参与！",
+
+    musicOn: "音乐：开",
+    musicOff: "音乐：关",
+    musicTap: "点一下播放音乐",
+    musicTurnOff: "关闭背景音乐",
+    musicTurnOn: "开启背景音乐",
 
     errNoQuiz: "没有这个代码的测验。",
     errTypeName: "输入名字才能加入。",

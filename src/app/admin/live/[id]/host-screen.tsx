@@ -12,6 +12,16 @@ import { ALL_ANSWERED_GRACE_MS, CHOICE_STYLES, HOST_POLL_MS, type LiveState, wit
 import { secondsUntil, useLiveState, useServerNow } from "@/lib/use-live-state";
 import { AnswerBreakdownPanel } from "./answer-breakdown";
 import { ChoiceText, QuestionText } from "@/components/question-text";
+import { MusicButton } from "@/components/music-button";
+import { useQuizMusic } from "@/lib/use-quiz-music";
+
+const HOST_MUSIC_TEXT = {
+  musicOn: "Music on",
+  musicOff: "Music off",
+  musicTap: "Click for music",
+  musicTurnOff: "Turn music off",
+  musicTurnOn: "Turn music on",
+};
 
 /**
  * The projector view of a live game, and the host's controls for it.
@@ -37,6 +47,9 @@ export function HostScreen({
   const now = useServerNow(offset);
   const [busy, setBusy] = useState(false);
   const stage = useRef<HTMLDivElement>(null);
+  // The same music as the players' phones, for a room listening to one
+  // speaker. Off on its own button; the choice stays on this computer.
+  const music = useQuizMusic("host", !!state);
 
   const act = async (fn: () => Promise<unknown>) => {
     if (busy) return;
@@ -90,6 +103,14 @@ export function HostScreen({
           </span>
         )}
         <span className="ml-auto flex items-center gap-3 text-sm">
+          {state && (
+            <MusicButton
+              status={music.status}
+              onToggle={music.toggle}
+              text={HOST_MUSIC_TEXT}
+              className="bg-white/10 text-white hover:bg-white/20"
+            />
+          )}
           <CopyLinkButton url={joinUrl} />
           <button onClick={fullscreen} className="rounded-lg bg-white/10 px-3 py-1.5 hover:bg-white/20">
             Full screen

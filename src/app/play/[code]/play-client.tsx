@@ -15,6 +15,8 @@ import { useUiLang } from "@/components/ui-language";
 import { dateLocale } from "@/lib/i18n";
 import { liveText } from "@/lib/text/live";
 import { ChoiceText, QuestionText } from "@/components/question-text";
+import { MusicButton } from "@/components/music-button";
+import { useQuizMusic } from "@/lib/use-quiz-music";
 
 /**
  * A player's phone. No account: the name typed here and a token handed back
@@ -293,14 +295,24 @@ function Game({
   const lang = useUiLang();
   const t = liveText[lang];
   const num = (n: number) => n.toLocaleString(dateLocale(lang));
+  // Music from the moment the player is in until they leave the page.
+  const music = useQuizMusic("player", true);
   const header = (
-    <div className="mb-3 flex items-center justify-between text-sm text-white/90">
-      <span className="truncate font-medium">{me.name}</span>
-      {state.index >= 0 && (
-        <span>
-          {state.index + 1} / {state.total}
-        </span>
-      )}
+    <div className="mb-3 flex items-center justify-between gap-3 text-sm text-white/90">
+      <span className="min-w-0 truncate font-medium">{me.name}</span>
+      <span className="flex shrink-0 items-center gap-3">
+        {state.index >= 0 && (
+          <span>
+            {state.index + 1} / {state.total}
+          </span>
+        )}
+        <MusicButton
+          status={music.status}
+          onToggle={music.toggle}
+          text={t}
+          className="bg-white/20 text-white hover:bg-white/30"
+        />
+      </span>
     </div>
   );
 
