@@ -1501,6 +1501,921 @@
       "answer": "B",
       "explanation": "The expiry date, dose and registration number show whether the product is safe and how to use it. A celebrity's name proves nothing about safety.",
       "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "a3ed02e4-5973-409e-b761-0e38d64767ab",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "Long ago, people chewed the bark of the willow tree to relieve pain. Which modern medicine was developed from the substance in this bark?",
+      "choices": [
+        "Penicillin",
+        "Aspirin",
+        "Amphetamine",
+        "Streptomycin"
+      ],
+      "answer": "B",
+      "explanation": "Willow bark contains salicin, and aspirin was developed from it. Penicillin and streptomycin come from microorganisms.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "25166032-3144-4a85-a652-1853a7315f74",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "Alexander Fleming noticed a mould growing on a plate of bacteria. Which observation led him to discover penicillin?",
+      "choices": [
+        "The mould died when it touched the bacteria",
+        "The mould changed colour near the bacteria",
+        "The bacteria grew faster next to the mould",
+        "No bacteria grew in the area around the mould"
+      ],
+      "answer": "D",
+      "explanation": "The clear area around the mould showed that it released a substance that killed bacteria. This substance was named penicillin.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "cde46beb-14d4-44a2-98c8-f3fd85d91559",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "In which practice are verses from the Quran and prayers recited as part of the treatment?",
+      "choices": [
+        "Homeopathy practice",
+        "Reflexology practice",
+        "Chiropractic practice",
+        "Islamic medical practice"
+      ],
+      "answer": "D",
+      "explanation": "Islamic medical practice uses recitation of Quranic verses and prayers, sometimes together with natural materials such as honey.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "cde46beb-14d4-44a2-98c8-f3fd85d91559",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "An acupuncturist reuses needles without sterilising them. Which disease could be passed from one patient to another?",
+      "choices": [
+        "Diabetes",
+        "Asthma",
+        "Hepatitis B",
+        "Scurvy"
+      ],
+      "answer": "C",
+      "explanation": "Hepatitis B is caused by a virus carried in blood, so it can spread through unsterilised needles. The others are not infectious.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "cde46beb-14d4-44a2-98c8-f3fd85d91559",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "For which person is chiropractic treatment of the spine NOT advisable?",
+      "choices": [
+        "A woman with brittle bones",
+        "A typist with mild backache",
+        "A golfer with tight shoulders",
+        "A man with a stiff neck"
+      ],
+      "answer": "A",
+      "explanation": "The forceful adjustments used in chiropractic can fracture bones that are already brittle, as in osteoporosis.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "119fe733-7992-4dff-a47b-a2dd7054bf43",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "A patient taking an antibiotic for a chest infection starts to have diarrhoea. What is the most likely reason?",
+      "choices": [
+        "The antibiotic makes the stomach produce more acid",
+        "The antibiotic turns into a toxin in the bloodstream",
+        "The antibiotic also kills useful bacteria in the intestine",
+        "The antibiotic stops the kidneys from removing water"
+      ],
+      "answer": "C",
+      "explanation": "Antibiotics kill helpful bacteria in the intestine as well as harmful ones, and this upsets digestion.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "119fe733-7992-4dff-a47b-a2dd7054bf43",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "A boy has itchy, peeling skin between his toes caused by a fungus. Which medicine should he use?",
+      "choices": [
+        "Antifungal cream",
+        "Analgesic tablets",
+        "Antibiotic cream",
+        "Antiviral tablets"
+      ],
+      "answer": "A",
+      "explanation": "A fungal infection is treated with an antifungal. Antibiotics act only on bacteria, and analgesics only relieve pain.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "8fbb11c8-1056-4b2f-a067-923648d91c53",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "Besides relieving pain, paracetamol is commonly taken to",
+      "choices": [
+        "stop a person from sleeping",
+        "stop bleeding from a deep cut",
+        "lower body temperature in a fever",
+        "kill the bacteria in a wound"
+      ],
+      "answer": "C",
+      "explanation": "Paracetamol reduces fever as well as pain. It does not kill bacteria.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "119fe733-7992-4dff-a47b-a2dd7054bf43",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "A student misuses amphetamine to stay awake before an examination. Which effect is he most likely to suffer?",
+      "choices": [
+        "Sleepiness and a slow heartbeat",
+        "Sleeplessness and a fast heartbeat",
+        "Stronger bones and bigger muscles",
+        "Better appetite and weight gain"
+      ],
+      "answer": "B",
+      "explanation": "Amphetamine is a stimulant. It speeds up the heartbeat, prevents sleep, reduces appetite and can cause addiction.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "119fe733-7992-4dff-a47b-a2dd7054bf43",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "A can of energy drink lists these ingredients: water, glucose, citric acid, caffeine and vitamin B6. Which ingredient acts as a stimulant?",
+      "choices": [
+        "Caffeine",
+        "Citric acid",
+        "Vitamin B6",
+        "Glucose"
+      ],
+      "answer": "A",
+      "explanation": "Caffeine stimulates the nervous system and makes a person feel more alert. Glucose only supplies energy.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "119fe733-7992-4dff-a47b-a2dd7054bf43",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "How do antidepressants help a patient with depression?",
+      "choices": [
+        "They supply extra glucose and oxygen to the brain cells",
+        "They block all pain signals travelling to the brain",
+        "They kill the microorganisms that cause the depression",
+        "They balance the chemicals in the brain that control mood"
+      ],
+      "answer": "D",
+      "explanation": "Antidepressants correct the balance of certain brain chemicals that affect mood. Depression is not caused by microorganisms.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "893560cf-0b93-4bff-9ec4-7bcc06b407f2",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "Why should medicines be stored in a cool place away from sunlight?",
+      "choices": [
+        "Sunlight doubles the strength of the active ingredient",
+        "Heat and light make the medicine more poisonous to bacteria",
+        "Heat and light can break down the active ingredient",
+        "Sunlight makes the tablets absorb oxygen and swell up"
+      ],
+      "answer": "C",
+      "explanation": "Heat and light can decompose the active ingredient, so the medicine becomes less effective.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "893560cf-0b93-4bff-9ec4-7bcc06b407f2",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "Why should unwanted medicines NOT be flushed down the toilet or poured into the sink?",
+      "choices": [
+        "They can explode when mixed with water",
+        "They can make the tap water taste sweet",
+        "They can pollute rivers and harm aquatic life",
+        "They can block the pipes with solid crystals"
+      ],
+      "answer": "C",
+      "explanation": "Medicines washed into drains end up in rivers. Unwanted medicines should be returned to a pharmacy or clinic.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "893560cf-0b93-4bff-9ec4-7bcc06b407f2",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "A mother gives her child cough syrup with the measuring cup supplied, not a spoon from the kitchen. Why is this the better practice?",
+      "choices": [
+        "The measuring cup removes the bitter taste of the syrup",
+        "Kitchen spoons differ in volume, so the dose may be wrong",
+        "Kitchen spoons react chemically with the cough syrup",
+        "The measuring cup makes the syrup work much faster"
+      ],
+      "answer": "B",
+      "explanation": "Household spoons are not standard sizes. The marked cup gives the exact volume, so the child is not under-dosed or overdosed.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "bb8c4b4d-e3fd-43ed-8f4f-1038968063d1",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "Why must a pregnant woman ask her doctor before taking any medicine?",
+      "choices": [
+        "Medicines make the foetus grow far too quickly",
+        "Some medicines can pass to the foetus and harm it",
+        "Pregnant women cannot absorb any medicine",
+        "All medicines stop working during pregnancy"
+      ],
+      "answer": "B",
+      "explanation": "Some medicines cross the placenta and can affect the development of the foetus.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "ad80f63b-500d-4a92-a16b-c8f6cac8da84",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "A man picks a wild plant that looks like a medicinal herb and boils it as a remedy. What is the main danger?",
+      "choices": [
+        "Wild plants contain no chemical substances",
+        "He may have picked a poisonous plant by mistake",
+        "Boiling always turns herbs into strong acids",
+        "The plant will certainly have no effect at all"
+      ],
+      "answer": "B",
+      "explanation": "Some poisonous plants look like medicinal herbs. Without proper identification, a home remedy can cause poisoning.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "bb8c4b4d-e3fd-43ed-8f4f-1038968063d1",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "A hospital offers acupuncture to cancer patients to reduce the nausea caused by their chemotherapy. In this case, acupuncture is used as",
+      "choices": [
+        "a health product",
+        "a clinical trial",
+        "complementary medicine",
+        "modern medicine"
+      ],
+      "answer": "C",
+      "explanation": "The acupuncture is used together with the modern treatment to support it, so it is complementary medicine.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "bb8c4b4d-e3fd-43ed-8f4f-1038968063d1",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "A patient with early-stage cancer stops her hospital treatment and relies only on herbal drinks. What is the greatest risk?",
+      "choices": [
+        "The cancer cells may change into harmless bacteria",
+        "The herbal drinks may make her immune to chemotherapy",
+        "The hospital treatment may no longer be legal for her",
+        "The cancer may spread while effective treatment is delayed"
+      ],
+      "answer": "D",
+      "explanation": "Herbal drinks have not been proven to cure cancer. Delaying proven treatment gives the cancer time to grow and spread.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "ad80f63b-500d-4a92-a16b-c8f6cac8da84",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "Why should a patient choose a traditional or complementary medicine practitioner who is registered with the Ministry of Health?",
+      "choices": [
+        "A registered practitioner always charges the lowest fees",
+        "A registered practitioner guarantees a cure for every illness",
+        "A registered practitioner is trained and follows safety standards",
+        "A registered practitioner can replace all hospital treatment"
+      ],
+      "answer": "C",
+      "explanation": "Registration shows the practitioner has recognised training and must follow rules on safety and hygiene.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "8fbb11c8-1056-4b2f-a067-923648d91c53",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "The diagram shows a woman whose finger hurts after an accident in the kitchen. Her neighbour offers her some antibiotic capsules left over from an old illness.\n\nWhy should she refuse them?",
+      "choices": [
+        "Antibiotics relieve pain only when taken together with aspirin",
+        "Antibiotics do not relieve pain and were prescribed for someone else",
+        "Antibiotics work only on men and were prescribed for a woman",
+        "Antibiotics relieve pain too quickly and cause addiction"
+      ],
+      "answer": "B",
+      "explanation": "Antibiotics kill bacteria and have no effect on pain. Taking medicine prescribed for another person is misuse of medicine.",
+      "diagram": true
+    },
+    {
+      "id": "142",
+      "source": "8fbb11c8-1056-4b2f-a067-923648d91c53",
+      "topic": "10.1 Traditional Medicine, Modern Medicine and Complementary Medicine",
+      "question": "The diagram shows a woman with a painful finger. She takes 2 paracetamol tablets at 8.00 a.m. The box states: \"2 tablets every 4 to 6 hours.\" The pain returns at 9.30 a.m.\n\nWhat is the earliest time she should take the next dose?",
+      "choices": [
+        "11.00 a.m.",
+        "10.00 a.m.",
+        "9.30 a.m.",
+        "12.00 noon"
+      ],
+      "answer": "D",
+      "explanation": "The doses must be at least 4 hours apart: 8.00 a.m. + 4 hours = 12.00 noon. Taking it sooner risks an overdose.",
+      "diagram": true
+    },
+    {
+      "id": "144",
+      "source": "28743805-93fb-46d0-88e1-0dc082eb1965",
+      "topic": "10.2 Free Radicals",
+      "question": "Which of the following is an example of a free radical?",
+      "choices": [
+        "Sodium ion",
+        "Hydroxyl radical",
+        "Water molecule",
+        "Helium atom"
+      ],
+      "answer": "B",
+      "explanation": "The hydroxyl radical has an unpaired electron and is very reactive. Water molecules, helium atoms and sodium ions are stable.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "28743805-93fb-46d0-88e1-0dc082eb1965",
+      "topic": "10.2 Free Radicals",
+      "question": "A free radical takes an electron from a molecule, which then takes an electron from the next molecule, and so on. What is this series of events called?",
+      "choices": [
+        "A condensation",
+        "A chain reaction",
+        "A fermentation",
+        "A neutralisation"
+      ],
+      "answer": "B",
+      "explanation": "Each molecule that loses an electron becomes a new free radical, so the damage spreads from molecule to molecule as a chain reaction.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "28743805-93fb-46d0-88e1-0dc082eb1965",
+      "topic": "10.2 Free Radicals",
+      "question": "Free radicals are not always harmful. How does the body make use of them?",
+      "choices": [
+        "Red blood cells use them to carry oxygen",
+        "Nerve cells use them to send impulses",
+        "White blood cells use them to destroy bacteria",
+        "Bone cells use them to store calcium"
+      ],
+      "answer": "C",
+      "explanation": "White blood cells release free radicals to kill bacteria they have engulfed. Problems arise only when there are too many free radicals.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "82d877c5-ee9e-4b5e-a49e-827b11bc169c",
+      "topic": "10.2 Free Radicals",
+      "question": "Free radicals attack the fat molecules in a cell membrane. What is the effect on the cell?",
+      "choices": [
+        "The membrane is damaged and the cell may die",
+        "The membrane thickens and protects the cell",
+        "The cell divides to form two healthy cells",
+        "The cell absorbs more oxygen and nutrients"
+      ],
+      "answer": "A",
+      "explanation": "A damaged membrane can no longer control what enters and leaves the cell, so the cell may die.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "82d877c5-ee9e-4b5e-a49e-827b11bc169c",
+      "topic": "10.2 Free Radicals",
+      "question": "The following events lead to cancer.\n\nP: Cells divide without control\nQ: A free radical takes an electron from DNA\nR: A tumour forms\nS: The structure of the DNA changes\n\nWhat is the correct order?",
+      "choices": [
+        "Q, S, P, R",
+        "Q, P, S, R",
+        "S, Q, R, P",
+        "P, Q, S, R"
+      ],
+      "answer": "A",
+      "explanation": "The free radical damages the DNA (Q), so its structure changes (S). The mutated cells divide without control (P) and form a tumour (R).",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "05477d2d-8457-4e5e-90f5-473c1b2f73bb",
+      "topic": "10.2 Free Radicals",
+      "question": "A radiographer wears a lead apron and stands behind a screen when taking X-ray images. How does this protect her body cells?",
+      "choices": [
+        "More antioxidants are made in her cells by X-rays",
+        "Her cells are kept cool so metabolism slows down",
+        "Fewer free radicals are formed in her cells by X-rays",
+        "Her cells absorb the lead and become more stable"
+      ],
+      "answer": "C",
+      "explanation": "X-rays can knock electrons out of molecules in cells and form free radicals. Lead absorbs the X-rays before they reach her body.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "05477d2d-8457-4e5e-90f5-473c1b2f73bb",
+      "topic": "10.2 Free Radicals",
+      "question": "The ozone layer becomes thinner over a region. Which chain of effects is most likely for the people living there?",
+      "choices": [
+        "More ultraviolet rays reach the skin → fewer free radicals → less skin cancer",
+        "Fewer ultraviolet rays reach the skin → fewer free radicals → more skin cancer",
+        "Fewer ultraviolet rays reach the skin → more free radicals → more skin cancer",
+        "More ultraviolet rays reach the skin → more free radicals → more skin cancer"
+      ],
+      "answer": "D",
+      "explanation": "The ozone layer absorbs ultraviolet rays. With less ozone, more rays reach the skin, form more free radicals and damage DNA.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "a9d4538d-4246-4315-a956-bf8e74ca072a",
+      "topic": "10.2 Free Radicals",
+      "question": "A bottle of cooking oil left open on a sunny windowsill develops an unpleasant smell. What has happened to the oil?",
+      "choices": [
+        "It has been oxidised by oxygen in the air",
+        "It has been neutralised by water vapour",
+        "It has been fermented by yeast in the air",
+        "It has been frozen and then melted again"
+      ],
+      "answer": "A",
+      "explanation": "Light and oxygen start free radical reactions that oxidise the oil and turn it rancid.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "28743805-93fb-46d0-88e1-0dc082eb1965",
+      "topic": "10.2 Free Radicals",
+      "question": "I They are formed during normal body processes\nII All of their electrons are paired\nIII They can damage proteins in cells\n\nWhich statements about free radicals are correct?",
+      "choices": [
+        "II and III only",
+        "I and III only",
+        "I and II only",
+        "I, II and III"
+      ],
+      "answer": "B",
+      "explanation": "Free radicals form during normal metabolism and damage proteins, fats and DNA. Statement II is wrong because a free radical has an unpaired electron.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "82d877c5-ee9e-4b5e-a49e-827b11bc169c",
+      "topic": "10.2 Free Radicals",
+      "question": "Why do the effects of free radicals show more clearly in elderly people than in teenagers?",
+      "choices": [
+        "Teenagers have no free radicals in their bodies",
+        "Elderly people breathe in much more oxygen",
+        "Cell damage has built up over many more years",
+        "Elderly people have stopped producing free radicals"
+      ],
+      "answer": "C",
+      "explanation": "Free radical damage accumulates with age, and the body's own defences against it also become weaker.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "a9d4538d-4246-4315-a956-bf8e74ca072a",
+      "topic": "10.2 Free Radicals",
+      "question": "The liver produces many free radicals when it breaks down alcohol. What is the likely effect on a person who drinks heavily for years?",
+      "choices": [
+        "The lungs fill with fluid",
+        "The liver cells are damaged",
+        "The bones become longer",
+        "The liver grows new lobes"
+      ],
+      "answer": "B",
+      "explanation": "The free radicals formed during the breakdown of alcohol damage liver cells and can lead to liver disease.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "ee20d569-47ec-4b12-84a7-48c33a0f4e71",
+      "topic": "10.2 Free Radicals",
+      "question": "The diagram shows the internal factors that produce free radicals in the human body.\n\nWhich observation at a wound shows that P is taking place?",
+      "choices": [
+        "The area is dry, flat and painless",
+        "The area is red, swollen and warm",
+        "The area is blue, hard and shrunken",
+        "The area is pale, cold and numb"
+      ],
+      "answer": "B",
+      "explanation": "P is inflammation, the body's response to injury or infection. More blood flows to the area, making it red, swollen, warm and painful.",
+      "diagram": true
+    },
+    {
+      "id": "159",
+      "source": "e50b07ed-46c6-406b-87a6-909d4351d60e",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "Which antioxidant vitamin dissolves in fat and so protects cell membranes?",
+      "choices": [
+        "Vitamin B12",
+        "Vitamin C",
+        "Vitamin B1",
+        "Vitamin E"
+      ],
+      "answer": "D",
+      "explanation": "Vitamin E is fat-soluble, so it works in the fatty layer of cell membranes. Vitamin C is water-soluble.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "e50b07ed-46c6-406b-87a6-909d4351d60e",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "Which way of preparing broccoli keeps the most vitamin C?",
+      "choices": [
+        "Soaking the cut pieces overnight",
+        "Frying it until dark brown",
+        "Steaming it for a short time",
+        "Boiling it for half an hour"
+      ],
+      "answer": "C",
+      "explanation": "Vitamin C dissolves in water and is destroyed by heat. Short steaming loses the least.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "e046f340-43b8-4922-a3e6-f12a52e940f5",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "Why should freshly squeezed orange juice be drunk soon after it is prepared?",
+      "choices": [
+        "Its vitamin C slowly turns into sugar",
+        "Its fibre slowly dissolves in the air",
+        "Its vitamin C is slowly oxidised by air",
+        "Its water slowly changes into acid"
+      ],
+      "answer": "C",
+      "explanation": "Vitamin C reacts with oxygen in the air, so the amount in the juice falls the longer it is left standing.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "e50b07ed-46c6-406b-87a6-909d4351d60e",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "Besides tomato, which fruit is a rich source of lycopene?",
+      "choices": [
+        "Coconut",
+        "Durian",
+        "Watermelon",
+        "Banana"
+      ],
+      "answer": "C",
+      "explanation": "Lycopene is the red pigment in tomatoes, watermelon and pink guava.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "e50b07ed-46c6-406b-87a6-909d4351d60e",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "Palm oil contains tocotrienols. Tocotrienols are a form of which vitamin?",
+      "choices": [
+        "Vitamin K",
+        "Vitamin E",
+        "Vitamin C",
+        "Vitamin D"
+      ],
+      "answer": "B",
+      "explanation": "Tocotrienols and tocopherols are the two forms of vitamin E. Palm oil is one of the richest sources of tocotrienols.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "e50b07ed-46c6-406b-87a6-909d4351d60e",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "Why do some manufacturers add an antioxidant to bottled cooking oil?",
+      "choices": [
+        "To stop the oil from turning rancid",
+        "To change the oil from a liquid to a solid",
+        "To make the oil boil at a lower temperature",
+        "To remove all the fat from the oil"
+      ],
+      "answer": "A",
+      "explanation": "The antioxidant slows the oxidation of the oil, so it stays fresh for longer.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "e046f340-43b8-4922-a3e6-f12a52e940f5",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "Packets of potato crisps are filled with nitrogen gas instead of air. How does this keep the crisps fresh?",
+      "choices": [
+        "Without oxygen, the oil in the crisps is not oxidised",
+        "Nitrogen reacts with the oil to form an antioxidant",
+        "Without oxygen, the crisps absorb more vitamin C",
+        "Nitrogen kills the free radicals already in the crisps"
+      ],
+      "answer": "A",
+      "explanation": "Oxidation needs oxygen. Nitrogen is unreactive, so the oil in the crisps does not turn rancid.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "e046f340-43b8-4922-a3e6-f12a52e940f5",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "DCPIP is a blue solution that turns colourless when enough vitamin C is added. A student adds fruit juice drop by drop to 1 cm³ of DCPIP solution.\n\nJuice W: 28 drops\nJuice X: 6 drops\nJuice Y: 15 drops\nJuice Z: 40 drops\n\nWhich juice contains the most vitamin C?",
+      "choices": [
+        "Juice Y",
+        "Juice W",
+        "Juice Z",
+        "Juice X"
+      ],
+      "answer": "D",
+      "explanation": "The more vitamin C in a juice, the fewer drops are needed to decolourise the DCPIP. Juice X needs the fewest drops.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "e046f340-43b8-4922-a3e6-f12a52e940f5",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "Fresh lime juice needs 8 drops to decolourise 1 cm³ of blue DCPIP solution. After the same juice is boiled for 10 minutes, it needs 20 drops.\n\nWhat can be concluded?",
+      "choices": [
+        "Boiling makes DCPIP more blue",
+        "Boiling produces more vitamin C",
+        "Boiling destroys some of the vitamin C",
+        "Boiling has no effect on vitamin C"
+      ],
+      "answer": "C",
+      "explanation": "More drops are needed after boiling, so the boiled juice contains less vitamin C. Heat destroys vitamin C.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "e046f340-43b8-4922-a3e6-f12a52e940f5",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "A student compares the vitamin C content of four fruit juices by counting the drops of each juice needed to decolourise DCPIP solution. Which variable must be kept the same?",
+      "choices": [
+        "Number of drops of juice",
+        "Type of fruit juice",
+        "Volume of DCPIP solution",
+        "Vitamin C content of juice"
+      ],
+      "answer": "C",
+      "explanation": "The same volume and concentration of DCPIP must be used each time for a fair test. The type of juice is changed and the number of drops is measured.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "e50b07ed-46c6-406b-87a6-909d4351d60e",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "Why do nutritionists advise people to get antioxidants from fruits and vegetables rather than from pills?",
+      "choices": [
+        "Whole foods give many antioxidants and fibre with little risk of overdose",
+        "Whole foods contain no free radicals, sugars or acids of any kind",
+        "Antioxidant pills contain no active ingredient that the body can use",
+        "Antioxidant pills are always made from harmful synthetic chemicals"
+      ],
+      "answer": "A",
+      "explanation": "Fruits and vegetables supply a mixture of antioxidants plus fibre and minerals. Large doses from pills can be harmful.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "e50b07ed-46c6-406b-87a6-909d4351d60e",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "A student wants a lunch that supplies both lycopene and lutein. Which lunch should he choose?",
+      "choices": [
+        "Plain noodles with fish balls",
+        "White rice with fried chicken",
+        "Tomato soup with a spinach salad",
+        "White bread with butter and jam"
+      ],
+      "answer": "C",
+      "explanation": "Tomato is rich in lycopene and spinach is rich in lutein. The other meals contain hardly any vegetables or fruit.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "e50b07ed-46c6-406b-87a6-909d4351d60e",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "Which antioxidant is NOT correctly matched to a good food source?",
+      "choices": [
+        "Vitamin C – white rice",
+        "Lutein – kale",
+        "Vitamin E – sunflower seeds",
+        "Polyphenol – tea"
+      ],
+      "answer": "A",
+      "explanation": "White rice contains almost no vitamin C. Vitamin C comes from fresh fruits and vegetables.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "e50b07ed-46c6-406b-87a6-909d4351d60e",
+      "topic": "10.3 Antioxidant Substances",
+      "question": "Ulam such as pegaga and ulam raja are eaten raw. Why is this a good way to obtain antioxidants?",
+      "choices": [
+        "The antioxidants are made stronger by saliva",
+        "Raw leaves contain a lot of fat and protein",
+        "Raw leaves contain no water or fibre",
+        "The antioxidants are not destroyed by cooking"
+      ],
+      "answer": "D",
+      "explanation": "Some antioxidants, such as vitamin C, are destroyed by heat. Eating the leaves raw keeps them.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "A herbal capsule is advertised as \"100% natural, so it has no side effects\". Why is this statement misleading?",
+      "choices": [
+        "Natural substances cannot be absorbed by the body",
+        "Natural substances work only on healthy people",
+        "Natural substances always contain added mercury",
+        "Natural substances can also be toxic or cause allergy"
+      ],
+      "answer": "D",
+      "explanation": "Many plant substances are poisonous in large amounts or cause allergic reactions. 'Natural' does not mean 'safe'.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "An advertisement for a supplement shows three customers who say it cured their joint pain. Why is this weak evidence?",
+      "choices": [
+        "Joint pain cannot be felt or reported by customers",
+        "Customers are not allowed to buy registered products",
+        "A few personal stories are not a controlled scientific test",
+        "Three customers are too many for a fair scientific test"
+      ],
+      "answer": "C",
+      "explanation": "Testimonials from a few people may be biased or due to chance. Reliable evidence comes from controlled trials on many people.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "A man who often has constipation is advised to take a health product. Which active ingredient will help him most?",
+      "choices": [
+        "Collagen",
+        "Calcium",
+        "Caffeine",
+        "Dietary fibre"
+      ],
+      "answer": "D",
+      "explanation": "Fibre adds bulk to the faeces and holds water, so the faeces pass out more easily.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "Which vitamin in a vitamin B complex tablet prevents beriberi?",
+      "choices": [
+        "Vitamin C",
+        "Vitamin B12",
+        "Vitamin B1",
+        "Vitamin K"
+      ],
+      "answer": "C",
+      "explanation": "Beriberi is caused by a lack of vitamin B1 (thiamine). A lack of vitamin B12 causes anaemia.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "A young child who gets little sunlight and lacks vitamin D may develop soft, bent leg bones. What is this condition?",
+      "choices": [
+        "Scurvy",
+        "Beriberi",
+        "Goitre",
+        "Rickets"
+      ],
+      "answer": "D",
+      "explanation": "Without vitamin D the bones cannot take up enough calcium and become soft. Scurvy is a lack of vitamin C and goitre a lack of iodine.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "What is the main purpose of an isotonic drink for a runner after a long race?",
+      "choices": [
+        "To replace the water and mineral salts lost in sweat",
+        "To replace the protein and fat lost from muscle",
+        "To supply fibre that prevents constipation",
+        "To supply antibiotics that prevent infection"
+      ],
+      "answer": "A",
+      "explanation": "Sweat contains water and mineral salts. An isotonic drink replaces both quickly.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "A woman drinks only meal-replacement shakes for several months to lose weight. What is the likely result?",
+      "choices": [
+        "Her body lacks some nutrients and fibre",
+        "Her body no longer needs vitamins",
+        "Her body stops making free radicals",
+        "Her body gains extra bone and muscle"
+      ],
+      "answer": "A",
+      "explanation": "A health product cannot replace a balanced diet. Over a long period, she will lack fibre and some nutrients.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "A person takes more vitamin C than the body needs. What happens to most of the excess?",
+      "choices": [
+        "It is stored in the body fat",
+        "It is passed out in the urine",
+        "It is changed into vitamin A",
+        "It is used to build up bone"
+      ],
+      "answer": "B",
+      "explanation": "Vitamin C is water-soluble, so the excess is removed by the kidneys. Fat-soluble vitamins such as A and D are stored instead.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "The label of a multivitamin shows the percentage of the daily requirement supplied by one tablet.\n\nVitamin A: 380%\nVitamin C: 100%\nVitamin D: 50%\nVitamin E: 90%\n\nWhich vitamin is most likely to build up to a harmful level if a person takes this tablet every day for years?",
+      "choices": [
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin E"
+      ],
+      "answer": "A",
+      "explanation": "One tablet gives almost four times the daily need for vitamin A, which is stored in the body. The others are at or below the daily need.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "Product J has a MAL number, a list of ingredients and a stated dose. Product K has none of these, claims a \"secret formula\" and is sold only through social media. Why is J the safer choice?",
+      "choices": [
+        "It is cheaper because it is not sold on social media",
+        "It is certain to cure every illness with no side effects",
+        "Its contents are kept secret from all other companies",
+        "Its contents and safety have been checked by the authorities"
+      ],
+      "answer": "D",
+      "explanation": "Registration means the product's ingredients, quality and safety have been assessed. An unregistered product may contain banned or harmful substances.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "A scientist tests whether a supplement improves memory. Group 1 takes the supplement and Group 2 takes a tablet with no active ingredient. Both groups then sit the same memory test.\n\nWhat is the manipulated variable?",
+      "choices": [
+        "Time allowed for the test",
+        "Age of the volunteers",
+        "Type of tablet taken",
+        "Score in the memory test"
+      ],
+      "answer": "C",
+      "explanation": "The scientist changes the type of tablet. The test score is the responding variable, and age and test time are kept constant.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "In a test of a health product, the volunteers are not told whether they are taking the real product or a tablet with no active ingredient. Why?",
+      "choices": [
+        "So that the real product becomes more effective",
+        "So that their expectations do not affect the results",
+        "So that they will take more tablets than needed",
+        "So that the company can sell the product sooner"
+      ],
+      "answer": "B",
+      "explanation": "People who know they are taking the real product may feel better simply because they expect to. Keeping it hidden makes the test fair.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "Company X tests its supplement on 10 people. Company Y tests its supplement on 2000 people. Why are the results of Company Y more reliable?",
+      "choices": [
+        "A large sample makes the supplement stronger",
+        "A large sample reduces the effect of chance",
+        "A small sample costs more money to test",
+        "A small sample always gives wrong results"
+      ],
+      "answer": "B",
+      "explanation": "With many volunteers, unusual individual results have less effect, so the overall result is more trustworthy.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "3e721c81-04d0-410c-9de7-088914088d0f",
+      "topic": "10.4 Health Products",
+      "question": "A report says a new supplement works. The study was paid for and carried out only by the company that sells it. How should a consumer treat this report?",
+      "choices": [
+        "As proof, because the company paid for the study",
+        "With full trust, because the company knows it best",
+        "As false, because companies cannot do any research",
+        "With caution, because the company may be biased"
+      ],
+      "answer": "D",
+      "explanation": "The company benefits from a good result, so its study may be biased. Results should be confirmed by independent researchers.",
+      "diagram": false
     }
   ]
 }
