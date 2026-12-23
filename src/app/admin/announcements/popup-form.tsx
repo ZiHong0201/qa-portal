@@ -2,6 +2,7 @@
 
 import { useActionState, useEffect, useRef, useState } from "react";
 import type { FormState } from "@/lib/actions/auth";
+import { setImageInput } from "@/lib/image-upload";
 import { WindowFields } from "./window-fields";
 import type { CentreOption } from "@/lib/centres";
 import { CentreCheckboxes } from "../centre-checkboxes";
@@ -128,16 +129,20 @@ function ImageField({ initialUrl }: { initialUrl: string | null }) {
   const [previewUrl, setPreviewUrl] = useState<string | null>(initialUrl);
   const [fileName, setFileName] = useState<string | null>(null);
   const [isDragOver, setIsDragOver] = useState(false);
+  const [imageError, setImageError] = useState<string | null>(null);
 
-  function applyFile(file: File | undefined | null) {
-    if (!file) return;
-    if (inputRef.current) {
-      const dt = new DataTransfer();
-      dt.items.add(file);
-      inputRef.current.files = dt.files;
+  async function applyFile(picked: File | undefined | null) {
+    if (!picked || !inputRef.current) return;
+    setImageError(null);
+    const result = await setImageInput(inputRef.current, picked);
+    if ("error" in result) {
+      setImageError(result.error);
+      setFileName(null);
+      setPreviewUrl(initialUrl);
+      return;
     }
-    setFileName(file.name);
-    setPreviewUrl(URL.createObjectURL(file));
+    setFileName(result.file.name);
+    setPreviewUrl(URL.createObjectURL(result.file));
   }
 
   useEffect(() => {
@@ -151,7 +156,7 @@ function ImageField({ initialUrl }: { initialUrl: string | null }) {
     }
     document.addEventListener("paste", onPaste);
     return () => document.removeEventListener("paste", onPaste);
-  }, []);
+  });
 
   return (
     <div>
@@ -190,7 +195,7 @@ function ImageField({ initialUrl }: { initialUrl: string | null }) {
           {fileName ??
             (previewUrl
               ? "Drop, paste, or click to replace"
-              : "PNG, JPEG, or WebP · up to 5MB · portrait or square works best")}
+              : "PNG, JPEG, or WebP · portrait or square works best")}
         </p>
         <input
           ref={inputRef}
@@ -202,6 +207,11 @@ function ImageField({ initialUrl }: { initialUrl: string | null }) {
           onChange={(e) => applyFile(e.target.files?.[0])}
         />
       </div>
+      {imageError && (
+        <p role="alert" className="mt-2 rounded-md bg-red-50 px-3 py-2 text-sm text-red-700">
+          {imageError}
+        </p>
+      )}
     </div>
   );
 }
