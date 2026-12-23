@@ -1,7 +1,7 @@
 # YH Ideal Academy's logo images, cut from the logo files the centre sent
 # (assets/brands/*-original.*): the square "YH" marks for the login page, the
 # phone menu and the maintenance page (plain, and the Christmas one that
-# lib/brand.ts swaps in for 24-26 Dec), the whole logo for the login page
+# lib/brand.ts swaps in for 23-26 Dec), the whole logo for the login page
 # (plain and Christmas), and the tab and home-screen icons.
 #
 # Re-run from the repo root:  python3 scripts/make-yhideal-logos.py

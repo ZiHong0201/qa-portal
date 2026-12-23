@@ -10,9 +10,9 @@ export type Season = { from: number; until: number };
 // from there to keep this file free of anything client code should not load.
 const malaysia = (wallClock: string) => Date.parse(`${wallClock}+08:00`);
 
-/** Christmas 2026: 24, 25 and 26 Dec, Malaysia time. */
+/** Christmas 2026: 23 to 26 Dec, Malaysia time (started a day early, on the eve of Christmas Eve, at the centre's request). */
 export const CHRISTMAS_2026: Season = {
-  from: malaysia("2026-12-24T00:00:00"),
+  from: malaysia("2026-12-23T00:00:00"),
   until: malaysia("2026-12-27T00:00:00"),
 };
 

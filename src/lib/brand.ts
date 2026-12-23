@@ -84,7 +84,7 @@ export const BRANDS: Record<BrandKey, Brand> = {
     // "IDEAL ACADEMY" to read. Cut from assets/brands/ by
     // scripts/make-yhideal-logos.py, like the icons below.
     logo: { small: "/brands/yhideal-logo-small.png", large: "/brands/yhideal-logo-large.png" },
-    // The Christmas logo the centre sent, for 24-26 Dec.
+    // The Christmas logo the centre sent, for 23-26 Dec.
     seasonalLogos: [
       {
         ...CHRISTMAS_2026,
