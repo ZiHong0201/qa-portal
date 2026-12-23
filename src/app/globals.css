@@ -404,21 +404,12 @@ select {
 /* ---------------------------------------------------------------------------
    Study pet (src/components/pet-art.tsx).
 
-   Every animation moves or fades a whole group - transform and opacity only -
+   Every animation moves or fades the whole picture - transform and opacity only -
    which the browser can do without repainting, because a copy of the pet sits
    in the corner of every student page and has to cost next to nothing on a
    cheap phone. Each one starts and ends at rest, so a pet whose animation
    never runs still looks right.
    --------------------------------------------------------------------------- */
-
-.pet-bob,
-.pet-bob-slow,
-.pet-wobble,
-.pet-blink,
-.pet-float,
-.pet-flicker {
-  transform-box: fill-box;
-}
 
 /* Breathing: a slow rise and settle. */
 @keyframes pet-bob {
@@ -435,68 +426,6 @@ select {
 }
 .pet-bob-slow {
   animation: pet-bob 4.5s ease-in-out infinite;
-}
-
-/* Blink: shut for a sliver of the cycle, so it reads as a blink. */
-@keyframes pet-blink {
-  0%,
-  92%,
-  100% {
-    transform: scaleY(1);
-  }
-  95% {
-    transform: scaleY(0.1);
-  }
-}
-.pet-blink {
-  transform-origin: center;
-  animation: pet-blink 5.5s ease-in-out infinite;
-}
-
-/* Runes, sparks and embers breathing light. */
-@keyframes pet-glow {
-  0%,
-  100% {
-    opacity: 0.45;
-  }
-  50% {
-    opacity: 0.8;
-  }
-}
-.pet-glow {
-  animation: pet-glow 2.6s ease-in-out infinite;
-}
-
-/* Droplets and moons drifting above the head. */
-@keyframes pet-float {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-3px);
-  }
-}
-.pet-float {
-  animation: pet-float 3.8s ease-in-out infinite;
-}
-
-/* Flames: a quick, uneven stretch from the base. */
-@keyframes pet-flicker {
-  0%,
-  100% {
-    transform: scaleY(1);
-  }
-  30% {
-    transform: scaleY(1.08);
-  }
-  60% {
-    transform: scaleY(0.95);
-  }
-}
-.pet-flicker {
-  transform-origin: bottom center;
-  animation: pet-flicker 1.4s ease-in-out infinite;
 }
 
 /* An egg about to hatch: still most of the time, then a little shake. */
@@ -524,19 +453,148 @@ select {
   animation: pet-wobble 2.8s ease-in-out infinite;
 }
 
-/* Zs drifting up off a sleeping pet. */
-@keyframes pet-zz {
-  0% {
-    transform: translateY(0);
-    opacity: 0.9;
+/* The glint on a rare pet. The band slides behind a mask of the pet's own
+   outline, and is off to one side for most of the cycle. */
+.pet-shine {
+  overflow: hidden;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+@keyframes pet-shine {
+  0%,
+  55% {
+    transform: translateX(-160%) skewX(-20deg);
   }
+  85%,
   100% {
-    transform: translateY(-6px);
-    opacity: 0.2;
+    transform: translateX(330%) skewX(-20deg);
   }
 }
-.pet-zz {
-  animation: pet-zz 2.4s ease-in-out infinite alternate;
+.pet-shine-band {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 35%;
+  background: linear-gradient(90deg, transparent, rgb(255 250 220 / 0.85), transparent);
+  transform: translateX(-160%) skewX(-20deg);
+  animation: pet-shine 4s ease-in-out infinite;
+}
+
+/* Eating: one picture holds nine frames - bite and chew, four times over, then
+   the finished meal, which is held longest. Each is shown until the next. */
+@keyframes pet-eat {
+  0% {
+    transform: translateX(0);
+  }
+  8% {
+    transform: translateX(calc(-100% * 1 / 9));
+  }
+  16% {
+    transform: translateX(calc(-100% * 2 / 9));
+  }
+  24% {
+    transform: translateX(calc(-100% * 3 / 9));
+  }
+  32% {
+    transform: translateX(calc(-100% * 4 / 9));
+  }
+  40% {
+    transform: translateX(calc(-100% * 5 / 9));
+  }
+  48% {
+    transform: translateX(calc(-100% * 6 / 9));
+  }
+  56% {
+    transform: translateX(calc(-100% * 7 / 9));
+  }
+  64% {
+    transform: translateX(calc(-100% * 8 / 9));
+  }
+  100% {
+    transform: translateX(calc(-100% * 8 / 9));
+  }
+}
+.pet-eat {
+  animation: pet-eat 5.6s step-end forwards;
+}
+
+/* A hug: two soft squeezes, with hearts drifting up. */
+@keyframes pet-hug {
+  0%,
+  50%,
+  100% {
+    transform: scale(1);
+  }
+  25%,
+  75% {
+    transform: scale(1.08, 0.93);
+  }
+}
+.pet-hug {
+  transform-origin: bottom center;
+  animation: pet-hug 1.3s ease-in-out 2;
+}
+@keyframes pet-heart {
+  0% {
+    transform: translateY(40%) scale(0.4);
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-260%) scale(1);
+    opacity: 0;
+  }
+}
+.pet-heart {
+  opacity: 0;
+  animation: pet-heart 1.6s ease-out;
+}
+
+/* Ball: it flies to the pet and back three times. One layer carries it across
+   and another up and down, which together make the arc; the pet jumps to
+   meet it. */
+@keyframes pet-ball-across {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-190%);
+  }
+}
+@keyframes pet-ball-up {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+    animation-timing-function: ease-out;
+  }
+  50% {
+    transform: translateY(-290%) rotate(-180deg);
+    animation-timing-function: ease-in;
+  }
+}
+@keyframes pet-header {
+  0%,
+  22%,
+  78%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-11%);
+  }
+}
+.pet-ball-across {
+  animation: pet-ball-across 1.4s linear 3;
+}
+.pet-ball-up {
+  animation: pet-ball-up 1.4s 3;
+}
+.pet-header {
+  animation: pet-header 1.4s ease-in-out 3;
 }
 
 /* The moment of hatching on the pet page. */
@@ -558,21 +616,18 @@ select {
   animation: pet-hatch 0.7s ease-out;
 }
 
-/* A pet drawn 'still' - the companion button, which animates as a whole -
-   and anyone who asked for less motion get no idle animation at all. */
-.pet-still *,
-.pet-still {
-  animation: none !important;
-}
+/* Anyone who asked for less motion gets no idle animation at all. */
 @media (prefers-reduced-motion: reduce) {
   .pet-bob,
   .pet-bob-slow,
-  .pet-blink,
-  .pet-glow,
-  .pet-float,
-  .pet-flicker,
   .pet-wobble,
-  .pet-zz,
+  .pet-shine-band,
+  .pet-eat,
+  .pet-hug,
+  .pet-heart,
+  .pet-ball-across,
+  .pet-ball-up,
+  .pet-header,
   .animate-pet-hatch {
     animation: none;
   }

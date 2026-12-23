@@ -3,6 +3,7 @@
 // database client into the browser bundle. Queries live in study-pet.server.ts.
 
 import { previousDayKey } from "@/lib/check-in";
+import { CLOTHES, type Clothing } from "@/lib/pet-house";
 
 export const ELEMENTS = ["earth", "water", "fire", "electricity", "gravity"] as const;
 export type Element = (typeof ELEMENTS)[number];
@@ -19,47 +20,18 @@ export const DAILY_GROWTH_CAP = 30;
 // Correct answers that count as "fed today", and that keep the streak going.
 export const DAILY_GOAL = 5;
 
-// Growth needed to reach each stage. At a steady 15 or so correct answers on
-// four days a week, a student hatches in their first session, reaches young
-// in two to three weeks, adult in about two months and the final form in
-// about a semester.
-export const STAGES = ["egg", "hatchling", "young", "adult", "final"] as const;
-export type Stage = (typeof STAGES)[number];
+// An egg, then the pet that hatches from it. There are no older forms: what a
+// pet has to show for itself after hatching is what it wears.
+export type Stage = "egg" | "pet";
 
-export const STAGE_GROWTH: Record<Stage, number> = {
-  egg: 0,
-  hatchling: 10,
-  young: 150,
-  adult: 500,
-  final: 1200,
-};
+// Correct answers before an egg is ready to hatch - about one sitting.
+export const HATCH_GROWTH = 10;
 
 // Days without a correct answer before the pet falls asleep - and, once the
 // student is back, how long an absence earns a "welcome back".
 export const ASLEEP_AFTER_DAYS = 3;
 
 export const PET_NAME_MAX_LENGTH = 20;
-
-/** The stage growth alone would reach. Hatching also needs a name. */
-export function stageForGrowth(growth: number): Stage {
-  let stage: Stage = "egg";
-  for (const s of STAGES) if (growth >= STAGE_GROWTH[s]) stage = s;
-  return stage;
-}
-
-/** The next stage and how far through the current one the pet is, 0 to 1. */
-export function stageProgress(growth: number, stage: Stage) {
-  const i = STAGES.indexOf(stage);
-  const next = STAGES[i + 1] as Stage | undefined;
-  if (!next) return { next: null, needed: 0, fraction: 1 };
-  const from = STAGE_GROWTH[stage];
-  const to = STAGE_GROWTH[next];
-  return {
-    next,
-    needed: Math.max(0, to - growth),
-    fraction: Math.min(1, Math.max(0, (growth - from) / (to - from))),
-  };
-}
 
 /** Whole days from one day key to another. */
 export function daysBetween(from: string, to: string): number {
@@ -77,6 +49,8 @@ export type PetDays = {
   prevStudyDay: string | null;
   goalDay: string | null;
   streak: number;
+  /** The last day it was given a snack. */
+  treatDay: string | null;
 };
 
 /** Correct answers so far today - zero once the day has rolled over. */
@@ -100,6 +74,7 @@ export function currentStreak(pet: PetDays, today: string): number {
  * them. A student should want to come back, not feel guilty for being away.
  */
 export function moodOf(pet: PetDays, today: string): Mood {
+  if (pet.treatDay === today) return "happy";
   if (pet.studyDay === today) {
     if (pet.todayCount >= DAILY_GOAL) return "happy";
     if (pet.prevStudyDay && daysBetween(pet.prevStudyDay, today) >= ASLEEP_AFTER_DAYS) {
@@ -120,18 +95,21 @@ export type PetLook = {
   stage: Stage;
   rare: boolean;
   mood: Mood;
+  /** What it has on, in the order it is drawn. */
+  wearing: Clothing[];
 };
 
 /**
  * The pet shown to anyone without one of their own - staff, and students who
- * have not picked an egg yet. A young Earth pet, so the decorative pets
+ * have not picked an egg yet. A hatched Earth pet, so the decorative pets
  * around the portal still read as "the pet" before a student has chosen.
  */
 export const DEFAULT_LOOK: PetLook = {
   element: "earth",
-  stage: "young",
+  stage: "pet",
   rare: false,
   mood: "content",
+  wearing: [],
 };
 
 /** The raw row fields the look is built from. */
@@ -140,6 +118,8 @@ export type PetRow = PetDays & {
   name: string | null;
   rare: boolean;
   growth: number;
+  /** Everything of theirs in use: clothes, and furniture too. */
+  inUse: string[];
 };
 
 /**
@@ -148,13 +128,13 @@ export type PetRow = PetDays & {
  */
 export function lookOf(pet: PetRow, today: string): PetLook | null {
   if (!isElement(pet.element)) return null;
-  const grown = stageForGrowth(pet.growth);
-  const stage = pet.name ? (grown === "egg" ? "hatchling" : grown) : "egg";
+  const stage: Stage = pet.name ? "pet" : "egg";
   return {
     element: pet.element,
     stage,
     // Hidden until hatching, so the egg gives nothing away.
     rare: stage !== "egg" && pet.rare,
     mood: moodOf(pet, today),
+    wearing: stage === "egg" ? [] : CLOTHES.filter((c) => pet.inUse.includes(c)),
   };
 }

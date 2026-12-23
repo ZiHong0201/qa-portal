@@ -2,10 +2,12 @@
 // language they read the rest of the portal in - the pet is written for
 // secondary students, so its voice is a little dry rather than babyish.
 
-import type { Element, Mood, Stage } from "@/lib/study-pet";
+import { SNACKS_A_DAY, type PetItem } from "@/lib/pet-house";
+import type { PetRefusal } from "@/lib/pet-house.server";
+import type { Element, Mood } from "@/lib/study-pet";
 
 export const petText = {
-  title: "My Pet",
+  title: "Pet House",
   alt: "Your pet",
 
   elements: {
@@ -15,14 +17,6 @@ export const petText = {
     electricity: { name: "Electricity" },
     gravity: { name: "Gravity" },
   } satisfies Record<Element, { name: string }>,
-
-  stages: {
-    egg: "Egg",
-    hatchling: "Hatchling",
-    young: "Young",
-    adult: "Adult",
-    final: "Final form",
-  } satisfies Record<Stage, string>,
 
   // Picking an egg.
   pickTitle: "Pick your egg",
@@ -47,9 +41,7 @@ export const petText = {
   // The pet screen.
   rare: "Rare",
   growth: "Growth",
-  growthOf: (growth: number, target: number) => `${growth} / ${target}`,
-  toNext: (n: number, stage: string) => `${n} more to ${stage.toLowerCase()}`,
-  maxed: "Fully grown. It isn't going anywhere.",
+  growthTotal: (n: number) => `${n} correct answer${n === 1 ? "" : "s"}`,
   todayGoal: "Today",
   todayOf: (n: number, goal: number) => `${Math.min(n, goal)} / ${goal} correct`,
   goalDone: "Fed for today",
@@ -66,6 +58,70 @@ export const petText = {
     asleep: (name: string) => `${name} fell asleep. One correct answer should wake it up.`,
     back: (name: string) => `Oh. You're back. ${name} wasn't waiting or anything.`,
   } satisfies Record<Mood, (name: string) => string>,
+
+  // The Pet House: playing, and spending points.
+  points: (n: number) => `${n.toLocaleString("en")} point${n === 1 ? "" : "s"}`,
+  play: "Play",
+  clothes: "Clothes",
+  furniture: "Furniture",
+  playFree: "Always free.",
+  hug: "Hug",
+  ball: "Play ball",
+  snacks: "Snacks",
+  snacksLeft: (name: string, n: number) =>
+    n === 0
+      ? `${name} is full. Try again tomorrow.`
+      : `A snack keeps ${name} happy all day. Room for ${n} more today.`,
+  clothesIntro: "Yours to keep, and worn all over the portal.",
+  furnitureIntro: "Yours to keep. Each piece has its own spot in the room.",
+  hugged: (name: string) => `${name} pretends not to like hugs. ${name} is lying.`,
+  played: (name: string) => `${name} is getting good at this.`,
+  eating: (name: string, food: string) => `${name} is having the ${food.toLowerCase()}.`,
+  items: {
+    cookie: "Cookie",
+    watermelon: "Watermelon",
+    croissant: "Croissant",
+    satay: "Satay",
+    "ais-kacang": "Ais kacang",
+    "nasi-lemak": "Nasi lemak",
+    scarf: "Red scarf",
+    glasses: "Study glasses",
+    backpack: "Backpack",
+    cape: "Navy cape",
+    labcoat: "Lab coat",
+    gradcap: "Graduation cap",
+    lights: "Fairy lights",
+    picture: "Star picture",
+    bookshelf: "Bookshelf",
+    lamp: "Floor lamp",
+    desk: "Study desk",
+    rug: "Round rug",
+    bed: "Star bed",
+    plant: "Potted plant",
+    beanbag: "Beanbag",
+  } satisfies Record<PetItem, string>,
+  off: (percent: number) => `-${percent}%`,
+  free: "Free",
+  buy: "Buy",
+  needMore: (n: number) => `Need ${n.toLocaleString("en")} more`,
+  full: "Full",
+  confirmBuy: "Yes, buy",
+  cancel: "No",
+  buying: "Buying…",
+  wear: "Wear",
+  takeOff: "Take off",
+  putOut: "Put out",
+  putAway: "Put away",
+  badItem: "That isn't something you can use.",
+  nothingYet: "Nothing here yet.",
+  refused: {
+    notReleased: "That isn't on sale right now.",
+    noPet: "Hatch your egg first.",
+    owned: "You already have that.",
+    full: `That's ${SNACKS_A_DAY} snacks today. Try again tomorrow.`,
+    cannotAfford: "You don't have enough points for that.",
+    priceChanged: "The price has just changed. Check it and try again.",
+  } satisfies Record<PetRefusal, string>,
 
   // What the actions send back.
   mustBeStudent: "You must be signed in as a student.",

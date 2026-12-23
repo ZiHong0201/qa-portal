@@ -58,6 +58,8 @@ export default async function AdminStudentsPage({
     botRows,
     adjustmentRows,
     redeemedRows,
+    recordingRows,
+    petRows,
     requestCount,
     unassignedCount,
   ] = await Promise.all([
@@ -82,6 +84,8 @@ export default async function AdminStudentsPage({
         where: { rejectedAt: null },
         _sum: { cost: true },
       }),
+      prisma.recordingPurchase.groupBy({ by: ["studentId"], _sum: { cost: true } }),
+      prisma.petPurchase.groupBy({ by: ["studentId"], _sum: { cost: true } }),
       // A teacher sees the requests naming one of their centres; the rest
       // wait for an admin.
       prisma.accountRequest.count({ where: isAdminView ? {} : { centreId: { in: visible } } }),
@@ -97,7 +101,9 @@ export default async function AdminStudentsPage({
     const botMarks = botRows.find((r) => r.studentId === s.id)?._sum.pointsAwarded ?? 0;
     const adjustments = adjustmentRows.find((r) => r.studentId === s.id)?._sum.amount ?? 0;
     const redeemed = redeemedRows.find((r) => r.studentId === s.id)?._sum.cost ?? 0;
-    balanceByStudent.set(s.id, earned + checkIns + botMarks + adjustments - redeemed);
+    const recordings = recordingRows.find((r) => r.studentId === s.id)?._sum.cost ?? 0;
+    const pet = petRows.find((r) => r.studentId === s.id)?._sum.cost ?? 0;
+    balanceByStudent.set(s.id, earned + checkIns + botMarks + adjustments - redeemed - recordings - pet);
   }
 
   return (

@@ -12,7 +12,9 @@ import { prisma } from "@/lib/prisma";
  * can never repay.
  *
  * What stays: accounts, enrolments, question sets, questions, catalogue items,
- * the class recordings themselves - and the study pets. A pet is a companion rather than a score, so nobody
+ * the class recordings themselves - and the study pets, with the clothes and
+ * furniture bought for them. Those stay theirs but stop counting as spent,
+ * for the reason above. A pet is a companion rather than a score, so nobody
  * loses the pet they raised because the term ended. Its growth is stored on
  * the pet itself rather than worked out from submissions, so clearing the
  * answers does not shrink it.
@@ -46,13 +48,14 @@ export async function previewReset(): Promise<ResetCounts> {
  * were that the database itself went wrong.
  */
 export async function exportSnapshot(): Promise<string> {
-  const [submissions, checkIns, adjustments, redemptions, recordingPurchases, botQuestions, students] =
+  const [submissions, checkIns, adjustments, redemptions, recordingPurchases, petPurchases, botQuestions, students] =
     await Promise.all([
       prisma.submission.findMany(),
       prisma.checkIn.findMany(),
       prisma.pointAdjustment.findMany(),
       prisma.redemption.findMany(),
       prisma.recordingPurchase.findMany(),
+      prisma.petPurchase.findMany(),
       prisma.botQuestion.findMany(),
       // Names and forms, so a restored snapshot is readable without having to
       // cross-reference ids against a database that has since changed.
@@ -76,6 +79,7 @@ export async function exportSnapshot(): Promise<string> {
     adjustments,
     redemptions,
     recordingPurchases,
+    petPurchases,
     botQuestions,
   };
 
@@ -113,6 +117,9 @@ export async function runReset(options: {
     prisma.pointAdjustment.deleteMany({}),
     prisma.redemption.deleteMany({}),
     prisma.recordingPurchase.deleteMany({}),
+    // Snacks are eaten and gone; what was bought to keep is kept, paid off.
+    prisma.petPurchase.deleteMany({ where: { keptItem: null } }),
+    prisma.petPurchase.updateMany({ data: { cost: 0 } }),
     // The quiz bots' marks go with everything else's.
     prisma.botQuestion.deleteMany({}),
     prisma.portalReset.create({

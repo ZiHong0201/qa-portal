@@ -180,6 +180,7 @@ model User {
 
   studyPet            StudyPet?            @relation("StudentStudyPet")
   recordingPurchases  RecordingPurchase[]  @relation("StudentRecordingPurchases")
+  petPurchases        PetPurchase[]        @relation("StudentPetPurchases")
   // Staff only - keys for sending recordings in, and what they sent.
   recordingUploadKeys RecordingUploadKey[] @relation("TeacherUploadKeys")
   uploadedRecordings  ClassRecording[]     @relation("RecordingUploader")
@@ -762,8 +763,8 @@ model SubmissionPhoto {
 
 // ---------------------------------------------------------------------------
 // Study pet. Every student has one: it starts as an egg of the element they
-// pick and grows from correct answers alone. It never costs points, so it
-// never competes with the gift exchange, and it cannot die or shrink.
+// pick and grows from correct answers alone, and it cannot die or shrink.
+// Points only buy extras for it: snacks, clothes and furniture (PetPurchase).
 // ---------------------------------------------------------------------------
 
 model StudyPet {
@@ -800,7 +801,35 @@ model StudyPet {
   goalDay      String? // the last day the daily goal was met
   streak       Int     @default(0) // consecutive goal days ending on goalDay
 
+  // The last day it was given a snack: it is happy for the rest of that day.
+  treatDay String?
+
   createdAt DateTime @default(now())
+}
+
+// A student spending points on their pet: a snack, or clothes or furniture for
+// the Pet House. Subtracted from the same balance as gifts - see
+// getStudentBalance. The items themselves are in src/lib/pet-house.ts, and
+// cost is snapshotted, since the super admin can change prices at any time.
+model PetPurchase {
+  id String @id @default(cuid())
+
+  student   User   @relation("StudentPetPurchases", fields: [studentId], references: [id], onDelete: Cascade)
+  studentId String
+
+  item String
+  cost Int
+  day  String // the Malaysian day it was bought, as dayKey() writes it
+
+  // The item again for anything kept, null for a snack: nulls never clash, so
+  // snacks can be bought over and over but a bed only once.
+  keptItem String?
+  // Being worn, or out in the room.
+  inUse    Boolean @default(false)
+
+  createdAt DateTime @default(now())
+
+  @@unique([studentId, keptItem])
 }
 
 // ---------------------------------------------------------------------------

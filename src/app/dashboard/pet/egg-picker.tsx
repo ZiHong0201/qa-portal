@@ -45,7 +45,7 @@ export function EggPicker() {
                     className="sr-only"
                   />
                   <PetArt
-                    look={{ element, stage: "egg", rare: false, mood: "content" }}
+                    look={{ element, stage: "egg", rare: false, mood: "content", wearing: [] }}
                     warmth={selected ? 1 : 0}
                     className="h-24 w-24"
                   />

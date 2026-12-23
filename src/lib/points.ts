@@ -16,17 +16,20 @@ export type StudentBalance = {
   redeemed: number;
   /** Spent on watching class recordings. */
   recordings: number;
+  /** Spent on snacks, clothes and furniture for the pet. */
+  pet: number;
   balance: number;
 };
 
 // A student's spendable points balance: marks earned from quizzes, plus daily
 // check-in bonuses and any manual admin adjustments, minus whatever they've
-// redeemed from the catalogue and spent on class recordings. Computed from the
+// redeemed from the catalogue and spent on class recordings and on their pet.
+// Computed from the
 // underlying records rather than stored, same approach as the nav's marks
 // total already used.
 //
-// The study pet never costs points: it grows from correct answers alone, so
-// looking after it never competes with saving up for a real reward.
+// The study pet still grows from correct answers alone. Points only buy extras
+// for it (src/lib/pet-house.ts), and it never needs any of them.
 //
 // Note the scoreboard deliberately does NOT count check-in bonuses - it ranks
 // marks earned by answering questions, so nobody climbs it by logging in.
@@ -47,6 +50,7 @@ type BalanceRow = {
   adjustments: number | bigint;
   redeemed: number | bigint;
   recordings?: number | bigint;
+  petSpent?: number | bigint;
   // The study pet, from a LEFT JOIN - all null when the student has no row.
   petElement?: string | null;
   petName?: string | null;
@@ -57,6 +61,9 @@ type BalanceRow = {
   petPrevStudyDay?: string | null;
   petGoalDay?: string | null;
   petStreak?: number | bigint | null;
+  petTreatDay?: string | null;
+  // What the pet has on and in its room, joined with commas.
+  petInUse?: string | null;
   suspensionReason?: string | null;
   suspendedAt?: string | null;
   feedbackSetting?: string | null;
@@ -94,6 +101,10 @@ async function balanceRow(
         WHERE studentId = ${studentId} AND rejectedAt IS NULL) AS redeemed,
       (SELECT COALESCE(SUM(cost), 0) FROM RecordingPurchase
         WHERE studentId = ${studentId}) AS recordings,
+      (SELECT COALESCE(SUM(cost), 0) FROM PetPurchase
+        WHERE studentId = ${studentId}) AS petSpent,
+      (SELECT group_concat(keptItem) FROM PetPurchase
+        WHERE studentId = ${studentId} AND inUse = 1) AS petInUse,
       (SELECT suspensionReason FROM User WHERE id = ${studentId}) AS suspensionReason,
       (SELECT suspendedAt FROM User WHERE id = ${studentId}) AS suspendedAt,
       (SELECT centreId FROM User WHERE id = ${studentId}) AS centreId,
@@ -121,7 +132,8 @@ async function balanceRow(
       p.todayCount AS petTodayCount,
       p.prevStudyDay AS petPrevStudyDay,
       p.goalDay AS petGoalDay,
-      p.streak AS petStreak
+      p.streak AS petStreak,
+      p.treatDay AS petTreatDay
     FROM (SELECT 1) LEFT JOIN StudyPet p ON p.ownerId = ${studentId}
   `;
   return rows[0] ?? { earned: 0, checkInBonus: 0, adjustments: 0, redeemed: 0 };
@@ -134,6 +146,7 @@ function toBalance(r: BalanceRow): StudentBalance {
   const adjustments = n(r.adjustments);
   const redeemed = n(r.redeemed);
   const recordings = n(r.recordings);
+  const pet = n(r.petSpent);
   return {
     earned,
     checkInBonus,
@@ -141,7 +154,8 @@ function toBalance(r: BalanceRow): StudentBalance {
     adjustments,
     redeemed,
     recordings,
-    balance: earned + checkInBonus + botMarks + adjustments - redeemed - recordings,
+    pet,
+    balance: earned + checkInBonus + botMarks + adjustments - redeemed - recordings - pet,
   };
 }
 
@@ -180,6 +194,8 @@ function petLookOf(r: BalanceRow): PetLook | null {
       prevStudyDay: r.petPrevStudyDay ?? null,
       goalDay: r.petGoalDay ?? null,
       streak: n(r.petStreak),
+      treatDay: r.petTreatDay ?? null,
+      inUse: r.petInUse?.split(",") ?? [],
     },
     dayKey()
   );
@@ -246,9 +262,10 @@ export type PointsDistributed = {
   adjustments: number;
   /** Everything above: the points students have been given in all. */
   given: number;
-  /** Gift exchanges not rejected, and class recordings watched. */
+  /** Gift exchanges not rejected, class recordings watched, and things for pets. */
   redeemed: number;
   recordings: number;
+  pets: number;
   spent: number;
   /** Given minus spent: points still sitting in students' balances. */
   held: number;
@@ -262,7 +279,7 @@ export type PointsDistributed = {
 export async function getPointsDistributed(visible: string[] | null): Promise<PointsDistributed> {
   const zero: PointsDistributed = {
     quizMarks: 0, botMarks: 0, checkInBonus: 0, adjustments: 0, given: 0,
-    redeemed: 0, recordings: 0, spent: 0, held: 0,
+    redeemed: 0, recordings: 0, pets: 0, spent: 0, held: 0,
   };
   if (visible !== null && visible.length === 0) return zero;
   const everyCentre = visible === null ? 1 : 0;
@@ -280,7 +297,8 @@ export async function getPointsDistributed(visible: string[] | null): Promise<Po
       (SELECT COALESCE(SUM(amount), 0) FROM PointAdjustment WHERE studentId IN s) AS adjustments,
       (SELECT COALESCE(SUM(cost), 0) FROM Redemption
         WHERE studentId IN s AND rejectedAt IS NULL) AS redeemed,
-      (SELECT COALESCE(SUM(cost), 0) FROM RecordingPurchase WHERE studentId IN s) AS recordings
+      (SELECT COALESCE(SUM(cost), 0) FROM RecordingPurchase WHERE studentId IN s) AS recordings,
+      (SELECT COALESCE(SUM(cost), 0) FROM PetPurchase WHERE studentId IN s) AS pets
   `;
   const r = rows[0];
   if (!r) return zero;
@@ -290,10 +308,11 @@ export async function getPointsDistributed(visible: string[] | null): Promise<Po
   const adjustments = n(r.adjustments);
   const redeemed = n(r.redeemed);
   const recordings = n(r.recordings);
+  const pets = n(r.pets);
   const given = quizMarks + botMarks + checkInBonus + adjustments;
-  const spent = redeemed + recordings;
+  const spent = redeemed + recordings + pets;
   return {
     quizMarks, botMarks, checkInBonus, adjustments, given,
-    redeemed, recordings, spent, held: given - spent,
+    redeemed, recordings, pets, spent, held: given - spent,
   };
 }

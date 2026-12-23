@@ -99,6 +99,7 @@ export default async function AdminHome() {
             <PointsLine label="Adjustments & quests" value={points.adjustments} />
             <PointsLine label="Gift exchanges" value={points.redeemed} />
             <PointsLine label="Recordings watched" value={points.recordings} />
+            <PointsLine label="Pet House" value={points.pets} />
           </dl>
         </section>
       )}

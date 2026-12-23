@@ -177,6 +177,14 @@ export function FlashcardDeck({
     return firstUnanswered === -1 ? 0 : firstUnanswered;
   });
   const [justCompleted, setJustCompleted] = useState(false);
+  // The question just answered wrongly. The pet looks sad about it for a
+  // moment, then is back to its usual self - never sad on an old answer.
+  const [justWrong, setJustWrong] = useState<string | null>(null);
+  useEffect(() => {
+    if (!justWrong) return;
+    const timer = setTimeout(() => setJustWrong(null), 3000);
+    return () => clearTimeout(timer);
+  }, [justWrong]);
   const [showCelebration, setShowCelebration] = useState(false);
   // True while an answer is being submitted; navigation is held until it
   // lands, so the result can never be stranded on the server (see AnswerForm).
@@ -233,6 +241,7 @@ export function FlashcardDeck({
         : c
     );
     setCards(next);
+    setJustWrong(result.status === "INCORRECT" ? questionId : null);
 
     // Right or wrong, the card stays put with its result and explanation
     // showing until the student presses Next themselves.
@@ -358,8 +367,12 @@ export function FlashcardDeck({
         {submission ? (
           <div className="rounded-lg border border-sky-100 bg-sky-50/60 px-3 py-2">
             <div className="flex items-center gap-2">
-              {(submission.status === "CORRECT" || submission.status === "APPROVED") && (
-                <PetFace key={q.id} className="animate-pet-pop h-7 w-7 shrink-0" />
+              {submission.status !== "PENDING" && (
+                <PetFace
+                  key={q.id}
+                  mood={isCorrect(submission.status) ? "happy" : justWrong === q.id ? "sad" : "content"}
+                  className="animate-pet-pop h-7 w-7 shrink-0"
+                />
               )}
               <p className={`text-sm font-medium ${STATUS_TEXT_COLOR[submission.status]}`}>
                 {t.resultMessages[submission.status as keyof typeof t.resultMessages](

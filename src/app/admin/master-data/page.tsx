@@ -19,12 +19,15 @@ import { cancelMaintenanceWindow, switchMaintenance } from "@/lib/actions/mainte
 import { getMaintenanceState } from "@/lib/maintenance.server";
 import { formatMaintenanceUntil, toMaintenanceUntil, toMalaysianLocal } from "@/lib/maintenance";
 import { MaintenanceScheduleForm } from "./maintenance-schedule-form";
+import { PetItemsForm } from "./pet-items-form";
+import { getPetPricing } from "@/lib/pet-house.server";
+import { dayKey } from "@/lib/check-in";
 
 export default async function MasterDataPage() {
   // Checked here as well as in the layout: Next renders the two side by side,
   // so the layout's redirect alone would still send this page's data along.
   if (!(await isSuperAdmin(await auth()))) redirect("/admin");
-  const [grades, subjects, centres, gameOn, maintenance] = await Promise.all([
+  const [grades, subjects, centres, gameOn, maintenance, petPricing] = await Promise.all([
     prisma.grade.findMany({ orderBy: [{ order: "asc" }, { name: "asc" }] }),
     prisma.subject.findMany({ orderBy: { name: "asc" } }),
     prisma.centre.findMany({
@@ -37,6 +40,7 @@ export default async function MasterDataPage() {
     }),
     isMinigameEnabled(),
     getMaintenanceState(),
+    getPetPricing(),
   ]);
   const backAt = formatMaintenanceUntil(maintenance.until);
 
@@ -180,6 +184,8 @@ export default async function MasterDataPage() {
           </SubmitButton>
         </form>
       </div>
+
+      <PetItemsForm pricing={petPricing} today={dayKey()} />
 
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         <div className="rounded-lg border border-gray-200 bg-white p-4">

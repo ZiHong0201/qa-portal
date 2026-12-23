@@ -7,7 +7,9 @@ import { prisma } from "@/lib/prisma";
 import { isSuspended, suspendedError } from "@/lib/suspension";
 import { getUiLang } from "@/lib/i18n.server";
 import { rollRare } from "@/lib/study-pet.server";
-import { isElement, PET_NAME_MAX_LENGTH, STAGE_GROWTH } from "@/lib/study-pet";
+import { isElement, HATCH_GROWTH, PET_NAME_MAX_LENGTH } from "@/lib/study-pet";
+import { buyForPet, setPetThingInUse } from "@/lib/pet-house.server";
+import { isFood, isPetItem } from "@/lib/pet-house";
 import { petText as t } from "@/lib/text/pet";
 
 export type PetActionState = { error?: string; success?: string };
@@ -83,7 +85,7 @@ export async function hatchPet(
   });
   if (!pet?.element) return { error: t.pickFirst };
   if (pet.name) return { error: t.alreadyHatched };
-  if (pet.growth < STAGE_GROWTH.hatchling) return { error: t.notReady };
+  if (pet.growth < HATCH_GROWTH) return { error: t.notReady };
 
   await prisma.studyPet.updateMany({
     where: { ownerId: guard.studentId, name: null },
@@ -92,4 +94,28 @@ export async function hatchPet(
 
   revalidatePath("/dashboard", "layout");
   return { success: t.hatched(parsed.data) };
+}
+
+export type PetHouseResult = { ok: true } | { ok: false; error: string };
+
+/** Spends points on something for the pet, at the price the student was shown. */
+export async function buyPetItem(item: string, seenPrice: number): Promise<PetHouseResult> {
+  const guard = await requireStudent();
+  if ("error" in guard) return { ok: false, error: guard.error };
+  if (!isPetItem(item)) return { ok: false, error: t.badItem };
+
+  const result = await buyForPet(guard.studentId, item, seenPrice);
+  // Also after a refusal: whatever the page showed was out of date.
+  revalidatePath("/dashboard", "layout");
+  return result.ok ? { ok: true } : { ok: false, error: t.refused[result.reason] };
+}
+
+/** Puts something they own on the pet or in the room, or takes it away again. */
+export async function setPetItemInUse(item: string, inUse: boolean): Promise<PetHouseResult> {
+  const guard = await requireStudent();
+  if ("error" in guard) return { ok: false, error: guard.error };
+  if (!isPetItem(item) || isFood(item) || typeof inUse !== "boolean") return { ok: false, error: t.badItem };
+  if (!(await setPetThingInUse(guard.studentId, item, inUse))) return { ok: false, error: t.badItem };
+  revalidatePath("/dashboard", "layout");
+  return { ok: true };
 }

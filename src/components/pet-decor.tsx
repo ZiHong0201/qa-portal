@@ -1,6 +1,6 @@
 "use client";
 
-import { PetArt } from "@/components/pet-art";
+import { PetArt, type PetExpression } from "@/components/pet-art";
 import { usePetLook } from "@/components/pet-look";
 
 /**
@@ -43,10 +43,9 @@ export function CelebratingPet({
 }
 
 /**
- * The pet's face, for icon sizes: beside a correct answer, and running along
- * the progress bar. Happy, because both only appear when something went well.
+ * The pet's face, for icon sizes: beside an answer's result, and running along
+ * the progress bar. Happy unless told otherwise.
  */
-export function PetFace({ className }: { className?: string }) {
-  const look = usePetLook();
-  return <PetArt look={{ ...look, mood: look.stage === "egg" ? look.mood : "happy" }} face className={className} />;
+export function PetFace({ mood = "happy", className }: { mood?: PetExpression; className?: string }) {
+  return <PetArt look={{ ...usePetLook(), mood }} face still className={className} />;
 }

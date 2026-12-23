@@ -62,14 +62,22 @@ export const PET_ROW_SELECT = {
   prevStudyDay: true,
   goalDay: true,
   streak: true,
+  treatDay: true,
 } as const;
 
 /** The student's pet row, or null if they have never had one. */
 export async function getPetRow(studentId: string): Promise<(PetRow & { hatchedAt: Date | null }) | null> {
-  return prisma.studyPet.findUnique({
-    where: { ownerId: studentId },
-    select: { ...PET_ROW_SELECT, hatchedAt: true },
-  });
+  const [row, inUse] = await Promise.all([
+    prisma.studyPet.findUnique({
+      where: { ownerId: studentId },
+      select: { ...PET_ROW_SELECT, hatchedAt: true },
+    }),
+    prisma.petPurchase.findMany({
+      where: { studentId, keptItem: { not: null }, inUse: true },
+      select: { item: true },
+    }),
+  ]);
+  return row && { ...row, inUse: inUse.map((p) => p.item) };
 }
 
 /** A fresh egg's rarity, rolled once when the row is first created. */

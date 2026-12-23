@@ -189,13 +189,14 @@ export default async function AdminStudentDetailPage({
         }))}
       />
 
-      <div className={`mb-6 grid gap-3 ${["grid-cols-5", "grid-cols-6", "grid-cols-7"][(balance.recordings > 0 ? 1 : 0) + (balance.botMarks > 0 ? 1 : 0)]}`}>
+      <div className={`mb-6 grid gap-3 ${["grid-cols-5", "grid-cols-6", "grid-cols-7", "grid-cols-8"][(balance.recordings > 0 ? 1 : 0) + (balance.botMarks > 0 ? 1 : 0) + (balance.pet > 0 ? 1 : 0)]}`}>
         <StatCard label="Earned" value={balance.earned} />
         <StatCard label="Check-in bonus" value={balance.checkInBonus} />
         {balance.botMarks > 0 && <StatCard label="Quiz bots" value={balance.botMarks} />}
         <StatCard label="Adjustments" value={balance.adjustments} />
         <StatCard label="Redeemed" value={-balance.redeemed} />
         {balance.recordings > 0 && <StatCard label="Recordings" value={-balance.recordings} />}
+        {balance.pet > 0 && <StatCard label="Pet House" value={-balance.pet} />}
         <StatCard label="Balance" value={balance.balance} highlight />
       </div>
 
