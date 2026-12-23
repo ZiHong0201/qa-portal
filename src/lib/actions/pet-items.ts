@@ -40,7 +40,7 @@ export async function updatePetItems(_prev: PetItemsState, formData: FormData): 
   await logActivity(
     session,
     "pet.items",
-    `Set the Pet House items: ${released.length} of ${PET_ITEMS.length} released${onOffer ? `, ${onOffer} on discount${until ? ` until ${until}` : ""}` : ""}`
+    `Set the pet items: ${released.length} of ${PET_ITEMS.length} released${onOffer ? `, ${onOffer} on discount${until ? ` until ${until}` : ""}` : ""}`
   );
   revalidatePath("/dashboard", "layout");
   revalidatePath("/admin/master-data");

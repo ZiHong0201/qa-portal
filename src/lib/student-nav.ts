@@ -20,7 +20,7 @@ export type StudentNavItem = {
   tone: NavTone;
 };
 
-export type StudentNavGroup = { key: "learn" | "rewards" | "me"; label: string; items: StudentNavItem[] };
+export type StudentNavGroup = { key: "learn" | "rewards" | "pet" | "me"; label: string; items: StudentNavItem[] };
 
 export function studentNavGroups(
   t: ShellText,
@@ -55,11 +55,12 @@ export function studentNavGroups(
         ...(flags.minigameEnabled ? [item("/dashboard/game", t.dailyGame, t.hintGame, "reward")] : []),
       ],
     },
+    // One page, so the bar shows it as a tab of its own rather than a menu.
+    { key: "pet", label: t.myPet, items: [item("/dashboard/pet", t.myPet, t.hintPet, "me")] },
     {
       key: "me",
       label: t.me,
       items: [
-        item("/dashboard/pet", t.myPet, t.hintPet, "me"),
         ...(flags.feedbackEnabled ? [item("/dashboard/feedback", t.feedback, t.hintFeedback, "me")] : []),
         item("/account", t.changePassword, t.hintAccount, "me"),
       ],

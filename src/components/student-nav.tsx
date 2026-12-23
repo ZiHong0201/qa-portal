@@ -121,7 +121,7 @@ function useDismiss(open: unknown, close: () => void) {
 
 /**
  * Desktop: the student's avatar circle at the right of the bar. It opens what
- * was the "Me" menu (pet, feedback, password) with log out at the bottom.
+ * was the "Me" menu (feedback, password) with log out at the bottom.
  */
 export function AccountMenu({
   name,
@@ -177,7 +177,7 @@ export function AccountMenu({
 }
 
 /**
- * Desktop: Home and the Learn and Rewards menus.
+ * Desktop: Home, the Learn and Rewards menus, and Pet.
  One menu open at a time; it closes on a
  * click outside, Escape, or moving to another page.
  */
@@ -207,6 +207,13 @@ export function StudentMenus({
       {groups.filter((g) => g.key !== "me").map((group) => {
         const isOpen = open === group.key;
         const active = group.items.some((i) => isCurrentPage(pathname, i.href, i.page));
+        if (group.key === "pet") {
+          return (
+            <Link key={group.key} href={group.items[0].href} className={tab(active)} aria-current={active ? "page" : undefined}>
+              {group.label}
+            </Link>
+          );
+        }
         return (
           <div key={group.key} className="relative">
             <button

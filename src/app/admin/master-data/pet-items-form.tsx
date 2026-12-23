@@ -70,7 +70,7 @@ export function PetItemsForm({ pricing, today }: { pricing: PetPricing; today: s
   return (
     <details className="mb-6 rounded-lg border border-gray-200 bg-white p-4">
       <summary className="cursor-pointer text-sm font-medium text-gray-800">
-        Pet House items
+        Pet items
         <span className="mt-1 block text-xs font-normal text-gray-500">
           {onSale.length} of {PET_ITEMS.length} items released to students at every centre.
           {onOffer && (saleEnded ? " The discounts have ended." : " Discounts are on.")} Open to choose what is

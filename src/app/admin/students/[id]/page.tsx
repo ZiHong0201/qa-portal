@@ -196,7 +196,7 @@ export default async function AdminStudentDetailPage({
         <StatCard label="Adjustments" value={balance.adjustments} />
         <StatCard label="Redeemed" value={-balance.redeemed} />
         {balance.recordings > 0 && <StatCard label="Recordings" value={-balance.recordings} />}
-        {balance.pet > 0 && <StatCard label="Pet House" value={-balance.pet} />}
+        {balance.pet > 0 && <StatCard label="Pet" value={-balance.pet} />}
         <StatCard label="Balance" value={balance.balance} highlight />
       </div>
 

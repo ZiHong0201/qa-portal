@@ -7,7 +7,7 @@ import type { PetRefusal } from "@/lib/pet-house.server";
 import type { Element, Mood } from "@/lib/study-pet";
 
 export const petText = {
-  title: "Pet House",
+  title: "Pet",
   alt: "Your pet",
 
   elements: {
