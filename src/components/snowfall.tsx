@@ -1,4 +1,5 @@
-// Snow falling over the YH Ideal login pages at Christmas (lib/seasons): six-
+// Snow falling at Christmas (lib/seasons), on the YH Ideal login pages and
+// behind the pages inside the portal: six-
 // armed flakes of mixed sizes, each with its own column, speed, sway and spin,
 // so it never reads as a grid. Plain CSS animation, no script, and behind the
 // form (the caller's content sits above it). With reduced motion the flakes
@@ -62,9 +63,20 @@ const CSS = `
 }
 `;
 
-export function Snowfall() {
+/**
+ * `color` is the flakes' colour: white for a dark ground (the login pages'
+ * navy), a soft blue-grey for a light one (the pages inside the portal).
+ * `className` places the layer; by default it fills its positioned parent.
+ */
+export function Snowfall({
+  color = "white",
+  className = "absolute inset-0",
+}: {
+  color?: string;
+  className?: string;
+}) {
   return (
-    <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+    <div aria-hidden className={`pointer-events-none overflow-hidden ${className}`}>
       <style>{CSS}</style>
       {FLAKES.map((f, i) => (
         <span
@@ -89,7 +101,7 @@ export function Snowfall() {
               width={f.size}
               height={f.size}
               fill="none"
-              stroke="white"
+              stroke={color}
               strokeWidth={1.4}
               strokeLinecap="round"
             >

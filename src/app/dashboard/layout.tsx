@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { PortalSnow } from "@/components/portal-snow";
+import { CHRISTMAS_2026, inSeason } from "@/lib/seasons";
 import { redirect } from "next/navigation";
 import { auth } from "@/auth";
 import { Nav } from "@/components/nav";
@@ -78,7 +80,10 @@ export default async function DashboardLayout({
     <UiLangProvider lang={lang}>
       <PetLookProvider value={nav?.pet ?? null}>
         <QuestionHintProvider>
-          <div className="min-h-screen bg-gray-50">
+          {/* isolate: the Christmas snow (PortalSnow) sits behind the cards but
+            above this grey. */}
+          <div className="isolate min-h-screen bg-gray-50">
+            {inSeason(CHRISTMAS_2026) && <PortalSnow />}
             {/* Above the sticky nav, so the ticker scrolls away once read rather
               than holding a strip of every screen for the rest of the session. */}
             <AnnouncementBar announcements={announcements} />
