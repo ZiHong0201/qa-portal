@@ -7,7 +7,7 @@ export const FOODS = ["cookie", "watermelon", "croissant", "satay", "ais-kacang"
 export type Food = (typeof FOODS)[number];
 
 /** Kept for good. In the order they are drawn, so a hat goes over everything. */
-export const CLOTHES = ["backpack", "labcoat", "cape", "scarf", "glasses", "gradcap"] as const;
+export const CLOTHES = ["backpack", "labcoat", "cape", "xmasshirt", "scarf", "glasses", "gradcap", "santahat"] as const;
 export type Clothing = (typeof CLOTHES)[number];
 
 /** Kept for good. In the order they are drawn, back of the room to the front. */
@@ -38,15 +38,38 @@ export const isFood = (v: unknown): v is Food => isIn(FOODS, v);
 export const isClothing = (v: unknown): v is Clothing => isIn(CLOTHES, v);
 export const isFurniture = (v: unknown): v is Furniture => isIn(FURNITURE, v);
 
+/** How the clothes are sorted, in the shop and on the Master data page. */
+export const CLOTHES_KINDS = ["hats", "tops", "pants", "accessories"] as const;
+export type ClothesKind = (typeof CLOTHES_KINDS)[number];
+
+const KIND: Record<Clothing, ClothesKind> = {
+  gradcap: "hats",
+  santahat: "hats",
+  labcoat: "tops",
+  cape: "tops",
+  xmasshirt: "tops",
+  scarf: "accessories",
+  glasses: "accessories",
+  backpack: "accessories",
+};
+
+/** These clothes by kind, leaving out any kind with none of them. */
+export const byKind = (clothes: readonly Clothing[]) =>
+  CLOTHES_KINDS.map((kind) => ({ kind, items: clothes.filter((c) => KIND[c] === kind) })).filter((g) => g.items.length > 0);
+
 // One thing to a part of the body, so putting on a cape takes the lab coat off.
 const WORN_ON: Record<Clothing, "back" | "neck" | "face" | "head"> = {
   backpack: "back",
   labcoat: "back",
   cape: "back",
+  xmasshirt: "back",
   scarf: "neck",
   glasses: "face",
   gradcap: "head",
+  santahat: "head",
 };
+
+export const wearsHat = (wearing: readonly Clothing[]) => wearing.some((c) => WORN_ON[c] === "head");
 
 /** The other clothes that have to come off for this one to go on. */
 export function swapsWith(item: PetItem): Clothing[] {
@@ -106,6 +129,8 @@ export const DEFAULT_PRICES: Record<PetItem, number> = {
   cape: 500,
   labcoat: 600,
   gradcap: 800,
+  santahat: 1000,
+  xmasshirt: 1000,
   picture: 150,
   rug: 200,
   plant: 200,

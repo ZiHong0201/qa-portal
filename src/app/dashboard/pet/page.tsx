@@ -5,7 +5,7 @@ import { dayKey } from "@/lib/check-in";
 import { getPetRow } from "@/lib/study-pet.server";
 import { getStudentNav } from "@/lib/points";
 import { getPetPricing, getPetThings } from "@/lib/pet-house.server";
-import { PET_ITEMS, petPrice, type PetItem, type PetPrice } from "@/lib/pet-house";
+import { PET_ITEMS, SNACKS_A_DAY, petPrice, type PetItem, type PetPrice } from "@/lib/pet-house";
 import {
   DAILY_GOAL,
   DAILY_GROWTH_CAP,
@@ -13,6 +13,7 @@ import {
   countToday,
   currentStreak,
   lookOf,
+  statusOf,
 } from "@/lib/study-pet";
 import { petText as t } from "@/lib/text/pet";
 import { PetArt } from "@/components/pet-art";
@@ -104,6 +105,7 @@ export default async function PetPage() {
         prices={prices}
         owned={things.owned}
         snacksLeft={things.snacksLeft}
+        status={statusOf(row, today, SNACKS_A_DAY - things.snacksLeft)}
         justHatched={justHatched}
       >
         <section className="grid grid-cols-2 gap-4">

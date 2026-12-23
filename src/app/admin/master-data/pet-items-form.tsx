@@ -11,6 +11,7 @@ import {
   MAX_PET_PRICE,
   PET_ITEMS,
   SERVICES,
+  byKind,
   discounted,
   isClothing,
   isFood,
@@ -20,9 +21,22 @@ import {
 import { DEFAULT_LOOK } from "@/lib/study-pet";
 import { petText } from "@/lib/text/pet";
 
-const GROUPS: [string, readonly PetItem[]][] = [
+type Group = [string, readonly PetItem[]];
+const CLOTHES_GROUPS = byKind(CLOTHES).map(({ kind, items }): Group => [petText.clothesKinds[kind], items]);
+
+/** The tables, a column at a time. */
+const COLUMNS: Group[][] = [
+  [["Snacks", FOODS], ["Other", SERVICES]],
+  CLOTHES_GROUPS,
+  [["Furniture", FURNITURE]],
+];
+
+/** What one discount can be set on at once. */
+const BULK_GROUPS: Group[] = [
+  ["Everything", PET_ITEMS],
   ["Snacks", FOODS],
-  ["Clothes", CLOTHES],
+  ["All clothes", CLOTHES],
+  ...CLOTHES_GROUPS,
   ["Furniture", FURNITURE],
   ["Other", SERVICES],
 ];
@@ -109,7 +123,7 @@ export function PetItemsForm({ pricing, today }: { pricing: PetPricing; today: s
                 className={`w-16 ${box}`}
               />
               %
-              {[["Everything", PET_ITEMS] as [string, readonly PetItem[]], ...GROUPS].map(([label, items]) => (
+              {BULK_GROUPS.map(([label, items]) => (
                 <button
                   key={label}
                   type="button"
@@ -134,80 +148,84 @@ export function PetItemsForm({ pricing, today }: { pricing: PetPricing; today: s
         </div>
 
         <div className="grid gap-6 lg:grid-cols-3">
-          {GROUPS.map(([title, items]) => (
-            <table key={title} className="w-full self-start text-sm">
-              <thead>
-                <tr className="text-left text-xs text-gray-500">
-                  <th className="pb-1 text-sm font-medium text-gray-800">
-                    <label className="flex items-center gap-2">
-                      <input
-                        type="checkbox"
-                        aria-label={`Release all ${title.toLowerCase()}`}
-                        checked={items.every((i) => rows[i].released)}
-                        onChange={(e) => release(items, e.target.checked)}
-                      />
-                      {title}
-                    </label>
-                  </th>
-                  <th className="pb-1 font-normal">Points</th>
-                  <th className="pb-1 font-normal">Off %</th>
-                  <th className="pb-1 text-right font-normal">Pays</th>
-                </tr>
-              </thead>
-              <tbody>
-                {items.map((item) => {
-                  const { released, price, discount } = rows[item];
-                  const pays = discounted(Number(price), ended ? 0 : Number(discount));
-                  return (
-                    <tr key={item} className="border-t border-gray-100">
-                      <td className="py-1 pr-2">
-                        <label className={`flex items-center gap-2 ${released ? "" : "text-gray-500"}`}>
+          {COLUMNS.map((groups) => (
+            <div key={groups[0][0]} className="flex flex-col gap-5">
+              {groups.map(([title, items]) => (
+                <table key={title} className="w-full self-start text-sm">
+                  <thead>
+                    <tr className="text-left text-xs text-gray-500">
+                      <th className="pb-1 text-sm font-medium text-gray-800">
+                        <label className="flex items-center gap-2">
                           <input
                             type="checkbox"
-                            name={`released:${item}`}
-                            checked={released}
-                            onChange={(e) => release([item], e.target.checked)}
+                            aria-label={`Release all ${title.toLowerCase()}`}
+                            checked={items.every((i) => rows[i].released)}
+                            onChange={(e) => release(items, e.target.checked)}
                           />
-                          <span className={released ? "" : "opacity-40"}>
-                            <Picture item={item} />
-                          </span>
-                          {petText.items[item]}
+                          {title}
                         </label>
-                      </td>
-                      <td className="py-1 pr-2">
-                        <input
-                          type="number"
-                          name={`price:${item}`}
-                          aria-label={`${petText.items[item]} price`}
-                          min={0}
-                          max={MAX_PET_PRICE}
-                          required
-                          value={price}
-                          onChange={(e) => set(item, "price", e.target.value)}
-                          className={`w-20 ${box}`}
-                        />
-                      </td>
-                      <td className="py-1 pr-2">
-                        <input
-                          type="number"
-                          name={`discount:${item}`}
-                          aria-label={`${petText.items[item]} discount`}
-                          min={0}
-                          max={MAX_PET_DISCOUNT}
-                          required
-                          value={discount}
-                          onChange={(e) => set(item, "discount", e.target.value)}
-                          className={`w-14 ${box}`}
-                        />
-                      </td>
-                      <td className={`py-1 text-right ${pays < Number(price) ? "font-semibold text-green-700" : "text-gray-500"}`}>
-                        {Number.isFinite(pays) ? pays : ""}
-                      </td>
+                      </th>
+                      <th className="pb-1 font-normal">Points</th>
+                      <th className="pb-1 font-normal">Off %</th>
+                      <th className="pb-1 text-right font-normal">Pays</th>
                     </tr>
-                  );
-                })}
-              </tbody>
-            </table>
+                  </thead>
+                  <tbody>
+                    {items.map((item) => {
+                      const { released, price, discount } = rows[item];
+                      const pays = discounted(Number(price), ended ? 0 : Number(discount));
+                      return (
+                        <tr key={item} className="border-t border-gray-100">
+                          <td className="py-1 pr-2">
+                            <label className={`flex items-center gap-2 ${released ? "" : "text-gray-500"}`}>
+                              <input
+                                type="checkbox"
+                                name={`released:${item}`}
+                                checked={released}
+                                onChange={(e) => release([item], e.target.checked)}
+                              />
+                              <span className={released ? "" : "opacity-40"}>
+                                <Picture item={item} />
+                              </span>
+                              {petText.items[item]}
+                            </label>
+                          </td>
+                          <td className="py-1 pr-2">
+                            <input
+                              type="number"
+                              name={`price:${item}`}
+                              aria-label={`${petText.items[item]} price`}
+                              min={0}
+                              max={MAX_PET_PRICE}
+                              required
+                              value={price}
+                              onChange={(e) => set(item, "price", e.target.value)}
+                              className={`w-20 ${box}`}
+                            />
+                          </td>
+                          <td className="py-1 pr-2">
+                            <input
+                              type="number"
+                              name={`discount:${item}`}
+                              aria-label={`${petText.items[item]} discount`}
+                              min={0}
+                              max={MAX_PET_DISCOUNT}
+                              required
+                              value={discount}
+                              onChange={(e) => set(item, "discount", e.target.value)}
+                              className={`w-14 ${box}`}
+                            />
+                          </td>
+                          <td className={`py-1 text-right ${pays < Number(price) ? "font-semibold text-green-700" : "text-gray-500"}`}>
+                            {Number.isFinite(pays) ? pays : ""}
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              ))}
+            </div>
           ))}
         </div>
 

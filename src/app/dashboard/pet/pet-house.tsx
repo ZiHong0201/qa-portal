@@ -10,6 +10,7 @@ import {
   PET_PLACE,
   PLACES,
   ROOM,
+  byKind,
   isFood,
   swapsWith,
   type Clothing,
@@ -17,7 +18,7 @@ import {
   type PetItem,
   type PetPrice,
 } from "@/lib/pet-house";
-import { PET_NAME_MAX_LENGTH, type PetLook } from "@/lib/study-pet";
+import { PET_NAME_MAX_LENGTH, STATUSES, STATUS_FULL, type PetLook, type Status } from "@/lib/study-pet";
 import { petText as t } from "@/lib/text/pet";
 
 type Doing = { what: "hug" | "ball" } | { what: "eat"; food: Food };
@@ -51,6 +52,7 @@ export function PetHouse({
   prices,
   owned,
   snacksLeft,
+  status,
   justHatched,
   children,
 }: {
@@ -61,6 +63,7 @@ export function PetHouse({
   prices: Partial<Record<PetItem, PetPrice>>;
   owned: Partial<Record<PetItem, { inUse: boolean }>>;
   snacksLeft: number;
+  status: Record<Status, number>;
   justHatched: boolean;
   /** Goes under the pet, or after the shop on a phone. */
   children: ReactNode;
@@ -200,6 +203,8 @@ export function PetHouse({
             <p className="mt-2 text-sky-900" aria-live="polite">
               {says}
             </p>
+            {/* Playing with it cheers it up, for as long as it lasts. */}
+            <StatusBars status={doing ? { ...status, mood: STATUS_FULL } : status} />
           </div>
         </section>
         <div className="order-last md:order-none">{children}</div>
@@ -273,19 +278,24 @@ export function PetHouse({
 
         {tab === "clothes" && (
           <>
-            <p className="mt-3 text-sm text-gray-500">{clothes.length > 0 ? t.clothesIntro : t.nothingYet}</p>
-            <Shelf>
-              {clothes.map((item) => (
-                <Card
-                  key={item}
-                  item={item}
-                  price={(!owned[item] && prices[item]) || null}
-                  picture={<PetArt look={{ ...look, mood: "content", wearing: trying(look.wearing, item) }} still className="h-24 w-24" />}
-                >
-                  {keep(item, t.wear, t.takeOff)}
-                </Card>
-              ))}
-            </Shelf>
+            {clothes.length === 0 && <p className="mt-3 text-sm text-gray-500">{t.nothingYet}</p>}
+            {byKind(clothes).map(({ kind, items }) => (
+              <section key={kind} className="mt-4">
+                <h2 className="font-semibold text-sky-950">{t.clothesKinds[kind]}</h2>
+                <Shelf>
+                  {items.map((item) => (
+                    <Card
+                      key={item}
+                      item={item}
+                      price={(!owned[item] && prices[item]) || null}
+                      picture={<PetArt look={{ ...look, mood: "content", wearing: trying(look.wearing, item) }} still className="h-24 w-24" />}
+                    >
+                      {keep(item, t.wear, t.takeOff)}
+                    </Card>
+                  ))}
+                </Shelf>
+              </section>
+            ))}
           </>
         )}
 
@@ -309,6 +319,33 @@ export function PetHouse({
         )}
       </section>
     </div>
+  );
+}
+
+/** Hunger, health and mood, as rows of pixel blocks. */
+function StatusBars({ status }: { status: Record<Status, number> }) {
+  return (
+    <>
+      <dl className="mt-4 flex flex-col gap-2 border-t border-sky-50 pt-4 text-left">
+        {STATUSES.map((s) => (
+          <div key={s} className="flex items-center gap-2">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={`/pet/status/${s}.png`} alt="" className="h-6 w-6 shrink-0" />
+            <dt className="w-14 shrink-0 text-sm font-semibold text-sky-950">{t.statuses[s]}</dt>
+            <dd className="flex min-w-0 flex-1 items-center gap-2">
+              <span className="flex min-w-0 flex-1 gap-0.5" aria-hidden>
+                {Array.from({ length: STATUS_FULL }, (_, i) => (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img key={i} src={`/pet/status/block-${i < status[s] ? s : "empty"}.png`} alt="" className="w-full max-w-7 min-w-0" />
+                ))}
+              </span>
+              <span className="w-20 shrink-0 text-right text-xs text-gray-500">{t.statusWords[s][status[s] - 1]}</span>
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <p className="mt-3 text-xs text-gray-500">{t.statusHow}</p>
+    </>
   );
 }
 

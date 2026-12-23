@@ -2,9 +2,9 @@
 // language they read the rest of the portal in - the pet is written for
 // secondary students, so its voice is a little dry rather than babyish.
 
-import { SNACKS_A_DAY, type PetItem } from "@/lib/pet-house";
+import { SNACKS_A_DAY, type ClothesKind, type PetItem } from "@/lib/pet-house";
 import type { PetRefusal } from "@/lib/pet-house.server";
-import type { Element, Mood } from "@/lib/study-pet";
+import type { Element, Mood, Status } from "@/lib/study-pet";
 
 export const petText = {
   title: "Pet",
@@ -72,7 +72,24 @@ export const petText = {
     n === 0
       ? `${name} is full. Try again tomorrow.`
       : `A snack keeps ${name} happy all day. Room for ${n} more today.`,
-  clothesIntro: "Yours to keep, and worn all over the portal.",
+  statuses: {
+    hunger: "Hunger",
+    health: "Health",
+    mood: "Mood",
+  } satisfies Record<Status, string>,
+  // From one block to five.
+  statusWords: {
+    hunger: ["Hungry", "Peckish", "Could eat", "Nearly full", "Full"],
+    health: ["Rusty", "Tired", "Okay", "Good", "Great"],
+    mood: ["Sleepy", "Sleepy", "Waiting", "Content", "Happy"],
+  } satisfies Record<Status, readonly string[]>,
+  statusHow: "Right answers and snacks fill it up. Practising often keeps it healthy.",
+  clothesKinds: {
+    hats: "Hats",
+    tops: "Tops",
+    pants: "Pants",
+    accessories: "Accessories",
+  } satisfies Record<ClothesKind, string>,
   furnitureIntro: "Yours to keep. Each piece has its own spot in the room.",
   hugged: (name: string) => `${name} pretends not to like hugs. ${name} is lying.`,
   played: (name: string) => `${name} is getting good at this.`,
@@ -90,6 +107,8 @@ export const petText = {
     cape: "Navy cape",
     labcoat: "Lab coat",
     gradcap: "Graduation cap",
+    santahat: "Santa hat",
+    xmasshirt: "Christmas jumper",
     lights: "Fairy lights",
     picture: "Star picture",
     bookshelf: "Bookshelf",

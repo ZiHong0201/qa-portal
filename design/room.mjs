@@ -20,7 +20,7 @@ while (todo.length) {
 }
 const sheet = await sharp(s, { raw: { width: W, height: H, channels: 4 } }).png().toBuffer();
 const cuts = { bookshelf: [14, 5, 40, 62], desk: [68, 9, 60, 60], lamp: [148, 5, 26, 58], bed: [8, 70, 58, 54], beanbag: [80, 76, 44, 44], plant: [138, 71, 40, 49] };
-await Promise.all(Object.entries(cuts).map(([n, [left, top, width, height]]) => sharp(sheet).extract({ left, top, width, height }).png().toBuffer().then((b) => sharp(b).trim().png().toFile(`${D}${n}.png`))));
+await Promise.all(Object.entries(cuts).map(([n, [left, top, width, height]]) => sharp(sheet).extract({ left, top, width, height }).png().toBuffer().then((b) => sharp(b).trim().flop(n === "desk").png().toFile(`${D}${n}.png`))));
 
 // --- The room: striped wall, window, skirting, plank floor.
 const r = canvas(192, 128), FLOOR = 74;

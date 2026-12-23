@@ -1,4 +1,4 @@
-import type { Clothing, Food } from "@/lib/pet-house";
+import { wearsHat, type Clothing, type Food } from "@/lib/pet-house";
 import type { Mood, PetLook } from "@/lib/study-pet";
 
 /** Sad is only ever a reaction to a wrong answer, never how a pet is doing. */
@@ -18,7 +18,7 @@ type Dressed = Pick<PetLook, "element" | "rare" | "wearing">;
 
 /** Under a hat, the pet's flame, leaf or moon sits higher so it still shows. */
 const petFile = ({ element, rare, wearing }: Dressed) =>
-  `${element}${rare ? "-rare" : ""}${wearing.includes("gradcap") ? "-hat" : ""}`;
+  `${element}${rare ? "-rare" : ""}${wearsHat(wearing) ? "-hat" : ""}`;
 
 /**
  * The clothes, each a see-through picture the size of the whole pet, so every

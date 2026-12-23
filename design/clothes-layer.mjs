@@ -24,7 +24,7 @@ if (name === "gradcap") layer.copyWithin(2 * 64 * 4, 0).fill(0, 0, 2 * 64 * 4); 
 const gold = Buffer.from(layer);
 for (let i = 0; i < gold.length; i += 4) if (gold[i + 3]) gold.set([250, 199, 117], i);
 const layerFor = (e) => (name === "glasses" && e === "gravity" ? gold : layer);
-const kid = (e) => `${dir}kids/${e}${name === "gradcap" ? "-hat" : ""}.png`; // run hat-kids.mjs first
+const kid = (e) => `${dir}kids/${e}${["gradcap", "santahat"].includes(name) ? "-hat" : ""}.png`; // run hat-kids.mjs first
 if (name === "glasses") await sharp(gold, raw).png().toFile(`${dir}clothes/glasses-gravity.png`);
 await sharp(layer, raw).png().toFile(`${dir}clothes/${name}.png`);
 fs.mkdirSync(`${dir}clothes/preview`, { recursive: true });

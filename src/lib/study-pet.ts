@@ -86,6 +86,30 @@ export function moodOf(pet: PetDays, today: string): Mood {
   return "waiting";
 }
 
+/** What the status bars on the pet page show, each out of STATUS_FULL. */
+export const STATUSES = ["hunger", "health", "mood"] as const;
+export type Status = (typeof STATUSES)[number];
+export const STATUS_FULL = 5;
+
+const MOOD_LEVEL: Record<Mood, number> = { happy: 5, back: 5, content: 4, waiting: 3, asleep: 2 };
+
+/**
+ * The status bars, worked out from what is already stored. Hunger fills with
+ * today's right answers, two blocks to a snack; health is full while the
+ * student practises and slips a block for each further day away; mood is
+ * moodOf. None goes below one block and nothing comes of a low one, for the
+ * reason moodOf gives: one good day puts it all right.
+ */
+export function statusOf(pet: PetDays, today: string, snacksToday: number): Record<Status, number> {
+  const away = pet.studyDay ? daysBetween(pet.studyDay, today) : STATUS_FULL;
+  const level = (n: number) => Math.min(STATUS_FULL, Math.max(1, n));
+  return {
+    hunger: level(countToday(pet, today) + 2 * snacksToday),
+    health: level(STATUS_FULL + 1 - away),
+    mood: MOOD_LEVEL[moodOf(pet, today)],
+  };
+}
+
 /**
  * Everything the drawing needs. Small enough to ride along with the nav's
  * query and be handed to every decorative pet on the page.

@@ -4,6 +4,7 @@
 //   pets also has <element>[-rare]-hat-<mood>.png, the head mark raised to clear a hat
 //   eggs/<element>.png, clothes/<item>.png, food/<item>.png
 //   house/<piece>.png                                     the Pet House: room, furniture, ball, heart
+//   status/<hunger|health|mood>.png, status/block-<same|empty>.png   the status bars' icons and blocks
 //   eating/<element>[-rare][-hat|-<food>].png             nine frames side by side: the pet, or the food and paws
 // Each source pixel becomes an 8px block, so browsers can shrink the picture
 // smoothly to any size without dropping pixels.
@@ -11,7 +12,7 @@ import fs from "node:fs";
 import sharp from "sharp";
 const D = "design/pixellab/", OUT = "public/pet/", BLOCK = 8;
 fs.rmSync(OUT, { recursive: true, force: true });
-for (const d of ["pets", "faces", "eggs", "house", "clothes", "food", "eating"]) fs.mkdirSync(OUT + d, { recursive: true });
+for (const d of ["pets", "faces", "eggs", "house", "clothes", "food", "eating", "status"]) fs.mkdirSync(OUT + d, { recursive: true });
 const save = async (input, name, box, block = BLOCK) => {
   const cut = box ? await sharp(input).extract(box).png().toBuffer() : input;
   const { width, height } = await sharp(cut).metadata();
@@ -29,9 +30,10 @@ for (const e of ["earth", "water", "fire", "electricity", "gravity"]) {
     }
   }
 }
-for (const c of ["cape", "scarf", "glasses", "glasses-gravity", "backpack", "labcoat", "gradcap"]) jobs.push(save(`${D}clothes/${c}.png`, `clothes/${c}.png`));
+for (const c of ["cape", "scarf", "glasses", "glasses-gravity", "backpack", "labcoat", "gradcap", "santahat", "xmasshirt"]) jobs.push(save(`${D}clothes/${c}.png`, `clothes/${c}.png`));
 for (const f of ["nasi-lemak", "satay", "croissant", "watermelon", "cookie", "ais-kacang"]) jobs.push(save(`${D}food/${f}.png`, `food/${f}.png`));
 for (const f of ["room", "lights", "picture", "bookshelf", "lamp", "desk", "rug", "bed", "plant", "beanbag", "ball", "heart"]) jobs.push(save(`${D}furniture/${f}.png`, `house/${f}.png`, null, 6));
+for (const f of fs.readdirSync(D + "status")) jobs.push(save(`${D}status/${f}`, `status/${f}`, null, 6));
 // Nine frames side by side, so smaller blocks do.
 for (const f of fs.readdirSync(D + "eating")) jobs.push(save(`${D}eating/${f}`, `eating/${f}`, null, 5));
 await Promise.all(jobs);
