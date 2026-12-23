@@ -48,8 +48,9 @@ export function HostScreen({
   const [busy, setBusy] = useState(false);
   const stage = useRef<HTMLDivElement>(null);
   // The same music as the players' phones, for a room listening to one
-  // speaker. Off on its own button; the choice stays on this computer.
-  const music = useQuizMusic("host", !!state);
+  // speaker, and like theirs only while a question is open for answers. Off
+  // on its own button; the choice stays on this computer.
+  const music = useQuizMusic("host", state?.phase === "QUESTION" && (state.endsAt ?? 0) > now);
 
   const act = async (fn: () => Promise<unknown>) => {
     if (busy) return;

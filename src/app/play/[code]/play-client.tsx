@@ -295,8 +295,9 @@ function Game({
   const lang = useUiLang();
   const t = liveText[lang];
   const num = (n: number) => n.toLocaleString(dateLocale(lang));
-  // Music from the moment the player is in until they leave the page.
-  const music = useQuizMusic("player", true);
+  // Music only while a question is open for answers; quiet while waiting.
+  const answering = state.phase === "QUESTION" && !!state.question && (state.endsAt ?? 0) > now;
+  const music = useQuizMusic("player", answering);
   const header = (
     <div className="mb-3 flex items-center justify-between gap-3 text-sm text-white/90">
       <span className="min-w-0 truncate font-medium">{me.name}</span>

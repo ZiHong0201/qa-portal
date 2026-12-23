@@ -10,7 +10,10 @@ export type MusicButtonText = {
   musicTurnOn: string;
 };
 
-/** The live quiz's music switch: a speaker, struck through when off. */
+/**
+ * The live quiz's music switch: a speaker, struck through when off. Reads
+ * "Music on" between questions too, since music is still switched on.
+ */
 export function MusicButton({
   status,
   onToggle,

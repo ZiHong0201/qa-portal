@@ -4,20 +4,23 @@ import { useEffect, useSyncExternalStore } from "react";
 import { MUSIC_SAMPLE_RATE, renderQuizMusic } from "@/lib/quiz-music";
 
 /**
- * Plays the live quiz's background music (see quiz-music.ts) on a loop, and
- * remembers on this device whether the player wants it.
+ * Plays the live quiz's background music (see quiz-music.ts) on a loop while
+ * a question is open, and remembers on this device whether the player wants
+ * it.
  *
- * Browsers will not play sound until the page has been tapped, so music that
- * is switched on but not yet allowed waits for the first tap anywhere on the
- * page ("waiting"), then fades in.
+ * Browsers will not play sound until the page has been tapped. So the first
+ * tap anywhere (joining, say) quietly unlocks sound for later; and music that
+ * is due but still not allowed waits for the next tap ("waiting"), such as
+ * the player tapping an answer.
  */
 
-export type MusicStatus = "off" | "waiting" | "playing";
+/** "idle": switched on, but nothing is due to play right now. */
+export type MusicStatus = "off" | "idle" | "waiting" | "playing";
 export type MusicRole = "player" | "host";
 
 /** Kept low: background music under a quiz, not a song to listen to. */
 const VOLUME = 0.22;
-const FADE_IN_SEC = 1.5;
+const FADE_IN_SEC = 0.5;
 const FADE_OUT_SEC = 0.3;
 
 /** Marks the music button, so the tap-to-start listener leaves its taps to it. */
@@ -35,6 +38,10 @@ let samples: Float32Array<ArrayBuffer> | null = null;
 let wanted = false;
 let status: MusicStatus = "off";
 let listening = false;
+/** Sound has been allowed on this page at least once. */
+let unlocked = false;
+/** Music is switched on, so the first tap should unlock sound. */
+let primed = false;
 const statusListeners = new Set<() => void>();
 
 function setStatus(next: MusicStatus) {
@@ -76,6 +83,7 @@ function sync() {
     listenForTap();
     return;
   }
+  unlocked = true;
   if (!source) {
     const data = getSamples();
     const buffer = ctx.createBuffer(1, data.length, MUSIC_SAMPLE_RATE);
@@ -109,10 +117,29 @@ function kick() {
   sync();
 }
 
+/**
+ * Lets the page make sound later without a tap, by waking the audio once
+ * inside this one, then resting it until a question opens.
+ */
+function unlock() {
+  const c = ensureContext();
+  if (!c || unlocked) return;
+  void c.resume().then(
+    () => {
+      unlocked = true;
+      if (!wanted) {
+        stopListening();
+        if (c.state === "running") void c.suspend();
+      }
+    },
+    () => {}
+  );
+}
+
 function onTap(e: Event) {
-  if (!wanted) return;
   if ((e.target as Element | null)?.closest?.(`[${MUSIC_BUTTON_ATTR}]`)) return;
-  kick();
+  if (wanted) kick();
+  else if (primed) unlock();
 }
 
 const TAP_EVENTS = ["pointerdown", "pointerup", "touchend", "keydown", "click"] as const;
@@ -150,7 +177,7 @@ function start() {
 
 function stop() {
   wanted = false;
-  stopListening();
+  if (!primed || unlocked) stopListening();
   const c = ctx;
   const s = source;
   source = null;
@@ -169,6 +196,16 @@ function stop() {
   setTimeout(() => {
     if (!wanted && c && c.state === "running") void c.suspend();
   }, (FADE_OUT_SEC + 0.1) * 1000);
+}
+
+function prime() {
+  primed = true;
+  if (!unlocked) listenForTap();
+}
+
+function unprime() {
+  primed = false;
+  if (!wanted) stopListening();
 }
 
 // A phone in a pocket stops playing, and picks up again when looked at.
@@ -221,8 +258,9 @@ function subscribeStatus(listener: () => void) {
 }
 
 /**
- * Background music while `active`. Returns what is happening and a toggle
- * for the music button (which must carry MUSIC_BUTTON_ATTR).
+ * Background music while `active` (a question is open). Returns what is
+ * happening and a toggle for the music button (which must carry
+ * MUSIC_BUTTON_ATTR).
  */
 export function useQuizMusic(role: MusicRole, active: boolean) {
   const on = useSyncExternalStore(
@@ -233,6 +271,12 @@ export function useQuizMusic(role: MusicRole, active: boolean) {
   const current = useSyncExternalStore(subscribeStatus, () => status, () => "off" as MusicStatus);
 
   useEffect(() => {
+    if (!on) return;
+    prime();
+    return unprime;
+  }, [on]);
+
+  useEffect(() => {
     if (!active || !on) return;
     start();
     return stop;
@@ -240,16 +284,19 @@ export function useQuizMusic(role: MusicRole, active: boolean) {
 
   const toggle = () => {
     if (!on) {
-      // Inside the tap, so the browser lets it play at once.
+      // Inside the tap, so the browser lets it play at once (or later).
       writePref(role, true);
-      start();
-      kick();
-    } else if (current === "waiting") {
+      if (active) {
+        start();
+        kick();
+      } else unlock();
+    } else if (active && current === "waiting") {
       kick();
     } else {
       writePref(role, false);
     }
   };
 
-  return { status: active && on ? current : ("off" as MusicStatus), on, toggle };
+  const shown: MusicStatus = !on ? "off" : active ? current : "idle";
+  return { status: shown, on, toggle };
 }
