@@ -1,0 +1,681 @@
+{
+  "bot": "chemistry",
+  "chapter": "Form 4|4",
+  "questions": [
+    {
+      "id": "01",
+      "source": "3066b27c-d620-4a07-adff-8211fe75def1",
+      "topic": "4.1 The Development of the Periodic Table of Elements",
+      "question": "John Newlands arranged the elements known in his time in order of increasing atomic mass. What pattern did he notice?",
+      "choices": [
+        "Similar properties were repeated at every third element",
+        "Similar properties were repeated at every eighth element",
+        "Every element had one more electron shell than the one before",
+        "Metals and non-metals took turns along each row"
+      ],
+      "answer": "B",
+      "explanation": "This is the Law of Octaves. The pattern only worked for the lighter elements, up to calcium.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "1259771f-0c5b-4927-9309-122b895f1a5f",
+      "topic": "4.1 The Development of the Periodic Table of Elements",
+      "question": "Dmitri Mendeleev left some empty spaces in his Periodic Table. Why did he do this?",
+      "choices": [
+        "To show which elements do not react with other elements",
+        "To separate the metals from the non-metals in his table",
+        "To mark the elements whose atomic masses were not whole numbers",
+        "To leave room for elements that had not been discovered yet"
+      ],
+      "answer": "D",
+      "explanation": "Mendeleev predicted that undiscovered elements, such as gallium and germanium, would fit into the gaps. This was later shown to be right.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "4c729045-9c00-4267-aa54-2c83555b8241",
+      "topic": "4.1 The Development of the Periodic Table of Elements",
+      "question": "Tellurium has a relative atomic mass of 127.6 and iodine has a relative atomic mass of 126.9. In the modern Periodic Table, tellurium is placed before iodine. What is the reason?",
+      "choices": [
+        "Tellurium is less reactive than iodine",
+        "The nucleon number of tellurium is smaller",
+        "The proton number of tellurium is smaller",
+        "Tellurium was discovered before iodine"
+      ],
+      "answer": "C",
+      "explanation": "The modern Periodic Table is arranged in order of increasing proton number, not atomic mass. Tellurium has 52 protons and iodine has 53.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "1259771f-0c5b-4927-9309-122b895f1a5f",
+      "topic": "4.1 The Development of the Periodic Table of Elements",
+      "question": "According to Johann W. Dobereiner, the relative atomic mass of the middle element in a triad is about the average of the other two. Chlorine (35.5), bromine and iodine (127) form a triad. What relative atomic mass does this give for bromine?",
+      "choices": [
+        "81",
+        "163",
+        "46",
+        "92"
+      ],
+      "answer": "A",
+      "explanation": "(35.5 + 127) ÷ 2 = 81.25, which is about 81. The actual value is 80.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "f328dfed-8843-4f24-9b53-3c6153e6deae",
+      "topic": "4.1 The Development of the Periodic Table of Elements",
+      "question": "Which scientist plotted a graph of atomic volume against atomic mass and found that elements with similar chemical properties were at similar positions on the curve?",
+      "choices": [
+        "John Newlands",
+        "Lothar Meyer",
+        "Henry Moseley",
+        "Antoine Lavoisier"
+      ],
+      "answer": "B",
+      "explanation": "Lothar Meyer plotted atomic volume against atomic mass. Moseley used X-ray spectra, and Lavoisier only sorted substances into groups.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "000f0dd9-7ebb-4651-a82c-63949a61deaa",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "The diagram shows the standard representation of an aluminium atom. What is the electron arrangement of the atom?",
+      "choices": [
+        "2.8.3",
+        "2.8.4",
+        "2.3.8",
+        "2.8.8.9"
+      ],
+      "answer": "A",
+      "explanation": "The proton number is 13, so the atom has 13 electrons: 2 in the first shell, 8 in the second and 3 in the third. The nucleon number, 27, is not the number of electrons.",
+      "diagram": true
+    },
+    {
+      "id": "07",
+      "source": "4814507b-6fd9-4b0b-8851-d99bfc94a1a3",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "An atom of element Y has a nucleon number of 40 and has 20 neutrons. Where is element Y in the Periodic Table of Elements?",
+      "choices": [
+        "Group 2, Period 3",
+        "Group 12, Period 4",
+        "Group 2, Period 4",
+        "Group 4, Period 2"
+      ],
+      "answer": "C",
+      "explanation": "Proton number = 40 − 20 = 20, so the electron arrangement is 2.8.8.2. Two valence electrons means Group 2, and four shells means Period 4.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "9db553f0-9bfc-4c5b-884e-07674752238a",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "The diagram shows the positions of elements I, II, III and IV in the Periodic Table of Elements. Which element is a metal with one valence electron in its atom?",
+      "choices": [
+        "I",
+        "II",
+        "IV",
+        "III"
+      ],
+      "answer": "D",
+      "explanation": "Element III is in Group 1, so its atom has one valence electron. Element II is in Group 13, element I is in Group 14 and element IV is in Group 18.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "feb3e674-6a76-4215-b165-fac3818dbdd2",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "The diagram shows the positions of elements P and Q in the Periodic Table of Elements. What are the proton numbers of P and Q?",
+      "choices": [
+        "P = 14, Q = 17",
+        "P = 4, Q = 7",
+        "P = 6, Q = 17",
+        "P = 6, Q = 16"
+      ],
+      "answer": "C",
+      "explanation": "P is in Group 14, Period 2, so its electron arrangement is 2.4 (6 electrons). Q is in Group 17, Period 3, so its electron arrangement is 2.8.7 (17 electrons).",
+      "diagram": true
+    },
+    {
+      "id": "10",
+      "source": "77a07374-c7f0-43f2-8c91-3fbf50a4e4fb",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "The diagram shows the positions of elements P and Q in the Periodic Table of Elements. Which ions do atoms of P and Q form?",
+      "choices": [
+        "P²⁺ and Q⁻",
+        "P⁻ and Q²⁺",
+        "P²⁺ and Q²⁻",
+        "P⁺ and Q⁻"
+      ],
+      "answer": "A",
+      "explanation": "P is in Group 2, so its atom loses two electrons to form P²⁺. Q is in Group 17, so its atom gains one electron to form Q⁻.",
+      "diagram": true
+    },
+    {
+      "id": "11",
+      "source": "160606f1-b791-49b3-bf62-51e0b11e0373",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "An element is in Group 15 and Period 3 of the Periodic Table of Elements. What is its proton number?",
+      "choices": [
+        "13",
+        "18",
+        "7",
+        "15"
+      ],
+      "answer": "D",
+      "explanation": "Period 3 means three shells and Group 15 means five valence electrons, so the electron arrangement is 2.8.5. The proton number is 2 + 8 + 5 = 15. Proton number 7 (2.5) is in Period 2.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "4814507b-6fd9-4b0b-8851-d99bfc94a1a3",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "Which pair of electron arrangements belongs to two elements with similar chemical properties?",
+      "choices": [
+        "2.8.1 and 2.8.7",
+        "2.2 and 2.8.2",
+        "2.8 and 2.8.2",
+        "2.3 and 2.4"
+      ],
+      "answer": "B",
+      "explanation": "Atoms with the same number of valence electrons have similar chemical properties. Both 2.2 and 2.8.2 have two valence electrons, so both elements are in Group 2.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "725f3195-97ef-455b-b8a1-de00c890f486",
+      "topic": "4.3 Elements in Group 18",
+      "question": "Helium is used to fill weather balloons instead of hydrogen, although hydrogen is lighter. What is the reason?",
+      "choices": [
+        "Helium has a pleasant smell",
+        "Helium is denser than air",
+        "Helium does not burn",
+        "Helium dissolves well in water"
+      ],
+      "answer": "C",
+      "explanation": "Helium is inert, so it will not catch fire, and it is still less dense than air. Hydrogen is explosive.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "c6497acd-c024-4a54-9721-5061de6d71b6",
+      "topic": "4.3 Elements in Group 18",
+      "question": "The boiling points of three Group 18 elements are: neon −246 °C, argon −186 °C and xenon −108 °C. Krypton is between argon and xenon in the group. What is the most likely boiling point of krypton?",
+      "choices": [
+        "−152 °C",
+        "−205 °C",
+        "−269 °C",
+        "−95 °C"
+      ],
+      "answer": "A",
+      "explanation": "Boiling point increases down Group 18, so the value for krypton must be between −186 °C and −108 °C.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "43847719-93d7-4f90-a017-56afbcce64d5",
+      "topic": "4.3 Elements in Group 18",
+      "question": "Why does the boiling point of the elements increase when going down Group 18?",
+      "choices": [
+        "The number of valence electrons in each atom increases",
+        "The covalent bonds between the atoms become stronger",
+        "The atoms gain electrons more easily to form ions",
+        "The forces of attraction between the atoms become stronger"
+      ],
+      "answer": "D",
+      "explanation": "The atoms get bigger down the group, so the Van der Waals forces between them become stronger and more heat is needed to overcome them. Noble gas atoms are not joined by covalent bonds.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "9db553f0-9bfc-4c5b-884e-07674752238a",
+      "topic": "4.3 Elements in Group 18",
+      "question": "A helium atom has two valence electrons, but helium is placed in Group 18 and not in Group 2. What is the reason?",
+      "choices": [
+        "It is a gas at room temperature like hydrogen",
+        "Its only electron shell is full, so it is stable",
+        "It loses its two electrons easily to form an ion",
+        "It has two protons and two neutrons in its nucleus"
+      ],
+      "answer": "B",
+      "explanation": "The first shell holds a maximum of two electrons. Helium has a stable duplet electron arrangement, so it is inert like the other noble gases.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "06384e01-76a7-4593-974d-9d1b444d3043",
+      "topic": "4.3 Elements in Group 18",
+      "question": "Which noble gas is correctly matched with its use?",
+      "choices": [
+        "Helium: treatment of cancer",
+        "Argon: weather balloons",
+        "Radon: filling light bulbs",
+        "Neon: advertising lights"
+      ],
+      "answer": "D",
+      "explanation": "Neon glows brightly in advertising lights. Helium is used in weather balloons, radon in cancer treatment and argon in light bulbs.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "afd6c84e-d556-40f4-8f50-3b7e89849d66",
+      "topic": "4.4 Elements in Group 1",
+      "question": "The diagram shows how a reactive element is stored in the laboratory. Which element should be stored in this way?",
+      "choices": [
+        "Potassium",
+        "Iodine",
+        "Copper",
+        "Iron"
+      ],
+      "answer": "A",
+      "explanation": "Potassium is a Group 1 metal that reacts quickly with oxygen and water vapour in the air. Paraffin oil keeps both away from it.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "f4509657-64ed-47f8-a103-ee8d0b9ae63d",
+      "topic": "4.4 Elements in Group 1",
+      "question": "Which equation represents the reaction between sodium and water?",
+      "choices": [
+        "2Na + H₂O → Na₂O + H₂",
+        "4Na + 2H₂O → 4NaH + O₂",
+        "2Na + 2H₂O → 2NaOH + H₂",
+        "Na + H₂O → NaOH + H₂"
+      ],
+      "answer": "C",
+      "explanation": "A Group 1 metal reacts with water to form an alkali and hydrogen gas. In the last choice, the hydrogen atoms are not balanced.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "f4509657-64ed-47f8-a103-ee8d0b9ae63d",
+      "topic": "4.4 Elements in Group 1",
+      "question": "The diagram shows two consecutive Group 1 elements, L and M, burning in oxygen. Element L burns more vigorously than element M. Which statement is correct?",
+      "choices": [
+        "The atom of M loses its valence electron more easily",
+        "The atomic radius of L is larger than that of M",
+        "Element L is placed above element M in Group 1",
+        "The atom of L has more valence electrons than M"
+      ],
+      "answer": "B",
+      "explanation": "Reactivity increases down Group 1, so L is below M and has more electron shells. Its valence electron is further from the nucleus and is lost more easily. Both atoms have one valence electron.",
+      "diagram": true
+    },
+    {
+      "id": "21",
+      "source": "956d2dcf-9019-4434-923b-2478bfffb6f7",
+      "topic": "4.4 Elements in Group 1",
+      "question": "A small piece of lithium is put into a basin of water. When the reaction stops, litmus paper is dipped into the solution. What is observed?",
+      "choices": [
+        "Lithium moves slowly on the water and blue litmus paper turns red",
+        "Lithium burns with a yellow flame and litmus paper does not change",
+        "Lithium sinks to the bottom and red litmus paper turns blue",
+        "Lithium moves slowly on the water and red litmus paper turns blue"
+      ],
+      "answer": "D",
+      "explanation": "Lithium is less dense than water and is the least reactive Group 1 metal, so it moves slowly on the surface. It forms lithium hydroxide, an alkali.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "956d2dcf-9019-4434-923b-2478bfffb6f7",
+      "topic": "4.4 Elements in Group 1",
+      "question": "What is the mass of sodium chloride formed when 4.6 g of sodium burns completely in excess chlorine gas? [Relative atomic mass: Na = 23, Cl = 35.5]",
+      "choices": [
+        "23.40 g",
+        "5.85 g",
+        "11.70 g",
+        "8.15 g"
+      ],
+      "answer": "C",
+      "explanation": "2Na + Cl₂ → 2NaCl. Moles of Na = 4.6 ÷ 23 = 0.2 mol, so 0.2 mol of NaCl is formed. Mass = 0.2 × 58.5 = 11.7 g.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "d043f07b-2c8c-43d4-b911-debe8d0faaf6",
+      "topic": "4.4 Elements in Group 1",
+      "question": "The melting points of three Group 1 elements are: lithium 181 °C, sodium 98 °C and potassium 63 °C. Rubidium is just below potassium in the group. What is the most likely melting point of rubidium?",
+      "choices": [
+        "125 °C",
+        "39 °C",
+        "210 °C",
+        "80 °C"
+      ],
+      "answer": "B",
+      "explanation": "The melting point decreases down Group 1 because the metallic bonds become weaker as the atoms get bigger. Rubidium must melt below 63 °C.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "956d2dcf-9019-4434-923b-2478bfffb6f7",
+      "topic": "4.4 Elements in Group 1",
+      "question": "Lithium is burnt completely in oxygen. The white solid formed is then dissolved in water. Which option shows the formula of the white solid and the pH of the solution?",
+      "choices": [
+        "Li₂O, pH more than 7",
+        "LiO₂, pH equal to 7",
+        "LiO, pH more than 7",
+        "Li₂O, pH less than 7"
+      ],
+      "answer": "A",
+      "explanation": "4Li + O₂ → 2Li₂O. The oxide dissolves in water to form lithium hydroxide, LiOH, which is an alkali.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "d043f07b-2c8c-43d4-b911-debe8d0faaf6",
+      "topic": "4.4 Elements in Group 1",
+      "question": "Lithium, sodium and potassium have similar chemical properties but different reactivity. Which statement explains why their chemical properties are similar?",
+      "choices": [
+        "Each atom has one valence electron",
+        "Each atom has the same atomic size",
+        "Each element is a shiny grey solid",
+        "Each element has a low melting point"
+      ],
+      "answer": "A",
+      "explanation": "Chemical properties depend on the number of valence electrons. The reactivity differs because the atomic size increases down the group.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "6424b0a0-75da-4989-a45f-0fda1336a682",
+      "topic": "4.5 Elements in Group 17",
+      "question": "What are the colour and physical state of bromine at room temperature?",
+      "choices": [
+        "Purplish-black solid",
+        "Pale yellow gas",
+        "Greenish-yellow gas",
+        "Reddish-brown liquid"
+      ],
+      "answer": "D",
+      "explanation": "Fluorine is a pale yellow gas, chlorine is a greenish-yellow gas, bromine is a reddish-brown liquid and iodine is a purplish-black solid.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "6424b0a0-75da-4989-a45f-0fda1336a682",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Chlorine is a gas but iodine is a solid at room temperature. Which statement explains this difference?",
+      "choices": [
+        "Iodine atoms have more valence electrons, so they attract more strongly",
+        "Iodine atoms are joined by ionic bonds, which need more heat to break",
+        "Iodine molecules are bigger, so the forces between them are stronger",
+        "Iodine molecules are smaller, so they are packed more closely"
+      ],
+      "answer": "C",
+      "explanation": "The Van der Waals forces between molecules become stronger as molecular size increases down Group 17. More heat is needed to overcome them, so the melting and boiling points increase.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "45c0942a-4f49-43f2-8f38-16320c9278c2",
+      "topic": "4.5 Elements in Group 17",
+      "question": "A piece of moist blue litmus paper is put into a gas jar of chlorine. What is observed?",
+      "choices": [
+        "It stays blue at all times",
+        "It turns red and then white",
+        "It turns red and stays red",
+        "It turns purple and then black"
+      ],
+      "answer": "B",
+      "explanation": "Chlorine reacts with water to form hydrochloric acid and hypochlorous acid. The acids turn the paper red, then hypochlorous acid bleaches it.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "45c0942a-4f49-43f2-8f38-16320c9278c2",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Chlorine gas is passed over hot iron wool. What is formed?",
+      "choices": [
+        "A green solid, iron(II) chloride",
+        "A brown solid, iron(III) chloride",
+        "A white solid, iron(III) chloride",
+        "A black solid, iron(II) chloride"
+      ],
+      "answer": "B",
+      "explanation": "2Fe + 3Cl₂ → 2FeCl₃. Iron(III) chloride is a brown solid.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "6424b0a0-75da-4989-a45f-0fda1336a682",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Why does the reactivity of the elements decrease when going down Group 17?",
+      "choices": [
+        "The atom gains an electron less easily",
+        "The atom loses an electron less easily",
+        "The number of valence electrons decreases",
+        "The number of electron shells decreases"
+      ],
+      "answer": "A",
+      "explanation": "Down the group the atoms get bigger, so the outer shell is further from the nucleus and an extra electron is attracted less strongly.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "45c0942a-4f49-43f2-8f38-16320c9278c2",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Which substances are formed when chlorine reacts with sodium hydroxide solution at room temperature?",
+      "choices": [
+        "Sodium hypochlorite and hydrogen gas only",
+        "Sodium chloride, hydrogen gas and oxygen gas",
+        "Sodium chloride, sodium hypochlorite and water",
+        "Sodium oxide, hydrochloric acid and water"
+      ],
+      "answer": "C",
+      "explanation": "Cl₂ + 2NaOH → NaCl + NaOCl + H₂O. Halogens react with sodium hydroxide solution to form two sodium salts and water.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "6424b0a0-75da-4989-a45f-0fda1336a682",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Astatine is below iodine in Group 17. Which prediction about astatine is correct?",
+      "choices": [
+        "It has a smaller atom than chlorine",
+        "It has a lower boiling point than iodine",
+        "It is more reactive than bromine",
+        "It is a solid at room temperature"
+      ],
+      "answer": "D",
+      "explanation": "Down Group 17 the atomic size, melting point and boiling point increase and the reactivity decreases. Iodine is already a solid, so astatine is also a solid.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "45c0942a-4f49-43f2-8f38-16320c9278c2",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Iron reacts with chlorine as follows: 2Fe + 3Cl₂ → 2FeCl₃. What volume of chlorine gas at room conditions reacts completely with 5.6 g of iron? [Relative atomic mass: Fe = 56; molar volume of gas = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "3.6 dm³",
+        "1.6 dm³",
+        "7.2 dm³",
+        "2.4 dm³"
+      ],
+      "answer": "A",
+      "explanation": "Moles of Fe = 5.6 ÷ 56 = 0.1 mol. Moles of Cl₂ = 0.1 × 3/2 = 0.15 mol. Volume = 0.15 × 24 = 3.6 dm³.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "a9e4cdc0-3c80-48cc-8ee3-cb0901f134b7",
+      "topic": "4.6 Elements in Period 3",
+      "question": "Why does the atomic radius decrease from sodium to chlorine across Period 3?",
+      "choices": [
+        "The number of neutrons in the nucleus decreases",
+        "The number of electrons in the atoms decreases",
+        "The nucleus attracts the electrons more strongly",
+        "The atoms have fewer shells filled with electrons"
+      ],
+      "answer": "C",
+      "explanation": "The proton number increases across the period while the number of shells stays at three. The stronger pull of the nucleus draws the shells closer.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "cb354c21-0245-4dd2-99f8-b6a43bd8fa5a",
+      "topic": "4.6 Elements in Period 3",
+      "question": "The table shows the properties of the oxides of elements R, S and T, which are in Period 3 of the Periodic Table of Elements. What is element T?",
+      "choices": [
+        "Sodium",
+        "Aluminium",
+        "Sulphur",
+        "Magnesium"
+      ],
+      "answer": "B",
+      "explanation": "The oxide of T reacts with both nitric acid and sodium hydroxide solution, so it is amphoteric. In Period 3, aluminium oxide is amphoteric.",
+      "diagram": true
+    },
+    {
+      "id": "36",
+      "source": "cb354c21-0245-4dd2-99f8-b6a43bd8fa5a",
+      "topic": "4.6 Elements in Period 3",
+      "question": "The table shows the properties of the oxides of elements R, S and T, which are in Period 3 of the Periodic Table of Elements. Which of the following could be the oxide of S?",
+      "choices": [
+        "MgO",
+        "Na₂O",
+        "Al₂O₃",
+        "SO₂"
+      ],
+      "answer": "D",
+      "explanation": "The oxide of S reacts with sodium hydroxide solution but not with nitric acid, so it is acidic. Sulphur dioxide is an acidic oxide of a non-metal.",
+      "diagram": true
+    },
+    {
+      "id": "37",
+      "source": "86cd5817-78d2-4230-96a7-79d5428e2473",
+      "topic": "4.6 Elements in Period 3",
+      "question": "Which Period 3 element is a semi-metal used to make microchips and transistors?",
+      "choices": [
+        "Aluminium",
+        "Silicon",
+        "Sulphur",
+        "Phosphorus"
+      ],
+      "answer": "B",
+      "explanation": "Silicon is a semi-metal (metalloid). It is a semiconductor, so it is used in microchips.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "ea3314b0-508e-4958-8efe-11183d1d63ad",
+      "topic": "4.6 Elements in Period 3",
+      "question": "Which of these Period 3 elements has the highest electronegativity?",
+      "choices": [
+        "Aluminium",
+        "Sodium",
+        "Phosphorus",
+        "Chlorine"
+      ],
+      "answer": "D",
+      "explanation": "Electronegativity increases across the period because the atoms get smaller and the nucleus attracts electrons more strongly.",
+      "diagram": false
+    },
+    {
+      "id": "39",
+      "source": "86cd5817-78d2-4230-96a7-79d5428e2473",
+      "topic": "4.6 Elements in Period 3",
+      "question": "Which quantity stays the same for the atoms of the elements from sodium to argon in Period 3?",
+      "choices": [
+        "Number of protons in the nucleus",
+        "Distance from the nucleus to the outer shell",
+        "Number of shells filled with electrons",
+        "Number of valence electrons in the atom"
+      ],
+      "answer": "C",
+      "explanation": "All Period 3 atoms have three shells filled with electrons. The numbers of protons and valence electrons increase and the atomic radius decreases.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "391ec76a-dfe3-4070-adf5-be70d03a98de",
+      "topic": "4.6 Elements in Period 3",
+      "question": "An oxide of a Period 3 element is a white solid. It dissolves in water to form a solution that turns red litmus paper blue. Which element forms this oxide?",
+      "choices": [
+        "Sodium",
+        "Silicon",
+        "Phosphorus",
+        "Aluminium"
+      ],
+      "answer": "A",
+      "explanation": "Sodium oxide is a basic oxide that dissolves in water to form sodium hydroxide. The oxides of silicon and aluminium do not dissolve in water, and the oxide of phosphorus gives an acidic solution.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "204e717d-0945-4777-bcb6-d984b30b3841",
+      "topic": "4.7 Transition Elements",
+      "question": "Which of the following is a special characteristic of transition elements?",
+      "choices": [
+        "They have low melting points",
+        "They react vigorously with cold water",
+        "They form coloured ions or compounds",
+        "They have only one oxidation number"
+      ],
+      "answer": "C",
+      "explanation": "Transition elements form coloured ions, have more than one oxidation number, form complex ions and act as catalysts.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "204e717d-0945-4777-bcb6-d984b30b3841",
+      "topic": "4.7 Transition Elements",
+      "question": "Which transition element is used as a catalyst to change vegetable oil into margarine?",
+      "choices": [
+        "Platinum",
+        "Manganese",
+        "Iron",
+        "Nickel"
+      ],
+      "answer": "D",
+      "explanation": "Nickel is the catalyst for the hydrogenation of vegetable oil. Iron is used in the Haber process and platinum in the Ostwald process.",
+      "diagram": false
+    },
+    {
+      "id": "43",
+      "source": "e822ba7a-1c1c-4e41-a2f1-b374073ffc10",
+      "topic": "4.7 Transition Elements",
+      "question": "Which pair of formulae shows that copper has more than one oxidation number?",
+      "choices": [
+        "Cu₂O and CuO",
+        "CuO and CuCl₂",
+        "Cu₂O and CuCl",
+        "CuCl₂ and CuSO₄"
+      ],
+      "answer": "A",
+      "explanation": "Copper is +1 in Cu₂O and +2 in CuO. In each of the other pairs, copper has the same oxidation number in both compounds.",
+      "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "204e717d-0945-4777-bcb6-d984b30b3841",
+      "topic": "4.7 Transition Elements",
+      "question": "A solution of a transition element compound is pale green. Which ion does the solution contain?",
+      "choices": [
+        "Zn²⁺",
+        "Fe²⁺",
+        "Cu²⁺",
+        "Fe³⁺"
+      ],
+      "answer": "B",
+      "explanation": "Iron(II) ions are pale green in solution. Copper(II) ions are blue, iron(III) ions are brown and zinc ions are colourless.",
+      "diagram": false
+    },
+    {
+      "id": "45",
+      "source": "31edbe01-75c3-40da-bae5-987f2499a6c5",
+      "topic": "4.7 Transition Elements",
+      "question": "Element Z is a hard solid with a melting point of 1538 °C. It conducts electricity and forms both green and brown compounds. Where is Z in the Periodic Table of Elements?",
+      "choices": [
+        "In Group 18",
+        "Between Group 14 and Group 17",
+        "Between Group 2 and Group 13",
+        "In Group 1"
+      ],
+      "answer": "C",
+      "explanation": "A high melting point, good conductivity and compounds with different colours are typical of a transition element. These elements are in Groups 3 to 12.",
+      "diagram": false
+    }
+  ]
+}

@@ -1,0 +1,831 @@
+{
+  "bot": "chemistry",
+  "chapter": "Form 4|6",
+  "questions": [
+    {
+      "id": "01",
+      "source": "f9aa76e6-939a-4555-8994-9107c425a286",
+      "topic": "6.1 The Role of Water in Showing Acidic and Alkaline Properties",
+      "question": "Magnesium ribbon does not react with hydrogen chloride dissolved in methylbenzene, but it reacts with hydrogen chloride dissolved in water. What is the reason?",
+      "choices": [
+        "Hydrogen chloride does not dissolve in methylbenzene",
+        "Hydrogen chloride exists as molecules in methylbenzene",
+        "Methylbenzene reacts with the magnesium ribbon first",
+        "Methylbenzene neutralises the hydrogen chloride"
+      ],
+      "answer": "B",
+      "explanation": "Without water, hydrogen chloride does not ionise, so there are no H⁺ ions to react with magnesium.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "47bf54a6-1287-4d1c-ad61-b871f0bd06ae",
+      "topic": "6.1 The Role of Water in Showing Acidic and Alkaline Properties",
+      "question": "Dry red litmus paper does not change in ammonia gas, but moist red litmus paper turns blue. Which particle causes the colour change?",
+      "choices": [
+        "Hydroxide ion, OH⁻",
+        "Ammonia molecule, NH₃",
+        "Ammonium ion, NH₄⁺",
+        "Hydrogen ion, H⁺"
+      ],
+      "answer": "A",
+      "explanation": "Ammonia ionises in water: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. The hydroxide ions give the solution its alkaline properties.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "a4ff9612-4862-458d-af80-1aa41155b687",
+      "topic": "6.1 The Role of Water in Showing Acidic and Alkaline Properties",
+      "question": "Phosphoric acid, H₃PO₄, is a triprotic acid. What is the maximum number of moles of H⁺ ions that 0.2 mol of phosphoric acid can produce?",
+      "choices": [
+        "0.8 mol",
+        "0.4 mol",
+        "0.2 mol",
+        "0.6 mol"
+      ],
+      "answer": "D",
+      "explanation": "One mole of a triprotic acid can produce up to 3 mol of H⁺ ions: 0.2 × 3 = 0.6 mol.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "803ea5da-0635-4c18-8e2c-0acb4d720c1a",
+      "topic": "6.1 The Role of Water in Showing Acidic and Alkaline Properties",
+      "question": "A molecule of ethanoic acid, CH₃COOH, has four hydrogen atoms, but the acid is monoprotic. What is the reason?",
+      "choices": [
+        "It is a dilute acid with a high pH value",
+        "Only one molecule in four dissolves in water",
+        "Only one hydrogen atom can ionise in water",
+        "Three of the hydrogen atoms form OH⁻ ions"
+      ],
+      "answer": "C",
+      "explanation": "Only the hydrogen in the –COOH group ionises: CH₃COOH ⇌ CH₃COO⁻ + H⁺. The three hydrogen atoms bonded to carbon do not.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "441dbf9f-cca9-4647-848d-8304fd016984",
+      "topic": "6.1 The Role of Water in Showing Acidic and Alkaline Properties",
+      "question": "Which base is also an alkali?",
+      "choices": [
+        "Lead(II) hydroxide",
+        "Potassium hydroxide",
+        "Copper(II) oxide",
+        "Zinc oxide"
+      ],
+      "answer": "B",
+      "explanation": "An alkali is a base that dissolves in water and ionises to produce hydroxide ions. The other three bases are insoluble in water.",
+      "diagram": false
+    },
+    {
+      "id": "06",
+      "source": "70ae260e-c59e-41d9-8d47-105e1ef61cfa",
+      "topic": "6.2 pH Value",
+      "question": "What is the pH value of 0.01 mol dm⁻³ nitric acid, HNO₃?",
+      "choices": [
+        "7",
+        "1",
+        "12",
+        "2"
+      ],
+      "answer": "D",
+      "explanation": "Nitric acid is a strong monoprotic acid, so [H⁺] = 0.01 mol dm⁻³. pH = −log 0.01 = 2.",
+      "diagram": false
+    },
+    {
+      "id": "07",
+      "source": "2fbbbd7f-7846-4521-b0dd-7f0a740bf020",
+      "topic": "6.2 pH Value",
+      "question": "What is the pH value of 0.05 mol dm⁻³ sulphuric acid, H₂SO₄? Assume that the acid ionises completely.",
+      "choices": [
+        "1.0",
+        "2.0",
+        "5.0",
+        "1.3"
+      ],
+      "answer": "A",
+      "explanation": "Sulphuric acid is diprotic, so [H⁺] = 2 × 0.05 = 0.1 mol dm⁻³. pH = −log 0.1 = 1.0. The value 1.3 comes from forgetting to multiply by 2.",
+      "diagram": false
+    },
+    {
+      "id": "08",
+      "source": "c243eeaf-3500-4ef9-98ca-7ba13d8a0903",
+      "topic": "6.2 pH Value",
+      "question": "The table shows the pH values of four alkaline solutions. How many times higher is the concentration of hydroxide ions in solution Z than in solution Y?",
+      "choices": [
+        "10 times",
+        "20 times",
+        "100 times",
+        "2 times"
+      ],
+      "answer": "C",
+      "explanation": "Z has pH 13 (pOH 1, [OH⁻] = 0.1 mol dm⁻³) and Y has pH 11 (pOH 3, [OH⁻] = 0.001 mol dm⁻³). 0.1 ÷ 0.001 = 100.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "c95da549-f680-48fd-82ab-42b3a2439620",
+      "topic": "6.2 pH Value",
+      "question": "Distilled water is added to 10 cm³ of hydrochloric acid with a pH value of 1 until the total volume is 100 cm³. What is the pH value of the diluted acid?",
+      "choices": [
+        "2",
+        "0",
+        "10",
+        "3"
+      ],
+      "answer": "A",
+      "explanation": "[H⁺] at pH 1 is 0.1 mol dm⁻³. After diluting ten times it is 0.01 mol dm⁻³, so pH = −log 0.01 = 2.",
+      "diagram": false
+    },
+    {
+      "id": "10",
+      "source": "cf97d94e-ec1e-4b19-b61d-2893c7be755a",
+      "topic": "6.2 pH Value",
+      "question": "0.4 g of sodium hydroxide, NaOH, is dissolved in water to make 1 dm³ of solution. What is the pH value of the solution? [Relative atomic mass: H = 1, O = 16, Na = 23]",
+      "choices": [
+        "2",
+        "13",
+        "10",
+        "12"
+      ],
+      "answer": "D",
+      "explanation": "Moles = 0.4 ÷ 40 = 0.01 mol, so [OH⁻] = 0.01 mol dm⁻³ and pOH = 2. pH = 14 − 2 = 12.",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "4a643bcf-3acb-41c2-95f8-16dcd5eba3a9",
+      "topic": "6.3 Strength of Acids and Alkalis",
+      "question": "Acid P and acid Q are both monoprotic with a concentration of 0.1 mol dm⁻³. The pH value of P is 1 and the pH value of Q is 3. Which statement explains the difference?",
+      "choices": [
+        "Acid Q contains no hydrogen ions in water",
+        "Acid Q ionises only partially in water",
+        "Acid Q is more concentrated than acid P",
+        "Acid Q has a higher basicity than acid P"
+      ],
+      "answer": "B",
+      "explanation": "Both acids have the same concentration and basicity. Q has a higher pH because it is a weak acid: only some of its molecules ionise, so [H⁺] is lower.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "e367d2c8-793d-45e9-9cc1-7fb22dc22eb1",
+      "topic": "6.3 Strength of Acids and Alkalis",
+      "question": "The table shows the concentrations of two alkalis. What is the pH value of the potassium hydroxide solution?",
+      "choices": [
+        "7",
+        "13",
+        "14",
+        "1"
+      ],
+      "answer": "C",
+      "explanation": "Potassium hydroxide is a strong alkali, so it ionises completely and [OH⁻] = 1.0 mol dm⁻³. pOH = −log 1.0 = 0, so pH = 14 − 0 = 14.",
+      "diagram": true
+    },
+    {
+      "id": "13",
+      "source": "4a643bcf-3acb-41c2-95f8-16dcd5eba3a9",
+      "topic": "6.3 Strength of Acids and Alkalis",
+      "question": "25.0 cm³ of 0.1 mol dm⁻³ hydrochloric acid and 25.0 cm³ of 0.1 mol dm⁻³ ethanoic acid are neutralised separately with 0.1 mol dm⁻³ sodium hydroxide solution. Which statement is correct?",
+      "choices": [
+        "Both acids need the same volume of alkali",
+        "Hydrochloric acid needs twice as much alkali",
+        "Ethanoic acid needs twice as much alkali",
+        "Ethanoic acid cannot be neutralised by the alkali"
+      ],
+      "answer": "A",
+      "explanation": "Both acids are monoprotic and have 0.0025 mol each. As the alkali is added, the rest of the ethanoic acid ionises until all of it has reacted.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "acb99c76-8536-4cce-be20-62d2b255d2ba",
+      "topic": "6.4 Chemical Properties of Acids and Alkalis",
+      "question": "The diagram shows the gas from a reaction between sulphuric acid and substance Q being tested. A \"pop\" sound is heard. What is the gas?",
+      "choices": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Hydrogen",
+        "Ammonia"
+      ],
+      "answer": "C",
+      "explanation": "Hydrogen burns with a \"pop\" sound when tested with a lighted wooden splinter. It is formed when an acid reacts with a reactive metal.",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "6a2d03f6-a964-43a2-8914-73271940086b",
+      "topic": "6.4 Chemical Properties of Acids and Alkalis",
+      "question": "Which equation represents the reaction between magnesium carbonate and dilute nitric acid?",
+      "choices": [
+        "MgCO₃ + HNO₃ → MgNO₃ + H₂O + CO₂",
+        "MgCO₃ + 2HNO₃ → Mg(NO₂)₂ + H₂O₂ + CO₃",
+        "MgCO₃ + 2HNO₃ → Mg(NO₃)₂ + H₂ + CO₃",
+        "MgCO₃ + 2HNO₃ → Mg(NO₃)₂ + H₂O + CO₂"
+      ],
+      "answer": "D",
+      "explanation": "Acid + metal carbonate → salt + water + carbon dioxide. The formula of magnesium nitrate is Mg(NO₃)₂, so two moles of nitric acid are needed.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "47bf54a6-1287-4d1c-ad61-b871f0bd06ae",
+      "topic": "6.4 Chemical Properties of Acids and Alkalis",
+      "question": "Solid ammonium chloride is heated with sodium hydroxide solution. What is observed when moist litmus paper is held in the gas released?",
+      "choices": [
+        "Blue litmus paper turns red",
+        "Red litmus paper turns blue",
+        "Red litmus paper turns white",
+        "Blue litmus paper turns white"
+      ],
+      "answer": "B",
+      "explanation": "NH₄Cl + NaOH → NaCl + H₂O + NH₃. Ammonia is an alkaline gas, so it turns moist red litmus paper blue.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "441dbf9f-cca9-4647-848d-8304fd016984",
+      "topic": "6.4 Chemical Properties of Acids and Alkalis",
+      "question": "Sodium hydroxide solution is added to copper(II) sulphate solution. What is observed?",
+      "choices": [
+        "A white precipitate forms",
+        "A brown precipitate forms",
+        "A colourless gas is released",
+        "A blue precipitate forms"
+      ],
+      "answer": "D",
+      "explanation": "An alkali reacts with most metal ions to form an insoluble metal hydroxide: Cu²⁺ + 2OH⁻ → Cu(OH)₂. Copper(II) hydroxide is blue.",
+      "diagram": false
+    },
+    {
+      "id": "18",
+      "source": "acb99c76-8536-4cce-be20-62d2b255d2ba",
+      "topic": "6.4 Chemical Properties of Acids and Alkalis",
+      "question": "3.25 g of zinc reacts completely with excess dilute sulphuric acid: Zn + H₂SO₄ → ZnSO₄ + H₂. What volume of hydrogen gas is released at room conditions? [Relative atomic mass: Zn = 65; molar volume of gas = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "1.2 dm³",
+        "4.8 dm³",
+        "2.4 dm³",
+        "0.6 dm³"
+      ],
+      "answer": "A",
+      "explanation": "Moles of Zn = 3.25 ÷ 65 = 0.05 mol. One mole of zinc gives one mole of hydrogen, so the volume = 0.05 × 24 = 1.2 dm³.",
+      "diagram": false
+    },
+    {
+      "id": "19",
+      "source": "829344c6-4bf8-4c14-8ee5-b135cb5457d1",
+      "topic": "6.4 Chemical Properties of Acids and Alkalis",
+      "question": "Which substance does not react with dilute hydrochloric acid?",
+      "choices": [
+        "Zinc carbonate",
+        "Magnesium oxide",
+        "Copper powder",
+        "Iron powder"
+      ],
+      "answer": "C",
+      "explanation": "Copper is less reactive than hydrogen, so it does not react with dilute hydrochloric acid. The acid reacts with iron, with bases and with carbonates.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "c595776b-e862-42f8-8e00-460f929d638b",
+      "topic": "6.5 Concentration of Aqueous Solution",
+      "question": "The concentration of a potassium hydroxide solution, KOH, is 0.5 mol dm⁻³. What is its concentration in g dm⁻³? [Relative atomic mass: H = 1, O = 16, K = 39]",
+      "choices": [
+        "14 g dm⁻³",
+        "28 g dm⁻³",
+        "112 g dm⁻³",
+        "56 g dm⁻³"
+      ],
+      "answer": "B",
+      "explanation": "Molar mass of KOH = 39 + 16 + 1 = 56 g mol⁻¹. Concentration = 0.5 × 56 = 28 g dm⁻³.",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "c595776b-e862-42f8-8e00-460f929d638b",
+      "topic": "6.5 Concentration of Aqueous Solution",
+      "question": "What is the mass of sodium chloride in 200 cm³ of 0.5 mol dm⁻³ sodium chloride solution? [Relative atomic mass: Na = 23, Cl = 35.5]",
+      "choices": [
+        "2.93 g",
+        "5.85 g",
+        "29.25 g",
+        "11.70 g"
+      ],
+      "answer": "B",
+      "explanation": "Moles = 0.5 × 200/1000 = 0.1 mol. Mass = 0.1 × 58.5 = 5.85 g.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "77c10e38-88f9-4133-bf67-74c103f0162c",
+      "topic": "6.6 Standard Solution",
+      "question": "The diagram shows a solution being transferred into a 250 cm³ volumetric flask to prepare a standard solution. The beaker and the filter funnel are then rinsed with distilled water and the washings are added to the flask. Why is this done?",
+      "choices": [
+        "To lower the temperature of the solution",
+        "To remove impurities from the solution",
+        "To speed up the dissolving of the solute",
+        "To transfer all the solute into the flask"
+      ],
+      "answer": "D",
+      "explanation": "Any solute left in the beaker or funnel would make the concentration lower than planned. Rinsing makes sure all the weighed solute is in the flask.",
+      "diagram": true
+    },
+    {
+      "id": "23",
+      "source": "77c10e38-88f9-4133-bf67-74c103f0162c",
+      "topic": "6.6 Standard Solution",
+      "question": "The diagram shows part of the preparation of a standard solution. 4.0 g of sodium hydroxide, NaOH, was dissolved in the beaker. The solution is transferred to the flask and distilled water is added up to the 250 cm³ mark. What is the concentration of the solution? [Relative atomic mass: H = 1, O = 16, Na = 23]",
+      "choices": [
+        "0.4 mol dm⁻³",
+        "0.2 mol dm⁻³",
+        "0.1 mol dm⁻³",
+        "1.6 mol dm⁻³"
+      ],
+      "answer": "A",
+      "explanation": "Moles of NaOH = 4.0 ÷ 40 = 0.1 mol. Volume = 250 cm³ = 0.25 dm³. Concentration = 0.1 ÷ 0.25 = 0.4 mol dm⁻³.",
+      "diagram": true
+    },
+    {
+      "id": "24",
+      "source": "77c10e38-88f9-4133-bf67-74c103f0162c",
+      "topic": "6.6 Standard Solution",
+      "question": "What volume of 2.0 mol dm⁻³ sulphuric acid is needed to prepare 250 cm³ of 0.4 mol dm⁻³ sulphuric acid by dilution?",
+      "choices": [
+        "200 cm³",
+        "100 cm³",
+        "50 cm³",
+        "20 cm³"
+      ],
+      "answer": "C",
+      "explanation": "M₁V₁ = M₂V₂, so 2.0 × V₁ = 0.4 × 250 and V₁ = 50 cm³. The value 200 cm³ is the volume of water added.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "9be6a4b2-b447-4650-acce-ebe527c21479",
+      "topic": "6.7 Neutralisation",
+      "question": "What volume of 0.1 mol dm⁻³ sulphuric acid, H₂SO₄, is needed to neutralise 20.0 cm³ of 0.3 mol dm⁻³ potassium hydroxide solution, KOH?",
+      "choices": [
+        "120.0 cm³",
+        "15.0 cm³",
+        "60.0 cm³",
+        "30.0 cm³"
+      ],
+      "answer": "D",
+      "explanation": "H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O. Moles of KOH = 0.3 × 0.020 = 0.006 mol, so moles of acid = 0.003 mol. Volume = 0.003 ÷ 0.1 = 0.030 dm³ = 30.0 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "d913ec7c-b3bb-4fb1-ab7c-c5c4c87eb328",
+      "topic": "6.7 Neutralisation",
+      "question": "20.0 cm³ of sodium hydroxide solution is titrated with 0.1 mol dm⁻³ hydrochloric acid. The burette readings are: 0.00 to 24.90 cm³, 1.20 to 26.20 cm³ and 0.50 to 25.60 cm³. What is the concentration of the sodium hydroxide solution?",
+      "choices": [
+        "0.080 mol dm⁻³",
+        "0.125 mol dm⁻³",
+        "0.250 mol dm⁻³",
+        "0.100 mol dm⁻³"
+      ],
+      "answer": "B",
+      "explanation": "The volumes used are 24.90, 25.00 and 25.10 cm³, so the average is 25.00 cm³. HCl and NaOH react 1 : 1, so concentration = 0.1 × 25.00 ÷ 20.0 = 0.125 mol dm⁻³.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "441dbf9f-cca9-4647-848d-8304fd016984",
+      "topic": "6.7 Neutralisation",
+      "question": "A conical flask contains sodium hydroxide solution and a few drops of phenolphthalein. Hydrochloric acid is added from a burette. What is the colour change at the end point?",
+      "choices": [
+        "Yellow to orange",
+        "Colourless to pink",
+        "Pink to colourless",
+        "Orange to red"
+      ],
+      "answer": "C",
+      "explanation": "Phenolphthalein is pink in alkali and colourless in neutral or acidic solution. Yellow to orange is the change for methyl orange.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "3daabc11-7679-4e03-b8f5-05495786b994",
+      "topic": "6.7 Neutralisation",
+      "question": "Magnesium hydroxide is used in medicine to treat gastric pain, but sodium hydroxide is not. What is the reason?",
+      "choices": [
+        "Sodium hydroxide is corrosive",
+        "Magnesium hydroxide produces carbon dioxide",
+        "Sodium hydroxide does not neutralise acids",
+        "Magnesium hydroxide is a strong acid"
+      ],
+      "answer": "A",
+      "explanation": "Both can neutralise hydrochloric acid in the stomach. Magnesium hydroxide is a mild base that is safe to swallow, while sodium hydroxide is a strong alkali that would damage the body.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "b6555dd0-2e1e-4052-8ad1-a6cad66dcfab",
+      "topic": "6.7 Neutralisation",
+      "question": "Which ionic equation represents the reaction between nitric acid and potassium hydroxide solution?",
+      "choices": [
+        "K⁺ + NO₃⁻ → KNO₃",
+        "H⁺ + OH⁻ → H₂O",
+        "2H⁺ + O²⁻ → H₂O",
+        "H⁺ + NO₃⁻ → HNO₃"
+      ],
+      "answer": "B",
+      "explanation": "In neutralisation, H⁺ ions from the acid combine with OH⁻ ions from the alkali to form water. K⁺ and NO₃⁻ ions stay in the solution unchanged.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "412906aa-71d0-4aab-bb2a-c3de48471bb1",
+      "topic": "6.7 Neutralisation",
+      "question": "Ammonia solution is neutralised by dilute sulphuric acid. Which salt, used as a fertiliser, is formed?",
+      "choices": [
+        "Ammonium phosphate",
+        "Ammonium chloride",
+        "Ammonium sulphate",
+        "Ammonium nitrate"
+      ],
+      "answer": "C",
+      "explanation": "2NH₃ + H₂SO₄ → (NH₄)₂SO₄. Ammonium nitrate would need nitric acid and ammonium phosphate would need phosphoric acid.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "50d6d44c-90fa-4d28-af18-49ced4bb9cec",
+      "topic": "6.8 Salts, Crystals and Their Uses in Daily Life",
+      "question": "Which pair shows a salt and the acid that it comes from?",
+      "choices": [
+        "Potassium chloride and sulphuric acid",
+        "Sodium ethanoate and carbonic acid",
+        "Zinc sulphate and hydrochloric acid",
+        "Magnesium nitrate and nitric acid"
+      ],
+      "answer": "D",
+      "explanation": "A salt forms when the H⁺ ion of an acid is replaced by a metal ion or an ammonium ion. Nitric acid gives nitrates, hydrochloric acid gives chlorides and sulphuric acid gives sulphates.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "afcee725-1cf1-4c60-8c0c-6654c742429b",
+      "topic": "6.8 Salts, Crystals and Their Uses in Daily Life",
+      "question": "Which of the following is a physical characteristic of salt crystals?",
+      "choices": [
+        "Flat surfaces with straight edges and sharp corners",
+        "Different shapes for every crystal of the same salt",
+        "Curved surfaces with no edges or corners",
+        "Different angles between the same two surfaces in each crystal"
+      ],
+      "answer": "A",
+      "explanation": "The particles in a crystal are arranged in a regular pattern, so crystals of the same salt have a fixed shape, flat surfaces and fixed angles between them.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "9e898d2a-f860-4469-bd1f-2961019fecc2",
+      "topic": "6.8 Salts, Crystals and Their Uses in Daily Life",
+      "question": "Which salt is swallowed by a patient so that the stomach and intestines can be seen clearly in an X-ray image?",
+      "choices": [
+        "Barium sulphate",
+        "Iron(II) sulphate",
+        "Sodium hydrogen carbonate",
+        "Calcium sulphate"
+      ],
+      "answer": "A",
+      "explanation": "Barium sulphate is insoluble, so it is not absorbed by the body, and it blocks X-rays. Calcium sulphate is used in plaster casts and iron(II) sulphate in iron supplements.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "e5da319e-44e2-459f-8ed7-86a543ebcbe4",
+      "topic": "6.9 Preparation of Salts",
+      "question": "Which salt is soluble in water?",
+      "choices": [
+        "Barium sulphate",
+        "Lead(II) iodide",
+        "Calcium carbonate",
+        "Potassium carbonate"
+      ],
+      "answer": "D",
+      "explanation": "All sodium, potassium and ammonium salts are soluble, including their carbonates. The other three salts are insoluble.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "0dbe76ff-ca86-4f61-8301-aa61c18fdbd2",
+      "topic": "6.9 Preparation of Salts",
+      "question": "The diagram shows the preparation of an insoluble salt. Which pair of solutions can be mixed in the first step?",
+      "choices": [
+        "Sodium chloride and potassium nitrate",
+        "Lead(II) nitrate and potassium iodide",
+        "Magnesium nitrate and sodium sulphate",
+        "Copper(II) sulphate and zinc chloride"
+      ],
+      "answer": "B",
+      "explanation": "Pb²⁺ + 2I⁻ → PbI₂, a yellow precipitate that can be filtered off. The other pairs give only soluble salts, so there is no precipitate.",
+      "diagram": true
+    },
+    {
+      "id": "36",
+      "source": "0dbe76ff-ca86-4f61-8301-aa61c18fdbd2",
+      "topic": "6.9 Preparation of Salts",
+      "question": "The diagram shows the preparation of an insoluble salt. Where is the insoluble salt at the end of the last step shown?",
+      "choices": [
+        "In the beaker, as a dissolved salt",
+        "In the air, as a vapour",
+        "In the filter funnel, as the residue",
+        "In the beaker, as the filtrate"
+      ],
+      "answer": "C",
+      "explanation": "Filtration separates the precipitate from the solution. The insoluble salt stays on the filter paper as the residue, and the soluble salt passes into the beaker.",
+      "diagram": true
+    },
+    {
+      "id": "37",
+      "source": "ab9026d6-75d2-4734-a245-ae837ae55ee5",
+      "topic": "6.9 Preparation of Salts",
+      "question": "The diagram shows the reaction between two solutions to produce an insoluble salt. Which ionic equation represents the reaction?",
+      "choices": [
+        "Pb²⁺ + CO₃²⁻ → PbCO₃",
+        "2Na⁺ + CO₃²⁻ → Na₂CO₃",
+        "Pb²⁺ + 2NO₃⁻ → Pb(NO₃)₂",
+        "Na⁺ + NO₃⁻ → NaNO₃"
+      ],
+      "answer": "A",
+      "explanation": "Lead(II) carbonate is the insoluble salt. The Na⁺ and NO₃⁻ ions stay in the solution, so they are not in the ionic equation.",
+      "diagram": true
+    },
+    {
+      "id": "38",
+      "source": "afcee725-1cf1-4c60-8c0c-6654c742429b",
+      "topic": "6.9 Preparation of Salts",
+      "question": "The diagram shows the preparation of salt Y. Why is J powder added to the sulphuric acid until it is in excess?",
+      "choices": [
+        "To stop the salt from dissolving in water",
+        "To make the salt crystals form faster",
+        "To make sure that all the acid has reacted",
+        "To make the salt solution more dilute"
+      ],
+      "answer": "C",
+      "explanation": "If acid were left, it would mix with the salt solution and become more concentrated on heating. The excess solid J is easily removed by filtration.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "afcee725-1cf1-4c60-8c0c-6654c742429b",
+      "topic": "6.9 Preparation of Salts",
+      "question": "The diagram shows the preparation of salt Y. J powder is copper(II) oxide. What are the name of salt Y and the colour of its solution?",
+      "choices": [
+        "Copper(II) sulphide, black",
+        "Copper(II) sulphate, blue",
+        "Copper(II) sulphate, colourless",
+        "Copper(II) chloride, green"
+      ],
+      "answer": "B",
+      "explanation": "CuO + H₂SO₄ → CuSO₄ + H₂O. Copper(II) sulphate solution is blue because it contains Cu²⁺ ions.",
+      "diagram": true
+    },
+    {
+      "id": "40",
+      "source": "16867f4f-062d-4aeb-bd4c-fc74d93f4293",
+      "topic": "6.9 Preparation of Salts",
+      "question": "The diagram shows the formation of insoluble salt Q. What is the mass of Q formed when 0.02 mol of lead(II) nitrate reacts completely with sodium chloride? [Molar mass of Q = 278 g mol⁻¹]",
+      "choices": [
+        "2.78 g",
+        "11.12 g",
+        "13.90 g",
+        "5.56 g"
+      ],
+      "answer": "D",
+      "explanation": "Pb(NO₃)₂ + 2NaCl → PbCl₂ + 2NaNO₃. 0.02 mol of lead(II) nitrate gives 0.02 mol of lead(II) chloride. Mass = 0.02 × 278 = 5.56 g.",
+      "diagram": true
+    },
+    {
+      "id": "41",
+      "source": "31361ba6-7d1c-4756-9106-3b9046bfbf01",
+      "topic": "6.9 Preparation of Salts",
+      "question": "What is the best method to prepare potassium nitrate in the laboratory?",
+      "choices": [
+        "Add excess copper(II) oxide to nitric acid and filter",
+        "Titrate nitric acid with potassium hydroxide solution",
+        "Mix potassium chloride and sodium nitrate solutions and filter",
+        "Add potassium metal to dilute nitric acid"
+      ],
+      "answer": "B",
+      "explanation": "Potassium nitrate is soluble and both reactants are soluble, so titration is used to find the exact volumes needed. Potassium metal reacts explosively with acids.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "456c7f5f-132d-4f92-920a-6930f8209dfc",
+      "topic": "6.9 Preparation of Salts",
+      "question": "Excess copper(II) oxide is added to 50 cm³ of 1.0 mol dm⁻³ sulphuric acid. What is the maximum mass of copper(II) sulphate, CuSO₄, formed? [Molar mass of CuSO₄ = 160 g mol⁻¹]",
+      "choices": [
+        "8.0 g",
+        "16.0 g",
+        "3.2 g",
+        "80.0 g"
+      ],
+      "answer": "A",
+      "explanation": "CuO + H₂SO₄ → CuSO₄ + H₂O. Moles of acid = 1.0 × 0.050 = 0.05 mol, so 0.05 mol of salt forms. Mass = 0.05 × 160 = 8.0 g.",
+      "diagram": false
+    },
+    {
+      "id": "43",
+      "source": "703d9fef-37f2-423d-a3e0-14168f44d1e8",
+      "topic": "6.9 Preparation of Salts",
+      "question": "A student adds excess lead(II) oxide to dilute sulphuric acid to prepare lead(II) sulphate, but very little salt is formed. What is the reason?",
+      "choices": [
+        "Lead(II) sulphate dissolves in the acid",
+        "Lead(II) oxide is an acidic oxide",
+        "The insoluble salt formed coats the oxide",
+        "Sulphuric acid is too weak to react"
+      ],
+      "answer": "C",
+      "explanation": "Lead(II) sulphate is insoluble, so a layer of it covers the oxide and stops the reaction. The salt should be prepared by double decomposition, from two solutions.",
+      "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "e79bc3d4-3bb9-4a96-9fb7-29a56e4a709c",
+      "topic": "6.10 Effect of Heat on Salts",
+      "question": "A white salt is heated strongly. The residue is yellow when hot and white when cold, and the gas released turns limewater cloudy. What is the salt?",
+      "choices": [
+        "Zinc nitrate",
+        "Copper(II) carbonate",
+        "Lead(II) carbonate",
+        "Zinc carbonate"
+      ],
+      "answer": "D",
+      "explanation": "ZnCO₃ → ZnO + CO₂. Zinc oxide is yellow when hot and white when cold. Lead(II) oxide is brown when hot and yellow when cold, and zinc nitrate gives a brown gas.",
+      "diagram": false
+    },
+    {
+      "id": "45",
+      "source": "b5ea3ad9-9296-4a3e-bb6c-70dd1619a499",
+      "topic": "6.10 Effect of Heat on Salts",
+      "question": "The diagram shows a flow chart of reactions on salt V. Salt V is a nitrate. Which test confirms the identity of colourless gas X?",
+      "choices": [
+        "It turns moist red litmus paper blue",
+        "It gives a \"pop\" sound with a lighted splinter",
+        "It turns limewater cloudy",
+        "It rekindles a glowing wooden splinter"
+      ],
+      "answer": "D",
+      "explanation": "When this nitrate is heated, it gives a metal oxide, brown nitrogen dioxide gas and colourless oxygen gas. Oxygen rekindles a glowing wooden splinter.",
+      "diagram": true
+    },
+    {
+      "id": "46",
+      "source": "46ce96cf-0c66-4050-8c50-b31406cfbab4",
+      "topic": "6.10 Effect of Heat on Salts",
+      "question": "The diagram shows a flow chart of reactions on salt V, which is lead(II) nitrate. Which equation represents the action of heat on salt V?",
+      "choices": [
+        "Pb(NO₃)₂ → Pb + 2NO₂ + O₂",
+        "2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂",
+        "Pb(NO₃)₂ → PbO + 2NO + O₂",
+        "2Pb(NO₃)₂ → 2PbO₂ + 4NO + O₂"
+      ],
+      "answer": "B",
+      "explanation": "Lead(II) nitrate decomposes into lead(II) oxide (solid W), brown nitrogen dioxide gas and oxygen (gas X).",
+      "diagram": true
+    },
+    {
+      "id": "47",
+      "source": "e79bc3d4-3bb9-4a96-9fb7-29a56e4a709c",
+      "topic": "6.10 Effect of Heat on Salts",
+      "question": "Which carbonate does not decompose when it is heated with a Bunsen burner?",
+      "choices": [
+        "Zinc carbonate",
+        "Copper(II) carbonate",
+        "Sodium carbonate",
+        "Lead(II) carbonate"
+      ],
+      "answer": "C",
+      "explanation": "Sodium carbonate and potassium carbonate are stable to heat. Other metal carbonates decompose into a metal oxide and carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "48",
+      "source": "f0765934-543a-4474-9872-ea7b60a4b948",
+      "topic": "6.11 Qualitative Analysis",
+      "question": "The table shows the observations of four tests on solution X. Which test shows that the cation in X is aluminium ion and not lead(II) ion?",
+      "choices": [
+        "Test IV",
+        "Test II",
+        "Test III",
+        "Test I"
+      ],
+      "answer": "A",
+      "explanation": "Lead(II) ions form a yellow precipitate with potassium iodide solution. Test IV gives no precipitate, so the cation is Al³⁺ and not Pb²⁺. Both ions give the same results in Tests II and III.",
+      "diagram": true
+    },
+    {
+      "id": "49",
+      "source": "9e1a1bf3-d507-45b0-aa43-3e36a09d0d3b",
+      "topic": "6.11 Qualitative Analysis",
+      "question": "Potassium thiocyanate solution is added to a solution and a blood-red colour is seen. Which ion is present?",
+      "choices": [
+        "Cu²⁺",
+        "Al³⁺",
+        "Fe²⁺",
+        "Fe³⁺"
+      ],
+      "answer": "D",
+      "explanation": "Iron(III) ions give a blood-red colour with potassium thiocyanate solution, KSCN. This is a confirmatory test for Fe³⁺.",
+      "diagram": false
+    },
+    {
+      "id": "50",
+      "source": "2c72464f-77b3-4315-a294-fe7be87057f9",
+      "topic": "6.11 Qualitative Analysis",
+      "question": "Ammonia solution is added to a salt solution. A blue precipitate forms, which dissolves in excess ammonia solution to give a dark blue solution. Which ion is present?",
+      "choices": [
+        "Fe²⁺",
+        "Cu²⁺",
+        "Fe³⁺",
+        "Zn²⁺"
+      ],
+      "answer": "B",
+      "explanation": "Copper(II) hydroxide is a blue precipitate that dissolves in excess ammonia solution. Zinc ions give a white precipitate that dissolves to form a colourless solution.",
+      "diagram": false
+    },
+    {
+      "id": "51",
+      "source": "be22ab67-9f56-49a0-82b8-a8478ed34b58",
+      "topic": "6.11 Qualitative Analysis",
+      "question": "Which reagents are used in the brown ring test for nitrate ions, after dilute sulphuric acid is added?",
+      "choices": [
+        "Silver nitrate solution and dilute nitric acid",
+        "Potassium iodide solution and concentrated nitric acid",
+        "Iron(II) sulphate solution and concentrated sulphuric acid",
+        "Barium chloride solution and dilute hydrochloric acid"
+      ],
+      "answer": "C",
+      "explanation": "A brown ring forms between the two layers when nitrate ions are present. Barium chloride tests for sulphate ions and silver nitrate tests for chloride ions.",
+      "diagram": false
+    },
+    {
+      "id": "52",
+      "source": "fdae5b09-4b9e-4930-b49f-63cfb52571af",
+      "topic": "6.11 Qualitative Analysis",
+      "question": "The diagram shows a flow chart of reactions on salt P. Which cation is present in salt P?",
+      "choices": [
+        "Mg²⁺",
+        "Ca²⁺",
+        "Zn²⁺",
+        "Al³⁺"
+      ],
+      "answer": "A",
+      "explanation": "Magnesium ions give a white precipitate that does not dissolve in excess sodium hydroxide solution or excess ammonia solution. Al³⁺ and Zn²⁺ precipitates dissolve in excess NaOH, and Ca²⁺ gives no precipitate with ammonia solution.",
+      "diagram": true
+    },
+    {
+      "id": "53",
+      "source": "be22ab67-9f56-49a0-82b8-a8478ed34b58",
+      "topic": "6.11 Qualitative Analysis",
+      "question": "Which reagents can be used to tell sodium sulphate solution apart from sodium chloride solution?",
+      "choices": [
+        "Dilute hydrochloric acid and limewater",
+        "Dilute nitric acid and barium nitrate solution",
+        "Dilute nitric acid and sodium nitrate solution",
+        "Sodium hydroxide solution and red litmus paper"
+      ],
+      "answer": "B",
+      "explanation": "Sulphate ions give a white precipitate of barium sulphate, while chloride ions give no change: Ba²⁺ + SO₄²⁻ → BaSO₄.",
+      "diagram": false
+    },
+    {
+      "id": "54",
+      "source": "335d9d1b-db46-4bad-8b4a-64e8e60e3d9d",
+      "topic": "6.11 Qualitative Analysis",
+      "question": "The diagram shows two reactions involving metal Q and its nitrate, QNO₃. Metal Q is silver. What is the white precipitate formed in Reaction I?",
+      "choices": [
+        "Silver oxide",
+        "Sodium chloride",
+        "Silver chloride",
+        "Sodium nitrate"
+      ],
+      "answer": "C",
+      "explanation": "Table salt is sodium chloride. Ag⁺ + Cl⁻ → AgCl, a white precipitate. Sodium nitrate is also formed, but it is soluble and stays in the solution.",
+      "diagram": true
+    },
+    {
+      "id": "55",
+      "source": "9e1a1bf3-d507-45b0-aa43-3e36a09d0d3b",
+      "topic": "6.11 Qualitative Analysis",
+      "question": "A solution contains either Al³⁺ or Pb²⁺ ions. Which result shows that it contains Pb²⁺ ions?",
+      "choices": [
+        "A white precipitate with ammonia solution",
+        "A white precipitate with sodium hydroxide solution",
+        "A colourless solution with dilute nitric acid",
+        "A yellow precipitate with potassium iodide solution"
+      ],
+      "answer": "D",
+      "explanation": "Pb²⁺ + 2I⁻ → PbI₂, which is yellow. Al³⁺ gives no precipitate with potassium iodide. Both ions give white precipitates with sodium hydroxide and ammonia solutions.",
+      "diagram": false
+    }
+  ]
+}

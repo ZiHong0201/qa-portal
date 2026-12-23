@@ -1,0 +1,681 @@
+{
+  "bot": "chemistry",
+  "chapter": "Form 4|5",
+  "questions": [
+    {
+      "id": "01",
+      "source": "f88f245e-f9d1-431e-8297-dce1675087d1",
+      "topic": "5.1 Basics of Compound Formation",
+      "question": "The proton numbers of four elements are given. Atoms of which element do not form chemical bonds?",
+      "choices": [
+        "Proton number 11",
+        "Proton number 8",
+        "Proton number 9",
+        "Proton number 10"
+      ],
+      "answer": "D",
+      "explanation": "An atom with proton number 10 has the electron arrangement 2.8. It already has a stable octet, so it does not need to donate, receive or share electrons.",
+      "diagram": false
+    },
+    {
+      "id": "02",
+      "source": "f88f245e-f9d1-431e-8297-dce1675087d1",
+      "topic": "5.1 Basics of Compound Formation",
+      "question": "An atom has the electron arrangement 2.8.2. How does it most easily achieve a stable octet electron arrangement?",
+      "choices": [
+        "By gaining two electrons",
+        "By sharing six electrons",
+        "By losing two electrons",
+        "By gaining six electrons"
+      ],
+      "answer": "C",
+      "explanation": "Losing the two valence electrons leaves 2.8, which is a stable octet. Losing two electrons is much easier than gaining six.",
+      "diagram": false
+    },
+    {
+      "id": "03",
+      "source": "2381c765-70dd-4231-b9be-2513e58f6237",
+      "topic": "5.1 Basics of Compound Formation",
+      "question": "An aluminium atom has proton number 13. How many protons and electrons are there in an aluminium ion, Al³⁺?",
+      "choices": [
+        "13 protons and 10 electrons",
+        "16 protons and 13 electrons",
+        "10 protons and 13 electrons",
+        "13 protons and 16 electrons"
+      ],
+      "answer": "A",
+      "explanation": "Forming an ion changes only the number of electrons. The atom loses 3 electrons: 13 − 3 = 10.",
+      "diagram": false
+    },
+    {
+      "id": "04",
+      "source": "64269de9-7fae-40a8-8fdd-1dad42b9e5eb",
+      "topic": "5.1 Basics of Compound Formation",
+      "question": "Which ion has the same electron arrangement as a neon atom? [Proton number: Ne = 10, Mg = 12, Cl = 17, K = 19, Ca = 20]",
+      "choices": [
+        "K⁺",
+        "Mg²⁺",
+        "Cl⁻",
+        "Ca²⁺"
+      ],
+      "answer": "B",
+      "explanation": "Neon is 2.8. Mg²⁺ has 12 − 2 = 10 electrons, arranged 2.8. The other three ions have 18 electrons (2.8.8), like argon.",
+      "diagram": false
+    },
+    {
+      "id": "05",
+      "source": "64269de9-7fae-40a8-8fdd-1dad42b9e5eb",
+      "topic": "5.2 Ionic Bond",
+      "question": "The diagram shows the electron arrangement of the ion R⁺. What is the proton number of element R?",
+      "choices": [
+        "9",
+        "10",
+        "12",
+        "11"
+      ],
+      "answer": "D",
+      "explanation": "The ion has 2 + 8 = 10 electrons. It was formed when the atom lost one electron, so the atom has 11 electrons and 11 protons.",
+      "diagram": true
+    },
+    {
+      "id": "06",
+      "source": "64269de9-7fae-40a8-8fdd-1dad42b9e5eb",
+      "topic": "5.2 Ionic Bond",
+      "question": "The diagram shows the electron arrangement of the ion R⁺. What is the formula of the compound formed between R⁺ ions and oxide ions, O²⁻?",
+      "choices": [
+        "RO",
+        "R₂O",
+        "RO₂",
+        "R₂O₃"
+      ],
+      "answer": "B",
+      "explanation": "Two R⁺ ions are needed to balance the charge of one O²⁻ ion: 2(+1) + (−2) = 0.",
+      "diagram": true
+    },
+    {
+      "id": "07",
+      "source": "00f06860-6e26-4efb-ab2c-41bd2b37d52d",
+      "topic": "5.2 Ionic Bond",
+      "question": "The diagram shows the electron arrangement of atom X. What happens when X reacts with oxygen? [Electron arrangement of oxygen atom: 2.6]",
+      "choices": [
+        "One X atom donates two electrons to one oxygen atom",
+        "One oxygen atom donates one electron to each of two X atoms",
+        "Two X atoms each donate one electron to one oxygen atom",
+        "One X atom shares one electron with one oxygen atom"
+      ],
+      "answer": "C",
+      "explanation": "Atom X is 2.8.1, so it donates one electron. An oxygen atom needs two electrons to achieve an octet, so two X atoms are needed and X₂O is formed.",
+      "diagram": true
+    },
+    {
+      "id": "08",
+      "source": "ebec952e-e9db-4801-8a83-d4ca441bff9a",
+      "topic": "5.2 Ionic Bond",
+      "question": "The diagram shows the electron arrangement of the ions in a compound formed between element X and element Y. What are the proton numbers of X and Y?",
+      "choices": [
+        "X = 12, Y = 17",
+        "X = 12, Y = 18",
+        "X = 10, Y = 18",
+        "X = 10, Y = 17"
+      ],
+      "answer": "A",
+      "explanation": "The X²⁺ ion has 10 electrons after losing 2, so atom X has 12 protons. Each Y⁻ ion has 18 electrons after gaining 1, so atom Y has 17 protons.",
+      "diagram": true
+    },
+    {
+      "id": "09",
+      "source": "ebec952e-e9db-4801-8a83-d4ca441bff9a",
+      "topic": "5.2 Ionic Bond",
+      "question": "The diagram shows the electron arrangement of the ions in a compound formed between element X and element Y. What does the cross in the outer shell of each Y ion represent?",
+      "choices": [
+        "An electron lost by atom Y",
+        "An electron received from atom X",
+        "An electron shared with atom X",
+        "An extra proton from atom X"
+      ],
+      "answer": "B",
+      "explanation": "Atom X has electrons drawn as crosses. It donates one electron to each of the two Y atoms, so each Y ion has one cross in its outer shell.",
+      "diagram": true
+    },
+    {
+      "id": "10",
+      "source": "a9c2bc0b-09c8-43ec-8f26-a1ed7737795b",
+      "topic": "5.2 Ionic Bond",
+      "question": "Atom J has the electron arrangement 2.8.3 and atom L has the electron arrangement 2.6. What is the formula of the ionic compound formed by J and L?",
+      "choices": [
+        "JL₃",
+        "J₃L₂",
+        "JL₂",
+        "J₂L₃"
+      ],
+      "answer": "D",
+      "explanation": "J forms J³⁺ and L forms L²⁻. The charges balance when there are two J³⁺ ions (+6) and three L²⁻ ions (−6).",
+      "diagram": false
+    },
+    {
+      "id": "11",
+      "source": "34c8a564-e41d-4ecb-a18d-61db9f218b8a",
+      "topic": "5.2 Ionic Bond",
+      "question": "A nitrogen atom has the electron arrangement 2.5. Which half-equation shows the formation of a nitride ion?",
+      "choices": [
+        "N → N³⁺ + 3e⁻",
+        "N + 5e⁻ → N⁵⁻",
+        "N + 3e⁻ → N³⁻",
+        "N → N⁵⁺ + 5e⁻"
+      ],
+      "answer": "C",
+      "explanation": "A nitrogen atom has five valence electrons. It gains three more to achieve a stable octet and becomes N³⁻.",
+      "diagram": false
+    },
+    {
+      "id": "12",
+      "source": "2a56888a-432e-468c-849a-423333bf6b48",
+      "topic": "5.2 Ionic Bond",
+      "question": "Which pair of elements forms an ionic compound? The numbers given are proton numbers.",
+      "choices": [
+        "19 and 9",
+        "7 and 1",
+        "8 and 16",
+        "6 and 17"
+      ],
+      "answer": "A",
+      "explanation": "Proton number 19 (2.8.8.1) is a metal and 9 (2.7) is a non-metal, so electrons are transferred. The other pairs are both non-metals, which share electrons.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "d2244caa-c77c-4da5-b6b8-ad866ac40736",
+      "topic": "5.2 Ionic Bond",
+      "question": "0.5 mol of magnesium atoms reacts completely with oxygen to form magnesium oxide. How many moles of electrons are transferred from magnesium to oxygen?",
+      "choices": [
+        "0.5 mol",
+        "0.25 mol",
+        "2.0 mol",
+        "1.0 mol"
+      ],
+      "answer": "D",
+      "explanation": "Mg → Mg²⁺ + 2e⁻. Each mole of magnesium atoms gives 2 mol of electrons, so 0.5 mol gives 0.5 × 2 = 1.0 mol.",
+      "diagram": false
+    },
+    {
+      "id": "14",
+      "source": "49e4bb83-7403-4351-9119-0a372310942b",
+      "topic": "5.2 Ionic Bond",
+      "question": "What holds the particles together in solid sodium fluoride?",
+      "choices": [
+        "Pairs of electrons shared between atoms",
+        "Weak forces between neutral molecules",
+        "Electrostatic forces between oppositely charged ions",
+        "Electrostatic forces between metal ions and free electrons"
+      ],
+      "answer": "C",
+      "explanation": "Sodium donates an electron to fluorine, giving Na⁺ and F⁻ ions. The strong electrostatic attraction between these ions is the ionic bond.",
+      "diagram": false
+    },
+    {
+      "id": "15",
+      "source": "933e9db0-a3d2-4ea6-98e2-7905bfcd82c0",
+      "topic": "5.3 Covalent Bond",
+      "question": "Two nitrogen atoms combine to form a nitrogen molecule, N₂. What is the total number of electrons shared between the two atoms? [Electron arrangement of nitrogen atom: 2.5]",
+      "choices": [
+        "6",
+        "10",
+        "3",
+        "2"
+      ],
+      "answer": "A",
+      "explanation": "Each nitrogen atom needs three more electrons, so each contributes three. The atoms share 6 electrons, which is three pairs: a triple bond.",
+      "diagram": false
+    },
+    {
+      "id": "16",
+      "source": "a5c5eb0a-67ef-4f79-9d71-095624d8746a",
+      "topic": "5.3 Covalent Bond",
+      "question": "Which statement describes the bonds in a carbon dioxide molecule, CO₂? [Electron arrangement: C = 2.4, O = 2.6]",
+      "choices": [
+        "Two single bonds",
+        "Two double bonds",
+        "One double bond only",
+        "Two triple bonds"
+      ],
+      "answer": "B",
+      "explanation": "The carbon atom shares two pairs of electrons with each oxygen atom, giving O=C=O. All three atoms achieve an octet.",
+      "diagram": false
+    },
+    {
+      "id": "17",
+      "source": "f5238dbd-35bf-4f0f-a64a-e45567bd864d",
+      "topic": "5.3 Covalent Bond",
+      "question": "The diagram shows the electron arrangement of a compound formed between atoms of P and Q. What are the proton numbers of P and Q?",
+      "choices": [
+        "P = 10, Q = 2",
+        "P = 7, Q = 2",
+        "P = 5, Q = 1",
+        "P = 7, Q = 1"
+      ],
+      "answer": "D",
+      "explanation": "The dots belong to P: 2 in the first shell and 5 in the second, so P has 7 electrons. Each Q atom contributes one electron, shown by a cross, so Q has 1 electron.",
+      "diagram": true
+    },
+    {
+      "id": "18",
+      "source": "f5238dbd-35bf-4f0f-a64a-e45567bd864d",
+      "topic": "5.3 Covalent Bond",
+      "question": "The diagram shows the electron arrangement of a compound formed between atoms of P and Q. How many shared pairs and lone pairs of electrons are there in the valence shell of P?",
+      "choices": [
+        "4 shared pairs and no lone pair",
+        "3 shared pairs and 1 lone pair",
+        "1 shared pair and 3 lone pairs",
+        "2 shared pairs and 2 lone pairs"
+      ],
+      "answer": "B",
+      "explanation": "P shares one pair with each of the three Q atoms. The remaining two dots are a lone pair that is not used in bonding.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "82731ea9-af99-4d3f-bcbf-676fc88df317",
+      "topic": "5.3 Covalent Bond",
+      "question": "Element E has the electron arrangement 2.4 and element D has the electron arrangement 2.8.7. What is the formula of the compound formed by E and D?",
+      "choices": [
+        "ED₄",
+        "E₄D",
+        "ED₂",
+        "ED"
+      ],
+      "answer": "A",
+      "explanation": "An atom of E needs four more electrons and an atom of D needs one. So one E atom shares one pair of electrons with each of four D atoms.",
+      "diagram": false
+    },
+    {
+      "id": "20",
+      "source": "97c0fa70-0c95-4a26-bb57-80f0be272678",
+      "topic": "5.3 Covalent Bond",
+      "question": "Which electron arrangements are achieved by the atoms in a water molecule?",
+      "choices": [
+        "Oxygen: duplet, hydrogen: duplet",
+        "Oxygen: octet, hydrogen: octet",
+        "Oxygen: octet, hydrogen: duplet",
+        "Oxygen: duplet, hydrogen: octet"
+      ],
+      "answer": "C",
+      "explanation": "Hydrogen has only one shell, which holds two electrons (duplet). By sharing with two hydrogen atoms, oxygen has eight valence electrons (octet).",
+      "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "933e9db0-a3d2-4ea6-98e2-7905bfcd82c0",
+      "topic": "5.3 Covalent Bond",
+      "question": "Which molecule contains single covalent bonds only?",
+      "choices": [
+        "CH₄",
+        "O₂",
+        "N₂",
+        "CO₂"
+      ],
+      "answer": "A",
+      "explanation": "In methane the carbon atom shares one pair of electrons with each hydrogen atom. CO₂ and O₂ have double bonds and N₂ has a triple bond.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "60c8ce77-9850-456b-935e-91ff5dd4116c",
+      "topic": "5.3 Covalent Bond",
+      "question": "The proton numbers of four elements are: W = 12, X = 6, Y = 8 and Z = 11. Which pair of elements forms a covalent compound?",
+      "choices": [
+        "W and Z",
+        "Y and Z",
+        "X and Y",
+        "W and Y"
+      ],
+      "answer": "C",
+      "explanation": "X (2.4) and Y (2.6) are both non-metals, so their atoms share electrons. W and Z are metals.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "f5238dbd-35bf-4f0f-a64a-e45567bd864d",
+      "topic": "5.3 Covalent Bond",
+      "question": "A covalent bond forms between two chlorine atoms, each with the electron arrangement 2.8.7. How does each atom achieve a stable octet?",
+      "choices": [
+        "Each atom contributes seven electrons to be shared",
+        "Each atom contributes one electron to a shared pair",
+        "One atom donates one electron to the other atom",
+        "One atom provides both electrons in the shared pair"
+      ],
+      "answer": "B",
+      "explanation": "Each chlorine atom needs one more electron, so each contributes one electron and the pair is shared. This gives a single covalent bond, Cl–Cl.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "98db21cf-ba2b-40fb-9dbc-ed834bdbca49",
+      "topic": "5.4 Hydrogen Bond",
+      "question": "The diagram shows three water molecules. How many hydrogen bonds are shown?",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "2"
+      ],
+      "answer": "D",
+      "explanation": "Hydrogen bonds are the dotted lines between the H atom of one molecule and the O atom of another. There are two. The six solid lines inside the molecules are covalent bonds.",
+      "diagram": true
+    },
+    {
+      "id": "25",
+      "source": "98db21cf-ba2b-40fb-9dbc-ed834bdbca49",
+      "topic": "5.4 Hydrogen Bond",
+      "question": "The diagram shows bond P and bond Q in water. What happens to the bonds when liquid water boils?",
+      "choices": [
+        "Bond P is broken but bond Q is not overcome",
+        "Bond P and bond Q are both broken",
+        "Bond P and bond Q are both unchanged",
+        "Bond Q is overcome but bond P is not broken"
+      ],
+      "answer": "D",
+      "explanation": "Boiling separates whole water molecules from one another, so only the hydrogen bonds (Q) are overcome. The covalent bonds (P) stay, because steam is still H₂O.",
+      "diagram": true
+    },
+    {
+      "id": "26",
+      "source": "10085465-4c69-4581-b745-312c42bd9181",
+      "topic": "5.4 Hydrogen Bond",
+      "question": "Molecules of which substance can form hydrogen bonds with one another?",
+      "choices": [
+        "HF",
+        "CH₄",
+        "HI",
+        "H₂"
+      ],
+      "answer": "A",
+      "explanation": "A hydrogen bond forms when hydrogen is bonded to a very electronegative atom: fluorine, oxygen or nitrogen.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "10085465-4c69-4581-b745-312c42bd9181",
+      "topic": "5.4 Hydrogen Bond",
+      "question": "Dry pages of a book do not stick together, but wet pages do. What causes the wet pages to stick together?",
+      "choices": [
+        "Ionic bonds between water and cellulose molecules",
+        "Hydrogen bonds between water and cellulose molecules",
+        "Covalent bonds formed between two cellulose molecules",
+        "Metallic bonds formed between two water molecules"
+      ],
+      "answer": "B",
+      "explanation": "Cellulose in paper has –OH groups. Water molecules form hydrogen bonds with the cellulose on both pages and hold them together.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "e22650e6-4aa2-4348-9608-ec2e9d1e31fc",
+      "topic": "5.4 Hydrogen Bond",
+      "question": "The boiling point of water, H₂O, is 100 °C but the boiling point of hydrogen sulphide, H₂S, is about −60 °C. Which statement explains the difference?",
+      "choices": [
+        "Covalent bonds in water molecules break when it boils",
+        "Ionic bonds are present between water molecules",
+        "Hydrogen bonds are present between water molecules",
+        "Water molecules are larger than hydrogen sulphide molecules"
+      ],
+      "answer": "C",
+      "explanation": "Extra heat is needed to overcome the hydrogen bonds between water molecules. H₂S molecules are larger, but they are held only by weak Van der Waals forces.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "e22650e6-4aa2-4348-9608-ec2e9d1e31fc",
+      "topic": "5.4 Hydrogen Bond",
+      "question": "Ethanol, C₂H₅OH, is a covalent compound that dissolves well in water. What is the reason?",
+      "choices": [
+        "It has a lower boiling point than water",
+        "It reacts with water to form a salt",
+        "It breaks into ions when it is added to water",
+        "It forms hydrogen bonds with water molecules"
+      ],
+      "answer": "D",
+      "explanation": "The –OH group in ethanol forms hydrogen bonds with water molecules. Ethanol does not form ions in water.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "3e7f78c4-c658-40a5-b607-3e9b8a103efe",
+      "topic": "5.5 Dative Bond",
+      "question": "The diagram shows the formation of a type of bond. Which atom provides the pair of electrons for the new bond?",
+      "choices": [
+        "Boron",
+        "Nitrogen",
+        "Hydrogen",
+        "Fluorine"
+      ],
+      "answer": "B",
+      "explanation": "The nitrogen atom has a lone pair of electrons, shown as two dots. Both electrons in the dative bond come from nitrogen.",
+      "diagram": true
+    },
+    {
+      "id": "31",
+      "source": "3e7f78c4-c658-40a5-b607-3e9b8a103efe",
+      "topic": "5.5 Dative Bond",
+      "question": "The diagram shows the formation of a bond between N and B. Before the reaction, the boron atom has six electrons in its valence shell. How many electrons are in its valence shell after the bond is formed?",
+      "choices": [
+        "8",
+        "5",
+        "10",
+        "7"
+      ],
+      "answer": "A",
+      "explanation": "The nitrogen atom provides a pair of electrons for the empty orbital of boron: 6 + 2 = 8. Boron now has a stable octet.",
+      "diagram": true
+    },
+    {
+      "id": "32",
+      "source": "d13e3195-4f21-4e32-9168-ab52606d092a",
+      "topic": "5.5 Dative Bond",
+      "question": "An ammonia molecule forms a dative bond with a hydrogen ion, H⁺, to give an ammonium ion, NH₄⁺. Why can the hydrogen ion accept a pair of electrons?",
+      "choices": [
+        "It has one unpaired electron",
+        "Its electron shell is full",
+        "Its electron shell is empty",
+        "It has a lone pair of electrons"
+      ],
+      "answer": "C",
+      "explanation": "A hydrogen atom loses its only electron to become H⁺, so its shell is empty and can hold the lone pair from nitrogen.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "bf68b31b-1dec-4019-a1e6-492aa6482972",
+      "topic": "5.5 Dative Bond",
+      "question": "Which statement is correct about the bonds in one hydroxonium ion, H₃O⁺?",
+      "choices": [
+        "It has three bonds and one of them is a dative bond",
+        "It has two covalent bonds and one ionic bond",
+        "It has three bonds and all of them are dative bonds",
+        "It has two covalent bonds and one hydrogen bond"
+      ],
+      "answer": "A",
+      "explanation": "Two O–H bonds are already in the water molecule. The third forms when oxygen shares its lone pair with an H⁺ ion, which is a dative bond.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "ae1c69c1-8cf1-4b9a-a767-e318dc67e77f",
+      "topic": "5.6 Metallic Bond",
+      "question": "Which statement describes the metallic bond?",
+      "choices": [
+        "Sharing of a pair of electrons between two metal atoms",
+        "Attraction between positive metal ions and delocalised electrons",
+        "Attraction between neutral metal atoms and neutral molecules",
+        "Attraction between positive metal ions and negative non-metal ions"
+      ],
+      "answer": "B",
+      "explanation": "Metal atoms release their valence electrons to form a sea of electrons. The electrostatic attraction between this sea and the positive metal ions is the metallic bond.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "615c1882-8d3f-4dc6-88cc-47a9d1c80ae8",
+      "topic": "5.6 Metallic Bond",
+      "question": "The diagram shows a circuit in which a zinc plate allows the bulb to light up. The zinc plate is replaced by other solids, one at a time. Which solid also allows the bulb to light up?",
+      "choices": [
+        "Naphthalene block",
+        "Lump of sulphur",
+        "Copper strip",
+        "Rock salt crystal"
+      ],
+      "answer": "C",
+      "explanation": "Copper is a metal with delocalised electrons that carry charge. Sulphur and naphthalene are made of molecules, and the ions in solid rock salt cannot move.",
+      "diagram": true
+    },
+    {
+      "id": "36",
+      "source": "615c1882-8d3f-4dc6-88cc-47a9d1c80ae8",
+      "topic": "5.6 Metallic Bond",
+      "question": "How is the sea of electrons in a metal formed?",
+      "choices": [
+        "Electrons are transferred from one metal atom to another",
+        "Negative ions in the metal release extra electrons",
+        "Electrons in the inner shells of the atoms are shared",
+        "Valence electrons leave the atoms and move freely"
+      ],
+      "answer": "D",
+      "explanation": "The valence electrons of metal atoms are easily donated and become delocalised, leaving positive metal ions in fixed positions.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "615c1882-8d3f-4dc6-88cc-47a9d1c80ae8",
+      "topic": "5.6 Metallic Bond",
+      "question": "In a metal, the atoms release their valence electrons to form a sea of electrons. An atom of which metal releases the most electrons? [Proton number: Na = 11, Mg = 12, Al = 13, K = 19]",
+      "choices": [
+        "Magnesium",
+        "Sodium",
+        "Aluminium",
+        "Potassium"
+      ],
+      "answer": "C",
+      "explanation": "Aluminium (2.8.3) has three valence electrons, magnesium has two, and sodium and potassium have one each.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "dfcfc7fe-151f-4664-b25a-bc1d9c97bd27",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "The diagram shows a paint brush placed in two different solvents. What can be inferred about the paint?",
+      "choices": [
+        "It is a covalent compound",
+        "It is a metallic element",
+        "It is a soluble salt",
+        "It is an ionic compound"
+      ],
+      "answer": "A",
+      "explanation": "The paint dissolves in propanone, an organic solvent, but not in water. Covalent compounds usually dissolve in organic solvents, while many ionic compounds dissolve in water.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "d7c52832-d695-4e12-a6ac-79718e73555f",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "Substance X melts at 772 °C and boils at 1935 °C. It conducts electricity when molten but not when solid. What is substance X?",
+      "choices": [
+        "Tetrachloromethane",
+        "Naphthalene",
+        "Glucose",
+        "Calcium chloride"
+      ],
+      "answer": "D",
+      "explanation": "High melting and boiling points and conductivity only when molten (or in water) are properties of an ionic compound. The other three are covalent compounds.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "59e56c96-55db-4dd9-aac9-c13cee648fd7",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "Why does solid magnesium chloride not conduct electricity?",
+      "choices": [
+        "It contains no charged particles",
+        "Its ions are held in fixed positions",
+        "It is made up of neutral molecules",
+        "Its electrons are shared between atoms"
+      ],
+      "answer": "B",
+      "explanation": "Solid magnesium chloride contains Mg²⁺ and Cl⁻ ions, but strong ionic bonds hold them in a lattice. They can only move when the solid is melted or dissolved in water.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "d7c52832-d695-4e12-a6ac-79718e73555f",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "Naphthalene has a low melting point of about 80 °C. Which statement explains this?",
+      "choices": [
+        "The ionic bonds in the solid are weak",
+        "The covalent bonds in its molecules are weak",
+        "The forces between its molecules are weak",
+        "The atoms in its molecules are very small"
+      ],
+      "answer": "C",
+      "explanation": "Naphthalene is made of simple molecules with weak Van der Waals forces between them. The covalent bonds inside the molecules are strong and do not break on melting.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "e6ec0f7c-7fc5-4dbc-8d7d-286a08d121fb",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "Silicon dioxide is a covalent compound, but it melts at about 1700 °C. What is the reason?",
+      "choices": [
+        "It contains positive and negative ions in a giant lattice",
+        "It contains delocalised electrons that hold heat energy",
+        "Strong hydrogen bonds join its small molecules together",
+        "Strong covalent bonds join all its atoms in a giant structure"
+      ],
+      "answer": "D",
+      "explanation": "Silicon dioxide has a giant molecular structure. Many strong covalent bonds must be broken to melt it, unlike in a simple molecular substance.",
+      "diagram": false
+    },
+    {
+      "id": "43",
+      "source": "5ba1284b-2ec2-4f78-b5d0-5eded6206bea",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "A solid mixture contains sodium chloride and naphthalene. What is the best way to separate them?",
+      "choices": [
+        "Add water, stir and filter the mixture",
+        "Add water, stir and boil the mixture until dry",
+        "Add propanone, stir and evaporate the mixture",
+        "Pass a magnet slowly over the dry mixture"
+      ],
+      "answer": "A",
+      "explanation": "Sodium chloride is ionic and dissolves in water, while naphthalene is covalent and does not. Filtering leaves naphthalene as the residue.",
+      "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "59e56c96-55db-4dd9-aac9-c13cee648fd7",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "Substance T melts at −23 °C, boils at 77 °C and does not dissolve in water. What are its physical state at 27 °C and its most likely type of compound?",
+      "choices": [
+        "Gas, covalent compound",
+        "Liquid, covalent compound",
+        "Liquid, ionic compound",
+        "Solid, ionic compound"
+      ],
+      "answer": "B",
+      "explanation": "27 °C is between the melting point and the boiling point, so T is a liquid. Low melting and boiling points show that it is a simple covalent compound.",
+      "diagram": false
+    },
+    {
+      "id": "45",
+      "source": "5ba1284b-2ec2-4f78-b5d0-5eded6206bea",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "A bulb does not light up when carbon electrodes are dipped into glucose solution. What is the reason?",
+      "choices": [
+        "Glucose exists as neutral molecules in water",
+        "Glucose reacts with the carbon electrodes",
+        "Glucose ions are held in fixed positions in water",
+        "Glucose does not dissolve completely in water"
+      ],
+      "answer": "A",
+      "explanation": "Glucose is a covalent compound that dissolves as neutral molecules. There are no freely moving ions to carry charge.",
+      "diagram": false
+    }
+  ]
+}
