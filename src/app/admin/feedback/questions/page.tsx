@@ -65,6 +65,11 @@ export default async function FeedbackQuestionsPage({
         it here; deleting removes it. Either way, answers already given stay on their messages. The message question can
         be reworded but not removed, since it is the text a testimonial quotes.
       </p>
+      <p className="-mt-4 mb-6 text-sm text-gray-500">
+        Every centre shares these questions. Write <code className="rounded bg-gray-100 px-1">{"{teacher}"}</code> where
+        the teacher goes: Mr Tan&apos;s students read &ldquo;Mr Tan&rdquo;, YH Ideal Academy&apos;s read &ldquo;your
+        teacher&rdquo;, and both read 老师 in Chinese.
+      </p>
 
       <ol className="flex flex-col gap-3">
         {questions.map((q, i) => {

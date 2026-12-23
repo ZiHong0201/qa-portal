@@ -11,11 +11,12 @@ import { BRANDS } from "@/lib/brand";
 import { getLoginPageContent } from "@/lib/announcements.server";
 import { LoginAnnouncements } from "@/components/login-announcements";
 import { LoginImages } from "@/components/login-images";
+import { MrTanShell } from "@/app/mrtan/mrtan-shell";
 
 /**
  * Mr Tan's login page, at /mrtan, its staff login at /mrtan/admin, and the
- * payment site's at /login. (YH Ideal's, at /yhidealacademy, is its own
- * design.)
+ * payment site's at /login. Mr Tan's two use MrTanShell, the same split
+ * layout as YH Ideal's (YhShell); the payment site keeps the bubbles below.
  */
 export async function LoginScreen({
   callbackUrl,
@@ -37,6 +38,29 @@ export async function LoginScreen({
   const { notices, images } =
     onPaymentSite || staff ? { notices: [], images: [] } : await getLoginPageContent("mrtan");
   const hasImages = images.length > 0;
+
+  if (!onPaymentSite) {
+    return (
+      <MrTanShell
+        lang={lang}
+        heading={t.logIn}
+        intro={staff ? "Staff login, for admins and teachers." : t.loginTagline}
+        showLanguage={!staff}
+        images={images}
+      >
+        <LoginAnnouncements announcements={notices} title={t.announcement} className="mb-5" />
+        <LoginForm callbackUrl={callbackUrl} lang={lang} />
+        {!staff && (
+          <p className="mt-5 text-center text-sm text-slate-600">
+            {t.noAccount}{" "}
+            <Link href={requestHref} className="font-medium text-sky-700 hover:underline">
+              {t.requestOne}
+            </Link>
+          </p>
+        )}
+      </MrTanShell>
+    );
+  }
 
   return (
     // Pinned to the viewport: h-dvh with overflow-hidden, so there is nothing

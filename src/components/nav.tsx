@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { SantaHat } from "@/components/santa-hat";
+import { CHRISTMAS_2026, inSeason } from "@/lib/seasons";
 import { auth, signOut } from "@/auth";
 import { getStudentNav } from "@/lib/points";
 import { canManageRecordings } from "@/lib/recordings.server";
@@ -11,6 +13,7 @@ import { BRANDS, hasIntroTour } from "@/lib/brand";
 import { brandForCentreId, brandForParent, brandForStaff, staffLoginPath } from "@/lib/brand.server";
 import { currentVisibleStudentsWhere, isSuperAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
+import { ReplyChip } from "@/components/feedback-reply-badge";
 import { MarkedChip } from "@/components/marked-badge";
 import { viewerBase } from "@/lib/front-door.server";
 import { getTheme } from "@/lib/theme.server";
@@ -88,6 +91,8 @@ export async function Nav() {
   let streak = 0;
   // A student's marked answers they have not opened yet: the red chip.
   let newMarks = 0;
+  // Feedback the teacher has replied to since the student last looked: the 💬 chip.
+  let newReplies = 0;
   // A student's pages in their three menus; null for staff and parents,
   // who keep the plain row of links.
   let groups: StudentNavGroup[] | null = null;
@@ -123,6 +128,7 @@ export async function Nav() {
     balance = nav.balance.balance;
     streak = nav.checkInStreak;
     newMarks = nav.newMarks;
+    newReplies = nav.newReplies;
     brand = await brandForCentreId(nav.centreId);
     groups = studentNavGroups(t, base, nav);
     tour = hasIntroTour(brand);
@@ -221,8 +227,19 @@ export async function Nav() {
         {groups && newMarks > 0 && (
           <MarkedChip count={newMarks} href={`${base}/dashboard/marked`} className="ml-auto md:hidden" />
         )}
+        {groups && newReplies > 0 && (
+          <ReplyChip
+            count={newReplies}
+            href={`${base}/dashboard/feedback`}
+            brand={brand.key}
+            className={`md:hidden ${newMarks > 0 ? "" : "ml-auto"}`}
+          />
+        )}
         {balance !== null && (
-          <ThemeToggle initial={theme} className={`md:hidden ${groups && newMarks > 0 ? "" : "ml-auto"}`} />
+          <ThemeToggle
+            initial={theme}
+            className={`md:hidden ${groups && (newMarks > 0 || newReplies > 0) ? "" : "ml-auto"}`}
+          />
         )}
         {/* Phone: the language switch sits at the right end of the bar. */}
         {!isStaff && <LanguageToggle className={`md:hidden ${balance === null ? "ml-auto" : ""}`} />}
@@ -247,11 +264,16 @@ export async function Nav() {
             </div>
             <div className="ml-auto hidden items-center gap-2 md:flex">
               <MarkedChip count={newMarks} href={`${base}/dashboard/marked`} />
+              <ReplyChip count={newReplies} href={`${base}/dashboard/feedback`} brand={brand.key} />
               <StreakChip days={streak} />
               <span
                 data-tour="points"
-                className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-sm font-semibold whitespace-nowrap text-amber-800 ring-1 ring-amber-100"
+                className="relative inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-sm font-semibold whitespace-nowrap text-amber-800 ring-1 ring-amber-100"
               >
+                {/* Over Christmas (lib/seasons) the coin wears a Santa hat. */}
+                {inSeason(CHRISTMAS_2026) && (
+                  <SantaHat id="coin-hat" className="absolute -top-4 -left-2 w-[30px] -rotate-[22deg]" />
+                )}
                 <span aria-hidden>🪙</span>
                 {(balance ?? 0).toLocaleString()}
                 <span className="sr-only">{t.points}</span>

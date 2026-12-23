@@ -1,5 +1,7 @@
 import { defineText } from "@/lib/i18n";
-import { FEEDBACK_CLOSED_ERROR } from "@/lib/feedback";
+import { FEEDBACK_CLOSED_ERROR, withTeacher } from "@/lib/feedback";
+import type { BrandKey } from "@/lib/brand";
+import type { UiLang } from "@/lib/i18n";
 
 // The student's feedback page (/dashboard/feedback): the form, the list of
 // what they have sent, and the messages sending can come back with.
@@ -8,35 +10,46 @@ import { FEEDBACK_CLOSED_ERROR } from "@/lib/feedback";
 // website and the admin's export print, so it stays as stored in both
 // languages - only the words around it are translated here. The questions
 // themselves are the admin's, worded in both languages on each question.
+//
+// {teacher}, {Teacher} and {website} are filled in for the student's brand by
+// feedbackTextFor: Mr Tan's students read 'Mr Tan', YH Ideal Academy's
+// 'your teacher'. Read the text through it, not straight from feedbackText.
 
 export const feedbackText = defineText({
   en: {
     title: "Feedback",
-    intro: "Got an idea, a suggestion, or something to say about the classes or this portal? Tell Mr Tan here.",
+    intro: "Got an idea, a suggestion, or something to say about the classes or this portal? Tell {teacher} here.",
     closed: FEEDBACK_CLOSED_ERROR,
     sentHeading: "What you've sent",
     nothingYet: "Nothing yet.",
-    readByTeacher: "Read by Mr Tan",
-    wouldRecommend: "Would recommend Mr Tan",
-    wouldNotRecommend: "Would not recommend Mr Tan",
+    readByTeacher: "Read by {teacher}",
+    wouldRecommend: "Would recommend {teacher}",
+    wouldNotRecommend: "Would not recommend {teacher}",
     mayBeQuoted: (credit: string) => `May be quoted on the website as “${credit}”`,
-    notForWebsite: "Not for the website",
+    notForWebsite: "Private, only {teacher} reads it",
+    status: { SEEN: "Seen", TRYING: "Will try", DONE: "Done" },
+    replied: (date: string) => `{Teacher} replied · ${date}`,
+    newReplies: (n: number) =>
+      n === 1 ? "{Teacher} replied to your feedback" : `{Teacher} replied to ${n} of your messages`,
+    seeReply: "See the reply",
 
     optional: "(optional)",
     starsLabel: (n: number) => `${n} star${n === 1 ? "" : "s"}`,
     yes: "Yes",
     no: "No",
+    howShare: "Can we share this?",
+    keepPrivate: "Keep it private",
+    keepPrivateNote: "only {teacher} reads it",
+    partName: "Share it with my name partly hidden",
+    dontName: "Share it, don't name me",
     quoteNotice:
-      "Mr Tan may share messages on his website, which anyone can read. Choose below how you'd like to be named. Changed your mind? Press \"Don't quote this\" next to the message on this page.",
-    howName: "How should we name you?",
-    partName: "My name, partly hidden",
-    dontName: "Don't name me",
+      "A shared message may go on {website}, which anyone can read. Changed your mind later? Press \"Don't quote this\" next to the message on this page.",
     shownAs: "It would be shown as:",
     send: "Send",
     sending: "Sending…",
     limitReached: "You've sent the most for today. Thank you! Come back tomorrow.",
     canSendMore: (n: number) => `You can send ${n} more today.`,
-    stopConfirm: "Stop Mr Tan quoting this message? You can't turn it back on for this one.",
+    stopConfirm: "Stop {teacher} quoting this message? You can't turn it back on for this one.",
     saving: "Saving…",
     dontQuote: "Don't quote this",
 
@@ -55,34 +68,41 @@ export const feedbackText = defineText({
     typeShortName: "Type the name you'd like shown.",
     dailyLimit: (n: number) =>
       `You've sent ${n} messages in the last 24 hours. Thank you! Please send the next one tomorrow.`,
-    sent: "Sent - thank you! Mr Tan reads every message.",
+    sent: "Sent - thank you! {Teacher} reads every message.",
+    sentPrivate: "Sent - thank you! Only {teacher} will read it.",
   },
   zh: {
     title: "意见反馈",
-    intro: "对课堂或这个平台有什么想法或建议？有什么话想告诉老师的，欢迎在这里留下！",
+    intro: "对课堂或这个平台有什么想法或建议？有什么话想告诉{teacher}的，欢迎在这里留下！",
     closed: "意见反馈暂时关闭，请稍后再来看看。",
     sentHeading: "你发送过的",
     nothingYet: "还没有。",
-    readByTeacher: "老师已读",
-    wouldRecommend: "会推荐 Mr Tan",
-    wouldNotRecommend: "不会推荐 Mr Tan",
+    readByTeacher: "{teacher}已读",
+    wouldRecommend: "会推荐{teacher}",
+    wouldNotRecommend: "不会推荐{teacher}",
     mayBeQuoted: (credit: string) => `可在网站上引用，署名为“${credit}”`,
-    notForWebsite: "不公开到网站",
+    notForWebsite: "私密，只有{teacher}会看",
+    status: { SEEN: "已看", TRYING: "会尝试", DONE: "已完成" },
+    replied: (date: string) => `{Teacher}回复了 · ${date}`,
+    newReplies: (n: number) => (n === 1 ? "{teacher}回复了你的反馈" : `{teacher}回复了你的 ${n} 条留言`),
+    seeReply: "看看回复",
 
     optional: "（可选）",
     starsLabel: (n: number) => `${n} 星`,
     yes: "是",
     no: "否",
-    quoteNotice: "老师可能会把留言分享在他的网站上，网站是公开的，任何人都看得到。请在下面选择要怎么署名。改变主意了？在这个页面按留言旁边的“不要引用”就可以。",
-    howName: "要怎么署名？",
-    partName: "我的名字（部分隐藏）",
-    dontName: "不要署名",
+    howShare: "可以分享这条留言吗？",
+    keepPrivate: "保持私密",
+    keepPrivateNote: "只有{teacher}会看",
+    partName: "分享，名字部分隐藏",
+    dontName: "分享，不要署名",
+    quoteNotice: "分享的留言可能会放在{website}上，网站是公开的，任何人都看得到。之后改变主意了？在这个页面按留言旁边的“不要引用”就可以。",
     shownAs: "会显示为：",
     send: "发送",
     sending: "正在发送…",
     limitReached: "今天已经发送到上限了，谢谢你！明天再来吧。",
     canSendMore: (n: number) => `今天还可以发送 ${n} 条。`,
-    stopConfirm: "确定不让老师引用这条留言吗？这条留言之后不能再开启引用。",
+    stopConfirm: "确定不让{teacher}引用这条留言吗？这条留言之后不能再开启引用。",
     saving: "正在保存…",
     dontQuote: "不要引用",
 
@@ -99,6 +119,34 @@ export const feedbackText = defineText({
     chooseCredit: "请选择要怎么署名。",
     typeShortName: "请输入要显示的名字。",
     dailyLimit: (n: number) => `你在过去 24 小时内已经发送了 ${n} 条留言，谢谢你！下一条请明天再发送。`,
-    sent: "已发送，谢谢你！每一条留言老师都会看。",
+    sent: "已发送，谢谢你！每一条留言{teacher}都会看。",
+    sentPrivate: "已发送，谢谢你！只有{teacher}会看到。",
   },
 });
+
+type FeedbackText = (typeof feedbackText)["en"];
+
+/** Fills {teacher}, {Teacher} and {website} in a string, a function's result, or each value of an object. */
+function fill<T>(v: T, lang: UiLang, brand: BrandKey): T {
+  if (typeof v === "string") return withTeacher(v, lang, brand) as T;
+  if (typeof v === "function") {
+    return ((...args: unknown[]) => fill((v as (...a: unknown[]) => unknown)(...args), lang, brand)) as T;
+  }
+  if (v && typeof v === "object") {
+    return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, fill(x, lang, brand)])) as T;
+  }
+  return v;
+}
+
+const filled = new Map<string, FeedbackText>();
+
+/** The feedback page's text in this language, worded for this brand's students. */
+export function feedbackTextFor(lang: UiLang, brand: BrandKey): FeedbackText {
+  const key = `${lang}:${brand}`;
+  let t = filled.get(key);
+  if (!t) {
+    t = fill(feedbackText[lang], lang, brand);
+    filled.set(key, t);
+  }
+  return t;
+}

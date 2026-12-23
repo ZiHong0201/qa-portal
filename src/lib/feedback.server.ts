@@ -8,17 +8,21 @@ import {
   FEEDBACK_ENABLED_KEY,
   FEEDBACK_PER_DAY,
   MAX_MESSAGE,
+  MAX_REPLY,
   MAX_SHORT_ANSWER,
   MAX_SHORT_NAME,
   MIN_MESSAGE,
   creditLine,
   inLang,
   parseChoices,
+  withTeacher,
+  type FeedbackStatus,
   type Testimonial,
 } from "@/lib/feedback";
+import type { BrandKey } from "@/lib/brand";
 import { formQuestions } from "@/lib/feedback-questions.server";
 import type { UiLang } from "@/lib/i18n";
-import { feedbackText } from "@/lib/text/feedback";
+import { feedbackText, feedbackTextFor } from "@/lib/text/feedback";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -66,8 +70,9 @@ export async function setFeedbackEnabled(enabled: boolean): Promise<void> {
  * form was loaded are ignored; one added since is checked like any other,
  * so a required question the student never saw sends them back to fill it in.
  *
- * Errors are in `lang`, English unless told otherwise. The stored credit line
- * and answers are not: the website prints them, and the admin reads English.
+ * Errors are in `lang`, English unless told otherwise, and name the teacher
+ * the way the student's `brand` does. The stored credit line and answers are
+ * not translated: the website prints them, and the admin reads English.
  */
 export async function sendFeedback(
   studentId: string,
@@ -77,9 +82,10 @@ export async function sendFeedback(
     credit: unknown;
     shortName: unknown;
   },
-  lang: UiLang = "en"
+  lang: UiLang = "en",
+  brand: BrandKey = "mrtan"
 ): Promise<Result> {
-  const t = feedbackText[lang];
+  const t = feedbackTextFor(lang, brand);
   const parsed = creditSchemas[lang].safeParse({
     mayQuote: input.mayQuote,
     credit: input.mayQuote ? (input.credit ?? null) : null,
@@ -110,7 +116,7 @@ export async function sendFeedback(
   const answers: { questionId: string; label: string; value: string; order: number }[] = [];
 
   for (const [order, q] of questions.entries()) {
-    const label = inLang(q.labelEn, q.labelZh, lang);
+    const label = withTeacher(inLang(q.labelEn, q.labelZh, lang), lang, brand);
     const raw = input.answers[q.id];
     const given = typeof raw === "string" ? raw.trim() : "";
     if (!given) {
@@ -140,7 +146,9 @@ export async function sendFeedback(
     if (q.role === "QUOTE") message = value;
     else if (q.role === "RATING") rating = Number(value);
     else if (q.role === "RECOMMEND") wouldRecommend = value === "yes";
-    else answers.push({ questionId: q.id, label: q.labelEn, value, order });
+    // Kept as the student read it, teacher and all, so it still reads right
+    // once the question is reworded or gone.
+    else answers.push({ questionId: q.id, label: withTeacher(q.labelEn, "en", brand), value, order });
   }
 
   await prisma.feedback.create({
@@ -157,7 +165,7 @@ export async function sendFeedback(
       answers: { create: answers },
     },
   });
-  return { success: t.sent };
+  return { success: mayQuote ? t.sent : t.sentPrivate };
 }
 
 /**
@@ -195,8 +203,24 @@ export function myFeedback(studentId: string) {
       mayQuote: true,
       creditLine: true,
       readAt: true,
+      status: true,
+      reply: true,
+      repliedAt: true,
+      replyUnseen: true,
       createdAt: true,
     },
+  });
+}
+
+/**
+ * The student has seen the teacher's replies on these messages: clears the
+ * 💬 chip. Scoped to their own rows, like withdrawQuote.
+ */
+export async function markRepliesSeen(studentId: string, feedbackIds: string[]): Promise<void> {
+  if (feedbackIds.length === 0) return;
+  await prisma.feedback.updateMany({
+    where: { studentId, id: { in: feedbackIds }, replyUnseen: true },
+    data: { replyUnseen: false },
   });
 }
 
@@ -216,10 +240,14 @@ export async function withdrawQuote(studentId: string, feedbackId: string): Prom
 
 // ---- the admin's side ---------------------------------------------------------
 
-export type FeedbackView = "inbox" | "starred" | "archived";
+export type FeedbackView = "inbox" | "waiting" | "starred" | "archived";
 
 export type FeedbackFilter = {
   view: FeedbackView;
+  /** A centre's id, "none" for students without one, or null for every centre. */
+  centre: string | null;
+  /** Words to find in the message, the student's name, an answer or the reply. */
+  search: string;
   /** Only messages that gave this answer to a multiple-choice question. */
   answer: { questionId: string; value: string } | null;
   /** true: only those the student allowed quoting; false: only those they didn't. */
@@ -232,29 +260,57 @@ export type FeedbackFilter = {
  * students', or every message for the super admin.
  */
 
-export function listFeedback(filter: FeedbackFilter, scope: Prisma.FeedbackWhereInput = {}) {
-  const where: Prisma.FeedbackWhereInput = {
-    ...scope,
-    archivedAt: filter.view === "archived" ? { not: null } : null,
-    ...(filter.view === "starred" ? { starredAt: { not: null } } : {}),
-    ...(filter.answer ? { answers: { some: filter.answer } } : {}),
-    ...(filter.quote !== null ? { mayQuote: filter.quote } : {}),
-  };
-  return prisma.feedback.findMany({
-    where,
+/** Not archived, and no reply or status yet: what the teacher still owes an answer. */
+const WAITING: Prisma.FeedbackWhereInput = { archivedAt: null, reply: null, status: null };
+
+/** How many messages a page of the admin's list shows; "Show more" adds this many again. */
+export const FEEDBACK_PAGE = 100;
+
+/**
+ * The admin's list, newest first. `pages` of FEEDBACK_PAGE each; `more` says
+ * whether anything older is left beyond them.
+ */
+export async function listFeedback(filter: FeedbackFilter, scope: Prisma.FeedbackWhereInput = {}, pages = 1) {
+  const search = filter.search.trim();
+  // Each condition its own entry: the scope and the centre filter both work
+  // through `student`, and spread into one object the second would replace
+  // the first.
+  const and: Prisma.FeedbackWhereInput[] = [scope];
+  if (filter.view === "waiting") and.push(WAITING);
+  else and.push({ archivedAt: filter.view === "archived" ? { not: null } : null });
+  if (filter.view === "starred") and.push({ starredAt: { not: null } });
+  if (filter.answer) and.push({ answers: { some: filter.answer } });
+  if (filter.quote !== null) and.push({ mayQuote: filter.quote });
+  if (filter.centre === "none") and.push({ student: { centreId: null } });
+  else if (filter.centre) and.push({ student: { centreId: filter.centre } });
+  if (search) {
+    and.push({
+      OR: [
+        { message: { contains: search } },
+        { studentName: { contains: search } },
+        { reply: { contains: search } },
+        { answers: { some: { value: { contains: search } } } },
+      ],
+    });
+  }
+  const take = FEEDBACK_PAGE * Math.max(1, pages);
+  const rows = await prisma.feedback.findMany({
+    where: { AND: and },
     orderBy: { createdAt: "desc" },
-    take: 200,
+    take: take + 1,
     include: {
       answers: {
         orderBy: { order: "asc" },
         select: { label: true, value: true, question: { select: { type: true } } },
       },
+      student: { select: { centre: { select: { id: true, name: true } } } },
     },
   });
+  return { items: rows.slice(0, take), more: rows.length > take };
 }
 
 /**
- * The star average and how many would recommend Mr Tan, over every message
+ * The star average and how many would recommend the teacher, over every message
  * that answered - archived ones too, since archiving only tidies the inbox.
  * Counted per message, not per student, so one student's three messages
  * count three times.
@@ -266,6 +322,67 @@ export async function ratingSummary(scope: Prisma.FeedbackWhereInput = {}) {
     prisma.feedback.count({ where: { ...scope, wouldRecommend: { not: null } } }),
   ]);
   return { average: stars._avg.rating, ratings: stars._count.rating, recommendYes: yes, recommendAnswered: answered };
+}
+
+/** Midnight on the 1st of this month and last, in Malaysia, as instants. */
+function monthStarts(now = new Date()): { thisMonth: Date; lastMonth: Date } {
+  const myt = new Date(now.getTime() + 8 * 60 * 60 * 1000);
+  const y = myt.getUTCFullYear();
+  const m = myt.getUTCMonth();
+  const at = (year: number, month: number) => new Date(Date.UTC(year, month, 1) - 8 * 60 * 60 * 1000);
+  return { thisMonth: at(y, m), lastMonth: at(y, m - 1) };
+}
+
+/**
+ * This month against last month (Malaysia time) for the admin's cards: the
+ * star average, the share who would recommend, and how many messages came.
+ * Plus what still waits for an answer, and since when.
+ */
+export async function monthlySummary(scope: Prisma.FeedbackWhereInput = {}) {
+  const { thisMonth, lastMonth } = monthStarts();
+  const inMonth = (from: Date, to?: Date): Prisma.FeedbackWhereInput => ({
+    AND: [scope, { createdAt: to ? { gte: from, lt: to } : { gte: from } }],
+  });
+  const [now, before, messagesNow, messagesBefore, waiting, oldest] = await Promise.all([
+    ratingSummary(inMonth(thisMonth)),
+    ratingSummary(inMonth(lastMonth, thisMonth)),
+    prisma.feedback.count({ where: inMonth(thisMonth) }),
+    prisma.feedback.count({ where: inMonth(lastMonth, thisMonth) }),
+    prisma.feedback.count({ where: { AND: [scope, WAITING] } }),
+    prisma.feedback.findFirst({ where: { AND: [scope, WAITING] }, orderBy: { createdAt: "asc" }, select: { createdAt: true } }),
+  ]);
+  return { thisMonth, lastMonth, now, before, messagesNow, messagesBefore, waiting, oldestWaiting: oldest?.createdAt ?? null };
+}
+
+/**
+ * The teacher's answer to a message: a status, words, or both; null clears
+ * either. The student sees it under their message, with the 💬 chip in their
+ * bar until they look. Replying marks the message read.
+ */
+export async function setFeedbackReply(
+  id: string,
+  input: { status: FeedbackStatus | null; reply: string },
+  scope: Prisma.FeedbackWhereInput = {}
+): Promise<Result> {
+  const reply = input.reply.trim();
+  if (reply.length > MAX_REPLY) return { error: `Keep the reply under ${MAX_REPLY} characters.` };
+  const current = await prisma.feedback.findFirst({ where: { AND: [scope, { id }] }, select: { reply: true, status: true } });
+  if (!current) return { error: "That message is not one you can answer." };
+  const changedWords = (current.reply ?? "") !== reply;
+  const changed = changedWords || current.status !== input.status;
+  await prisma.feedback.updateMany({
+    where: { AND: [scope, { id }] },
+    data: {
+      status: input.status,
+      reply: reply || null,
+      ...(changedWords ? { repliedAt: reply ? new Date() : null } : {}),
+      // Only something new for the student lights their chip; clearing both
+      // leaves nothing to see.
+      ...(changed ? { replyUnseen: !!(reply || input.status) } : {}),
+      readAt: new Date(),
+    },
+  });
+  return {};
 }
 
 /** Unread and not archived: what the overview card counts. */

@@ -1587,11 +1587,28 @@ model Feedback {
   starredAt  DateTime?
   archivedAt DateTime?
 
+  // The teacher's answer, which the student reads under their message: a
+  // status, a few words, or both. repliedAt is when the words were last
+  // changed. replyUnseen is set whenever either changes and cleared once the
+  // student has opened their Feedback page - it is the 💬 chip in their bar.
+  status      FeedbackStatus?
+  reply       String?
+  repliedAt   DateTime?
+  replyUnseen Boolean         @default(false)
+
   createdAt DateTime @default(now())
 
   // The student's own history and the daily cap both read by student and date.
   @@index([studentId, createdAt])
   @@index([createdAt])
+  @@index([studentId, replyUnseen])
+}
+
+// Where the teacher has got to with a message, as the student sees it.
+enum FeedbackStatus {
+  SEEN
+  TRYING // "Will try"
+  DONE
 }
 
 // Portal-wide switches an admin flips, one value per key. "feedbackEnabled"
