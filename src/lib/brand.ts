@@ -35,7 +35,9 @@ export type Brand = {
    * Holiday versions of the logo, each shown in place of `logo` for its
    * season only (lib/seasons). brandLogo() picks the one that applies.
    */
-  seasonalLogos?: (Season & { small: string; large: string })[];
+  seasonalLogos?: (Season & { small: string; large: string; wordmark?: string })[];
+  /** The whole logo, name and all, for the brand's own login page (YhShell). */
+  wordmark?: string;
   initials: string;
   /** The badge's colours, while there is no logo. */
   badge: string;
@@ -88,8 +90,10 @@ export const BRANDS: Record<BrandKey, Brand> = {
         ...CHRISTMAS_2026,
         small: "/brands/yhideal-logo-christmas-small.png",
         large: "/brands/yhideal-logo-christmas-large.png",
+        wordmark: "/brands/yhideal-logo-full-christmas.webp",
       },
     ],
+    wordmark: "/brands/yhideal-logo-full.webp",
     initials: "YH",
     // The logo's navy, for anywhere the initials are drawn as text.
     badge: "bg-[#1B2B4B] text-[#C3CAD5]",
@@ -105,6 +109,11 @@ export const BRANDS: Record<BrandKey, Brand> = {
 /** The logo to draw right now: a holiday one while its season runs, else the usual. */
 export function brandLogo(brand: Brand, now: number = Date.now()): { small: string; large: string } | null {
   return brand.seasonalLogos?.find((l) => inSeason(l, now)) ?? brand.logo;
+}
+
+/** The whole logo to draw right now, holiday or usual; null for a brand without one. */
+export function brandWordmark(brand: Brand, now: number = Date.now()): string | null {
+  return brand.seasonalLogos?.find((l) => inSeason(l, now))?.wordmark ?? brand.wordmark ?? null;
 }
 
 /**

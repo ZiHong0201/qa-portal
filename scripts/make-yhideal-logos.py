@@ -1,7 +1,8 @@
 # YH Ideal Academy's logo images, cut from the logo files the centre sent
 # (assets/brands/*-original.*): the square "YH" marks for the login page, the
 # phone menu and the maintenance page (plain, and the Christmas one that
-# lib/brand.ts swaps in for 24-26 Dec), and the tab and home-screen icons.
+# lib/brand.ts swaps in for 24-26 Dec), the whole logo for the login page
+# (plain and Christmas), and the tab and home-screen icons.
 #
 # Re-run from the repo root:  python3 scripts/make-yhideal-logos.py
 # (needs Pillow and numpy). The crop boxes below are in the originals' pixels.
@@ -40,6 +41,16 @@ def square(im, box, fill, size):
 
 plain = whiten(Image.open(plain_src))
 xmas = whiten(Image.open(xmas_src))
+
+# The whole logo, trimmed to a small margin, for the login page.
+def full(im, box, width, pad=0.03):
+    x0, y0, x1, y1 = box
+    p = int((x1 - x0) * pad)
+    crop = im.crop((max(0, x0 - p), max(0, y0 - p), min(im.size[0], x1 + p), min(im.size[1], y1 + p)))
+    return crop.resize((width, round(width * crop.size[1] / crop.size[0])), Image.LANCZOS)
+
+full(plain, bbox(plain, plain.size[1]), 880).save(f"{out}/yhideal-logo-full.webp", quality=90, method=6)
+full(xmas, bbox(xmas, xmas.size[1]), 1100).save(f"{out}/yhideal-logo-full-christmas.webp", quality=90, method=6)
 
 # The "YH" mark alone: the square spots (login circle, menu, emails) are too
 # small for "IDEAL ACADEMY" to read.
