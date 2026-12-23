@@ -28,7 +28,7 @@ const DESCRIPTION =
   "the Periodic Table, Air, Light and Optics, and the Earth.";
 const SUBJECT = "Science";
 const GRADE = "Form 1";
-const POINTS = 10;
+const POINTS = 1; // every objective (MCQ) question is worth 1 mark
 
 // prettier-ignore
 const ANSWERS = [

@@ -44,7 +44,7 @@ const FORM = formArg === -1 ? "5" : process.argv[formArg + 1];
 if (FORM !== "4" && FORM !== "5") throw new Error("--form must be 4 or 5.");
 
 const SUBJECT = "Physics";
-const POINTS = 10;
+const POINTS = 1; // every objective (MCQ) question is worth 1 mark
 const here = path.dirname(fileURLToPath(import.meta.url));
 const FOLDER = `physics-f${FORM}-pastyear`;
 const DATA = path.join(here, FOLDER, `form${FORM}.json`);

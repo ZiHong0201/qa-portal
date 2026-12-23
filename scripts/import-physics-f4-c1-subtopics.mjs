@@ -28,7 +28,7 @@ const DRY_RUN = process.argv.includes("--dry-run");
 
 const SUBJECT = "Physics";
 const GRADE = "Form 4";
-const POINTS = 10;
+const POINTS = 1; // every objective (MCQ) question is worth 1 mark
 const DIAGRAM_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "assets", "questions", "physics-f4-c1");
 
 const cols = (...names) => (...values) => names.map((n, i) => `${n}: ${values[i]}`).join(" | ");

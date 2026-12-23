@@ -34,7 +34,7 @@ import { put, del } from "@vercel/blob";
 
 const DRY_RUN = process.argv.includes("--dry-run");
 const LOCAL_PICTURES = process.argv.includes("--local-pictures");
-const POINTS = 10;
+const POINTS = 1; // every objective (MCQ) question is worth 1 mark
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(here, "drive-question-bank");

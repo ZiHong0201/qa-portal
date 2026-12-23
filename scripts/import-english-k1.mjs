@@ -33,7 +33,7 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(HERE, "english-k1");
 const SUBJECT = "English";
 const GRADE = "Form 5";
-const POINTS = 10; // the portal's flat rate; every other question uses it too
+const POINTS = 1; // every objective (MCQ) question is worth 1 mark
 
 const DRY_RUN = process.argv.includes("--dry-run");
 const wanted = process.argv.slice(2).filter((a) => !a.startsWith("--"));

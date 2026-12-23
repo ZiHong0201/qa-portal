@@ -31,7 +31,7 @@ const KEYS = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 if (KEYS.length === 0) throw new Error("Name the data files to import, e.g. sci-f4 sci-f5 sci-f3.");
 
 const SUBJECT = "Science";
-const POINTS = 10;
+const POINTS = 1; // every objective (MCQ) question is worth 1 mark
 const here = path.dirname(fileURLToPath(import.meta.url));
 const FOLDER = "science-trial";
 const PICTURE_DIR = path.join(here, "..", "assets", "questions", FOLDER);

@@ -26,7 +26,7 @@ const DRY_RUN = process.argv.includes("--dry-run");
 
 const GRADE = "Form 2";
 const SUBJECT = "Science";
-const POINTS = 10;
+const POINTS = 1; // every objective (MCQ) question is worth 1 mark
 
 // One letter per question, in the document's order within each chapter.
 // prettier-ignore

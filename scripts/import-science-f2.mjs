@@ -29,7 +29,7 @@ const DESCRIPTION =
   "the Solar System, and Meteoroids, Asteroids and Comets.";
 const SUBJECT = "Science";
 const GRADE = "Form 2";
-const POINTS = 10;
+const POINTS = 1; // every objective (MCQ) question is worth 1 mark
 
 // prettier-ignore
 const ANSWERS = [

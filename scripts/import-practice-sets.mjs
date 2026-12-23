@@ -23,7 +23,7 @@ const folder = process.argv[2];
 const DRY_RUN = process.argv.includes("--dry-run");
 if (!folder || folder.startsWith("--")) throw new Error("Usage: node scripts/import-practice-sets.mjs <subject folder> [--dry-run]");
 
-const POINTS = 10;
+const POINTS = 1; // every objective (MCQ) question is worth 1 mark
 const SETS_PER_CHAPTER = 5;
 const here = path.dirname(fileURLToPath(import.meta.url));
 const DIR = path.join(here, "practice-bank", folder);

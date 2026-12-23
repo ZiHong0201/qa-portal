@@ -258,7 +258,7 @@ async function main() {
       const questionId = crypto.randomUUID();
       await db.execute({
         sql: `INSERT INTO Question (id, body, explanation, diagramUrl, type, points, isActive, createdAt, updatedAt, questionSetId, createdById)
-              VALUES (?, ?, NULL, ?, 'MULTIPLE_CHOICE', 10, 1, ?, ?, ?, ?)`,
+              VALUES (?, ?, NULL, ?, 'MULTIPLE_CHOICE', 1, 1, ?, ?, ?, ?)`,
         args: [questionId, q.stemLines.join("\n").trim(), diagramUrl, now, now, setId, adminId],
       });
       let order = 0;
