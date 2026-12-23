@@ -15,9 +15,14 @@ import { CentreName } from "./centre-row";
 import { SubmitButton } from "@/components/submit-button";
 import { switchMinigame } from "@/lib/actions/minigame";
 import { isMinigameEnabled } from "@/lib/minigame.server";
-import { cancelMaintenanceWindow, switchMaintenance } from "@/lib/actions/maintenance";
+import { cancelMaintenanceWindow, saveMaintenanceReason, switchMaintenance } from "@/lib/actions/maintenance";
 import { getMaintenanceState } from "@/lib/maintenance.server";
-import { formatMaintenanceUntil, toMaintenanceUntil, toMalaysianLocal } from "@/lib/maintenance";
+import {
+  MAX_MAINTENANCE_REASON,
+  formatMaintenanceUntil,
+  toMaintenanceUntil,
+  toMalaysianLocal,
+} from "@/lib/maintenance";
 import { MaintenanceScheduleForm } from "./maintenance-schedule-form";
 import { PetItemsForm } from "./pet-items-form";
 import { getPetPricing } from "@/lib/pet-house.server";
@@ -95,33 +100,82 @@ export default async function MasterDataPage() {
                 : "Turning it on shows every centre's students and parents the maintenance page, within about 20 seconds."}
           </p>
         </div>
-        {!maintenance.forcedByEnv &&
-          (maintenance.switchOn ? (
-            <form action={switchMaintenance.bind(null, false)}>
-              <SubmitButton
-                pendingText="Saving…"
-                className="rounded-md bg-sky-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-sky-700"
-              >
-                Turn off
-              </SubmitButton>
-            </form>
-          ) : (
-            <form action={switchMaintenance.bind(null, true)} className="flex flex-wrap items-center gap-2">
-              <input
-                name="until"
-                maxLength={60}
-                placeholder="Back at (optional), e.g. 202612222330"
-                className="w-64 rounded-md border border-gray-300 px-2 py-1.5 text-xs"
-              />
-              <SubmitButton
-                pendingText="Saving…"
-                className="rounded-md border border-amber-400 bg-amber-100 px-3 py-1.5 text-xs font-medium text-amber-900 hover:bg-amber-200"
-              >
-                Turn on
-              </SubmitButton>
-            </form>
-          ))}
+        {!maintenance.forcedByEnv && maintenance.switchOn && (
+          <form action={switchMaintenance.bind(null, false)}>
+            <SubmitButton
+              pendingText="Saving…"
+              className="rounded-md bg-sky-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-sky-700"
+            >
+              Turn off
+            </SubmitButton>
+          </form>
+        )}
       </div>
+      {maintenance.forcedByEnv
+        ? maintenance.reason && (
+            <p className="mt-3 whitespace-pre-line text-xs text-gray-600">Reason shown: {maintenance.reason}</p>
+          )
+        : (
+        // One form, so the reason typed here is saved by whichever button is
+        // pressed: with the switch, or on its own while maintenance is on or a
+        // window is scheduled.
+        <form
+          action={maintenance.switchOn ? saveMaintenanceReason : switchMaintenance.bind(null, true)}
+          className="mt-3"
+        >
+          <label className="block text-xs font-medium text-gray-700">
+            Reason shown on the maintenance page (optional)
+            <textarea
+              // Remounted when the saved reason changes, so the box shows what was saved.
+              key={maintenance.reason ?? ""}
+              name="reason"
+              rows={2}
+              maxLength={MAX_MAINTENANCE_REASON}
+              defaultValue={maintenance.reason ?? ""}
+              placeholder="e.g. We're moving to a faster server. 我们正在搬迁到更快的服务器。"
+              className="mt-1 block w-full rounded-md border border-gray-300 bg-white px-2 py-1.5 text-xs font-normal"
+            />
+          </label>
+          <p className="mt-1 text-xs text-gray-500">
+            Shown exactly as typed, to every centre, so write it in both languages if you want both. Leave it
+            empty to show the usual message.
+          </p>
+          <div className="mt-2 flex flex-wrap items-center gap-2">
+            {maintenance.switchOn ? (
+              <SubmitButton
+                pendingText="Saving…"
+                className="rounded-md border border-gray-300 bg-white px-3 py-1.5 text-xs font-medium text-gray-700 hover:bg-gray-50"
+              >
+                Save reason
+              </SubmitButton>
+            ) : (
+              <>
+                <input
+                  name="until"
+                  maxLength={60}
+                  placeholder="Back at (optional), e.g. 202612222330"
+                  className="w-64 rounded-md border border-gray-300 bg-white px-2 py-1.5 text-xs"
+                />
+                <SubmitButton
+                  pendingText="Saving…"
+                  className="rounded-md border border-amber-400 bg-amber-100 px-3 py-1.5 text-xs font-medium text-amber-900 hover:bg-amber-200"
+                >
+                  Turn on
+                </SubmitButton>
+                {maintenance.window && (
+                  <SubmitButton
+                    formAction={saveMaintenanceReason}
+                    pendingText="Saving…"
+                    className="rounded-md border border-gray-300 bg-white px-3 py-1.5 text-xs font-medium text-gray-700 hover:bg-gray-50"
+                  >
+                    Save reason for the scheduled window
+                  </SubmitButton>
+                )}
+              </>
+            )}
+          </div>
+        </form>
+      )}
       {!maintenance.forcedByEnv && (
         <div className="mt-4 border-t border-gray-200 pt-3">
           <p className="mb-2 text-xs font-medium text-gray-700">
@@ -153,7 +207,7 @@ export default async function MasterDataPage() {
           </div>
           <p className="mt-2 text-xs text-gray-500">
             Maintenance turns on and off by itself at these times. The end time is shown on the
-            maintenance page as when the portal is back.
+            maintenance page as when the portal is back, along with the reason above if one is saved.
           </p>
         </div>
       )}

@@ -33,6 +33,8 @@ export default async function MaintenancePage({
   const signedIn = jar.getAll().some((c) => SESSION_COOKIES.some((name) => c.name.startsWith(name)));
   const until = formatMaintenanceUntil(state.until);
   const on = state.on;
+  // The super admin's own words, shown as typed in place of the usual message.
+  const reason = on ? state.reason : null;
   const logo = brandLogo(brand);
 
   return (
@@ -58,11 +60,19 @@ export default async function MaintenancePage({
         <h1 className="text-2xl font-bold text-sky-950">We&apos;re upgrading the portal</h1>
         <p className="mt-1 text-xl font-semibold text-sky-800">平台正在维护升级</p>
 
-        <p className="mt-5 text-gray-700">
-          The portal is closed for a short while so we can make it faster and more reliable. Your marks, points and
-          progress are all saved.
-        </p>
-        <p className="mt-2 text-gray-700">我们正在升级平台，让它更快、更稳定。你的分数、积分和学习进度都已安全保存。</p>
+        {reason ? (
+          <p className="mt-5 whitespace-pre-line break-words text-gray-700">{reason}</p>
+        ) : (
+          <>
+            <p className="mt-5 text-gray-700">
+              The portal is closed for a short while so we can make it faster and more reliable. Your marks, points
+              and progress are all saved.
+            </p>
+            <p className="mt-2 text-gray-700">
+              我们正在升级平台，让它更快、更稳定。你的分数、积分和学习进度都已安全保存。
+            </p>
+          </>
+        )}
 
         <div className="mt-6 rounded-2xl bg-sky-50 px-4 py-3 text-sky-900">
           {until ? (

@@ -2,8 +2,10 @@ import { prisma } from "@/lib/prisma";
 import {
   MAINTENANCE_END_KEY,
   MAINTENANCE_MODE_KEY,
+  MAINTENANCE_REASON_KEY,
   MAINTENANCE_START_KEY,
   MAINTENANCE_UNTIL_KEY,
+  cleanMaintenanceReason,
   forcedOnByEnv,
   switchedOn,
   toMaintenanceUntil,
@@ -15,6 +17,8 @@ export type MaintenanceState = {
   on: boolean;
   /** The expected-back text, for formatMaintenanceUntil. */
   until: string | null;
+  /** Why, as the super admin typed it; null shows the usual message. */
+  reason: string | null;
   /** On because of the Vercel variable, which the switch cannot turn off. */
   forcedByEnv: boolean;
   /** The super admin's switch, on its own. */
@@ -25,7 +29,12 @@ export type MaintenanceState = {
   inWindow: boolean;
 };
 
-type Saved = { switchOn: boolean; until: string | null; window: MaintenanceWindow | null };
+type Saved = {
+  switchOn: boolean;
+  until: string | null;
+  reason: string | null;
+  window: MaintenanceWindow | null;
+};
 
 // The proxy asks on every page it handles, and the database is a region away,
 // so the saved values are kept for a short while per server instance. A change
@@ -48,7 +57,15 @@ function dateOf(value: string | null): Date | null {
 async function readSaved(): Promise<Saved> {
   const rows = await prisma.portalSetting.findMany({
     where: {
-      key: { in: [MAINTENANCE_MODE_KEY, MAINTENANCE_UNTIL_KEY, MAINTENANCE_START_KEY, MAINTENANCE_END_KEY] },
+      key: {
+        in: [
+          MAINTENANCE_MODE_KEY,
+          MAINTENANCE_UNTIL_KEY,
+          MAINTENANCE_REASON_KEY,
+          MAINTENANCE_START_KEY,
+          MAINTENANCE_END_KEY,
+        ],
+      },
     },
   });
   const value = (key: string) => rows.find((r) => r.key === key)?.value?.trim() || null;
@@ -57,6 +74,7 @@ async function readSaved(): Promise<Saved> {
   return {
     switchOn: switchedOn(value(MAINTENANCE_MODE_KEY)),
     until: value(MAINTENANCE_UNTIL_KEY),
+    reason: cleanMaintenanceReason(value(MAINTENANCE_REASON_KEY)),
     window: start && end && end > start ? { start, end } : null,
   };
 }
@@ -68,6 +86,7 @@ function stateOf(saved: Saved, now: Date): MaintenanceState {
     on: saved.switchOn || inWindow,
     // The switch's own text if given, else the window's end while it is open.
     until: saved.until ?? (inWindow && window ? toMaintenanceUntil(window.end) : null),
+    reason: saved.reason,
     forcedByEnv: false,
     switchOn: saved.switchOn,
     window,
@@ -86,6 +105,7 @@ export async function getMaintenanceState(now: Date = new Date()): Promise<Maint
     return {
       on: true,
       until: process.env.MAINTENANCE_UNTIL?.trim() || null,
+      reason: cleanMaintenanceReason(process.env.MAINTENANCE_REASON),
       forcedByEnv: true,
       switchOn: false,
       window: null,
@@ -97,7 +117,7 @@ export async function getMaintenanceState(now: Date = new Date()): Promise<Maint
       kept = { saved: await readSaved(), at: Date.now() };
     } catch (error) {
       console.error("maintenance: could not read the switch", error);
-      if (!kept) return stateOf({ switchOn: false, until: null, window: null }, now);
+      if (!kept) return stateOf({ switchOn: false, until: null, reason: null, window: null }, now);
     }
   }
   return stateOf(kept.saved, now);
@@ -112,14 +132,32 @@ async function save(values: Record<string, string>) {
   forgetMaintenanceState();
 }
 
-export async function setMaintenance(on: boolean, until: string | null): Promise<void> {
-  await save({ [MAINTENANCE_MODE_KEY]: on ? "on" : "off", [MAINTENANCE_UNTIL_KEY]: until ?? "" });
+/** Flips the switch. A reason of undefined leaves the saved one as it is. */
+export async function setMaintenance(
+  on: boolean,
+  until: string | null,
+  reason?: string | null
+): Promise<void> {
+  await save({
+    [MAINTENANCE_MODE_KEY]: on ? "on" : "off",
+    [MAINTENANCE_UNTIL_KEY]: until ?? "",
+    ...(reason === undefined ? {} : { [MAINTENANCE_REASON_KEY]: reason ?? "" }),
+  });
+}
+
+/** Sets the reason shown on the maintenance page, or clears it with null. */
+export async function setMaintenanceReason(reason: string | null): Promise<void> {
+  await save({ [MAINTENANCE_REASON_KEY]: reason ?? "" });
 }
 
 /** Sets the one-off window, or clears it with null. */
-export async function setMaintenanceWindow(window: MaintenanceWindow | null): Promise<void> {
+export async function setMaintenanceWindow(
+  window: MaintenanceWindow | null,
+  { clearReason = false }: { clearReason?: boolean } = {}
+): Promise<void> {
   await save({
     [MAINTENANCE_START_KEY]: window ? window.start.toISOString() : "",
     [MAINTENANCE_END_KEY]: window ? window.end.toISOString() : "",
+    ...(clearReason ? { [MAINTENANCE_REASON_KEY]: "" } : {}),
   });
 }

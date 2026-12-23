@@ -13,6 +13,7 @@
 //   MAINTENANCE_MODE=on              forces it on, whatever the switch says
 //   MAINTENANCE_UNTIL=12 Dec, 11pm   when the portal is expected back, shown
 //                                    while MAINTENANCE_MODE forces it on
+//   MAINTENANCE_REASON=...           the reason shown, likewise
 //
 // Decided in the proxy before anything signs the visitor in.
 
@@ -29,6 +30,18 @@ export const MAINTENANCE_UNTIL_KEY = "maintenanceUntil";
 /** A one-off window, as ISO instants: on from start until end, by itself. */
 export const MAINTENANCE_START_KEY = "maintenanceStart";
 export const MAINTENANCE_END_KEY = "maintenanceEnd";
+/**
+ * Why the portal is closed, typed by the super admin and shown on the
+ * maintenance page exactly as typed, in place of the usual message.
+ */
+export const MAINTENANCE_REASON_KEY = "maintenanceReason";
+export const MAX_MAINTENANCE_REASON = 300;
+
+/** The reason as it is saved: trimmed and cut to length; null if nothing was typed. */
+export function cleanMaintenanceReason(raw: string | null | undefined): string | null {
+  const text = (raw ?? "").replace(/\r\n?/g, "\n").trim();
+  return text.slice(0, MAX_MAINTENANCE_REASON).trim() || null;
+}
 
 const MY_OFFSET_MS = 8 * 60 * 60 * 1000;
 
