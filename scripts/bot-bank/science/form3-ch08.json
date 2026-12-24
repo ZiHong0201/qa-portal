@@ -269,7 +269,7 @@
         "A neutron"
       ],
       "answer": "C",
-      "explanation": "The particle given out has a nucleon number of 4 and a proton number of 2. It is a helium nucleus, which is an alpha particle.",
+      "explanation": "The particle given out has a nucleon number of 4 and a proton number of 2. It is a helium nucleus, which is an alpha particle. Note: the element with proton number 86 is really radon (Rn); the diagram prints its symbol wrongly as Ra.",
       "diagram": true
     },
     {
@@ -284,7 +284,7 @@
         "Nucleon number decreases by 4, proton number stays the same"
       ],
       "answer": "B",
-      "explanation": "Nucleon number: 222 − 218 = 4. Proton number: 86 − 84 = 2. These are carried away by the helium nucleus.",
+      "explanation": "Nucleon number: 222 − 218 = 4. Proton number: 86 − 84 = 2. These are carried away by the helium nucleus. Note: the element with proton number 86 is really radon (Rn); the diagram prints its symbol wrongly as Ra.",
       "diagram": true
     },
     {
@@ -299,7 +299,7 @@
         "84"
       ],
       "answer": "A",
-      "explanation": "Number of neutrons = nucleon number − proton number = 218 − 84 = 134.",
+      "explanation": "Number of neutrons = nucleon number − proton number = 218 − 84 = 134. Note: the element with proton number 86 is really radon (Rn); the diagram prints its symbol wrongly as Ra.",
       "diagram": true
     },
     {
@@ -314,7 +314,7 @@
         "The nucleus labelled Ra is hit by light"
       ],
       "answer": "C",
-      "explanation": "An unstable nucleus decays by itself, giving out radiation to become a more stable nucleus.",
+      "explanation": "An unstable nucleus decays by itself, giving out radiation to become a more stable nucleus. Note: the element with proton number 86 is really radon (Rn); the diagram prints its symbol wrongly as Ra.",
       "diagram": true
     },
     {
@@ -2101,6 +2101,906 @@
       "answer": "D",
       "explanation": "Gamma rays have very high penetrating power. More rays pass through where there is a crack, and this shows on the film.",
       "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "af23d471-197c-4c77-b5b8-dda163d380a8",
+      "topic": "8.1 Discovery of Radioactivity",
+      "question": "Which is the correct order of these discoveries, from the earliest to the latest?",
+      "choices": [
+        "Polonium and radium → X-rays → radioactivity of uranium",
+        "X-rays → radioactivity of uranium → polonium and radium",
+        "X-rays → polonium and radium → radioactivity of uranium",
+        "Radioactivity of uranium → X-rays → polonium and radium"
+      ],
+      "answer": "B",
+      "explanation": "Roentgen discovered X-rays in 1895, Becquerel discovered the radioactivity of uranium in 1896, and the Curies discovered polonium and radium in 1898.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "af23d471-197c-4c77-b5b8-dda163d380a8",
+      "topic": "8.1 Discovery of Radioactivity",
+      "question": "The S.I. unit of radioactivity is named after the scientist who",
+      "choices": [
+        "discovered X-rays while using an electrical tube",
+        "discovered the elements polonium and radium",
+        "suggested that an atom cannot be divided further",
+        "discovered that uranium compounds are radioactive"
+      ],
+      "answer": "D",
+      "explanation": "The becquerel (Bq) is named after Antoine Henri Becquerel, who discovered radioactivity.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "5407070b-2a87-4e5b-9648-3b273d2aa540",
+      "topic": "8.1 Discovery of Radioactivity",
+      "question": "The same mass of four radioactive substances is kept for one day. Their half-lives are:\n\nW: 30 minutes\nX: 2 hours\nY: 12 hours\nZ: 5 days\n\nWhich substance has the largest mass left?",
+      "choices": [
+        "Z",
+        "Y",
+        "W",
+        "X"
+      ],
+      "answer": "A",
+      "explanation": "The substance with the longest half-life decays most slowly. After one day, Z has not even passed one half-life.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "c6c4060e-b60d-45da-a1e7-244182d6b0f8",
+      "topic": "8.1 Discovery of Radioactivity",
+      "question": "A radioactive substance has a half-life of 6 hours at 30 °C. What is its half-life when it is heated to 60 °C?",
+      "choices": [
+        "6 hours",
+        "12 hours",
+        "30 hours",
+        "3 hours"
+      ],
+      "answer": "A",
+      "explanation": "Radioactive decay is not affected by temperature, so the half-life does not change.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "5407070b-2a87-4e5b-9648-3b273d2aa540",
+      "topic": "8.1 Discovery of Radioactivity",
+      "question": "A hospital receives 80 g of a radioactive substance at 8.00 a.m. on Monday. Its half-life is 12 hours. What mass is left at 8.00 a.m. on Wednesday?",
+      "choices": [
+        "5 g",
+        "20 g",
+        "10 g",
+        "40 g"
+      ],
+      "answer": "A",
+      "explanation": "From Monday to Wednesday is 48 hours = 4 half-lives. 80 → 40 → 20 → 10 → 5 g.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "8461ba87-e621-4e6c-a985-a5d292a00ffc",
+      "topic": "8.1 Discovery of Radioactivity",
+      "question": "A doctor needs 5 g of a radioisotope with a half-life of 6 hours. The delivery takes 24 hours. What mass must be sent so that 5 g is left when it arrives?",
+      "choices": [
+        "40 g",
+        "80 g",
+        "20 g",
+        "120 g"
+      ],
+      "answer": "B",
+      "explanation": "24 hours = 4 half-lives. Working backwards: 5 → 10 → 20 → 40 → 80 g.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "c6c4060e-b60d-45da-a1e7-244182d6b0f8",
+      "topic": "8.1 Discovery of Radioactivity",
+      "question": "A radioactive source has a steady activity of 20 Bq. How many nuclei decay in 1 minute?",
+      "choices": [
+        "20",
+        "3",
+        "80",
+        "1 200"
+      ],
+      "answer": "D",
+      "explanation": "20 Bq means 20 nuclei decay every second. In 60 seconds: 20 × 60 = 1 200.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "5407070b-2a87-4e5b-9648-3b273d2aa540",
+      "topic": "8.1 Discovery of Radioactivity",
+      "question": "What is the ratio of decayed nuclei to undecayed nuclei in a radioactive sample after 2 half-lives?",
+      "choices": [
+        "3 : 1",
+        "1 : 3",
+        "4 : 1",
+        "2 : 1"
+      ],
+      "answer": "A",
+      "explanation": "After 2 half-lives, 1/4 is undecayed and 3/4 has decayed. The ratio is 3 : 1.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "c6c4060e-b60d-45da-a1e7-244182d6b0f8",
+      "topic": "8.1 Discovery of Radioactivity",
+      "question": "How does the activity of a radioactive sample change with time?",
+      "choices": [
+        "It falls slowly at first, then more and more quickly",
+        "It stays the same until one half-life has passed",
+        "It falls by the same number of becquerels every hour",
+        "It falls quickly at first, then more and more slowly"
+      ],
+      "answer": "D",
+      "explanation": "The activity halves in every half-life, so each drop is smaller than the one before.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "5407070b-2a87-4e5b-9648-3b273d2aa540",
+      "topic": "8.1 Discovery of Radioactivity",
+      "question": "A student records the mass of a radioactive substance with a half-life of 3 hours.\n\n0 h: 400 g\n3 h: 200 g\n6 h: 100 g\n9 h: 75 g\n\nWhich reading must be wrong?",
+      "choices": [
+        "9 h",
+        "6 h",
+        "0 h",
+        "3 h"
+      ],
+      "answer": "A",
+      "explanation": "The mass halves every 3 hours, so at 9 h it should be 100 ÷ 2 = 50 g.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "d8d7dde3-b56b-4cd2-9443-e0715fba3aeb",
+      "topic": "8.1 Discovery of Radioactivity",
+      "question": "Sample P has a mass of 100 g and a half-life of 2 days. Sample Q has a mass of 25 g and a half-life of 4 days. After how many days do both samples have the same undecayed mass?",
+      "choices": [
+        "6 days",
+        "8 days",
+        "2 days",
+        "4 days"
+      ],
+      "answer": "B",
+      "explanation": "P after 8 days (4 half-lives): 6.25 g. Q after 8 days (2 half-lives): 6.25 g.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "c6c4060e-b60d-45da-a1e7-244182d6b0f8",
+      "topic": "8.1 Discovery of Radioactivity",
+      "question": "Which types of radiation can be given out by unstable nuclei when they decay?\n\nI Alpha\nII Beta\nIII Gamma\nIV Radio waves",
+      "choices": [
+        "I, II and III only",
+        "I, II, III and IV",
+        "I and II only",
+        "II, III and IV only"
+      ],
+      "answer": "A",
+      "explanation": "Unstable nuclei give out alpha, beta or gamma radiation. Radio waves are non-ionising and are not given out in radioactive decay.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "eb4d3579-e657-419c-b403-8472ce3c6df6",
+      "topic": "8.1 Discovery of Radioactivity",
+      "question": "The diagram shows the graph of activity against time for radioactive substance X.\n\nHow long does the activity take to fall from 300 Bq to 150 Bq?",
+      "choices": [
+        "30 s",
+        "60 s",
+        "120 s",
+        "150 s"
+      ],
+      "answer": "B",
+      "explanation": "The activity is 300 Bq at 60 s and 150 Bq at 120 s. Halving always takes one half-life, which is 60 s.",
+      "diagram": true
+    },
+    {
+      "id": "157",
+      "source": "2379b14b-7c9e-44a2-b737-2d6943d5c031",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "The proton numbers and nucleon numbers of four atoms are:\n\nP: 17 and 35\nQ: 19 and 39\nR: 18 and 40\nS: 20 and 40\n\nWhich atom has the most neutrons?",
+      "choices": [
+        "Q",
+        "R",
+        "S",
+        "P"
+      ],
+      "answer": "B",
+      "explanation": "Neutrons = nucleon number − proton number. P: 18, Q: 20, R: 22, S: 20.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "42464202-c786-4263-9643-78a8d406548f",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "Three particles have these numbers of protons and electrons.\n\nW: 11 protons, 10 electrons\nX: 9 protons, 10 electrons\nY: 10 protons, 10 electrons\n\nWhich description is correct?",
+      "choices": [
+        "W: positive ion | X: negative ion | Y: neutral atom",
+        "W: negative ion | X: positive ion | Y: neutral atom",
+        "W: neutral atom | X: negative ion | Y: positive ion",
+        "W: positive ion | X: neutral atom | Y: negative ion"
+      ],
+      "answer": "A",
+      "explanation": "More protons than electrons gives a positive ion (W). More electrons than protons gives a negative ion (X). Equal numbers give a neutral atom (Y).",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "2379b14b-7c9e-44a2-b737-2d6943d5c031",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "An atom has 6 protons, 6 neutrons and 6 electrons. About how many times is its mass compared with the mass of one proton?",
+      "choices": [
+        "6 times",
+        "3 times",
+        "12 times",
+        "18 times"
+      ],
+      "answer": "C",
+      "explanation": "A proton and a neutron have almost the same mass, and the mass of the electrons is very small. 6 + 6 = 12.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "2379b14b-7c9e-44a2-b737-2d6943d5c031",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "An ion has 13 protons, 10 electrons and a nucleon number of 27. What are its number of neutrons and its charge?",
+      "choices": [
+        "14 neutrons, charge −3",
+        "27 neutrons, charge +13",
+        "14 neutrons, charge +3",
+        "17 neutrons, charge +3"
+      ],
+      "answer": "C",
+      "explanation": "Neutrons = 27 − 13 = 14. Charge = 13 − 10 = +3.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "d4d05cfd-dae1-4de0-b2b9-aec9971c007a",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "Why does an atom become positively charged when it loses an electron?",
+      "choices": [
+        "Its neutrons have become positively charged",
+        "It then has more electrons than protons",
+        "It has gained a proton in its nucleus",
+        "It then has more protons than electrons"
+      ],
+      "answer": "D",
+      "explanation": "The number of protons does not change. With one electron fewer, the positive charges are more than the negative charges.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "42464202-c786-4263-9643-78a8d406548f",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "Which statement about the nucleus of an atom is NOT correct?",
+      "choices": [
+        "It has a positive charge",
+        "It contains protons and electrons",
+        "It is at the centre of the atom",
+        "It is very small compared with the atom"
+      ],
+      "answer": "B",
+      "explanation": "The nucleus contains protons and neutrons. The electrons move around the nucleus.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "2379b14b-7c9e-44a2-b737-2d6943d5c031",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "An ion M²⁺ has 10 electrons and 12 neutrons. What is the nucleon number of M?",
+      "choices": [
+        "22",
+        "12",
+        "24",
+        "20"
+      ],
+      "answer": "C",
+      "explanation": "M lost 2 electrons, so it has 10 + 2 = 12 protons. Nucleon number = 12 + 12 = 24.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "42464202-c786-4263-9643-78a8d406548f",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "Particle P has 17 protons and 18 electrons. Particle Q has 17 protons and 17 electrons. Why are P and Q from the same element?",
+      "choices": [
+        "They have the same amount of charge",
+        "They have the same number of protons",
+        "They have nearly the same number of electrons",
+        "They have different numbers of electrons"
+      ],
+      "answer": "B",
+      "explanation": "The number of protons decides which element a particle belongs to. P is an ion and Q is an atom of the same element.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "d4d05cfd-dae1-4de0-b2b9-aec9971c007a",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "A student writes, \"A sodium atom becomes Na⁺ by gaining a proton.\" Which correction should be made?",
+      "choices": [
+        "It gains one electron",
+        "It gains one neutron",
+        "It loses one proton",
+        "It loses one electron"
+      ],
+      "answer": "D",
+      "explanation": "Ions form when atoms lose or gain electrons. Losing one electron leaves sodium with one more proton than electrons.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "2379b14b-7c9e-44a2-b737-2d6943d5c031",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "An Fe²⁺ ion changes into an Fe³⁺ ion. What happens to the Fe²⁺ ion?",
+      "choices": [
+        "It gains one electron",
+        "It gains one proton",
+        "It loses one electron",
+        "It loses one proton"
+      ],
+      "answer": "C",
+      "explanation": "Losing one more negative electron increases the positive charge from +2 to +3.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "d4d05cfd-dae1-4de0-b2b9-aec9971c007a",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "One electron moves from a sodium atom to a chlorine atom. What is formed?",
+      "choices": [
+        "Two neutral atoms with different nucleon numbers",
+        "A negative sodium ion and a positive chloride ion",
+        "Two positive ions with the same number of electrons",
+        "A positive sodium ion and a negative chloride ion"
+      ],
+      "answer": "D",
+      "explanation": "Sodium loses an electron and becomes Na⁺. Chlorine gains the electron and becomes Cl⁻.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "1e2a1aad-5978-444a-bc21-65dec632842f",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "The diagram shows the structure of a neutral atom.\n\nWhich change will form an ion with a charge of +2?",
+      "choices": [
+        "Losing two particles Q",
+        "Losing two particles P",
+        "Gaining two particles P",
+        "Gaining two particles R"
+      ],
+      "answer": "B",
+      "explanation": "P is an electron. Losing two electrons leaves two more protons than electrons, so the charge is +2.",
+      "diagram": true
+    },
+    {
+      "id": "169",
+      "source": "295749fe-1b5f-42a1-b645-a8b205bf352f",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "The diagram shows the structure of an atom. The particles marked N are neutrons.\n\nWhat is the total charge of the nucleus?",
+      "choices": [
+        "0",
+        "−2",
+        "+4",
+        "+2"
+      ],
+      "answer": "D",
+      "explanation": "The nucleus has 4 particles. Two are neutrons with no charge and the other two are protons, so the charge is +2.",
+      "diagram": true
+    },
+    {
+      "id": "170",
+      "source": "f3ddb6c1-a9fc-409a-820e-5bcca95f5dcc",
+      "topic": "8.2 Atom and Nucleus",
+      "question": "The diagram shows the structure of an atom of element X.\n\nHow many of the subatomic particles in this atom carry an electric charge?",
+      "choices": [
+        "4",
+        "13",
+        "8",
+        "9"
+      ],
+      "answer": "C",
+      "explanation": "4 protons (positive) and 4 electrons (negative) are charged. The 5 neutrons have no charge.",
+      "diagram": true
+    },
+    {
+      "id": "171",
+      "source": "67f10f25-aa19-4cc2-896b-2afc6eccbabb",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "A detector is placed in front of a radioactive source. Different materials are placed between them.\n\nNo material: 500 counts per minute\nPaper: 500 counts per minute\nAluminium, 5 mm: 495 counts per minute\nThick lead: 20 counts per minute\n\nWhat does the source give out?",
+      "choices": [
+        "Alpha radiation only",
+        "Gamma rays only",
+        "Alpha and beta radiation",
+        "Beta radiation only"
+      ],
+      "answer": "B",
+      "explanation": "Paper and aluminium hardly change the reading, so there is no alpha or beta radiation. Only thick lead reduces it, which shows gamma rays.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "67f10f25-aa19-4cc2-896b-2afc6eccbabb",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "A detector is placed close to a radioactive source. Different materials are placed between them.\n\nNo material: 600 counts per minute\nPaper: 350 counts per minute\nAluminium, 5 mm: 350 counts per minute\nThick lead: 15 counts per minute\n\nWhich radiation does the source give out?",
+      "choices": [
+        "Gamma only",
+        "Beta and gamma",
+        "Alpha and beta",
+        "Alpha and gamma"
+      ],
+      "answer": "D",
+      "explanation": "Paper reduces the reading, so alpha is present. Aluminium gives no further drop, so there is no beta. Lead reduces the rest, which is gamma.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "4bb2d78d-406d-4dbf-9312-ebb3df258dc4",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "A pilot receives a dose of 5 µSv for every hour of flying. What dose does the pilot receive from 80 hours of flying, in mSv?",
+      "choices": [
+        "4 mSv",
+        "0.4 mSv",
+        "0.04 mSv",
+        "400 mSv"
+      ],
+      "answer": "B",
+      "explanation": "5 × 80 = 400 µSv. 1 000 µSv = 1 mSv, so the dose is 0.4 mSv.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "4bb2d78d-406d-4dbf-9312-ebb3df258dc4",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "An X-ray of the chest gives a dose of 0.1 mSv. The background radiation is 0.1 µSv/h. How many hours of background radiation give the same dose as the X-ray?",
+      "choices": [
+        "100 hours",
+        "10 000 hours",
+        "1 000 hours",
+        "1 hour"
+      ],
+      "answer": "C",
+      "explanation": "0.1 mSv = 100 µSv. 100 ÷ 0.1 = 1 000 hours.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "4bb2d78d-406d-4dbf-9312-ebb3df258dc4",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "The background radiation dose in four towns is measured.\n\nP: 0.9 mSv/year\nQ: 600 µSv/year\nR: 0.05 µSv/h\nS: 0.3 µSv/h\n\nA dose of less than 1 mSv/year is considered safe. Which town is above the safe level? [1 year = 8 760 hours]",
+      "choices": [
+        "P",
+        "R",
+        "S",
+        "Q"
+      ],
+      "answer": "C",
+      "explanation": "S: 0.3 × 8 760 = 2 628 µSv = 2.6 mSv/year. Q is 0.6 mSv/year and R is about 0.44 mSv/year.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "b87a681c-1abf-4524-863c-902dc1e92017",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "What is the similarity between X-rays and gamma rays?",
+      "choices": [
+        "Both are fast-moving particles with a negative charge",
+        "Both are ionising electromagnetic waves with no charge",
+        "Both are given out by the nucleus of an unstable atom",
+        "Both are non-ionising radiation used in microwave ovens"
+      ],
+      "answer": "B",
+      "explanation": "X-rays and gamma rays are both electromagnetic waves that can ionise air. Only gamma rays come from the decay of a nucleus.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "0fc30926-7643-4e0a-a8a5-1dbb919dc539",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "The sources of the ionising radiation received by a group of people are:\n\nRadon gas: 45%\nCosmic rays: 15%\nRocks and soil: 20%\nMedical X-rays: 18%\nNuclear tests: 2%\n\nWhat percentage comes from natural sources?",
+      "choices": [
+        "80%",
+        "60%",
+        "65%",
+        "20%"
+      ],
+      "answer": "A",
+      "explanation": "Radon gas, cosmic rays, and rocks and soil are natural: 45 + 15 + 20 = 80%.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "67f10f25-aa19-4cc2-896b-2afc6eccbabb",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "A source that gives out only alpha radiation is placed on a bench. A detector 1 m away shows only the background reading. Why?",
+      "choices": [
+        "The air has changed alpha radiation into light",
+        "The alpha radiation has no charge",
+        "The air has stopped the alpha radiation",
+        "The alpha radiation has passed the detector"
+      ],
+      "answer": "C",
+      "explanation": "Alpha radiation has a low penetrating power and can travel only a few centimetres in air.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "b4b380b2-106a-4daf-b0c4-572191a7919c",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "A narrow beam containing alpha radiation and gamma rays passes through a magnetic field. What happens to the beam?",
+      "choices": [
+        "It splits into two: one bends and one goes straight",
+        "It splits into two that bend in opposite directions",
+        "It stays as one beam that bends to one side",
+        "It stays as one beam that goes straight on"
+      ],
+      "answer": "A",
+      "explanation": "Alpha particles are charged, so they are deflected. Gamma rays have no charge, so they go straight on.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "b87a681c-1abf-4524-863c-902dc1e92017",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "Why are radio waves classified as non-ionising radiation?",
+      "choices": [
+        "They carry a negative electric charge",
+        "They are given out by unstable nuclei",
+        "They cannot remove electrons from atoms",
+        "They cannot travel through the air"
+      ],
+      "answer": "C",
+      "explanation": "Ionising radiation has enough energy to knock electrons out of atoms and form ions. Radio waves do not.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "871d4f62-6e8b-4d42-af40-1044bb665a8a",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "Why must the reproductive organs be protected from ionising radiation?",
+      "choices": [
+        "Damage to reproductive cells may cause defects in the next generation",
+        "Damage to reproductive cells makes a person immune to all diseases",
+        "Reproductive cells give out gamma rays after they are exposed",
+        "Reproductive cells store the radiation and increase its activity"
+      ],
+      "answer": "A",
+      "explanation": "Ionising radiation can change the genetic material in reproductive cells, and the changes may be passed on to the children.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "871d4f62-6e8b-4d42-af40-1044bb665a8a",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "Which set of materials is the thinnest shield that can stop each radiation?",
+      "choices": [
+        "Alpha: paper | Beta: thin aluminium | Gamma: thick lead",
+        "Alpha: thin aluminium | Beta: paper | Gamma: thick lead",
+        "Alpha: paper | Beta: thick lead | Gamma: thin aluminium",
+        "Alpha: thick lead | Beta: thin aluminium | Gamma: paper"
+      ],
+      "answer": "A",
+      "explanation": "The higher the penetrating power, the stronger the shield needed. Alpha is the easiest to stop and gamma is the hardest.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "31b7afab-6732-4bc6-b6df-f46265495963",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "The diagram shows an observation of the emission of ray Q.\n\nThe source is replaced with one that gives out alpha, beta and gamma radiation. Which are stopped before they reach the lead?",
+      "choices": [
+        "Alpha only",
+        "Alpha and beta",
+        "Alpha and gamma",
+        "Beta and gamma"
+      ],
+      "answer": "B",
+      "explanation": "Alpha is stopped by the paper and beta is stopped by the aluminium. Gamma rays pass through both.",
+      "diagram": true
+    },
+    {
+      "id": "184",
+      "source": "5d157867-4bf4-4f3a-b40a-b918d10fecc2",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "The diagram shows two radioactive radiations. Beta radiation is stopped at J and another radiation is stopped at K.\n\nA sheet of paper is placed between the source and J. What happens?",
+      "choices": [
+        "Only the radiation stopped at K passes through the paper",
+        "Only the radiation stopped at J passes through the paper",
+        "Both radiations still pass through the paper",
+        "Both radiations are stopped by the paper"
+      ],
+      "answer": "C",
+      "explanation": "Beta radiation is stopped by aluminium, and the radiation stopped only by lead is gamma. Both can pass through paper.",
+      "diagram": true
+    },
+    {
+      "id": "185",
+      "source": "5d157867-4bf4-4f3a-b40a-b918d10fecc2",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "The diagram shows two radioactive radiations. One is stopped at J and the other is stopped at K.\n\nBoth plates are removed and the radiations pass through an electric field instead. What happens?",
+      "choices": [
+        "Both radiations bend towards the same plate",
+        "Only the radiation that was stopped at J bends",
+        "Both radiations go straight on without bending",
+        "Only the radiation that was stopped at K bends"
+      ],
+      "answer": "B",
+      "explanation": "The radiation stopped at J is beta, which is negatively charged and is deflected. The one stopped at K is gamma, which has no charge.",
+      "diagram": true
+    },
+    {
+      "id": "186",
+      "source": "a2edbed1-9621-4ed5-b5ab-6b20c70d9a81",
+      "topic": "8.3 Ionising Radiation and Non-ionising Radiation",
+      "question": "The diagram shows the penetration power of a radioactive ray.\n\nWhat will happen if the aluminium plate is taken away?",
+      "choices": [
+        "The ray will reach the lead plate and stop there",
+        "The ray will pass through the lead plate easily",
+        "The ray will be stopped by the paper instead",
+        "The ray will bend back towards the source"
+      ],
+      "answer": "A",
+      "explanation": "The ray is beta. It passes through paper, so without the aluminium it travels on to the lead, which can also stop it.",
+      "diagram": true
+    },
+    {
+      "id": "187",
+      "source": "e33ebc8e-6592-4bd0-89ec-13cc3631814c",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "Why does the amount of carbon-14 in a tree decrease after the tree dies?",
+      "choices": [
+        "It decays only when the tree is not alive",
+        "It is changed into uranium-238 in the soil",
+        "It is used up in photosynthesis by the dead tree",
+        "It decays and is no longer replaced from the air"
+      ],
+      "answer": "D",
+      "explanation": "A living tree keeps taking in carbon, including carbon-14. After death no more is taken in, while the carbon-14 continues to decay.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "4bcce170-6a4a-484f-aff5-9c7e1e7ed3d3",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "In a paper factory, a beta source and a detector control the thickness of the paper. The detector reading suddenly drops. What should the machine do?",
+      "choices": [
+        "Move the rollers further apart",
+        "Increase the amount of beta radiation",
+        "Press the rollers closer together",
+        "Remove the detector from the paper"
+      ],
+      "answer": "C",
+      "explanation": "A lower reading means less beta radiation passes through, so the paper is too thick. Pressing the rollers closer makes it thinner.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "4bcce170-6a4a-484f-aff5-9c7e1e7ed3d3",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "A radioactive tracer is added to the water in an underground pipe. The detector readings along the pipe are:\n\nP: 40 counts per minute\nQ: 42 counts per minute\nR: 210 counts per minute\nS: 41 counts per minute\n\nWhere is the leak?",
+      "choices": [
+        "Q",
+        "R",
+        "P",
+        "S"
+      ],
+      "answer": "B",
+      "explanation": "Water carrying the tracer collects in the soil at the leak, so the reading is highest there.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "4bcce170-6a4a-484f-aff5-9c7e1e7ed3d3",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "A doctor wants to trace the blood flow of a patient with a detector outside the body. Which radioisotope is the most suitable?\n\nP: gives out alpha, half-life 6 hours\nQ: gives out gamma, half-life 6 hours\nR: gives out gamma, half-life 30 years\nS: gives out alpha, half-life 5 000 years",
+      "choices": [
+        "S",
+        "Q",
+        "R",
+        "P"
+      ],
+      "answer": "B",
+      "explanation": "Gamma rays can leave the body and reach the detector. A short half-life means the patient does not stay radioactive for long.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "4bcce170-6a4a-484f-aff5-9c7e1e7ed3d3",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "A smoke detector contains an alpha source that ionises the air so that a small current flows. Why does the alarm sound when there is smoke?",
+      "choices": [
+        "Smoke heats the alpha source, so it decays much faster",
+        "Smoke gives out alpha radiation, so the current rises",
+        "Smoke changes the alpha radiation into gamma rays",
+        "Smoke absorbs the alpha radiation, so the current drops"
+      ],
+      "answer": "D",
+      "explanation": "Smoke particles stop alpha radiation, so fewer ions are formed. The current falls and the alarm is switched on.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "fa0b7b2f-d130-4a1b-96a7-3aa5c15bcaca",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "Plant seeds are exposed to a controlled dose of gamma rays by agricultural scientists. What is the purpose?",
+      "choices": [
+        "To measure the age of the seeds before they are planted",
+        "To produce new varieties of plants with better qualities",
+        "To make the plants able to live without water and minerals",
+        "To make the seeds radioactive so that they grow in the dark"
+      ],
+      "answer": "B",
+      "explanation": "Gamma rays can change the genetic material of the seeds. Plants with useful changes, such as a higher yield, are then selected.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "47bde4ba-6bad-45f0-a2a6-af7ccd25557e",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "The dose rate is measured at different distances from a gamma source.\n\n1 m: 80 µSv/h\n2 m: 20 µSv/h\n4 m: 5 µSv/h\n\nWhat can be concluded?",
+      "choices": [
+        "Doubling the distance reduces the dose rate to one quarter",
+        "Doubling the distance reduces the dose rate to one half",
+        "Doubling the distance makes the dose rate twice as large",
+        "Doubling the distance does not change the dose rate"
+      ],
+      "answer": "A",
+      "explanation": "80 → 20 → 5: each time the distance doubles, the dose rate becomes one quarter. Keeping far from a source is a good safety measure.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "47bde4ba-6bad-45f0-a2a6-af7ccd25557e",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "Radioactive waste from a hospital has a half-life of 8 days. It can be disposed of when its activity is 1/16 of the starting value. How long must it be stored?",
+      "choices": [
+        "24 days",
+        "32 days",
+        "128 days",
+        "16 days"
+      ],
+      "answer": "B",
+      "explanation": "1/16 = 4 half-lives. 4 × 8 = 32 days.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "4bcce170-6a4a-484f-aff5-9c7e1e7ed3d3",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "In a factory, gamma rays pass through sealed tins of food moving on a belt to a detector. The reading for one tin is much higher than for the others. What does this show?",
+      "choices": [
+        "The tin has become radioactive",
+        "The tin contains too much food",
+        "The tin is not completely full",
+        "The tin is made of thicker metal"
+      ],
+      "answer": "C",
+      "explanation": "Food absorbs some of the gamma rays. A higher reading means that there is less food in the tin.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "860e0af8-7d5f-4139-b921-b0ca8ea5c5bd",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "Why should a pregnant woman avoid X-rays unless they are really needed?",
+      "choices": [
+        "The radiation may harm the developing baby",
+        "The radiation cannot pass through her body",
+        "The radiation will make the baby radioactive",
+        "The radiation will stop her from feeling pain"
+      ],
+      "answer": "A",
+      "explanation": "X-rays are ionising and can damage cells. The cells of a developing baby divide quickly and are easily harmed.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "47bde4ba-6bad-45f0-a2a6-af7ccd25557e",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "A worker is allowed a dose of at most 20 µSv in one day. The dose rate at his workplace is 5 µSv/h. What is the longest time he may work there in one day?",
+      "choices": [
+        "5 hours",
+        "100 hours",
+        "4 hours",
+        "15 hours"
+      ],
+      "answer": "C",
+      "explanation": "Time = 20 ÷ 5 = 4 hours. Limiting the time of exposure limits the dose.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "e33ebc8e-6592-4bd0-89ec-13cc3631814c",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "Uranium-238 in a rock slowly decays and finally becomes lead. How do the amounts of uranium and lead change as the rock gets older?",
+      "choices": [
+        "Uranium decreases and lead increases",
+        "Uranium increases and lead decreases",
+        "Uranium and lead both decrease",
+        "Uranium and lead both increase"
+      ],
+      "answer": "A",
+      "explanation": "More uranium decays into lead as time passes, so the ratio of uranium to lead can be used to estimate the age of the rock.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "fa0b7b2f-d130-4a1b-96a7-3aa5c15bcaca",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "Phosphorus-32 is added to two fertilisers. After two days the radiation in the leaves of two similar plants is measured.\n\nFertiliser A: 50 counts per minute\nFertiliser B: 120 counts per minute\n\nWhat can be concluded?",
+      "choices": [
+        "The plant absorbed fertiliser A faster than fertiliser B",
+        "Fertiliser B has a longer half-life than fertiliser A",
+        "Fertiliser A has made the leaves more radioactive",
+        "The plant absorbed fertiliser B faster than fertiliser A"
+      ],
+      "answer": "D",
+      "explanation": "Phosphorus-32 moves with the fertiliser. A higher reading in the leaves shows that more of fertiliser B has been absorbed in the same time.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "860e0af8-7d5f-4139-b921-b0ca8ea5c5bd",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "An X-ray technician stands in another room behind a wall lined with lead while a patient is being X-rayed. Why does the technician do this, although the patient does not?",
+      "choices": [
+        "The technician's body is not able to absorb X-rays",
+        "The technician works with X-rays many times every day",
+        "The patient's body is protected from X-rays by the bed",
+        "The patient is given a medicine that stops the X-rays"
+      ],
+      "answer": "B",
+      "explanation": "One X-ray gives the patient only a small dose, but small doses repeated many times a day would add up to a high dose for the technician.",
+      "diagram": false
+    },
+    {
+      "id": "201",
+      "source": "2ff31272-891e-4265-b84b-d224bec5b069",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "The diagram shows an experiment to investigate the absorption of fertiliser in a young plant.\n\nA similar plant is grown in soil with the same fertiliser but without substance R. What reading will be detected at its leaves?",
+      "choices": [
+        "The same high reading",
+        "Only the background reading",
+        "A reading twice as high",
+        "A reading that rises every day"
+      ],
+      "answer": "B",
+      "explanation": "Without the radioactive substance, the leaves do not contain a tracer, so only background radiation is detected.",
+      "diagram": true
+    },
+    {
+      "id": "202",
+      "source": "65d6601c-fe0d-4f4a-b851-1f87a1fb42ae",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "The diagram shows a symbol found on the wrapper of some fruits.\n\nWhy can the fruits be treated by this method after they have been wrapped?",
+      "choices": [
+        "Gamma rays make a hole in the wrapper",
+        "Gamma rays can pass through the wrapper",
+        "Gamma rays are stopped by the wrapper",
+        "Gamma rays make the wrapper radioactive"
+      ],
+      "answer": "B",
+      "explanation": "Gamma rays have a high penetrating power, so they pass through the wrapper and kill the microorganisms on the fruits.",
+      "diagram": true
+    },
+    {
+      "id": "203",
+      "source": "b1974876-be76-480f-8eac-e15e5d3cc6fc",
+      "topic": "8.4 Uses of Radioactive Radiation",
+      "question": "The diagram shows a symbol found on a container in the laboratory.\n\nWhich item should also carry this symbol?",
+      "choices": [
+        "A bottle of concentrated acid",
+        "A radio that receives radio waves",
+        "A box holding a cobalt-60 source",
+        "A can of petrol for a generator"
+      ],
+      "answer": "C",
+      "explanation": "The symbol warns of radioactive substances. Cobalt-60 is a radioisotope that gives out gamma rays.",
+      "diagram": true
     }
   ]
 }
