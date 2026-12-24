@@ -6,7 +6,7 @@
       "id": "01",
       "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
       "topic": "2.1 Cell – Structure, Function and Organisation",
-      "question": "The diagram shows an animal cell and a plant cell. Some structures are labelled P, Q, R and S.\n\nWhat is structure Q?",
+      "question": "The diagram shows an animal cell and a plant cell. Some structures are labelled P, Q, R and S.\n\nQ is the oval structure with folds inside it. What is structure Q?",
       "choices": [
         "Mitochondrion",
         "Nucleus",
@@ -21,7 +21,7 @@
       "id": "02",
       "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
       "topic": "2.1 Cell – Structure, Function and Organisation",
-      "question": "The diagram shows an animal cell and a plant cell. Some structures are labelled P, Q, R and S.\n\nWhat is the function of structure Q?",
+      "question": "The diagram shows an animal cell and a plant cell. Some structures are labelled P, Q, R and S.\n\nQ is the oval structure with folds inside it. What is the function of structure Q?",
       "choices": [
         "Releases energy through cell respiration",
         "Absorbs light energy for photosynthesis",
@@ -525,6 +525,1506 @@
       ],
       "answer": "A",
       "explanation": "All living cells respire all the time to get energy. Photosynthesis needs chlorophyll and light, so it happens only in green cells in the light.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which statement best describes a cell?",
+      "choices": [
+        "A group of tissues that carry out one function",
+        "A small space inside bones that stores minerals",
+        "The basic unit that makes up all living things",
+        "The smallest organ found in the human body"
+      ],
+      "answer": "C",
+      "explanation": "All living things are built from cells, so the cell is the basic unit of life. Tissues and organs are made of many cells.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Cells in the kidneys filter blood and form urine. Cells of the sweat glands produce sweat.\n\nWhich life process do these cells help to carry out?",
+      "choices": [
+        "Growth",
+        "Excretion",
+        "Reproduction",
+        "Photosynthesis"
+      ],
+      "answer": "B",
+      "explanation": "Urine and sweat carry waste materials out of the body. Removing waste is excretion.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A cell divides into two, and every new cell then divides into two again. How many rounds of division are needed for one cell to become 64 cells?",
+      "choices": [
+        "64",
+        "8",
+        "6",
+        "32"
+      ],
+      "answer": "C",
+      "explanation": "The numbers go 1 → 2 → 4 → 8 → 16 → 32 → 64. That is 6 rounds of division.",
+      "diagram": false
+    },
+    {
+      "id": "39",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A cell divides once every 30 minutes, and each new cell does the same. How many cells are formed from one cell after 2 hours?",
+      "choices": [
+        "8",
+        "32",
+        "4",
+        "16"
+      ],
+      "answer": "D",
+      "explanation": "In 2 hours there are 4 rounds of division: 1 → 2 → 4 → 8 → 16.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The steps below take place when an animal cell divides.\n\nI  The cytoplasm divides\nII  The parent cell grows\nIII  Two daughter cells are formed\nIV  The nucleus divides\n\nWhat is the correct order?",
+      "choices": [
+        "II, I, IV, III",
+        "I, IV, II, III",
+        "II, IV, I, III",
+        "IV, II, III, I"
+      ],
+      "answer": "C",
+      "explanation": "The parent cell grows first. Then its nucleus divides, followed by its cytoplasm, and two daughter cells are formed.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A skin cell divides to form two daughter cells. Which statement about the daughter cells is correct?",
+      "choices": [
+        "One is a skin cell while the other is a nerve cell",
+        "They have half of the genetic information of the parent cell",
+        "One has a nucleus while the other has only cytoplasm",
+        "They have the same genetic information as the parent"
+      ],
+      "answer": "D",
+      "explanation": "Cell division for growth and repair gives two identical daughter cells, each with a nucleus carrying the same genetic information.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Aiman scraped his knee when he fell. After a week, the wound was covered by new skin. What happened at the wound?",
+      "choices": [
+        "Red blood cells at the wound changed into new skin cells",
+        "Dead skin cells at the wound came back to life",
+        "Cells around the wound divided to replace the damaged cells",
+        "Cells around the wound grew larger to fill the empty space"
+      ],
+      "answer": "C",
+      "explanation": "Healing needs new cells. The cells around the wound divide actively to replace those that were damaged or lost.",
+      "diagram": false
+    },
+    {
+      "id": "43",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which of the following is NOT a reason why cell division is important?",
+      "choices": [
+        "It replaces dead skin cells",
+        "It lets a baby grow into an adult",
+        "It releases energy from glucose",
+        "It helps a broken bone to heal"
+      ],
+      "answer": "C",
+      "explanation": "Energy is released from glucose by cell respiration, not by cell division. Cell division is needed for growth, repair and replacing cells.",
+      "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "What may be formed when body cells divide too quickly and without control?",
+      "choices": [
+        "A tumour",
+        "A stoma",
+        "A sperm",
+        "A tissue fluid"
+      ],
+      "answer": "A",
+      "explanation": "Uncontrolled division forms a mass of abnormal cells called a tumour. Some tumours become cancer.",
+      "diagram": false
+    },
+    {
+      "id": "45",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A doctor tells two patients about their tumours.\n\nPatient 1: The tumour has a clear boundary and stays in one place.\nPatient 2: The tumour has no clear boundary and has spread to other parts of the body.\n\nWhich conclusion is correct?",
+      "choices": [
+        "Neither patient has a tumour",
+        "Patient 2 has cancer",
+        "Patient 1 has cancer",
+        "Both patients have cancer"
+      ],
+      "answer": "B",
+      "explanation": "A tumour that spreads to other parts of the body is cancerous. A tumour that stays in one place with a clear boundary is usually harmless.",
+      "diagram": false
+    },
+    {
+      "id": "46",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which habit helps to lower a person's risk of getting cancer?",
+      "choices": [
+        "Avoiding all physical exercise",
+        "Staying long in strong sunlight",
+        "Eating very little fruit",
+        "Not smoking cigarettes"
+      ],
+      "answer": "D",
+      "explanation": "Smoking is one of the causes of cancer, so not smoking lowers the risk. A poor diet, radiation and lack of exercise raise it.",
+      "diagram": false
+    },
+    {
+      "id": "47",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "In which part of a young plant do cells divide actively so that the plant grows downwards into the soil?",
+      "choices": [
+        "Bark of the stem",
+        "Petals of the flower",
+        "Tips of the roots",
+        "Surface of old leaves"
+      ],
+      "answer": "C",
+      "explanation": "Cells at the tips of roots and shoots keep dividing to form new cells. Division at the root tips makes the roots grow longer.",
+      "diagram": false
+    },
+    {
+      "id": "48",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Cells taken from the inside of the cheek are colourless and hard to see under a microscope. Which solution is usually added to stain them?",
+      "choices": [
+        "Lime water",
+        "Sodium hydroxide solution",
+        "Methylene blue solution",
+        "Sugar solution"
+      ],
+      "answer": "C",
+      "explanation": "Methylene blue stains the cheek cells so that parts such as the nucleus can be seen clearly.",
+      "diagram": false
+    },
+    {
+      "id": "49",
+      "source": "f024c32f-175f-492a-bd03-20ea98da43f7",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Why is iodine solution added to a piece of onion epidermis before it is viewed under a microscope?",
+      "choices": [
+        "To make the parts of the cells easier to see",
+        "To make the cells produce chlorophyll",
+        "To remove the cell walls of the cells",
+        "To make the cells divide more quickly"
+      ],
+      "answer": "A",
+      "explanation": "Iodine solution is a stain. It colours the cells so that their structures can be seen more clearly.",
+      "diagram": false
+    },
+    {
+      "id": "50",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "When preparing a slide, the cover slip is held at 45° and lowered slowly over the specimen. Why?",
+      "choices": [
+        "To prevent the stain from changing colour",
+        "To make the specimen larger than before",
+        "To prevent air bubbles from being trapped",
+        "To make the specimen thicker and firmer"
+      ],
+      "answer": "C",
+      "explanation": "Lowering the cover slip slowly pushes the air out. Trapped air bubbles make it hard to see the cells.",
+      "diagram": false
+    },
+    {
+      "id": "51",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A microscope has an eyepiece of magnification 10× and an objective lens of magnification 40×. What is the total magnification?",
+      "choices": [
+        "400×",
+        "4×",
+        "50×",
+        "4000×"
+      ],
+      "answer": "A",
+      "explanation": "Total magnification = eyepiece × objective lens = 10 × 40 = 400×.",
+      "diagram": false
+    },
+    {
+      "id": "52",
+      "source": "f024c32f-175f-492a-bd03-20ea98da43f7",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Why must a very thin layer of onion epidermis be used for a microscope slide?",
+      "choices": [
+        "Its cells keep dividing while they are being observed",
+        "Light can pass through it so the cells can be seen clearly",
+        "It has no cell walls, so the nucleus can be seen clearly",
+        "It contains more chloroplasts than a thick layer does"
+      ],
+      "answer": "B",
+      "explanation": "Light from below must pass through the specimen to reach the eye. A thick piece blocks light and has many layers of cells on top of each other.",
+      "diagram": false
+    },
+    {
+      "id": "53",
+      "source": "f024c32f-175f-492a-bd03-20ea98da43f7",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A student looks at cells from an onion bulb under a microscope. She sees cell walls and nuclei but no chloroplasts. What is the best explanation?",
+      "choices": [
+        "The bulb grows underground and does not carry out photosynthesis",
+        "The bulb is made of animal cells that do not need light energy",
+        "The cell walls have stopped the chloroplasts from being stained",
+        "The iodine solution has changed the chloroplasts into nuclei"
+      ],
+      "answer": "A",
+      "explanation": "Chloroplasts are found in plant cells that carry out photosynthesis. An onion bulb grows in the soil without light, so its cells have none.",
+      "diagram": false
+    },
+    {
+      "id": "54",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A student wrote these steps for observing cheek cells.\n\nStep 1: Place a drop of distilled water on a glass slide.\nStep 2: Put the scraped cheek cells in the water.\nStep 3: Add methylene blue solution and a cover slip.\nStep 4: Start observing with the highest power objective lens.\n\nWhich step is wrong?",
+      "choices": [
+        "Step 2",
+        "Step 1",
+        "Step 4",
+        "Step 3"
+      ],
+      "answer": "C",
+      "explanation": "Observation should start with the low power objective lens to find the cells, followed by the high power lens.",
+      "diagram": false
+    },
+    {
+      "id": "55",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which substance in the chromosomes carries genetic information?",
+      "choices": [
+        "Deoxyribonucleic acid (DNA)",
+        "Chlorophyll",
+        "Haemoglobin",
+        "Cellulose"
+      ],
+      "answer": "A",
+      "explanation": "Chromosomes in the nucleus are made of DNA, which carries genetic information. Haemoglobin carries oxygen and chlorophyll absorbs light.",
+      "diagram": false
+    },
+    {
+      "id": "56",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The nucleus of an Amoeba is removed in an experiment. What will most likely happen to the Amoeba?",
+      "choices": [
+        "It grows larger because it has more space for food",
+        "It dies because its activities are no longer controlled",
+        "It becomes a plant cell because its nucleus is missing",
+        "It lives normally because its cytoplasm is still present"
+      ],
+      "answer": "B",
+      "explanation": "The nucleus controls all the activities of the cell. Without it, the cell cannot carry on its life processes and dies.",
+      "diagram": false
+    },
+    {
+      "id": "57",
+      "source": "f024c32f-175f-492a-bd03-20ea98da43f7",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The structures found in two cells, X and Y, are listed below.\n\nCell X: nucleus, cytoplasm, cell membrane, mitochondria\nCell Y: nucleus, cytoplasm, cell membrane, mitochondria, cell wall, large vacuole, chloroplasts\n\nWhat are cells X and Y most likely to be?",
+      "choices": [
+        "X is a leaf cell and Y is a cheek cell",
+        "X and Y are both cells from a cheek",
+        "X is a cheek cell and Y is a leaf cell",
+        "X and Y are both cells from a leaf"
+      ],
+      "answer": "C",
+      "explanation": "Only plant cells have a cell wall and chloroplasts, so Y is from a leaf. X has none of these, so it is an animal cell.",
+      "diagram": false
+    },
+    {
+      "id": "58",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Muscle cells in the legs of a runner contain a large number of mitochondria. Why is this useful?",
+      "choices": [
+        "The cells need to make their own glucose",
+        "The cells need a fixed shape for support",
+        "The cells need a lot of energy to contract",
+        "The cells need a lot of space to store water"
+      ],
+      "answer": "C",
+      "explanation": "Mitochondria produce energy through cell respiration. Active muscle cells need a lot of energy to contract.",
+      "diagram": false
+    },
+    {
+      "id": "59",
+      "source": "f024c32f-175f-492a-bd03-20ea98da43f7",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Why does an animal cell not have a fixed shape?",
+      "choices": [
+        "It has no cell wall",
+        "It has no cytoplasm",
+        "It has no mitochondria",
+        "It has no cell membrane"
+      ],
+      "answer": "A",
+      "explanation": "The cell wall gives a plant cell its fixed shape. An animal cell has only a thin, flexible cell membrane on the outside.",
+      "diagram": false
+    },
+    {
+      "id": "60",
+      "source": "f024c32f-175f-492a-bd03-20ea98da43f7",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A potted plant was not watered for several days and its soft stem drooped. What happened in the cells of the stem?",
+      "choices": [
+        "The nuclei lost water and stopped dividing",
+        "The chloroplasts took in water and burst",
+        "The cell walls dissolved in the cell sap",
+        "The vacuoles lost water and gave less support"
+      ],
+      "answer": "D",
+      "explanation": "A vacuole filled with cell sap keeps a plant cell firm. When it loses water the cell becomes soft and the plant droops.",
+      "diagram": false
+    },
+    {
+      "id": "61",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which cell structure is matched with the WRONG function?",
+      "choices": [
+        "Vacuole: controls all the activities in the cell",
+        "Cell wall: gives support and a fixed shape",
+        "Chloroplast: absorbs light for photosynthesis",
+        "Mitochondrion: produces energy for the cell"
+      ],
+      "answer": "A",
+      "explanation": "The nucleus controls the activities in the cell. A vacuole stores cell sap and helps to support the plant cell.",
+      "diagram": false
+    },
+    {
+      "id": "62",
+      "source": "f024c32f-175f-492a-bd03-20ea98da43f7",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The following are four cell structures.\n\nI  Cell wall\nII  Nucleus\nIII  Chloroplast\nIV  Cell membrane\n\nWhich of them are found in both a leaf cell and a cheek cell?",
+      "choices": [
+        "II and IV",
+        "I and II",
+        "I and III",
+        "III and IV"
+      ],
+      "answer": "A",
+      "explanation": "The nucleus and cell membrane are found in both animal and plant cells. The cell wall and chloroplast are not found in animal cells.",
+      "diagram": false
+    },
+    {
+      "id": "63",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A cell can be compared to a factory. The guard at the factory gate checks what goes in and what goes out. Which part of the cell is like this guard?",
+      "choices": [
+        "Cytoplasm",
+        "Nucleus",
+        "Mitochondrion",
+        "Cell membrane"
+      ],
+      "answer": "D",
+      "explanation": "The cell membrane controls the movement of substances into and out of the cell, just like a guard at a gate.",
+      "diagram": false
+    },
+    {
+      "id": "64",
+      "source": "f024c32f-175f-492a-bd03-20ea98da43f7",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Cell M is a palisade cell from a leaf. Cell N is a root hair cell from the same plant. Which structure is found in cell M but not in cell N?",
+      "choices": [
+        "Cell wall",
+        "Vacuole",
+        "Chloroplast",
+        "Nucleus"
+      ],
+      "answer": "C",
+      "explanation": "Roots grow in the soil where there is no light, so root hair cells do not contain chloroplasts. Both cells have a cell wall, vacuole and nucleus.",
+      "diagram": false
+    },
+    {
+      "id": "65",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The average number of mitochondria in one cell of four types, P, Q, R and S, is given below.\n\nP: 100\nQ: 450\nR: 1800\nS: 700\n\nWhich cell most likely uses the most energy?",
+      "choices": [
+        "S",
+        "R",
+        "P",
+        "Q"
+      ],
+      "answer": "B",
+      "explanation": "Mitochondria produce energy for the cell. Cell R has the most mitochondria, so it most likely uses the most energy.",
+      "diagram": false
+    },
+    {
+      "id": "66",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Glucose in the blood enters a body cell and is used in cell respiration. Through which parts of the cell does the glucose pass, in the correct order?",
+      "choices": [
+        "Cytoplasm → cell membrane → mitochondrion",
+        "Cell membrane → cytoplasm → mitochondrion",
+        "Mitochondrion → cytoplasm → cell membrane",
+        "Cell membrane → mitochondrion → cytoplasm"
+      ],
+      "answer": "B",
+      "explanation": "The cell membrane is the outer layer of the cell. Glucose passes through it into the cytoplasm before reaching the mitochondria.",
+      "diagram": false
+    },
+    {
+      "id": "67",
+      "source": "31d2ef43-e4b0-4adc-852b-59aaf8d32952",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "How does a unicellular organism carry out life processes such as growth and reproduction?",
+      "choices": [
+        "Its organs carry out one process at a time",
+        "Its tissues share the processes among themselves",
+        "Its nearby organisms do the processes for it",
+        "Its single cell carries out all of the processes"
+      ],
+      "answer": "D",
+      "explanation": "A unicellular organism has only one cell, and this cell carries out every life process.",
+      "diagram": false
+    },
+    {
+      "id": "68",
+      "source": "31d2ef43-e4b0-4adc-852b-59aaf8d32952",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which group contains only unicellular organisms?",
+      "choices": [
+        "Euglena, Spirogyra, yeast",
+        "Mucor, Hydra, Spirogyra",
+        "Amoeba, Euglena, Paramecium",
+        "Amoeba, Hydra, Paramecium"
+      ],
+      "answer": "C",
+      "explanation": "Amoeba, Euglena and Paramecium each have one cell. Hydra, Spirogyra and Mucor are multicellular.",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "31d2ef43-e4b0-4adc-852b-59aaf8d32952",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Euglena can move from place to place and can also make its own food in sunlight. Which structure in Euglena allows it to make its own food?",
+      "choices": [
+        "Chloroplast",
+        "Vacuole",
+        "Nucleus",
+        "Mitochondrion"
+      ],
+      "answer": "A",
+      "explanation": "Euglena has chloroplasts, which contain chlorophyll that absorbs light energy for photosynthesis.",
+      "diagram": false
+    },
+    {
+      "id": "70",
+      "source": "31d2ef43-e4b0-4adc-852b-59aaf8d32952",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The diagram shows four organisms, P, Q, R and S. The drawings are not drawn to scale.\n\nWhich structure can be seen inside both organism P and organism Q?",
+      "choices": [
+        "Nucleus",
+        "Fin",
+        "Root",
+        "Chloroplast"
+      ],
+      "answer": "A",
+      "explanation": "P and Q are single cells, and each has a dark nucleus inside it. The root belongs to R and the fins belong to S.",
+      "diagram": true
+    },
+    {
+      "id": "71",
+      "source": "31d2ef43-e4b0-4adc-852b-59aaf8d32952",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A student wants to observe living unicellular organisms. Which sample is the most suitable?",
+      "choices": [
+        "A drop of cooking oil",
+        "A drop of pond water",
+        "A piece of copper wire",
+        "A pinch of table salt"
+      ],
+      "answer": "B",
+      "explanation": "Most unicellular organisms live in water or moist places, so pond water is likely to contain them.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "31d2ef43-e4b0-4adc-852b-59aaf8d32952",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Why is a microscope needed to see an Amoeba clearly?",
+      "choices": [
+        "Its body is made of colourless tissues",
+        "Its cell has no nucleus or cytoplasm",
+        "Its body is only one very small cell",
+        "Its cells are covered by thick cell walls"
+      ],
+      "answer": "C",
+      "explanation": "An Amoeba is made of a single, very small cell. It has a nucleus and cytoplasm but no tissues or cell wall.",
+      "diagram": false
+    },
+    {
+      "id": "73",
+      "source": "31d2ef43-e4b0-4adc-852b-59aaf8d32952",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "An elephant is much larger than a mouse. Which statement best explains this?",
+      "choices": [
+        "The mouse's body has only one cell",
+        "The elephant's body has many more cells",
+        "The mouse's cells never divide",
+        "The elephant's cells have no cytoplasm"
+      ],
+      "answer": "B",
+      "explanation": "Both are multicellular animals. The size of an organism depends mainly on the number of its cells.",
+      "diagram": false
+    },
+    {
+      "id": "74",
+      "source": "31d2ef43-e4b0-4adc-852b-59aaf8d32952",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Information about three organisms is given below.\n\nK: one cell, has no chloroplast\nL: many cells, green, lives in a pond\nM: one cell, green, lives in a pond\n\nWhich organisms could K, L and M be?",
+      "choices": [
+        "K: Paramecium, L: Spirogyra, M: Chlamydomonas",
+        "K: Paramecium, L: Chlamydomonas, M: Spirogyra",
+        "K: Chlamydomonas, L: Spirogyra, M: Paramecium",
+        "K: Spirogyra, L: Paramecium, M: Chlamydomonas"
+      ],
+      "answer": "A",
+      "explanation": "Paramecium is a single cell without chloroplasts. Spirogyra is green and has many cells, while Chlamydomonas is green and has one cell.",
+      "diagram": false
+    },
+    {
+      "id": "75",
+      "source": "31d2ef43-e4b0-4adc-852b-59aaf8d32952",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The single cell of an Amoeba divides into two. What does this cell division do for the Amoeba?",
+      "choices": [
+        "It produces a new individual",
+        "It forms a larger organ",
+        "It repairs a damaged tissue",
+        "It releases waste materials"
+      ],
+      "answer": "A",
+      "explanation": "In a unicellular organism, one cell is the whole organism. When the cell divides, two individuals are formed, so this is reproduction.",
+      "diagram": false
+    },
+    {
+      "id": "76",
+      "source": "31d2ef43-e4b0-4adc-852b-59aaf8d32952",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "What is one advantage of being a multicellular organism?",
+      "choices": [
+        "One cell alone has to carry out all life processes",
+        "The organism does not need any energy to stay alive",
+        "The organism can live without cell division",
+        "Different cells are specialised to do different jobs"
+      ],
+      "answer": "D",
+      "explanation": "A multicellular organism has many types of cells. Each type has a structure suited to its own function, so the work is shared.",
+      "diagram": false
+    },
+    {
+      "id": "77",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which type of cell forms a layer that covers and protects the surfaces of organs in the body?",
+      "choices": [
+        "Red blood cell",
+        "Nerve cell",
+        "Epithelial cell",
+        "Muscle cell"
+      ],
+      "answer": "C",
+      "explanation": "Epithelial cells are packed closely together to form a protective layer inside and outside the body.",
+      "diagram": false
+    },
+    {
+      "id": "78",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The diagram shows two types of cells in the human body, P and Q.\n\nWhich structure is present in cell Q but absent from cell P?",
+      "choices": [
+        "Nucleus",
+        "Cell membrane",
+        "Cell wall",
+        "Cytoplasm"
+      ],
+      "answer": "A",
+      "explanation": "Q (a nerve cell) has a nucleus, but P (a red blood cell) does not. Both have a cell membrane and cytoplasm, and neither has a cell wall.",
+      "diagram": true
+    },
+    {
+      "id": "79",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A red blood cell is a disc that is thinner in the middle than at the edge. How does this shape help the cell?",
+      "choices": [
+        "It gives more space to store genetic material",
+        "It lets the cell contract to push blood along",
+        "It gives a larger surface area to take in oxygen",
+        "It lets the cell surround and destroy germs"
+      ],
+      "answer": "C",
+      "explanation": "The biconcave disc shape increases the surface area of the cell, so oxygen is taken in more quickly.",
+      "diagram": false
+    },
+    {
+      "id": "80",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which substance in red blood cells combines with oxygen to carry it around the body?",
+      "choices": [
+        "Glucose",
+        "Chlorophyll",
+        "Haemoglobin",
+        "Mucus"
+      ],
+      "answer": "C",
+      "explanation": "Red blood cells contain haemoglobin, which transports oxygen to all parts of the body.",
+      "diagram": false
+    },
+    {
+      "id": "81",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "How do some white blood cells destroy bacteria that enter the body?",
+      "choices": [
+        "They carry the bacteria to the lungs",
+        "They send impulses to stop the bacteria",
+        "They contract and squeeze the bacteria out",
+        "They change shape and surround the bacteria"
+      ],
+      "answer": "D",
+      "explanation": "White blood cells can change their shape to surround bacteria and other foreign particles and destroy them.",
+      "diagram": false
+    },
+    {
+      "id": "82",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which cell carries genetic material from the mother to form a baby?",
+      "choices": [
+        "Ovum",
+        "White blood cell",
+        "Sperm",
+        "Epithelial cell"
+      ],
+      "answer": "A",
+      "explanation": "The ovum is the female reproductive cell and carries the mother's genetic material. The sperm carries the father's.",
+      "diagram": false
+    },
+    {
+      "id": "83",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A patient has far fewer red blood cells than normal and feels tired easily. What is the best explanation?",
+      "choices": [
+        "His cells get more oxygen, so less glucose is stored",
+        "His cells get less oxygen, so less energy is released",
+        "His blood has more germs, so his muscles are damaged",
+        "His nerves carry fewer impulses, so he cannot move"
+      ],
+      "answer": "B",
+      "explanation": "Red blood cells carry oxygen. With less oxygen, less cell respiration takes place and the body gets less energy.",
+      "diagram": false
+    },
+    {
+      "id": "84",
+      "source": "7b070568-3801-4400-9082-72d3db754672",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Siti steps on a sharp stone and quickly lifts her foot. Which statement describes the work of two types of cells in this action?",
+      "choices": [
+        "Red blood cells carry impulses and epithelial cells contract",
+        "Nerve cells carry impulses and muscle cells contract",
+        "Epithelial cells carry impulses and red blood cells contract",
+        "Muscle cells carry impulses and nerve cells contract"
+      ],
+      "answer": "B",
+      "explanation": "Nerve cells carry information as impulses. The impulses cause muscle cells to contract and lift the foot.",
+      "diagram": false
+    },
+    {
+      "id": "85",
+      "source": "471fb199-5275-4e9b-a6aa-be3214be0166",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Palisade cells are arranged closely together near the upper surface of a leaf and contain many chloroplasts. Why is this useful?",
+      "choices": [
+        "They can protect the roots from being damaged",
+        "They can absorb more light for photosynthesis",
+        "They can absorb more water from the soil",
+        "They can release more water vapour at night"
+      ],
+      "answer": "B",
+      "explanation": "The upper surface receives the most sunlight. Many chloroplasts there absorb more light energy for photosynthesis.",
+      "diagram": false
+    },
+    {
+      "id": "86",
+      "source": "471fb199-5275-4e9b-a6aa-be3214be0166",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "On a hot afternoon a plant is losing a lot of water. What do the guard cells do to prevent the plant from losing more water?",
+      "choices": [
+        "They open the stomata wider",
+        "They stop the roots from growing",
+        "They change into root hair cells",
+        "They close the stomata"
+      ],
+      "answer": "D",
+      "explanation": "Water vapour escapes through the stomata. When the guard cells close the stomata, less water is lost.",
+      "diagram": false
+    },
+    {
+      "id": "87",
+      "source": "471fb199-5275-4e9b-a6aa-be3214be0166",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The diagram shows a part of the lower epidermis of a leaf. Cell X is labelled.\n\nHow many guard cells surround the pore in the diagram?",
+      "choices": [
+        "6",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": "D",
+      "explanation": "A stoma is surrounded by a pair of guard cells. In the diagram, X is the upper one and the other is just below the pore.",
+      "diagram": true
+    },
+    {
+      "id": "88",
+      "source": "471fb199-5275-4e9b-a6aa-be3214be0166",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The diagram shows a part of the lower epidermis of a leaf. Cell X is labelled.\n\nWhat are the large cells with wavy edges that surround cell X?",
+      "choices": [
+        "Root hair cells",
+        "Epithelial cells",
+        "Palisade cells",
+        "Epidermal cells"
+      ],
+      "answer": "D",
+      "explanation": "These cells fit closely together to form the lower epidermis, so they are epidermal cells. Epithelial cells are found in animals.",
+      "diagram": true
+    },
+    {
+      "id": "89",
+      "source": "471fb199-5275-4e9b-a6aa-be3214be0166",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A gardener pulls a seedling out of the soil roughly and plants it in another pot. Many root hairs are broken. Why does the seedling wilt soon after this?",
+      "choices": [
+        "It takes in more carbon dioxide",
+        "It absorbs less water from the soil",
+        "It makes too much glucose",
+        "It absorbs less light from the Sun"
+      ],
+      "answer": "B",
+      "explanation": "Root hair cells give the roots a large surface area to absorb water. When many are lost, the plant cannot absorb enough water.",
+      "diagram": false
+    },
+    {
+      "id": "90",
+      "source": "471fb199-5275-4e9b-a6aa-be3214be0166",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Four seedlings of the same type and size have different numbers of root hairs. The volume of water each absorbed in one day is as follows.\n\n200 root hairs: 2 cm³\n400 root hairs: 4 cm³\n600 root hairs: 6 cm³\n800 root hairs: 8 cm³\n\nWhat can be concluded?",
+      "choices": [
+        "The more root hairs a seedling has, the less water it absorbs",
+        "A seedling with 800 root hairs loses water to the soil",
+        "The number of root hairs does not affect the water absorbed",
+        "The more root hairs a seedling has, the more water it absorbs"
+      ],
+      "answer": "D",
+      "explanation": "The volume of water absorbed increases as the number of root hairs increases, because the surface area for absorption is larger.",
+      "diagram": false
+    },
+    {
+      "id": "91",
+      "source": "471fb199-5275-4e9b-a6aa-be3214be0166",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which plant cell is matched with the WRONG function?",
+      "choices": [
+        "Root hair cell: absorbs water from the soil",
+        "Guard cell: absorbs mineral salts from the soil",
+        "Palisade cell: carries out photosynthesis",
+        "Epidermal cell: protects the parts below it"
+      ],
+      "answer": "B",
+      "explanation": "Guard cells control the opening and closing of the stomata. Mineral salts are absorbed by root hair cells.",
+      "diagram": false
+    },
+    {
+      "id": "92",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The following are parts of the human body.\n\nI  Stomach\nII  Epithelial cell\nIII  Digestive system\nIV  Epithelial tissue\n\nArrange them from the simplest to the most complex level of organisation.",
+      "choices": [
+        "IV, II, I, III",
+        "III, I, IV, II",
+        "II, I, IV, III",
+        "II, IV, I, III"
+      ],
+      "answer": "D",
+      "explanation": "The order is cell (II), tissue (IV), organ (I) and system (III).",
+      "diagram": false
+    },
+    {
+      "id": "93",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Many epidermal cells are joined to form a layer that covers a leaf. What is this layer called?",
+      "choices": [
+        "A system",
+        "An organ",
+        "An organism",
+        "A tissue"
+      ],
+      "answer": "D",
+      "explanation": "The layer is made of similar cells that carry out the same function, so it is a tissue.",
+      "diagram": false
+    },
+    {
+      "id": "94",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which example is matched with the WRONG level of organisation?",
+      "choices": [
+        "Sperm: cell",
+        "Mango tree: organism",
+        "Lung: organ",
+        "Kidney: tissue"
+      ],
+      "answer": "D",
+      "explanation": "A kidney is made of different tissues working together, so it is an organ and not a tissue.",
+      "diagram": false
+    },
+    {
+      "id": "95",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The mouth, stomach, small intestine and large intestine work together to break down food. What do they form?",
+      "choices": [
+        "An organism",
+        "A tissue",
+        "An organ",
+        "A system"
+      ],
+      "answer": "D",
+      "explanation": "A group of organs that work together for a specific function forms a system. This is the digestive system.",
+      "diagram": false
+    },
+    {
+      "id": "96",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The levels of organisation in a horse include the following.\n\nHeart muscle cell → J → heart → K → horse\n\nWhat are J and K?",
+      "choices": [
+        "J: heart muscle tissue, K: blood circulatory system",
+        "J: blood circulatory system, K: heart muscle tissue",
+        "J: blood vessel, K: heart muscle tissue",
+        "J: heart muscle tissue, K: respiratory system"
+      ],
+      "answer": "A",
+      "explanation": "Similar cells form a tissue, so J is heart muscle tissue. The heart is an organ of the blood circulatory system, which is K.",
+      "diagram": false
+    },
+    {
+      "id": "97",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The shoot of a plant consists of the stem, leaves, flowers and fruits. At which level of organisation is the shoot?",
+      "choices": [
+        "System",
+        "Cell",
+        "Tissue",
+        "Organ"
+      ],
+      "answer": "A",
+      "explanation": "The stem, leaves, flowers and fruits are organs. Organs that work together form a system, so this is the shoot system.",
+      "diagram": false
+    },
+    {
+      "id": "98",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which system takes oxygen from the air into the body and removes carbon dioxide from the body?",
+      "choices": [
+        "Skeletal system",
+        "Respiratory system",
+        "Digestive system",
+        "Endocrine system"
+      ],
+      "answer": "B",
+      "explanation": "Air enters the lungs of the respiratory system. Oxygen is taken in and carbon dioxide is breathed out.",
+      "diagram": false
+    },
+    {
+      "id": "99",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which system drains fluid from the tissues back into the blood vessels and helps to protect the body from infection?",
+      "choices": [
+        "Reproductive system",
+        "Lymphatic system",
+        "Skeletal system",
+        "Muscular system"
+      ],
+      "answer": "B",
+      "explanation": "The lymphatic system returns lymph fluid to the blood vessels and helps the body to fight infections.",
+      "diagram": false
+    },
+    {
+      "id": "100",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A person whose skin is badly burnt quickly loses water and cannot control the body temperature well. Which system has been damaged?",
+      "choices": [
+        "Endocrine system",
+        "Reproductive system",
+        "Integumentary system",
+        "Digestive system"
+      ],
+      "answer": "C",
+      "explanation": "The integumentary system includes the skin. It protects the body from losing too much water and helps to control body temperature.",
+      "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The brain, spinal cord and nerves work together to control the actions of the body. Which system do they form?",
+      "choices": [
+        "Muscular system",
+        "Lymphatic system",
+        "Endocrine system",
+        "Nervous system"
+      ],
+      "answer": "D",
+      "explanation": "The nervous system carries information as impulses between the brain and all parts of the body.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which two systems work together directly to move the bones when a person climbs the stairs?",
+      "choices": [
+        "Lymphatic system and excretory system",
+        "Reproductive system and muscular system",
+        "Muscular system and skeletal system",
+        "Digestive system and skeletal system"
+      ],
+      "answer": "C",
+      "explanation": "The muscles contract and pull on the bones. The muscular and skeletal systems work together to cause movement.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "During a run, oxygen from the air must reach the leg muscles. Through which systems does the oxygen pass, in the correct order?",
+      "choices": [
+        "Digestive system → blood circulatory system",
+        "Respiratory system → blood circulatory system",
+        "Respiratory system → digestive system",
+        "Blood circulatory system → respiratory system"
+      ],
+      "answer": "B",
+      "explanation": "Oxygen enters the body through the respiratory system. The blood circulatory system then carries it to the muscles.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The kidneys of a patient have stopped working. What is the most likely effect?",
+      "choices": [
+        "Food can no longer be broken down",
+        "Waste materials build up in the blood",
+        "Impulses can no longer reach the brain",
+        "Oxygen can no longer enter the lungs"
+      ],
+      "answer": "B",
+      "explanation": "The kidneys are organs of the excretory system. If they fail, waste materials are not removed and collect in the blood.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "5845060d-4a8d-4c90-8299-28ff61015f74",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "When does cell respiration take place in a green plant?",
+      "choices": [
+        "Only when the plant is not making food",
+        "Only in the day when there is sunlight",
+        "All the time, during the day and at night",
+        "Only at night when there is no sunlight"
+      ],
+      "answer": "C",
+      "explanation": "Living cells always need energy, so cell respiration takes place at all times. Only photosynthesis needs light.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "5845060d-4a8d-4c90-8299-28ff61015f74",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "Why does a person breathe faster while running?",
+      "choices": [
+        "The lungs need more glucose to be made from the air",
+        "The muscle cells need more carbon dioxide for energy",
+        "The blood needs more water to be made from the air",
+        "The muscle cells need more oxygen for cell respiration"
+      ],
+      "answer": "D",
+      "explanation": "Running needs more energy. The muscle cells carry out more cell respiration, so they need more oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "5845060d-4a8d-4c90-8299-28ff61015f74",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "How is breathing different from cell respiration?",
+      "choices": [
+        "Breathing needs glucose and light, while cell respiration needs only chlorophyll",
+        "Breathing exchanges gases, while cell respiration releases energy from glucose",
+        "Breathing happens in all cells, while cell respiration happens in the lungs only",
+        "Breathing releases energy from glucose, while cell respiration exchanges gases"
+      ],
+      "answer": "B",
+      "explanation": "Breathing is the exchange of gases between the body and its surroundings. Cell respiration breaks down glucose inside cells to release energy.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "5845060d-4a8d-4c90-8299-28ff61015f74",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "Air from a flask of germinating seeds is passed through lime water. The lime water turns cloudy. What does this show?",
+      "choices": [
+        "The seeds give out oxygen",
+        "The seeds take in light energy",
+        "The seeds take in nitrogen",
+        "The seeds give out carbon dioxide"
+      ],
+      "answer": "D",
+      "explanation": "Carbon dioxide turns lime water cloudy. The germinating seeds produce it during cell respiration.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "5845060d-4a8d-4c90-8299-28ff61015f74",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "Living germinating seeds are kept in a vacuum flask with a thermometer. After two days, the temperature rises from 28 °C to 34 °C. Why?",
+      "choices": [
+        "The seeds change water into oxygen and carbon dioxide",
+        "The seeds stop dividing and store energy as starch",
+        "Photosynthesis in the seeds absorbs heat from the air",
+        "Cell respiration in the seeds releases energy as heat"
+      ],
+      "answer": "D",
+      "explanation": "The seeds break down glucose in cell respiration. Part of the energy released is heat, which raises the temperature.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "5845060d-4a8d-4c90-8299-28ff61015f74",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "A student wants to show that living seeds release heat. She puts germinating seeds in vacuum flask 1. What should she put in vacuum flask 2 as the control?",
+      "choices": [
+        "Twice the mass of germinating seeds",
+        "The same mass of boiled seeds",
+        "A small green plant in soil",
+        "The same mass of ice cubes"
+      ],
+      "answer": "B",
+      "explanation": "Boiled seeds are dead and do not respire. Keeping everything else the same shows that the heat comes from living seeds.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "5845060d-4a8d-4c90-8299-28ff61015f74",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "Which organisms carry out cell respiration?",
+      "choices": [
+        "Plants, but not humans or animals",
+        "Humans and animals, but not plants",
+        "Animals and plants, but not microorganisms",
+        "Humans, animals, plants and microorganisms"
+      ],
+      "answer": "D",
+      "explanation": "All living things need energy to stay alive, so all of them carry out cell respiration.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "5845060d-4a8d-4c90-8299-28ff61015f74",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "Where do human cells get the glucose they need for cell respiration?",
+      "choices": [
+        "From the oxygen that is breathed into the lungs",
+        "From the food that is eaten and digested",
+        "From the sunlight that falls on the skin",
+        "From the carbon dioxide found in the blood"
+      ],
+      "answer": "B",
+      "explanation": "Food such as rice is digested into glucose, which the blood carries to the cells. Humans cannot make glucose from sunlight.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "25d4f354-c731-456e-b188-d91e0cdb70e3",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "What is the role of chlorophyll in photosynthesis?",
+      "choices": [
+        "It absorbs light energy",
+        "It absorbs water from the soil",
+        "It breaks down glucose",
+        "It stores the starch made"
+      ],
+      "answer": "A",
+      "explanation": "Chlorophyll is the green substance in chloroplasts. It absorbs light energy for photosynthesis.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "25d4f354-c731-456e-b188-d91e0cdb70e3",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "The diagram shows photosynthesis in a plant.\n\nThrough which part of the plant does water enter, as shown by the arrows at the bottom?",
+      "choices": [
+        "Stem",
+        "Flowers",
+        "Roots",
+        "Leaves"
+      ],
+      "answer": "C",
+      "explanation": "The bottom arrows show water and mineral salts moving from the soil into the roots. The water is then carried up to the leaves.",
+      "diagram": true
+    },
+    {
+      "id": "115",
+      "source": "25d4f354-c731-456e-b188-d91e0cdb70e3",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "In which form is the extra glucose made by a leaf stored?",
+      "choices": [
+        "Oxygen",
+        "Chlorophyll",
+        "Mineral salts",
+        "Starch"
+      ],
+      "answer": "D",
+      "explanation": "Glucose that is not used at once is changed into starch and stored. This is why a leaf is tested for starch to show photosynthesis.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "25d4f354-c731-456e-b188-d91e0cdb70e3",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "What change of energy takes place during photosynthesis?",
+      "choices": [
+        "Chemical energy in food is changed into light energy",
+        "Heat energy from the soil is changed into sound energy",
+        "Light energy is changed into chemical energy stored in food",
+        "Electrical energy in the leaf is changed into light energy"
+      ],
+      "answer": "C",
+      "explanation": "Chlorophyll absorbs light energy. It is stored as chemical energy in glucose.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "25d4f354-c731-456e-b188-d91e0cdb70e3",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "A mushroom grows in a sunny place with enough water and carbon dioxide, but it cannot make its own food. Why?",
+      "choices": [
+        "It has no chlorophyll",
+        "It has no living cells",
+        "It cannot take in any water",
+        "It cannot carry out cell respiration"
+      ],
+      "answer": "A",
+      "explanation": "Photosynthesis needs chlorophyll to absorb light. Mushrooms are not green because they have no chlorophyll.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "25d4f354-c731-456e-b188-d91e0cdb70e3",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "A lamp was placed at different distances from a water plant. The number of gas bubbles released by the plant in one minute is as follows.\n\n10 cm: 40 bubbles\n20 cm: 25 bubbles\n30 cm: 12 bubbles\n40 cm: 5 bubbles\n\nWhat can be concluded?",
+      "choices": [
+        "Photosynthesis is faster when the light is weaker",
+        "Photosynthesis is faster when the light is stronger",
+        "Photosynthesis stops when the lamp is 20 cm away",
+        "Photosynthesis does not depend on the light"
+      ],
+      "answer": "B",
+      "explanation": "The nearer the lamp, the stronger the light. More bubbles of oxygen are released, so photosynthesis is faster.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "32c2fd73-83cf-4086-a12e-66c135d4c1c6",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "The diagram shows one step in the starch test on a leaf.\n\nWhat is the colour of the ethanol a few minutes after this step begins?",
+      "choices": [
+        "Green",
+        "Brown",
+        "Blue-black",
+        "Red"
+      ],
+      "answer": "A",
+      "explanation": "Chlorophyll from the leaf dissolves in the hot ethanol, so the ethanol turns green and the leaf becomes pale.",
+      "diagram": true
+    },
+    {
+      "id": "120",
+      "source": "32c2fd73-83cf-4086-a12e-66c135d4c1c6",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "The diagram shows one step in the starch test on a leaf.\n\nWhat is the function of the hot water in the beaker?",
+      "choices": [
+        "To heat the ethanol in the boiling tube",
+        "To give the leaf water for photosynthesis",
+        "To cool the ethanol in the boiling tube",
+        "To dissolve the starch in the leaf"
+      ],
+      "answer": "A",
+      "explanation": "The hot water around the boiling tube passes heat to the ethanol without a direct flame.",
+      "diagram": true
+    },
+    {
+      "id": "121",
+      "source": "32c2fd73-83cf-4086-a12e-66c135d4c1c6",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "In a starch test, why is the leaf first dipped into boiling water?",
+      "choices": [
+        "To give the leaf more water to make starch",
+        "To break the cell walls and soften the leaf",
+        "To add more chlorophyll to the leaf",
+        "To change the starch in the leaf into glucose"
+      ],
+      "answer": "B",
+      "explanation": "Boiling water kills the cells and breaks down the cell walls. The leaf becomes soft, so ethanol and iodine can enter easily.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "32c2fd73-83cf-4086-a12e-66c135d4c1c6",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "A leaf that has been in hot ethanol is pale and brittle. What should be done before iodine solution is added?",
+      "choices": [
+        "Leave the leaf in sunlight for two days",
+        "Put the leaf back on the plant to grow",
+        "Hold the leaf over a flame to dry it",
+        "Dip the leaf in hot water to soften it"
+      ],
+      "answer": "D",
+      "explanation": "The ethanol makes the leaf hard and brittle. Dipping it in hot water softens it so that it can be spread out on a white tile.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "af0cf4d3-8997-402f-9b88-0cb6d5d82053",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "The diagram shows the results of the starch test on two leaves, P and Q, from the same plant. Leaf P was exposed to sunlight while leaf Q was covered with black paper for two days before the test.\n\nWhat was changed on purpose in this experiment?",
+      "choices": [
+        "Colour of the iodine solution used",
+        "Presence of water in the soil",
+        "Presence of light on the leaf",
+        "Type of plant used"
+      ],
+      "answer": "C",
+      "explanation": "One leaf received light and the other did not, so the presence of light is the variable that was changed. Both leaves came from the same plant.",
+      "diagram": true
+    },
+    {
+      "id": "124",
+      "source": "af0cf4d3-8997-402f-9b88-0cb6d5d82053",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "The diagram shows the results of the starch test on two leaves, P and Q, from the same plant. Leaf Q was covered with black paper for two days before the test.\n\nAnother leaf was covered like leaf Q, then uncovered and left in bright sunlight for a whole day before it was tested. What colour would the iodine solution on it show?",
+      "choices": [
+        "Green",
+        "Brown",
+        "Blue-black",
+        "Colourless"
+      ],
+      "answer": "C",
+      "explanation": "After it is uncovered, the leaf receives light and carries out photosynthesis. It makes starch again, so it turns blue-black like leaf P.",
+      "diagram": true
+    },
+    {
+      "id": "125",
+      "source": "af0cf4d3-8997-402f-9b88-0cb6d5d82053",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "Before a photosynthesis experiment, a potted plant is kept in a dark cupboard for two days. What is the purpose of this?",
+      "choices": [
+        "To stop cell respiration in the leaves",
+        "To remove the starch already in the leaves",
+        "To remove the chlorophyll in the leaves",
+        "To increase the starch already in the leaves"
+      ],
+      "answer": "B",
+      "explanation": "In the dark, the plant cannot make new starch and uses up what it has stored. Any starch found later must have been made during the experiment.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "af0cf4d3-8997-402f-9b88-0cb6d5d82053",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "A leaf with green and white parts was left in sunlight and then tested for starch. Only the parts that had been green turned blue-black. What does this show?",
+      "choices": [
+        "Water is needed for photosynthesis",
+        "Oxygen is needed for photosynthesis",
+        "Carbon dioxide is needed for photosynthesis",
+        "Chlorophyll is needed for photosynthesis"
+      ],
+      "answer": "D",
+      "explanation": "The green parts contain chlorophyll and the white parts do not. Starch was made only where there was chlorophyll.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "af0cf4d3-8997-402f-9b88-0cb6d5d82053",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "Two starch-free plants are placed in sunlight under separate glass covers. The air under cover 1 is normal. The air under cover 2 has its carbon dioxide removed. The leaves are then tested with iodine solution.\n\nWhat is the expected result?",
+      "choices": [
+        "Leaf 1 stays brown and leaf 2 turns blue-black",
+        "Leaf 1 turns blue-black and leaf 2 stays brown",
+        "Leaf 1 and leaf 2 both turn blue-black",
+        "Leaf 1 and leaf 2 both stay brown"
+      ],
+      "answer": "B",
+      "explanation": "Without carbon dioxide, the plant under cover 2 cannot make starch. The plant under cover 1 has all it needs for photosynthesis.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "af0cf4d3-8997-402f-9b88-0cb6d5d82053",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "Hui Min wants to find out whether light is needed for photosynthesis. Which pair of plants should she compare?",
+      "choices": [
+        "One in light without water, and one in the dark with water",
+        "One in light with water, and one in the dark with water",
+        "One in light with water, and one in light without water",
+        "One in light with water, and one in the dark without water"
+      ],
+      "answer": "B",
+      "explanation": "In a fair test, only the variable being studied is changed. Here only the light should differ, while the water stays the same.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "5845060d-4a8d-4c90-8299-28ff61015f74",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "How do cell respiration and photosynthesis complement each other?",
+      "choices": [
+        "The products of one process are used in the other process",
+        "Both processes make the food needed by animals",
+        "Both processes use up the same gas from the air",
+        "One process starts only when the other process stops"
+      ],
+      "answer": "A",
+      "explanation": "Photosynthesis gives out oxygen and makes glucose, which are used in cell respiration. Cell respiration gives out carbon dioxide and water, which are used in photosynthesis.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "25d4f354-c731-456e-b188-d91e0cdb70e3",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "Which gas does a green plant take in from the air at midnight, and for which process?",
+      "choices": [
+        "Carbon dioxide, for cell respiration",
+        "Oxygen, for photosynthesis",
+        "Oxygen, for cell respiration",
+        "Carbon dioxide, for photosynthesis"
+      ],
+      "answer": "C",
+      "explanation": "There is no sunlight at midnight, so photosynthesis stops. Cell respiration continues and uses oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "25d4f354-c731-456e-b188-d91e0cdb70e3",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "A large area of forest is cut down. How does this affect the gases in the air around it?",
+      "choices": [
+        "More carbon dioxide is absorbed and less oxygen is released",
+        "Less carbon dioxide is absorbed and more oxygen is released",
+        "Less carbon dioxide is absorbed and less oxygen is released",
+        "More carbon dioxide is absorbed and more oxygen is released"
+      ],
+      "answer": "C",
+      "explanation": "Green plants absorb carbon dioxide and release oxygen in photosynthesis. With fewer trees, both of these are reduced.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "25d4f354-c731-456e-b188-d91e0cdb70e3",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "Water plants are placed in an aquarium that has fish and receives sunlight. How do the water plants help the fish to breathe?",
+      "choices": [
+        "They release nitrogen into the water",
+        "They release more carbon dioxide than they absorb",
+        "They release oxygen into the water",
+        "They remove oxygen from the water"
+      ],
+      "answer": "C",
+      "explanation": "In sunlight, the water plants carry out photosynthesis and release oxygen, which the fish use in cell respiration.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "25d4f354-c731-456e-b188-d91e0cdb70e3",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "A farmer adds some carbon dioxide to the air in a greenhouse that is bright and well watered. Why does this help the vegetables to grow faster?",
+      "choices": [
+        "The plants can carry out more photosynthesis and make more food",
+        "The plants can absorb more mineral salts through their leaves",
+        "The plants can stop cell respiration and keep all of their oxygen",
+        "The plants can carry out less photosynthesis and save more light"
+      ],
+      "answer": "A",
+      "explanation": "Carbon dioxide is a raw material for photosynthesis. More of it lets the plants make more glucose for growth.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "5845060d-4a8d-4c90-8299-28ff61015f74",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "A student compares cell respiration and photosynthesis. Which statement is WRONG?",
+      "choices": [
+        "Cell respiration uses oxygen, while photosynthesis produces oxygen",
+        "Cell respiration happens at all times, while photosynthesis needs light",
+        "Cell respiration absorbs light energy, while photosynthesis releases energy",
+        "Cell respiration breaks down glucose, while photosynthesis makes glucose"
+      ],
+      "answer": "C",
+      "explanation": "It is the other way round: photosynthesis absorbs light energy, and cell respiration releases energy from glucose.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "5845060d-4a8d-4c90-8299-28ff61015f74",
+      "topic": "2.2 Cell Respiration and Photosynthesis",
+      "question": "Four living things are kept separately in closed glass jars in bright sunlight. In which jar will the amount of oxygen increase after a few hours?",
+      "choices": [
+        "Jar with a green water plant",
+        "Jar with a grasshopper",
+        "Jar with some mushrooms",
+        "Jar with a small frog"
+      ],
+      "answer": "A",
+      "explanation": "In bright light, the green plant releases more oxygen by photosynthesis than it uses in cell respiration. The others only use oxygen.",
       "diagram": false
     }
   ]
