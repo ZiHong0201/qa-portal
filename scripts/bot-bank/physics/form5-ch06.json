@@ -1801,6 +1801,1206 @@
       "answer": "A",
       "explanation": "If nothing absorbs the extra neutrons, each fission causes several more. The energy is released almost at once, as in an atomic bomb.",
       "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "f2dfbfea-6d99-4c5d-b387-c57e6a2e6648",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows a decay series on a graph of nucleon number, A, against proton number, Z.\n\nWhat is emitted when Th with A = 234 changes to Pa?",
+      "choices": [
+        "An alpha particle",
+        "A gamma ray only",
+        "A beta particle",
+        "A neutron"
+      ],
+      "answer": "C",
+      "explanation": "A stays at 234 and Z rises from 90 to 91. This happens in beta decay, when a neutron changes into a proton and an electron.",
+      "diagram": true
+    },
+    {
+      "id": "122",
+      "source": "f2dfbfea-6d99-4c5d-b387-c57e6a2e6648",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows a decay series on a graph of nucleon number, A, against proton number, Z.\n\nThe point at A = 234 and Z = 92 has no label. Which element is it?",
+      "choices": [
+        "Uranium",
+        "Radium",
+        "Protactinium",
+        "Thorium"
+      ],
+      "answer": "A",
+      "explanation": "The proton number decides the element. The graph shows that U has Z = 92, so this nucleus is also uranium, but with fewer neutrons.",
+      "diagram": true
+    },
+    {
+      "id": "123",
+      "source": "f2dfbfea-6d99-4c5d-b387-c57e6a2e6648",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows a decay series from uranium (U) to radium (Ra).\n\nThree alpha particles are emitted, which remove 6 protons. Why is the proton number of Ra only 4 less than that of U?",
+      "choices": [
+        "Two beta decays each add one proton",
+        "Two protons are changed into neutrons",
+        "Two gamma rays each add one proton",
+        "One alpha particle carries no protons"
+      ],
+      "answer": "A",
+      "explanation": "In each beta decay a neutron changes into a proton, so Z rises by 1. The total change in Z is −6 + 2 = −4.",
+      "diagram": true
+    },
+    {
+      "id": "124",
+      "source": "f2dfbfea-6d99-4c5d-b387-c57e6a2e6648",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows a decay series on a graph of nucleon number, A, against proton number, Z.\n\nThe Ra nucleus emits one more alpha particle. Where on the graph is the next nucleus?",
+      "choices": [
+        "A = 222, Z = 88",
+        "A = 222, Z = 86",
+        "A = 224, Z = 86",
+        "A = 226, Z = 89"
+      ],
+      "answer": "B",
+      "explanation": "In alpha decay A falls by 4 and Z falls by 2. For Ra, A = 226 − 4 = 222 and Z = 88 − 2 = 86.",
+      "diagram": true
+    },
+    {
+      "id": "125",
+      "source": "23c38c33-415d-4823-9590-3f0c9404f1bf",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows a worker using a radioisotope in an underground water pipe to find a leak.\n\nWhy is a radioisotope that emits only alpha particles NOT suitable?",
+      "choices": [
+        "Alpha particles pass straight through the detector",
+        "Alpha particles are too light to be carried by water",
+        "Alpha particles are stopped by the soil",
+        "Alpha particles dissolve the wall of the pipe"
+      ],
+      "answer": "C",
+      "explanation": "Alpha particles have a very low penetrating power. They cannot pass through the soil to reach the detector on the surface.",
+      "diagram": true
+    },
+    {
+      "id": "126",
+      "source": "23c38c33-415d-4823-9590-3f0c9404f1bf",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows a worker using a radioisotope in an underground water pipe to find a leak.\n\nHow does the worker know where the leak is?",
+      "choices": [
+        "The detector gives the same reading along the whole pipe",
+        "The detector becomes hot when it is above the leak",
+        "The detector gives its highest reading above the leak",
+        "The detector gives a zero reading above the leak"
+      ],
+      "answer": "C",
+      "explanation": "Water with the radioisotope collects in the soil at the leak. More radiation reaches the detector there, so the count rate is higher.",
+      "diagram": true
+    },
+    {
+      "id": "127",
+      "source": "23c38c33-415d-4823-9590-3f0c9404f1bf",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows a worker using a radioisotope in an underground water pipe to find a leak.\n\nWhy should the radioisotope NOT have a half-life of many years?",
+      "choices": [
+        "All of it would decay before it reached the leak",
+        "Its half-life would become shorter in the cold water",
+        "It would give out no radiation while it is in the pipe",
+        "The water and soil would stay radioactive for a long time"
+      ],
+      "answer": "D",
+      "explanation": "A half-life of some hours is long enough for the test. After that the activity soon falls to a safe level.",
+      "diagram": true
+    },
+    {
+      "id": "128",
+      "source": "25147a48-8dbb-412d-86fb-743ed2549ed1",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows the mass of undecayed sodium-24 (Natrium-24) at different times.\n\nWhat mass of sodium-24 has decayed after 30 hours?",
+      "choices": [
+        "54 g",
+        "60 g",
+        "18 g",
+        "36 g"
+      ],
+      "answer": "A",
+      "explanation": "18 g is still undecayed after 30 hours, so the mass that has decayed is 72 − 18 = 54 g.",
+      "diagram": true
+    },
+    {
+      "id": "129",
+      "source": "25147a48-8dbb-412d-86fb-743ed2549ed1",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows the mass of undecayed sodium-24 (Natrium-24) at different times.\n\nHow long after the start is only 2.25 g of sodium-24 undecayed?",
+      "choices": [
+        "60 hours",
+        "45 hours",
+        "90 hours",
+        "75 hours"
+      ],
+      "answer": "D",
+      "explanation": "72 → 36 → 18 → 9 → 4.5 → 2.25 g is 5 half-lives. The time is 5 × 15 = 75 hours.",
+      "diagram": true
+    },
+    {
+      "id": "130",
+      "source": "370577b4-5d27-45f6-8139-4e5d1c8413a9",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows an equation for the decay of polonium (Po).\n\nHow many neutrons are there in particle X?",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": "C",
+      "explanation": "X has a nucleon number of 210 − 206 = 4 and a proton number of 84 − 82 = 2. It has 4 − 2 = 2 neutrons.",
+      "diagram": true
+    },
+    {
+      "id": "131",
+      "source": "40b9fa59-0c2d-4fd9-b228-68ebab04b3a8",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The diagram shows an equation for a nuclear fusion reaction.\n\nThe total nucleon number is 5 on both sides. Why is the total mass after the reaction still less than before?",
+      "choices": [
+        "Some mass has changed into energy",
+        "One proton has been destroyed",
+        "One neutron has been destroyed",
+        "Some mass has changed into electrons"
+      ],
+      "answer": "A",
+      "explanation": "No nucleons are lost, but there is a mass defect. The lost mass appears as energy, given by E = Δmc².",
+      "diagram": true
+    },
+    {
+      "id": "132",
+      "source": "45590cc8-5c67-42cb-a8dc-de2719661f4b",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows an equation for the alpha decay of polonium (Po) to lead (Pb).\n\nHow many neutrons are there in the lead nucleus?",
+      "choices": [
+        "210",
+        "128",
+        "132",
+        "130"
+      ],
+      "answer": "B",
+      "explanation": "The nucleon number of Pb is m = 214 − 4 = 210. Number of neutrons = 210 − 82 = 128.",
+      "diagram": true
+    },
+    {
+      "id": "133",
+      "source": "4b6d78e8-7e99-45d6-be3b-bbd222e5dc8a",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows the decay graphs of two radioactive sources, X and Y.\n\nWhat is the ratemeter reading for source X at 1 minute?",
+      "choices": [
+        "15 counts per minute",
+        "17 counts per minute",
+        "25 counts per minute",
+        "20 counts per minute"
+      ],
+      "answer": "D",
+      "explanation": "Go up from 1 minute to the upper curve, X. The reading is 20 counts per minute. The lower curve, Y, gives about 17.",
+      "diagram": true
+    },
+    {
+      "id": "134",
+      "source": "4b6d78e8-7e99-45d6-be3b-bbd222e5dc8a",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows the decay graphs of two radioactive sources, X and Y.\n\nWhat is the half-life of source X?",
+      "choices": [
+        "About 1.2 minutes",
+        "About 2.6 minutes",
+        "About 3.2 minutes",
+        "About 1.6 minutes"
+      ],
+      "answer": "D",
+      "explanation": "The reading for X falls from 30 to 15 counts per minute in about 1.6 minutes. A time of 1.2 minutes is the half-life of Y.",
+      "diagram": true
+    },
+    {
+      "id": "135",
+      "source": "5ff1308a-84a7-4d6d-af2c-187b694d4589",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The diagram shows a neutron splitting a uranium nucleus.\n\nEach neutron released in this reaction then splits another uranium nucleus in the same way. How many neutrons do these new fissions release altogether?",
+      "choices": [
+        "3",
+        "6",
+        "9",
+        "27"
+      ],
+      "answer": "C",
+      "explanation": "The diagram shows 3 neutrons released. They cause 3 new fissions, and each fission releases 3 neutrons: 3 × 3 = 9.",
+      "diagram": true
+    },
+    {
+      "id": "136",
+      "source": "750b656c-d24b-4696-8a0e-e4219c723c42",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The diagram shows the cloud from the explosion of an atomic bomb, which uses nuclear fission.\n\nHow is the reaction in the bomb different from the reaction in a nuclear power station?",
+      "choices": [
+        "The reaction in the bomb releases no neutrons",
+        "The reaction in the bomb has no mass defect",
+        "The chain reaction in the bomb is not controlled",
+        "The bomb splits light nuclei, not heavy nuclei"
+      ],
+      "answer": "C",
+      "explanation": "Both use the fission of heavy nuclei. In a power station, control rods keep the reaction at a steady rate.",
+      "diagram": true
+    },
+    {
+      "id": "137",
+      "source": "774dc0ac-0174-411f-8357-97ea12f707e3",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The diagram shows the control rods in a nuclear reactor.\n\nIn an emergency, all the control rods are dropped fully into the core. What happens to the chain reaction?",
+      "choices": [
+        "It speeds up, because more neutrons are released",
+        "It continues at the same rate as it did before",
+        "It stops, because the neutrons become too slow",
+        "It stops, because too few neutrons are left"
+      ],
+      "answer": "D",
+      "explanation": "The control rods absorb neutrons. With all the rods inside the core, there are not enough neutrons to keep the fissions going.",
+      "diagram": true
+    },
+    {
+      "id": "138",
+      "source": "944b2183-7984-4e45-8472-3c5d838ed82c",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The diagram shows the Sun, where nuclear fusion takes place.\n\nWhich conditions in the core of the Sun make the fusion possible?",
+      "choices": [
+        "Very low temperature and very high pressure",
+        "Very high temperature and very high pressure",
+        "Slow neutrons and a graphite moderator",
+        "Very high temperature and very low pressure"
+      ],
+      "answer": "B",
+      "explanation": "The nuclei must move very fast and be packed closely together so that they can overcome their repulsion and join.",
+      "diagram": true
+    },
+    {
+      "id": "139",
+      "source": "a09ec17b-c0b0-4395-8fbd-63d739656027",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows an equation for the decay of uranium-238 to uranium-234, with X and Y as the particles emitted.\n\nX is emitted first. Which nucleus is formed before the two Y particles are emitted?",
+      "choices": [
+        "Nucleon number 234, proton number 90",
+        "Nucleon number 236, proton number 92",
+        "Nucleon number 234, proton number 91",
+        "Nucleon number 238, proton number 90"
+      ],
+      "answer": "A",
+      "explanation": "X is an alpha particle, so A falls by 4 and Z falls by 2. The two beta particles, Y, then raise Z from 90 back to 92.",
+      "diagram": true
+    },
+    {
+      "id": "140",
+      "source": "a09ec17b-c0b0-4395-8fbd-63d739656027",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows an equation for the decay of uranium-238 to uranium-234.\n\nHow does the final nucleus compare with the original nucleus?",
+      "choices": [
+        "It has 2 fewer protons and 2 fewer neutrons",
+        "It has the same number of protons and 4 fewer neutrons",
+        "It has the same number of neutrons and 4 fewer protons",
+        "It has 2 more protons and 4 fewer neutrons"
+      ],
+      "answer": "B",
+      "explanation": "Both nuclei have 92 protons, so they are isotopes of uranium. The number of neutrons falls from 146 to 142.",
+      "diagram": true
+    },
+    {
+      "id": "141",
+      "source": "a1d16182-e29e-46b0-808b-11bf66bf1304",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The diagram shows deuterium and tritium taking part in a nuclear reaction.\n\nHow does the helium nucleus compare with the deuterium nucleus?",
+      "choices": [
+        "It has twice as many protons and the same number of neutrons",
+        "It has three times as many protons and twice as many neutrons",
+        "It has the same number of protons and twice as many neutrons",
+        "It has twice as many protons and twice as many neutrons"
+      ],
+      "answer": "D",
+      "explanation": "The + signs mark the protons. Deuterium has 1 proton and 1 neutron, and helium has 2 protons and 2 neutrons.",
+      "diagram": true
+    },
+    {
+      "id": "142",
+      "source": "a5ed6d41-a482-4ed7-81b9-dfe11515dcb0",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The diagram shows an equation for the fission of uranium-235.\n\nHow many neutrons are there in the rubidium (Rb) nucleus?",
+      "choices": [
+        "93",
+        "58",
+        "37",
+        "56"
+      ],
+      "answer": "D",
+      "explanation": "Number of neutrons = 93 − 37 = 56.",
+      "diagram": true
+    },
+    {
+      "id": "143",
+      "source": "b0c4b8ba-cc41-4e4b-b0e9-524c854abb90",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows an equation for the decay of nucleus X to nucleus Y through several stages.\n\nHow many fewer neutrons does Y have than X?",
+      "choices": [
+        "33",
+        "15",
+        "24",
+        "9"
+      ],
+      "answer": "B",
+      "explanation": "X has 232 − 91 = 141 neutrons and Y has 208 − 82 = 126 neutrons. The difference is 15.",
+      "diagram": true
+    },
+    {
+      "id": "144",
+      "source": "c85b5a86-c2d4-4b40-9f31-6cdf826740b5",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows an equation for the decay of carbon-14 (C) to nitrogen-14 (N).\n\nWhy are the two nuclei NOT isotopes of the same element?",
+      "choices": [
+        "They have different numbers of electrons only",
+        "They have different numbers of protons",
+        "They have the same number of neutrons",
+        "They have the same total number of nucleons"
+      ],
+      "answer": "B",
+      "explanation": "Isotopes must have the same proton number. Carbon has 6 protons and nitrogen has 7, so they are different elements.",
+      "diagram": true
+    },
+    {
+      "id": "145",
+      "source": "e1d056ca-3c57-479e-ad96-fdcd2440b81e",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The diagram shows a nuclear reactor. The hot coolant from the core flows through the coiled pipe on the right-hand side.\n\nWhat happens there?",
+      "choices": [
+        "Heat from the coolant changes water into steam",
+        "Neutrons from the coolant split uranium nuclei",
+        "The coolant is changed into electrical energy",
+        "The moderator slows down the hot coolant"
+      ],
+      "answer": "A",
+      "explanation": "The coiled pipe is surrounded by water. Heat passes from the hot coolant to the water, and the steam produced turns a turbine.",
+      "diagram": true
+    },
+    {
+      "id": "146",
+      "source": "e1d056ca-3c57-479e-ad96-fdcd2440b81e",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The diagram shows a nuclear reactor with a pump that moves the coolant round the core.\n\nWhat is the main danger if the pump stops working?",
+      "choices": [
+        "The core becomes too hot",
+        "The core becomes too cold",
+        "The moderator changes into fuel",
+        "The control rods absorb no neutrons"
+      ],
+      "answer": "A",
+      "explanation": "The coolant carries heat away from the core. If it stops flowing, the heat stays in the core and the temperature rises dangerously.",
+      "diagram": true
+    },
+    {
+      "id": "147",
+      "source": "f4a9f679-1958-48d9-a116-f65b89a965ad",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The diagram shows a nuclear reactor. The arrows show the path of the coolant.\n\nWhere is the coolant at its highest temperature?",
+      "choices": [
+        "Where it passes through the pump",
+        "Where it enters the bottom of the core",
+        "Where it first reaches the moderator",
+        "Where it leaves the top of the core"
+      ],
+      "answer": "D",
+      "explanation": "The coolant takes in heat as it flows up through the core, so it is hottest when it leaves the core at the top.",
+      "diagram": true
+    },
+    {
+      "id": "148",
+      "source": "cmtval7eo01idz0wk9ellxbu9",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows how the mass of four radioisotopes, A, B, C and D, changes with time.\n\nHow can you tell that radioisotope A has the longest half-life?",
+      "choices": [
+        "Its mass falls the most slowly",
+        "Its mass falls the most quickly",
+        "Its curve reaches zero mass first",
+        "Its curve starts at the highest mass"
+      ],
+      "answer": "A",
+      "explanation": "All four start with the same mass. The curve of A falls the least in the same time, so it takes the longest to halve.",
+      "diagram": true
+    },
+    {
+      "id": "149",
+      "source": "dd63751d-dbd2-4512-bdef-eabd12351b63",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows an equation for a change that takes place inside a nucleus.\n\nWhat is the total charge before and after this change, in units of the proton charge?",
+      "choices": [
+        "Before: 0 | After: +1",
+        "Before: +1 | After: +1",
+        "Before: 0 | After: 0",
+        "Before: +1 | After: 0"
+      ],
+      "answer": "C",
+      "explanation": "A neutron has no charge. The proton (+1) and the electron (−1) add up to 0, so charge is conserved.",
+      "diagram": true
+    },
+    {
+      "id": "150",
+      "source": "67187a05-3d2f-488e-9849-00e25013d41c",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows the decay curve of a radioactive material.\n\nUsing the half-life from the graph, what is the activity after 20 years?",
+      "choices": [
+        "125 counts per minute",
+        "31.3 counts per minute",
+        "62.5 counts per minute",
+        "100 counts per minute"
+      ],
+      "answer": "C",
+      "explanation": "The half-life is 4 years, so 20 years is 5 half-lives. Activity = 2000 × (½)⁵ = 62.5 counts per minute.",
+      "diagram": true
+    },
+    {
+      "id": "151",
+      "source": "21017cf2-3733-4cd6-989e-6d6e03b7c8f9",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows the decay curve of a radioactive substance.\n\nThe sample contains 40 g of the substance at the start. What mass is still undecayed after 24 days?",
+      "choices": [
+        "35 g",
+        "5 g",
+        "10 g",
+        "20 g"
+      ],
+      "answer": "B",
+      "explanation": "The activity halves in 8 days, so 24 days is 3 half-lives. 40 → 20 → 10 → 5 g.",
+      "diagram": true
+    },
+    {
+      "id": "152",
+      "source": "f15d675e-887b-44df-bedb-ef6664f3a534",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows the decay curve of a radioactive material.\n\nWhat fraction of the nuclei has decayed after 2 hours?",
+      "choices": [
+        "1/16",
+        "7/8",
+        "15/16",
+        "3/4"
+      ],
+      "answer": "C",
+      "explanation": "The half-life is 30 minutes, so 2 hours is 4 half-lives. The fraction left is (½)⁴ = 1/16, so 15/16 has decayed.",
+      "diagram": true
+    },
+    {
+      "id": "153",
+      "source": "4d5bac3c-276d-45af-9e5a-3dbeb6561d7c",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows the decay curve of a radioactive substance.\n\nThe sample has 6.4 × 10¹⁰ undecayed nuclei at the start. How many are undecayed after 12 minutes?",
+      "choices": [
+        "1.6 × 10¹⁰",
+        "8.0 × 10⁹",
+        "5.3 × 10⁹",
+        "5.6 × 10¹⁰"
+      ],
+      "answer": "B",
+      "explanation": "The graph shows that the activity is ⅛ of A₀ at 12 minutes, so ⅛ of the nuclei are left: 6.4 × 10¹⁰ ÷ 8 = 8.0 × 10⁹.",
+      "diagram": true
+    },
+    {
+      "id": "154",
+      "source": "af5d6cfb-ccbf-4a84-bd67-e90fc4b52b0a",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows a series of radioactive decays.\n\nThe series contains two different isotopes of lead (Pb). How do their nuclei differ?",
+      "choices": [
+        "The second has 4 more neutrons than the first",
+        "The second has 2 fewer neutrons than the first",
+        "The second has 4 fewer neutrons than the first",
+        "The second has 4 fewer protons than the first"
+      ],
+      "answer": "C",
+      "explanation": "Both have 82 protons. The first has 214 − 82 = 132 neutrons and the second has 210 − 82 = 128 neutrons.",
+      "diagram": true
+    },
+    {
+      "id": "155",
+      "source": "350cb459-1adf-4c91-a03c-784861183f97",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows the decay series from nucleus R to nucleus V.\n\nWhich nuclei are isotopes of the same element?",
+      "choices": [
+        "S and V",
+        "R and S",
+        "S and U",
+        "U and V"
+      ],
+      "answer": "A",
+      "explanation": "Isotopes have the same proton number. S and V both have proton number 82, but their nucleon numbers are 212 and 208.",
+      "diagram": true
+    },
+    {
+      "id": "156",
+      "source": "ccec4cb3-d9aa-4e05-992e-d0e2bdce679f",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The table shows information about a radioactive substance.\n\nWhat was the activity of the substance 10 days before its initial activity was measured?",
+      "choices": [
+        "1000 counts per minute",
+        "4000 counts per minute",
+        "8000 counts per minute",
+        "2010 counts per minute"
+      ],
+      "answer": "B",
+      "explanation": "10 days is one half-life. Going back by one half-life doubles the activity: 2 × 2000 = 4000 counts per minute.",
+      "diagram": true
+    },
+    {
+      "id": "157",
+      "source": "1c7a740d-a1e5-46e4-bf82-02710376a834",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The table shows the activity of a radioactive sample on three dates.\n\nWhat fraction of the radioactive nuclei decayed between 5 April and 15 April?",
+      "choices": [
+        "7/8",
+        "3/4",
+        "1/4",
+        "1/2"
+      ],
+      "answer": "B",
+      "explanation": "The activity fell from 1680 s⁻¹ to 420 s⁻¹, which is ¼ of its value. So ¾ of the nuclei decayed.",
+      "diagram": true
+    },
+    {
+      "id": "158",
+      "source": "6672997a-a4d9-4ea5-893d-d34f57b1f7f2",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The diagram shows the decay curves of substances J and K, where N is the number of undecayed nuclei.\n\nWhich statement is correct at time A?",
+      "choices": [
+        "Half of the nuclei of both J and K have decayed",
+        "More than half of the nuclei of both J and K have decayed",
+        "Half of the J nuclei and less than half of the K nuclei have decayed",
+        "Half of the K nuclei and less than half of the J nuclei have decayed"
+      ],
+      "answer": "D",
+      "explanation": "At time A the curve of K is at N₀/2, so half of K has decayed. The curve of J is still above N₀/2.",
+      "diagram": true
+    },
+    {
+      "id": "159",
+      "source": "d831ac0d-dc05-4d21-9a3e-b57f3209e90b",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The diagram shows a cross-section of a nuclear reactor. The arrows show a fluid moving past the uranium rods.\n\nWhat does this fluid do?",
+      "choices": [
+        "It splits the uranium nuclei in the rods",
+        "It absorbs all the neutrons in the core",
+        "It carries heat away from the core",
+        "It carries new uranium into the core"
+      ],
+      "answer": "C",
+      "explanation": "The fluid is the coolant. It takes in the heat released by fission and carries it out of the reactor to make steam.",
+      "diagram": true
+    },
+    {
+      "id": "160",
+      "source": "49989b40-b7ad-4b10-a077-3c3f70321a0f",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The diagram shows two light nuclei, M and N, combining in a nuclear reaction. A thick arrow with no particle points to the right.\n\nWhat does this thick arrow represent?",
+      "choices": [
+        "The proton released",
+        "The uranium formed",
+        "The electron absorbed",
+        "The energy released"
+      ],
+      "answer": "D",
+      "explanation": "The fusion releases the larger nucleus, a neutron and a large amount of energy. The energy comes from the mass defect.",
+      "diagram": true
+    },
+    {
+      "id": "161",
+      "source": "684fd61c-5572-43e2-a569-63256640d6a0",
+      "topic": "6.1 Radioactive Decay",
+      "question": "A radioactive source is placed in front of a detector. When a sheet of paper is placed between them, the count rate falls to almost zero. What does the source emit?",
+      "choices": [
+        "Alpha particles only",
+        "Gamma rays only",
+        "Beta particles only",
+        "Alpha particles and gamma rays"
+      ],
+      "answer": "A",
+      "explanation": "Alpha particles have the lowest penetrating power and are stopped by paper. Beta particles and gamma rays pass through it.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "23c38c33-415d-4823-9590-3f0c9404f1bf",
+      "topic": "6.1 Radioactive Decay",
+      "question": "A doctor injects a radioisotope into a patient and follows it with a detector outside the body. It must do little harm and be gone from the body in a few days.\n\nWhich radioisotope is the most suitable?",
+      "choices": [
+        "Alpha emitter, half-life 6 seconds",
+        "Gamma emitter, half-life 6 hours",
+        "Gamma emitter, half-life 6 years",
+        "Alpha emitter, half-life 6 hours"
+      ],
+      "answer": "B",
+      "explanation": "Gamma rays can pass out of the body to the detector. A half-life of 6 hours is long enough for the test, but the activity soon falls.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "ffb24fa8-4e2a-4ebb-a3fc-f685b3dc2e94",
+      "topic": "6.1 Radioactive Decay",
+      "question": "A detector gives a background reading of 20 counts per minute when no source is near. With a radioactive source, the readings are:\n\nTime (minutes): 0, 10, 20\nReading (counts per minute): 180, 100, 60\n\nWhat is the half-life of the source?",
+      "choices": [
+        "20 minutes",
+        "10 minutes",
+        "5 minutes",
+        "15 minutes"
+      ],
+      "answer": "B",
+      "explanation": "Subtract the background reading of 20 first. The count rate of the source is 160, 80 and 40, so it halves every 10 minutes.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "701ff146-c55e-4917-a118-f7bd58e51007",
+      "topic": "6.1 Radioactive Decay",
+      "question": "Only 1/64 of the radioactive nuclei in a sample are undecayed after 48 hours. What is the half-life?",
+      "choices": [
+        "0.75 hours",
+        "8 hours",
+        "6 hours",
+        "12 hours"
+      ],
+      "answer": "B",
+      "explanation": "1/64 = (½)⁶, so 6 half-lives have passed. T½ = 48 ÷ 6 = 8 hours.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "701ff146-c55e-4917-a118-f7bd58e51007",
+      "topic": "6.1 Radioactive Decay",
+      "question": "Three quarters of the nuclei in a radioactive sample decay in 12 hours. How much more time is needed until 15/16 of the original nuclei have decayed?",
+      "choices": [
+        "6 hours",
+        "12 hours",
+        "24 hours",
+        "3 hours"
+      ],
+      "answer": "B",
+      "explanation": "¼ is left after 2 half-lives, so T½ = 6 hours. 1/16 is left after 4 half-lives, or 24 hours, which is 12 hours more.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "ec413e93-9834-4df9-8191-24349f62ebe4",
+      "topic": "6.1 Radioactive Decay",
+      "question": "Source P has an activity of 800 s⁻¹ and a half-life of 2 days. Source Q has an activity of 200 s⁻¹ and a half-life of 6 days. After how many days are their activities equal?",
+      "choices": [
+        "4 days",
+        "12 days",
+        "8 days",
+        "6 days"
+      ],
+      "answer": "D",
+      "explanation": "After 6 days, P has passed 3 half-lives: 800 → 400 → 200 → 100 s⁻¹. Q has passed 1 half-life: 200 → 100 s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "cmtval80401inz0wk8n17rnbr",
+      "topic": "6.1 Radioactive Decay",
+      "question": "A class tosses 200 coins to model radioactive decay. After each toss, the coins that show heads are removed as \"decayed\". About how many coins are left after 3 tosses?",
+      "choices": [
+        "100",
+        "50",
+        "67",
+        "25"
+      ],
+      "answer": "D",
+      "explanation": "About half of the coins are removed each time, like the nuclei in one half-life: 200 → 100 → 50 → 25.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "cmtval80401inz0wk8n17rnbr",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The count from a source with a very long half-life is measured three times, for one minute each time. The results are 50, 47 and 53. Nothing in the experiment was changed. Why are the results different?",
+      "choices": [
+        "Radioactive decay is a random process",
+        "The source gains mass between the readings",
+        "The half-life of the source is changing",
+        "The source is becoming more radioactive"
+      ],
+      "answer": "A",
+      "explanation": "The number of nuclei that decay in each minute cannot be predicted exactly, so the readings vary slightly around an average.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "684fd61c-5572-43e2-a569-63256640d6a0",
+      "topic": "6.1 Radioactive Decay",
+      "question": "Uranium-238 changes into other nuclei through a long decay series. When does the series end?",
+      "choices": [
+        "When an alpha particle is emitted",
+        "When half of the uranium has decayed",
+        "When a stable nucleus is formed",
+        "When the proton number reaches 92"
+      ],
+      "answer": "C",
+      "explanation": "Each unstable nucleus in the series decays to become more stable. The series ends at lead-206, which is stable and does not decay.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "877b0276-51e2-4c81-b3b4-11fd7d5c0cd1",
+      "topic": "6.1 Radioactive Decay",
+      "question": "The half-life of carbon-14 is 5730 years. Why is carbon-14 not used to find the age of a rock that is a billion years old?",
+      "choices": [
+        "Almost all of the carbon-14 would have decayed",
+        "The half-life of carbon-14 is longer than the age of the rock",
+        "The carbon-14 would not have started to decay",
+        "The amount of carbon-14 in a rock increases with time"
+      ],
+      "answer": "A",
+      "explanation": "After a very large number of half-lives there is too little carbon-14 left to measure. Uranium-238, with a very long half-life, is used for rocks.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "fc253e40-6404-4dd4-a7bc-d3becc6ac2be",
+      "topic": "6.1 Radioactive Decay",
+      "question": "A sealed box contains 40 g of iodine-131, which decays to xenon by emitting beta particles. What does the box contain after one half-life?",
+      "choices": [
+        "40 g of iodine-131 and some xenon",
+        "20 g of iodine-131 and some xenon",
+        "40 g of xenon and no iodine-131",
+        "20 g of iodine-131 and nothing else"
+      ],
+      "answer": "B",
+      "explanation": "Half of the iodine-131 nuclei have decayed. They have not disappeared, but have changed into xenon nuclei.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "cmtvalbbe01jmz0wkr44hw1cw",
+      "topic": "6.1 Radioactive Decay",
+      "question": "What is meant by the activity of a radioactive source?",
+      "choices": [
+        "The number of nuclei that decay per second",
+        "The number of nuclei in the source at the start",
+        "The energy carried by each emitted particle",
+        "The time taken for half of the nuclei to decay"
+      ],
+      "answer": "A",
+      "explanation": "Activity is the rate of decay. It falls with time because fewer undecayed nuclei are left.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "cmtvalbbe01jmz0wkr44hw1cw",
+      "topic": "6.1 Radioactive Decay",
+      "question": "A radioactive source has an activity of 1500 decays per minute. What is its activity in s⁻¹?",
+      "choices": [
+        "1500 s⁻¹",
+        "15 s⁻¹",
+        "25 s⁻¹",
+        "90 000 s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "1 minute = 60 seconds, so the activity is 1500 ÷ 60 = 25 decays per second.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "cmtval6eu01i8z0wkh94pwb88",
+      "topic": "6.1 Radioactive Decay",
+      "question": "A hospital needs a radioisotope with an activity of 100 units at 2 p.m. on Tuesday. Its half-life is 6 hours. What must its activity be at 8 p.m. on Monday?",
+      "choices": [
+        "600 units",
+        "800 units",
+        "300 units",
+        "400 units"
+      ],
+      "answer": "B",
+      "explanation": "From 8 p.m. to 2 p.m. is 18 hours, or 3 half-lives. Going back 3 half-lives, 100 × 2 × 2 × 2 = 800 units.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "cmtval5t401hyz0wkfp91vdr3",
+      "topic": "6.1 Radioactive Decay",
+      "question": "Which container is the most suitable for storing a source that emits gamma rays?",
+      "choices": [
+        "A box with thick lead walls",
+        "A box with thin plastic walls",
+        "A box with thick paper walls",
+        "A box with thin aluminium walls"
+      ],
+      "answer": "A",
+      "explanation": "Gamma rays have the highest penetrating power. Thick lead absorbs most of them, but paper, plastic and thin aluminium do not.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "6d28a7af-6546-45e6-8904-13cde3a80c03",
+      "topic": "6.1 Radioactive Decay",
+      "question": "A sample of a radioactive element decays directly into a stable element. How does the number of stable nuclei change with time?",
+      "choices": [
+        "It stays at zero until one half-life has passed",
+        "It rises by the same amount in every half-life",
+        "It rises quickly at first, then more and more slowly",
+        "It falls quickly at first, then more and more slowly"
+      ],
+      "answer": "C",
+      "explanation": "Each decay makes one stable nucleus. The rate of decay falls with time, so the number of stable nuclei rises more and more slowly.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "4aacc12b-efa2-4067-a5ea-3f305713cfe8",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The mass defect in a nuclear reaction is exactly 1 u. How much energy is released?\n[1 u = 1.66 × 10⁻²⁷ kg, c = 3.0 × 10⁸ m s⁻¹]",
+      "choices": [
+        "1.49 × 10⁻¹⁰ J",
+        "1.84 × 10⁻⁴⁴ J",
+        "9.00 × 10¹⁶ J",
+        "4.98 × 10⁻¹⁹ J"
+      ],
+      "answer": "A",
+      "explanation": "E = Δmc² = 1.66 × 10⁻²⁷ × (3.0 × 10⁸)² = 1.49 × 10⁻¹⁰ J.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "3adc5b51-8370-451d-b8ac-0938e6821d9f",
+      "topic": "6.2 Nuclear Energy",
+      "question": "Nuclear fission in a reactor releases energy at a steady rate of 3.0 × 10⁹ W. What is the total mass defect in one day (86 400 s)?\n[c = 3.0 × 10⁸ m s⁻¹]",
+      "choices": [
+        "1.2 × 10⁻⁴ kg",
+        "2.9 × 10⁻³ kg",
+        "8.6 × 10⁵ kg",
+        "3.3 × 10⁻⁸ kg"
+      ],
+      "answer": "B",
+      "explanation": "E = Pt = 3.0 × 10⁹ × 86 400 = 2.59 × 10¹⁴ J. Δm = E ÷ c² = 2.59 × 10¹⁴ ÷ (9.0 × 10¹⁶) = 2.9 × 10⁻³ kg.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "7d9e621b-7efa-4814-a86a-0989d01d5791",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The total mass before a fission reaction is 236.0526 u and the energy released is 3.0 × 10⁻¹¹ J. What is the total mass after the reaction?\n[1 u = 1.66 × 10⁻²⁷ kg, c = 3.0 × 10⁸ m s⁻¹]",
+      "choices": [
+        "235.4502 u",
+        "235.8518 u",
+        "236.2534 u",
+        "235.0526 u"
+      ],
+      "answer": "B",
+      "explanation": "Δm = 3.0 × 10⁻¹¹ ÷ (9.0 × 10¹⁶) ÷ (1.66 × 10⁻²⁷) = 0.2008 u. The mass after = 236.0526 − 0.2008 = 235.8518 u.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "3911f427-ef15-4732-9444-1baca2916763",
+      "topic": "6.2 Nuclear Energy",
+      "question": "A proton hits a lithium-7 nucleus and two helium-4 nuclei are formed.\n\nMass of proton = 1.00783 u\nMass of lithium-7 = 7.01600 u\nMass of helium-4 = 4.00260 u\n\nHow much energy is released?\n[1 u = 1.66 × 10⁻²⁷ kg, c = 3.0 × 10⁸ m s⁻¹]",
+      "choices": [
+        "6.01 × 10⁻¹⁰ J",
+        "2.78 × 10⁻¹² J",
+        "1.39 × 10⁻¹² J",
+        "9.28 × 10⁻²¹ J"
+      ],
+      "answer": "B",
+      "explanation": "Δm = (1.00783 + 7.01600) − (2 × 4.00260) = 0.01863 u. E = 0.01863 × 1.66 × 10⁻²⁷ × 9.0 × 10¹⁶ = 2.78 × 10⁻¹² J.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "788a4cc5-13da-4ddd-a61a-ca4559616351",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The reactor in a nuclear power station produces heat at a rate of 3000 MW. The station generates 1050 MW of electrical power. What is its efficiency?",
+      "choices": [
+        "26%",
+        "65%",
+        "29%",
+        "35%"
+      ],
+      "answer": "D",
+      "explanation": "Efficiency = useful output power ÷ input power × 100% = 1050 ÷ 3000 × 100% = 35%.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "8e74d0bd-faf1-4359-ba87-c7f46166df00",
+      "topic": "6.2 Nuclear Energy",
+      "question": "Each fission of a uranium-235 nucleus releases 3.0 × 10⁻¹¹ J. How much energy is released when 2.0 × 10²⁰ nuclei undergo fission?",
+      "choices": [
+        "6.7 × 10³⁰ J",
+        "1.5 × 10⁻³¹ J",
+        "6.0 × 10⁹ J",
+        "6.0 × 10³¹ J"
+      ],
+      "answer": "C",
+      "explanation": "Total energy = 2.0 × 10²⁰ × 3.0 × 10⁻¹¹ = 6.0 × 10⁹ J.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "8e74d0bd-faf1-4359-ba87-c7f46166df00",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The table compares two nuclear reactions.\n\nReaction | Nucleons taking part | Energy released (MeV)\nFission of uranium-235 | 236 | 200\nFusion of deuterium and tritium | 5 | 17.6\n\nWhat can be concluded?",
+      "choices": [
+        "Fission releases more energy per nucleon",
+        "Both release the same energy per nucleon",
+        "Fusion releases more energy per reaction",
+        "Fusion releases more energy per nucleon"
+      ],
+      "answer": "D",
+      "explanation": "Fission: 200 ÷ 236 = 0.85 MeV per nucleon. Fusion: 17.6 ÷ 5 = 3.5 MeV per nucleon. One fission still releases more energy than one fusion.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "7800e98a-35bb-4526-81bb-0b848ff4aacd",
+      "topic": "6.2 Nuclear Energy",
+      "question": "In a reactor, each fission releases two or three neutrons. How many of these neutrons, on average, must go on to cause another fission for the power to stay constant?",
+      "choices": [
+        "Three",
+        "Two",
+        "None",
+        "One"
+      ],
+      "answer": "D",
+      "explanation": "If each fission leads to exactly one more fission, the number of fissions per second stays the same. The other neutrons are absorbed or escape.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "774dc0ac-0174-411f-8357-97ea12f707e3",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The number of fissions in three generations of a chain reaction in a reactor is 1000, 900 and 810. What is happening, and how can it be corrected?",
+      "choices": [
+        "The reaction is speeding up; lower the control rods",
+        "The reaction is speeding up; raise the control rods",
+        "The reaction is dying out; lower the control rods",
+        "The reaction is dying out; raise the control rods"
+      ],
+      "answer": "D",
+      "explanation": "The number of fissions is falling. Raising the control rods means that fewer neutrons are absorbed, so more of them can cause fission.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "7ea05489-0a2c-4eff-942d-6dfba8304688",
+      "topic": "6.2 Nuclear Energy",
+      "question": "By mistake, a reactor is built with boron in place of the graphite around the uranium rods. Why will it not work?",
+      "choices": [
+        "Boron carries away too much of the heat",
+        "Boron makes the neutrons move too fast",
+        "Boron absorbs the neutrons needed for fission",
+        "Boron releases neutrons that are too slow"
+      ],
+      "answer": "C",
+      "explanation": "Graphite slows neutrons down without absorbing many of them. Boron absorbs them, so a chain reaction cannot be kept going.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "788a4cc5-13da-4ddd-a61a-ca4559616351",
+      "topic": "6.2 Nuclear Energy",
+      "question": "What do a coal power station and a nuclear power station have in common?",
+      "choices": [
+        "Steam turns a turbine joined to a generator",
+        "Carbon dioxide is released by burning the fuel",
+        "Control rods set the rate at which heat is produced",
+        "A chain reaction heats water in a boiler"
+      ],
+      "answer": "A",
+      "explanation": "The source of heat is different, but both use the heat to make steam. The steam turns a turbine, which drives a generator.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "cmtvalb0i01jhz0wkujoneyzk",
+      "topic": "6.2 Nuclear Energy",
+      "question": "Many nuclear power stations are built beside the sea or a large river. What is the main reason?",
+      "choices": [
+        "The water is used to start the fission reaction",
+        "The uranium fuel is obtained from the water",
+        "A large amount of water is needed for cooling",
+        "The moving water turns the turbines directly"
+      ],
+      "answer": "C",
+      "explanation": "A lot of heat has to be carried away from the power station. The sea or a river gives a large supply of cooling water.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "f06c74fd-b0cb-42f6-aa8a-52583bc8a785",
+      "topic": "6.2 Nuclear Energy",
+      "question": "Why is nuclear fusion not yet widely used to generate electricity?",
+      "choices": [
+        "It produces more long-lived radioactive waste than fission does",
+        "It needs uranium, which is hard to find on Earth",
+        "It is hard to keep the fuel at the very high temperature needed",
+        "It releases far less energy than the burning of coal"
+      ],
+      "answer": "C",
+      "explanation": "Fusion needs a temperature of many millions of degrees. It is difficult to reach and to keep up this temperature safely for a long time.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "7e25ab24-788e-4169-a22f-44915e784fbb",
+      "topic": "6.2 Nuclear Energy",
+      "question": "Which equation represents nuclear fission?",
+      "choices": [
+        "⁶⁰₂₇Co → ⁶⁰₂₈Ni + ⁰₋₁e",
+        "²²²₈₆Rn → ²¹⁸₈₄Po + ⁴₂He",
+        "²³⁵₉₂U + ¹₀n → ¹⁴⁴₅₆Ba + ⁸⁹₃₆Kr + 3 ¹₀n",
+        "²₁H + ³₁H → ⁴₂He + ¹₀n"
+      ],
+      "answer": "C",
+      "explanation": "In fission a heavy nucleus absorbs a neutron and splits into two lighter nuclei. The others are alpha decay, fusion and beta decay.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "c21fb97e-5259-4339-bba5-543b6882ee56",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The equation shows a fission reaction.\n\n²³⁵₉₂U + ¹₀n → ¹³⁹₅₆Ba + ⁹⁴₃₆Kr + k ¹₀n\n\nWhat is the value of k?",
+      "choices": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": "B",
+      "explanation": "The total nucleon number is conserved: 235 + 1 = 139 + 94 + k, so k = 236 − 233 = 3.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "7e25ab24-788e-4169-a22f-44915e784fbb",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The equation shows the fission of plutonium-239.\n\n²³⁹₉₄Pu + ¹₀n → ¹³⁴₅₄Xe + X + 3 ¹₀n\n\nWhat are the nucleon number and the proton number of X?",
+      "choices": [
+        "Nucleon number 106, proton number 37",
+        "Nucleon number 103, proton number 43",
+        "Nucleon number 103, proton number 40",
+        "Nucleon number 105, proton number 40"
+      ],
+      "answer": "C",
+      "explanation": "Nucleon number = 239 + 1 − 134 − 3 = 103. Proton number = 94 − 54 = 40. Neutrons have no protons.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "0364b3ee-67b3-461c-b11a-7e6e21651c38",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The equation shows a fusion reaction.\n\n²₁H + ²₁H → ³₁H + X\n\nWhat is X?",
+      "choices": [
+        "A neutron",
+        "An alpha particle",
+        "An electron",
+        "A proton"
+      ],
+      "answer": "D",
+      "explanation": "Nucleon number of X = 4 − 3 = 1 and proton number = 2 − 1 = 1. A particle with one proton and no neutrons is a proton, ¹₁H.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "e7b568b1-21e3-49aa-994c-f353806bdb6a",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The mass defect in reaction P is twice the mass defect in reaction Q. How does the energy released in P compare with that in Q?",
+      "choices": [
+        "It is four times as much",
+        "It is half as much",
+        "It is the same",
+        "It is twice as much"
+      ],
+      "answer": "D",
+      "explanation": "E = Δmc² and c is constant, so the energy released is directly proportional to the mass defect.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "b64d5286-c69c-4c93-a70b-338c5d30e916",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The mass defect in a decay is 0.005 u. A student calculates E = 0.005 × (3.0 × 10⁸)² and gets 4.5 × 10¹⁴ J for one nucleus. What mistake did the student make?",
+      "choices": [
+        "The speed of light should not have been squared",
+        "The mass defect was not changed into kilograms",
+        "The answer should have been in MeV per second",
+        "The mass defect should have been multiplied by 2"
+      ],
+      "answer": "B",
+      "explanation": "In E = Δmc², the mass must be in kg to give joules. 0.005 u must first be multiplied by 1.66 × 10⁻²⁷ kg.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "a5ed6d41-a482-4ed7-81b9-dfe11515dcb0",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The stages of a chain reaction in a reactor are listed below.\n\nP: The nucleus splits and releases fast neutrons.\nQ: A uranium-235 nucleus absorbs a slow neutron.\nR: The moderator slows down the neutrons.\nS: The nucleus becomes unstable.\n\nWhich is the correct order, starting from Q?",
+      "choices": [
+        "Q → R → S → P",
+        "Q → S → P → R",
+        "Q → P → S → R",
+        "Q → S → R → P"
+      ],
+      "answer": "B",
+      "explanation": "The nucleus absorbs a neutron, becomes unstable and then splits. The fast neutrons are slowed down, ready to be absorbed by other nuclei.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "4dcddf3d-3566-4609-97e3-fbd5b91a1d4c",
+      "topic": "6.2 Nuclear Energy",
+      "question": "A sample of waste from a nuclear reactor has a half-life of 30 years. How long must it be stored until its activity falls to 1/8 of the present value?",
+      "choices": [
+        "60 years",
+        "240 years",
+        "90 years",
+        "120 years"
+      ],
+      "answer": "C",
+      "explanation": "1/8 = (½)³, so 3 half-lives are needed: 3 × 30 = 90 years.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "f06c74fd-b0cb-42f6-aa8a-52583bc8a785",
+      "topic": "6.2 Nuclear Energy",
+      "question": "How does very high pressure help nuclear fusion to take place in the Sun?",
+      "choices": [
+        "It removes the charge from the protons",
+        "It splits the heavy nuclei into light ones",
+        "It pushes the light nuclei close together",
+        "It slows down the neutrons that are released"
+      ],
+      "answer": "C",
+      "explanation": "Fusion happens only when nuclei come very close to each other. High pressure packs them tightly, so collisions are more frequent.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "e34f3dc6-00b1-4d19-b361-dbdf7ef34ff8",
+      "topic": "6.2 Nuclear Energy",
+      "question": "The fission of 1 g of uranium-235 releases about 8.0 × 10¹⁰ J. For about how long could this energy supply a house that uses 4.0 kW?",
+      "choices": [
+        "5.5 days",
+        "230 days",
+        "2300 days",
+        "23 days"
+      ],
+      "answer": "B",
+      "explanation": "t = E ÷ P = 8.0 × 10¹⁰ ÷ 4000 = 2.0 × 10⁷ s. Dividing by 86 400 s gives about 230 days.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "5ff1308a-84a7-4d6d-af2c-187b694d4589",
+      "topic": "6.2 Nuclear Energy",
+      "question": "How is the fission of uranium-235 in a reactor different from its radioactive decay?",
+      "choices": [
+        "Fission is started by a neutron, but decay happens by itself",
+        "Fission releases energy, but decay releases no energy",
+        "Fission makes a heavier nucleus, but decay makes a lighter one",
+        "Fission happens by itself, but decay is started by a neutron"
+      ],
+      "answer": "A",
+      "explanation": "In the reactor, a nucleus splits after it absorbs a neutron. Radioactive decay is spontaneous. Both release energy because of a mass defect.",
+      "diagram": false
     }
   ]
 }
