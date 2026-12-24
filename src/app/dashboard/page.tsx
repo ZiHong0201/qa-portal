@@ -352,7 +352,7 @@ function FeedbackBanner({ text, base, action, count = 0 }: { text: string; base:
   );
 }
 
-/** An egg ready to hatch, or a pet ready to evolve: gone once they have seen to it. */
+/** An egg ready to hatch, or a pet ready to evolve or hungry: gone once they have seen to it. */
 function PetBanner({ news: { kind, look }, base }: { news: PetReminder; base: string }) {
   const { title, action } = petText.news[kind];
   return (

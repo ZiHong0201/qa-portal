@@ -112,6 +112,7 @@ export const petText = {
     hatch: { title: "Your egg is ready!", action: "Hatch it" },
     evolve: { title: "Your pet is ready to evolve!", action: "See it" },
     next: { title: "Your pet has evolved", action: "Pick your next egg" },
+    hungry: { title: "Your pet is hungry", action: "Get a question right or give it a snack" },
   } satisfies Record<PetNews, { title: string; action: string }>,
 
   // The Pet House: playing, and spending points.

@@ -67,4 +67,4 @@ export type OwnedPet = {
 };
 
 /** What the pet has to tell the student, for the reminder on the home page. */
-export type PetNews = "pick" | "hatch" | "evolve" | "next";
+export type PetNews = "pick" | "hatch" | "evolve" | "next" | "hungry";

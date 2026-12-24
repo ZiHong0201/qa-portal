@@ -5,7 +5,15 @@ import { FEEDBACK_ENABLED_KEY } from "@/lib/feedback";
 import { RECORDINGS_ENABLED_KEY, recordingsSwitchedOn } from "@/lib/recordings";
 import { MINIGAME_ENABLED_KEY, minigameSwitchedOn } from "@/lib/minigame";
 import { dayKey, previousDayKey } from "@/lib/check-in";
-import { HATCH_GROWTH, lookOf, shownLookOf, speciesOfRow, type PetLook, type PetRow } from "@/lib/study-pet";
+import {
+  HATCH_GROWTH,
+  lookOf,
+  shownLookOf,
+  speciesOfRow,
+  statusOf,
+  type PetLook,
+  type PetRow,
+} from "@/lib/study-pet";
 import { PET_COLLECTION_KEY, canEvolveInto, parsePetCollection, type PetNews } from "@/lib/pet-collection";
 
 export type StudentBalance = {
@@ -69,6 +77,7 @@ type BalanceRow = {
   petGoalDay?: string | null;
   petStreak?: number | bigint | null;
   petTreatDay?: string | null;
+  petHungryAt?: number | bigint | null;
   // What the pet has on and in its room, joined with commas.
   petInUse?: string | null;
   suspensionReason?: string | null;
@@ -149,7 +158,8 @@ async function balanceRow(
       p.prevStudyDay AS petPrevStudyDay,
       p.goalDay AS petGoalDay,
       p.streak AS petStreak,
-      p.treatDay AS petTreatDay
+      p.treatDay AS petTreatDay,
+      p.hungryAt AS petHungryAt
     FROM (SELECT 1) LEFT JOIN StudyPet p ON p.ownerId = ${studentId}
       LEFT JOIN CollectedPet c ON c.id = p.shownId AND c.ownerId = p.ownerId
   `;
@@ -227,7 +237,13 @@ function petOf(r: BalanceRow): { look: PetLook | null; news: PetReminder | null 
   else if (on && growth >= evolveAt && species && canEvolveInto(species)) kind = "evolve";
   const shown = r.shownSpecies ? { species: r.shownSpecies, rare: !!n(r.shownRare) } : null;
   const today = dayKey();
-  return { look: shownLookOf(pet, shown, today), news: kind && { kind, look: lookOf(pet, today) } };
+  const look = shownLookOf(pet, shown, today);
+  // Hunger is shared, so it is the pet they show that asks - once it is down to
+  // the last block, and only with nothing better to tell them.
+  if (!kind && pet.name && statusOf({ ...pet, hungryAt: n(r.petHungryAt) }, today).hunger === 1) {
+    return { look, news: { kind: "hungry", look } };
+  }
+  return { look, news: kind && { kind, look: lookOf(pet, today) } };
 }
 
 /**
