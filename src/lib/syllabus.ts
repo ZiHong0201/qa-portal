@@ -8,6 +8,20 @@ export type SyllabusChapter = { number: number; ms: string; en: string };
 
 export const SYLLABUS: Record<string, Record<string, SyllabusChapter[]>> = {
   Science: {
+    // The new curriculum (Kurikulum Persekolahan 2027), which starts with Form 1
+    // in 2027. The KSSM list below it stays for Forms 2-3, who learnt from it.
+    "Form 1 KP2027": [
+      { number: 1, ms: "Pengenalan Sains", en: "Introduction to Science" },
+      { number: 2, ms: "Sel dan Organisasi Organisma", en: "Cells and Organisation of Organisms" },
+      { number: 3, ms: "Sistem Pembiakan Manusia", en: "Human Reproductive System" },
+      { number: 4, ms: "Biodiversiti dan Ekosistem", en: "Biodiversity and Ecosystem" },
+      { number: 5, ms: "Jirim", en: "Matter" },
+      { number: 6, ms: "Air dan Larutan", en: "Water and Solutions" },
+      { number: 7, ms: "Udara", en: "Air" },
+      { number: 8, ms: "Cahaya", en: "Light" },
+      { number: 9, ms: "Gelombang Bunyi", en: "Sound Waves" },
+      { number: 10, ms: "Proses dan Sumber Bumi", en: "Earth's Processes and Resources" },
+    ],
     "Form 1": [
       { number: 1, ms: "Pengenalan kepada Penyiasatan Saintifik", en: "Introduction to Scientific Investigation" },
       { number: 2, ms: "Sel sebagai Unit Asas Kehidupan", en: "Cell as the Basic Unit of Life" },
@@ -155,9 +169,12 @@ export const SYLLABUS: Record<string, Record<string, SyllabusChapter[]>> = {
  * same stage. Lower secondary (Form 1-3) builds on itself, as does upper
  * secondary (Form 4-5), but Form 4 starts afresh - its Physics is not the
  * lower forms' Science - so it goes back no further than itself.
+ *
+ * Form 1 follows the 2027 curriculum from 2027. Form 2 joins it in 2028 and
+ * Form 3 in 2029: change their "Form 1" to "Form 1 KP2027" then.
  */
 const REVISABLE_FORMS: Record<string, string[]> = {
-  "Form 1": ["Form 1"],
+  "Form 1": ["Form 1 KP2027"],
   "Form 2": ["Form 2", "Form 1"],
   "Form 3": ["Form 3", "Form 2", "Form 1"],
   "Form 4": ["Form 4"],
@@ -168,7 +185,7 @@ export function revisableForms(grade: string): string[] {
   return REVISABLE_FORMS[grade] ?? [grade];
 }
 
-/** A chapter a student can pick, keyed so it survives a page link: "Form 2|5". */
+/** A chapter a student can pick, keyed so it survives a page link: "Form 2|5", "Form 1 KP2027|5". */
 export type ChapterOption = { key: string; form: string; number: number; ms: string; en: string };
 
 export function chapterKey(form: string, number: number): string {
@@ -179,7 +196,12 @@ export function chapterKey(form: string, number: number): string {
 export function chapterOptions(subject: string, grade: string): ChapterOption[] {
   const bySubject = SYLLABUS[subject] ?? {};
   return revisableForms(grade).flatMap((form) =>
-    (bySubject[form] ?? []).map((c) => ({ key: chapterKey(form, c.number), form, ...c }))
+    (bySubject[form] ?? []).map((c) => ({
+      key: chapterKey(form, c.number),
+      // Shown to students, who only ever see one Form 1 list.
+      form: form.replace(" KP2027", ""),
+      ...c,
+    }))
   );
 }
 
