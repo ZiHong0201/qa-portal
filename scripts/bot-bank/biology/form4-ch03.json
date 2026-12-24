@@ -546,7 +546,7 @@
       "id": "37",
       "source": "b85382e6-19ba-488f-9aff-9752c180bb74",
       "topic": "3.4 Movement of Substances across a Plasma Membrane and its Application in Daily Life",
-      "question": "The diagram shows three solutions, A, B and C. Solution C, 0.9% sodium chloride, is given to patients through a drip.\n\nWhy is 0.9% sodium chloride used?",
+      "question": "A drip of 0.9% sodium chloride solution is often given to hospital patients.\n\nWhy is 0.9% sodium chloride used?",
       "choices": [
         "It is isotonic to blood plasma, so the blood cells neither shrink nor burst",
         "It is hypertonic, so it draws water into the blood",
@@ -555,28 +555,28 @@
       ],
       "answer": "A",
       "explanation": "0.9% sodium chloride has the same concentration as blood plasma, so there is no net movement of water into or out of the red blood cells.",
-      "diagram": true
+      "diagram": false
     },
     {
       "id": "38",
       "source": "b85382e6-19ba-488f-9aff-9752c180bb74",
       "topic": "3.4 Movement of Substances across a Plasma Membrane and its Application in Daily Life",
-      "question": "The diagram shows three solutions, A, B and C.\n\nWhich is given into a vein of a hospital patient who cannot drink?",
+      "question": "Which of these is given into a vein of a hospital patient who cannot drink?",
       "choices": [
-        "Solution A, the oral rehydration salts",
-        "Solution C, the 0.9% sodium chloride drip",
-        "Solution B, the isotonic drink",
-        "Solution A mixed with solution B"
+        "Oral rehydration salts",
+        "A 0.9% sodium chloride drip",
+        "An isotonic sports drink",
+        "Oral rehydration salts mixed with a sports drink"
       ],
       "answer": "B",
-      "explanation": "Solution C is an intravenous drip bag that goes straight into a vein. A and B are taken by mouth.",
-      "diagram": true
+      "explanation": "A 0.9% sodium chloride drip goes straight into a vein. Oral rehydration salts and isotonic drinks are taken by mouth.",
+      "diagram": false
     },
     {
       "id": "39",
       "source": "b85382e6-19ba-488f-9aff-9752c180bb74",
       "topic": "3.4 Movement of Substances across a Plasma Membrane and its Application in Daily Life",
-      "question": "The diagram shows three solutions, A, B and C.\n\nWho is solution A, the oral rehydration salts, mainly given to?",
+      "question": "Who are oral rehydration salts mainly given to?",
       "choices": [
         "A patient who needs fluid through a vein",
         "A person with high blood sugar",
@@ -585,7 +585,7 @@
       ],
       "answer": "C",
       "explanation": "Oral rehydration salts are dissolved in water and drunk to replace the water and salts lost through diarrhoea or vomiting.",
-      "diagram": true
+      "diagram": false
     },
     {
       "id": "40",
@@ -1701,7 +1701,7 @@
       "id": "114",
       "source": "b85382e6-19ba-488f-9aff-9752c180bb74",
       "topic": "3.4 Movement of Substances across a Plasma Membrane and its Application in Daily Life",
-      "question": "The diagram shows three solutions, A, B and C. An athlete sweats heavily during a long race and drinks solution B.\n\nHow does solution B help the athlete?",
+      "question": "An athlete sweats heavily during a long race and drinks an isotonic drink.\n\nHow does the drink help the athlete?",
       "choices": [
         "It draws water out of the blood cells quickly",
         "It replaces the water and salts lost in sweat",
@@ -1709,8 +1709,8 @@
         "It makes the red blood cells swell and burst"
       ],
       "answer": "B",
-      "explanation": "B is an isotonic drink. It has about the same concentration as body fluids and replaces the water and electrolytes lost in sweat.",
-      "diagram": true
+      "explanation": "An isotonic drink has about the same concentration as body fluids and replaces the water and electrolytes lost in sweat.",
+      "diagram": false
     },
     {
       "id": "115",
