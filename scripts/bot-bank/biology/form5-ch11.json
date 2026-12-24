@@ -1516,6 +1516,1491 @@
       "answer": "B",
       "explanation": "The cross is X^H X^h x X^H Y. A son gets Y from his father and either X^H or X^h from his mother, so half of the sons are haemophilic.",
       "diagram": true
+    },
+    {
+      "id": "102",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "In mice, black fur (B) is dominant over white fur (b). A heterozygous black mouse is mated several times with a white mouse and 36 offspring are born. How many white offspring are expected?",
+      "choices": [
+        "18",
+        "36",
+        "9",
+        "27"
+      ],
+      "answer": "A",
+      "explanation": "Bb x bb gives 1 Bb : 1 bb, so half of the 36 offspring, 18, are expected to be white.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "Three maize plants, P, Q and R, are each crossed with a dwarf plant (tt).\nP: all offspring tall\nQ: 48 tall, 51 dwarf\nR: all offspring dwarf\nWhat are the most likely genotypes of P, Q and R?",
+      "choices": [
+        "P: Tt, Q: TT, R: tt",
+        "P: tt, Q: Tt, R: TT",
+        "P: TT, Q: tt, R: Tt",
+        "P: TT, Q: Tt, R: tt"
+      ],
+      "answer": "D",
+      "explanation": "TT x tt gives all tall, Tt x tt gives about 1 tall : 1 dwarf, and tt x tt gives all dwarf.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "A student crosses two heterozygous tall plants (Tt x Tt) and grows only 12 seeds. She gets 7 tall and 5 dwarf plants instead of a 3 : 1 ratio. What is the best explanation?",
+      "choices": [
+        "The dominant allele has changed into a recessive allele",
+        "Fertilisation is random, and the sample is too small",
+        "The law of segregation does not apply to tall plants",
+        "The dwarf plants received their alleles from one parent"
+      ],
+      "answer": "B",
+      "explanation": "The 3 : 1 ratio is a probability. Fertilisation is random, so a small sample may differ from it; a large sample comes closer.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "Mendel used a brush to cross-pollinate a tall pea plant with a dwarf pea plant. Onto which part of the dwarf plant's flower did he place the pollen from the tall plant?",
+      "choices": [
+        "Stigma",
+        "Sepal",
+        "Filament",
+        "Anther"
+      ],
+      "answer": "A",
+      "explanation": "Pollination is the transfer of pollen to the stigma. The pollen tube then grows to the ovule for fertilisation.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "After cross-pollinating a pea flower by hand, a student covers the flower with a paper bag. Why?",
+      "choices": [
+        "To make the flower produce more ovules after pollination",
+        "To stop the ovary from getting light as the seeds form",
+        "To keep the pollen grains warm so that they germinate",
+        "To stop pollen from other plants reaching the stigma"
+      ],
+      "answer": "D",
+      "explanation": "The bag keeps out unwanted pollen, so the student is sure which plant is the male parent.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "What is a test cross?",
+      "choices": [
+        "A cross between two heterozygous organisms that show the same dominant trait",
+        "A cross between a dominant-trait organism and a homozygous recessive organism",
+        "A cross between a homozygous dominant organism and a heterozygous organism",
+        "A cross between two purebreed organisms that show the same recessive trait"
+      ],
+      "answer": "B",
+      "explanation": "The recessive parent gives only recessive alleles, so the offspring reveal whether the other parent is homozygous or heterozygous.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "In a breeding experiment, what does the term \"F1 generation\" refer to?",
+      "choices": [
+        "The purebreed plants used at the start of the experiment",
+        "The offspring from a cross between two sister plants",
+        "The offspring that show only the recessive trait",
+        "The first generation of offspring from the parental cross"
+      ],
+      "answer": "D",
+      "explanation": "F1 is the first filial generation, the direct offspring of the parental (P) generation.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "How did Mendel obtain the F2 generation in his experiment on the height of pea plants?",
+      "choices": [
+        "He crossed the F1 plants with new dwarf plants",
+        "He grew cuttings taken from the F1 plants",
+        "He allowed the F1 plants to self-pollinate",
+        "He crossed the purebreed parents a second time"
+      ],
+      "answer": "C",
+      "explanation": "The F1 plants (Tt) were left to self-pollinate, giving tall and dwarf F2 plants in a 3 : 1 ratio.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "Two heterozygous tall plants (Tt) are crossed. What percentage of all the offspring are expected to be homozygous?",
+      "choices": [
+        "100%",
+        "50%",
+        "75%",
+        "25%"
+      ],
+      "answer": "B",
+      "explanation": "The offspring are 1 TT : 2 Tt : 1 tt. TT and tt are both homozygous, so 2 out of 4 or 50%.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "An F1 tall plant (Tt) is crossed with its purebreed tall parent (TT). What are the offspring?",
+      "choices": [
+        "Three tall to one dwarf",
+        "All tall, with the genotypes TT and Tt",
+        "All tall, with only the genotype Tt",
+        "Half tall and half dwarf"
+      ],
+      "answer": "B",
+      "explanation": "TT x Tt gives 1 TT : 1 Tt. Every offspring has at least one T allele, so all are tall.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "In a Punnett square, the gametes of the parents are written along the top and the side. What do the boxes inside the square show?",
+      "choices": [
+        "Genotypes of the two parents",
+        "Actual number of offspring produced",
+        "Alleles lost during meiosis",
+        "Possible genotypes of the offspring"
+      ],
+      "answer": "D",
+      "explanation": "Each box combines one male gamete with one female gamete, giving a possible genotype after fertilisation.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "Which of the following is a pair of contrasting traits of one characteristic in pea plants?",
+      "choices": [
+        "White flower and wrinkled seed",
+        "Tall stem and purple flower",
+        "Yellow seed and green seed",
+        "Round seed and green seed"
+      ],
+      "answer": "C",
+      "explanation": "Yellow and green are two traits of the same characteristic, seed colour. The other pairs come from two different characteristics.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "In pea plants, flower colour may be purple or white. Which row uses the genetic terms correctly?",
+      "choices": [
+        "Characteristic: purple; trait: flower colour",
+        "Characteristic: flower colour; trait: purple",
+        "Characteristic: gamete; trait: white",
+        "Characteristic: white; trait: purple"
+      ],
+      "answer": "B",
+      "explanation": "A characteristic is a feature that can be inherited, such as flower colour. A trait is a form of it, such as purple or white.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "In cattle, hornless (H) is dominant over horned (h). A hornless bull is mated with many horned cows. Of the 14 calves born, only one is horned. What can the farmer conclude?",
+      "choices": [
+        "The bull is HH, because most of its calves are hornless",
+        "The cows are Hh, because they have hornless calves",
+        "The bull is hh, because one of its calves is horned",
+        "The bull is Hh, because the horned calf received h from it"
+      ],
+      "answer": "D",
+      "explanation": "A horned calf is hh, so one h must come from the bull. Even one horned calf shows the bull is heterozygous.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "In cattle, hornless (H) is dominant over horned (h). A farmer wants a herd in which horned calves will never appear in any later generation. Which animals should he breed?",
+      "choices": [
+        "Bulls and cows that are all Hh",
+        "Bulls that are HH and cows that are hh",
+        "Bulls and cows that are all HH",
+        "Bulls that are Hh and cows that are HH"
+      ],
+      "answer": "C",
+      "explanation": "HH x HH gives only HH in every generation. In the other choices the h allele is present and can meet another h later.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "In rabbits, black fur (B) is dominant over white fur (b). Two rabbits with the genotype Bb have already had three black offspring. What is the probability that the next offspring is white?",
+      "choices": [
+        "3/4",
+        "1/2",
+        "1",
+        "1/4"
+      ],
+      "answer": "D",
+      "explanation": "Each fertilisation is independent of the earlier ones. Bb x Bb always gives a 1/4 chance of bb.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "In cats, long tail (T) is dominant over short tail (t). A purebreed long-tailed cat is mated with a short-tailed cat. One of the F1 cats is then mated with a short-tailed cat. What percentage of their offspring are expected to have short tails?",
+      "choices": [
+        "25%",
+        "0%",
+        "50%",
+        "100%"
+      ],
+      "answer": "C",
+      "explanation": "The F1 cat is Tt. Tt x tt gives 1 Tt : 1 tt, so 50% have short tails.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "T is dominant over t. Which cross produces offspring with two different genotypes but only one phenotype?",
+      "choices": [
+        "TT x tt",
+        "Tt x Tt",
+        "Tt x tt",
+        "TT x Tt"
+      ],
+      "answer": "D",
+      "explanation": "TT x Tt gives TT and Tt, and both show the dominant trait. TT x tt gives only one genotype, Tt.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "Two heterozygous plants, Rr and Rr, are crossed. R is completely dominant over r. How many genotypes and phenotypes are possible in the offspring?",
+      "choices": [
+        "3 genotypes and 3 phenotypes",
+        "4 genotypes and 2 phenotypes",
+        "3 genotypes and 2 phenotypes",
+        "2 genotypes and 3 phenotypes"
+      ],
+      "answer": "C",
+      "explanation": "The genotypes are RR, Rr and rr. RR and Rr look the same, so there are only 2 phenotypes.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "In guinea pigs, black (B) is dominant over white (b). A black male and a white female have 4 black and 4 white offspring. Two of these black offspring are later mated. What is the probability that they produce a white offspring?",
+      "choices": [
+        "0%",
+        "75%",
+        "50%",
+        "25%"
+      ],
+      "answer": "D",
+      "explanation": "The black offspring received b from their white mother, so they are Bb. Bb x Bb gives 25% bb.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "Mendel let many tall F2 plants self-pollinate. Some of them gave only tall offspring, while others gave both tall and dwarf offspring. What does this show?",
+      "choices": [
+        "Tall F2 plants have two different genotypes",
+        "The dwarf allele became dominant in some plants",
+        "Some tall plants received three alleles for height",
+        "Tall F2 plants do not carry any dwarf alleles"
+      ],
+      "answer": "A",
+      "explanation": "TT plants give only tall offspring, but Tt plants give tall and dwarf offspring in a 3 : 1 ratio.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "Before Mendel, many people believed that the traits of two parents simply blend in the offspring. Which result of Mendel's cross between purebreed tall and dwarf plants went against this idea?",
+      "choices": [
+        "All the F1 plants were tall, and none was of medium height",
+        "All the F1 plants could be self-pollinated to give seeds",
+        "All the F1 plants produced flowers at the same time",
+        "All the F1 plants grew from seeds of the female parent"
+      ],
+      "answer": "A",
+      "explanation": "Blending would give plants of medium height. The F1 were all tall, so the dwarf factor was hidden, not mixed.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "A cell with the genotype Tt undergoes meiosis. At which stage are the alleles T and t normally pulled to opposite poles?",
+      "choices": [
+        "Metaphase II",
+        "Telophase II",
+        "Anaphase I",
+        "Prophase I"
+      ],
+      "answer": "C",
+      "explanation": "T and t are on homologous chromosomes, which separate and move to opposite poles during anaphase I.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "In a plant, red fruit is dominant over yellow fruit. Which set of symbols follows the usual way of writing alleles?",
+      "choices": [
+        "R for red and Y for yellow",
+        "r for red and y for yellow",
+        "r for red and R for yellow",
+        "R for red and r for yellow"
+      ],
+      "answer": "D",
+      "explanation": "The two alleles of one gene use the same letter: a capital letter for the dominant allele and a small letter for the recessive allele.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "Two heterozygous plants with purple flowers are crossed. Purple is dominant over white. If 90 of the offspring have white flowers, about how many offspring have purple flowers?",
+      "choices": [
+        "180",
+        "270",
+        "30",
+        "90"
+      ],
+      "answer": "B",
+      "explanation": "The expected ratio is 3 purple : 1 white, so purple plants = 3 x 90 = 270.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.1 Monohybrid Inheritance",
+      "question": "In a crop plant, the allele for disease resistance (R) is dominant over the allele for no resistance (r). A farmer buys seeds with the genotype Rr, and every plant is resistant. He sows the seeds from these self-pollinated plants. Why are some plants in the new crop attacked by the disease?",
+      "choices": [
+        "All the new plants have the genotype Rr",
+        "Self-pollination turns every R allele into r",
+        "Some new plants received r from both gametes",
+        "The R allele is used up after one generation"
+      ],
+      "answer": "C",
+      "explanation": "Rr x Rr gives 1/4 rr. These homozygous recessive plants have no R allele, so they are not resistant.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "A pea plant has the genotype TtPp. What fraction of its gametes is expected to carry both recessive alleles, tp?",
+      "choices": [
+        "1/4",
+        "1/2",
+        "1/8",
+        "1/16"
+      ],
+      "answer": "A",
+      "explanation": "TtPp gives four types of gametes, TP, Tp, tP and tp, in equal numbers, so 1/4 are tp.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "Two plants with the genotype AaBb are crossed. What fraction of the offspring is expected to have the same genotype as the parents?",
+      "choices": [
+        "1/4",
+        "9/16",
+        "1/16",
+        "1/2"
+      ],
+      "answer": "A",
+      "explanation": "The chance of Aa is 1/2 and of Bb is 1/2. The chance of AaBb is 1/2 x 1/2 = 1/4 (4 of 16 boxes).",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "Pea plants with the genotype RrYy are self-pollinated and produce 320 seeds. Round (R) and yellow (Y) are dominant over wrinkled (r) and green (y). About how many seeds are expected to be round and green?",
+      "choices": [
+        "80",
+        "20",
+        "180",
+        "60"
+      ],
+      "answer": "D",
+      "explanation": "Round green seeds are 3/16 of the total: 3/16 x 320 = 60.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "The F2 seeds from a cross between RrYy plants are counted: 315 round yellow, 108 round green, 101 wrinkled yellow and 32 wrinkled green. What do these results support?",
+      "choices": [
+        "Round seeds are always yellow in the F2 generation",
+        "Wrinkled and green are both dominant traits",
+        "Seed shape and seed colour are inherited independently",
+        "Seed shape and seed colour are controlled by one gene"
+      ],
+      "answer": "C",
+      "explanation": "The numbers are close to 9 : 3 : 3 : 1, the ratio expected when two pairs of alleles assort independently.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "A round yellow pea plant is crossed with a wrinkled green pea plant (rryy). The offspring are 26 round yellow and 24 wrinkled yellow. Round (R) and yellow (Y) are dominant. What is the genotype of the round yellow parent?",
+      "choices": [
+        "RRYY",
+        "RrYy",
+        "RrYY",
+        "RRYy"
+      ],
+      "answer": "C",
+      "explanation": "All offspring are yellow, so the parent is YY. Round and wrinkled appear 1 : 1, so it is Rr.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "Tall (T) and purple flower (P) are dominant over dwarf (t) and white flower (p). A plant TtPp is crossed with a plant ttPp. What is the ratio of tall purple : tall white : dwarf purple : dwarf white?",
+      "choices": [
+        "9 : 3 : 3 : 1",
+        "3 : 3 : 1 : 1",
+        "1 : 1 : 1 : 1",
+        "3 : 1 : 3 : 1"
+      ],
+      "answer": "D",
+      "explanation": "Tt x tt gives 1 tall : 1 dwarf. Pp x Pp gives 3 purple : 1 white. Together this is 3 : 1 : 3 : 1.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "What is the probability that the cross AABb x AaBb produces an offspring with the genotype AABB?",
+      "choices": [
+        "1/8",
+        "1/4",
+        "1/2",
+        "1/16"
+      ],
+      "answer": "A",
+      "explanation": "AA x Aa gives AA in 1/2 of the offspring. Bb x Bb gives BB in 1/4. So 1/2 x 1/4 = 1/8.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "How many different genotypes are possible in the offspring of the cross AABb x aaBb?",
+      "choices": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "answer": "A",
+      "explanation": "AA x aa gives only Aa. Bb x Bb gives BB, Bb and bb. The genotypes are AaBB, AaBb and Aabb.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "Why does the Punnett square for the cross RrYy x RrYy need 16 boxes?",
+      "choices": [
+        "Each parent produces 4 types of gametes",
+        "Each cross must produce 16 offspring",
+        "Each offspring has 16 different alleles",
+        "Each parent produces 16 types of gametes"
+      ],
+      "answer": "A",
+      "explanation": "Each parent gives RY, Ry, rY and ry. The number of possible combinations is 4 x 4 = 16.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "Two tall, purple-flowered pea plants are crossed. All the offspring are tall, and the ratio of purple flowers to white flowers is 3 : 1. Tall (T) and purple (P) are dominant. Which could be the genotypes of the parents?",
+      "choices": [
+        "TTPp x TtPp",
+        "TTPP x TtPp",
+        "TtPP x TtPp",
+        "TtPp x TtPp"
+      ],
+      "answer": "A",
+      "explanation": "All tall means at least one parent is TT. A 3 : 1 ratio for flower colour means both parents are Pp.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "54e08689-0234-4d2f-8672-062156040964",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "In a fruit tree, thick flesh (T) is dominant over thin flesh (t) and sweet (S) is dominant over less sweet (s). A cross TtSs x TtSs gives 64 trees. How many of them are expected to have the genotype TTss?",
+      "choices": [
+        "12",
+        "1",
+        "16",
+        "4"
+      ],
+      "answer": "D",
+      "explanation": "TTss is 1/4 x 1/4 = 1/16 of the offspring: 1/16 x 64 = 4 trees. (The 12 trees with thick, less sweet fruit include Ttss.)",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "In guinea pigs, black fur (B) and short fur (S) are dominant over white fur (b) and long fur (s). A guinea pig BbSs is mated with a guinea pig bbss, and 24 offspring are born over several litters. How many white, short-furred offspring are expected?",
+      "choices": [
+        "6",
+        "3",
+        "12",
+        "18"
+      ],
+      "answer": "A",
+      "explanation": "BbSs x bbss gives four phenotypes in a 1 : 1 : 1 : 1 ratio. White short (bbSs) is 1/4 of 24 = 6.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "A wrinkled yellow pea plant is crossed with a wrinkled green pea plant. Some of the offspring are wrinkled green. Round (R) and yellow (Y) are dominant. What is the genotype of the wrinkled yellow parent?",
+      "choices": [
+        "RrYy",
+        "rrYY",
+        "rrYy",
+        "rryy"
+      ],
+      "answer": "C",
+      "explanation": "Wrinkled means rr. A green offspring is yy, so the yellow parent must have given a y allele and is Yy.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "Which pea plant is purebreed for both seed shape and seed colour?",
+      "choices": [
+        "RRyy",
+        "Rryy",
+        "RrYY",
+        "RrYy"
+      ],
+      "answer": "A",
+      "explanation": "A purebreed is homozygous. RRyy has two identical alleles for seed shape and two identical alleles for seed colour.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "A student lists the gametes of a plant with the genotype AaBb. Which one CANNOT be a normal gamete of this plant?",
+      "choices": [
+        "Aa",
+        "AB",
+        "aB",
+        "ab"
+      ],
+      "answer": "A",
+      "explanation": "A gamete carries one allele of each gene. Aa has two alleles of the same gene and none of the other gene.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "Two heterozygous parents are crossed in each experiment. Which comparison of the expected results is correct?",
+      "choices": [
+        "Monohybrid: 2 phenotypes; dihybrid: 4 phenotypes",
+        "Monohybrid: 4 phenotypes; dihybrid: 2 phenotypes",
+        "Monohybrid: 3 phenotypes; dihybrid: 9 phenotypes",
+        "Monohybrid: 1 phenotype; dihybrid: 2 phenotypes"
+      ],
+      "answer": "A",
+      "explanation": "With complete dominance, a monohybrid cross gives 3 : 1 (2 phenotypes) and a dihybrid cross gives 9 : 3 : 3 : 1 (4 phenotypes).",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "In the F2 generation of a dihybrid cross, the ratio is 9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green. If only seed shape is counted, what is the ratio of round to wrinkled seeds?",
+      "choices": [
+        "9 : 7",
+        "3 : 1",
+        "9 : 1",
+        "1 : 1"
+      ],
+      "answer": "B",
+      "explanation": "Round = 9 + 3 = 12 and wrinkled = 3 + 1 = 4, so 12 : 4 = 3 : 1. Each characteristic alone still gives a monohybrid ratio.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "Pea plants with the genotype RrYy are self-pollinated. If 40 of the seeds are wrinkled and green, about how many are round and yellow?",
+      "choices": [
+        "360",
+        "120",
+        "160",
+        "640"
+      ],
+      "answer": "A",
+      "explanation": "Round yellow : wrinkled green is 9 : 1, so round yellow = 9 x 40 = 360.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "Two pea plants with the genotype RrYy are crossed. Round (R) and yellow (Y) are dominant. What fraction of the wrinkled yellow seeds is homozygous for both characteristics?",
+      "choices": [
+        "1/4",
+        "1/2",
+        "2/3",
+        "1/3"
+      ],
+      "answer": "D",
+      "explanation": "Wrinkled yellow seeds are 1 rrYY : 2 rrYy, so 1/3 of them are homozygous for both.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "A round yellow pea plant is self-pollinated and some of its seeds are wrinkled and green. Round (R) and yellow (Y) are dominant. What is the genotype of the plant?",
+      "choices": [
+        "RrYy",
+        "RrYY",
+        "RRYY",
+        "RRYy"
+      ],
+      "answer": "A",
+      "explanation": "A wrinkled green seed is rryy, so the plant must be able to give gametes with ry. It needs both r and y.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "A round green pea plant is crossed with a wrinkled yellow pea plant. Round (R) and yellow (Y) are dominant. The offspring show all four phenotypes in equal numbers. What are the genotypes of the parents?",
+      "choices": [
+        "RRyy x rrYy",
+        "Rryy x rrYy",
+        "RRyy x rrYY",
+        "Rryy x rrYY"
+      ],
+      "answer": "B",
+      "explanation": "Gametes Ry and ry meet rY and ry, giving RrYy, Rryy, rrYy and rryy in a 1 : 1 : 1 : 1 ratio.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "Mendel's Second Law describes the inheritance of two genes. It holds true when the two genes are located",
+      "choices": [
+        "on different pairs of chromosomes",
+        "at the same locus of one chromosome",
+        "on the same sister chromatid",
+        "close together on one chromosome"
+      ],
+      "answer": "A",
+      "explanation": "Genes on different pairs of homologous chromosomes assort independently because each pair lines up at random in meiosis I.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "In humans, dimples (D) and free earlobes (E) are dominant over no dimples (d) and attached earlobes (e). A man DdEe marries a woman DdEE. What is the probability that their child has no dimples and has free earlobes?",
+      "choices": [
+        "3/4",
+        "1/8",
+        "3/16",
+        "1/4"
+      ],
+      "answer": "D",
+      "explanation": "Dd x Dd gives dd in 1/4. Ee x EE gives free earlobes in all children. So 1/4 x 1 = 1/4.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "Two pea plants with the genotype RrYy are crossed. Round (R) and yellow (Y) are dominant. Which statement about the offspring is NOT correct?",
+      "choices": [
+        "Some seeds show traits in new combinations",
+        "Every wrinkled green seed has the genotype rryy",
+        "Every round yellow seed has the genotype RRYY",
+        "Round yellow seeds are the most common type"
+      ],
+      "answer": "C",
+      "explanation": "Round yellow seeds may be RRYY, RRYy, RrYY or RrYy. Only the double recessive phenotype has a single genotype.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.2 Dihybrid Inheritance",
+      "question": "Alleles A and B are dominant. In which cross will ALL the offspring show both dominant traits?",
+      "choices": [
+        "AaBB x aaBb",
+        "AABb x AaBB",
+        "Aabb x aaBB",
+        "AaBb x AABb"
+      ],
+      "answer": "B",
+      "explanation": "In AABb x AaBB every offspring gets at least one A from the first parent and at least one B from the second parent.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.3 Genes and Alleles",
+      "question": "Which list is in order from the largest to the smallest?",
+      "choices": [
+        "Chromosome, gene, nucleotide",
+        "Nucleotide, gene, chromosome",
+        "Chromosome, nucleotide, gene",
+        "Gene, chromosome, nucleotide"
+      ],
+      "answer": "A",
+      "explanation": "A chromosome has a long DNA molecule with many genes, and each gene is made of many nucleotides.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.3 Genes and Alleles",
+      "question": "The allele T is found at a certain position on a chromosome that a plant received from its male parent. Where is the other allele for the same characteristic?",
+      "choices": [
+        "At the same position on every other chromosome",
+        "At the other end of the same chromosome",
+        "In the cytoplasm around the nucleus",
+        "At the same position on the homologous chromosome"
+      ],
+      "answer": "D",
+      "explanation": "Alleles of a gene lie at the same locus on the two homologous chromosomes, one from each parent.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.3 Genes and Alleles",
+      "question": "How does a gene control a characteristic such as flower colour?",
+      "choices": [
+        "It divides to form new pigment cells",
+        "It supplies energy to the growing petals",
+        "It carries oxygen to the flower cells",
+        "It carries the code for making a protein"
+      ],
+      "answer": "D",
+      "explanation": "The base sequence of a gene is the code for a protein, for example an enzyme that helps to make a pigment.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.3 Genes and Alleles",
+      "question": "A body cell of a plant has the genotype TtRR. Which statement about these characteristics is correct?",
+      "choices": [
+        "It has two genes, and is heterozygous for both of them",
+        "It has two genes, and is heterozygous for one of them",
+        "It has four genes, and is homozygous for all of them",
+        "It has one gene, with four different alleles at one locus"
+      ],
+      "answer": "B",
+      "explanation": "T/t is one gene and R/R is another. Tt is heterozygous and RR is homozygous.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.3 Genes and Alleles",
+      "question": "The body cells of a pea plant have two alleles for flower colour. How many alleles for flower colour are there in one normal egg cell of this plant?",
+      "choices": [
+        "2",
+        "0",
+        "1",
+        "4"
+      ],
+      "answer": "C",
+      "explanation": "The egg cell is a haploid gamete formed by meiosis, so it has only one allele of each gene.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "1b261ea8-bef2-4501-bddb-dc9d86b5f7aa",
+      "topic": "11.3 Genes and Alleles",
+      "question": "A pair of homologous chromosomes is examined at three loci.\nLocus K: D and D\nLocus L: E and e\nLocus M: f and f\nWhich statement is correct?",
+      "choices": [
+        "The organism is heterozygous only at locus L",
+        "The organism is homozygous at all three loci",
+        "The organism is homozygous only at locus M",
+        "The organism is heterozygous only at locus K"
+      ],
+      "answer": "A",
+      "explanation": "D and D, and f and f, are identical pairs (homozygous). E and e are different, so locus L is heterozygous.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.3 Genes and Alleles",
+      "question": "Which term means the genetic make-up of an organism, shown by the alleles it has for a characteristic?",
+      "choices": [
+        "Phenotype",
+        "Locus",
+        "Genotype",
+        "Karyotype"
+      ],
+      "answer": "C",
+      "explanation": "The genotype, such as Tt, is the set of alleles. The phenotype, such as tall, is the trait that can be observed.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "89f02f01-55c4-4c57-a30d-f2de9779a40f",
+      "topic": "11.3 Genes and Alleles",
+      "question": "The allele I^O is recessive, but blood group O is very common in many populations. What does this show about dominant alleles?",
+      "choices": [
+        "A dominant allele cannot be passed on to the children",
+        "A dominant allele is always the most common allele",
+        "A dominant allele turns into a recessive allele over time",
+        "A dominant allele is not always the most common allele"
+      ],
+      "answer": "D",
+      "explanation": "\"Dominant\" describes which trait shows in a heterozygous individual. It does not tell how common the allele is.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.3 Genes and Alleles",
+      "question": "A skin cell and a liver cell are taken from the same person. Why do both cells have the same alleles for eye colour?",
+      "choices": [
+        "Both have the same function in the person's body",
+        "Both were formed by meiosis in the same organ",
+        "Both have only the alleles from the person's mother",
+        "Both were formed by mitosis from the same zygote"
+      ],
+      "answer": "D",
+      "explanation": "All body cells come from one zygote by mitosis, which gives daughter cells with identical genetic material.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "89f02f01-55c4-4c57-a30d-f2de9779a40f",
+      "topic": "11.3 Genes and Alleles",
+      "question": "Scientists want to study a person's genes from a blood sample. Why do they use the white blood cells and not the mature red blood cells?",
+      "choices": [
+        "Mature red blood cells have too many genes",
+        "Mature red blood cells contain only alleles from the father",
+        "Mature red blood cells have only recessive alleles",
+        "Mature red blood cells have no nucleus"
+      ],
+      "answer": "D",
+      "explanation": "Genes are on the chromosomes in the nucleus. Mature human red blood cells have no nucleus, but white blood cells do.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "643cc0ed-94dc-49bf-9179-de27169992ef",
+      "topic": "11.3 Genes and Alleles",
+      "question": "A person has one recessive allele for a genetic disease but does not show the disease. What is this person called?",
+      "choices": [
+        "A carrier",
+        "A homozygote",
+        "A purebreed",
+        "A hybrid gamete"
+      ],
+      "answer": "A",
+      "explanation": "A carrier is heterozygous: the dominant normal allele masks the recessive allele, which can still be passed to children.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "5cc405b3-cd7b-44da-a716-cb1f71b3979f",
+      "topic": "11.3 Genes and Alleles",
+      "question": "A plant cell has the genotype Tt. Its DNA has replicated and each chromosome now has two sister chromatids. If there is no crossing over, which alleles are on the two sister chromatids of ONE chromosome?",
+      "choices": [
+        "T on one chromatid and t on the other",
+        "No alleles until the cell divides",
+        "Both T and t on each chromatid",
+        "The same allele on both chromatids"
+      ],
+      "answer": "D",
+      "explanation": "Sister chromatids are copies made by DNA replication, so they carry identical alleles. T and t are on different homologous chromosomes.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "06ff2c1f-699b-4705-bdd2-d470246138ca",
+      "topic": "11.3 Genes and Alleles",
+      "question": "The alleles T and t are two forms of the gene for height in pea plants. What makes the two alleles different from each other?",
+      "choices": [
+        "Their DNA base sequence",
+        "Their position on the chromosome",
+        "The type of sugar in their nucleotides",
+        "The characteristic they control"
+      ],
+      "answer": "A",
+      "explanation": "Alleles are at the same locus and control the same characteristic, but their base sequences are slightly different.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "89f02f01-55c4-4c57-a30d-f2de9779a40f",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A man with the genotype I^A I^O marries a woman with the genotype I^B I^O. What is the probability that their child has blood group A?",
+      "choices": [
+        "25%",
+        "50%",
+        "75%",
+        "0%"
+      ],
+      "answer": "A",
+      "explanation": "The possible children are I^A I^B, I^A I^O, I^B I^O and I^O I^O. Only I^A I^O is group A, so 1 out of 4.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "89f02f01-55c4-4c57-a30d-f2de9779a40f",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "Both husband and wife have blood group AB. What is the expected ratio of blood groups A : AB : B among their children?",
+      "choices": [
+        "1 : 2 : 1",
+        "3 : 0 : 1",
+        "1 : 1 : 1",
+        "2 : 1 : 2"
+      ],
+      "answer": "A",
+      "explanation": "I^A I^B x I^A I^B gives 1 I^A I^A : 2 I^A I^B : 1 I^B I^B.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "89f02f01-55c4-4c57-a30d-f2de9779a40f",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A mother has blood group A, a father has blood group B and their child has blood group O. What are the genotypes of the parents?",
+      "choices": [
+        "Mother I^A I^A; father I^B I^O",
+        "Mother I^A I^O; father I^B I^B",
+        "Mother I^A I^A; father I^B I^B",
+        "Mother I^A I^O; father I^B I^O"
+      ],
+      "answer": "D",
+      "explanation": "The child is I^O I^O and received one I^O from each parent, so both parents are heterozygous.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "89f02f01-55c4-4c57-a30d-f2de9779a40f",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "The name tags of two babies in a hospital have been mixed up. Baby 1 has blood group O and Baby 2 has blood group B. Mr and Mrs Lim have blood groups AB and O. Which conclusion is correct?",
+      "choices": [
+        "Neither baby can be the Lims' child",
+        "Only Baby 1 can be the Lims' child",
+        "Either baby can be the Lims' child",
+        "Only Baby 2 can be the Lims' child"
+      ],
+      "answer": "D",
+      "explanation": "I^A I^B x I^O I^O gives only blood groups A and B, so the group O baby cannot be theirs.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "89f02f01-55c4-4c57-a30d-f2de9779a40f",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "Encik Rahman has blood group B and his mother has blood group O. What is Encik Rahman's genotype?",
+      "choices": [
+        "I^O I^O",
+        "I^B I^O",
+        "I^B I^B",
+        "I^A I^B"
+      ],
+      "answer": "B",
+      "explanation": "His mother is I^O I^O, so he must have received I^O from her. His group is B, so his other allele is I^B.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "d585a250-e4cd-43e8-b677-ecaab78b136e",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "The blood of four students is mixed with anti-A and anti-B serum.\nP: agglutinates with anti-A only\nQ: agglutinates with anti-B only\nR: agglutinates with both\nS: agglutinates with neither\nWhich student has the genotype I^O I^O?",
+      "choices": [
+        "P",
+        "R",
+        "S",
+        "Q"
+      ],
+      "answer": "C",
+      "explanation": "Group O red blood cells have neither antigen A nor antigen B, so they do not agglutinate with either serum.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "d585a250-e4cd-43e8-b677-ecaab78b136e",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "What is the effect of the allele I^O on the red blood cells?",
+      "choices": [
+        "It does not produce antigen A or antigen B",
+        "It produces antigen O on the cell surface",
+        "It destroys the antigens made by I^A and I^B",
+        "It produces both antigen A and antigen B"
+      ],
+      "answer": "A",
+      "explanation": "I^O codes for neither antigen. This is why I^A I^O is group A and I^O I^O has no A or B antigens.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "89f02f01-55c4-4c57-a30d-f2de9779a40f",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A mother has the genotype I^A I^A and a father has the genotype I^B I^O. Which blood groups can their children have?",
+      "choices": [
+        "A, B, AB and O",
+        "B and AB only",
+        "A and B only",
+        "A and AB only"
+      ],
+      "answer": "D",
+      "explanation": "The mother always gives I^A. With I^B from the father the child is AB, and with I^O the child is A.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "79d6b1bb-38b7-41bf-b5de-d1e5a4eaa90c",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A husband and wife are both Rhesus negative. What is the probability that their child is Rhesus positive?",
+      "choices": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": "A",
+      "explanation": "Both parents are Rh-Rh-, so they have no Rh+ allele to pass on and all their children are Rhesus negative.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "79d6b1bb-38b7-41bf-b5de-d1e5a4eaa90c",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A Rhesus negative woman gives birth to a Rhesus positive baby. What is the genotype of the baby?",
+      "choices": [
+        "Rh-Rh-",
+        "Rh+Rh+",
+        "Rh+Rh-",
+        "Rh+Rh+ or Rh-Rh-"
+      ],
+      "answer": "C",
+      "explanation": "The mother is Rh-Rh- and gives Rh-. The baby is Rhesus positive, so it received Rh+ from the father.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "79d6b1bb-38b7-41bf-b5de-d1e5a4eaa90c",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A man has blood group A and is Rhesus positive, with the genotype I^A I^O Rh+Rh-. His wife has blood group O and is Rhesus negative. What is the probability that their child has blood group O and is Rhesus negative? (The two genes are on different chromosomes.)",
+      "choices": [
+        "1/16",
+        "1/8",
+        "1/4",
+        "1/2"
+      ],
+      "answer": "C",
+      "explanation": "I^A I^O x I^O I^O gives group O in 1/2. Rh+Rh- x Rh-Rh- gives Rhesus negative in 1/2. So 1/2 x 1/2 = 1/4.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "643cc0ed-94dc-49bf-9179-de27169992ef",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A woman with thalassaemia major marries a man who is a carrier of thalassaemia. What is the probability that their child has thalassaemia major?",
+      "choices": [
+        "75%",
+        "100%",
+        "25%",
+        "50%"
+      ],
+      "answer": "D",
+      "explanation": "The woman is homozygous recessive and the man is heterozygous. Half of the children are homozygous recessive and half are carriers.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "643cc0ed-94dc-49bf-9179-de27169992ef",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A man with thalassaemia major marries a woman who is homozygous normal. What are their children expected to be?",
+      "choices": [
+        "All homozygous normal",
+        "All carriers of thalassaemia",
+        "All with thalassaemia major",
+        "Half carriers and half with thalassaemia major"
+      ],
+      "answer": "B",
+      "explanation": "Every child gets a recessive allele from the father and a normal allele from the mother, so all are heterozygous.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "643cc0ed-94dc-49bf-9179-de27169992ef",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "Why does a person with thalassaemia major often look pale and get tired easily?",
+      "choices": [
+        "The blood carries less oxygen to the body cells",
+        "The blood takes a long time to clot after an injury",
+        "The blood contains too much glucose after a meal",
+        "The blood has too many white blood cells"
+      ],
+      "answer": "A",
+      "explanation": "Less normal haemoglobin is made, so the red blood cells carry less oxygen for cellular respiration.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "643cc0ed-94dc-49bf-9179-de27169992ef",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "Two carriers of thalassaemia have a child with thalassaemia major and another child, Mei, who is healthy. What is the probability that Mei is a carrier?",
+      "choices": [
+        "2/3",
+        "3/4",
+        "1/2",
+        "1/4"
+      ],
+      "answer": "A",
+      "explanation": "Aa x Aa gives 1 AA : 2 Aa : 1 aa. Mei is not aa, so she is one of AA, Aa, Aa: a chance of 2/3.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "c19d82f5-ec05-4097-9050-442b7949861e",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "In a large population, about half of the babies born are boys and half are girls. What is the reason for this?",
+      "choices": [
+        "Every sperm carries both X and Y chromosomes",
+        "Half of the ova have no sex chromosome",
+        "Half of the sperms carry X and half carry Y",
+        "Half of the ova carry X and half carry Y"
+      ],
+      "answer": "C",
+      "explanation": "Males (XY) form equal numbers of X and Y sperms. All ova carry X, so XX and XY zygotes are equally likely.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "c19d82f5-ec05-4097-9050-442b7949861e",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "Which chromosomes are found in a normal human ovum?",
+      "choices": [
+        "22 autosomes and one X chromosome",
+        "44 autosomes and two X chromosomes",
+        "44 autosomes and one X chromosome",
+        "22 autosomes and one Y chromosome"
+      ],
+      "answer": "A",
+      "explanation": "The ovum is haploid with 23 chromosomes. A female is XX, so every ovum carries an X chromosome.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "c19d82f5-ec05-4097-9050-442b7949861e",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A sperm with the chromosomes 22 + X fertilises a normal ovum. What are the chromosomes and the sex of the child?",
+      "choices": [
+        "44 + XY, male",
+        "44 + XX, female",
+        "22 + XX, female",
+        "44 + XX, male"
+      ],
+      "answer": "B",
+      "explanation": "22 + X from the sperm and 22 + X from the ovum give 44 + XX, which is a girl.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "c19d82f5-ec05-4097-9050-442b7949861e",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A doctor studies the karyotype of an unborn baby. It has 22 pairs of autosomes, plus one large and one much smaller sex chromosome. What can the doctor tell?",
+      "choices": [
+        "The baby has one chromosome missing",
+        "The baby is a normal male",
+        "The baby is a normal female",
+        "The baby has an extra chromosome"
+      ],
+      "answer": "B",
+      "explanation": "The large sex chromosome is X and the small one is Y, so the baby is 44 + XY, a male with 46 chromosomes.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "c19d82f5-ec05-4097-9050-442b7949861e",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A colour-blind man (X^b Y) marries a woman who is a carrier (X^B X^b). What percentage of all their children are expected to be colour-blind?",
+      "choices": [
+        "25%",
+        "75%",
+        "100%",
+        "50%"
+      ],
+      "answer": "D",
+      "explanation": "The children are X^B X^b, X^b X^b, X^B Y and X^b Y. The colour-blind ones are X^b X^b and X^b Y, or 2 out of 4.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "c19d82f5-ec05-4097-9050-442b7949861e",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "Haziq has normal vision but his father is colour-blind. Haziq marries a woman who is homozygous for normal vision. What is the probability that their child is colour-blind?",
+      "choices": [
+        "100%",
+        "0%",
+        "25%",
+        "50%"
+      ],
+      "answer": "B",
+      "explanation": "Haziq got Y, not X^b, from his father and is X^B Y. His wife is X^B X^B, so no child receives X^b.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "c19d82f5-ec05-4097-9050-442b7949861e",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "Puan Siti has normal vision but her father is colour-blind. What is Puan Siti's genotype?",
+      "choices": [
+        "X^B X^b",
+        "X^b Y",
+        "X^B X^B",
+        "X^b X^b"
+      ],
+      "answer": "A",
+      "explanation": "Her father (X^b Y) gives his only X chromosome, X^b, to every daughter. She has normal vision, so her other allele is X^B.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "c19d82f5-ec05-4097-9050-442b7949861e",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "Why can a man NOT be a carrier of colour blindness?",
+      "choices": [
+        "His cells do not contain the gene",
+        "His Y chromosome has the normal allele",
+        "He has two copies of the gene",
+        "He has only one X chromosome"
+      ],
+      "answer": "D",
+      "explanation": "With one X chromosome, a man has only one allele for the trait. He is either normal or colour-blind.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "c19d82f5-ec05-4097-9050-442b7949861e",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "Which daily activity is most likely to be difficult for a person with red-green colour blindness?",
+      "choices": [
+        "Reading black words printed on white paper",
+        "Tasting whether a drink is sweet or sour",
+        "Telling red tomatoes from green ones",
+        "Hearing the horn of a car on a busy road"
+      ],
+      "answer": "C",
+      "explanation": "A person with red-green colour blindness cannot tell red and green apart easily. Sight of shapes and black print is not affected.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "c19d82f5-ec05-4097-9050-442b7949861e",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A colour-blind man marries a colour-blind woman. What are their children expected to be?",
+      "choices": [
+        "All sons are colour-blind; all daughters are carriers",
+        "All sons and all daughters are colour-blind",
+        "Half of the sons and half of the daughters are normal",
+        "All sons are normal; all daughters are colour-blind"
+      ],
+      "answer": "B",
+      "explanation": "The cross is X^b Y x X^b X^b. There is no X^B allele in either parent, so all the children are colour-blind.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "2baa622c-19df-41e4-8afc-251474f258a2",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A man with haemophilia (X^h Y) marries a woman who is a carrier (X^H X^h). What is the probability that their first child is a son with haemophilia?",
+      "choices": [
+        "75%",
+        "0%",
+        "25%",
+        "50%"
+      ],
+      "answer": "C",
+      "explanation": "The children are X^H X^h, X^h X^h, X^H Y and X^h Y. Only one of the four is a haemophilic son, so 25%.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "8e6b9b78-80b9-4517-be61-34663de83ca8",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A boy has haemophilia. Which sport is the safest choice for him?",
+      "choices": [
+        "Swimming",
+        "Rugby",
+        "Boxing",
+        "Football"
+      ],
+      "answer": "A",
+      "explanation": "His blood clots very slowly, so he should avoid contact sports in which cuts and bruises are common.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "8e6b9b78-80b9-4517-be61-34663de83ca8",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "The genotype of a male with haemophilia is written as X^h Y, with no letter on the Y. Why?",
+      "choices": [
+        "The Y chromosome is not found in body cells",
+        "The Y chromosome does not carry this gene",
+        "The Y chromosome comes from the mother",
+        "The Y chromosome carries only dominant alleles"
+      ],
+      "answer": "B",
+      "explanation": "The gene for blood clotting is on the X chromosome only, so a male has just one allele for it.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "2baa622c-19df-41e4-8afc-251474f258a2",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "In a family pedigree for a genetic disease, what does a shaded square usually represent?",
+      "choices": [
+        "A female who has the disease",
+        "A married couple with no children",
+        "A male who has the disease",
+        "A male who does not have the disease"
+      ],
+      "answer": "C",
+      "explanation": "Squares stand for males and circles for females. A fully shaded symbol means that the person has the trait being studied.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "2baa622c-19df-41e4-8afc-251474f258a2",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A healthy husband and wife have a daughter with a genetic disease caused by a recessive allele. Why can the gene NOT be on the X chromosome?",
+      "choices": [
+        "Recessive alleles are never on the X chromosome",
+        "Daughters do not get an X from their fathers",
+        "Her mother would then have the disease too",
+        "Her father would then have the disease too"
+      ],
+      "answer": "D",
+      "explanation": "An affected daughter needs a recessive allele on both X chromosomes. Her father's only X would carry it, so he would be affected.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "2baa622c-19df-41e4-8afc-251474f258a2",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "In a large family pedigree, a trait appears in every generation, and every person with the trait has at least one parent with the trait. Which type of allele most likely causes it?",
+      "choices": [
+        "A recessive allele on an autosome",
+        "An allele that is found only in ova",
+        "A recessive allele on the X chromosome",
+        "A dominant allele"
+      ],
+      "answer": "D",
+      "explanation": "A dominant allele shows whenever it is present, so an affected child must have an affected parent. A recessive trait often skips generations.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "643cc0ed-94dc-49bf-9179-de27169992ef",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A mother with naturally black hair dyes her hair brown before she becomes pregnant. Why does this not affect her baby's hair colour?",
+      "choices": [
+        "Her baby's hair colour comes only from the father",
+        "Her baby's hair colour depends only on its food",
+        "Dyeing does not change the genes in her ova",
+        "Dyeing changes only the genes in her ova"
+      ],
+      "answer": "C",
+      "explanation": "Only genes in the gametes are passed on. A change to the hair itself does not alter these genes.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "643cc0ed-94dc-49bf-9179-de27169992ef",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "Why do children of parents who are close relatives have a higher risk of a recessive genetic disease?",
+      "choices": [
+        "Both parents always have the same blood group",
+        "Both parents may carry the same recessive allele",
+        "Close relatives produce gametes that are diploid",
+        "Close relatives have only dominant alleles"
+      ],
+      "answer": "B",
+      "explanation": "Relatives may inherit the same harmful recessive allele from a common ancestor, so a child is more likely to be homozygous recessive.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "643cc0ed-94dc-49bf-9179-de27169992ef",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "A couple are both carriers of a genetic disease and meet a genetic counsellor before planning a family. How can the counsellor help them?",
+      "choices": [
+        "By making sure that all their children are carriers",
+        "By removing the recessive allele from their blood",
+        "By changing the alleles in their body cells",
+        "By explaining the chance of having an affected child"
+      ],
+      "answer": "D",
+      "explanation": "A counsellor uses family history and test results to explain the risk of the disease so that the couple can decide wisely.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "8e6b9b78-80b9-4517-be61-34663de83ca8",
+      "topic": "11.4 Inheritance in Humans",
+      "question": "Which pair of conditions is caused by recessive alleles on the X chromosome?",
+      "choices": [
+        "Colour blindness and albinism",
+        "Haemophilia and thalassaemia",
+        "Haemophilia and colour blindness",
+        "Thalassaemia and albinism"
+      ],
+      "answer": "C",
+      "explanation": "Haemophilia and colour blindness are sex-linked. Thalassaemia and albinism are caused by recessive alleles on autosomes.",
+      "diagram": false
     }
   ]
 }
