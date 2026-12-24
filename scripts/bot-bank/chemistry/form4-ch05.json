@@ -2176,6 +2176,831 @@
       "answer": "C",
       "explanation": "Magnesium chloride is an ionic compound: soluble in water, insoluble in organic solvents and a conductor of electricity when molten, which matches P.",
       "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "f88f245e-f9d1-431e-8297-dce1675087d1",
+      "topic": "5.1 Basics of Compound Formation",
+      "question": "Neon exists as single atoms, but nitrogen exists as N₂ molecules. What is the reason?",
+      "choices": [
+        "Neon atoms are heavier than the atoms of nitrogen",
+        "Nitrogen atoms already have an octet; neon atoms do not",
+        "Nitrogen atoms have more shells than the atoms of neon",
+        "Neon atoms already have an octet; nitrogen atoms do not"
+      ],
+      "answer": "D",
+      "explanation": "A neon atom (2.8) is already stable. A nitrogen atom (2.5) needs three more electrons, so two nitrogen atoms share electrons to form a molecule.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "f88f245e-f9d1-431e-8297-dce1675087d1",
+      "topic": "5.1 Basics of Compound Formation",
+      "question": "A potassium ion, K⁺, and an argon atom both have the electron arrangement 2.8.8. What is the difference between them? [Proton number: Ar = 18, K = 19]",
+      "choices": [
+        "The number of protons",
+        "The number of valence electrons",
+        "The number of electrons",
+        "The number of filled shells"
+      ],
+      "answer": "A",
+      "explanation": "K⁺ has 19 protons and 18 electrons, while the argon atom has 18 protons and 18 electrons. Only the number of protons differs here, so K⁺ has a positive charge.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "f88f245e-f9d1-431e-8297-dce1675087d1",
+      "topic": "5.1 Basics of Compound Formation",
+      "question": "The electron arrangements of four atoms are:\nP: 2.1\nQ: 2.8\nR: 2.8.7\nS: 2.8.8.2\nWhich option correctly describes how an atom becomes stable by forming an ion?",
+      "choices": [
+        "S loses two electrons",
+        "Q loses eight electrons",
+        "R loses one electron",
+        "P gains one electron"
+      ],
+      "answer": "A",
+      "explanation": "S loses its two valence electrons and becomes 2.8.8. P loses one electron, R gains one electron, and Q is already stable.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "f88f245e-f9d1-431e-8297-dce1675087d1",
+      "topic": "5.1 Basics of Compound Formation",
+      "question": "Ion M³⁺ has 10 electrons, and the nucleon number of M is 27. How many neutrons are there in the ion?",
+      "choices": [
+        "13",
+        "17",
+        "14",
+        "10"
+      ],
+      "answer": "C",
+      "explanation": "The atom lost 3 electrons, so it had 13 electrons and has 13 protons. Neutrons = 27 − 13 = 14.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "f88f245e-f9d1-431e-8297-dce1675087d1",
+      "topic": "5.1 Basics of Compound Formation",
+      "question": "The electron arrangement of the ion X²⁺ is 2.8.8. What is the electron arrangement of an atom of X?",
+      "choices": [
+        "2.8.8",
+        "2.8.8.1",
+        "2.8.8.2",
+        "2.8.6"
+      ],
+      "answer": "C",
+      "explanation": "X²⁺ is formed when atom X loses two electrons. The atom therefore has two more electrons than the ion: 2.8.8.2.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "d2244caa-c77c-4da5-b6b8-ad866ac40736",
+      "topic": "5.2 Ionic Bond",
+      "question": "How many electrons are transferred altogether when aluminium atoms and oxygen atoms form one formula unit of aluminium oxide, Al₂O₃?",
+      "choices": [
+        "3",
+        "6",
+        "2",
+        "5"
+      ],
+      "answer": "B",
+      "explanation": "Each of the two aluminium atoms donates 3 electrons, giving 6. The three oxygen atoms receive 2 electrons each, which is also 6.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "2a56888a-432e-468c-849a-423333bf6b48",
+      "topic": "5.2 Ionic Bond",
+      "question": "Three steps in the formation of an ionic compound are:\n1: Oppositely charged ions attract each other\n2: Metal atoms lose their valence electrons\n3: Non-metal atoms accept electrons\nWhat is the correct order of the steps?",
+      "choices": [
+        "1, 2, 3",
+        "2, 3, 1",
+        "1, 3, 2",
+        "3, 1, 2"
+      ],
+      "answer": "B",
+      "explanation": "Metal atoms lose electrons to form cations, and non-metal atoms accept them to form anions. The ions are then held together by electrostatic attraction.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "60c8ce77-9850-456b-935e-91ff5dd4116c",
+      "topic": "5.2 Ionic Bond",
+      "question": "Metal Q reacts with oxygen to form an ionic oxide with the formula Q₂O. What is the formula of the ionic chloride of Q?",
+      "choices": [
+        "QCl₂",
+        "QCl",
+        "QCl₃",
+        "Q₂Cl"
+      ],
+      "answer": "B",
+      "explanation": "In Q₂O, two Q ions balance one O²⁻ ion, so the ion is Q⁺. One Q⁺ ion combines with one Cl⁻ ion to form QCl.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "60c8ce77-9850-456b-935e-91ff5dd4116c",
+      "topic": "5.2 Ionic Bond",
+      "question": "Element X is in Group 1 and element Y is in Group 15 of the Periodic Table. What is the formula of the ionic compound formed between X and Y?",
+      "choices": [
+        "XY",
+        "X₃Y",
+        "XY₃",
+        "X₅Y"
+      ],
+      "answer": "B",
+      "explanation": "X forms X⁺ ions and Y forms Y³⁻ ions. Three X⁺ ions are needed to balance the charge of one Y³⁻ ion.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "d2244caa-c77c-4da5-b6b8-ad866ac40736",
+      "topic": "5.2 Ionic Bond",
+      "question": "In which compound do the positive ion and the negative ion have the same electron arrangement? [Proton number: Li = 3, F = 9, Na = 11, Cl = 17, K = 19]",
+      "choices": [
+        "Sodium fluoride",
+        "Lithium chloride",
+        "Potassium fluoride",
+        "Sodium chloride"
+      ],
+      "answer": "A",
+      "explanation": "Na⁺ and F⁻ both have the electron arrangement 2.8. In sodium chloride, for example, Na⁺ is 2.8 but Cl⁻ is 2.8.8.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "34c8a564-e41d-4ecb-a18d-61db9f218b8a",
+      "topic": "5.2 Ionic Bond",
+      "question": "A student draws calcium chloride as one Ca²⁺ ion with one Cl⁻ ion. What must be changed to make the drawing correct?",
+      "choices": [
+        "Add another Cl⁻ ion to balance the charges",
+        "Join the two ions with a shared electron pair",
+        "Add another Ca²⁺ ion to balance the charges",
+        "Change the calcium ion from Ca²⁺ to Ca³⁺"
+      ],
+      "answer": "A",
+      "explanation": "The total charge must be zero. One Ca²⁺ ion needs two Cl⁻ ions, so the formula is CaCl₂.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "159bdc65-c08e-4ed2-a222-efb4b710c727",
+      "topic": "5.2 Ionic Bond",
+      "question": "How are the particles arranged in solid sodium chloride?",
+      "choices": [
+        "Na⁺ ions surrounded by a sea of delocalised electrons",
+        "Na and Cl atoms joined together by shared electron pairs",
+        "Na⁺ and Cl⁻ ions in a regular three-dimensional pattern",
+        "Separate NaCl molecules held by weak forces of attraction"
+      ],
+      "answer": "C",
+      "explanation": "In the solid, each ion is surrounded by ions of the opposite charge in a giant ionic lattice. There are no separate NaCl molecules.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "34c8a564-e41d-4ecb-a18d-61db9f218b8a",
+      "topic": "5.2 Ionic Bond",
+      "question": "Which half-equation shows what happens to oxygen gas when it reacts with magnesium to form magnesium oxide?",
+      "choices": [
+        "O₂ + 2e⁻ → O²⁻",
+        "O₂ + 2e⁻ → 2O²⁻",
+        "O₂ + 4e⁻ → 2O²⁻",
+        "O₂ → 2O²⁻ + 4e⁻"
+      ],
+      "answer": "C",
+      "explanation": "Each oxygen atom accepts 2 electrons, so an O₂ molecule accepts 4 electrons and forms two O²⁻ ions. Both the atoms and the charges must balance.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "d7c52832-d695-4e12-a6ac-79718e73555f",
+      "topic": "5.2 Ionic Bond",
+      "question": "Sodium fluoride, NaF, melts at 993 °C and magnesium oxide, MgO, melts at 2852 °C. All the ions in both compounds have the electron arrangement 2.8. Which statement explains the higher melting point of magnesium oxide?",
+      "choices": [
+        "Its ions have more electron shells than those in sodium fluoride",
+        "Its ions have larger charges and attract each other more strongly",
+        "Its atoms are held together by strong shared pairs of electrons",
+        "Its ions have smaller charges and attract each other more strongly"
+      ],
+      "answer": "B",
+      "explanation": "Mg²⁺ and O²⁻ have charges of 2, while Na⁺ and F⁻ have charges of 1. The larger charges give a stronger electrostatic attraction, so more heat is needed.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "a9c2bc0b-09c8-43ec-8f26-a1ed7737795b",
+      "topic": "5.2 Ionic Bond",
+      "question": "Sodium forms Na⁺ ions but does not form Na²⁺ ions in its compounds. What is the reason? [Electron arrangement of sodium atom: 2.8.1]",
+      "choices": [
+        "The Na⁺ ion has fewer protons than the atom",
+        "The Na⁺ ion has a stable duplet of electrons",
+        "The Na⁺ ion already has a stable octet",
+        "The Na⁺ ion has no electrons left to lose"
+      ],
+      "answer": "C",
+      "explanation": "After losing one electron, sodium has the arrangement 2.8, which is a stable octet. It does not easily lose another electron.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "34c8a564-e41d-4ecb-a18d-61db9f218b8a",
+      "topic": "5.2 Ionic Bond",
+      "question": "0.1 mol of metal M reacts completely with 0.1 mol of chlorine gas, Cl₂. What is the formula of the ionic compound formed?",
+      "choices": [
+        "M₂Cl",
+        "MCl₂",
+        "MCl₃",
+        "MCl"
+      ],
+      "answer": "B",
+      "explanation": "0.1 mol of Cl₂ contains 0.2 mol of Cl atoms. The ratio M : Cl = 0.1 : 0.2 = 1 : 2, so the formula is MCl₂.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "a5c5eb0a-67ef-4f79-9d71-095624d8746a",
+      "topic": "5.3 Covalent Bond",
+      "question": "In a molecule of carbon tetrachloride, CCl₄, how many shared pairs and lone pairs are there in the valence shells? [Electron arrangement: C = 2.4, Cl = 2.8.7]",
+      "choices": [
+        "4 shared pairs, 12 lone pairs",
+        "4 shared pairs, 4 lone pairs",
+        "8 shared pairs, 12 lone pairs",
+        "4 shared pairs, 16 lone pairs"
+      ],
+      "answer": "A",
+      "explanation": "Carbon shares one pair with each of the four chlorine atoms. Each chlorine atom has 3 lone pairs, so there are 4 × 3 = 12 lone pairs.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "933e9db0-a3d2-4ea6-98e2-7905bfcd82c0",
+      "topic": "5.3 Covalent Bond",
+      "question": "In a hydrogen chloride molecule, HCl, how many valence electrons of the chlorine atom are NOT used in the covalent bond? [Electron arrangement of chlorine atom: 2.8.7]",
+      "choices": [
+        "6",
+        "7",
+        "8",
+        "1"
+      ],
+      "answer": "A",
+      "explanation": "The chlorine atom has 7 valence electrons and contributes 1 for sharing. The other 6 remain as three lone pairs.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "933e9db0-a3d2-4ea6-98e2-7905bfcd82c0",
+      "topic": "5.3 Covalent Bond",
+      "question": "In a nitrogen molecule, N₂, how many lone pairs of electrons are there on each nitrogen atom? [Electron arrangement of nitrogen atom: 2.5]",
+      "choices": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "answer": "B",
+      "explanation": "Each nitrogen atom uses 3 of its 5 valence electrons in the triple bond. The remaining 2 electrons form one lone pair.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "933e9db0-a3d2-4ea6-98e2-7905bfcd82c0",
+      "topic": "5.3 Covalent Bond",
+      "question": "A student draws a carbon dioxide molecule with only one shared pair of electrons between the carbon atom and each oxygen atom. Why is the drawing wrong? [Electron arrangement: C = 2.4, O = 2.6]",
+      "choices": [
+        "The carbon atom has only six valence electrons",
+        "The carbon atom has more than eight valence electrons",
+        "The oxygen atoms should be joined to each other",
+        "The electrons should be transferred to the carbon atom"
+      ],
+      "answer": "A",
+      "explanation": "With two single bonds, carbon has 4 + 2 = 6 electrons in its valence shell. Two double bonds give carbon and both oxygen atoms an octet.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "82731ea9-af99-4d3f-bcbf-676fc88df317",
+      "topic": "5.3 Covalent Bond",
+      "question": "Element Q has the electron arrangement 2.8.6. It forms a covalent compound with carbon, 2.4. What are the formula of the compound and the type of bonds in it?",
+      "choices": [
+        "CQ₂, double bonds",
+        "CQ₂, single bonds",
+        "C₂Q, double bonds",
+        "CQ₄, single bonds"
+      ],
+      "answer": "A",
+      "explanation": "Q needs 2 electrons and carbon needs 4. Carbon shares two pairs with each of two Q atoms, forming two double bonds, as in carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "97c0fa70-0c95-4a26-bb57-80f0be272678",
+      "topic": "5.3 Covalent Bond",
+      "question": "Why does a hydrogen atom form only one covalent bond?",
+      "choices": [
+        "It needs only one more electron to achieve an octet",
+        "It has only one shell, which is already completely full",
+        "It needs only one more electron to achieve a duplet",
+        "It has only one proton, which is given to other atoms"
+      ],
+      "answer": "C",
+      "explanation": "Hydrogen has one electron and its shell holds two. Sharing one pair gives hydrogen a stable duplet electron arrangement.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "82731ea9-af99-4d3f-bcbf-676fc88df317",
+      "topic": "5.3 Covalent Bond",
+      "question": "Nitrogen (2.5) and chlorine (2.8.7) form a covalent compound. What is the relative molecular mass of the compound? [Relative atomic mass: N = 14, Cl = 35.5]",
+      "choices": [
+        "120.5",
+        "85",
+        "49.5",
+        "77.5"
+      ],
+      "answer": "A",
+      "explanation": "Nitrogen needs 3 electrons and chlorine needs 1, so the formula is NCl₃. Relative molecular mass = 14 + 3(35.5) = 120.5.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "a5c5eb0a-67ef-4f79-9d71-095624d8746a",
+      "topic": "5.3 Covalent Bond",
+      "question": "Chlorine forms an ionic compound with sodium but a covalent compound with carbon. What is the reason?",
+      "choices": [
+        "Chlorine loses electrons to sodium but gains them from carbon",
+        "Sodium donates its electron, but carbon shares its electrons",
+        "Chlorine is a metal with sodium but a non-metal with carbon",
+        "Sodium shares its electron, but carbon donates its electrons"
+      ],
+      "answer": "B",
+      "explanation": "Sodium is a metal and easily donates its one valence electron to chlorine. Carbon is a non-metal and shares its four valence electrons.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "933e9db0-a3d2-4ea6-98e2-7905bfcd82c0",
+      "topic": "5.3 Covalent Bond",
+      "question": "The formulae of four substances are:\nI: O₂\nII: N₂\nIII: CO₂\nIV: CH₄\nWhich substances have double covalent bonds in their molecules?",
+      "choices": [
+        "I and II",
+        "II and IV",
+        "III and IV",
+        "I and III"
+      ],
+      "answer": "D",
+      "explanation": "O₂ has one double bond and CO₂ has two double bonds. N₂ has a triple bond and CH₄ has four single bonds.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "a5c5eb0a-67ef-4f79-9d71-095624d8746a",
+      "topic": "5.3 Covalent Bond",
+      "question": "In a methane molecule, CH₄, the valence shell of the carbon atom has eight electrons. How many of these electrons came from the carbon atom itself? [Electron arrangement of carbon atom: 2.4]",
+      "choices": [
+        "4",
+        "2",
+        "6",
+        "8"
+      ],
+      "answer": "A",
+      "explanation": "Carbon contributes its 4 valence electrons, and each of the four hydrogen atoms contributes 1 electron. Together they give 8.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "97c0fa70-0c95-4a26-bb57-80f0be272678",
+      "topic": "5.3 Covalent Bond",
+      "question": "Element X forms an ionic compound, Na₂X, with sodium and a covalent compound, H₂X, with hydrogen. How many valence electrons does an atom of X have?",
+      "choices": [
+        "6",
+        "1",
+        "2",
+        "7"
+      ],
+      "answer": "A",
+      "explanation": "X needs 2 electrons for an octet. It receives them from two sodium atoms, or shares one pair with each of two hydrogen atoms. So it has 8 − 2 = 6 valence electrons.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "e22650e6-4aa2-4348-9608-ec2e9d1e31fc",
+      "topic": "5.4 Hydrogen Bond",
+      "question": "The boiling points of four compounds of hydrogen are: NH₃ −33 °C, PH₃ −88 °C, H₂O 100 °C and H₂S −60 °C. PH₃ and H₂S have bigger molecules, but their boiling points are lower. In which two compounds are there hydrogen bonds between the molecules?",
+      "choices": [
+        "NH₃ and H₂O",
+        "H₂O and H₂S",
+        "NH₃ and PH₃",
+        "PH₃ and H₂S"
+      ],
+      "answer": "A",
+      "explanation": "Nitrogen and oxygen are highly electronegative, so NH₃ and H₂O molecules form hydrogen bonds. These need extra heat to overcome, which raises the boiling points.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "2d0d0f04-48a8-4d30-8baa-a0caef4a57f2",
+      "topic": "5.4 Hydrogen Bond",
+      "question": "Which statement about hydrogen bonds is NOT correct?",
+      "choices": [
+        "They are weaker than the covalent bonds in water molecules",
+        "They can form between a water molecule and an ethanol molecule",
+        "They join two hydrogen atoms to form a hydrogen molecule",
+        "They need heat energy to be overcome when water boils"
+      ],
+      "answer": "C",
+      "explanation": "The two atoms in a hydrogen molecule, H₂, are joined by a covalent bond. A hydrogen bond is an attraction between hydrogen and a nitrogen, oxygen or fluorine atom.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "98db21cf-ba2b-40fb-9dbc-ed834bdbca49",
+      "topic": "5.4 Hydrogen Bond",
+      "question": "Wet strands of hair stick together, but they separate again after a hair dryer is used. What does the hot air do?",
+      "choices": [
+        "It melts the hair, so its protein molecules separate",
+        "It removes water, so hydrogen bonds with hair are broken",
+        "It removes water, so covalent bonds in hair are broken",
+        "It adds water, so more hydrogen bonds form with hair"
+      ],
+      "answer": "B",
+      "explanation": "The strands stick because water molecules form hydrogen bonds with the hair. When the water evaporates, these hydrogen bonds are no longer there.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "98db21cf-ba2b-40fb-9dbc-ed834bdbca49",
+      "topic": "5.4 Hydrogen Bond",
+      "question": "Ethanol, C₂H₅OH, and water, H₂O, mix completely. Between which two atoms can a hydrogen bond form in this mixture?",
+      "choices": [
+        "H of a water molecule and O of an ethanol molecule",
+        "O of a water molecule and O of an ethanol molecule",
+        "H of a water molecule and H of an ethanol molecule",
+        "H of a water molecule and C of an ethanol molecule"
+      ],
+      "answer": "A",
+      "explanation": "A hydrogen bond forms between a hydrogen atom that is bonded to a highly electronegative atom and an oxygen atom of another molecule.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "98db21cf-ba2b-40fb-9dbc-ed834bdbca49",
+      "topic": "5.4 Hydrogen Bond",
+      "question": "Cotton is made of cellulose, which has many −OH groups. Polyethene is made of carbon and hydrogen atoms only. Why does a cotton cloth absorb water better than a polyethene sheet?",
+      "choices": [
+        "Polyethene can form dative bonds with water",
+        "Cellulose can form ionic bonds with water",
+        "Polyethene can form hydrogen bonds with water",
+        "Cellulose can form hydrogen bonds with water"
+      ],
+      "answer": "D",
+      "explanation": "The −OH groups of cellulose form hydrogen bonds with water molecules. Polyethene has no nitrogen, oxygen or fluorine atoms, so it cannot do this.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "98db21cf-ba2b-40fb-9dbc-ed834bdbca49",
+      "topic": "5.4 Hydrogen Bond",
+      "question": "In a water molecule, each hydrogen atom has a slight positive charge. What causes this?",
+      "choices": [
+        "Hydrogen donates its electron completely to oxygen",
+        "Oxygen donates a proton to each hydrogen atom",
+        "Oxygen attracts the shared electrons more strongly",
+        "Hydrogen attracts the shared electrons more strongly"
+      ],
+      "answer": "C",
+      "explanation": "Oxygen is highly electronegative, so the shared electrons are pulled closer to it. This leaves each hydrogen atom slightly positive, so it can take part in hydrogen bonds.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "98db21cf-ba2b-40fb-9dbc-ed834bdbca49",
+      "topic": "5.4 Hydrogen Bond",
+      "question": "A student wets some sheets of paper with water and other identical sheets with hexane, C₆H₁₄. Which observation is expected when the sheets are pressed together, and why?",
+      "choices": [
+        "Only sheets with water stick; water forms ionic bonds",
+        "Only sheets with water stick; water forms hydrogen bonds",
+        "Both sets of sheets stick; both liquids form hydrogen bonds",
+        "Only sheets with hexane stick; hexane forms hydrogen bonds"
+      ],
+      "answer": "B",
+      "explanation": "Water forms hydrogen bonds with the cellulose in paper. Hexane contains only carbon and hydrogen, so it cannot form hydrogen bonds.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "d13e3195-4f21-4e32-9168-ab52606d092a",
+      "topic": "5.5 Dative Bond",
+      "question": "How many electrons are shared altogether between the nitrogen atom and the four hydrogen atoms in an ammonium ion, NH₄⁺?",
+      "choices": [
+        "10",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": "D",
+      "explanation": "There are four shared pairs: three ordinary covalent bonds and one dative bond. Four pairs are 4 × 2 = 8 electrons.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "ae1c69c1-8cf1-4b9a-a767-e318dc67e77f",
+      "topic": "5.5 Dative Bond",
+      "question": "How is a dative bond different from an ordinary single covalent bond?",
+      "choices": [
+        "The shared electrons move freely in the solid",
+        "The electrons are transferred to form two ions",
+        "Two pairs of electrons are shared by the atoms",
+        "Both shared electrons come from one atom only"
+      ],
+      "answer": "D",
+      "explanation": "In an ordinary covalent bond, each atom contributes one electron to the shared pair. In a dative bond, one atom contributes both electrons.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "ae1c69c1-8cf1-4b9a-a767-e318dc67e77f",
+      "topic": "5.5 Dative Bond",
+      "question": "What is needed for a dative bond to form between particles J and K?",
+      "choices": [
+        "J has a lone pair and K can accept a pair of electrons",
+        "J and K are both metal atoms with few valence electrons",
+        "J has a lone pair and K has a completely full valence shell",
+        "J and K each have one unpaired electron for sharing"
+      ],
+      "answer": "A",
+      "explanation": "One atom must have a lone pair to give, and the other must have space in its electron shell to accept the pair.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "d13e3195-4f21-4e32-9168-ab52606d092a",
+      "topic": "5.5 Dative Bond",
+      "question": "An ammonia molecule, NH₃, can form a dative bond with an H⁺ ion, but a methane molecule, CH₄, cannot. What is the reason? [Electron arrangement: H = 1, C = 2.4, N = 2.5]",
+      "choices": [
+        "The methane molecule has more protons than ammonia",
+        "The carbon atom in methane has no lone pair of electrons",
+        "The carbon atom in methane has not achieved an octet",
+        "The methane molecule already contains a dative bond"
+      ],
+      "answer": "B",
+      "explanation": "All the valence electrons of carbon in CH₄ are used in four covalent bonds. The nitrogen atom in NH₃ has one lone pair that it can share with H⁺.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "bf68b31b-1dec-4019-a1e6-492aa6482972",
+      "topic": "5.5 Dative Bond",
+      "question": "When hydrogen chloride gas dissolves in water, this reaction takes place: HCl + H₂O → H₃O⁺ + Cl⁻. What does the oxygen atom of the water molecule do?",
+      "choices": [
+        "It donates one electron completely to a Cl atom",
+        "It shares one electron with each of two Cl⁻ ions",
+        "It accepts a pair of electrons from a Cl⁻ ion",
+        "It shares a lone pair of electrons with an H⁺ ion"
+      ],
+      "answer": "D",
+      "explanation": "The H⁺ ion from hydrogen chloride has no electrons. The oxygen atom provides a lone pair to form a dative bond, giving the hydroxonium ion, H₃O⁺.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "d13e3195-4f21-4e32-9168-ab52606d092a",
+      "topic": "5.5 Dative Bond",
+      "question": "Ammonia gas reacts with hydrogen chloride gas to form solid ammonium chloride, NH₄Cl. Which bond holds the NH₄⁺ ions and the Cl⁻ ions together in the solid?",
+      "choices": [
+        "Dative bond",
+        "Metallic bond",
+        "Hydrogen bond",
+        "Ionic bond"
+      ],
+      "answer": "D",
+      "explanation": "Oppositely charged ions attract each other to form an ionic bond. The dative bond is inside the NH₄⁺ ion, between nitrogen and one hydrogen.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "615c1882-8d3f-4dc6-88cc-47a9d1c80ae8",
+      "topic": "5.6 Metallic Bond",
+      "question": "The melting points of three metals are: sodium 98 °C, magnesium 650 °C and aluminium 660 °C. Why is the melting point of magnesium much higher than that of sodium? [Proton number: Na = 11, Mg = 12]",
+      "choices": [
+        "Its atoms share more pairs of electrons than the sodium atoms do",
+        "Its metallic bond is weaker as each atom releases fewer electrons",
+        "Its metallic bond is stronger as each atom releases more electrons",
+        "Its covalent bonds are stronger than the ionic bonds in sodium"
+      ],
+      "answer": "C",
+      "explanation": "A magnesium atom releases two valence electrons and a sodium atom only one. The Mg²⁺ ions and the denser sea of electrons attract each other more strongly.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "615c1882-8d3f-4dc6-88cc-47a9d1c80ae8",
+      "topic": "5.6 Metallic Bond",
+      "question": "Copper wires in electrical cables are covered with plastic. Which statement explains why the plastic does not conduct electricity?",
+      "choices": [
+        "It has delocalised electrons but no free ions",
+        "It has positive ions in a sea of electrons",
+        "It has no delocalised electrons or free ions",
+        "It has ions that move only when it is solid"
+      ],
+      "answer": "C",
+      "explanation": "Plastic is made of covalent molecules. It has no charged particles that are free to move, so it acts as an insulator.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "615c1882-8d3f-4dc6-88cc-47a9d1c80ae8",
+      "topic": "5.6 Metallic Bond",
+      "question": "An electric current flows through a copper wire for a long time, but the positions of the copper ions do not change. What does this show about conduction in a metal?",
+      "choices": [
+        "Electrons and metal ions move along the wire together",
+        "Only the delocalised electrons move along the wire",
+        "Only the positive metal ions move along the wire",
+        "Electrons are used up as they move along the wire"
+      ],
+      "answer": "B",
+      "explanation": "The metal ions stay in fixed positions in the lattice. The electric charge is carried by the delocalised electrons.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "ae1c69c1-8cf1-4b9a-a767-e318dc67e77f",
+      "topic": "5.6 Metallic Bond",
+      "question": "What is similar about a metallic bond and an ionic bond?",
+      "choices": [
+        "Both need atoms of metals and non-metals",
+        "Both have electrons that move freely in solids",
+        "Both are formed by sharing pairs of electrons",
+        "Both are attractions between opposite charges"
+      ],
+      "answer": "D",
+      "explanation": "A metallic bond is the attraction between positive metal ions and the sea of electrons. An ionic bond is the attraction between positive and negative ions.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "615c1882-8d3f-4dc6-88cc-47a9d1c80ae8",
+      "topic": "5.6 Metallic Bond",
+      "question": "Which particles are present in a piece of solid calcium metal? [Proton number: Ca = 20]",
+      "choices": [
+        "Ca²⁺ ions and delocalised electrons",
+        "Ca²⁺ ions and Ca²⁻ ions",
+        "Ca⁺ ions and delocalised protons",
+        "Ca₂ molecules with shared electrons"
+      ],
+      "answer": "A",
+      "explanation": "Each calcium atom (2.8.8.2) releases two valence electrons into the sea of electrons and becomes a Ca²⁺ ion.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "dfcfc7fe-151f-4664-b25a-bc1d9c97bd27",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "The diagram shows an experiment with a paint brush placed in two beakers. What is the manipulated variable in this experiment?",
+      "choices": [
+        "The type of paint",
+        "The size of the brush",
+        "The solubility of the paint",
+        "The type of solvent"
+      ],
+      "answer": "D",
+      "explanation": "The student uses water in one beaker and propanone in the other. The solubility of the paint is the responding variable, and the paint and brush are kept the same.",
+      "diagram": true
+    },
+    {
+      "id": "192",
+      "source": "59e56c96-55db-4dd9-aac9-c13cee648fd7",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "The liquid used as a solvent in perfume evaporates quickly at room temperature. What does this show about the liquid?",
+      "choices": [
+        "It is an ionic compound with a high boiling point",
+        "It is an ionic compound with a low boiling point",
+        "It is a covalent compound with a high boiling point",
+        "It is a covalent compound with a low boiling point"
+      ],
+      "answer": "D",
+      "explanation": "Weak forces between simple covalent molecules are easily overcome, so the liquid is volatile. Ionic compounds are solids with high melting and boiling points.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "d7c52832-d695-4e12-a6ac-79718e73555f",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "Solid lead(II) bromide is melted and a bulb in the circuit lights up. The heating is then stopped and the lead(II) bromide is left to cool. After some time the bulb goes out. Why?",
+      "choices": [
+        "The ions return to fixed positions when it becomes solid",
+        "The ions change into covalent molecules when it cools",
+        "The delocalised electrons are used up when it cools",
+        "The lead(II) bromide changes into a gas when it cools"
+      ],
+      "answer": "A",
+      "explanation": "When the compound solidifies, its ions are held in fixed positions again and cannot carry the charge.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "5ba1284b-2ec2-4f78-b5d0-5eded6206bea",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "Distilled water hardly conducts electricity. After some potassium chloride is dissolved in it, the solution conducts well. What does the potassium chloride provide?",
+      "choices": [
+        "Electrons that can move freely",
+        "Atoms that can share electrons",
+        "Molecules that can move freely",
+        "Ions that can move freely"
+      ],
+      "answer": "D",
+      "explanation": "Potassium chloride is an ionic compound. In water, its K⁺ and Cl⁻ ions are free to move and carry the electric charge.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "d7c52832-d695-4e12-a6ac-79718e73555f",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "In which of these states does potassium bromide conduct electricity?\nI: Solid\nII: Molten\nIII: Aqueous solution",
+      "choices": [
+        "I, II and III",
+        "I and III only",
+        "II and III only",
+        "I and II only"
+      ],
+      "answer": "C",
+      "explanation": "Potassium bromide is an ionic compound. Its ions are free to move when it is molten or dissolved in water, but not in the solid.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "00f06860-6e26-4efb-ab2c-41bd2b37d52d",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "How does water dissolve an ionic compound such as sodium chloride?",
+      "choices": [
+        "Water molecules melt the solid by raising its temperature",
+        "Water molecules share electrons with the ions to form molecules",
+        "Water molecules change the ions back into neutral atoms",
+        "Water molecules attract the ions and pull them out of the lattice"
+      ],
+      "answer": "D",
+      "explanation": "The slightly charged ends of water molecules attract the positive and negative ions. This overcomes the electrostatic forces between the ions in the solid.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "59e56c96-55db-4dd9-aac9-c13cee648fd7",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "Candle wax and table salt are placed in an oven at 100 °C. The wax melts, but the salt stays solid. What can be inferred about the forces between the particles?",
+      "choices": [
+        "They are weak in both the wax and the salt",
+        "They are strong in both the wax and the salt",
+        "They are weak in the wax and strong in the salt",
+        "They are strong in the wax and weak in the salt"
+      ],
+      "answer": "C",
+      "explanation": "Wax is made of covalent molecules with weak forces between them, so little heat is needed. The ions in salt are held by strong electrostatic forces.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "d7c52832-d695-4e12-a6ac-79718e73555f",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "A solid does not conduct electricity at room temperature. A student concludes that it must be a covalent compound. Why is the conclusion not reliable?",
+      "choices": [
+        "Metals also do not conduct when they are solid",
+        "Ionic compounds also do not conduct when solid",
+        "Ionic compounds conduct only when they are solid",
+        "Covalent compounds always conduct when solid"
+      ],
+      "answer": "B",
+      "explanation": "Neither ionic nor covalent compounds usually conduct in the solid state. The student should also test the substance in the molten state or in aqueous solution.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "00f06860-6e26-4efb-ab2c-41bd2b37d52d",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "A student wants to compare the solubility of magnesium chloride and naphthalene in water. Which steps make the test fair?",
+      "choices": [
+        "Use the same mass of each solid and different volumes of water",
+        "Use the same mass of each solid and the same volume of water",
+        "Use different masses of the solids and the same volume of water",
+        "Use water for one solid and cyclohexane for the other solid"
+      ],
+      "answer": "B",
+      "explanation": "Only the type of compound should change. The mass of solid, and the volume and type of solvent, must be kept the same.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "59e56c96-55db-4dd9-aac9-c13cee648fd7",
+      "topic": "5.7 Properties of Ionic Compounds and Covalent Compounds",
+      "question": "A mixture of sodium chloride and iodine is shaken with water and cyclohexane, which do not mix. After the two liquid layers separate, where is most of each substance found?",
+      "choices": [
+        "Sodium chloride and iodine both in cyclohexane",
+        "Sodium chloride and iodine both in the water",
+        "Sodium chloride in water, iodine in cyclohexane",
+        "Sodium chloride in cyclohexane, iodine in water"
+      ],
+      "answer": "C",
+      "explanation": "Sodium chloride is ionic and dissolves in water but not in organic solvents. Iodine consists of covalent molecules and dissolves well in the organic solvent.",
+      "diagram": false
     }
   ]
 }
