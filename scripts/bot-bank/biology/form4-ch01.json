@@ -336,46 +336,46 @@
       "id": "23",
       "source": "f838fe8b-5e6e-4566-b616-666ae67a44de",
       "topic": "1.3 Communication in Biology",
-      "question": "The diagram shows four biological drawings, A, B, C and D, with label lines.\n\nWhy is the labelling in drawing C wrong?",
+      "question": "Which of the following is a mistake when drawing label lines in a biological drawing?",
       "choices": [
-        "The label lines are too short",
-        "The label lines touch the structures",
-        "The label lines end in arrowheads",
-        "The drawing has too few label lines"
+        "The lines are straight",
+        "The lines touch the structures",
+        "The lines end in arrowheads",
+        "The lines are drawn with a ruler"
       ],
       "answer": "C",
-      "explanation": "Label lines in a biological drawing must be plain straight lines without arrowheads. Drawing C uses arrows.",
-      "diagram": true
+      "explanation": "Label lines in a biological drawing must be plain straight lines without arrowheads.",
+      "diagram": false
     },
     {
       "id": "24",
       "source": "f838fe8b-5e6e-4566-b616-666ae67a44de",
       "topic": "1.3 Communication in Biology",
-      "question": "The diagram shows four biological drawings, A, B, C and D, with label lines.\n\nWhy is the labelling in drawing B wrong?",
+      "question": "Why must label lines in a biological drawing not cross one another?",
       "choices": [
-        "The label lines have arrowheads",
-        "The label lines are curved",
-        "The label lines do not reach the cells",
-        "The label lines cross one another"
+        "The drawing would need a larger magnification",
+        "The structures would look larger than they are",
+        "The drawing would need to be coloured",
+        "The reader may not know which structure each label names"
       ],
       "answer": "D",
-      "explanation": "In drawing B the straight label lines cross over each other, which is not allowed. Label lines must never cross.",
-      "diagram": true
+      "explanation": "When label lines cross, it is hard to follow each line from the label to the correct structure.",
+      "diagram": false
     },
     {
       "id": "25",
       "source": "f838fe8b-5e6e-4566-b616-666ae67a44de",
       "topic": "1.3 Communication in Biology",
-      "question": "The diagram shows four biological drawings, A, B, C and D, with label lines.\n\nWhy is the labelling in drawing A wrong?",
+      "question": "What should a student use to draw the label lines in a biological drawing?",
       "choices": [
-        "The label lines are curved and not drawn with a ruler",
-        "The label lines cross one another",
-        "The label lines end in arrowheads",
-        "The label lines are drawn outside the cell"
+        "A sharp pencil and a ruler",
+        "A marker pen without a ruler",
+        "A coloured pencil, drawn freehand",
+        "A ball-point pen, drawn freehand"
       ],
       "answer": "A",
-      "explanation": "Drawing A has wavy, freehand label lines. Label lines must be straight lines drawn with a ruler.",
-      "diagram": true
+      "explanation": "Label lines must be thin and straight, so they are drawn with a sharp pencil and a ruler.",
+      "diagram": false
     },
     {
       "id": "26",
@@ -2040,6 +2040,966 @@
       ],
       "answer": "C",
       "explanation": "Data must be recorded truthfully, even when they differ from what was expected.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "A scientist studies how a fertilised egg of a frog develops into a tadpole. Which field of biology is this?",
+      "choices": [
+        "Taxonomy",
+        "Embryology",
+        "Microbiology",
+        "Ecology"
+      ],
+      "answer": "B",
+      "explanation": "Embryology is the study of how an organism develops from a zygote before birth or hatching.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "Two researchers work on the same species of frog. Researcher X maps where each organ lies in the body. Researcher Y measures how the heart works during a jump. Which fields are X and Y working in?",
+      "choices": [
+        "X: physiology; Y: anatomy",
+        "X: anatomy; Y: physiology",
+        "X: genetics; Y: taxonomy",
+        "X: ecology; Y: cytology"
+      ],
+      "answer": "B",
+      "explanation": "Anatomy is about the structure and position of body parts. Physiology is about how the parts function.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "A farmer mates only the cows that give the most milk, so that the calves are likely to give a lot of milk too. Which field of biology is he applying?",
+      "choices": [
+        "Anatomy",
+        "Genetics",
+        "Histology",
+        "Microbiology"
+      ],
+      "answer": "B",
+      "explanation": "The farmer uses the fact that characteristics are passed from parents to offspring, which is studied in genetics.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "Which contribution of biology helps to clean up an oil spill at sea?",
+      "choices": [
+        "Using vaccines against viruses",
+        "Using hormones to ripen fruits",
+        "Using bacteria that break down oil",
+        "Using insulin made by bacteria"
+      ],
+      "answer": "C",
+      "explanation": "Some bacteria can feed on oil and break it down into less harmful substances, so they are used to treat oil pollution.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "A footballer cannot bend his knee fully after an operation. Which professional trains him with exercises to regain movement?",
+      "choices": [
+        "Dietitian",
+        "Pharmacist",
+        "Botanist",
+        "Physiotherapist"
+      ],
+      "answer": "D",
+      "explanation": "A physiotherapist uses exercises and other physical treatment to restore movement. A pharmacist supplies medicines.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "A company wants its bottled chilli sauce to stay safe to eat for longer without losing its taste. Which specialist should it employ?",
+      "choices": [
+        "Marine biologist",
+        "Food technologist",
+        "Veterinarian",
+        "Zoologist"
+      ],
+      "answer": "B",
+      "explanation": "A food technologist studies how food is processed, preserved and kept safe.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "Four students choose research titles.\n\nI  Effect of light on the growth of ferns\nII  Nest building in weaver birds\nIII  Water transport in rubber trees\nIV  Feeding habits of the tapir\n\nWhich titles belong to botany?",
+      "choices": [
+        "III and IV only",
+        "I and II only",
+        "II and IV only",
+        "I and III only"
+      ],
+      "answer": "D",
+      "explanation": "Botany is the study of plants. Ferns and rubber trees are plants, while weaver birds and tapirs are animals studied in zoology.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "Which research question can NOT be answered through the study of biology?",
+      "choices": [
+        "How much load can a steel beam support?",
+        "Why do some people have curly hair?",
+        "How do mosquitoes spread dengue fever?",
+        "How do bees find their way to flowers?"
+      ],
+      "answer": "A",
+      "explanation": "Biology is the study of living things. The strength of steel belongs to physics and engineering.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "Many chickens on a farm die within a few days. A team wants to know which bacterium caused the deaths. Which member of the team should identify it?",
+      "choices": [
+        "Ecologist",
+        "Microbiologist",
+        "Botanist",
+        "Dietitian"
+      ],
+      "answer": "B",
+      "explanation": "A microbiologist studies microorganisms such as bacteria, and can grow and identify them.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "How does in vitro fertilisation, which is based on knowledge of biology, help people?",
+      "choices": [
+        "It protects children against infectious diseases",
+        "It supplies hormones to people with diabetes",
+        "It helps patients who have lost a lot of blood",
+        "It helps couples who have difficulty having a child"
+      ],
+      "answer": "D",
+      "explanation": "In in vitro fertilisation, an ovum is fertilised by a sperm outside the body and the embryo is placed in the uterus.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "Siti is not planning a career in science. Which daily decision can she still make better by using knowledge of biology?",
+      "choices": [
+        "Choosing a password for her phone",
+        "Choosing a frame for a photograph",
+        "Choosing foods for a balanced diet",
+        "Choosing the fastest route to school"
+      ],
+      "answer": "C",
+      "explanation": "Knowledge of nutrients helps a person choose a balanced diet. The other choices do not involve living processes.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "A scientist wants to find out how the body recognises and attacks bacteria that enter through a wound. Which field is she studying?",
+      "choices": [
+        "Embryology",
+        "Immunology",
+        "Botany",
+        "Taxonomy"
+      ],
+      "answer": "B",
+      "explanation": "Immunology is the study of how the body defends itself against disease.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "A government agency wants to save sea turtles by protecting the beaches where they lay eggs. Which scientist would give the most useful advice?",
+      "choices": [
+        "Forensic scientist",
+        "Marine biologist",
+        "Plant breeder",
+        "Pharmacist"
+      ],
+      "answer": "B",
+      "explanation": "A marine biologist studies organisms that live in the sea, including their breeding places.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.1 Fields and Careers in Biology",
+      "question": "Knowledge of biology is used in agriculture, medicine and environmental care. Which example is matched to the correct area?",
+      "choices": [
+        "Agriculture: testing blood for diseases",
+        "Agriculture: producing seedless watermelons",
+        "Environmental care: transplanting a kidney",
+        "Medicine: replanting mangrove trees"
+      ],
+      "answer": "B",
+      "explanation": "Producing better crops is a contribution to agriculture. Replanting mangroves is environmental care; transplants and blood tests are medical.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "Biological waste is grouped into four categories: A for sharps waste, B for non-sharp solid waste, C for animal carcasses and D for liquid waste. In which category is a flask of bacterial broth?",
+      "choices": [
+        "Category A",
+        "Category B",
+        "Category D",
+        "Category C"
+      ],
+      "answer": "C",
+      "explanation": "Broth with bacteria is a liquid biological waste, so it belongs to category D.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "A student is heating a liquid in a test tube. In which direction should the mouth of the test tube point?",
+      "choices": [
+        "Away from herself and other people",
+        "Towards the nearest open window sill",
+        "Towards her face so she can see inside",
+        "Towards the partner who is recording"
+      ],
+      "answer": "A",
+      "explanation": "Hot liquid may suddenly shoot out of the tube, so its mouth must never point at anyone.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "A teacher asks a student to describe the smell of a gas given off in a test tube. What is the safe way to do this?",
+      "choices": [
+        "Put the nose close to the mouth of the tube",
+        "Breathe in deeply above the open tube",
+        "Heat the tube and then smell it directly",
+        "Fan a little of the gas towards the nose"
+      ],
+      "answer": "D",
+      "explanation": "Fanning brings only a small amount of the gas to the nose, so less of a possibly harmful gas is breathed in.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "Leaves must be boiled in ethanol to remove chlorophyll. How should the ethanol be heated safely?",
+      "choices": [
+        "In a boiling tube held over a Bunsen flame",
+        "In a closed bottle above a candle flame",
+        "In an open beaker on a lit wire gauze",
+        "In a water bath, with no flame near it"
+      ],
+      "answer": "D",
+      "explanation": "Ethanol is flammable. A water bath heats it without letting its vapour meet a flame.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "Unused chemical must not be poured back into its original bottle. What is the reason for this rule?",
+      "choices": [
+        "It may make the label difficult to read",
+        "It may contaminate the rest of the chemical",
+        "It may make the bottle too heavy to carry",
+        "It may lower the price of the chemical"
+      ],
+      "answer": "B",
+      "explanation": "The unused chemical may have picked up impurities, which would spoil everything in the bottle.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "A few drops of a corrosive chemical fall on a student's hand. What should he do at once?",
+      "choices": [
+        "Wait to see whether the skin turns red",
+        "Wash the area under plenty of running water",
+        "Wipe the area with his laboratory coat",
+        "Cover the area with a dry plaster"
+      ],
+      "answer": "B",
+      "explanation": "Running water dilutes and washes away the chemical before it damages the skin. The teacher must then be told.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "What is the main reason why eating and drinking are not allowed in a biology laboratory?",
+      "choices": [
+        "Harmful substances may enter the body with the food",
+        "Drinks may lower the temperature of the room",
+        "Eating takes up time meant for experiments",
+        "Food smells may slow down chemical reactions"
+      ],
+      "answer": "A",
+      "explanation": "Food may be contaminated by chemicals or microorganisms on hands and benches, and these would then be swallowed.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "00928685-9ee9-4948-b0ed-54b6d7ef1173",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "A group has 100 cm³ of used organic solvent left after an experiment. What should be done with it?",
+      "choices": [
+        "Leave it in an open beaker to evaporate",
+        "Pour it slowly down the laboratory sink",
+        "Collect it in a labelled waste container",
+        "Mix it with water and pour it on the grass"
+      ],
+      "answer": "C",
+      "explanation": "Organic solvents are harmful and often flammable, so they must not go into the drains or the surroundings.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "Students enter the laboratory and smell gas from a tap that was left open. What should be done?",
+      "choices": [
+        "Close the tap and open the windows",
+        "Light a match to find the leaking tap",
+        "Close the windows and begin the work",
+        "Switch on all the fans and the lights"
+      ],
+      "answer": "A",
+      "explanation": "Closing the tap stops the leak and open windows let the gas out. A flame or an electrical spark could cause an explosion.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "A student notices that the wire of a light microscope is torn and the metal inside can be seen. What should she do?",
+      "choices": [
+        "Use it quickly and then switch it off",
+        "Tape the wire while it is plugged in",
+        "Leave it unplugged and tell the teacher",
+        "Hold the torn part with a wet cloth"
+      ],
+      "answer": "C",
+      "explanation": "Touching exposed wire can cause an electric shock, so the microscope must not be used until it has been repaired.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "A student wearing gloves handles a bacterial culture. Her telephone rings and she answers it without removing the gloves. What is wrong with this?",
+      "choices": [
+        "The gloves may become too hot to be worn again",
+        "Bacteria may be spread to the telephone and her face",
+        "The culture may stop growing without any light",
+        "The telephone may change the results of the culture"
+      ],
+      "answer": "B",
+      "explanation": "Used gloves carry microorganisms to anything they touch, so they must be removed before other objects are handled.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "Which action must be taken at the end of every practical class?",
+      "choices": [
+        "Put all waste into one ordinary rubbish bin",
+        "Take leftover chemicals home for more tests",
+        "Leave the used apparatus for the next class",
+        "Switch off the gas, water and electricity supplies"
+      ],
+      "answer": "D",
+      "explanation": "Turning off the supplies prevents fire, flooding and accidents after the class has left.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "3a5321ed-d914-46e4-92e2-a31339b15e2c",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "How does a fume hood protect a person who is using a chemical that gives off toxic vapour?",
+      "choices": [
+        "It blows clean air at the user's face",
+        "It draws the vapour away from the user",
+        "It cools the vapour to a harmless liquid",
+        "It kills the vapour with a strong light"
+      ],
+      "answer": "B",
+      "explanation": "A fan in the fume hood sucks harmful vapour away so that the user does not breathe it in.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "After bacteria are spread on nutrient agar, the lid of the Petri dish is taped and the dish is not opened again. Why?",
+      "choices": [
+        "To keep the bacteria from escaping into the air",
+        "To stop light from reaching the nutrient agar",
+        "To make the bacteria grow larger than usual",
+        "To keep the agar at a temperature of 121 °C"
+      ],
+      "answer": "A",
+      "explanation": "The bacteria that grow may be harmful. Keeping the dish closed protects people and also keeps out other microorganisms.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "Which container is most suitable for storing used needles before they are sent for disposal?",
+      "choices": [
+        "A thin clear plastic bag",
+        "A folded paper envelope",
+        "An open cardboard tray",
+        "A hard plastic box with a lid"
+      ],
+      "answer": "D",
+      "explanation": "A sharps container must be hard so that needles cannot pierce it, and closed so that nobody touches them.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "Four students dispose of waste after a practical.\n\nAmin: scalpel blade into a sharps container\nBeng: bacterial broth into an autoclave\nChitra: dead mouse into the canteen rubbish bin\nDevi: used gloves into a biohazard plastic bag\n\nWho has made a mistake?",
+      "choices": [
+        "Chitra",
+        "Devi",
+        "Beng",
+        "Amin"
+      ],
+      "answer": "A",
+      "explanation": "An animal carcass must be wrapped, packed in a biohazard plastic bag, frozen and then incinerated. It must not go into an ordinary bin.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "The clothes of a student catch fire during a practical. Which item should be wrapped around him to put out the flames?",
+      "choices": [
+        "Plastic sheet",
+        "Fire blanket",
+        "Biohazard bag",
+        "Paper towels"
+      ],
+      "answer": "B",
+      "explanation": "A fire blanket keeps out oxygen, so the fire goes out. Plastic and paper would melt or burn.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "cmxoulywg000307jn1kvgqyvw",
+      "topic": "1.2 Safety and Rules in the Biology Laboratory",
+      "question": "Broken thermometers still release mercury vapour if the mercury is left on the floor. Why is this a danger even to students who do not touch it?",
+      "choices": [
+        "The vapour can wash off their clothes",
+        "They can breathe in the poisonous vapour",
+        "The vapour can make the floor slippery",
+        "They can no longer read the temperature"
+      ],
+      "answer": "B",
+      "explanation": "Mercury vapour is toxic when inhaled, so the area must be kept clear until the spill has been treated.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "896a839a-3093-4193-9023-02e524ac578d",
+      "topic": "1.3 Communication in Biology",
+      "question": "A thin slice of a stem is seen under the microscope. The xylem vessels appear as long, narrow tubes lying side by side. How was the stem cut?",
+      "choices": [
+        "Into round discs",
+        "At right angles to its length",
+        "Along its length",
+        "Across its widest point only"
+      ],
+      "answer": "C",
+      "explanation": "In a longitudinal section, vessels are seen from the side as long tubes. In a cross section they appear as rounded holes.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "896a839a-3093-4193-9023-02e524ac578d",
+      "topic": "1.3 Communication in Biology",
+      "question": "A student wants one slice of a root tip that shows the root cap at the end and the root hairs further up. Which section should be prepared?",
+      "choices": [
+        "Cross section at the hairs",
+        "Cross section near the cap",
+        "Cross section in the middle",
+        "Longitudinal section"
+      ],
+      "answer": "D",
+      "explanation": "A section along the length of the root shows all the regions from the tip upwards. A cross section shows only one level.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "896a839a-3093-4193-9023-02e524ac578d",
+      "topic": "1.3 Communication in Biology",
+      "question": "On the human head, which parts are lateral to the nose?",
+      "choices": [
+        "The chin",
+        "The forehead",
+        "The neck",
+        "The ears"
+      ],
+      "answer": "D",
+      "explanation": "Lateral means towards the side. The ears are at the sides of the head; the forehead is superior and the chin is inferior to the nose.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "896a839a-3093-4193-9023-02e524ac578d",
+      "topic": "1.3 Communication in Biology",
+      "question": "A cat is standing on its four legs. Which part of its body is on the dorsal side?",
+      "choices": [
+        "The mouth",
+        "The paws",
+        "The belly",
+        "The backbone"
+      ],
+      "answer": "D",
+      "explanation": "Dorsal refers to the back. The belly is on the ventral side.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "896a839a-3093-4193-9023-02e524ac578d",
+      "topic": "1.3 Communication in Biology",
+      "question": "In a person who is standing upright, the breastbone is in front of the heart. Which term describes the position of the breastbone compared with the heart?",
+      "choices": [
+        "Posterior",
+        "Superior",
+        "Inferior",
+        "Anterior"
+      ],
+      "answer": "D",
+      "explanation": "Anterior means towards the front of the body. Posterior means towards the back.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "f838fe8b-5e6e-4566-b616-666ae67a44de",
+      "topic": "1.3 Communication in Biology",
+      "question": "Where should the end of a label line be placed in a biological drawing?",
+      "choices": [
+        "Just outside the outline of the whole drawing",
+        "Touching the structure that is being named",
+        "Halfway between two neighbouring structures",
+        "At the edge of the paper beside the label"
+      ],
+      "answer": "B",
+      "explanation": "The line must touch the structure so that there is no doubt about which part is being named.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "f838fe8b-5e6e-4566-b616-666ae67a44de",
+      "topic": "1.3 Communication in Biology",
+      "question": "A student's drawing of a hibiscus flower is neat, has straight label lines and shows the magnification. The reader still cannot tell which organism it is. What has been left out?",
+      "choices": [
+        "The colours of the petals",
+        "The date of the drawing",
+        "The shading of the petals",
+        "The title of the drawing"
+      ],
+      "answer": "D",
+      "explanation": "A biological drawing needs a title that states what the specimen is. Colour and shading are not needed.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "f838fe8b-5e6e-4566-b616-666ae67a44de",
+      "topic": "1.3 Communication in Biology",
+      "question": "A pollen grain is 80 µm wide. A student draws it 4 cm wide. What is the magnification of the drawing? (1 cm = 10 000 µm)",
+      "choices": [
+        "×50",
+        "×320",
+        "×500",
+        "×200"
+      ],
+      "answer": "C",
+      "explanation": "4 cm = 40 000 µm. Magnification = 40 000 ÷ 80 = ×500.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "f838fe8b-5e6e-4566-b616-666ae67a44de",
+      "topic": "1.3 Communication in Biology",
+      "question": "The scale bar on a photograph of a cell is 2 cm long and is labelled 100 µm. The cell in the photograph is 5 cm long. What is the actual length of the cell?",
+      "choices": [
+        "500 µm",
+        "200 µm",
+        "250 µm",
+        "1000 µm"
+      ],
+      "answer": "C",
+      "explanation": "1 cm on the photograph represents 50 µm, so 5 cm represents 5 × 50 = 250 µm.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "f838fe8b-5e6e-4566-b616-666ae67a44de",
+      "topic": "1.3 Communication in Biology",
+      "question": "Two seeds are drawn. The drawing of seed X is 30 mm long with a magnification of ×10. The drawing of seed Y is 40 mm long with a magnification of ×20. Which statement about the real seeds is correct?",
+      "choices": [
+        "Y is 10 mm longer than X",
+        "X and Y are equally long",
+        "Y is 1 mm longer than X",
+        "X is 1 mm longer than Y"
+      ],
+      "answer": "D",
+      "explanation": "X = 30 ÷ 10 = 3 mm and Y = 40 ÷ 20 = 2 mm. The larger drawing is not always of the larger specimen.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "896a839a-3093-4193-9023-02e524ac578d",
+      "topic": "1.3 Communication in Biology",
+      "question": "The rate of an enzyme reaction is recorded.\n\n10 °C: 4 units\n25 °C: 11 units\n37 °C: 20 units\n50 °C: 6 units\n\nWhat would a line graph of rate against temperature look like?",
+      "choices": [
+        "It rises in a straight line",
+        "It stays level at every temperature",
+        "It rises to a peak and then falls",
+        "It falls and then becomes level"
+      ],
+      "answer": "C",
+      "explanation": "The rate goes up from 4 to 20 units and then drops to 6 units, so the graph has a peak near 37 °C.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "896a839a-3093-4193-9023-02e524ac578d",
+      "topic": "1.3 Communication in Biology",
+      "question": "A seedling was 8 cm tall on day 4 and 12 cm tall on day 6. If these two points are joined by a straight line on a graph, what height is read for day 5?",
+      "choices": [
+        "20 cm",
+        "10 cm",
+        "11 cm",
+        "9 cm"
+      ],
+      "answer": "B",
+      "explanation": "On a straight line the height changes evenly. Day 5 is midway, so the height is (8 + 12) ÷ 2 = 10 cm.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "896a839a-3093-4193-9023-02e524ac578d",
+      "topic": "1.3 Communication in Biology",
+      "question": "In a results table, a student writes '12 cm', '15 cm' and '19 cm' in the cells under the heading 'Height'. How should the table be improved?",
+      "choices": [
+        "Write the unit once in the column heading",
+        "Use a different unit for every reading",
+        "Leave the unit out of the table completely",
+        "Write each unit in full in every cell"
+      ],
+      "answer": "A",
+      "explanation": "The heading should be 'Height (cm)', and only the numbers should be written in the cells.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "896a839a-3093-4193-9023-02e524ac578d",
+      "topic": "1.3 Communication in Biology",
+      "question": "A student draws a graph axis with equal spaces marked 0, 10, 20, 50 and 60. What is wrong with this axis?",
+      "choices": [
+        "The scale has too few decimal places",
+        "The scale contains only even numbers",
+        "The scale does not go up by equal steps",
+        "The scale does not begin with a letter"
+      ],
+      "answer": "C",
+      "explanation": "Equal spaces must stand for equal amounts. Here one space stands for 30 while the others stand for 10.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "896a839a-3093-4193-9023-02e524ac578d",
+      "topic": "1.3 Communication in Biology",
+      "question": "Why are the bars of a histogram drawn touching one another, unlike the bars of a bar chart?",
+      "choices": [
+        "Its groups are separate types, such as different blood groups",
+        "Its groups follow on from one another in a continuous range",
+        "Its bars show results that have not been measured",
+        "Its bars must always be drawn with the same height"
+      ],
+      "answer": "B",
+      "explanation": "A histogram shows continuous data such as height ranges. A bar chart shows separate categories, so its bars have gaps.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "896a839a-3093-4193-9023-02e524ac578d",
+      "topic": "1.3 Communication in Biology",
+      "question": "The number of students in each height range is shown.\n\n140-149 cm: 6 students\n150-159 cm: 14 students\n160-169 cm: 17 students\n170-179 cm: 3 students\n\nWhat percentage of the students are 160 cm or taller?",
+      "choices": [
+        "40%",
+        "50%",
+        "60%",
+        "20%"
+      ],
+      "answer": "B",
+      "explanation": "17 + 3 = 20 students are 160 cm or taller. The total is 40, so the percentage is 20 ÷ 40 × 100 = 50%.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "896a839a-3093-4193-9023-02e524ac578d",
+      "topic": "1.3 Communication in Biology",
+      "question": "A student plots the volume of gas produced by yeast against time, with one line for 20 °C and another for 35 °C. The line for 35 °C is steeper. What does this show?",
+      "choices": [
+        "Gas is produced faster at 20 °C",
+        "Less yeast was used at 35 °C",
+        "Gas is produced faster at 35 °C",
+        "No gas is produced at 20 °C"
+      ],
+      "answer": "C",
+      "explanation": "The steeper the line of volume against time, the more gas is produced each minute.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "896a839a-3093-4193-9023-02e524ac578d",
+      "topic": "1.3 Communication in Biology",
+      "question": "Water makes up 60% of a man's body, protein 18%, fat 15% and other substances 7%. Which chart best shows each part as a share of the whole body?",
+      "choices": [
+        "Histogram",
+        "Line graph",
+        "Scale drawing",
+        "Pie chart"
+      ],
+      "answer": "D",
+      "explanation": "A pie chart shows how a whole (100%) is divided into parts. A line graph is for data that change continuously.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "The hypothesis of an experiment is 'The higher the temperature of the water, the higher the breathing rate of a fish'. Which quantity should be measured as the responding variable?",
+      "choices": [
+        "Length of the fish used in the test",
+        "Temperature of the water every minute",
+        "Volume of water in the fish tank",
+        "Movements of the gill cover per minute"
+      ],
+      "answer": "D",
+      "explanation": "The responding variable is the breathing rate, which can be measured by counting the movements of the gill cover. Temperature is the manipulated variable.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "Saliva digests starch in test tube P. Which test tube Q would be the best control, to show that the enzyme in the saliva is needed?",
+      "choices": [
+        "Starch with twice the volume of fresh saliva",
+        "Starch with the same volume of boiled saliva",
+        "Water with the same volume of boiled saliva",
+        "Sugar with the same volume of fresh saliva"
+      ],
+      "answer": "B",
+      "explanation": "Boiling destroys the enzyme, while everything else in Q stays the same as in P. Any difference must be due to the enzyme.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "One group tests the germination of 5 seeds. Another group tests 100 seeds under the same conditions. Why is the second result more reliable?",
+      "choices": [
+        "More seeds need less water for germination",
+        "More seeds remove the need for a hypothesis",
+        "A few unusual seeds have less effect on it",
+        "A large sample always germinates more quickly"
+      ],
+      "answer": "C",
+      "explanation": "In a small sample, one bad seed changes the percentage a lot. A larger sample gives a result closer to the true value.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "A student wants to measure how much mass a leaf loses in one hour. The loss is less than 1 g. Which apparatus is most suitable?",
+      "choices": [
+        "Metre rule",
+        "Electronic balance",
+        "Kitchen weighing scale",
+        "Measuring cylinder"
+      ],
+      "answer": "B",
+      "explanation": "An electronic balance can measure very small changes in mass. A kitchen scale is not sensitive enough.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "How should a student read the volume of water in a measuring cylinder accurately?",
+      "choices": [
+        "With the eye above the cylinder, looking down",
+        "With the cylinder tilted towards the eye",
+        "With the eye level with the top edge of the cylinder",
+        "With the eye level with the bottom of the meniscus"
+      ],
+      "answer": "D",
+      "explanation": "The eye must be level with the bottom of the water meniscus to avoid a parallax error.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "In an experiment on the effect of pH on an enzyme, all the test tubes are placed in a water bath at 37 °C. What is the purpose of the water bath?",
+      "choices": [
+        "To stop the enzyme from working",
+        "To change the pH in each tube",
+        "To keep the temperature constant",
+        "To supply water for the reaction"
+      ],
+      "answer": "C",
+      "explanation": "Temperature also affects enzymes, so it must be kept the same if only the effect of pH is to be tested.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "Four plant pots are set up with identical plants.\n\nPot 1: light, 50 cm³ water a day\nPot 2: light, 100 cm³ water a day\nPot 3: dark, 100 cm³ water a day\nPot 4: dark, 20 cm³ water a day\n\nWhich two pots should be compared to find the effect of light on growth?",
+      "choices": [
+        "Pots 3 and 4",
+        "Pots 1 and 4",
+        "Pots 2 and 3",
+        "Pots 1 and 2"
+      ],
+      "answer": "C",
+      "explanation": "Pots 2 and 3 differ only in light; both receive 100 cm³ of water. In the other pairs, the light is the same or the water also differs.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "A student tests an enzyme at 20, 30, 40 and 50 °C. It works fastest at 40 °C, and the rates at 30 °C and 50 °C are lower. What should she do next to find the best temperature more exactly?",
+      "choices": [
+        "Test temperatures between 30 °C and 50 °C",
+        "Test temperatures between 0 °C and 20 °C",
+        "Repeat the test at 20 °C several times",
+        "Repeat the test with a different enzyme"
+      ],
+      "answer": "A",
+      "explanation": "The best temperature lies near 40 °C, so smaller steps such as 34, 38, 42 and 46 °C will locate it more exactly.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "A student measures the time taken for the same amount of starch to be digested at different pH values.\n\npH 5: 12 minutes\npH 6: 6 minutes\npH 7: 3 minutes\npH 8: 9 minutes\n\nAt which pH is the starch digested fastest?",
+      "choices": [
+        "pH 7",
+        "pH 5",
+        "pH 8",
+        "pH 6"
+      ],
+      "answer": "A",
+      "explanation": "The shortest time means the fastest reaction. The time is shortest, 3 minutes, at pH 7.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "A plant's rate of photosynthesis rises when the temperature is raised from 10 °C to 30 °C. A student concludes that the rate will be even higher at 80 °C. Why is this conclusion not acceptable?",
+      "choices": [
+        "80 °C is far outside the range that was tested",
+        "The temperature was changed in the experiment",
+        "80 °C is too low for plants to be affected",
+        "The rate was measured at more than one point"
+      ],
+      "answer": "A",
+      "explanation": "A conclusion should stay within the data collected. At 80 °C the enzymes are destroyed, so the trend does not continue.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "In the plan for a starch test on a leaf, which item should be listed under materials and not under apparatus?",
+      "choices": [
+        "Iodine solution",
+        "Forceps",
+        "Bunsen burner",
+        "Beaker"
+      ],
+      "answer": "A",
+      "explanation": "Materials are substances and specimens that are used up or tested. Beakers, forceps and burners are apparatus.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "A student keeps woodlice in a box for an experiment on their response to light. Which action shows a caring attitude towards living things?",
+      "choices": [
+        "Keeping them without moisture for several days",
+        "Leaving them in the box after the experiment",
+        "Returning them unharmed to where they were found",
+        "Throwing them away when the data are complete"
+      ],
+      "answer": "C",
+      "explanation": "Living specimens should be handled gently and returned to their habitat after use.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "An online post claims that a certain drink makes people grow taller, but it gives no data. Which response shows a scientific attitude?",
+      "choices": [
+        "Believe it because many people shared it",
+        "Reject every claim made about any drink",
+        "Look for evidence from proper experiments",
+        "Share it first and check the facts later"
+      ],
+      "answer": "C",
+      "explanation": "Scientific thinking means judging a claim by reliable evidence, not by how popular it is.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "2026f0ae-00a9-4c0a-a982-5dfe77f77752",
+      "topic": "1.4 Scientific Investigation in Biology",
+      "question": "A student writes in her report: 'The readings could be improved by shielding the plant from draughts, because moving air also affected the water loss.' In which section does this belong?",
+      "choices": [
+        "Apparatus",
+        "Discussion",
+        "Hypothesis",
+        "Aim"
+      ],
+      "answer": "B",
+      "explanation": "The discussion explains the results, the sources of error and how the experiment can be improved.",
       "diagram": false
     }
   ]
