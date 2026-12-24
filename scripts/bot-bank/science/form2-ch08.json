@@ -1501,6 +1501,1506 @@
       "answer": "C",
       "explanation": "Water pressure increases with depth, so the base of a dam is made thicker to withstand the higher pressure there.",
       "diagram": true
+    },
+    {
+      "id": "101",
+      "source": "1b432ad9-57be-4892-bee8-d9b49d5d1ee2",
+      "topic": "8.1 Force",
+      "question": "A durian hung on a spring balance gives a reading of 18 N. What is the mass of the durian?\n[1 kg = 10 N]",
+      "choices": [
+        "18 kg",
+        "1.8 kg",
+        "0.18 kg",
+        "180 kg"
+      ],
+      "answer": "B",
+      "explanation": "Mass = 18 N ÷ 10 N/kg = 1.8 kg.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "1b432ad9-57be-4892-bee8-d9b49d5d1ee2",
+      "topic": "8.1 Force",
+      "question": "The gravitational pull on the Moon is one sixth of that on the Earth. An astronaut has a mass of 60 kg. What is his weight on the Moon?\n[On Earth, 1 kg = 10 N]",
+      "choices": [
+        "100 N",
+        "3 600 N",
+        "600 N",
+        "10 N"
+      ],
+      "answer": "A",
+      "explanation": "His weight on Earth is 60 × 10 = 600 N. On the Moon it is 600 ÷ 6 = 100 N.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "1b432ad9-57be-4892-bee8-d9b49d5d1ee2",
+      "topic": "8.1 Force",
+      "question": "The weight of a 1 kg mass on four planets is:\n\nP: 4 N\nQ: 9 N\nR: 10 N\nS: 25 N\n\nA rock of mass 3 kg has a weight of 27 N on one of these planets. Which planet is it?",
+      "choices": [
+        "Q",
+        "P",
+        "R",
+        "S"
+      ],
+      "answer": "A",
+      "explanation": "The weight of each kilogram is 27 ÷ 3 = 9 N, which matches planet Q.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "e65f8009-4b6a-4bdc-8045-af650241dbe0",
+      "topic": "8.1 Force",
+      "question": "Which force can act on an object even when nothing is touching the object?",
+      "choices": [
+        "Elastic force",
+        "Gravitational force",
+        "Frictional force",
+        "Normal force"
+      ],
+      "answer": "B",
+      "explanation": "The Earth pulls objects towards its centre without touching them. Friction, normal force and elastic force need contact.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "Which statement about frictional force is correct?",
+      "choices": [
+        "It acts between two surfaces in contact",
+        "It acts only on objects that are at rest",
+        "It is greater on a smoother surface",
+        "It acts in the direction of the motion"
+      ],
+      "answer": "A",
+      "explanation": "Friction exists between surfaces in contact and acts against the motion. It is greater on rough surfaces.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "Before a game, a carrom player sprinkles fine powder on the carrom board. What is the purpose of the powder?",
+      "choices": [
+        "To reduce the weight of the discs",
+        "To increase the weight of the discs",
+        "To increase the friction on the discs",
+        "To reduce the friction on the discs"
+      ],
+      "answer": "D",
+      "explanation": "The powder makes the surface smoother, so there is less friction and the discs slide easily.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "Why are studs fixed to the soles of football boots?",
+      "choices": [
+        "To lower the weight of the player",
+        "To reduce friction with the grass",
+        "To increase the grip on the grass",
+        "To make the boots much lighter"
+      ],
+      "answer": "C",
+      "explanation": "The studs increase the friction between the boots and the ground, so the player does not slip.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "Ball bearings are placed between the axle and the wheel of a bicycle. How do they help the wheel to turn easily?",
+      "choices": [
+        "The balls roll, so friction is reduced",
+        "The balls grip, so friction is increased",
+        "The balls push the wheel round",
+        "The balls make the wheel heavier"
+      ],
+      "answer": "A",
+      "explanation": "Rolling balls keep the surfaces from sliding on each other, so friction is much smaller.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "Why is it dangerous to drive on a wet road with tyres whose tread has worn smooth?",
+      "choices": [
+        "The friction with the road is too small",
+        "The friction with the road is too large",
+        "The weight of the car becomes too large",
+        "The normal force on the car disappears"
+      ],
+      "answer": "A",
+      "explanation": "Smooth tyres grip a wet road poorly, so the car can skid and takes longer to stop.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "e65f8009-4b6a-4bdc-8045-af650241dbe0",
+      "topic": "8.1 Force",
+      "question": "A dictionary of weight 8 N lies on a table. A novel of weight 5 N is placed on top of the dictionary. What normal force does the table exert on the dictionary?",
+      "choices": [
+        "8 N",
+        "5 N",
+        "13 N",
+        "3 N"
+      ],
+      "answer": "C",
+      "explanation": "The table supports both books, so the normal force is 8 + 5 = 13 N upwards.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "e65f8009-4b6a-4bdc-8045-af650241dbe0",
+      "topic": "8.1 Force",
+      "question": "A pupil of mass 45 kg stands still on a level floor. What are the size and direction of the normal force on the pupil?\n[1 kg = 10 N]",
+      "choices": [
+        "45 N downwards",
+        "450 N upwards",
+        "45 N upwards",
+        "450 N downwards"
+      ],
+      "answer": "B",
+      "explanation": "The weight is 45 × 10 = 450 N downwards. The floor balances it with a normal force of 450 N upwards.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "2250265e-4c23-419f-b6ab-780c76a25316",
+      "topic": "8.1 Force",
+      "question": "A pupil presses a spring between his two palms. Which describes the elastic force of the spring on his palms?",
+      "choices": [
+        "It pulls both palms downwards",
+        "It pushes both palms outwards",
+        "It pushes only one of the palms",
+        "It pulls both palms inwards"
+      ],
+      "answer": "B",
+      "explanation": "A compressed spring tends to return to its original length, so it pushes outwards on both palms.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "2250265e-4c23-419f-b6ab-780c76a25316",
+      "topic": "8.1 Force",
+      "question": "Aiman shoots a paper ball with a rubber band. He then stretches the rubber band further and shoots again. Why does the paper ball fly farther the second time?",
+      "choices": [
+        "The weight of the ball is less",
+        "The normal force is greater",
+        "The frictional force is greater",
+        "The elastic force is greater"
+      ],
+      "answer": "D",
+      "explanation": "The more an elastic material is stretched, the greater the elastic force it produces.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "2250265e-4c23-419f-b6ab-780c76a25316",
+      "topic": "8.1 Force",
+      "question": "Which object works by using elastic force?",
+      "choices": [
+        "Trampoline",
+        "Lifebuoy",
+        "Drinking straw",
+        "Wheelbarrow"
+      ],
+      "answer": "A",
+      "explanation": "The stretched springs of a trampoline pull back and push the jumper up.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "2250265e-4c23-419f-b6ab-780c76a25316",
+      "topic": "8.1 Force",
+      "question": "The length of a spring is measured when different weights are hung on it:\n\n0 N: 10 cm\n1 N: 12 cm\n2 N: 14 cm\n3 N: 16 cm\n\nIf the pattern continues, what is the length when 5 N is hung?",
+      "choices": [
+        "22 cm",
+        "20 cm",
+        "26 cm",
+        "18 cm"
+      ],
+      "answer": "B",
+      "explanation": "The spring becomes 2 cm longer for each newton, so its length is 10 + (5 × 2) = 20 cm.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "6937d7e6-5604-4646-b179-8ce53495c3ae",
+      "topic": "8.1 Force",
+      "question": "What makes it possible for a spring balance to measure the size of a force?",
+      "choices": [
+        "A larger force cools the spring faster",
+        "A larger force stretches the spring more",
+        "A larger force makes the spring shorter",
+        "A larger force makes the spring heavier"
+      ],
+      "answer": "B",
+      "explanation": "The extension of the spring increases with the force, so the pointer moves further along the scale.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "6937d7e6-5604-4646-b179-8ce53495c3ae",
+      "topic": "8.1 Force",
+      "question": "The pointer of a spring balance shows 0.2 N when nothing is hung on it. When a toy is hung on it, the reading is 3.7 N. What is the actual weight of the toy?",
+      "choices": [
+        "3.7 N",
+        "5.7 N",
+        "3.5 N",
+        "3.9 N"
+      ],
+      "answer": "C",
+      "explanation": "The balance reads 0.2 N too much, so the actual weight is 3.7 − 0.2 = 3.5 N.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "6937d7e6-5604-4646-b179-8ce53495c3ae",
+      "topic": "8.1 Force",
+      "question": "A pupil wants to measure the weight of a 700 g papaya as precisely as possible. Spring balances with smaller ranges have finer scales. Which spring balance should be chosen?\n[1 kg = 10 N]",
+      "choices": [
+        "0 – 50 N",
+        "0 – 5 N",
+        "0 – 10 N",
+        "0 – 1 N"
+      ],
+      "answer": "C",
+      "explanation": "The weight is 0.7 × 10 = 7 N. The 0 – 10 N balance is the smallest range that can measure it.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "9a6d02d7-ea26-466c-93ee-f5dba5dcd629",
+      "topic": "8.1 Force",
+      "question": "In a scale drawing, 1 cm represents a force of 5 N. An arrow 4 cm long pointing to the east is drawn. Which force does it represent?",
+      "choices": [
+        "20 N to the east",
+        "20 N to the west",
+        "1.25 N to the west",
+        "9 N to the east"
+      ],
+      "answer": "A",
+      "explanation": "Size = 4 × 5 = 20 N, and the arrowhead gives the direction, which is east.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "9a6d02d7-ea26-466c-93ee-f5dba5dcd629",
+      "topic": "8.1 Force",
+      "question": "Two workers push a broken-down car in the same direction with forces of 250 N and 300 N. What single force has the same effect as their two pushes?",
+      "choices": [
+        "300 N",
+        "550 N",
+        "50 N",
+        "275 N"
+      ],
+      "answer": "B",
+      "explanation": "Forces in the same direction are added: 250 + 300 = 550 N.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "9a6d02d7-ea26-466c-93ee-f5dba5dcd629",
+      "topic": "8.1 Force",
+      "question": "In a tug-of-war, team P pulls to the left with 820 N and team Q pulls to the right with 790 N. Which describes what happens to the rope?",
+      "choices": [
+        "It stays still, as the pulls are balanced",
+        "It moves to the right, towards team Q",
+        "It moves back and forth by equal amounts",
+        "It moves to the left, towards team P"
+      ],
+      "answer": "D",
+      "explanation": "The forces are not balanced. The resultant is 820 − 790 = 30 N to the left.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "9a6d02d7-ea26-466c-93ee-f5dba5dcd629",
+      "topic": "8.1 Force",
+      "question": "The diagram shows two forces acting on a wooden block on a smooth table.\n\nThe 2 N force is removed. What is the resultant force on the block now?",
+      "choices": [
+        "8 N to the left",
+        "6 N to the left",
+        "4 N to the left",
+        "2 N to the right"
+      ],
+      "answer": "B",
+      "explanation": "Only the 6 N force to the left remains, so the resultant force is 6 N to the left.",
+      "diagram": true
+    },
+    {
+      "id": "123",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "In rowing, a boat moves forwards when the oars are used. What is the action force and what is the reaction force?",
+      "choices": [
+        "Water pushes boat down; boat pushes oars back",
+        "Oars push water back; water pushes oars forward",
+        "Oars push water forward; water pushes oars back",
+        "Rower pushes boat down; water pushes oars down"
+      ],
+      "answer": "B",
+      "explanation": "The oars push the water backwards (action). The water pushes the oars, and the boat, forwards (reaction).",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "An inflated balloon is released without tying its mouth. It flies upwards as air rushes out downwards. What pushes the balloon up?",
+      "choices": [
+        "The friction between air and rubber",
+        "The gravitational pull of the Earth",
+        "The reaction force of the escaping air",
+        "The weight of the rubber balloon"
+      ],
+      "answer": "C",
+      "explanation": "The balloon pushes the air down, and the air pushes the balloon up with an equal and opposite force.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "A boy on roller skates pushes a wall with a force of 40 N. What happens?",
+      "choices": [
+        "He stays still, as the wall cannot push back",
+        "He moves away from the wall, pushed by 80 N",
+        "He moves towards the wall, pushed by 40 N",
+        "He moves away from the wall, pushed by 40 N"
+      ],
+      "answer": "D",
+      "explanation": "The wall exerts an equal and opposite reaction force of 40 N on the boy, so he rolls away from it.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "A pupil says, \"Action and reaction forces are equal and opposite, so they always cancel and nothing can move.\" Why is the pupil wrong?",
+      "choices": [
+        "The two forces are in the same direction",
+        "The action force is always the larger one",
+        "The two forces act on different objects",
+        "The reaction force acts much later"
+      ],
+      "answer": "C",
+      "explanation": "Action and reaction act on two different objects, so they do not cancel each other on one object.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "2250265e-4c23-419f-b6ab-780c76a25316",
+      "topic": "8.1 Force",
+      "question": "A toy of weight 4 N hangs at rest from the end of a spring. What is the elastic force of the spring on the toy?",
+      "choices": [
+        "8 N upwards",
+        "0 N, as it is at rest",
+        "4 N downwards",
+        "4 N upwards"
+      ],
+      "answer": "D",
+      "explanation": "The toy is at rest, so the upward elastic force balances its 4 N weight.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "In an investigation, a wooden block is pulled across glass, wood and sandpaper to compare friction. Which quantity must be kept the same?",
+      "choices": [
+        "The reading of the spring balance",
+        "The type of surface used",
+        "The mass of the wooden block",
+        "The size of the frictional force"
+      ],
+      "answer": "C",
+      "explanation": "The type of surface is changed and the reading is the result. The mass of the block must be kept constant for a fair test.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "Slotted weights are added on top of a wooden block, and the force needed to start pulling it along a table is recorded:\n\n0 weights: 1.0 N\n1 weight: 1.5 N\n2 weights: 2.0 N\n3 weights: 2.5 N\n\nWhat can be concluded?",
+      "choices": [
+        "Friction becomes zero without weights",
+        "Friction is not affected by the load",
+        "Friction increases as the load increases",
+        "Friction decreases as the load increases"
+      ],
+      "answer": "C",
+      "explanation": "The force needed to overcome friction increases by 0.5 N for each weight added.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "Which is a harmful effect of friction?",
+      "choices": [
+        "A nail stays firmly in a wall",
+        "A car stops when it brakes",
+        "The soles of shoes wear out",
+        "A pencil writes on paper"
+      ],
+      "answer": "C",
+      "explanation": "Friction wears away surfaces. The other three are situations where friction is helpful.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "b76d977a-cafa-4f05-b2dc-0511e01b29ca",
+      "topic": "8.2 Effects of Force",
+      "question": "A cyclist stops pedalling on a level road and the bicycle gradually becomes slower. Which force causes this change?",
+      "choices": [
+        "Normal force",
+        "Frictional force",
+        "Buoyant force",
+        "Elastic force"
+      ],
+      "answer": "B",
+      "explanation": "Friction acts against the motion and slows the bicycle down.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "b76d977a-cafa-4f05-b2dc-0511e01b29ca",
+      "topic": "8.2 Effects of Force",
+      "question": "A girl pushes a moving swing in the same direction as it is moving. What effect does her push have?",
+      "choices": [
+        "The swing moves slower",
+        "The swing moves faster",
+        "The swing loses mass",
+        "The swing stops at once"
+      ],
+      "answer": "B",
+      "explanation": "A force in the direction of motion increases the speed of a moving object.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "b76d977a-cafa-4f05-b2dc-0511e01b29ca",
+      "topic": "8.2 Effects of Force",
+      "question": "Which activity is matched with the WRONG effect of force?",
+      "choices": [
+        "Squeezing a sponge – changes its mass",
+        "Braking a car – reduces its speed",
+        "Kicking a still ball – makes it move",
+        "Heading a ball – changes its direction"
+      ],
+      "answer": "A",
+      "explanation": "Squeezing a sponge changes its shape and size, not its mass.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "b76d977a-cafa-4f05-b2dc-0511e01b29ca",
+      "topic": "8.2 Effects of Force",
+      "question": "Which two activities show the same effect of force?\n\nI. Kneading dough\nII. Catching a ball\nIII. Bending a wire\nIV. Pushing a parked trolley",
+      "choices": [
+        "I and III",
+        "II and IV",
+        "III and IV",
+        "I and II"
+      ],
+      "answer": "A",
+      "explanation": "Kneading dough and bending a wire both change the shape of an object.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "fe7801ca-7827-4dca-b7da-6cf629f99049",
+      "topic": "8.2 Effects of Force",
+      "question": "An egg sinks in a glass of tap water. After several spoons of salt are dissolved in the water, the egg floats. Why?",
+      "choices": [
+        "The egg becomes larger than before",
+        "The egg becomes lighter than before",
+        "The water becomes less dense than the egg",
+        "The water becomes denser than the egg"
+      ],
+      "answer": "D",
+      "explanation": "Dissolved salt increases the density of the water. The egg floats when it is less dense than the salt water.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "192a780f-7049-400f-96c9-0886a7e8be38",
+      "topic": "8.2 Effects of Force",
+      "question": "The densities of four liquids are:\n\nP: 0.8 g/cm³\nQ: 0.9 g/cm³\nR: 1.0 g/cm³\nS: 1.3 g/cm³\n\nA ball has a mass of 60 g and a volume of 50 cm³. In which liquid does the ball float?",
+      "choices": [
+        "R",
+        "P",
+        "Q",
+        "S"
+      ],
+      "answer": "D",
+      "explanation": "Density of ball = 60 ÷ 50 = 1.2 g/cm³. It floats only in a denser liquid, which is S.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "192a780f-7049-400f-96c9-0886a7e8be38",
+      "topic": "8.2 Effects of Force",
+      "question": "Why does a hot air balloon rise when the air inside it is heated?",
+      "choices": [
+        "The air inside becomes heavier",
+        "The air outside becomes less dense",
+        "The cloth of the balloon gets lighter",
+        "The air inside becomes less dense"
+      ],
+      "answer": "D",
+      "explanation": "Hot air is less dense than the cooler air around it, so the balloon is pushed upwards.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "192a780f-7049-400f-96c9-0886a7e8be38",
+      "topic": "8.2 Effects of Force",
+      "question": "A submarine floating on the sea fills its tanks with sea water. What happens, and why?",
+      "choices": [
+        "It sinks because its overall density decreases",
+        "It rises because its overall density decreases",
+        "It sinks because its overall density increases",
+        "It rises because its overall density increases"
+      ],
+      "answer": "C",
+      "explanation": "The water adds mass but the volume stays the same, so the submarine becomes denser and sinks.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "192a780f-7049-400f-96c9-0886a7e8be38",
+      "topic": "8.2 Effects of Force",
+      "question": "How does a life jacket filled with foam help a person to float?",
+      "choices": [
+        "It lowers the pressure of the atmosphere",
+        "It lowers the overall density of the person",
+        "It increases the density of the water",
+        "It increases the mass of the person greatly"
+      ],
+      "answer": "B",
+      "explanation": "Foam has a large volume but a small mass, so the person and jacket together are less dense than water.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "861ec6f8-ef7a-4689-9d29-1bd5fcb80b01",
+      "topic": "8.2 Effects of Force",
+      "question": "The weights of four objects in air and when fully immersed in water are:\n\nP: 5.0 N, 3.0 N\nQ: 8.0 N, 7.0 N\nR: 6.0 N, 2.5 N\nS: 9.0 N, 6.0 N\n\nWhich object experiences the greatest buoyant force?",
+      "choices": [
+        "Q",
+        "P",
+        "R",
+        "S"
+      ],
+      "answer": "C",
+      "explanation": "The buoyant forces are P 2.0 N, Q 1.0 N, R 3.5 N and S 3.0 N, so R has the greatest.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "861ec6f8-ef7a-4689-9d29-1bd5fcb80b01",
+      "topic": "8.2 Effects of Force",
+      "question": "An iron ball has an apparent weight of 9 N when fully immersed in water. The buoyant force on it is 4 N. What is its actual weight?",
+      "choices": [
+        "5 N",
+        "13 N",
+        "36 N",
+        "9 N"
+      ],
+      "answer": "B",
+      "explanation": "Actual weight = apparent weight + buoyant force = 9 + 4 = 13 N.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "861ec6f8-ef7a-4689-9d29-1bd5fcb80b01",
+      "topic": "8.2 Effects of Force",
+      "question": "A metal block hung on a spring balance is slowly lowered into water. The readings are:\n\nIn air: 10 N\nHalf immersed: 9 N\nFully immersed: 8 N\n\nWhat happens to the buoyant force as more of the block is immersed?",
+      "choices": [
+        "It increases from 0 N to 2 N",
+        "It decreases from 10 N to 8 N",
+        "It increases from 8 N to 10 N",
+        "It decreases from 2 N to 0 N"
+      ],
+      "answer": "A",
+      "explanation": "Buoyant force = weight in air − reading. It goes from 0 N to 1 N to 2 N in water.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "4991c8a3-6a78-469c-8043-990023a5457e",
+      "topic": "8.2 Effects of Force",
+      "question": "The same wooden rod floats upright in three liquids. The length of rod below the surface is:\n\nLiquid X: 8 cm\nLiquid Y: 5 cm\nLiquid Z: 6 cm\n\nWhat is the order of the liquids from the most dense to the least dense?",
+      "choices": [
+        "Z, Y, X",
+        "Y, Z, X",
+        "X, Z, Y",
+        "Y, X, Z"
+      ],
+      "answer": "B",
+      "explanation": "The denser the liquid, the higher the rod floats, so the shortest length below the surface is in the densest liquid.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "4991c8a3-6a78-469c-8043-990023a5457e",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows two identical ships carrying the same load, P and Q, floating in two types of water.\n\nShip Q sails into water of the same type as that of ship P. What happens to ship Q?",
+      "choices": [
+        "It floats at the same level",
+        "It sinks to the bottom",
+        "It floats lower than before",
+        "It floats higher than before"
+      ],
+      "answer": "D",
+      "explanation": "The water of P is denser. The ship needs to push aside less of the denser water, so it floats higher.",
+      "diagram": true
+    },
+    {
+      "id": "145",
+      "source": "fe7801ca-7827-4dca-b7da-6cf629f99049",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a wooden block floating in water.\n\nA coin is placed on top of the block and the block still floats. What happens to the buoyant force on the block?",
+      "choices": [
+        "It decreases because the block is lower",
+        "It stays the same as the water is the same",
+        "It increases to balance the extra weight",
+        "It becomes zero because the block is heavier"
+      ],
+      "answer": "C",
+      "explanation": "The block sinks a little deeper until the greater buoyant force supports the block and the coin.",
+      "diagram": true
+    },
+    {
+      "id": "146",
+      "source": "192a780f-7049-400f-96c9-0886a7e8be38",
+      "topic": "8.2 Effects of Force",
+      "question": "A piece of wood has a density of 0.7 g/cm³ and a volume of 200 cm³. What is its mass?",
+      "choices": [
+        "140 g",
+        "286 g",
+        "200.7 g",
+        "1.4 g"
+      ],
+      "answer": "A",
+      "explanation": "Mass = density × volume = 0.7 × 200 = 140 g.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "2b3b450f-5b68-412d-9b4f-9c4533ea93da",
+      "topic": "8.2 Effects of Force",
+      "question": "In a lever, what is the fulcrum?",
+      "choices": [
+        "The force used to move the load",
+        "The fixed point about which it turns",
+        "The distance from load to effort",
+        "The object that is being lifted"
+      ],
+      "answer": "B",
+      "explanation": "A lever is a bar that turns about a fixed point called the fulcrum.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "53cc2c6d-c271-4e95-a353-543b19b582f2",
+      "topic": "8.2 Effects of Force",
+      "question": "An angler holds the handle end of a fishing rod still with one hand and pulls the rod up with the other hand a little further along. A fish hangs from the tip. Which part is the effort?",
+      "choices": [
+        "The weight of the hooked fish",
+        "The tip where the line is tied",
+        "The still handle end of the rod",
+        "The pull of the second hand"
+      ],
+      "answer": "D",
+      "explanation": "The handle end is the fulcrum, the fish is the load and the upward pull of the second hand is the effort.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "2b3b450f-5b68-412d-9b4f-9c4533ea93da",
+      "topic": "8.2 Effects of Force",
+      "question": "To crack a hard nut more easily with a nutcracker, where should the nut be placed?",
+      "choices": [
+        "Outside the handles",
+        "Exactly at the middle",
+        "Nearer to the hands",
+        "Nearer to the hinge"
+      ],
+      "answer": "D",
+      "explanation": "The hinge is the fulcrum. A shorter load distance means a smaller effort is needed.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "48673033-2c0f-44e2-a025-195699e0a0e7",
+      "topic": "8.2 Effects of Force",
+      "question": "Four levers are used to balance the same load placed 0.5 m from the fulcrum. The effort acts at these distances from the fulcrum:\n\nP: 0.4 m\nQ: 0.8 m\nR: 1.2 m\nS: 1.6 m\n\nWhich lever needs the smallest effort?",
+      "choices": [
+        "P",
+        "S",
+        "Q",
+        "R"
+      ],
+      "answer": "B",
+      "explanation": "The farther the effort is from the fulcrum, the smaller the effort needed to balance the same load.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "fbc067b0-442e-497b-afbd-3c8a99f7f77b",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows three types of levers, P, Q and R.\n\nIn lever P, the fulcrum F is moved closer to the load L. What happens to the effort needed to lift the load?",
+      "choices": [
+        "It stays the same",
+        "It becomes smaller",
+        "It becomes equal to L",
+        "It becomes larger"
+      ],
+      "answer": "B",
+      "explanation": "The load distance becomes shorter and the effort distance becomes longer, so a smaller effort is needed.",
+      "diagram": true
+    },
+    {
+      "id": "152",
+      "source": "a119be70-6d36-4739-a1a9-044f40d0d915",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a model of a lever.\n\nThe load is not changed. How can the effort needed be made smaller?",
+      "choices": [
+        "Move the effort nearer to the fulcrum",
+        "Shift the fulcrum towards the effort",
+        "Move the effort nearer to the load",
+        "Move the load farther from the fulcrum"
+      ],
+      "answer": "C",
+      "explanation": "Moving the effort nearer to the load makes it farther from the fulcrum, so a smaller effort gives the same moment.",
+      "diagram": true
+    },
+    {
+      "id": "153",
+      "source": "a119be70-6d36-4739-a1a9-044f40d0d915",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a model of a lever.\n\nAn arm lifting a ball works in the same way. Which part of the arm acts as the fulcrum?",
+      "choices": [
+        "The ball",
+        "The upper arm muscle",
+        "The elbow joint",
+        "The hand"
+      ],
+      "answer": "C",
+      "explanation": "The arm turns at the elbow. The muscle gives the effort between the elbow and the ball, which is the load.",
+      "diagram": true
+    },
+    {
+      "id": "154",
+      "source": "4968ce7e-a72a-4d20-8f6a-49ea70456316",
+      "topic": "8.2 Effects of Force",
+      "question": "Which tool is matched with the WRONG class of lever?",
+      "choices": [
+        "Ice tongs – first class",
+        "Nutcracker – second class",
+        "Fishing rod – third class",
+        "Pliers – first class"
+      ],
+      "answer": "A",
+      "explanation": "In ice tongs the effort is between the fulcrum and the load, so they are third class levers.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "53cc2c6d-c271-4e95-a353-543b19b582f2",
+      "topic": "8.2 Effects of Force",
+      "question": "A third class lever needs an effort greater than the load. Why are such levers, like a broom, still useful?",
+      "choices": [
+        "The load needs no force to be moved",
+        "A small hand movement moves the load far",
+        "The fulcrum is always at the middle",
+        "A small effort can lift a very heavy load"
+      ],
+      "answer": "B",
+      "explanation": "The load is farther from the fulcrum than the effort, so it moves through a larger distance.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "4968ce7e-a72a-4d20-8f6a-49ea70456316",
+      "topic": "8.2 Effects of Force",
+      "question": "A worker cannot lift a rock with a crowbar resting on a small stone. Which change will help him, using the same crowbar and the same force?",
+      "choices": [
+        "Move the small stone nearer to the rock",
+        "Hold the crowbar nearer to the small stone",
+        "Move the small stone nearer to his hands",
+        "Take away the small stone completely"
+      ],
+      "answer": "A",
+      "explanation": "Moving the fulcrum nearer to the rock shortens the load distance and lengthens the effort distance.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "62c3eb68-dcd2-440f-8405-c77a3899e44c",
+      "topic": "8.2 Effects of Force",
+      "question": "Which two quantities affect the size of the moment of a force?",
+      "choices": [
+        "Force and distance from the pivot",
+        "Force and time of the push",
+        "Area and distance from the pivot",
+        "Mass and volume of the lever"
+      ],
+      "answer": "A",
+      "explanation": "Moment of force = force × perpendicular distance from the pivot to the force.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "57f2c5ec-29f9-4366-b587-f3ae8c6f8f0e",
+      "topic": "8.2 Effects of Force",
+      "question": "A force of 60 N produces a moment of 18 N m on a spanner. What is the perpendicular distance from the nut to the force?",
+      "choices": [
+        "0.3 m",
+        "3.3 m",
+        "1 080 m",
+        "0.03 m"
+      ],
+      "answer": "A",
+      "explanation": "Distance = moment ÷ force = 18 ÷ 60 = 0.3 m.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "57f2c5ec-29f9-4366-b587-f3ae8c6f8f0e",
+      "topic": "8.2 Effects of Force",
+      "question": "A tap needs a moment of 2.4 N m to turn it. The force is applied 0.04 m from its centre. What force is needed?",
+      "choices": [
+        "6 N",
+        "9.6 N",
+        "96 N",
+        "60 N"
+      ],
+      "answer": "D",
+      "explanation": "Force = moment ÷ distance = 2.4 ÷ 0.04 = 60 N.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "62c3eb68-dcd2-440f-8405-c77a3899e44c",
+      "topic": "8.2 Effects of Force",
+      "question": "Four forces are applied at right angles to a spanner:\n\nP: 20 N at 0.30 m from the nut\nQ: 30 N at 0.25 m from the nut\nR: 50 N at 0.10 m from the nut\nS: 70 N at 0.05 m from the nut\n\nWhich force has the greatest turning effect?",
+      "choices": [
+        "S",
+        "Q",
+        "P",
+        "R"
+      ],
+      "answer": "B",
+      "explanation": "The moments are P 6 N m, Q 7.5 N m, R 5 N m and S 3.5 N m, so Q has the greatest turning effect.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "01263896-12e3-4476-ad0c-c8c6f9387041",
+      "topic": "8.2 Effects of Force",
+      "question": "On the left side of a seesaw, a boy of weight 300 N sits 1.0 m from the fulcrum and another boy of weight 200 N sits 1.5 m from it. How far from the fulcrum on the right side must a girl of weight 400 N sit to balance them?",
+      "choices": [
+        "1.5 m",
+        "1.0 m",
+        "1.25 m",
+        "2.5 m"
+      ],
+      "answer": "A",
+      "explanation": "Total moment on the left = (300 × 1.0) + (200 × 1.5) = 600 N m. Distance = 600 ÷ 400 = 1.5 m.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "48673033-2c0f-44e2-a025-195699e0a0e7",
+      "topic": "8.2 Effects of Force",
+      "question": "A metre rule is balanced at its 50 cm mark. A 2 N weight is hung at the 20 cm mark. At which mark must a 3 N weight be hung to keep the rule level?",
+      "choices": [
+        "70 cm",
+        "60 cm",
+        "80 cm",
+        "75 cm"
+      ],
+      "answer": "A",
+      "explanation": "The 2 N weight is 30 cm from the pivot, so 2 × 30 = 3 × d and d = 20 cm. The mark is 50 + 20 = 70 cm.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "57f2c5ec-29f9-4366-b587-f3ae8c6f8f0e",
+      "topic": "8.2 Effects of Force",
+      "question": "A door opens when it is pushed with 12 N at its handle, 0.9 m from the hinge. What force is needed if it is pushed at a point 0.3 m from the hinge?",
+      "choices": [
+        "24 N",
+        "36 N",
+        "4 N",
+        "12 N"
+      ],
+      "answer": "B",
+      "explanation": "The moment needed is 12 × 0.9 = 10.8 N m. Force = 10.8 ÷ 0.3 = 36 N.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "0cf32dfe-4434-4543-8faf-b79d9fca41cc",
+      "topic": "8.2 Effects of Force",
+      "question": "A gardener lifts the handles of a wheelbarrow with a force of 150 N at 1.5 m from the wheel. The load is 0.5 m from the wheel. What is the heaviest load that can be lifted?",
+      "choices": [
+        "50 N",
+        "225 N",
+        "300 N",
+        "450 N"
+      ],
+      "answer": "D",
+      "explanation": "Load × 0.5 = 150 × 1.5 = 225 N m, so load = 225 ÷ 0.5 = 450 N.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "53cc2c6d-c271-4e95-a353-543b19b582f2",
+      "topic": "8.2 Effects of Force",
+      "question": "A fish of weight 10 N hangs from the tip of a fishing rod, 2 m from the fulcrum. The effort is applied 0.5 m from the fulcrum. What effort is needed to hold the fish?",
+      "choices": [
+        "20 N",
+        "10 N",
+        "40 N",
+        "2.5 N"
+      ],
+      "answer": "C",
+      "explanation": "Effort × 0.5 = 10 × 2, so effort = 20 ÷ 0.5 = 40 N.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "62c3eb68-dcd2-440f-8405-c77a3899e44c",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a mechanic using a spanner to loosen a nut.\n\nThe nut turns only when the moment is 15 N m. What force is needed at the same point on the spanner?",
+      "choices": [
+        "75 N",
+        "3 N",
+        "65 N",
+        "50 N"
+      ],
+      "answer": "A",
+      "explanation": "The force acts 0.20 m from the nut, so force = 15 ÷ 0.20 = 75 N.",
+      "diagram": true
+    },
+    {
+      "id": "167",
+      "source": "62c3eb68-dcd2-440f-8405-c77a3899e44c",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a mechanic using a spanner to loosen a nut.\n\nThe 50 N force at the same point is now applied downwards instead of upwards. What happens to the moment on the nut?",
+      "choices": [
+        "Same size, same turning direction",
+        "Smaller size, same turning direction",
+        "Larger size, opposite turning direction",
+        "Same size, opposite turning direction"
+      ],
+      "answer": "D",
+      "explanation": "The force and distance are unchanged, so the moment is still 10 N m, but the nut is turned the other way.",
+      "diagram": true
+    },
+    {
+      "id": "168",
+      "source": "57f2c5ec-29f9-4366-b587-f3ae8c6f8f0e",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a person loosening a nut on a car tyre with a spanner.\n\nThe nut needs a moment of 28 N m to loosen it. How far from the nut must the 80 N force be applied?",
+      "choices": [
+        "0.28 m",
+        "0.35 m",
+        "0.30 m",
+        "2.24 m"
+      ],
+      "answer": "B",
+      "explanation": "Distance = moment ÷ force = 28 ÷ 80 = 0.35 m, a little farther than the 30 cm shown.",
+      "diagram": true
+    },
+    {
+      "id": "169",
+      "source": "48673033-2c0f-44e2-a025-195699e0a0e7",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a plank balanced on a fulcrum by an effort.\n\nThe 60 N load is replaced with a 90 N load at the same place. What effort is now needed at the position shown?",
+      "choices": [
+        "30 N",
+        "50 N",
+        "20 N",
+        "270 N"
+      ],
+      "answer": "A",
+      "explanation": "90 × 0.2 = effort × 0.6, so effort = 18 ÷ 0.6 = 30 N.",
+      "diagram": true
+    },
+    {
+      "id": "170",
+      "source": "0cf32dfe-4434-4543-8faf-b79d9fca41cc",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a person using a force of 500 N to balance a load of 800 N on a plank.\n\nThe load is replaced with a 1 000 N load. The force and its position stay the same. What must the distance y be for the plank to balance?",
+      "choices": [
+        "50 m",
+        "80 m",
+        "160 m",
+        "40 m"
+      ],
+      "answer": "D",
+      "explanation": "500 × 80 = 1 000 × y, so y = 40 000 ÷ 1 000 = 40 m.",
+      "diagram": true
+    },
+    {
+      "id": "171",
+      "source": "0cf32dfe-4434-4543-8faf-b79d9fca41cc",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a person using a force of 500 N to balance a load of 800 N on a plank.\n\nThe person moves his hands closer to the fulcrum but still pushes with 500 N. What happens to the load?",
+      "choices": [
+        "It stays balanced",
+        "It moves up",
+        "It becomes lighter",
+        "It moves down"
+      ],
+      "answer": "D",
+      "explanation": "The moment of the 500 N force becomes smaller than the moment of the load, so the load side goes down.",
+      "diagram": true
+    },
+    {
+      "id": "172",
+      "source": "01263896-12e3-4476-ad0c-c8c6f9387041",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a boy of weight 600 N and a girl of weight 450 N on a seesaw.\n\nThe boy sits so that d is 1.0 m. What happens to the seesaw?",
+      "choices": [
+        "The seesaw stays balanced",
+        "The girl's side moves down",
+        "The boy's side moves down",
+        "Both sides move down"
+      ],
+      "answer": "B",
+      "explanation": "Boy: 600 × 1.0 = 600 N m. Girl: 450 × 1.5 = 675 N m. The girl's moment is greater, so her side goes down.",
+      "diagram": true
+    },
+    {
+      "id": "173",
+      "source": "48673033-2c0f-44e2-a025-195699e0a0e7",
+      "topic": "8.2 Effects of Force",
+      "question": "In a lever experiment with a fixed load, the effort needed for balance is:\n\n20 cm from fulcrum: 12 N\n40 cm from fulcrum: 6 N\n60 cm from fulcrum: 4 N\n\nWhat effort is needed at 80 cm from the fulcrum?",
+      "choices": [
+        "2 N",
+        "1 N",
+        "3 N",
+        "5 N"
+      ],
+      "answer": "C",
+      "explanation": "Effort × distance is always 240 N cm, so the effort at 80 cm is 240 ÷ 80 = 3 N.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "dad5e294-d6b3-42a4-af6a-a6e02ce91795",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a box of mass 36 kg on a floor. The area touching the floor is 0.6 m².\n\nAn identical box is stacked exactly on top of it. What pressure do the two boxes exert on the floor?\n[1 kg = 10 N]",
+      "choices": [
+        "1 200 N/m²",
+        "300 N/m²",
+        "600 N/m²",
+        "120 N/m²"
+      ],
+      "answer": "A",
+      "explanation": "Total weight = 2 × 360 = 720 N. Pressure = 720 ÷ 0.6 = 1 200 N/m².",
+      "diagram": true
+    },
+    {
+      "id": "175",
+      "source": "dad5e294-d6b3-42a4-af6a-a6e02ce91795",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a box of mass 36 kg on a floor. The area touching the floor is 0.6 m².\n\nSome items are taken out until the mass is 12 kg. What is the pressure on the floor now?\n[1 kg = 10 N]",
+      "choices": [
+        "20 N/m²",
+        "72 N/m²",
+        "200 N/m²",
+        "600 N/m²"
+      ],
+      "answer": "C",
+      "explanation": "Weight = 12 × 10 = 120 N. Pressure = 120 ÷ 0.6 = 200 N/m².",
+      "diagram": true
+    },
+    {
+      "id": "176",
+      "source": "dad5e294-d6b3-42a4-af6a-a6e02ce91795",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a heavy box on a soft floor.\n\nThe box leaves a dent in the floor. How can the pressure on the floor be reduced without emptying the box?",
+      "choices": [
+        "Put a second box on top of it",
+        "Put a wide board under the box",
+        "Tilt the box so it rests on an edge",
+        "Put a small brick under the box"
+      ],
+      "answer": "B",
+      "explanation": "A wide board spreads the weight over a larger area, so the pressure is lower.",
+      "diagram": true
+    },
+    {
+      "id": "177",
+      "source": "6937d7e6-5604-4646-b179-8ce53495c3ae",
+      "topic": "8.2 Effects of Force",
+      "question": "A pressure of 4 000 N/m² is the same as",
+      "choices": [
+        "40 Pa",
+        "4 000 Pa",
+        "40 000 Pa",
+        "400 Pa"
+      ],
+      "answer": "B",
+      "explanation": "1 Pa is equal to 1 N/m², so 4 000 N/m² = 4 000 Pa.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "43a714b2-c48b-4047-85b3-302961774c6a",
+      "topic": "8.2 Effects of Force",
+      "question": "A statue of weight 900 N must not exert a pressure of more than 4 500 N/m² on a floor. What is the smallest base area it should have?",
+      "choices": [
+        "5 m²",
+        "0.2 m²",
+        "0.02 m²",
+        "2 m²"
+      ],
+      "answer": "B",
+      "explanation": "Area = force ÷ pressure = 900 ÷ 4 500 = 0.2 m². A smaller base would give a higher pressure.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "43a714b2-c48b-4047-85b3-302961774c6a",
+      "topic": "8.2 Effects of Force",
+      "question": "The force and contact area of four objects are:\n\nP: 100 N, 0.5 m²\nQ: 200 N, 2.0 m²\nR: 300 N, 1.0 m²\nS: 400 N, 4.0 m²\n\nWhich object exerts the highest pressure?",
+      "choices": [
+        "Q",
+        "R",
+        "S",
+        "P"
+      ],
+      "answer": "B",
+      "explanation": "The pressures are P 200, Q 100, R 300 and S 100 N/m².",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "43a714b2-c48b-4047-85b3-302961774c6a",
+      "topic": "8.2 Effects of Force",
+      "question": "A drawing pin is pushed into a board with the thumb. How does the pressure at the sharp point compare with the pressure on the thumb?",
+      "choices": [
+        "Higher, as the force at the point is smaller",
+        "The same, as the force on both is the same",
+        "Higher, as the area at the point is smaller",
+        "Lower, as the area at the point is smaller"
+      ],
+      "answer": "C",
+      "explanation": "The force is the same at both ends, but the point has a much smaller area, so its pressure is much higher.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "43a714b2-c48b-4047-85b3-302961774c6a",
+      "topic": "8.2 Effects of Force",
+      "question": "Which feature works by INCREASING pressure?",
+      "choices": [
+        "Wide feet of a camel in a desert",
+        "Broad foundation of a tall building",
+        "Pointed spikes on running shoes",
+        "Many wheels on a heavy lorry"
+      ],
+      "answer": "C",
+      "explanation": "Spikes have a small area, so they press into the track with high pressure. The others spread the force.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "43a714b2-c48b-4047-85b3-302961774c6a",
+      "topic": "8.2 Effects of Force",
+      "question": "An elephant of weight 40 000 N stands on feet with a total area of 0.4 m². A woman puts a force of 250 N on one heel tip of area 0.0005 m². Which statement is correct?",
+      "choices": [
+        "The heel tip exerts 5 times more pressure",
+        "The elephant exerts 5 times more pressure",
+        "Both of them exert the same pressure",
+        "The elephant exerts 160 times more pressure"
+      ],
+      "answer": "A",
+      "explanation": "Elephant: 40 000 ÷ 0.4 = 100 000 N/m². Heel: 250 ÷ 0.0005 = 500 000 N/m², which is 5 times greater.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "fb13bd6e-1910-442a-bfd6-4ec19cf472e6",
+      "topic": "8.2 Effects of Force",
+      "question": "A block of weight 24 N measures 2 cm × 3 cm × 4 cm. What is the LOWEST pressure it can exert on a table?",
+      "choices": [
+        "1 N/cm²",
+        "2 N/cm²",
+        "4 N/cm²",
+        "3 N/cm²"
+      ],
+      "answer": "B",
+      "explanation": "The pressure is lowest on the largest face, 3 × 4 = 12 cm². Pressure = 24 ÷ 12 = 2 N/cm².",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "cc4e5d16-91d9-4188-a49b-b22c5c6e2de9",
+      "topic": "8.2 Effects of Force",
+      "question": "Air is pumped into a bicycle tyre that is already firm. Why does the air pressure in the tyre increase?",
+      "choices": [
+        "The air particles stop moving about",
+        "More air particles hit the tyre wall",
+        "Fewer air particles hit the tyre wall",
+        "The air particles become much larger"
+      ],
+      "answer": "B",
+      "explanation": "More particles in about the same space means more frequent collisions with the wall.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "cc4e5d16-91d9-4188-a49b-b22c5c6e2de9",
+      "topic": "8.2 Effects of Force",
+      "question": "A dented ping-pong ball returns to its round shape when it is put in hot water. Why?",
+      "choices": [
+        "The gas inside becomes heavier when hot",
+        "The gas inside loses energy and shrinks",
+        "The hot water pulls the dent outwards",
+        "The gas inside pushes harder on the wall"
+      ],
+      "answer": "D",
+      "explanation": "Heated gas particles move faster and hit the wall harder and more often, so the pressure pushes the dent out.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "cc4e5d16-91d9-4188-a49b-b22c5c6e2de9",
+      "topic": "8.2 Effects of Force",
+      "question": "The air in a closed syringe is studied at constant temperature:\n\n60 cm³: 100 kPa\n50 cm³: 120 kPa\n40 cm³: 150 kPa\n30 cm³: 200 kPa\n\nWhat do the data show?",
+      "choices": [
+        "A larger volume gives a higher pressure",
+        "The volume does not affect the pressure",
+        "A smaller volume gives a higher pressure",
+        "A smaller volume gives a lower pressure"
+      ],
+      "answer": "C",
+      "explanation": "As the volume falls from 60 to 30 cm³, the pressure rises from 100 to 200 kPa.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "b544d427-5e5f-485b-a4d9-c8d0809f21ca",
+      "topic": "8.2 Effects of Force",
+      "question": "Why is the cabin of a passenger aeroplane kept at a higher air pressure than the air outside when it is flying high?",
+      "choices": [
+        "The pressure outside is higher at that height",
+        "The air outside is too hot for breathing",
+        "The air outside is too thin for breathing",
+        "The aeroplane needs a greater total weight"
+      ],
+      "answer": "C",
+      "explanation": "Atmospheric pressure is low at high altitudes, so passengers would not get enough oxygen without a pressurised cabin.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "b544d427-5e5f-485b-a4d9-c8d0809f21ca",
+      "topic": "8.2 Effects of Force",
+      "question": "A sealed packet of crisps bought in Ipoh looks puffed up when it is carried to the top of Cameron Highlands. Why?",
+      "choices": [
+        "The air pressure outside the packet is higher",
+        "More air has entered the sealed packet",
+        "The air pressure outside the packet is lower",
+        "The crisps have become heavier than before"
+      ],
+      "answer": "C",
+      "explanation": "Atmospheric pressure falls with altitude, so the air inside the packet expands and pushes the packet outwards.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "ed3d21aa-168a-4bd5-bf32-219f1dc4efc0",
+      "topic": "8.2 Effects of Force",
+      "question": "A glass full of water is covered with a piece of card and turned upside down. The card does not fall. What holds the card up?",
+      "choices": [
+        "Water pressure pushing up on the card",
+        "Atmospheric pressure pushing up on the card",
+        "The gravitational pull on the card",
+        "The weight of the water in the glass"
+      ],
+      "answer": "B",
+      "explanation": "Air pressure acts upwards on the card with a force greater than the weight of the water.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "5938c705-65d9-4e56-8d9f-9fcbaf2f3cb0",
+      "topic": "8.2 Effects of Force",
+      "question": "Two metal hemispheres are fitted together and the air inside is pumped out. They become very hard to pull apart. Why?",
+      "choices": [
+        "The air outside presses them together",
+        "The metal melts and joins at the edge",
+        "The vacuum inside pulls like a magnet",
+        "The air left inside pushes them outwards"
+      ],
+      "answer": "A",
+      "explanation": "With almost no air inside, the larger atmospheric pressure outside pushes the hemispheres together.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "ed3d21aa-168a-4bd5-bf32-219f1dc4efc0",
+      "topic": "8.2 Effects of Force",
+      "question": "The nozzle of a syringe is dipped into medicine and the piston is pulled up. Why does the medicine enter the syringe?",
+      "choices": [
+        "The pressure in the syringe becomes higher",
+        "The medicine becomes less dense than air",
+        "The piston sticks to the medicine below it",
+        "The pressure in the syringe becomes lower"
+      ],
+      "answer": "D",
+      "explanation": "Pulling the piston lowers the pressure inside, so atmospheric pressure pushes the medicine in.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "5938c705-65d9-4e56-8d9f-9fcbaf2f3cb0",
+      "topic": "8.2 Effects of Force",
+      "question": "Why are two holes usually made in the top of a tin of condensed milk before pouring?",
+      "choices": [
+        "Air is kept out so that the milk flows slowly",
+        "Air enters one hole as milk leaves the other",
+        "Milk becomes less dense with two holes",
+        "The weight of the milk becomes twice as much"
+      ],
+      "answer": "B",
+      "explanation": "Air entering through one hole keeps the pressure inside equal to that outside, so the milk flows smoothly.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "5938c705-65d9-4e56-8d9f-9fcbaf2f3cb0",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows hot water being poured from a kettle with a small hole in its cover.\n\nWhile the water is flowing out smoothly, how does the air pressure inside the kettle compare with the pressure outside?",
+      "choices": [
+        "It is zero inside",
+        "They are about the same",
+        "It is much lower inside",
+        "It is much higher inside"
+      ],
+      "answer": "B",
+      "explanation": "Air enters through the hole and takes the place of the water, so the pressure inside stays equal to that outside.",
+      "diagram": true
+    },
+    {
+      "id": "194",
+      "source": "ed3d21aa-168a-4bd5-bf32-219f1dc4efc0",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a siphon. Water flows out through the tube when the clip is opened.\n\nThe wooden block is replaced with a taller block. What happens to the flow of water?",
+      "choices": [
+        "The water stops flowing at once",
+        "The water flows out faster",
+        "The water flows back into the beaker",
+        "The water flows out slower"
+      ],
+      "answer": "B",
+      "explanation": "A greater height difference between the water surface and the open end of the tube makes the water flow faster.",
+      "diagram": true
+    },
+    {
+      "id": "195",
+      "source": "ed3d21aa-168a-4bd5-bf32-219f1dc4efc0",
+      "topic": "8.2 Effects of Force",
+      "question": "A rubber suction hook stays on a smooth tile but keeps falling off a rough brick wall. Why?",
+      "choices": [
+        "Air leaks in under the cup on the brick",
+        "The brick wall has no air around it",
+        "The cup is heavier when it is on bricks",
+        "Bricks are always warmer than the tiles"
+      ],
+      "answer": "A",
+      "explanation": "Gaps in the rough surface let air in, so the pressure under the cup becomes equal to that outside.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "a0014c87-ba87-4f3f-812f-93463b01373f",
+      "topic": "8.2 Effects of Force",
+      "question": "The water pressure measured at different depths in a lake is:\n\n1 m: 10 kPa\n2 m: 20 kPa\n4 m: 40 kPa\n\nAt what depth is the water pressure 35 kPa?",
+      "choices": [
+        "3.0 m",
+        "7.0 m",
+        "3.5 m",
+        "5.0 m"
+      ],
+      "answer": "C",
+      "explanation": "The pressure increases by 10 kPa for each metre, so 35 kPa is at 35 ÷ 10 = 3.5 m.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "a0014c87-ba87-4f3f-812f-93463b01373f",
+      "topic": "8.2 Effects of Force",
+      "question": "Two fish, X and Y, are both 2 m below the surface of the same lake. X is near the shore and Y is in the middle of the lake. Which statement is correct?",
+      "choices": [
+        "Both feel the same water pressure",
+        "X feels a higher water pressure",
+        "Y feels a higher water pressure",
+        "Neither feels any water pressure"
+      ],
+      "answer": "A",
+      "explanation": "Pressure in the same liquid depends on depth. Both fish are at the same depth.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "a0014c87-ba87-4f3f-812f-93463b01373f",
+      "topic": "8.2 Effects of Force",
+      "question": "Why must the body of a submarine be made of thick, strong metal?",
+      "choices": [
+        "To reduce the density of the sea",
+        "To withstand high water pressure",
+        "To lower the pull of gravity on it",
+        "To increase atmospheric pressure"
+      ],
+      "answer": "B",
+      "explanation": "Water pressure is very high deep in the sea and could crush a weak body.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "9c6af923-b014-4b09-a2e6-3cc866869914",
+      "topic": "8.2 Effects of Force",
+      "question": "A block of flats gets its water from a tank on the roof. In which flat does the water flow out of the taps with the highest pressure?",
+      "choices": [
+        "The sixth floor flat",
+        "The ninth floor flat",
+        "The ground floor flat",
+        "The third floor flat"
+      ],
+      "answer": "C",
+      "explanation": "The ground floor is the farthest below the tank, so its water pressure is the highest.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "9c6af923-b014-4b09-a2e6-3cc866869914",
+      "topic": "8.2 Effects of Force",
+      "question": "Three holes of the same size are made at the SAME height around a bottle filled with water. How far do the three jets of water travel?",
+      "choices": [
+        "Different distances, as the holes are apart",
+        "The same distance, as the bottle is light",
+        "Different distances, as water flows down",
+        "The same distance, as the depth is the same"
+      ],
+      "answer": "D",
+      "explanation": "The water pressure is equal at the same depth, so the jets spurt out equally far.",
+      "diagram": false
     }
   ]
 }
