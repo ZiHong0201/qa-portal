@@ -7,7 +7,12 @@
       "source": "cmtvahtp300w4z0wkesg7bzm4",
       "topic": "1.4 Elasticity",
       "question": "The diagram shows three spring systems, R, S and T, made of identical springs. Each holds a 1 kg load.\n\nWhich system has the smallest total extension?",
-      "choices": ["System R", "System S", "System T", "All three have the same extension"],
+      "choices": [
+        "System R",
+        "System S",
+        "System T",
+        "All three have the same extension"
+      ],
       "answer": "C",
       "explanation": "If one spring stretches x: R = x + x/2 = 1.5x, S = x/3 + x ≈ 1.33x, and T has two columns of two springs in series (2x each) side by side, so 2x ÷ 2 = x. T stretches least.",
       "diagram": true
@@ -17,7 +22,12 @@
       "source": "cmtvahtp300w4z0wkesg7bzm4",
       "topic": "1.4 Elasticity",
       "question": "The diagram shows three spring systems, R, S and T, made of identical springs. Each holds a 1 kg load. One spring on its own stretches 4 cm under this load.\n\nWhat is the total extension of system R?",
-      "choices": ["6 cm", "4 cm", "8 cm", "12 cm"],
+      "choices": [
+        "6 cm",
+        "4 cm",
+        "8 cm",
+        "12 cm"
+      ],
       "answer": "A",
       "explanation": "The top spring carries the full load: 4 cm. The two springs side by side share it: 2 cm each. Total = 4 + 2 = 6 cm.",
       "diagram": true
@@ -57,7 +67,12 @@
       "source": "cmtvahyka00x7z0wkn5f0ku6r",
       "topic": "1.4 Elasticity",
       "question": "A car's suspension springs compress more when the car carries a heavier load. Which law explains this?",
-      "choices": ["Hooke's law", "Ohm's law", "Boyle's law", "Snell's law"],
+      "choices": [
+        "Hooke's law",
+        "Ohm's law",
+        "Boyle's law",
+        "Snell's law"
+      ],
       "answer": "A",
       "explanation": "Hooke's law: the extension or compression of a spring is directly proportional to the force on it, within its elastic limit.",
       "diagram": false
@@ -67,7 +82,12 @@
       "source": "cmtvai07400xhz0wkf913bmfe",
       "topic": "1.1 Resultant Force",
       "question": "The diagram shows a pulley system. Object X has a mass of 5 kg and object Y a mass of 2 kg. Suppose the table were smooth, with no friction.\n\nWhat would the acceleration of the objects be? (Take g = 9.81 m s⁻²)",
-      "choices": ["7.0 m s⁻²", "9.8 m s⁻²", "24.5 m s⁻²", "2.0 m s⁻²"],
+      "choices": [
+        "7.0 m s⁻²",
+        "9.8 m s⁻²",
+        "24.5 m s⁻²",
+        "2.0 m s⁻²"
+      ],
       "answer": "A",
       "explanation": "The pulling force is X's weight, 5 × 9.81 = 49.05 N, and it moves both masses: a = 49.05 ÷ (5 + 2) = 7.0 m s⁻².",
       "diagram": true
@@ -77,7 +97,12 @@
       "source": "cmtvai07400xhz0wkf913bmfe",
       "topic": "1.1 Resultant Force",
       "question": "The diagram shows a pulley system. Object X has a mass of 5 kg and object Y a mass of 2 kg. Suppose the table were smooth and the acceleration were 7.0 m s⁻².\n\nWhat would the tension in the string be?",
-      "choices": ["14 N", "49 N", "35 N", "7 N"],
+      "choices": [
+        "14 N",
+        "49 N",
+        "35 N",
+        "7 N"
+      ],
       "answer": "A",
       "explanation": "The string is the only force pulling Y along: T = ma = 2 × 7.0 = 14 N.",
       "diagram": true
@@ -102,7 +127,12 @@
       "source": "cmtvai25t00xrz0wkk33s5g3l",
       "topic": "1.4 Elasticity",
       "question": "The diagram shows four arrangements, A to D, of identical springs, each holding a 500 g load.\n\nWhich arrangement gives the largest extension?",
-      "choices": ["Arrangement A", "Arrangement B", "Arrangement C", "Arrangement D"],
+      "choices": [
+        "Arrangement A",
+        "Arrangement B",
+        "Arrangement C",
+        "Arrangement D"
+      ],
       "answer": "B",
       "explanation": "If one spring stretches x: A (2 side by side) = x/2, B (2 in a line) = 2x, C = x/2 + x = 1.5x, D (3 columns of 2 in a line) = 2x ÷ 3. B stretches most.",
       "diagram": true
@@ -112,7 +142,12 @@
       "source": "cmtvai6xy00ygz0wkd5j6tc58",
       "topic": "1.4 Elasticity",
       "question": "A spring stretches 3 cm when a 6 N force pulls it. Within its elastic limit, how far does it stretch under 10 N?",
-      "choices": ["5 cm", "6 cm", "2 cm", "13 cm"],
+      "choices": [
+        "5 cm",
+        "6 cm",
+        "2 cm",
+        "13 cm"
+      ],
       "answer": "A",
       "explanation": "The spring stretches 3 ÷ 6 = 0.5 cm per newton, so 10 N gives 10 × 0.5 = 5 cm.",
       "diagram": false
@@ -122,7 +157,12 @@
       "source": "cmtvai8rt00yvz0wk0b1uxibq",
       "topic": "1.4 Elasticity",
       "question": "Springs X, Y and Z have spring constants of 2.0, 5.0 and 10.0 N cm⁻¹. A 20 N load is hung on spring Y.\n\nWhat is the extension of spring Y?",
-      "choices": ["4 cm", "10 cm", "2 cm", "100 cm"],
+      "choices": [
+        "4 cm",
+        "10 cm",
+        "2 cm",
+        "100 cm"
+      ],
       "answer": "A",
       "explanation": "Extension = F ÷ k = 20 N ÷ 5.0 N cm⁻¹ = 4 cm.",
       "diagram": false
@@ -132,9 +172,1514 @@
       "source": "cmtvai8rt00yvz0wk0b1uxibq",
       "topic": "1.4 Elasticity",
       "question": "Springs X, Y and Z have spring constants of 2.0, 5.0 and 10.0 N cm⁻¹. Which spring is the stiffest?",
-      "choices": ["Spring Z", "Spring X", "Spring Y", "All are equally stiff"],
+      "choices": [
+        "Spring Z",
+        "Spring X",
+        "Spring Y",
+        "All are equally stiff"
+      ],
       "answer": "A",
       "explanation": "A larger spring constant means more force is needed for each centimetre of stretch, so Z (10.0 N cm⁻¹) is the stiffest.",
+      "diagram": false
+    },
+    {
+      "id": "13",
+      "source": "aeb7dd40-1f10-4259-9571-f88c85bd915b",
+      "topic": "1.1 Resultant Force",
+      "question": "The diagram shows a box being pulled by a force, F, along a rough floor. The box moves with a constant velocity.\n\nWhat is the frictional force acting on the box?",
+      "choices": [
+        "0 N, as it is moving",
+        "40 N to the right",
+        "20 N to the left",
+        "20 N to the right"
+      ],
+      "answer": "D",
+      "explanation": "Constant velocity means the resultant force is zero, so friction is equal to F (20 N) but in the opposite direction: to the right.",
+      "diagram": true
+    },
+    {
+      "id": "14",
+      "source": "aeb7dd40-1f10-4259-9571-f88c85bd915b",
+      "topic": "1.1 Resultant Force",
+      "question": "The diagram shows a box of mass 4 kg being pulled by a force, F, at a constant velocity. The pull is then increased to 32 N while the friction stays the same.\n\nWhat is the acceleration of the box?",
+      "choices": [
+        "8.0 m s⁻²",
+        "5.0 m s⁻²",
+        "3.0 m s⁻²",
+        "13.0 m s⁻²"
+      ],
+      "answer": "C",
+      "explanation": "Friction = 20 N (it balanced F at constant velocity). Resultant force = 32 − 20 = 12 N, so a = 12 ÷ 4 = 3.0 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "15",
+      "source": "aeb7dd40-1f10-4259-9571-f88c85bd915b",
+      "topic": "1.1 Resultant Force",
+      "question": "The diagram shows a box being pulled by a force, F. Suppose the box has a mass of 5 kg and the floor is smooth.\n\nHow does the box move?",
+      "choices": [
+        "It moves at a constant velocity to the left",
+        "It accelerates at 100 m s⁻² to the left",
+        "It accelerates at 4 m s⁻² to the left",
+        "It accelerates at 0.25 m s⁻² to the left"
+      ],
+      "answer": "C",
+      "explanation": "With no friction, F is the resultant force: a = F ÷ m = 20 ÷ 5 = 4 m s⁻², in the direction of F.",
+      "diagram": true
+    },
+    {
+      "id": "16",
+      "source": "e08091b7-0385-4704-ad07-cd8c00bf8077",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows a boy of weight 320 N sliding down an inclined plane at uniform velocity.\n\nWhat is the normal reaction, R, on the boy?",
+      "choices": [
+        "160 N",
+        "277 N",
+        "320 N",
+        "185 N"
+      ],
+      "answer": "B",
+      "explanation": "R balances the component of the weight perpendicular to the plane: R = W cos 30° = 320 × 0.866 = 277 N.",
+      "diagram": true
+    },
+    {
+      "id": "17",
+      "source": "e08091b7-0385-4704-ad07-cd8c00bf8077",
+      "topic": "1.1 Resultant Force",
+      "question": "The diagram shows a boy of weight 320 N on an inclined plane. The slide is then made wet, so the frictional force falls from 160 N to 100 N.\n\nWhat is the resultant force on the boy now?",
+      "choices": [
+        "100 N down the plane",
+        "60 N up the plane",
+        "60 N down the plane",
+        "220 N down the plane"
+      ],
+      "answer": "C",
+      "explanation": "Component of weight down the plane, Wₓ = 320 sin 30° = 160 N. Resultant = 160 − 100 = 60 N down the plane.",
+      "diagram": true
+    },
+    {
+      "id": "18",
+      "source": "e08091b7-0385-4704-ad07-cd8c00bf8077",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows the forces acting on a boy on an inclined plane.\n\nWhich force is balanced by the normal reaction, R?",
+      "choices": [
+        "The frictional force, F_f, on the boy",
+        "The component of W parallel to the plane",
+        "The component of W perpendicular to the plane",
+        "The whole weight, W, of the boy"
+      ],
+      "answer": "C",
+      "explanation": "R acts at right angles to the plane, so it balances only the component of the weight at right angles to the plane, W cos 30°.",
+      "diagram": true
+    },
+    {
+      "id": "19",
+      "source": "49ebecf9-bb6f-459f-8829-5feb0fd028bf",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a 5 kg load on a smooth inclined plane, joined by a string over a smooth pulley to a hanging weight. The load is at rest.\n\nWhat is the mass of the hanging weight?",
+      "choices": [
+        "4.33 kg",
+        "5.00 kg",
+        "2.50 kg",
+        "8.66 kg"
+      ],
+      "answer": "A",
+      "explanation": "Tension = weight of the hanging mass = component of the load's weight down the plane: m × g = 5 × g × sin 60°, so m = 5 × 0.866 = 4.33 kg.",
+      "diagram": true
+    },
+    {
+      "id": "20",
+      "source": "49ebecf9-bb6f-459f-8829-5feb0fd028bf",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows a 5 kg load at rest on a smooth inclined plane, held by a string. The string is then cut.\n\nWhat is the acceleration of the load down the plane? (g = 9.81 m s⁻²)",
+      "choices": [
+        "4.91 m s⁻²",
+        "5.66 m s⁻²",
+        "8.50 m s⁻²",
+        "9.81 m s⁻²"
+      ],
+      "answer": "C",
+      "explanation": "On a smooth plane the only force along the plane is mg sin 60°, so a = g sin 60° = 9.81 × 0.866 = 8.50 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "21",
+      "source": "49ebecf9-bb6f-459f-8829-5feb0fd028bf",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows a 5 kg load at rest on a smooth inclined plane.\n\nWhat is the normal reaction of the plane on the load? (g = 9.81 m s⁻²)",
+      "choices": [
+        "42.5 N",
+        "49.1 N",
+        "12.3 N",
+        "24.5 N"
+      ],
+      "answer": "D",
+      "explanation": "Normal reaction = component of weight perpendicular to the plane = mg cos 60° = 5 × 9.81 × 0.5 = 24.5 N.",
+      "diagram": true
+    },
+    {
+      "id": "22",
+      "source": "c33c8420-4974-4dcf-a8a7-6231dbc8691a",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a spring of original length 250 mm that is compressed when a weight of mass 3 kg is placed on it.\n\nWhat is the spring constant? (g = 9.81 m s⁻²)",
+      "choices": [
+        "60 N m⁻¹",
+        "118 N m⁻¹",
+        "147 N m⁻¹",
+        "589 N m⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Compression = 250 − 200 = 50 mm = 0.05 m. Force = 3 × 9.81 = 29.43 N. k = F ÷ x = 29.43 ÷ 0.05 = 589 N m⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "23",
+      "source": "c33c8420-4974-4dcf-a8a7-6231dbc8691a",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a spring of original length 250 mm that is compressed by a weight of mass 3 kg.\n\nHow much elastic potential energy is stored in the spring? (g = 9.81 m s⁻²)",
+      "choices": [
+        "1.47 J",
+        "2.94 J",
+        "0.74 J",
+        "7.36 J"
+      ],
+      "answer": "C",
+      "explanation": "Eₚ = ½Fx = ½ × (3 × 9.81) × 0.05 = 0.74 J. The compression must be in metres: 50 mm = 0.05 m.",
+      "diagram": true
+    },
+    {
+      "id": "24",
+      "source": "c33c8420-4974-4dcf-a8a7-6231dbc8691a",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a spring of original length 250 mm that is compressed by a weight of mass 3 kg. The weight is replaced by one of mass 6 kg, and the spring still obeys Hooke's law.\n\nWhat is the new length of the spring?",
+      "choices": [
+        "225 mm",
+        "150 mm",
+        "100 mm",
+        "175 mm"
+      ],
+      "answer": "B",
+      "explanation": "3 kg compresses the spring by 50 mm, so 6 kg compresses it by 100 mm. New length = 250 − 100 = 150 mm.",
+      "diagram": true
+    },
+    {
+      "id": "25",
+      "source": "e6f88b23-e451-42ba-805e-cf98a5b65fae",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows a man pushing a lawn mower with a force of 85 N along its handle.\n\nWhat is the vertical component of this force?",
+      "choices": [
+        "85.0 N downwards",
+        "54.6 N downwards",
+        "65.1 N downwards",
+        "54.6 N upwards"
+      ],
+      "answer": "B",
+      "explanation": "Vertical component = 85 sin 40° = 54.6 N. The push along the handle points forwards and downwards, so this component acts downwards.",
+      "diagram": true
+    },
+    {
+      "id": "26",
+      "source": "e6f88b23-e451-42ba-805e-cf98a5b65fae",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows a man pushing a lawn mower of mass 12 kg with a force of 85 N along its handle.\n\nWhat is the total downward force on the ground? (g = 9.81 m s⁻²)",
+      "choices": [
+        "183 N",
+        "172 N",
+        "118 N",
+        "63 N"
+      ],
+      "answer": "B",
+      "explanation": "Weight = 12 × 9.81 = 117.7 N. Downward component of the push = 85 sin 40° = 54.6 N. Total = 117.7 + 54.6 = 172 N.",
+      "diagram": true
+    },
+    {
+      "id": "27",
+      "source": "e6f88b23-e451-42ba-805e-cf98a5b65fae",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows a man pushing a lawn mower with a force of 85 N. He lowers the handle so that the angle becomes 25°, and still pushes with 85 N.\n\nWhat happens to the components of his push?",
+      "choices": [
+        "Both of the components stay the same",
+        "Forward component increases, downward one decreases",
+        "Both of the components become larger",
+        "Forward component decreases, downward one increases"
+      ],
+      "answer": "B",
+      "explanation": "Forward component = 85 cos θ and downward component = 85 sin θ. A smaller angle gives a larger cos θ and a smaller sin θ.",
+      "diagram": true
+    },
+    {
+      "id": "28",
+      "source": "9bf50758-97e6-4e2c-88f9-10e8db47a59a",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a pail hanging from a crane rope and held at rest by a man pushing with a horizontal force, F. The pail weighs 200 N and the rope tension, T, is 250 N.\n\nWhat is the force F?",
+      "choices": [
+        "450 N",
+        "50 N",
+        "150 N",
+        "320 N"
+      ],
+      "answer": "C",
+      "explanation": "The three forces form a right-angled triangle with T as the longest side: F = √(250² − 200²) = √22 500 = 150 N.",
+      "diagram": true
+    },
+    {
+      "id": "29",
+      "source": "9bf50758-97e6-4e2c-88f9-10e8db47a59a",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a pail held at rest by a rope tension, T, and a horizontal push, F. The man pushes harder, and the pail comes to rest in a new position further to the left.\n\nWhat happens to the rope tension, T?",
+      "choices": [
+        "It increases",
+        "It decreases",
+        "It stays the same",
+        "It becomes zero"
+      ],
+      "answer": "A",
+      "explanation": "The vertical part of T must still equal the weight, and its horizontal part must now balance a bigger F, so T becomes larger.",
+      "diagram": true
+    },
+    {
+      "id": "30",
+      "source": "73c1d4ae-5649-4e55-85b2-c8174f6eae57",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a graph of force, F, against extension, x, for a spring.\n\nHow much elastic potential energy is stored when the extension is 3 cm?",
+      "choices": [
+        "0.090 J",
+        "9.0 J",
+        "0.045 J",
+        "4.5 J"
+      ],
+      "answer": "C",
+      "explanation": "Energy = area under the graph = ½Fx = ½ × 3 N × 0.03 m = 0.045 J.",
+      "diagram": true
+    },
+    {
+      "id": "31",
+      "source": "73c1d4ae-5649-4e55-85b2-c8174f6eae57",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a graph of force, F, against extension, x, for a spring.\n\nWhat force is needed to extend the spring by 2.5 cm?",
+      "choices": [
+        "5.0 N",
+        "2.5 N",
+        "2.0 N",
+        "1.25 N"
+      ],
+      "answer": "B",
+      "explanation": "The straight part passes through (1 cm, 1 N) and (4 cm, 4 N), so k = 1 N cm⁻¹. F = kx = 1 × 2.5 = 2.5 N.",
+      "diagram": true
+    },
+    {
+      "id": "32",
+      "source": "73c1d4ae-5649-4e55-85b2-c8174f6eae57",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a graph of force, F, against extension, x, for a spring.\n\nWhat happens when the force goes above 4 N?",
+      "choices": [
+        "The spring constant of the spring becomes larger",
+        "The spring returns to its original length more quickly",
+        "The extension is no longer proportional to the force",
+        "The spring stops extending when the force increases"
+      ],
+      "answer": "C",
+      "explanation": "The line stops being straight after 4 N. The elastic limit has been passed, so the spring no longer obeys Hooke's law.",
+      "diagram": true
+    },
+    {
+      "id": "33",
+      "source": "e4ee1b28-879b-4f05-85f9-db93f5672a45",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows two tugboats pulling a ferry, each with a force of 300 N.\n\nWhat is the resultant of the two pulls in the direction perpendicular to the dotted line?",
+      "choices": [
+        "300 N",
+        "520 N",
+        "0 N",
+        "150 N"
+      ],
+      "answer": "C",
+      "explanation": "Each pull has a sideways component of 300 sin 30° = 150 N, but they point in opposite directions and cancel out.",
+      "diagram": true
+    },
+    {
+      "id": "34",
+      "source": "e4ee1b28-879b-4f05-85f9-db93f5672a45",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows two tugboats pulling a ferry, each with a force of 300 N. The ferry moves at a constant velocity.\n\nWhat is the water resistance on the ferry?",
+      "choices": [
+        "260 N",
+        "520 N",
+        "300 N",
+        "600 N"
+      ],
+      "answer": "B",
+      "explanation": "Forward pull = 2 × 300 cos 30° = 520 N. At constant velocity the resultant force is zero, so the resistance is also 520 N.",
+      "diagram": true
+    },
+    {
+      "id": "35",
+      "source": "e4ee1b28-879b-4f05-85f9-db93f5672a45",
+      "topic": "1.1 Resultant Force",
+      "question": "The diagram shows two tugboats pulling a ferry of mass 2000 kg, each with a force of 300 N. The water resistance is 120 N.\n\nWhat is the acceleration of the ferry?",
+      "choices": [
+        "0.32 m s⁻²",
+        "0.26 m s⁻²",
+        "0.24 m s⁻²",
+        "0.20 m s⁻²"
+      ],
+      "answer": "D",
+      "explanation": "Forward pull = 2 × 300 cos 30° = 519.6 N. Resultant = 519.6 − 120 = 399.6 N. a = 399.6 ÷ 2000 = 0.20 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "36",
+      "source": "e4ee1b28-879b-4f05-85f9-db93f5672a45",
+      "topic": "1.1 Resultant Force",
+      "question": "The diagram shows two tugboats pulling a ferry, each with a force of 300 N. The tugboats move closer together so that each rope makes 20° with the dotted line.\n\nWhat is the new resultant force on the ferry from the two pulls?",
+      "choices": [
+        "600 N",
+        "564 N",
+        "205 N",
+        "282 N"
+      ],
+      "answer": "B",
+      "explanation": "Resultant = 2 × 300 cos 20° = 564 N. A smaller angle between the two pulls gives a larger resultant.",
+      "diagram": true
+    },
+    {
+      "id": "37",
+      "source": "9b0732cf-f549-4eba-bd03-2b4368137463",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows a box being pulled by a force of 120 N on a rough surface.\n\nWhat is the horizontal component of the 120 N force?",
+      "choices": [
+        "120.0 N",
+        "68.8 N",
+        "98.3 N",
+        "84.0 N"
+      ],
+      "answer": "C",
+      "explanation": "Horizontal component = 120 cos 35° = 98.3 N.",
+      "diagram": true
+    },
+    {
+      "id": "38",
+      "source": "9b0732cf-f549-4eba-bd03-2b4368137463",
+      "topic": "1.1 Resultant Force",
+      "question": "The diagram shows a box being pulled by a force of 120 N on a rough surface, where the friction is 20 N.\n\nWhat is the resultant horizontal force on the box?",
+      "choices": [
+        "78.3 N",
+        "100.0 N",
+        "118.3 N",
+        "48.8 N"
+      ],
+      "answer": "A",
+      "explanation": "Horizontal pull = 120 cos 35° = 98.3 N. Resultant = 98.3 − 20 = 78.3 N.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "c61a8869-9e76-4572-8f9e-67eaa2892f0f",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a picture hanging at rest from a nail by a string. The tension, T, in each half of the string is 12 N.\n\nWhat is the weight, W, of the picture?",
+      "choices": [
+        "6.9 N",
+        "24.0 N",
+        "19.7 N",
+        "13.8 N"
+      ],
+      "answer": "D",
+      "explanation": "The vertical components of the two tensions hold up the weight: W = 2T sin 35° = 2 × 12 × 0.574 = 13.8 N.",
+      "diagram": true
+    },
+    {
+      "id": "40",
+      "source": "c61a8869-9e76-4572-8f9e-67eaa2892f0f",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a picture hanging at rest from a nail by a string.\n\nWhich statement about the horizontal components of the two tensions is correct?",
+      "choices": [
+        "They add up to give the weight of the picture, W",
+        "They are both zero because the picture is at rest",
+        "They both act to the left, towards the same side",
+        "They are equal in size and opposite, so they cancel"
+      ],
+      "answer": "D",
+      "explanation": "Each tension has a horizontal component of T cos 35°. One points left and the other right, so their resultant is zero.",
+      "diagram": true
+    },
+    {
+      "id": "41",
+      "source": "c61a8869-9e76-4572-8f9e-67eaa2892f0f",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a picture hanging at rest from a nail. The string is replaced by a shorter one, so the angle between each half of the string and the top of the frame is less than 35°.\n\nWhat happens to the tension, T?",
+      "choices": [
+        "It increases",
+        "It stays the same",
+        "It becomes equal to W",
+        "It decreases"
+      ],
+      "answer": "A",
+      "explanation": "2T sin θ = W. When θ is smaller, sin θ is smaller, so T must be larger to hold the same weight. A shorter string is more likely to snap.",
+      "diagram": true
+    },
+    {
+      "id": "42",
+      "source": "35730dd2-b14a-43bf-8907-1de3e58accdc",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a stationary object of weight 150 N hung from two walls by ropes with tensions T₁ and T₂.\n\nWhat is the tension T₂?",
+      "choices": [
+        "233.4 N",
+        "125.9 N",
+        "114.9 N",
+        "178.8 N"
+      ],
+      "answer": "D",
+      "explanation": "Vertically: T₁ sin 40° = 150, so T₁ = 233.4 N. Horizontally: T₂ = T₁ cos 40° = 233.4 × 0.766 = 178.8 N.",
+      "diagram": true
+    },
+    {
+      "id": "43",
+      "source": "35730dd2-b14a-43bf-8907-1de3e58accdc",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a stationary object of weight W hung from two walls by ropes with tensions T₁ and T₂.\n\nWhich equation is correct?",
+      "choices": [
+        "T₂ sin 40° = W",
+        "T₁ sin 40° = W",
+        "T₁ + T₂ = W",
+        "T₁ cos 40° = W"
+      ],
+      "answer": "B",
+      "explanation": "T₂ is horizontal, so only the vertical component of T₁ can hold up the weight: T₁ sin 40° = W.",
+      "diagram": true
+    },
+    {
+      "id": "44",
+      "source": "35730dd2-b14a-43bf-8907-1de3e58accdc",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a stationary object hung from two walls by ropes with tensions T₁ and T₂. The object is changed to one of weight 90 N.\n\nWhat is the tension T₁?",
+      "choices": [
+        "117.5 N",
+        "57.9 N",
+        "140.0 N",
+        "107.3 N"
+      ],
+      "answer": "C",
+      "explanation": "T₁ sin 40° = 90, so T₁ = 90 ÷ sin 40° = 90 ÷ 0.643 = 140.0 N.",
+      "diagram": true
+    },
+    {
+      "id": "45",
+      "source": "9e2aa9c6-8da5-4232-9b4a-5387683bf1f8",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a 6 kg load hanging from a smooth pulley, with a force pulling down on the other end of the rope.\n\nWhat pulling force would lift the load at a constant velocity instead? (g = 9.81 m s⁻²)",
+      "choices": [
+        "100.0 N",
+        "41.1 N",
+        "58.9 N",
+        "6.0 N"
+      ],
+      "answer": "C",
+      "explanation": "At constant velocity the resultant force is zero, so the pull equals the weight: 6 × 9.81 = 58.9 N.",
+      "diagram": true
+    },
+    {
+      "id": "46",
+      "source": "9e2aa9c6-8da5-4232-9b4a-5387683bf1f8",
+      "topic": "1.1 Resultant Force",
+      "question": "The diagram shows a load hanging from a smooth pulley and a force of 100 N applied to lift it. The load has a mass of 8 kg.\n\nWhat is the acceleration of the load? (g = 9.81 m s⁻²)",
+      "choices": [
+        "2.69 m s⁻²",
+        "9.81 m s⁻²",
+        "22.31 m s⁻²",
+        "12.50 m s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "Weight = 8 × 9.81 = 78.48 N. Resultant = 100 − 78.48 = 21.52 N. a = 21.52 ÷ 8 = 2.69 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "47",
+      "source": "9e2aa9c6-8da5-4232-9b4a-5387683bf1f8",
+      "topic": "1.1 Resultant Force",
+      "question": "The diagram shows a 6 kg load hanging from a smooth pulley and a force of 100 N applied to lift it.\n\nWhat is the resultant force on the load? (g = 9.81 m s⁻²)",
+      "choices": [
+        "158.9 N upwards",
+        "41.1 N upwards",
+        "100.0 N upwards",
+        "58.9 N downwards"
+      ],
+      "answer": "B",
+      "explanation": "Tension pulls up with 100 N and the weight pulls down with 6 × 9.81 = 58.9 N. Resultant = 100 − 58.9 = 41.1 N upwards.",
+      "diagram": true
+    },
+    {
+      "id": "48",
+      "source": "b0074dfd-966f-45ec-82ad-a111dad2e7c2",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows two cables, JK and KL, holding a light flag pole, KM, upright. Each cable has a tension of 500 N.\n\nWhat is the resultant horizontal force of the two cables on the pole?",
+      "choices": [
+        "866 N",
+        "250 N",
+        "500 N",
+        "0 N"
+      ],
+      "answer": "D",
+      "explanation": "Each cable pulls sideways with 500 cos 60° = 250 N, one to the left and one to the right, so they cancel. This keeps the pole upright.",
+      "diagram": true
+    },
+    {
+      "id": "49",
+      "source": "b0074dfd-966f-45ec-82ad-a111dad2e7c2",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows two cables, JK and KL, holding a light flag pole, KM, upright. The tension in each cable is raised to 800 N.\n\nWhat is the total downward force of the cables on the pole?",
+      "choices": [
+        "1600 N",
+        "800 N",
+        "1386 N",
+        "693 N"
+      ],
+      "answer": "C",
+      "explanation": "Each cable pulls down with 800 sin 60° = 692.8 N. Total = 2 × 692.8 = 1386 N.",
+      "diagram": true
+    },
+    {
+      "id": "50",
+      "source": "bec9c017-6cbd-48c5-a973-c41f284e4673",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a graph of force against extension for two springs, P and Q.\n\nWhat is the spring constant of spring Q in N m⁻¹?",
+      "choices": [
+        "50 N m⁻¹",
+        "200 N m⁻¹",
+        "2 N m⁻¹",
+        "400 N m⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "For Q, 8 N gives 4 cm = 0.04 m. k = 8 ÷ 0.04 = 200 N m⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "51",
+      "source": "bec9c017-6cbd-48c5-a973-c41f284e4673",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a graph of force against extension for two springs, P and Q.\n\nWhat force stretches spring P by 1.5 cm?",
+      "choices": [
+        "4 N",
+        "3 N",
+        "12 N",
+        "6 N"
+      ],
+      "answer": "D",
+      "explanation": "For P, 8 N gives 2 cm, so k = 4 N cm⁻¹. F = kx = 4 × 1.5 = 6 N.",
+      "diagram": true
+    },
+    {
+      "id": "52",
+      "source": "bec9c017-6cbd-48c5-a973-c41f284e4673",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a graph of force against extension for two springs, P and Q. The two springs are joined in series and a 4 N load is hung from them.\n\nWhat is the total extension?",
+      "choices": [
+        "2 cm",
+        "6 cm",
+        "3 cm",
+        "1 cm"
+      ],
+      "answer": "C",
+      "explanation": "In series each spring carries the full 4 N. From the graph, P stretches 1 cm and Q stretches 2 cm: total 3 cm.",
+      "diagram": true
+    },
+    {
+      "id": "53",
+      "source": "bec9c017-6cbd-48c5-a973-c41f284e4673",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a graph of force against extension for two springs, P and Q.\n\nHow much elastic potential energy is stored in spring P when it is stretched by 2 cm?",
+      "choices": [
+        "0.08 J",
+        "0.16 J",
+        "8 J",
+        "16 J"
+      ],
+      "answer": "A",
+      "explanation": "At 2 cm the force on P is 8 N. Energy = ½Fx = ½ × 8 × 0.02 = 0.08 J.",
+      "diagram": true
+    },
+    {
+      "id": "54",
+      "source": "f6cb0704-6a3c-4721-adba-882681664d35",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a table of results from an experiment in which loads are hung on a spring.\n\nWhat is the spring constant of the spring?",
+      "choices": [
+        "300 N cm⁻¹",
+        "150 N cm⁻¹",
+        "100 N cm⁻¹",
+        "0.01 N cm⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "k = F ÷ x = 100 ÷ 1.0 = 100 N cm⁻¹. Every row gives the same value, e.g. 300 ÷ 3.0 = 100.",
+      "diagram": true
+    },
+    {
+      "id": "55",
+      "source": "f6cb0704-6a3c-4721-adba-882681664d35",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a table of results from an experiment in which loads are hung on a spring.\n\nWhat extension would a load of weight 225 N give?",
+      "choices": [
+        "2.25 cm",
+        "2.50 cm",
+        "2.20 cm",
+        "22.5 cm"
+      ],
+      "answer": "A",
+      "explanation": "The extension is directly proportional to the load: each 100 N gives 1.0 cm, so 225 N gives 2.25 cm.",
+      "diagram": true
+    },
+    {
+      "id": "56",
+      "source": "f6cb0704-6a3c-4721-adba-882681664d35",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a table of results for a spring. The original length of the spring is 10.0 cm.\n\nWhat is the length of the spring when the load is 300 N?",
+      "choices": [
+        "3.0 cm",
+        "30.0 cm",
+        "13.0 cm",
+        "7.0 cm"
+      ],
+      "answer": "C",
+      "explanation": "Length = original length + extension = 10.0 + 3.0 = 13.0 cm.",
+      "diagram": true
+    },
+    {
+      "id": "57",
+      "source": "f6cb0704-6a3c-4721-adba-882681664d35",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a table of results from an experiment in which loads are hung on a spring.\n\nWhat is the manipulated variable in this experiment?",
+      "choices": [
+        "Material of the spring",
+        "Weight of the load",
+        "Original length of the spring",
+        "Extension of the spring"
+      ],
+      "answer": "B",
+      "explanation": "The experimenter chooses and changes the load, so it is the manipulated variable. The extension responds to it.",
+      "diagram": true
+    },
+    {
+      "id": "58",
+      "source": "280b95b2-5887-41c9-b863-05ec1f6ddf6f",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows a toy truck of mass 2.0 kg on an inclined plane.\n\nWhat is the component of its weight perpendicular to the plane? (g = 9.81 m s⁻²)",
+      "choices": [
+        "11.3 N",
+        "19.6 N",
+        "9.8 N",
+        "17.0 N"
+      ],
+      "answer": "D",
+      "explanation": "Perpendicular component = mg cos 30° = 2.0 × 9.81 × 0.866 = 17.0 N.",
+      "diagram": true
+    },
+    {
+      "id": "59",
+      "source": "280b95b2-5887-41c9-b863-05ec1f6ddf6f",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows a toy truck on an inclined plane. The plane is smooth and the truck is released.\n\nWhat is its acceleration down the plane? (g = 9.81 m s⁻²)",
+      "choices": [
+        "4.91 m s⁻²",
+        "8.50 m s⁻²",
+        "9.81 m s⁻²",
+        "2.45 m s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "With no friction, the resultant force is mg sin 30°, so a = g sin 30° = 9.81 × 0.5 = 4.91 m s⁻². The mass cancels out.",
+      "diagram": true
+    },
+    {
+      "id": "60",
+      "source": "280b95b2-5887-41c9-b863-05ec1f6ddf6f",
+      "topic": "1.1 Resultant Force",
+      "question": "The diagram shows a toy truck of mass 2.0 kg rolling down an inclined plane against a frictional force of 3.81 N.\n\nWhat is its acceleration? (g = 9.81 m s⁻²)",
+      "choices": [
+        "3.00 m s⁻²",
+        "6.81 m s⁻²",
+        "1.91 m s⁻²",
+        "4.91 m s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "Force down the plane = 2.0 × 9.81 × sin 30° = 9.81 N. Resultant = 9.81 − 3.81 = 6.00 N. a = 6.00 ÷ 2.0 = 3.00 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "61",
+      "source": "1a444475-998e-45ca-91e9-a701c0a71812",
+      "topic": "1.2 Resolution of Forces",
+      "question": "The diagram shows a worker mopping the floor. She pushes along the mop handle with a force of 60 N.\n\nWhat is the vertical component of her push?",
+      "choices": [
+        "46.0 N",
+        "38.6 N",
+        "60.0 N",
+        "71.5 N"
+      ],
+      "answer": "A",
+      "explanation": "The handle makes 50° with the horizontal, so the vertical component = 60 sin 50° = 46.0 N. It presses the mop onto the floor.",
+      "diagram": true
+    },
+    {
+      "id": "62",
+      "source": "0291723e-5005-400f-b30a-85502e69c40e",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a graph of force, F, against extension, x, for a spring. The shaded area has a value of 0.5 J.\n\nWhat is the force when the extension is 5 cm?",
+      "choices": [
+        "5 N",
+        "40 N",
+        "10 N",
+        "20 N"
+      ],
+      "answer": "D",
+      "explanation": "Area = ½Fx, so 0.5 = ½ × F × 0.05. F = (2 × 0.5) ÷ 0.05 = 20 N.",
+      "diagram": true
+    },
+    {
+      "id": "63",
+      "source": "0291723e-5005-400f-b30a-85502e69c40e",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a graph of force, F, against extension, x, for a spring. A force of 12 N gives the extension of 5 cm.\n\nWhat is the work done to stretch the spring by 5 cm?",
+      "choices": [
+        "60 J",
+        "30 J",
+        "0.60 J",
+        "0.30 J"
+      ],
+      "answer": "D",
+      "explanation": "Work done = shaded area = ½Fx = ½ × 12 × 0.05 = 0.30 J. The force grows from 0 to 12 N, so the average force is 6 N.",
+      "diagram": true
+    },
+    {
+      "id": "64",
+      "source": "4050c62a-e36f-43ad-8b95-6bca90aeffc4",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a flower pot hanging from a pole by two strings. The pot has a mass of 2.0 kg.\n\nWhat is the tension, T, in each string? (g = 9.81 m s⁻²)",
+      "choices": [
+        "8.89 N",
+        "10.82 N",
+        "23.21 N",
+        "21.65 N"
+      ],
+      "answer": "B",
+      "explanation": "Weight = 2.0 × 9.81 = 19.62 N. 2T sin 65° = 19.62, so T = 19.62 ÷ (2 × 0.906) = 10.82 N.",
+      "diagram": true
+    },
+    {
+      "id": "65",
+      "source": "4050c62a-e36f-43ad-8b95-6bca90aeffc4",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a flower pot hanging from a pole by two strings. Each string breaks if its tension goes above 15 N.\n\nWhat is the heaviest pot the strings can hold?",
+      "choices": [
+        "27.19 N",
+        "30.00 N",
+        "13.59 N",
+        "12.68 N"
+      ],
+      "answer": "A",
+      "explanation": "Largest weight = 2T sin 65° = 2 × 15 × 0.906 = 27.19 N.",
+      "diagram": true
+    },
+    {
+      "id": "66",
+      "source": "d1dbc9e8-8400-4533-9fb9-cbe77599d4ae",
+      "topic": "1.1 Resultant Force",
+      "question": "The diagram shows a box of mass 5 kg being pulled with a force, F, against a frictional force of 6 N. The force F is 30 N.\n\nWhat is the acceleration of the box?",
+      "choices": [
+        "3.19 m s⁻²",
+        "2.89 m s⁻²",
+        "4.39 m s⁻²",
+        "4.80 m s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "Horizontal pull = 30 cos 43° = 21.94 N. Resultant = 21.94 − 6 = 15.94 N. a = 15.94 ÷ 5 = 3.19 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "67",
+      "source": "d1dbc9e8-8400-4533-9fb9-cbe77599d4ae",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a box of mass 5 kg being pulled with a force, F, against a frictional force of 6 N.\n\nWhat value of F keeps the box moving at a constant velocity?",
+      "choices": [
+        "8.20 N",
+        "6.00 N",
+        "8.80 N",
+        "4.39 N"
+      ],
+      "answer": "A",
+      "explanation": "At constant velocity the horizontal forces balance: F cos 43° = 6, so F = 6 ÷ 0.731 = 8.20 N.",
+      "diagram": true
+    },
+    {
+      "id": "68",
+      "source": "3e7a4fa5-7f9e-45ea-a319-d5ef46c049df",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a flower pot hanging from two strings in equilibrium. The weight, W, is 12 N and the angle θ is 50°.\n\nWhat is the tension, T?",
+      "choices": [
+        "15.7 N",
+        "14.3 N",
+        "18.7 N",
+        "9.2 N"
+      ],
+      "answer": "A",
+      "explanation": "Only T has a vertical component: T sin 50° = 12, so T = 12 ÷ 0.766 = 15.7 N.",
+      "diagram": true
+    },
+    {
+      "id": "69",
+      "source": "3e7a4fa5-7f9e-45ea-a319-d5ef46c049df",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "The diagram shows a flower pot hanging from two strings in equilibrium. The weight, W, is 12 N and the angle θ is 50°.\n\nWhat is the force F in the horizontal string?",
+      "choices": [
+        "15.7 N",
+        "14.3 N",
+        "10.1 N",
+        "7.7 N"
+      ],
+      "answer": "C",
+      "explanation": "T sin 50° = 12 and T cos 50° = F, so F = 12 ÷ tan 50° = 12 ÷ 1.192 = 10.1 N.",
+      "diagram": true
+    },
+    {
+      "id": "70",
+      "source": "d8c7a134-e829-424f-9f60-a138870dca5e",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a graph of extension, x, against force, F, for springs P and Q.\n\nWhich spring has the larger spring constant?",
+      "choices": [
+        "P, because it extends more for the same force",
+        "Q, because it extends less for the same force",
+        "P, because its line has the steeper gradient",
+        "Q, because its line reaches a larger force"
+      ],
+      "answer": "B",
+      "explanation": "k = F ÷ x. For the same force Q has the smaller extension, so Q has the larger spring constant. Here a steeper line means a softer spring.",
+      "diagram": true
+    },
+    {
+      "id": "71",
+      "source": "d8c7a134-e829-424f-9f60-a138870dca5e",
+      "topic": "1.4 Elasticity",
+      "question": "The diagram shows a graph of extension, x, against force, F, for springs P and Q.\n\nWhat does the gradient of each line represent?",
+      "choices": [
+        "The elastic potential energy",
+        "The spring constant",
+        "1 ÷ spring constant",
+        "The elastic limit"
+      ],
+      "answer": "C",
+      "explanation": "Gradient = x ÷ F. Since k = F ÷ x, the gradient of this graph is 1 ÷ k.",
+      "diagram": true
+    },
+    {
+      "id": "72",
+      "source": "f9f77b1a-3366-4731-8b16-1a2cd8170068",
+      "topic": "1.1 Resultant Force",
+      "question": "Which statement about a resultant force is correct?",
+      "choices": [
+        "It is always the largest of the forces that are acting on the object",
+        "It is found by adding the sizes of the forces and ignoring direction",
+        "It is the force that acts on an object only when the object is at rest",
+        "It is the single force that has the same effect as all the forces acting together"
+      ],
+      "answer": "D",
+      "explanation": "A resultant force is one force that replaces all the others. Forces are vectors, so directions must be taken into account when adding them.",
+      "diagram": false
+    },
+    {
+      "id": "73",
+      "source": "9e62c05c-1b5c-4992-ac4c-ecc77387e7ed",
+      "topic": "1.1 Resultant Force",
+      "question": "Two forces of 5 N and 12 N act on an object at right angles to each other. What is the magnitude of the resultant force?",
+      "choices": [
+        "17 N",
+        "60 N",
+        "13 N",
+        "7 N"
+      ],
+      "answer": "C",
+      "explanation": "For perpendicular forces use Pythagoras' theorem: F = √(5² + 12²) = √169 = 13 N.",
+      "diagram": false
+    },
+    {
+      "id": "74",
+      "source": "ae90806c-d075-4d31-aba6-037160226434",
+      "topic": "1.1 Resultant Force",
+      "question": "A force of 30 N acts towards the east and a force of 40 N acts towards the north on the same object. What angle does the resultant force make with the east direction?",
+      "choices": [
+        "45.0°",
+        "48.6°",
+        "53.1°",
+        "36.9°"
+      ],
+      "answer": "C",
+      "explanation": "tan θ = 40 ÷ 30 = 1.333, so θ = 53.1° from the east. The resultant leans towards the bigger force.",
+      "diagram": false
+    },
+    {
+      "id": "75",
+      "source": "9e2aa9c6-8da5-4232-9b4a-5387683bf1f8",
+      "topic": "1.1 Resultant Force",
+      "question": "A girl of mass 60 kg stands on a weighing scale in a lift. The lift accelerates upwards at 2 m s⁻². What is the reading of the scale? (g = 9.81 m s⁻²)",
+      "choices": [
+        "469 N",
+        "709 N",
+        "589 N",
+        "120 N"
+      ],
+      "answer": "B",
+      "explanation": "R − mg = ma, so R = m(g + a) = 60 × (9.81 + 2) = 709 N. The reading is more than her weight of 589 N.",
+      "diagram": false
+    },
+    {
+      "id": "76",
+      "source": "9e2aa9c6-8da5-4232-9b4a-5387683bf1f8",
+      "topic": "1.1 Resultant Force",
+      "question": "A boy of mass 50 kg stands on a weighing scale in a lift. The lift accelerates downwards at 1.5 m s⁻². What is the reading of the scale? (g = 9.81 m s⁻²)",
+      "choices": [
+        "75 N",
+        "566 N",
+        "491 N",
+        "416 N"
+      ],
+      "answer": "D",
+      "explanation": "mg − R = ma, so R = m(g − a) = 50 × (9.81 − 1.5) = 416 N. The reading is less than his weight of 491 N.",
+      "diagram": false
+    },
+    {
+      "id": "77",
+      "source": "9e2aa9c6-8da5-4232-9b4a-5387683bf1f8",
+      "topic": "1.1 Resultant Force",
+      "question": "Two loads of mass 3 kg and 2 kg are joined by a light string that passes over a smooth pulley, and both hang freely. What is the acceleration of the loads when they are released? (g = 9.81 m s⁻²)",
+      "choices": [
+        "5.89 m s⁻²",
+        "4.91 m s⁻²",
+        "9.81 m s⁻²",
+        "1.96 m s⁻²"
+      ],
+      "answer": "D",
+      "explanation": "Resultant force = (3 − 2) × 9.81 = 9.81 N and it moves a total mass of 5 kg: a = 9.81 ÷ 5 = 1.96 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "78",
+      "source": "9e2aa9c6-8da5-4232-9b4a-5387683bf1f8",
+      "topic": "1.1 Resultant Force",
+      "question": "Two loads of mass 3 kg and 2 kg hang from a light string over a smooth pulley and move with an acceleration of 1.96 m s⁻². What is the tension in the string? (g = 9.81 m s⁻²)",
+      "choices": [
+        "23.5 N",
+        "49.1 N",
+        "19.6 N",
+        "29.4 N"
+      ],
+      "answer": "A",
+      "explanation": "For the 2 kg load moving up: T − mg = ma, so T = 2 × (9.81 + 1.96) = 23.5 N. It lies between the two weights.",
+      "diagram": false
+    },
+    {
+      "id": "79",
+      "source": "d309a32d-d109-437f-b15e-193b10b0e64e",
+      "topic": "1.1 Resultant Force",
+      "question": "A skydiver falls at a steady terminal velocity before opening her parachute. Which statement about the forces on her is correct?",
+      "choices": [
+        "Air resistance is equal to her weight",
+        "There is no force acting on her at all",
+        "Air resistance is less than her weight",
+        "Air resistance is greater than her weight"
+      ],
+      "answer": "A",
+      "explanation": "A steady velocity means zero acceleration and zero resultant force, so the upward air resistance equals her weight.",
+      "diagram": false
+    },
+    {
+      "id": "80",
+      "source": "992c3ecc-fae4-48c8-a81b-162a604ea101",
+      "topic": "1.1 Resultant Force",
+      "question": "A car of mass 1200 kg has an engine thrust of 3000 N. The total resistance to its motion is 600 N. What is its acceleration?",
+      "choices": [
+        "2.0 m s⁻²",
+        "0.5 m s⁻²",
+        "3.0 m s⁻²",
+        "2.5 m s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "Resultant force = 3000 − 600 = 2400 N. a = F ÷ m = 2400 ÷ 1200 = 2.0 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "81",
+      "source": "37cef39a-f460-43c8-9817-5c74023e8ac3",
+      "topic": "1.1 Resultant Force",
+      "question": "A model rocket of mass 500 kg is launched vertically with a thrust of 8000 N. What is its acceleration at lift-off? (g = 9.81 m s⁻²)",
+      "choices": [
+        "16.00 m s⁻²",
+        "9.81 m s⁻²",
+        "6.19 m s⁻²",
+        "25.81 m s⁻²"
+      ],
+      "answer": "C",
+      "explanation": "Weight = 500 × 9.81 = 4905 N. Resultant = 8000 − 4905 = 3095 N upwards. a = 3095 ÷ 500 = 6.19 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "82",
+      "source": "c4db5b91-a8f9-47d3-b15f-f8140c8177ae",
+      "topic": "1.1 Resultant Force",
+      "question": "Two forces of 8 N and 3 N act on an object. The angle between them can be changed. Which value cannot be the magnitude of their resultant?",
+      "choices": [
+        "11 N",
+        "5 N",
+        "8 N",
+        "12 N"
+      ],
+      "answer": "D",
+      "explanation": "The resultant is largest when they act the same way (8 + 3 = 11 N) and smallest when opposite (8 − 3 = 5 N). 12 N is outside this range.",
+      "diagram": false
+    },
+    {
+      "id": "83",
+      "source": "9e62c05c-1b5c-4992-ac4c-ecc77387e7ed",
+      "topic": "1.1 Resultant Force",
+      "question": "A student uses the triangle of forces method to add two forces, P and Q. How should the resultant be drawn?",
+      "choices": [
+        "From the tail of P to the head of Q, after Q is drawn from the head of P",
+        "From the tail of P to the tail of Q, after both are drawn head to head",
+        "From the head of Q back to the tail of P, after Q is drawn from the head of P",
+        "From the head of P to the head of Q, after both are drawn from one point"
+      ],
+      "answer": "A",
+      "explanation": "In the triangle method the forces are drawn one after another, tail to head. The resultant goes from the start of the first to the end of the second.",
+      "diagram": false
+    },
+    {
+      "id": "84",
+      "source": "31ed19e2-3e87-44e5-9d8c-f711f0993d2b",
+      "topic": "1.1 Resultant Force",
+      "question": "A student draws a parallelogram of forces using a scale of 1 cm : 5 N. The diagonal from the point where the two forces act measures 7.2 cm. What is the resultant force?",
+      "choices": [
+        "36 N",
+        "12.2 N",
+        "1.4 N",
+        "72 N"
+      ],
+      "answer": "A",
+      "explanation": "Resultant = length of diagonal × scale = 7.2 × 5 = 36 N.",
+      "diagram": false
+    },
+    {
+      "id": "85",
+      "source": "589a9d27-0df3-4485-9513-21c24946f60f",
+      "topic": "1.1 Resultant Force",
+      "question": "Two ropes pull on a boat, each with a force of 50 N. The angle between the ropes is 120°. What is the resultant force on the boat?",
+      "choices": [
+        "100 N",
+        "25 N",
+        "87 N",
+        "50 N"
+      ],
+      "answer": "D",
+      "explanation": "Each rope is 60° from the line between them: resultant = 2 × 50 cos 60° = 50 N.",
+      "diagram": false
+    },
+    {
+      "id": "86",
+      "source": "aa092aa4-ab12-4e0a-a5f7-523d58e26c2e",
+      "topic": "1.1 Resultant Force",
+      "question": "In which situation is the resultant force on the object not zero?",
+      "choices": [
+        "A lift moving upwards at a steady speed",
+        "A durian falling from a tree and speeding up",
+        "A book lying at rest on a library shelf",
+        "A raindrop falling at its terminal velocity"
+      ],
+      "answer": "B",
+      "explanation": "An object that is speeding up has an acceleration, so there must be a resultant force on it. The others are at rest or at constant velocity.",
+      "diagram": false
+    },
+    {
+      "id": "87",
+      "source": "8b3cb044-0f9c-4598-9546-c2dbd5a50960",
+      "topic": "1.2 Resolution of Forces",
+      "question": "A kite string pulls on a boy's hand with a force of 50 N at 30° above the horizontal. What is the vertical component of this force?",
+      "choices": [
+        "25.0 N",
+        "28.9 N",
+        "43.3 N",
+        "50.0 N"
+      ],
+      "answer": "A",
+      "explanation": "Vertical component = F sin θ = 50 × sin 30° = 25.0 N.",
+      "diagram": false
+    },
+    {
+      "id": "88",
+      "source": "8b3cb044-0f9c-4598-9546-c2dbd5a50960",
+      "topic": "1.2 Resolution of Forces",
+      "question": "A force has a horizontal component of 6 N and a vertical component of 8 N. What is the magnitude of the force?",
+      "choices": [
+        "14 N",
+        "10 N",
+        "2 N",
+        "48 N"
+      ],
+      "answer": "B",
+      "explanation": "The components are perpendicular, so F = √(6² + 8²) = √100 = 10 N.",
+      "diagram": false
+    },
+    {
+      "id": "89",
+      "source": "54225a16-92c7-455c-9d72-1f2f08c8b540",
+      "topic": "1.2 Resolution of Forces",
+      "question": "A heavy roller is easier to pull along the ground with a slanted handle than to push with the same force. Why?",
+      "choices": [
+        "The horizontal component of the pull is larger than that of the push",
+        "The weight of the roller becomes smaller when it is being pulled",
+        "The downward component of the pull increases the forward force",
+        "The upward component of the pull reduces the force pressing on the ground"
+      ],
+      "answer": "D",
+      "explanation": "A pull along a slanted handle has an upward component, so the roller presses less on the ground and friction is smaller. A push presses it down harder.",
+      "diagram": false
+    },
+    {
+      "id": "90",
+      "source": "d6dda4f1-fa71-4e45-9b69-c551f60dc919",
+      "topic": "1.2 Resolution of Forces",
+      "question": "A crate rests on a ramp. The angle of the ramp is slowly increased. What happens to the components of the crate's weight?",
+      "choices": [
+        "Parallel component increases, perpendicular one decreases",
+        "Parallel component decreases, perpendicular one increases",
+        "Both of the components become smaller",
+        "Both of the components become larger"
+      ],
+      "answer": "A",
+      "explanation": "Parallel component = W sin θ and perpendicular component = W cos θ. As θ increases, sin θ rises and cos θ falls.",
+      "diagram": false
+    },
+    {
+      "id": "91",
+      "source": "d6dda4f1-fa71-4e45-9b69-c551f60dc919",
+      "topic": "1.2 Resolution of Forces",
+      "question": "A box of mass 4 kg slides down a slope inclined at 25° to the horizontal. The frictional force is 6 N. What is its acceleration? (g = 9.81 m s⁻²)",
+      "choices": [
+        "4.15 m s⁻²",
+        "2.65 m s⁻²",
+        "7.39 m s⁻²",
+        "5.65 m s⁻²"
+      ],
+      "answer": "B",
+      "explanation": "Force down the slope = 4 × 9.81 × sin 25° = 16.58 N. Resultant = 16.58 − 6 = 10.58 N. a = 10.58 ÷ 4 = 2.65 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "92",
+      "source": "af24eb1f-6941-4c6f-98e7-cf4528539f5d",
+      "topic": "1.2 Resolution of Forces",
+      "question": "A bag of weight 40 N rests on a rough ramp inclined at 20° to the horizontal. What is the frictional force on the bag?",
+      "choices": [
+        "13.7 N",
+        "37.6 N",
+        "14.6 N",
+        "40.0 N"
+      ],
+      "answer": "A",
+      "explanation": "The bag is at rest, so friction balances the component of weight down the ramp: 40 sin 20° = 13.7 N.",
+      "diagram": false
+    },
+    {
+      "id": "93",
+      "source": "f4e4c57d-9f8e-4785-b92c-3fc1819d37d1",
+      "topic": "1.2 Resolution of Forces",
+      "question": "A car of mass 1000 kg is parked on a hill inclined at 10° to the horizontal. What force along the hill must the brakes provide to stop it rolling down? (g = 9.81 m s⁻²)",
+      "choices": [
+        "9661 N",
+        "1703 N",
+        "1730 N",
+        "9810 N"
+      ],
+      "answer": "B",
+      "explanation": "The brakes must balance the component of the weight down the hill: mg sin 10° = 1000 × 9.81 × 0.1736 = 1703 N.",
+      "diagram": false
+    },
+    {
+      "id": "94",
+      "source": "b7000574-89ab-49e3-b757-934b63fc6f0a",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "What is meant by forces in equilibrium?",
+      "choices": [
+        "The forces acting on an object make it accelerate steadily",
+        "The forces acting on an object give a zero resultant force",
+        "The forces acting on an object are all equal in magnitude",
+        "The forces acting on an object all act in one direction"
+      ],
+      "answer": "B",
+      "explanation": "Forces are in equilibrium when their resultant is zero. The object then stays at rest or keeps moving at a constant velocity.",
+      "diagram": false
+    },
+    {
+      "id": "95",
+      "source": "43bc43ab-227c-4c60-8d07-a28a23a2a34c",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "Forces of 3 N towards the east and 4 N towards the north act on a ring. A third force keeps the ring in equilibrium. What is the third force?",
+      "choices": [
+        "1 N, in the same direction as the bigger of the two forces",
+        "7 N, opposite in direction to the resultant of the two forces",
+        "5 N, opposite in direction to the resultant of the two forces",
+        "5 N, in the same direction as the resultant of the two forces"
+      ],
+      "answer": "C",
+      "explanation": "The resultant of 3 N and 4 N at right angles is √(3² + 4²) = 5 N. The third force must be equal and opposite to it.",
+      "diagram": false
+    },
+    {
+      "id": "96",
+      "source": "073ce7d3-c5d3-49d9-be0b-201974796a4e",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "A lamp of weight 20 N hangs at rest from two strings. Each string makes an angle of 45° with the vertical. What is the tension in each string?",
+      "choices": [
+        "20.0 N",
+        "28.3 N",
+        "10.0 N",
+        "14.1 N"
+      ],
+      "answer": "D",
+      "explanation": "The vertical components hold the weight: 2T cos 45° = 20, so T = 20 ÷ (2 × 0.707) = 14.1 N.",
+      "diagram": false
+    },
+    {
+      "id": "97",
+      "source": "e735f61e-7eb5-4816-a57d-b26b646d6cc4",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "Three forces, P, Q and R, act on a point and are in equilibrium. Which statement is correct?",
+      "choices": [
+        "The resultant of P and Q is equal to R and acts the same way",
+        "The resultant of P and Q is equal and opposite to R",
+        "The three forces must all act along one straight line",
+        "The three forces must all be equal in magnitude"
+      ],
+      "answer": "B",
+      "explanation": "For the total to be zero, any one force must cancel the resultant of the other two: equal in size and opposite in direction.",
+      "diagram": false
+    },
+    {
+      "id": "98",
+      "source": "43bc43ab-227c-4c60-8d07-a28a23a2a34c",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "Three forces act on a small ring. Which set of magnitudes can be in equilibrium?",
+      "choices": [
+        "4 N, 6 N and 9 N",
+        "2 N, 3 N and 8 N",
+        "1 N, 4 N and 7 N",
+        "5 N, 7 N and 15 N"
+      ],
+      "answer": "A",
+      "explanation": "The forces must be able to form a closed triangle, so the largest cannot be more than the sum of the other two. Only 4 + 6 = 10 is at least 9.",
+      "diagram": false
+    },
+    {
+      "id": "99",
+      "source": "c61a8869-9e76-4572-8f9e-67eaa2892f0f",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "A traffic light of weight 300 N hangs at rest from the middle of a cable. Each half of the cable makes an angle of 10° with the horizontal. What is the tension in the cable?",
+      "choices": [
+        "150 N",
+        "1728 N",
+        "152 N",
+        "864 N"
+      ],
+      "answer": "D",
+      "explanation": "2T sin 10° = 300, so T = 300 ÷ (2 × 0.1736) = 864 N. A nearly level cable needs a tension much bigger than the weight.",
+      "diagram": false
+    },
+    {
+      "id": "100",
+      "source": "4b19c42d-3eee-4e66-bd46-cbbc6feb43a5",
+      "topic": "1.3 Forces in Equilibrium",
+      "question": "A heavy lantern hangs from the middle of a rope tied between two poles. However hard the rope is pulled, it can never be made perfectly horizontal. Why?",
+      "choices": [
+        "A horizontal rope has no horizontal component of tension to balance the weight",
+        "The tension in the rope becomes zero when the rope is exactly horizontal",
+        "A horizontal rope has no vertical component of tension to balance the weight",
+        "The weight of the lantern becomes larger when the rope is pulled tighter"
+      ],
+      "answer": "C",
+      "explanation": "The weight acts downwards, so the tension must have an upward component. That is only possible if the rope sags at an angle.",
+      "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "edc0b87f-eab7-4bb8-83a0-f9b5d4b3eaa3",
+      "topic": "1.4 Elasticity",
+      "question": "What is meant by elasticity?",
+      "choices": [
+        "The property of a material that makes it break as soon as a force acts on it",
+        "The property of a material that lets it keep its new shape and size when the force is removed",
+        "The property of a material that lets it return to its original shape and size when the force is removed",
+        "The property of a material that stops it from changing shape when a force acts on it"
+      ],
+      "answer": "C",
+      "explanation": "An elastic material is deformed by a force but goes back to its original shape and size once the force is taken away.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "9cbae8fe-507b-42b1-9102-ee195ea20c45",
+      "topic": "1.4 Elasticity",
+      "question": "A spring stretches by 5 cm when a load of mass 0.4 kg is hung on it. What is its spring constant? (g = 9.81 m s⁻²)",
+      "choices": [
+        "0.785 N m⁻¹",
+        "78.5 N m⁻¹",
+        "19.6 N m⁻¹",
+        "8.0 N m⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "F = 0.4 × 9.81 = 3.924 N and x = 0.05 m. k = F ÷ x = 3.924 ÷ 0.05 = 78.5 N m⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "1601ce6b-d607-40ef-9d93-64c875b67fad",
+      "topic": "1.4 Elasticity",
+      "question": "A spring of spring constant 200 N m⁻¹ is stretched by 10 cm. How much elastic potential energy is stored in it?",
+      "choices": [
+        "20 J",
+        "10 J",
+        "2.0 J",
+        "1.0 J"
+      ],
+      "answer": "D",
+      "explanation": "Eₚ = ½kx² = ½ × 200 × 0.10² = 1.0 J. The extension must be in metres.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "ab4ff7c6-36da-4bd6-890f-3a9300af8b7d",
+      "topic": "1.4 Elasticity",
+      "question": "Two springs are made from the same wire with the same coil diameter, but one is longer than the other. How do they compare?",
+      "choices": [
+        "The longer spring has the lower elastic limit only",
+        "Both springs have the same spring constant",
+        "The longer spring has the smaller spring constant",
+        "The longer spring has the larger spring constant"
+      ],
+      "answer": "C",
+      "explanation": "A longer spring stretches more under the same force, so it is softer: its spring constant is smaller.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "b1e244f3-ce1c-446a-aad2-22907ba6f590",
+      "topic": "1.4 Elasticity",
+      "question": "An engineer wants a stiffer spring made from the same steel wire and of the same length. What should be changed?",
+      "choices": [
+        "Make the diameter of the coils larger",
+        "Make the diameter of the coils smaller",
+        "Hang a lighter load on the spring",
+        "Make the wire of the spring thinner"
+      ],
+      "answer": "B",
+      "explanation": "A spring with a smaller coil diameter is stiffer (larger spring constant). Thinner wire would make it softer, and the load does not change k.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "7fc20362-d314-4eae-8fc4-0325bb14f34b",
+      "topic": "1.4 Elasticity",
+      "question": "Two identical springs, each of spring constant k, are joined in series. What is the spring constant of the combination?",
+      "choices": [
+        "2k",
+        "4k",
+        "k",
+        "k ÷ 2"
+      ],
+      "answer": "D",
+      "explanation": "In series each spring carries the full load and stretches x, so the total extension is 2x for the same force: the constant is halved.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "a76c3c73-436f-4305-becf-93f9e875efe0",
+      "topic": "1.4 Elasticity",
+      "question": "Three identical springs, each of spring constant 30 N m⁻¹, are arranged in parallel and support a load of 9 N. What is the extension of the system?",
+      "choices": [
+        "3.3 cm",
+        "10 cm",
+        "90 cm",
+        "30 cm"
+      ],
+      "answer": "B",
+      "explanation": "Each spring carries 9 ÷ 3 = 3 N. Extension = 3 ÷ 30 = 0.10 m = 10 cm.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "f6cb0704-6a3c-4721-adba-882681664d35",
+      "topic": "1.4 Elasticity",
+      "question": "A spring has an original length of 12 cm. Its length becomes 18 cm when a 3 N load is hung on it. What is its length with a 5 N load, within the elastic limit?",
+      "choices": [
+        "30 cm",
+        "20 cm",
+        "22 cm",
+        "10 cm"
+      ],
+      "answer": "C",
+      "explanation": "3 N gives an extension of 6 cm, so 2 cm per newton. 5 N gives 10 cm, and the length = 12 + 10 = 22 cm.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "1601ce6b-d607-40ef-9d93-64c875b67fad",
+      "topic": "1.4 Elasticity",
+      "question": "A toy gun has a spring of spring constant 500 N m⁻¹ that is compressed by 4 cm. It fires a ball of mass 10 g. What is the speed of the ball as it leaves, if all the energy is transferred?",
+      "choices": [
+        "4.47 m s⁻¹",
+        "80.0 m s⁻¹",
+        "8.94 m s⁻¹",
+        "2.83 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "½kx² = ½mv²: ½ × 500 × 0.04² = 0.4 J. v = √(2 × 0.4 ÷ 0.010) = √80 = 8.94 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "ab4ff7c6-36da-4bd6-890f-3a9300af8b7d",
+      "topic": "1.4 Elasticity",
+      "question": "A spring of spring constant k is cut into two equal halves. What is the spring constant of each half?",
+      "choices": [
+        "k",
+        "k ÷ 2",
+        "2k",
+        "k ÷ 4"
+      ],
+      "answer": "C",
+      "explanation": "Each half has half the coils, so it stretches only half as much under the same force. Its spring constant is doubled.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "23fb76bc-35d5-4ca0-a2be-f92bd07133aa",
+      "topic": "1.4 Elasticity",
+      "question": "Spring A has a spring constant of 2 N cm⁻¹ and spring B has 3 N cm⁻¹. They are joined in series and a 6 N load is hung from them. What is the total extension?",
+      "choices": [
+        "1.2 cm",
+        "6 cm",
+        "2.5 cm",
+        "5 cm"
+      ],
+      "answer": "D",
+      "explanation": "In series each spring carries the full 6 N. A stretches 6 ÷ 2 = 3 cm and B stretches 6 ÷ 3 = 2 cm: total 5 cm.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "264735ad-d318-469e-b5c3-ca0fcd12e667",
+      "topic": "1.4 Elasticity",
+      "question": "In an experiment on Hooke's law, a student hangs slotted weights on a spring and reads a metre rule beside it. Which step makes the extension readings more accurate?",
+      "choices": [
+        "Adding all of the weights quickly before reading",
+        "Reading the rule with the eye level with the pointer",
+        "Measuring from the top of the retort stand each time",
+        "Using a spring that has already been overstretched"
+      ],
+      "answer": "B",
+      "explanation": "Reading at eye level avoids parallax error. An overstretched spring would not obey Hooke's law at all.",
       "diagram": false
     }
   ]
