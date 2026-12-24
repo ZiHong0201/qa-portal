@@ -1491,7 +1491,7 @@
       "id": "100",
       "source": "3e34e5aa-1955-431b-aa85-f22cfe8db9ba",
       "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
-      "question": "The diagram shows an electric circuit with four resistors.\n\nThe battery supplies 6 V. What is the reading of the ammeter?\n\n(Use the letter printed in the diagram. It may not match the letter of the choice.)",
+      "question": "The diagram shows an electric circuit with four resistors.\n\nThe battery supplies 6 V. What is the reading of the ammeter?",
       "choices": [
         "0.5 A",
         "1 A",
@@ -1501,6 +1501,1506 @@
       "answer": "D",
       "explanation": "Each branch is 6 Ω, and two 6 Ω branches in parallel give 3 Ω. I = 6 V ÷ 3 Ω = 2 A.",
       "diagram": true
+    },
+    {
+      "id": "101",
+      "source": "3c5bb84e-011c-4d43-a5e4-addfe78a5470",
+      "topic": "7.1 Electricity",
+      "question": "The diagram shows a simple cell lighting a bulb.\n\nThe lead plate is lifted completely out of the dilute sulphuric acid. What happens?",
+      "choices": [
+        "The bulb stays lit as the zinc is still in the acid",
+        "The bulb gets brighter as less acid is used",
+        "The bulb flashes on and off as the acid moves",
+        "The bulb goes out as the circuit is broken"
+      ],
+      "answer": "D",
+      "explanation": "The current passes through the acid between the two plates. With one plate out of the acid the circuit is incomplete.",
+      "diagram": true
+    },
+    {
+      "id": "102",
+      "source": "3c5bb84e-011c-4d43-a5e4-addfe78a5470",
+      "topic": "7.1 Electricity",
+      "question": "The diagram shows a simple cell lighting a bulb.\n\nWhat is the function of the dilute sulphuric acid?",
+      "choices": [
+        "To stop the current from flowing",
+        "To act as the switch of the circuit",
+        "To act as the electrolyte of the cell",
+        "To keep the metal plates cool"
+      ],
+      "answer": "C",
+      "explanation": "The dilute acid is the electrolyte. It reacts with the plates and lets charges move between them, so the cell produces electricity.",
+      "diagram": true
+    },
+    {
+      "id": "103",
+      "source": "3c5bb84e-011c-4d43-a5e4-addfe78a5470",
+      "topic": "7.1 Electricity",
+      "question": "The diagram shows a simple cell lighting a bulb.\n\nThe bulb is replaced with a small electric motor, which turns. Which energy changes take place now?",
+      "choices": [
+        "Kinetic → electrical → chemical",
+        "Electrical → chemical → light",
+        "Chemical → electrical → kinetic",
+        "Chemical → light → kinetic"
+      ],
+      "answer": "C",
+      "explanation": "The cell changes chemical energy into electrical energy, and the motor changes electrical energy mainly into kinetic energy.",
+      "diagram": true
+    },
+    {
+      "id": "104",
+      "source": "00dac5a8-2fef-456e-83c5-a86e3d6a4a7f",
+      "topic": "7.1 Electricity",
+      "question": "The diagram shows a negatively charged electroscope with a positively charged object, P, held near its metal cap.\n\nThe gold leaf moves closer to the metal plate as P comes nearer. Why?",
+      "choices": [
+        "Electrons move from the leaf up to the cap",
+        "Electrons move from the cap down to the leaf",
+        "Positive charges jump from P to the leaf",
+        "Protons move from the plate up to the cap"
+      ],
+      "answer": "A",
+      "explanation": "The positive object P attracts electrons up to the cap. The leaf and plate have less negative charge, so they repel each other less.",
+      "diagram": true
+    },
+    {
+      "id": "105",
+      "source": "d94e97c4-478d-4811-b0d6-d47b3e717e91",
+      "topic": "7.1 Electricity",
+      "question": "The diagram shows an electric circuit with two meters, P and Q.\n\nAnother dry cell is added in series to the battery, facing the same way. What happens to the readings of P and Q?",
+      "choices": [
+        "Both readings decrease",
+        "Both readings increase",
+        "P increases but Q stays the same",
+        "P decreases but Q increases"
+      ],
+      "answer": "B",
+      "explanation": "A larger voltage pushes a larger current through the lamp. P (ammeter) and Q (voltmeter) both show higher readings.",
+      "diagram": true
+    },
+    {
+      "id": "106",
+      "source": "d1eb4c3a-d38f-4e67-ab40-06bbfadc2679",
+      "topic": "7.1 Electricity",
+      "question": "What are the useful energy changes in a television that is switched on?",
+      "choices": [
+        "Sound energy to light and electrical energy",
+        "Electrical energy to light and sound energy",
+        "Light energy to electrical and sound energy",
+        "Electrical energy to chemical and heat energy"
+      ],
+      "answer": "B",
+      "explanation": "A television uses electrical energy to produce pictures (light) and sound. The heat it gives out is wasted.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "d1eb4c3a-d38f-4e67-ab40-06bbfadc2679",
+      "topic": "7.1 Electricity",
+      "question": "A singer uses a microphone. What energy change takes place in the microphone?",
+      "choices": [
+        "Electrical energy to sound energy",
+        "Sound energy to electrical energy",
+        "Sound energy to light energy",
+        "Kinetic energy to chemical energy"
+      ],
+      "answer": "B",
+      "explanation": "A microphone changes sound into electrical signals. A loudspeaker does the opposite.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "3c5bb84e-011c-4d43-a5e4-addfe78a5470",
+      "topic": "7.1 Electricity",
+      "question": "A candle burns in a dark room. Which energy change takes place?",
+      "choices": [
+        "Light energy to chemical and heat energy",
+        "Heat energy to chemical and light energy",
+        "Chemical energy to heat and light energy",
+        "Electrical energy to heat and light energy"
+      ],
+      "answer": "C",
+      "explanation": "Wax stores chemical energy, which is released as heat and light when it burns.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "d1eb4c3a-d38f-4e67-ab40-06bbfadc2679",
+      "topic": "7.1 Electricity",
+      "question": "A ripe durian falls from a tall tree. What happens to its energy while it is falling?",
+      "choices": [
+        "Chemical energy changes to potential energy",
+        "Potential energy changes to kinetic energy",
+        "Kinetic energy changes to electrical energy",
+        "Kinetic energy changes to potential energy"
+      ],
+      "answer": "B",
+      "explanation": "The durian loses height, so its gravitational potential energy decreases. It speeds up, so its kinetic energy increases.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "f644d8ee-37a7-4225-bbae-1bd1b9e91858",
+      "topic": "7.1 Electricity",
+      "question": "Waste from oil palm trees is burnt to boil water in a power station. What kind of energy source is this?",
+      "choices": [
+        "Nuclear fuel, which is non-renewable",
+        "Biomass, which is non-renewable",
+        "Biomass, which is renewable",
+        "Fossil fuel, which is renewable"
+      ],
+      "answer": "C",
+      "explanation": "Biomass comes from plant and animal materials. It is renewable because new plants can be grown.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "f644d8ee-37a7-4225-bbae-1bd1b9e91858",
+      "topic": "7.1 Electricity",
+      "question": "Which energy source uses the heat found deep inside the Earth?",
+      "choices": [
+        "Wave energy",
+        "Geothermal energy",
+        "Biomass energy",
+        "Wind energy"
+      ],
+      "answer": "B",
+      "explanation": "Geothermal energy is the heat from hot rocks deep in the Earth. It can turn water into steam to drive turbines.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "92c8896b-2a65-478e-a968-95da19d2dbb6",
+      "topic": "7.1 Electricity",
+      "question": "An island plans to build wind turbines to generate electricity. Which place is the most suitable?",
+      "choices": [
+        "A flat field with strong winds one day a month",
+        "An open hill with strong winds all year",
+        "A town centre with many tall buildings",
+        "A deep valley surrounded by tall forest"
+      ],
+      "answer": "B",
+      "explanation": "Wind turbines need strong and steady wind. Buildings, trees and hills around a valley block the wind.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "e14ca523-d290-4617-8340-2b9af9638295",
+      "topic": "7.1 Electricity",
+      "question": "Why should countries reduce the burning of coal to generate electricity?",
+      "choices": [
+        "It makes too much oxygen and coal never runs out",
+        "It uses up the wind and makes the Sun cooler",
+        "It releases carbon dioxide and coal will run out",
+        "It produces no heat and coal is renewable"
+      ],
+      "answer": "C",
+      "explanation": "Coal is a non-renewable fossil fuel. Burning it also releases carbon dioxide, which adds to global warming.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "e14ca523-d290-4617-8340-2b9af9638295",
+      "topic": "7.1 Electricity",
+      "question": "A country generates its electricity from these sources.\n\nCoal: 50%\nNatural gas: 30%\nWater: 15%\nSunlight: 5%\n\nWhat percentage comes from renewable sources?",
+      "choices": [
+        "15%",
+        "5%",
+        "80%",
+        "20%"
+      ],
+      "answer": "D",
+      "explanation": "Water and sunlight are renewable: 15% + 5% = 20%. Coal and natural gas are non-renewable.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "3c5bb84e-011c-4d43-a5e4-addfe78a5470",
+      "topic": "7.1 Electricity",
+      "question": "A bulb receives 100 J of electrical energy. It gives out 90 J as heat and the rest as light. How much light energy does it give out?",
+      "choices": [
+        "10 J",
+        "90 J",
+        "190 J",
+        "100 J"
+      ],
+      "answer": "A",
+      "explanation": "Energy is conserved: 100 − 90 = 10 J is given out as light.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "a1fbc4fe-a23e-424d-a94b-07714850dc02",
+      "topic": "7.1 Electricity",
+      "question": "A cellulose acetate strip becomes positively charged when it is rubbed with a cloth. Why?",
+      "choices": [
+        "It loses protons to the cloth",
+        "It gains protons from the cloth",
+        "It gains electrons from the cloth",
+        "It loses electrons to the cloth"
+      ],
+      "answer": "D",
+      "explanation": "Only electrons move during rubbing. An object that loses electrons has more positive than negative charges.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "a1fbc4fe-a23e-424d-a94b-07714850dc02",
+      "topic": "7.1 Electricity",
+      "question": "What is true about a neutral object?",
+      "choices": [
+        "It has no positive and no negative charges inside it",
+        "It has equal numbers of positive and negative charges",
+        "It has many more positive than negative charges",
+        "It has many more negative than positive charges"
+      ],
+      "answer": "B",
+      "explanation": "All objects contain charges. A neutral object has the same number of positive and negative charges, so they balance.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "a1fbc4fe-a23e-424d-a94b-07714850dc02",
+      "topic": "7.1 Electricity",
+      "question": "A tiny particle has 20 protons and 23 electrons. What is its overall charge?",
+      "choices": [
+        "Positive, because it has more electrons",
+        "Positive, because it has fewer protons",
+        "Negative, because it has more electrons",
+        "Neutral, because it has both kinds of charge"
+      ],
+      "answer": "C",
+      "explanation": "Electrons are negative and protons are positive. There are 3 more electrons than protons, so the charge is negative.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "a1fbc4fe-a23e-424d-a94b-07714850dc02",
+      "topic": "7.1 Electricity",
+      "question": "Three charged balls, P, Q and R, hang on threads. P and Q repel each other. Q and R attract each other. Q is negatively charged.\n\nWhat are the charges on P and R?",
+      "choices": [
+        "P is negative and R is positive",
+        "P is positive and R is negative",
+        "P is positive and R is positive",
+        "P is negative and R is negative"
+      ],
+      "answer": "A",
+      "explanation": "Like charges repel, so P is negative like Q. Unlike charges attract, so R is positive.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "a1fbc4fe-a23e-424d-a94b-07714850dc02",
+      "topic": "7.1 Electricity",
+      "question": "A charged ruler is held near a thin stream of tap water, without touching it. What happens to the stream?",
+      "choices": [
+        "It stops flowing at once",
+        "It bends away and turns to ice",
+        "It turns into water vapour",
+        "It bends towards the ruler"
+      ],
+      "answer": "D",
+      "explanation": "Water is neutral overall, but a charged object can attract neutral objects, so the stream bends towards the ruler.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "d842b268-60b9-40d4-ad1d-62a3ef962962",
+      "topic": "7.1 Electricity",
+      "question": "Why are people inside a metal car usually safe when lightning strikes it?",
+      "choices": [
+        "The charges flow over the outside of the metal body",
+        "The charges are stored in the seats of the car",
+        "The glass windows attract the charges away",
+        "The engine changes the charges into fuel"
+      ],
+      "answer": "A",
+      "explanation": "The metal body acts as a Faraday cage. Charges stay on the outside and do not pass through the people inside.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "d842b268-60b9-40d4-ad1d-62a3ef962962",
+      "topic": "7.1 Electricity",
+      "question": "Children are swimming at a beach when they hear thunder. Why must they leave the sea at once?",
+      "choices": [
+        "Sea water becomes boiling hot during thunder",
+        "Sea water stops conducting when it is raining",
+        "Sea water conducts electricity if lightning strikes",
+        "Thunder makes the sea water turn to acid"
+      ],
+      "answer": "C",
+      "explanation": "Sea water is a conductor. Lightning that strikes the water can pass a deadly current to swimmers.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "a1fbc4fe-a23e-424d-a94b-07714850dc02",
+      "topic": "7.1 Electricity",
+      "question": "On a dry day, Siti walks across a carpet and feels a small shock when she touches a metal door handle. Why?",
+      "choices": [
+        "Magnetism in the carpet pulls on the handle",
+        "The handle is much hotter than her hand is",
+        "The handle is connected to the mains electricity",
+        "Charges built up on her body flow to the handle"
+      ],
+      "answer": "D",
+      "explanation": "Rubbing between her shoes and the carpet charges her body. The charges are suddenly discharged through the metal handle.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "a1fbc4fe-a23e-424d-a94b-07714850dc02",
+      "topic": "7.1 Electricity",
+      "question": "In a car factory, droplets of spray paint are all given a positive charge. How does this help?",
+      "choices": [
+        "The droplets lose their colour before they land",
+        "The droplets repel one another and spread out evenly",
+        "The droplets become magnets that stick to plastic",
+        "The droplets attract one another into a large drop"
+      ],
+      "answer": "B",
+      "explanation": "Like charges repel, so the droplets stay apart and form a fine, even layer of paint.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "a1fbc4fe-a23e-424d-a94b-07714850dc02",
+      "topic": "7.1 Electricity",
+      "question": "A plastic ruler is rubbed with a cloth and held near bits of paper.\n\nRubbed 10 times: 3 bits attracted\nRubbed 20 times: 7 bits attracted\nRubbed 30 times: 12 bits attracted\n\nWhat can be concluded?",
+      "choices": [
+        "The number of rubs has no effect on the charge",
+        "More rubbing makes the ruler lose its charge",
+        "More rubbing gives the ruler more charge",
+        "More rubbing makes the paper much heavier"
+      ],
+      "answer": "C",
+      "explanation": "A ruler with more electrostatic charge attracts more bits of paper. More rubbing transfers more electrons.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "d842b268-60b9-40d4-ad1d-62a3ef962962",
+      "topic": "7.1 Electricity",
+      "question": "A plastic rod held in the hand can be charged by rubbing, but a bare copper rod held in the hand cannot. Why?",
+      "choices": [
+        "Plastic conducts charges better than copper",
+        "Copper has no electrons that can be moved",
+        "Charges on the copper flow away through the hand",
+        "Copper attracts the cloth like a strong magnet"
+      ],
+      "answer": "C",
+      "explanation": "Copper is a conductor, so its charges flow through the body to the Earth. Plastic is an insulator, so the charges stay on it.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "d842b268-60b9-40d4-ad1d-62a3ef962962",
+      "topic": "7.1 Electricity",
+      "question": "A metal ball joined to the Earth is brought near the dome of a charged Van de Graaff generator. A spark and a crackling sound are produced. What causes the spark?",
+      "choices": [
+        "Light is reflected from the metal ball",
+        "Charges jump through the air to the ball",
+        "The ball becomes a permanent magnet",
+        "The rubber belt in the generator burns"
+      ],
+      "answer": "B",
+      "explanation": "When enough charge collects on the dome, it is discharged through the air to the ball, giving light and sound.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "e39b13df-c22e-4e4b-9654-99ca865dfa3c",
+      "topic": "7.1 Electricity",
+      "question": "A dry cell is joined to a bulb. Which describes the directions of the current and of the electrons in the wires?",
+      "choices": [
+        "Current flows from + to −, electrons from − to +",
+        "Current flows from − to +, electrons from + to −",
+        "Both of them flow from the − terminal to the +",
+        "Both of them flow from the + terminal to the −"
+      ],
+      "answer": "A",
+      "explanation": "By convention, current flows from the positive terminal to the negative terminal. Electrons are negative and move the opposite way.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "e39b13df-c22e-4e4b-9654-99ca865dfa3c",
+      "topic": "7.1 Electricity",
+      "question": "An ammeter shows a current of 250 mA. What is this current in amperes?",
+      "choices": [
+        "0.025 A",
+        "25 A",
+        "0.25 A",
+        "2.5 A"
+      ],
+      "answer": "C",
+      "explanation": "1 A = 1000 mA, so 250 ÷ 1000 = 0.25 A.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "b9705686-3a03-41a9-8678-e29cb3bcb62d",
+      "topic": "7.1 Electricity",
+      "question": "Two 1.5 V dry cells are connected in series, with the positive terminal of one joined to the negative terminal of the other. What does a voltmeter across both cells read?",
+      "choices": [
+        "1.5 V",
+        "3.0 V",
+        "0 V",
+        "0.75 V"
+      ],
+      "answer": "B",
+      "explanation": "The voltages of cells in series facing the same way are added: 1.5 + 1.5 = 3.0 V.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "70cfce47-d1f9-46f7-9f79-d34b29d779e1",
+      "topic": "7.1 Electricity",
+      "question": "In a circuit drawing, which component is shown by a circle with a cross inside it?",
+      "choices": [
+        "A bulb",
+        "An ammeter",
+        "A switch",
+        "A resistor"
+      ],
+      "answer": "A",
+      "explanation": "A bulb is a circle with a cross. An ammeter is a circle with the letter A, and a resistor is a rectangle.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "70cfce47-d1f9-46f7-9f79-d34b29d779e1",
+      "topic": "7.1 Electricity",
+      "question": "Which component is used to change the size of the current in a circuit smoothly?",
+      "choices": [
+        "A switch",
+        "A rheostat",
+        "A fuse",
+        "A voltmeter"
+      ],
+      "answer": "B",
+      "explanation": "A rheostat is a variable resistor. Changing its resistance changes the current.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "49dfd335-f0de-4636-8643-f847335ea5cd",
+      "topic": "7.1 Electricity",
+      "question": "The resistance of different lengths of the same wire is measured.\n\n20 cm: 2 Ω\n40 cm: 4 Ω\n60 cm: 6 Ω\n\nWhat is the resistance of 50 cm of this wire?",
+      "choices": [
+        "7 Ω",
+        "3 Ω",
+        "5 Ω",
+        "10 Ω"
+      ],
+      "answer": "C",
+      "explanation": "The resistance increases by 1 Ω for every 10 cm, so 50 cm has a resistance of 5 Ω.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "49dfd335-f0de-4636-8643-f847335ea5cd",
+      "topic": "7.1 Electricity",
+      "question": "Electric wires are made of copper covered with plastic. What is the reason for the plastic cover?",
+      "choices": [
+        "It has a very low resistance and carries current",
+        "It has a very high resistance and prevents shocks",
+        "It increases the current through the copper",
+        "It makes the copper wire a stronger magnet"
+      ],
+      "answer": "B",
+      "explanation": "Plastic is an insulator, so current cannot pass through it to a person who touches the wire.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "8e3aaaec-619c-4257-8e39-018176e1c23d",
+      "topic": "7.1 Electricity",
+      "question": "The same voltage of 2 V is connected across two wires in turn. The current is 0.50 A in wire X and 0.25 A in wire Y.\n\nHow do their resistances compare?",
+      "choices": [
+        "X and Y have the same resistance",
+        "Y has four times the resistance of X",
+        "X has twice the resistance of Y",
+        "Y has twice the resistance of X"
+      ],
+      "answer": "D",
+      "explanation": "X: 2 ÷ 0.50 = 4 Ω. Y: 2 ÷ 0.25 = 8 Ω. So Y has twice the resistance.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "8e3aaaec-619c-4257-8e39-018176e1c23d",
+      "topic": "7.1 Electricity",
+      "question": "A rheostat in a circuit is changed from 10 Ω to 5 Ω. It is the only resistance in the circuit and the voltage stays the same. What happens to the current?",
+      "choices": [
+        "It stays exactly the same",
+        "It becomes twice as large",
+        "It becomes half as large",
+        "It becomes five times as large"
+      ],
+      "answer": "B",
+      "explanation": "I = V ÷ R. When the resistance is halved at the same voltage, the current is doubled.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "ffb64173-c167-4c43-85ac-50650247cda9",
+      "topic": "7.1 Electricity",
+      "question": "A student records the voltage across a resistor and the current through it.\n\n2 V: 0.4 A\n4 V: 0.8 A\n6 V: 1.6 A\n8 V: 1.6 A\n\nThe resistor obeys Ohm's law. Which current was recorded wrongly?",
+      "choices": [
+        "The one at 2 V, which should be 0.2 A",
+        "The one at 8 V, which should be 2.0 A",
+        "The one at 6 V, which should be 1.2 A",
+        "The one at 4 V, which should be 1.0 A"
+      ],
+      "answer": "C",
+      "explanation": "V ÷ I is 5 Ω for 2 V, 4 V and 8 V. At 6 V the current should be 6 ÷ 5 = 1.2 A.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "ae5bc736-5460-493e-adfe-251f5960d8f1",
+      "topic": "7.1 Electricity",
+      "question": "In an experiment on Ohm's law, the voltage across a wire is changed and the current is measured. What must be kept the same?",
+      "choices": [
+        "The readings shown on the voltmeter",
+        "The length and temperature of the wire",
+        "The size of the current in the wire",
+        "The number of dry cells in the circuit"
+      ],
+      "answer": "B",
+      "explanation": "The resistance of the wire must not change, so the same wire at the same temperature is used.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "d94e97c4-478d-4811-b0d6-d47b3e717e91",
+      "topic": "7.1 Electricity",
+      "question": "A battery, a bulb and wires form a circuit with a small gap. Different objects are placed across the gap. Which object lights the bulb?",
+      "choices": [
+        "A wooden stick",
+        "A rubber eraser",
+        "A steel spoon",
+        "A plastic ruler"
+      ],
+      "answer": "C",
+      "explanation": "Steel is a conductor, so it completes the circuit. Plastic, wood and rubber are insulators.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "3c5bb84e-011c-4d43-a5e4-addfe78a5470",
+      "topic": "7.1 Electricity",
+      "question": "A phone battery is being charged. Which energy change takes place in the battery?",
+      "choices": [
+        "Light energy to chemical energy",
+        "Chemical energy to kinetic energy",
+        "Electrical energy to chemical energy",
+        "Chemical energy to electrical energy"
+      ],
+      "answer": "C",
+      "explanation": "During charging, electrical energy is stored as chemical energy. When the phone is used, the change is reversed.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "92c8896b-2a65-478e-a968-95da19d2dbb6",
+      "topic": "7.1 Electricity",
+      "question": "Which shows the energy changes in a hydroelectric power station, from the water behind the dam to the electricity produced?",
+      "choices": [
+        "Kinetic → potential → electrical",
+        "Chemical → heat → electrical",
+        "Potential → chemical → electrical",
+        "Potential → kinetic → electrical"
+      ],
+      "answer": "D",
+      "explanation": "Water high behind the dam has potential energy. It becomes kinetic energy as the water falls and turns the turbines, and then electrical energy in the generator.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "3e34e5aa-1955-431b-aa85-f22cfe8db9ba",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "The diagram shows an electric circuit with four resistors.\n\nThe battery supplies 6 V. One resistor in the lower branch burns out and breaks that branch. What is the ammeter reading now?",
+      "choices": [
+        "2 A",
+        "0 A",
+        "1 A",
+        "3 A"
+      ],
+      "answer": "C",
+      "explanation": "Current can flow only through the upper branch, which has a resistance of 3 + 3 = 6 Ω. I = 6 ÷ 6 = 1 A.",
+      "diagram": true
+    },
+    {
+      "id": "143",
+      "source": "3e34e5aa-1955-431b-aa85-f22cfe8db9ba",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "The diagram shows an electric circuit with four resistors.\n\nThe battery supplies 6 V. What is the voltage across each resistor?",
+      "choices": [
+        "2 V",
+        "12 V",
+        "6 V",
+        "3 V"
+      ],
+      "answer": "D",
+      "explanation": "Each branch gets the full 6 V. It is shared equally by the two 3 Ω resistors in the branch: 6 ÷ 2 = 3 V.",
+      "diagram": true
+    },
+    {
+      "id": "144",
+      "source": "d7948435-db02-436e-9a44-5731ca297552",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "The diagram shows a circuit with two resistors of resistance 2 Ω and 4 Ω.\n\nA 6 Ω resistor is added in series with them. What is the new reading of the ammeter?",
+      "choices": [
+        "1.00 A",
+        "0.25 A",
+        "0.50 A",
+        "4.00 A"
+      ],
+      "answer": "B",
+      "explanation": "Total resistance = 2 + 4 + 6 = 12 Ω. I = 3 ÷ 12 = 0.25 A.",
+      "diagram": true
+    },
+    {
+      "id": "145",
+      "source": "afbf3dbf-87a1-4566-a30f-98774c7350d0",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Which statement about a series circuit is wrong?",
+      "choices": [
+        "Each component gets the full battery voltage",
+        "The same current flows through each component",
+        "The resistances of the components are added",
+        "There is only one path for the current"
+      ],
+      "answer": "A",
+      "explanation": "In a series circuit the battery voltage is shared between the components. Each gets the full voltage only in a parallel circuit.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "db714f90-7e37-498c-a8f2-a1b7ee79384b",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Two different bulbs are connected in series to a 9 V battery. The voltage across the first bulb is 6 V. What is the voltage across the second bulb?",
+      "choices": [
+        "9 V",
+        "3 V",
+        "15 V",
+        "6 V"
+      ],
+      "answer": "B",
+      "explanation": "In series, the voltages add up to the battery voltage: 9 − 6 = 3 V.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "64ae40b4-d3a2-4518-a42e-4857d132a5d3",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Three bulbs are connected in parallel. The currents through them are 0.2 A, 0.3 A and 0.4 A. What current flows out of the battery?",
+      "choices": [
+        "0.9 A",
+        "0.4 A",
+        "0.3 A",
+        "0.5 A"
+      ],
+      "answer": "A",
+      "explanation": "In a parallel circuit, the total current is the sum of the branch currents: 0.2 + 0.3 + 0.4 = 0.9 A.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "3e34e5aa-1955-431b-aa85-f22cfe8db9ba",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Three 12 Ω resistors are connected in parallel. What is the effective resistance?",
+      "choices": [
+        "36 Ω",
+        "12 Ω",
+        "4 Ω",
+        "6 Ω"
+      ],
+      "answer": "C",
+      "explanation": "1/R = 1/12 + 1/12 + 1/12 = 3/12, so R = 12 ÷ 3 = 4 Ω.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "3e34e5aa-1955-431b-aa85-f22cfe8db9ba",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Farah has several 2 Ω resistors but needs a resistance of 1 Ω. What should she do?",
+      "choices": [
+        "Connect two of them in parallel",
+        "Connect four of them in series",
+        "Connect two of them in series",
+        "Connect four of them in parallel"
+      ],
+      "answer": "A",
+      "explanation": "Two equal resistors in parallel give half the resistance of one: 2 ÷ 2 = 1 Ω. Four in parallel would give 0.5 Ω.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "3e34e5aa-1955-431b-aa85-f22cfe8db9ba",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "These arrangements use identical 3 Ω resistors.\n\nP: one resistor alone\nQ: two resistors in series\nR: two resistors in parallel\n\nWhich is the order from the smallest effective resistance to the largest?",
+      "choices": [
+        "R, Q, P",
+        "R, P, Q",
+        "Q, P, R",
+        "P, Q, R"
+      ],
+      "answer": "B",
+      "explanation": "R = 1.5 Ω, P = 3 Ω and Q = 6 Ω.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "afbf3dbf-87a1-4566-a30f-98774c7350d0",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Six identical resistors in series have an effective resistance of 18 Ω. What is the resistance of each resistor?",
+      "choices": [
+        "108 Ω",
+        "6 Ω",
+        "3 Ω",
+        "12 Ω"
+      ],
+      "answer": "C",
+      "explanation": "Resistances in series are added, so each resistor is 18 ÷ 6 = 3 Ω.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "afbf3dbf-87a1-4566-a30f-98774c7350d0",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "A bulb is connected to one dry cell. A second dry cell is added in series, facing the same way. What happens to the bulb?",
+      "choices": [
+        "It becomes dimmer, as the current is smaller",
+        "It becomes brighter, as the current is larger",
+        "It goes out, as the two cells cancel out",
+        "It stays the same, as there is still one bulb"
+      ],
+      "answer": "B",
+      "explanation": "Two cells give a larger voltage, so a larger current flows through the bulb.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "64ae40b4-d3a2-4518-a42e-4857d132a5d3",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Two lamps are connected in parallel to a battery. Where should a switch be placed so that it controls only the first lamp?",
+      "choices": [
+        "In parallel with the battery",
+        "Next to the battery in the main wire",
+        "In the branch of the second lamp",
+        "In the branch of the first lamp"
+      ],
+      "answer": "D",
+      "explanation": "A switch in one branch affects only that branch. A switch in the main wire controls both lamps.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "64ae40b4-d3a2-4518-a42e-4857d132a5d3",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "In a parallel circuit with three bulbs, the switch is in the main wire next to the battery. What happens when this switch is opened?",
+      "choices": [
+        "All three bulbs become dimmer",
+        "Only the nearest bulb goes out",
+        "All three bulbs go out",
+        "Two of the bulbs become brighter"
+      ],
+      "answer": "C",
+      "explanation": "No current can leave the battery when the main wire is broken, so no branch receives current.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "64ae40b4-d3a2-4518-a42e-4857d132a5d3",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Many appliances are plugged into one wall socket using adaptors. Why is this dangerous?",
+      "choices": [
+        "The total current becomes too small to melt the fuse",
+        "The voltage of each appliance falls to zero volts",
+        "The total resistance becomes too large for the wires",
+        "The total current becomes too large and heats the wires"
+      ],
+      "answer": "D",
+      "explanation": "The appliances are in parallel, so each one adds to the total current. A very large current overheats the wires and may start a fire.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "64ae40b4-d3a2-4518-a42e-4857d132a5d3",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "A kettle (10 A), an iron (4 A) and a fan (0.5 A) run in parallel from one extension lead that has a 13 A fuse.\n\nWhat happens when all three are switched on?",
+      "choices": [
+        "The fuse melts, as the total current is 13.5 A",
+        "The fuse melts, as the total current is 14.5 A",
+        "The fuse does not melt, as the average is below 5 A",
+        "The fuse does not melt, as the largest current is 10 A"
+      ],
+      "answer": "B",
+      "explanation": "Total current = 10 + 4 + 0.5 = 14.5 A, which is more than 13 A. The fuse melts and breaks the circuit.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "afbf3dbf-87a1-4566-a30f-98774c7350d0",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Which is an advantage of connecting bulbs in series and not in parallel?",
+      "choices": [
+        "Each bulb has a switch of its own",
+        "Each bulb shines at its brightest",
+        "It needs less connecting wire",
+        "Other bulbs stay on if one fails"
+      ],
+      "answer": "C",
+      "explanation": "A series circuit is a single loop, so it is simple and uses less wire. The other choices are advantages of a parallel circuit.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "64ae40b4-d3a2-4518-a42e-4857d132a5d3",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Two identical bulbs are connected in parallel to a battery. A third identical bulb is then added in parallel. The battery voltage does not change. What happens to the first two bulbs?",
+      "choices": [
+        "Their brightness stays the same",
+        "They become much brighter",
+        "They go out completely",
+        "They become much dimmer"
+      ],
+      "answer": "A",
+      "explanation": "Each branch still gets the full battery voltage, so the current through each of the first two bulbs does not change.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "64ae40b4-d3a2-4518-a42e-4857d132a5d3",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Two identical bulbs can be joined to a battery in series or in parallel. In which arrangement does the battery run down faster, and why?",
+      "choices": [
+        "Parallel, as a larger current flows from the battery",
+        "Parallel, as the effective resistance is larger",
+        "Series, as the effective resistance is smaller",
+        "Series, as a larger current flows from the battery"
+      ],
+      "answer": "A",
+      "explanation": "In parallel the effective resistance is smaller, so the battery supplies a larger current and is used up sooner.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "db714f90-7e37-498c-a8f2-a1b7ee79384b",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Two bulbs are connected to a 6 V battery. A voltmeter reads 6 V across the first bulb and 6 V across the second bulb. How are the bulbs connected?",
+      "choices": [
+        "In series, as the voltage is shared equally",
+        "In parallel, as each gets the battery voltage",
+        "In series, as each gets the battery voltage",
+        "In parallel, as the voltage is shared equally"
+      ],
+      "answer": "B",
+      "explanation": "In parallel, each bulb has the full battery voltage. In series the two readings would add up to 6 V.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "afbf3dbf-87a1-4566-a30f-98774c7350d0",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Resistors of 2 Ω, 4 Ω and 6 Ω are connected in series to a 12 V battery. What is the voltage across the 6 Ω resistor?",
+      "choices": [
+        "2 V",
+        "12 V",
+        "6 V",
+        "4 V"
+      ],
+      "answer": "C",
+      "explanation": "Total resistance = 12 Ω, so I = 12 ÷ 12 = 1 A. V = IR = 1 × 6 = 6 V.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "64ae40b4-d3a2-4518-a42e-4857d132a5d3",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "A 4 Ω resistor and a 12 Ω resistor are connected in parallel to a 12 V battery. How does the current in the 4 Ω resistor compare with that in the 12 Ω resistor?",
+      "choices": [
+        "It is exactly the same",
+        "It is one third as large",
+        "It is eight times as large",
+        "It is three times as large"
+      ],
+      "answer": "D",
+      "explanation": "4 Ω: 12 ÷ 4 = 3 A. 12 Ω: 12 ÷ 12 = 1 A. A larger current flows through the smaller resistance.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "3e34e5aa-1955-431b-aa85-f22cfe8db9ba",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Two 6 Ω resistors are connected in parallel. This pair is then connected in series with a 2 Ω resistor. What is the effective resistance?",
+      "choices": [
+        "8 Ω",
+        "14 Ω",
+        "3 Ω",
+        "5 Ω"
+      ],
+      "answer": "D",
+      "explanation": "The parallel pair gives 6 ÷ 2 = 3 Ω. Adding the series resistor: 3 + 2 = 5 Ω.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "afbf3dbf-87a1-4566-a30f-98774c7350d0",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "A bulb is connected in series with a rheostat and a battery. The resistance of the rheostat is increased slowly. What is seen?",
+      "choices": [
+        "The bulb becomes brighter",
+        "The bulb becomes dimmer",
+        "The bulb does not change",
+        "The bulb flashes on and off"
+      ],
+      "answer": "B",
+      "explanation": "A larger total resistance makes the current smaller, so the bulb gives out less light.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "afbf3dbf-87a1-4566-a30f-98774c7350d0",
+      "topic": "7.2 The Flow of Electric Current in a Series Circuit and a Parallel Circuit",
+      "question": "Two bulbs and a new battery are connected in series. The switch is closed but neither bulb lights. What is the most likely cause?",
+      "choices": [
+        "One of the bulbs is loose in its holder",
+        "The battery voltage is shared by the bulbs",
+        "The two bulbs have the same resistance",
+        "The bulbs are sharing the same current"
+      ],
+      "answer": "A",
+      "explanation": "A series circuit has only one path. One loose bulb breaks the path, so no current flows through either bulb.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "8f9043cf-94d4-4044-afb3-d309d7dc87ee",
+      "topic": "7.3 Magnetism",
+      "question": "The diagram shows the magnetic field pattern of a bar magnet. Points P and Q are near the magnet.\n\nWhat in the pattern shows that the field is weaker at Q than at P?",
+      "choices": [
+        "The field lines are farther apart at Q",
+        "The field lines have no arrows near Q",
+        "The field lines cross one another at Q",
+        "The field lines are closer together at Q"
+      ],
+      "answer": "A",
+      "explanation": "The closer the field lines, the stronger the field. The lines are crowded near the pole at P and spread out near Q.",
+      "diagram": true
+    },
+    {
+      "id": "167",
+      "source": "e4901fd7-e550-4125-bf12-873fe9833a6c",
+      "topic": "7.3 Magnetism",
+      "question": "The diagram shows two electromagnets, P and Q, picking up paper clips.\n\nWhich quantity is kept the same for P and Q?",
+      "choices": [
+        "The number of turns of wire",
+        "The current in the coil",
+        "The strength of the magnet",
+        "The number of dry cells"
+      ],
+      "answer": "A",
+      "explanation": "Both coils have 10 turns on a soft iron core. The number of dry cells is different, so the current and the strength are different.",
+      "diagram": true
+    },
+    {
+      "id": "168",
+      "source": "26b4d119-3965-4915-a002-edee7f304d8d",
+      "topic": "7.3 Magnetism",
+      "question": "The diagram shows an electromagnet circuit with its switch open.\n\nWhy must the wire round the iron nail be insulated?",
+      "choices": [
+        "So that the current flows only through the nail",
+        "So that the current follows every turn of the coil",
+        "So that the nail does not become a magnet at all",
+        "So that the batteries can be charged by the nail"
+      ],
+      "answer": "B",
+      "explanation": "Without insulation, the current could pass straight from turn to turn or through the nail and not go round the coil.",
+      "diagram": true
+    },
+    {
+      "id": "169",
+      "source": "33b95de0-b697-4a11-8ae6-7e22655d6df2",
+      "topic": "7.3 Magnetism",
+      "question": "Which group contains only magnetic materials?",
+      "choices": [
+        "Steel, zinc and copper",
+        "Iron, copper and steel",
+        "Nickel, aluminium and iron",
+        "Iron, steel and nickel"
+      ],
+      "answer": "D",
+      "explanation": "Iron, steel, nickel and cobalt are magnetic materials. Copper, aluminium and zinc are not.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "33b95de0-b697-4a11-8ae6-7e22655d6df2",
+      "topic": "7.3 Magnetism",
+      "question": "A bar magnet is cut into two halves across the middle. What is obtained?",
+      "choices": [
+        "Two magnets, one with only north poles",
+        "Two pieces of metal that are not magnets",
+        "Two magnets, each with a north and a south pole",
+        "One magnet and one piece of plain metal"
+      ],
+      "answer": "C",
+      "explanation": "Magnetic poles always exist in pairs, so each half is a complete magnet with two poles.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "33b95de0-b697-4a11-8ae6-7e22655d6df2",
+      "topic": "7.3 Magnetism",
+      "question": "A bar magnet is dipped into a box of steel pins and lifted out. Where are the most pins found?",
+      "choices": [
+        "Evenly along its length",
+        "At its two ends",
+        "At its north pole only",
+        "At its middle part"
+      ],
+      "answer": "B",
+      "explanation": "The magnetic force is strongest at the two poles, which are at the ends of the bar magnet.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "f99354ed-e3f6-41e2-819f-e572eb1aae95",
+      "topic": "7.3 Magnetism",
+      "question": "End X of an unmarked bar magnet attracts the north end of a compass needle. What can be concluded?",
+      "choices": [
+        "X is made of copper",
+        "X is a north pole",
+        "X is not magnetised",
+        "X is a south pole"
+      ],
+      "answer": "D",
+      "explanation": "Unlike poles attract. The end that attracts a north pole is a south pole.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "b6852fb2-9f5e-4460-9c5e-29871b00e7dd",
+      "topic": "7.3 Magnetism",
+      "question": "The door of a refrigerator has a magnetic strip along its edge. What is its use?",
+      "choices": [
+        "To light the bulb inside",
+        "To supply current to the motor",
+        "To keep the door tightly closed",
+        "To cool the food more quickly"
+      ],
+      "answer": "C",
+      "explanation": "The magnetic strip is attracted to the steel frame, so the door closes tightly and cold air stays inside.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "33b95de0-b697-4a11-8ae6-7e22655d6df2",
+      "topic": "7.3 Magnetism",
+      "question": "A bar magnet is heated until it is very hot and then hammered many times. What is the most likely effect on the magnet?",
+      "choices": [
+        "It becomes a much stronger magnet",
+        "It becomes an electromagnet with a coil",
+        "It has two north poles and no south pole",
+        "It loses much of its magnetism"
+      ],
+      "answer": "D",
+      "explanation": "Strong heating and hammering disturb the arrangement inside the magnet, so it becomes weaker or loses its magnetism.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "33b95de0-b697-4a11-8ae6-7e22655d6df2",
+      "topic": "7.3 Magnetism",
+      "question": "A recycling centre receives a mixture of steel cans and aluminium cans. What is the easiest way to separate them?",
+      "choices": [
+        "Rub the cans with a woollen cloth",
+        "Pass a strong magnet over the cans",
+        "Pour hot water over the cans",
+        "Put a charged plastic rod near the cans"
+      ],
+      "answer": "B",
+      "explanation": "Steel is attracted to a magnet but aluminium is not.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "f99354ed-e3f6-41e2-819f-e572eb1aae95",
+      "topic": "7.3 Magnetism",
+      "question": "A hiker holds her compass right next to a phone that has a magnet inside. Why might she walk the wrong way?",
+      "choices": [
+        "The phone makes the needle lose its weight",
+        "The magnet changes the direction of the Sun",
+        "The magnet pulls the needle away from north",
+        "The phone makes the Earth's field disappear"
+      ],
+      "answer": "C",
+      "explanation": "The compass needle turns to follow the stronger magnetic field near it, so it no longer shows north.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "f99354ed-e3f6-41e2-819f-e572eb1aae95",
+      "topic": "7.3 Magnetism",
+      "question": "The north end of a compass needle points towards the Arctic. What does this tell us about the magnetic pole of the Earth found there?",
+      "choices": [
+        "It acts like the south pole of a magnet",
+        "It acts like the north pole of a magnet",
+        "It changes from north to south each day",
+        "It has no magnetic effect on the needle"
+      ],
+      "answer": "A",
+      "explanation": "Unlike poles attract. The north end of the needle is attracted there, so that region acts as a magnetic south pole.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "4f186108-26de-40ca-a503-f097d0915707",
+      "topic": "7.3 Magnetism",
+      "question": "Two ring magnets are placed on a vertical wooden rod. The upper ring floats above the lower ring. Why?",
+      "choices": [
+        "Unlike poles of the two rings face each other",
+        "The wooden rod attracts the upper ring",
+        "The upper ring is not a magnetic material",
+        "Like poles of the two rings face each other"
+      ],
+      "answer": "D",
+      "explanation": "Like poles repel. The repulsion pushes the upper ring up and balances its weight.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "4f186108-26de-40ca-a503-f097d0915707",
+      "topic": "7.3 Magnetism",
+      "question": "A compass near a straight wire turns to the right when a current flows. The direction of the current is then reversed. What does the compass needle do?",
+      "choices": [
+        "It turns further to the right",
+        "It spins without stopping",
+        "It does not turn at all",
+        "It turns to the left"
+      ],
+      "answer": "D",
+      "explanation": "Reversing the current reverses the direction of the magnetic field around the wire.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "4f186108-26de-40ca-a503-f097d0915707",
+      "topic": "7.3 Magnetism",
+      "question": "A current flows straight up through a vertical wire. Using the right-hand grip rule, what is the direction of the magnetic field when seen from above?",
+      "choices": [
+        "Straight up along the wire",
+        "Clockwise around the wire",
+        "Anticlockwise around the wire",
+        "Straight out from the wire"
+      ],
+      "answer": "C",
+      "explanation": "With the right thumb pointing up, the fingers curl anticlockwise when looked at from above.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "4f186108-26de-40ca-a503-f097d0915707",
+      "topic": "7.3 Magnetism",
+      "question": "Iron filings around a wire carrying a current form circles. The circles are close together near the wire and farther apart away from it. What does this show?",
+      "choices": [
+        "The field is weaker nearer to the wire",
+        "The field has the same strength everywhere",
+        "The field is stronger nearer to the wire",
+        "The field exists only far from the wire"
+      ],
+      "answer": "C",
+      "explanation": "Closely spaced field lines mean a strong field, so the field gets weaker with distance from the wire.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "e4ea2fa4-63ee-493a-b1e0-c2af2f78b9a7",
+      "topic": "7.3 Magnetism",
+      "question": "What is the magnetic field like inside a long solenoid that carries a current?",
+      "choices": [
+        "The field lines are circles around the core",
+        "The field lines cross at the centre",
+        "There are no field lines inside the coil",
+        "The field lines are straight and parallel"
+      ],
+      "answer": "D",
+      "explanation": "Inside a solenoid the lines are straight, parallel and close together, showing a strong and even field.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "e4ea2fa4-63ee-493a-b1e0-c2af2f78b9a7",
+      "topic": "7.3 Magnetism",
+      "question": "A student looks at one end of a solenoid. The current in the turns facing her flows anticlockwise. Which pole is at that end?",
+      "choices": [
+        "Both poles",
+        "Neither pole",
+        "South pole",
+        "North pole"
+      ],
+      "answer": "D",
+      "explanation": "An anticlockwise current at the end facing the viewer gives a north pole. A clockwise current gives a south pole.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "e4ea2fa4-63ee-493a-b1e0-c2af2f78b9a7",
+      "topic": "7.3 Magnetism",
+      "question": "Four electromagnets have the same soft iron core.\n\nP: 20 turns, 1 A\nQ: 20 turns, 3 A\nR: 40 turns, 1 A\nS: 40 turns, 3 A\n\nWhich is the strongest?",
+      "choices": [
+        "S",
+        "R",
+        "P",
+        "Q"
+      ],
+      "answer": "A",
+      "explanation": "Strength increases with both the number of turns and the current. S has the most turns and the largest current.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "e4901fd7-e550-4125-bf12-873fe9833a6c",
+      "topic": "7.3 Magnetism",
+      "question": "The number of pins picked up by an electromagnet is recorded.\n\n1 A: 4 pins\n2 A: 8 pins\n3 A: 12 pins\n\nAbout how many pins are picked up when the current is 2.5 A?",
+      "choices": [
+        "9 pins",
+        "10 pins",
+        "6 pins",
+        "14 pins"
+      ],
+      "answer": "B",
+      "explanation": "The electromagnet picks up 4 pins for each ampere: 2.5 × 4 = 10.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "26b4d119-3965-4915-a002-edee7f304d8d",
+      "topic": "7.3 Magnetism",
+      "question": "An electromagnet is made with a steel core. Pins are picked up when the current flows. What is most likely seen when the current is switched off?",
+      "choices": [
+        "More pins are picked up, as steel gains current",
+        "All pins fall off, as steel loses magnetism at once",
+        "Some pins stay on, as steel keeps its magnetism",
+        "All pins fall off, as steel is not magnetic"
+      ],
+      "answer": "C",
+      "explanation": "Steel is hard to magnetise but also hard to demagnetise, so it stays a magnet after the current stops.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "e4901fd7-e550-4125-bf12-873fe9833a6c",
+      "topic": "7.3 Magnetism",
+      "question": "Kumar compares a coil of 10 turns joined to one cell with a coil of 30 turns joined to three cells. The second coil picks up more pins. He says this proves that more turns make an electromagnet stronger.\n\nWhy is his test unfair?",
+      "choices": [
+        "The number of pins was not kept the same",
+        "The number of turns was also changed",
+        "The number of cells was also changed",
+        "The number of coils tested was too large"
+      ],
+      "answer": "C",
+      "explanation": "The current was different too, so he cannot tell whether the turns or the current caused the increase.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "b6852fb2-9f5e-4460-9c5e-29871b00e7dd",
+      "topic": "7.3 Magnetism",
+      "question": "In a ringing electric bell, the iron armature is pulled to the electromagnet and the hammer hits the gong. What happens next?",
+      "choices": [
+        "The contact opens and the electromagnet switches off",
+        "The battery reverses and the hammer hits harder",
+        "The gong becomes a magnet and holds the hammer",
+        "The contact closes and the current becomes larger"
+      ],
+      "answer": "A",
+      "explanation": "Moving the armature breaks the circuit. The electromagnet loses its magnetism, the spring pulls the armature back, and the cycle repeats.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "b6852fb2-9f5e-4460-9c5e-29871b00e7dd",
+      "topic": "7.3 Magnetism",
+      "question": "The soft iron core of the electromagnet in an electric bell is replaced with steel. What problem is likely?",
+      "choices": [
+        "The armature stays stuck to the core",
+        "The bell rings even when it has no battery",
+        "The current can no longer flow in the coil",
+        "The gong is attracted away from the hammer"
+      ],
+      "answer": "A",
+      "explanation": "Steel keeps its magnetism after the circuit breaks, so the armature is not released and the hammer cannot strike again.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "b6852fb2-9f5e-4460-9c5e-29871b00e7dd",
+      "topic": "7.3 Magnetism",
+      "question": "Which of these devices needs an electromagnet or a coil in a magnetic field to work?",
+      "choices": [
+        "Filament bulb",
+        "Glass thermometer",
+        "Loudspeaker",
+        "Dry cell"
+      ],
+      "answer": "C",
+      "explanation": "In a loudspeaker, a current in a coil makes a magnetic field that moves the cone and produces sound.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "b6852fb2-9f5e-4460-9c5e-29871b00e7dd",
+      "topic": "7.3 Magnetism",
+      "question": "An office door is held shut by an electromagnet and a steel plate. What happens to the door lock if the electricity supply fails?",
+      "choices": [
+        "The lock gets stronger, as steel is magnetic",
+        "The lock opens, as the poles are reversed",
+        "The lock stays shut, as the magnet is permanent",
+        "The lock opens, as the magnetism is lost"
+      ],
+      "answer": "D",
+      "explanation": "An electromagnet works only while a current flows. Without current it cannot hold the steel plate.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "e4ea2fa4-63ee-493a-b1e0-c2af2f78b9a7",
+      "topic": "7.3 Magnetism",
+      "question": "A crane with an electromagnet cannot lift a heavy steel beam. What should the operator do?",
+      "choices": [
+        "Increase the current in the coil",
+        "Decrease the current in the coil",
+        "Switch off the current in the coil",
+        "Reverse the current in the coil"
+      ],
+      "answer": "A",
+      "explanation": "A larger current makes the electromagnet stronger. Reversing the current only changes its poles.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "e4ea2fa4-63ee-493a-b1e0-c2af2f78b9a7",
+      "topic": "7.3 Magnetism",
+      "question": "Which statement compares a bar magnet with an electromagnet correctly?",
+      "choices": [
+        "Only the electromagnet attracts iron and steel objects",
+        "Only the bar magnet needs a current to stay magnetic",
+        "Only the bar magnet has a north pole and a south pole",
+        "Only the strength of the electromagnet can be easily changed"
+      ],
+      "answer": "D",
+      "explanation": "The strength of an electromagnet depends on the current and the number of turns. Both kinds of magnet have two poles and attract magnetic materials.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "33b95de0-b697-4a11-8ae6-7e22655d6df2",
+      "topic": "7.3 Magnetism",
+      "question": "A steel paper clip lies at the bottom of a glass of water. Aida moves it up the side with a magnet held outside the glass. What does this show?",
+      "choices": [
+        "Magnetic force acts only when objects touch",
+        "Magnetic force can act through glass and water",
+        "Glass and water are both magnetic materials",
+        "Water changes the steel clip into a magnet with one pole"
+      ],
+      "answer": "B",
+      "explanation": "A magnetic field passes through non-magnetic materials, so the magnet attracts the clip without touching it.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "33b95de0-b697-4a11-8ae6-7e22655d6df2",
+      "topic": "7.3 Magnetism",
+      "question": "A steel pin hangs from a magnet. A second pin sticks to the bottom of the first pin, although it does not touch the magnet. Why?",
+      "choices": [
+        "The second pin is made of copper",
+        "The second pin is electrically charged",
+        "The pins are joined by surface tension",
+        "The first pin has become a magnet"
+      ],
+      "answer": "D",
+      "explanation": "A magnetic material touching a magnet becomes magnetised, so the first pin can attract the second pin.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "4f186108-26de-40ca-a503-f097d0915707",
+      "topic": "7.3 Magnetism",
+      "question": "Iron filings are sprinkled on a card above a bar magnet. Why is the card then tapped gently?",
+      "choices": [
+        "To give the filings an electric charge",
+        "To make the bar magnet stronger",
+        "To remove the filings from the card",
+        "To let the filings line up with the field"
+      ],
+      "answer": "D",
+      "explanation": "Tapping frees the filings from friction with the card, so they turn and line up to show the field pattern.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "b6852fb2-9f5e-4460-9c5e-29871b00e7dd",
+      "topic": "7.3 Magnetism",
+      "question": "Why should a bank card with a magnetic stripe be kept away from strong magnets?",
+      "choices": [
+        "The numbers printed on the card may fade",
+        "The plastic of the card may melt at once",
+        "The card may become heavier than before",
+        "The information on the stripe may be erased"
+      ],
+      "answer": "D",
+      "explanation": "The information is stored as magnetic patterns on the stripe. A strong magnetic field can disturb them.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "e4ea2fa4-63ee-493a-b1e0-c2af2f78b9a7",
+      "topic": "7.3 Magnetism",
+      "question": "The greatest distance from which each magnet can attract the same paper clip is measured.\n\nMagnet P: 2 cm\nMagnet Q: 5 cm\nMagnet R: 3 cm\nMagnet S: 1 cm\n\nWhich magnet is the strongest?",
+      "choices": [
+        "Magnet P",
+        "Magnet S",
+        "Magnet R",
+        "Magnet Q"
+      ],
+      "answer": "D",
+      "explanation": "The strongest magnet can attract the clip from the greatest distance, which is 5 cm for magnet Q.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "f99354ed-e3f6-41e2-819f-e572eb1aae95",
+      "topic": "7.3 Magnetism",
+      "question": "Four small compasses are placed around a vertical wire. No current flows in the wire and no magnet is nearby. How do the needles point?",
+      "choices": [
+        "All of them point north",
+        "All of them point towards the wire",
+        "All of them point away from the wire",
+        "They form a circle around the wire"
+      ],
+      "answer": "A",
+      "explanation": "Without a current there is no magnetic field around the wire, so every needle lines up with the magnetic field of the Earth.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "4f186108-26de-40ca-a503-f097d0915707",
+      "topic": "7.3 Magnetism",
+      "question": "A student uses a small compass to draw one field line of a bar magnet. What should she do after marking a dot at the tip of the needle?",
+      "choices": [
+        "Lift the compass and shake its needle well",
+        "Move the compass so its tail is at the dot",
+        "Put the compass back at the starting point",
+        "Turn the bar magnet round to face the dot"
+      ],
+      "answer": "B",
+      "explanation": "By moving the compass from dot to dot and joining the dots, she gets a line that follows the magnetic field.",
+      "diagram": false
     }
   ]
 }
