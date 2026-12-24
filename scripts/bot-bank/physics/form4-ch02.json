@@ -876,6 +876,1506 @@
       "answer": "B",
       "explanation": "A beam balance compares masses, and mass does not change. A spring balance measures weight, which is smaller on the Moon because gravity is weaker.",
       "diagram": false
+    },
+    {
+      "id": "061",
+      "source": "63d03d9f-6431-4344-94f7-1fa131b125f4",
+      "topic": "2.1 Linear Motion",
+      "question": "The diagram shows a ticker tape made by a ticker timer of frequency 50 Hz.\n\nWhat is the initial velocity of the motion?",
+      "choices": [
+        "50 cm s⁻¹",
+        "20 cm s⁻¹",
+        "150 cm s⁻¹",
+        "100 cm s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "One tick takes 1/50 = 0.02 s. The right-hand end of the tape went through the timer first, so the first gap is 1.0 cm. Initial velocity = 1.0 ÷ 0.02 = 50 cm s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "062",
+      "source": "63d03d9f-6431-4344-94f7-1fa131b125f4",
+      "topic": "2.1 Linear Motion",
+      "question": "The diagram shows a ticker tape made by a ticker timer of frequency 50 Hz.\n\nWhat is the acceleration of the motion?",
+      "choices": [
+        "1250 cm s⁻²",
+        "625 cm s⁻²",
+        "1000 cm s⁻²",
+        "2500 cm s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "u = 1.0 ÷ 0.02 = 50 cm s⁻¹ and v = 3.0 ÷ 0.02 = 150 cm s⁻¹. The time between the first gap and the last gap is 4 ticks = 0.08 s. a = (150 − 50) ÷ 0.08 = 1250 cm s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "063",
+      "source": "63d03d9f-6431-4344-94f7-1fa131b125f4",
+      "topic": "2.1 Linear Motion",
+      "question": "The diagram shows a ticker tape made by a ticker timer of frequency 50 Hz.\n\nHow long did the timer take to make all the dots on this tape?",
+      "choices": [
+        "0.02 s",
+        "0.12 s",
+        "0.50 s",
+        "0.10 s"
+      ],
+      "answer": "D",
+      "explanation": "There are 6 dots, so there are 5 gaps (ticks). Each tick takes 0.02 s, so the time is 5 × 0.02 = 0.10 s.",
+      "diagram": true
+    },
+    {
+      "id": "064",
+      "source": "cmtvaeoqs007hz0wkouo9ehvu",
+      "topic": "2.1 Linear Motion",
+      "question": "The diagram shows a ticker tape made by a ticker timer of frequency 50 Hz. It is pulled by a trolley.\n\nWhat is the velocity of the trolley over the 8 cm gap?",
+      "choices": [
+        "400 cm s⁻¹",
+        "800 cm s⁻¹",
+        "16 cm s⁻¹",
+        "160 cm s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "One tick takes 1/50 = 0.02 s. Velocity = distance ÷ time = 8 ÷ 0.02 = 400 cm s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "065",
+      "source": "cmtvaeoqs007hz0wkouo9ehvu",
+      "topic": "2.1 Linear Motion",
+      "question": "The diagram shows a ticker tape pulled by a trolley through a ticker timer.\n\nWhich statement describes the motion of the trolley?",
+      "choices": [
+        "Its velocity increases as it moves",
+        "Its velocity decreases as it moves",
+        "It moves with a uniform velocity",
+        "It is at rest and then moves off"
+      ],
+      "answer": "B",
+      "explanation": "The right-hand end went through the timer first, so the 8 cm gap was made before the 3 cm gap. The gaps get smaller, so the trolley covers less distance in each tick: it is slowing down.",
+      "diagram": true
+    },
+    {
+      "id": "066",
+      "source": "cmtvaegtc005tz0wkxjhiwgte",
+      "topic": "2.1 Linear Motion",
+      "question": "The diagram shows a ticker tape pulled by a trolley through a ticker timer.\n\nWhich statement about the tape is correct?",
+      "choices": [
+        "The dots that are close together show a high velocity",
+        "The time between any two neighbouring dots is the same",
+        "The dots that are far apart show a longer time interval",
+        "The distance between any two neighbouring dots is the same"
+      ],
+      "answer": "B",
+      "explanation": "A ticker timer makes dots at equal time intervals. Only the distance between the dots changes: a wide gap means a high velocity and a narrow gap means a low velocity.",
+      "diagram": true
+    },
+    {
+      "id": "067",
+      "source": "7cda35fb-0b79-4c91-9858-72df9b29e5b8",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the distance-time graph of a moving car.\n\nWhat does the gradient of the graph represent?",
+      "choices": [
+        "The time taken by the car",
+        "The distance travelled by the car",
+        "The acceleration of the car",
+        "The speed of the car"
+      ],
+      "answer": "D",
+      "explanation": "Gradient = change in distance ÷ change in time, which is the speed.",
+      "diagram": true
+    },
+    {
+      "id": "068",
+      "source": "7cda35fb-0b79-4c91-9858-72df9b29e5b8",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the distance-time graph of a moving car.\n\nWhat does the graph show about the car at time = 0?",
+      "choices": [
+        "It is moving back to the reference point",
+        "It is exactly at the reference point",
+        "It is already away from the reference point",
+        "It is slowing down and about to stop"
+      ],
+      "answer": "C",
+      "explanation": "The line does not start at the origin. At time = 0 the distance already has a value, so the car starts some distance away from the reference point.",
+      "diagram": true
+    },
+    {
+      "id": "069",
+      "source": "7cda35fb-0b79-4c91-9858-72df9b29e5b8",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the distance-time graph of a moving car.\n\nWhich statement describes the motion of the car?",
+      "choices": [
+        "It stays at rest all the time",
+        "It moves with a uniform speed",
+        "It moves with an increasing speed",
+        "It moves with a decreasing speed"
+      ],
+      "answer": "B",
+      "explanation": "The graph is a straight line, so its gradient is constant. A constant gradient on a distance-time graph means a uniform speed.",
+      "diagram": true
+    },
+    {
+      "id": "070",
+      "source": "d03b1f4b-a566-490d-b273-8ffb96b207ac",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of a car.\n\nWhat does the area under the graph represent?",
+      "choices": [
+        "The momentum of the car",
+        "The acceleration of the car",
+        "The displacement of the car",
+        "The average velocity of the car"
+      ],
+      "answer": "C",
+      "explanation": "The area under a velocity-time graph is velocity × time, which gives the displacement. The gradient gives the acceleration.",
+      "diagram": true
+    },
+    {
+      "id": "071",
+      "source": "d03b1f4b-a566-490d-b273-8ffb96b207ac",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of a car.\n\nWhich describes the displacement-time graph for the same motion?",
+      "choices": [
+        "A straight line that slopes upwards",
+        "A curve that becomes steeper with time",
+        "A straight line that is horizontal",
+        "A curve that becomes less steep with time"
+      ],
+      "answer": "B",
+      "explanation": "The velocity increases uniformly. Velocity is the gradient of a displacement-time graph, so that graph must get steeper and steeper.",
+      "diagram": true
+    },
+    {
+      "id": "072",
+      "source": "48e675c3-cbe4-49c4-a9b7-b37ef4f7608f",
+      "topic": "2.7 Impulse and Impulsive Force",
+      "question": "The diagram shows a graph of the force acting on an object against time.\n\nWhat is the impulse on the object from t = 0.4 s to t = 1.0 s?",
+      "choices": [
+        "600 N s",
+        "720 N s",
+        "360 N s",
+        "240 N s"
+      ],
+      "answer": "C",
+      "explanation": "Impulse = area under the force-time graph. From 0.4 s to 1.0 s the area is ½ × 0.6 × 1200 = 360 N s.",
+      "diagram": true
+    },
+    {
+      "id": "073",
+      "source": "48e675c3-cbe4-49c4-a9b7-b37ef4f7608f",
+      "topic": "2.7 Impulse and Impulsive Force",
+      "question": "The diagram shows a graph of the force acting on an object against time. The object has a mass of 20 kg and is at rest at t = 0 s.\n\nWhat is the velocity of the object at t = 1.0 s?",
+      "choices": [
+        "24 m s⁻¹",
+        "60 m s⁻¹",
+        "12 m s⁻¹",
+        "30 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Impulse = total area = ½ × 1.0 × 1200 = 600 N s. Impulse = change in momentum, so 600 = 20 × v and v = 30 m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "074",
+      "source": "7e12e317-0bda-4780-ad86-b8f9583790fe",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the displacement-time graph of an object.\n\nWhat is the velocity of the object from t = 10 s to t = 14 s?",
+      "choices": [
+        "−1.4 m s⁻¹",
+        "2.5 m s⁻¹",
+        "−2.5 m s⁻¹",
+        "−0.4 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "Velocity = gradient = (0 − 10) ÷ (14 − 10) = −2.5 m s⁻¹. The negative sign shows that the object is moving back.",
+      "diagram": true
+    },
+    {
+      "id": "075",
+      "source": "7e12e317-0bda-4780-ad86-b8f9583790fe",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the displacement-time graph of an object.\n\nWhat is the average speed of the object for the whole 18 s?",
+      "choices": [
+        "1.67 m s⁻¹",
+        "0 m s⁻¹",
+        "0.56 m s⁻¹",
+        "0.83 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Total distance = 10 + 10 + 5 + 5 = 30 m. Average speed = 30 ÷ 18 = 1.67 m s⁻¹. The average velocity is zero because the object ends where it started.",
+      "diagram": true
+    },
+    {
+      "id": "076",
+      "source": "423d21c5-dc6c-4575-acbc-a55618516693",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of a car.\n\nWhat is the acceleration of the car from N to O?",
+      "choices": [
+        "−2.0 m s⁻²",
+        "−0.5 m s⁻²",
+        "0.5 m s⁻²",
+        "2.0 m s⁻²"
+      ],
+      "answer": "D",
+      "explanation": "a = (v − u) ÷ t = [0 − (−10)] ÷ (45 − 40) = +2.0 m s⁻². The car is slowing down while moving in the negative direction, so its acceleration is positive.",
+      "diagram": true
+    },
+    {
+      "id": "077",
+      "source": "423d21c5-dc6c-4575-acbc-a55618516693",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of a car.\n\nWhat is the total displacement of the car after 45 s?",
+      "choices": [
+        "325 m",
+        "425 m",
+        "350 m",
+        "375 m"
+      ],
+      "answer": "A",
+      "explanation": "Area above the time axis = 100 + 150 + 100 + 25 = 375 m. Area below the axis = ½ × 10 × 10 = 50 m. Displacement = 375 − 50 = 325 m.",
+      "diagram": true
+    },
+    {
+      "id": "078",
+      "source": "54faf762-c293-4d21-966b-c6cb157c5754",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows a velocity-time graph of an object.\n\nWhat is the acceleration of the object in the first 6 s?",
+      "choices": [
+        "1.8 m s⁻²",
+        "5.0 m s⁻²",
+        "0.2 m s⁻²",
+        "2.0 m s⁻²"
+      ],
+      "answer": "B",
+      "explanation": "a = gradient = (30 − 0) ÷ (6 − 0) = 5.0 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "079",
+      "source": "54faf762-c293-4d21-966b-c6cb157c5754",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows a velocity-time graph of an object.\n\nAt what time does the object change its direction of motion?",
+      "choices": [
+        "15 s",
+        "6 s",
+        "17 s",
+        "11 s"
+      ],
+      "answer": "A",
+      "explanation": "The direction changes when the velocity changes from positive to negative. The graph crosses the time axis at t = 15 s. At 6 s the object only starts to slow down.",
+      "diagram": true
+    },
+    {
+      "id": "080",
+      "source": "8af7b16f-33ba-4c2c-9c5e-cf2b9769e2d1",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of an object moving in a straight line.\n\nWhat is the total distance travelled by the object in 20 s?",
+      "choices": [
+        "100 m",
+        "75 m",
+        "125 m",
+        "150 m"
+      ],
+      "answer": "C",
+      "explanation": "Area above the axis = ½ × (15 + 5) × 10 = 100 m. Area below the axis = ½ × 5 × 10 = 25 m. Distance = 100 + 25 = 125 m (the displacement is 100 − 25 = 75 m).",
+      "diagram": true
+    },
+    {
+      "id": "081",
+      "source": "8af7b16f-33ba-4c2c-9c5e-cf2b9769e2d1",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of an object moving in a straight line.\n\nWhat is the acceleration of the object from t = 10 s to t = 20 s?",
+      "choices": [
+        "2.0 m s⁻²",
+        "−0.5 m s⁻²",
+        "−1.0 m s⁻²",
+        "−2.0 m s⁻²"
+      ],
+      "answer": "D",
+      "explanation": "a = (v − u) ÷ t = (−10 − 10) ÷ (20 − 10) = −2.0 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "082",
+      "source": "cmtvaehkr005yz0wkcx1viodu",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of a motorcycle.\n\nWhat is the velocity of the motorcycle at t = 4 s?",
+      "choices": [
+        "4 m s⁻¹",
+        "8 m s⁻¹",
+        "16 m s⁻¹",
+        "12 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "After 2.5 s the acceleration is (0 − 20) ÷ 2.5 = −8 m s⁻². At t = 4 s, which is 1.5 s later, v = 20 − 8 × 1.5 = 8 m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "083",
+      "source": "cmtvaehkr005yz0wkcx1viodu",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of a motorcycle.\n\nWhat is the average velocity of the motorcycle for the 5 s?",
+      "choices": [
+        "4 m s⁻¹",
+        "10 m s⁻¹",
+        "20 m s⁻¹",
+        "5 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Displacement = area = ½ × 5 × 20 = 50 m. Average velocity = 50 ÷ 5 = 10 m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "084",
+      "source": "cmtvae8bw003vz0wkd3iauq3c",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of a school van.\n\nWhat is the acceleration of the van from t = 10 s to t = 15 s?",
+      "choices": [
+        "1.3 m s⁻²",
+        "0.25 m s⁻²",
+        "14 m s⁻²",
+        "4.0 m s⁻²"
+      ],
+      "answer": "D",
+      "explanation": "a = (v − u) ÷ t = (70 − 50) ÷ (15 − 10) = 4.0 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "085",
+      "source": "cmtvae8bw003vz0wkd3iauq3c",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of a school van.\n\nFor how long is the van at rest?",
+      "choices": [
+        "10 s",
+        "15 s",
+        "25 s",
+        "5 s"
+      ],
+      "answer": "D",
+      "explanation": "The van is at rest when its velocity is zero, from t = 25 s to t = 30 s, which is 5 s. In the first 10 s the line is horizontal but the van is moving at a constant 50 m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "086",
+      "source": "cmtvae8bw003vz0wkd3iauq3c",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of a school van.\n\nWhat is the total distance travelled by the van in 35 s?",
+      "choices": [
+        "1225 m",
+        "1125 m",
+        "1150 m",
+        "1175 m"
+      ],
+      "answer": "D",
+      "explanation": "Area above the axis = 500 + 300 + 350 = 1150 m. Area below the axis = ½ × 5 × 10 = 25 m. Distance = 1150 + 25 = 1175 m (the displacement is 1125 m).",
+      "diagram": true
+    },
+    {
+      "id": "087",
+      "source": "cmtvae8bw003vz0wkd3iauq3c",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of a school van.\n\nIn which time interval does the acceleration of the van have the largest magnitude?",
+      "choices": [
+        "From 0 s to 10 s",
+        "From 10 s to 15 s",
+        "From 15 s to 25 s",
+        "From 30 s to 35 s"
+      ],
+      "answer": "C",
+      "explanation": "The steepest part of the graph has the largest acceleration. From 15 s to 25 s, a = (0 − 70) ÷ 10 = −7 m s⁻². The others are 4, −2 and 0 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "088",
+      "source": "62a6771b-5d1e-4953-904f-64e88ed4c790",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of a car.\n\nIn which section is the car at rest?",
+      "choices": [
+        "RS",
+        "QR",
+        "PQ",
+        "OP"
+      ],
+      "answer": "A",
+      "explanation": "At rest means zero velocity, so the line lies on the time axis: section RS. In PQ the line is horizontal but above the axis, so the car moves at a constant velocity.",
+      "diagram": true
+    },
+    {
+      "id": "089",
+      "source": "62a6771b-5d1e-4953-904f-64e88ed4c790",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of a car.\n\nWhich statement describes the motion of the car in section ST?",
+      "choices": [
+        "It moves with a uniform velocity",
+        "It slows down in the original direction",
+        "It slows down in the opposite direction",
+        "It speeds up in the opposite direction"
+      ],
+      "answer": "D",
+      "explanation": "In ST the velocity is negative and its size keeps increasing. So the car moves in the opposite direction and gets faster.",
+      "diagram": true
+    },
+    {
+      "id": "090",
+      "source": "62a6771b-5d1e-4953-904f-64e88ed4c790",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of a car.\n\nAt which point is the car furthest from its starting position?",
+      "choices": [
+        "P",
+        "T",
+        "Q",
+        "R"
+      ],
+      "answer": "D",
+      "explanation": "The displacement keeps increasing while the velocity is positive, that is from O to R. After S the car moves back, and the area of ST is smaller than the area under OPQR, so T is nearer to the start than R.",
+      "diagram": true
+    },
+    {
+      "id": "091",
+      "source": "742a430b-032f-4c55-824b-7fc5d489e2da",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows a displacement-time graph of an object.\n\nWhat is the distance travelled by the object in the 10 s?",
+      "choices": [
+        "20 m",
+        "0 m",
+        "100 m",
+        "40 m"
+      ],
+      "answer": "A",
+      "explanation": "In the first 5 s the displacement stays at 20 m, so the object does not move. In the last 5 s it moves from 20 m to 0 m, a distance of 20 m.",
+      "diagram": true
+    },
+    {
+      "id": "092",
+      "source": "742a430b-032f-4c55-824b-7fc5d489e2da",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows a displacement-time graph of an object.\n\nWhat is the displacement of the object at t = 7.5 s?",
+      "choices": [
+        "10 m",
+        "15 m",
+        "7.5 m",
+        "5 m"
+      ],
+      "answer": "A",
+      "explanation": "From 5 s to 10 s the displacement falls uniformly from 20 m to 0 m, which is 4 m every second. After 2.5 s it has fallen by 10 m, so s = 20 − 10 = 10 m.",
+      "diagram": true
+    },
+    {
+      "id": "093",
+      "source": "7daad909-86ae-4f84-8ced-be843f4d60a8",
+      "topic": "2.1 Linear Motion",
+      "question": "The diagram shows Ramli's route. He cycles from P to Q and then to R.\n\nWhat are the distance he travels and the magnitude of his displacement?",
+      "choices": [
+        "Distance 5 km, displacement 5 km",
+        "Distance 7 km, displacement 5 km",
+        "Distance 7 km, displacement 7 km",
+        "Distance 5 km, displacement 7 km"
+      ],
+      "answer": "B",
+      "explanation": "Distance = length of the path = 4 + 3 = 7 km. Displacement = straight line from P to R = √(4² + 3²) = 5 km.",
+      "diagram": true
+    },
+    {
+      "id": "094",
+      "source": "7daad909-86ae-4f84-8ced-be843f4d60a8",
+      "topic": "2.1 Linear Motion",
+      "question": "The diagram shows Ramli's route. He cycles from P to Q, then to R, and then straight back to P. The whole trip takes 1 hour.\n\nWhat are his average speed and average velocity?",
+      "choices": [
+        "Speed 12 km h⁻¹, velocity 0 km h⁻¹",
+        "Speed 0 km h⁻¹, velocity 12 km h⁻¹",
+        "Speed 7 km h⁻¹, velocity 5 km h⁻¹",
+        "Speed 12 km h⁻¹, velocity 12 km h⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "PR = √(4² + 3²) = 5 km, so the total distance is 4 + 3 + 5 = 12 km and the average speed is 12 km h⁻¹. He ends at P where he started, so the displacement and the average velocity are zero.",
+      "diagram": true
+    },
+    {
+      "id": "095",
+      "source": "6b765f17-5f55-44a6-9107-677fef7fcbd0",
+      "topic": "2.1 Linear Motion",
+      "question": "The diagram shows a circular track of radius 10 m. A girl starts at X and runs one complete lap in 40 s.\n\nWhat is her average speed?",
+      "choices": [
+        "0 m s⁻¹",
+        "1.57 m s⁻¹",
+        "0.79 m s⁻¹",
+        "0.50 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Distance = 2πr = 2 × 3.142 × 10 = 62.8 m. Average speed = 62.8 ÷ 40 = 1.57 m s⁻¹. Her average velocity is zero, but the question asks for speed.",
+      "diagram": true
+    },
+    {
+      "id": "096",
+      "source": "cmtvae7fs003qz0wkmq0mlrpm",
+      "topic": "2.1 Linear Motion",
+      "question": "The diagram shows the positions of a car at t = 0 s, t = 1 s and t = 2 s. The car has a uniform acceleration.\n\nWhat is the acceleration of the car?",
+      "choices": [
+        "−10 m s⁻²",
+        "10 m s⁻²",
+        "−5 m s⁻²",
+        "−25 m s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "Average velocity in the 1st second = 30 m s⁻¹ and in the 2nd second = 20 m s⁻¹. These are 1 s apart, so a = (20 − 30) ÷ 1 = −10 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "097",
+      "source": "7fb48154-a57c-475a-a1ef-1fc4ea6cc89b",
+      "topic": "2.5 Momentum",
+      "question": "The diagram shows two balls, P and Q, moving towards each other on a smooth surface. After the collision, P moves to the left at 1 m s⁻¹.\n\nWhat is the velocity of Q after the collision?",
+      "choices": [
+        "3 m s⁻¹ to the left",
+        "1 m s⁻¹ to the left",
+        "3 m s⁻¹ to the right",
+        "1 m s⁻¹ to the right"
+      ],
+      "answer": "D",
+      "explanation": "Take right as positive. Before: (1.0 × 2) + (0.5 × −5) = −0.5 kg m s⁻¹. After: (1.0 × −1) + 0.5v = −0.5, so v = +1 m s⁻¹, to the right.",
+      "diagram": true
+    },
+    {
+      "id": "098",
+      "source": "7fb48154-a57c-475a-a1ef-1fc4ea6cc89b",
+      "topic": "2.5 Momentum",
+      "question": "The diagram shows two balls, P and Q, moving towards each other on a smooth surface.\n\nWhich ball has the larger magnitude of momentum, and what is its value?",
+      "choices": [
+        "Q, 2.5 kg m s⁻¹",
+        "P, 2.5 kg m s⁻¹",
+        "P, 2.0 kg m s⁻¹",
+        "Q, 5.0 kg m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "P: 1.0 × 2 = 2.0 kg m s⁻¹. Q: 0.5 × 5 = 2.5 kg m s⁻¹. Q has less mass but moves much faster, so its momentum is larger.",
+      "diagram": true
+    },
+    {
+      "id": "099",
+      "source": "6a2831ac-6b19-4e07-be7e-661d8785bb59",
+      "topic": "2.6 Force",
+      "question": "The diagram shows a man pushing a trolley of goods along a level floor. He pushes with a horizontal force of 30 N and the trolley moves at a constant velocity.\n\nWhat is the frictional force on the trolley?",
+      "choices": [
+        "0 N",
+        "60 N",
+        "15 N",
+        "30 N"
+      ],
+      "answer": "D",
+      "explanation": "Constant velocity means zero acceleration, so the net force is zero (F = ma). The friction must be equal to the push, 30 N, in the opposite direction.",
+      "diagram": true
+    },
+    {
+      "id": "100",
+      "source": "6a2831ac-6b19-4e07-be7e-661d8785bb59",
+      "topic": "2.6 Force",
+      "question": "The diagram shows a man pushing a trolley of goods along a level floor. The trolley and goods have a total mass of 50 kg. He pushes with a horizontal force of 95 N and the frictional force is 15 N.\n\nHow long does the trolley take to reach 4.0 m s⁻¹ from rest?",
+      "choices": [
+        "2.1 s",
+        "6.4 s",
+        "1.6 s",
+        "2.5 s"
+      ],
+      "answer": "D",
+      "explanation": "Net force = 95 − 15 = 80 N, so a = F ÷ m = 80 ÷ 50 = 1.6 m s⁻². t = (v − u) ÷ a = 4.0 ÷ 1.6 = 2.5 s.",
+      "diagram": true
+    },
+    {
+      "id": "101",
+      "source": "008c06ee-76b8-4fcc-a8f7-e9e001db8cc5",
+      "topic": "2.5 Momentum",
+      "question": "The diagram shows a bullet fired from a gun. The gun has a mass of 2.0 kg and recoils with the velocity vₚ shown.\n\nWhat is the magnitude of the momentum of the bullet as it leaves the gun?",
+      "choices": [
+        "2.05 kg m s⁻¹",
+        "40 kg m s⁻¹",
+        "0.025 kg m s⁻¹",
+        "0.10 kg m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "The total momentum is zero before firing, so the bullet and the gun have equal and opposite momentum. Momentum of gun = 2.0 × 0.05 = 0.10 kg m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "102",
+      "source": "55bba110-f6cc-4878-8305-387ff8bbe9d6",
+      "topic": "2.6 Force",
+      "question": "The diagram shows two trolleys, R and S, each pushed from rest. The net force on each trolley is the same. The total mass of R is 40 kg and the total mass of S is 60 kg.\n\nWhat is the ratio of the acceleration of R to the acceleration of S?",
+      "choices": [
+        "1 : 1",
+        "9 : 4",
+        "2 : 3",
+        "3 : 2"
+      ],
+      "answer": "D",
+      "explanation": "a = F ÷ m, so for the same force the acceleration is inversely proportional to the mass. a(R) : a(S) = 60 : 40 = 3 : 2.",
+      "diagram": true
+    },
+    {
+      "id": "103",
+      "source": "55bba110-f6cc-4878-8305-387ff8bbe9d6",
+      "topic": "2.6 Force",
+      "question": "The diagram shows two trolleys, R and S, each pushed from rest. A student uses them to study how mass affects acceleration.\n\nWhich quantity must be kept the same for both trolleys?",
+      "choices": [
+        "The acceleration of the trolley",
+        "The final velocity of the trolley",
+        "The force pushing the trolley",
+        "The total mass of the trolley"
+      ],
+      "answer": "C",
+      "explanation": "Mass is the manipulated variable and acceleration is the responding variable. The force must be the constant variable so that the test is fair.",
+      "diagram": true
+    },
+    {
+      "id": "104",
+      "source": "cmtvaejcy006dz0wkwpizd6ff",
+      "topic": "2.6 Force",
+      "question": "The diagram shows the forces on a drone of mass 1.5 kg. The drone hovers at a fixed height.\n\nWhat is the thrust? [g = 9.81 m s⁻²]",
+      "choices": [
+        "14.7 N",
+        "0 N",
+        "1.5 N",
+        "6.5 N"
+      ],
+      "answer": "A",
+      "explanation": "Hovering means no acceleration, so the net force is zero. Thrust = gravitational force = mg = 1.5 × 9.81 = 14.7 N.",
+      "diagram": true
+    },
+    {
+      "id": "105",
+      "source": "cmtvaejcy006dz0wkwpizd6ff",
+      "topic": "2.6 Force",
+      "question": "The diagram shows the forces on a drone. The drone is moving upwards when the thrust becomes smaller than the gravitational force.\n\nWhat happens to the drone straight after this?",
+      "choices": [
+        "It keeps moving upwards but slows down",
+        "It stops at once and hovers in the air",
+        "It starts moving downwards at once",
+        "It keeps moving upwards at the same velocity"
+      ],
+      "answer": "A",
+      "explanation": "The net force is now downwards, so the acceleration is downwards. The drone is still moving upwards, so it slows down first before it can stop and come down.",
+      "diagram": true
+    },
+    {
+      "id": "106",
+      "source": "63ca68bd-7f1e-4913-875e-e098f70ee5c3",
+      "topic": "2.5 Momentum",
+      "question": "The diagram shows three identical metal balls, P, Q and R. Ball P is released and hits Q. Ball R then swings out with about the same speed that P had.\n\nWhy does this happen?",
+      "choices": [
+        "The mass of P is passed on through Q to R",
+        "The inertia of P is passed on through Q to R",
+        "The momentum of P is passed on through Q to R",
+        "The weight of P is passed on through Q to R"
+      ],
+      "answer": "C",
+      "explanation": "Momentum is conserved in the collision. P stops and its momentum is transferred through Q to R. R has the same mass, so it leaves with the same speed.",
+      "diagram": true
+    },
+    {
+      "id": "107",
+      "source": "ca496954-10e2-49d2-b81f-d1e53e05fe83",
+      "topic": "2.1 Linear Motion",
+      "question": "Which motion has zero acceleration?",
+      "choices": [
+        "A bus pulling away from a bus stop",
+        "A mango falling from a tree",
+        "A train braking as it enters a station",
+        "A lift rising at a steady 2 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Acceleration is the rate of change of velocity. Only the lift has a velocity that does not change, so its acceleration is zero.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "cmtvae0cd0028z0wk9bwc22e7",
+      "topic": "2.1 Linear Motion",
+      "question": "A car accelerates uniformly from 10 m s⁻¹ to 30 m s⁻¹ in 8 s.\n\nWhat is its acceleration?",
+      "choices": [
+        "2.5 m s⁻²",
+        "5.0 m s⁻²",
+        "0.4 m s⁻²",
+        "3.75 m s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "a = (v − u) ÷ t = (30 − 10) ÷ 8 = 2.5 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "959234f5-f147-4212-afc8-f10786351628",
+      "topic": "2.1 Linear Motion",
+      "question": "A cyclist moving at 4.0 m s⁻¹ accelerates uniformly at 0.5 m s⁻² over a distance of 48 m.\n\nWhat is her final velocity?",
+      "choices": [
+        "6.9 m s⁻¹",
+        "10 m s⁻¹",
+        "28 m s⁻¹",
+        "8.0 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "v² = u² + 2as = 4.0² + (2 × 0.5 × 48) = 16 + 48 = 64, so v = 8.0 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "cmtvaeoqs007hz0wkouo9ehvu",
+      "topic": "2.1 Linear Motion",
+      "question": "A ticker timer has a frequency of 50 Hz. A strip of tape with 10 ticks is 12 cm long.\n\nWhat is the average velocity for this strip?",
+      "choices": [
+        "600 cm s⁻¹",
+        "60 cm s⁻¹",
+        "6.0 cm s⁻¹",
+        "120 cm s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "One tick = 0.02 s, so 10 ticks = 0.2 s. Average velocity = 12 ÷ 0.2 = 60 cm s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "cmtvaegtc005tz0wkxjhiwgte",
+      "topic": "2.1 Linear Motion",
+      "question": "A ticker tape is cut into 10-tick strips. The strips are pasted side by side in order to make a tape chart. Each strip is longer than the one before it by the same amount.\n\nWhat type of motion does the chart show?",
+      "choices": [
+        "Uniform deceleration",
+        "Uniform velocity",
+        "Increasing acceleration",
+        "Uniform acceleration"
+      ],
+      "answer": "D",
+      "explanation": "The length of each strip shows the velocity. The velocity rises by the same amount in each equal time interval, so the acceleration is uniform.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "63d03d9f-6431-4344-94f7-1fa131b125f4",
+      "topic": "2.1 Linear Motion",
+      "question": "A ticker timer of frequency 50 Hz is used with a trolley. Two 10-tick strips that follow each other are 4.0 cm and 6.0 cm long.\n\nWhat is the acceleration of the trolley?",
+      "choices": [
+        "10 cm s⁻²",
+        "25 cm s⁻²",
+        "100 cm s⁻²",
+        "50 cm s⁻²"
+      ],
+      "answer": "D",
+      "explanation": "Each strip takes 10 × 0.02 = 0.2 s. u = 4.0 ÷ 0.2 = 20 cm s⁻¹ and v = 6.0 ÷ 0.2 = 30 cm s⁻¹. The strips are 0.2 s apart, so a = (30 − 20) ÷ 0.2 = 50 cm s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "92e82f87-ae1d-4ee7-9648-a7f5869de304",
+      "topic": "2.1 Linear Motion",
+      "question": "A car moving at 24 m s⁻¹ brakes and comes to rest uniformly in 6.0 s.\n\nWhat is its stopping distance?",
+      "choices": [
+        "4.0 m",
+        "72 m",
+        "48 m",
+        "144 m"
+      ],
+      "answer": "B",
+      "explanation": "s = ½(u + v)t = ½ × (24 + 0) × 6.0 = 72 m.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "3d9e568f-0beb-48c5-8028-ea61c7b80e46",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "A toy car has a displacement-time graph that is a straight line sloping down to the time axis.\n\nHow is the toy car moving?",
+      "choices": [
+        "It stays at rest at the starting point",
+        "With uniform deceleration away from the start",
+        "With uniform velocity back towards the start",
+        "With uniform acceleration towards the start"
+      ],
+      "answer": "C",
+      "explanation": "A straight line means a constant gradient, so the velocity is uniform. The gradient is negative and the displacement falls to zero, so the car is returning to the start.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "faac6257-d78d-45f1-94e5-eaaabde8820e",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "A velocity-time graph is a straight line that slopes upwards from the origin.\n\nWhich describes the acceleration-time graph for the same motion?",
+      "choices": [
+        "A horizontal line along the time axis",
+        "A horizontal line above the time axis",
+        "A straight line sloping downwards to the axis",
+        "A straight line sloping upwards from the origin"
+      ],
+      "answer": "B",
+      "explanation": "The gradient of the velocity-time graph is constant and positive. So the acceleration has one fixed positive value, which is a horizontal line above the time axis.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "d03b1f4b-a566-490d-b273-8ffb96b207ac",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The velocity of a trolley is recorded every second. At 0 s, 1 s, 2 s and 3 s it is 0, 3, 6 and 9 m s⁻¹.\n\nWhat is the displacement of the trolley in these 3 s?",
+      "choices": [
+        "27 m",
+        "13.5 m",
+        "9.0 m",
+        "18 m"
+      ],
+      "answer": "B",
+      "explanation": "The velocity rises uniformly, so s = ½(u + v)t = ½ × (0 + 9) × 3 = 13.5 m. This is the area of the triangle under the velocity-time graph.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "fe8fb5b9-6af8-4ea2-86b5-6e87716d2575",
+      "topic": "2.3 Free Fall Motion",
+      "question": "A ball is thrown vertically upwards at 14.7 m s⁻¹.\n\nHow long does it take to reach its highest point? [g = 9.81 m s⁻²; ignore air resistance]",
+      "choices": [
+        "11.0 s",
+        "1.50 s",
+        "0.67 s",
+        "3.00 s"
+      ],
+      "answer": "B",
+      "explanation": "At the highest point v = 0. Using v = u − gt: 0 = 14.7 − 9.81t, so t = 14.7 ÷ 9.81 = 1.50 s.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "cmtvadtj40010z0wkrs3fi3gr",
+      "topic": "2.3 Free Fall Motion",
+      "question": "A stone is thrown vertically upwards and returns to the thrower's hand after 4.0 s.\n\nAt what speed was it thrown? [g = 9.81 m s⁻²; ignore air resistance]",
+      "choices": [
+        "9.81 m s⁻¹",
+        "39.2 m s⁻¹",
+        "4.9 m s⁻¹",
+        "19.6 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "The stone takes half the time, 2.0 s, to reach the top, where v = 0. So 0 = u − 9.81 × 2.0 and u = 19.6 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "7b29874f-47f6-4a41-ace3-b46417811451",
+      "topic": "2.3 Free Fall Motion",
+      "question": "A flowerpot falls from rest from a balcony 20 m above the ground.\n\nHow long does it take to reach the ground? [g = 9.81 m s⁻²; ignore air resistance]",
+      "choices": [
+        "1.43 s",
+        "0.49 s",
+        "2.02 s",
+        "4.08 s"
+      ],
+      "answer": "C",
+      "explanation": "s = ½gt², so t = √(2s ÷ g) = √(2 × 20 ÷ 9.81) = √4.08 = 2.02 s.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "a835d38c-ab96-4223-bf6d-9a92019ccb1c",
+      "topic": "2.3 Free Fall Motion",
+      "question": "A stone is dropped from rest from the top of a cliff.\n\nWhat is its velocity after 3.0 s? [g = 9.81 m s⁻²; ignore air resistance]",
+      "choices": [
+        "3.27 m s⁻¹",
+        "44.1 m s⁻¹",
+        "29.4 m s⁻¹",
+        "9.81 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "v = u + gt = 0 + 9.81 × 3.0 = 29.4 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "5bf6d0b7-2d0b-4b83-8f11-57378731d45b",
+      "topic": "2.3 Free Fall Motion",
+      "question": "A stone falls freely near the surface of the Earth.\n\nWhich quantity increases by 9.81 units in every second?",
+      "choices": [
+        "Its acceleration, in m s⁻²",
+        "Its velocity, in m s⁻¹",
+        "Its displacement, in m",
+        "Its weight, in N"
+      ],
+      "answer": "B",
+      "explanation": "The acceleration stays at 9.81 m s⁻², which means the velocity goes up by 9.81 m s⁻¹ every second. The weight does not change.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "20d813e7-1e00-48d6-8061-54456ebcac65",
+      "topic": "2.3 Free Fall Motion",
+      "question": "A 1 kg ball and a 5 kg ball are dropped together from the same height. Air resistance is ignored.\n\nHow do their weights and their accelerations compare?",
+      "choices": [
+        "Same weight, different accelerations",
+        "Same weight, same acceleration",
+        "Different weights, same acceleration",
+        "Different weights, different accelerations"
+      ],
+      "answer": "C",
+      "explanation": "Weight = mg, so the 5 kg ball has five times the weight. But a = W ÷ m = g for both balls, so they fall with the same acceleration.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "4263e798-11c8-43f1-b577-2df71ccc9aa7",
+      "topic": "2.3 Free Fall Motion",
+      "question": "In an experiment to find g, a steel ball is released from rest. An electronic timer shows that it takes 0.40 s to fall 0.78 m.\n\nWhat value of g does this give?",
+      "choices": [
+        "3.90 m s⁻²",
+        "4.88 m s⁻²",
+        "9.75 m s⁻²",
+        "1.95 m s⁻²"
+      ],
+      "answer": "C",
+      "explanation": "s = ½gt², so g = 2s ÷ t² = (2 × 0.78) ÷ 0.40² = 1.56 ÷ 0.16 = 9.75 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "3b997ee2-3277-443d-a831-42af5f606e81",
+      "topic": "2.3 Free Fall Motion",
+      "question": "A flat sheet of paper falls much more slowly than a coin. When the same sheet is crushed into a tight ball, it falls almost together with the coin.\n\nWhy?",
+      "choices": [
+        "The air resistance on the paper becomes much smaller",
+        "The pull of gravity on the paper becomes stronger",
+        "The mass of the paper becomes much bigger",
+        "The weight of the paper becomes much bigger"
+      ],
+      "answer": "A",
+      "explanation": "Crushing the paper does not change its mass or weight. It only makes the surface area smaller, so the air resistance is smaller and the motion is closer to free fall.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "cmtvadqly000bz0wkatotv0an",
+      "topic": "2.4 Inertia",
+      "question": "A puck slides on smooth ice and no net force acts on it.\n\nAccording to Newton's First Law of Motion, what will the puck do?",
+      "choices": [
+        "Speed up gradually as it moves",
+        "Stop at once where it is",
+        "Slow down gradually and then stop",
+        "Keep moving at a constant velocity"
+      ],
+      "answer": "D",
+      "explanation": "With no net force, a moving object keeps moving in a straight line at a constant velocity. A force is needed to change the motion, not to keep it going.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "fa6def15-8545-4646-836c-c1856cf6d682",
+      "topic": "2.4 Inertia",
+      "question": "A lorry carries heavy logs.\n\nWhich feature protects the driver from the logs sliding forwards when the lorry stops suddenly?",
+      "choices": [
+        "A strong steel frame behind the cabin",
+        "Wider tyres fitted on the rear wheels",
+        "A larger fuel tank under the cabin",
+        "Softer springs under the driver's seat"
+      ],
+      "answer": "A",
+      "explanation": "When the lorry stops suddenly, the inertia of the logs keeps them moving forwards. A strong steel frame between the logs and the cabin stops them from hitting the driver.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "e81bfce8-c18f-4615-852d-375b9edcef63",
+      "topic": "2.4 Inertia",
+      "question": "A bottle of chilli sauce is moved quickly downwards with its mouth pointing down and then stopped suddenly. Some sauce comes out.\n\nWhy does the sauce come out?",
+      "choices": [
+        "Its inertia keeps it moving downwards",
+        "An impulsive force pushes it out",
+        "Its weight becomes larger when it stops",
+        "The bottle passes its momentum to it"
+      ],
+      "answer": "A",
+      "explanation": "The sauce is moving downwards with the bottle. When the bottle stops, the inertia of the sauce makes it carry on moving downwards and out of the bottle.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "617c04be-740e-4b02-8d68-858e9d6bee6c",
+      "topic": "2.4 Inertia",
+      "question": "Passengers standing in a bus tend to fall backwards when the bus moves off suddenly.\n\nWhy?",
+      "choices": [
+        "A backward force from the bus acts on them",
+        "Their weight decreases as the bus moves",
+        "Their inertia tends to keep them at rest",
+        "Their momentum is conserved backwards"
+      ],
+      "answer": "C",
+      "explanation": "The passengers were at rest. Their inertia makes their bodies tend to stay at rest while their feet are carried forwards by the bus, so they seem to fall backwards.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "14b904b6-db54-4ff4-b4a7-fbe33e904fab",
+      "topic": "2.4 Inertia",
+      "question": "A student hangs two identical buckets from ropes of the same length to show that inertia depends on mass. He gives each bucket the same push.\n\nWhat must be different between the two buckets?",
+      "choices": [
+        "The size of the push given",
+        "The mass of sand placed inside",
+        "The shape of the bucket used",
+        "The length of the rope used"
+      ],
+      "answer": "B",
+      "explanation": "Mass is the manipulated variable, so one bucket is empty and the other is filled with sand. The bucket with more mass is harder to start moving and harder to stop.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "cmtvaemsm0072z0wkbxkwtcsk",
+      "topic": "2.4 Inertia",
+      "question": "A large equipment box floats inside a space station, where it seems to have no weight.\n\nWhich statement about the box is correct?",
+      "choices": [
+        "It has no inertia because it has no mass",
+        "It has no inertia because it has no weight",
+        "It has more inertia than it had on the Earth",
+        "It still has inertia because it still has mass"
+      ],
+      "answer": "D",
+      "explanation": "Inertia depends only on mass, and the mass of the box has not changed. A force is still needed to start it moving or to stop it.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "1a9434dc-12ab-426b-a2bf-ef47850b548c",
+      "topic": "2.4 Inertia",
+      "question": "Which car part is NOT designed to reduce the negative effects of inertia on the people in the car?",
+      "choices": [
+        "Airbag",
+        "Headrest",
+        "Seat belt",
+        "Rear-view mirror"
+      ],
+      "answer": "D",
+      "explanation": "Seat belts and airbags hold the body back when the car stops suddenly, and a headrest supports the head when the car is hit from behind. A mirror only helps the driver to see.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "cmtvaec3b004pz0wklqq0my4e",
+      "topic": "2.5 Momentum",
+      "question": "A car of mass 1500 kg moves at 72 km h⁻¹.\n\nWhat is its momentum?",
+      "choices": [
+        "108 000 kg m s⁻¹",
+        "21 600 kg m s⁻¹",
+        "30 000 kg m s⁻¹",
+        "5400 kg m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "72 km h⁻¹ = 72 000 m ÷ 3600 s = 20 m s⁻¹. p = mv = 1500 × 20 = 30 000 kg m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "3c2f89cd-3d07-4ebb-a62f-fcb1dde81560",
+      "topic": "2.5 Momentum",
+      "question": "A car of mass 1200 kg moving at 20 m s⁻¹ hits the back of a car of mass 800 kg that is moving at 10 m s⁻¹ in the same direction. The cars lock together.\n\nWhat is their common velocity just after the collision?",
+      "choices": [
+        "15 m s⁻¹",
+        "30 m s⁻¹",
+        "12 m s⁻¹",
+        "16 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Total momentum before = (1200 × 20) + (800 × 10) = 32 000 kg m s⁻¹. After: (1200 + 800)v = 32 000, so v = 16 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "8ed21c41-3727-4252-a07d-10bda1b84b6f",
+      "topic": "2.5 Momentum",
+      "question": "A 3 kg trolley moving to the right at 4 m s⁻¹ collides head-on with a 1 kg trolley moving to the left at 4 m s⁻¹. They stick together.\n\nWhat is their velocity after the collision?",
+      "choices": [
+        "8 m s⁻¹ to the right",
+        "4 m s⁻¹ to the right",
+        "2 m s⁻¹ to the right",
+        "2 m s⁻¹ to the left"
+      ],
+      "answer": "C",
+      "explanation": "Take right as positive. Total momentum = (3 × 4) + (1 × −4) = 8 kg m s⁻¹. (3 + 1)v = 8, so v = +2 m s⁻¹, to the right.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "3049f89b-5e93-4ec1-afa9-ff124fab89ac",
+      "topic": "2.5 Momentum",
+      "question": "A boy of mass 50 kg jumps from a stationary boat of mass 100 kg towards a jetty with a horizontal velocity of 3.0 m s⁻¹.\n\nWhat is the velocity of the boat just after he jumps?",
+      "choices": [
+        "6.0 m s⁻¹ away from the jetty",
+        "1.5 m s⁻¹ towards the jetty",
+        "1.5 m s⁻¹ away from the jetty",
+        "3.0 m s⁻¹ away from the jetty"
+      ],
+      "answer": "C",
+      "explanation": "Total momentum before = 0. So 0 = (50 × 3.0) + 100v, giving v = −1.5 m s⁻¹. The boat moves in the opposite direction to the boy, away from the jetty.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "eaf4563d-e417-4571-bc78-7ad9d01b805a",
+      "topic": "2.5 Momentum",
+      "question": "In an experiment, trolley A of mass 1.0 kg moves at 0.6 m s⁻¹ and hits trolley B of mass 1.0 kg, which is at rest. They stick together and move off at 0.3 m s⁻¹.\n\nWhat do these results show about the total momentum?",
+      "choices": [
+        "Conserved: 0.6 kg m s⁻¹ before and after",
+        "Not conserved: 0.6 before, 0.3 kg m s⁻¹ after",
+        "Not conserved: 0.3 before, 0.6 kg m s⁻¹ after",
+        "Conserved: 0.3 kg m s⁻¹ before and after"
+      ],
+      "answer": "A",
+      "explanation": "Before: 1.0 × 0.6 = 0.6 kg m s⁻¹. After: (1.0 + 1.0) × 0.3 = 0.6 kg m s⁻¹. The total momentum is the same, so it is conserved.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "efa8c31b-1f0d-4606-aa08-f4c5d5189599",
+      "topic": "2.5 Momentum",
+      "question": "Under what condition is the total momentum of two colliding objects conserved?",
+      "choices": [
+        "The two objects move in the same direction",
+        "The two objects have the same mass",
+        "No external force acts on the two objects",
+        "The two objects stick together afterwards"
+      ],
+      "answer": "C",
+      "explanation": "The principle of conservation of momentum holds for any collision or explosion as long as no external force acts on the system.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "afe5711d-0818-4cd0-b6c9-1f5e5cb150ee",
+      "topic": "2.5 Momentum",
+      "question": "A toy car of mass 500 g moves at 40 cm s⁻¹.\n\nWhat is its momentum in SI units?",
+      "choices": [
+        "0.20 kg m s⁻¹",
+        "2.0 kg m s⁻¹",
+        "20 kg m s⁻¹",
+        "20 000 kg m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Convert first: 500 g = 0.5 kg and 40 cm s⁻¹ = 0.40 m s⁻¹. p = mv = 0.5 × 0.40 = 0.20 kg m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "cmtvaeiku0068z0wkx2f0sjoh",
+      "topic": "2.6 Force",
+      "question": "A trolley of mass 0.5 kg speeds up from 2.0 m s⁻¹ to 8.0 m s⁻¹ in 3.0 s.\n\nWhat is the net force on the trolley?",
+      "choices": [
+        "4.0 N",
+        "1.0 N",
+        "3.0 N",
+        "1.3 N"
+      ],
+      "answer": "B",
+      "explanation": "a = (8.0 − 2.0) ÷ 3.0 = 2.0 m s⁻². F = ma = 0.5 × 2.0 = 1.0 N.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "6c2d9776-f1d7-4395-9589-43f7be719151",
+      "topic": "2.6 Force",
+      "question": "A force gives a 2 kg block an acceleration of 6 m s⁻² on a smooth surface.\n\nWhat acceleration does the same force give to a 3 kg block?",
+      "choices": [
+        "4 m s⁻²",
+        "12 m s⁻²",
+        "9 m s⁻²",
+        "2 m s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "F = ma = 2 × 6 = 12 N. For the 3 kg block, a = F ÷ m = 12 ÷ 3 = 4 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "cmtvady1v001tz0wk7fcx9sm9",
+      "topic": "2.6 Force",
+      "question": "In an experiment on force and acceleration, a trolley is pulled by one, two and then three identical elastic cords. Each cord is always stretched to the same length.\n\nWhy must the stretched length be the same?",
+      "choices": [
+        "So that the timer ticks at the same rate",
+        "So that the trolley has the same mass",
+        "So that each cord gives the same force",
+        "So that friction on the trolley is zero"
+      ],
+      "answer": "C",
+      "explanation": "An elastic cord stretched to a fixed length pulls with a fixed force. Then two cords give exactly 2 units of force and three cords give 3 units.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "84bac6cc-55d2-4031-b677-f225c29c9e1b",
+      "topic": "2.6 Force",
+      "question": "In an experiment on force and acceleration, the runway for the trolley is tilted slightly until the trolley rolls down at a constant velocity on its own.\n\nWhat is the purpose of tilting the runway?",
+      "choices": [
+        "To balance out the friction on the trolley",
+        "To increase the mass of the trolley",
+        "To increase the weight of the trolley",
+        "To make the ticker timer tick faster"
+      ],
+      "answer": "A",
+      "explanation": "On a friction-compensated runway, friction is cancelled out. The pull of the elastic cord is then the only net force that accelerates the trolley.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "33488755-f134-4a01-99fe-617e94f036ee",
+      "topic": "2.6 Force",
+      "question": "A student applies net forces of 2 N, 4 N and 6 N to a trolley. The accelerations are 0.5, 1.0 and 1.5 m s⁻².\n\nWhat is the mass of the trolley?",
+      "choices": [
+        "4.0 kg",
+        "0.25 kg",
+        "3.0 kg",
+        "1.0 kg"
+      ],
+      "answer": "A",
+      "explanation": "m = F ÷ a = 2 ÷ 0.5 = 4.0 kg. The other pairs give the same value: 4 ÷ 1.0 and 6 ÷ 1.5.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "cmtvaeshg0080z0wkic233k0u",
+      "topic": "2.6 Force",
+      "question": "A student keeps the force constant and changes the mass, m, of a trolley. His plot of acceleration, a, against 1/m is a straight line through the origin.\n\nWhat can he conclude?",
+      "choices": [
+        "a is inversely proportional to m",
+        "a is directly proportional to m",
+        "a does not depend on m",
+        "a is directly proportional to m²"
+      ],
+      "answer": "A",
+      "explanation": "A straight line through the origin shows that a is directly proportional to 1/m. This means a is inversely proportional to m.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "627af97b-8ba3-4a5a-8479-23e47bf359ff",
+      "topic": "2.6 Force",
+      "question": "Which unit is equivalent to the newton?",
+      "choices": [
+        "kg m⁻¹ s⁻²",
+        "kg m s⁻¹",
+        "kg m² s⁻²",
+        "kg m s⁻²"
+      ],
+      "answer": "D",
+      "explanation": "F = ma, so the unit of force is kg × m s⁻² = kg m s⁻². The unit kg m s⁻¹ is for momentum.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "8c31cffc-780e-443a-be7a-9a6763610133",
+      "topic": "2.7 Impulse and Impulsive Force",
+      "question": "A football of mass 0.4 kg is at rest. It is kicked and leaves the foot at 25 m s⁻¹.\n\nWhat is the impulse on the ball?",
+      "choices": [
+        "10 N s",
+        "62.5 N s",
+        "0.016 N s",
+        "25.4 N s"
+      ],
+      "answer": "A",
+      "explanation": "Impulse = change in momentum = mv − mu = (0.4 × 25) − 0 = 10 N s.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "65763be4-df7d-44c1-a93d-ab55c330ea3e",
+      "topic": "2.7 Impulse and Impulsive Force",
+      "question": "A trolley of mass 3 kg moves at 2 m s⁻¹. An impulse of 12 N s acts on it in the direction of its motion.\n\nWhat is its new velocity?",
+      "choices": [
+        "4 m s⁻¹",
+        "14 m s⁻¹",
+        "8 m s⁻¹",
+        "6 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Impulse = mv − mu, so 12 = 3v − (3 × 2). 3v = 18 and v = 6 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "869188be-aede-49b1-806d-2443bfa48822",
+      "topic": "2.7 Impulse and Impulsive Force",
+      "question": "A gymnast of mass 60 kg lands on the floor at 5.0 m s⁻¹. She keeps her legs stiff and stops in 0.05 s.\n\nWhat is the average impulsive force on her?",
+      "choices": [
+        "6000 N",
+        "600 N",
+        "15 N",
+        "300 N"
+      ],
+      "answer": "A",
+      "explanation": "F = (mv − mu) ÷ t = (60 × 5.0) ÷ 0.05 = 6000 N. Bending the knees to stop in 0.5 s would cut the force to 600 N.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "d2e9c098-4272-4cfe-bc6e-1d1629039712",
+      "topic": "2.7 Impulse and Impulsive Force",
+      "question": "A car hits a wall and stops. The airbag does not change the driver's change in momentum.\n\nWhat does the airbag change?",
+      "choices": [
+        "The mass of the driver, which becomes smaller",
+        "The total impulse, which becomes much smaller",
+        "The time taken to stop, which becomes longer",
+        "The speed before the crash, which becomes lower"
+      ],
+      "answer": "C",
+      "explanation": "The driver goes from the same speed to rest, so the change in momentum (impulse) is the same. The airbag lengthens the stopping time, so the impulsive force is smaller.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "7de57753-c615-449f-9bb0-00ac72ffc9f7",
+      "topic": "2.7 Impulse and Impulsive Force",
+      "question": "Two identical balls hit the ground at the same speed and stop. Ball X lands on concrete and ball Y lands on soft sand.\n\nWhich comparison is correct?",
+      "choices": [
+        "Same impulse on both, larger force on X",
+        "Larger impulse on X, same force on both",
+        "Same impulse on both, larger force on Y",
+        "Larger impulse on Y, same force on both"
+      ],
+      "answer": "A",
+      "explanation": "Both balls have the same change in momentum, so the impulse is the same. Concrete stops X in a shorter time, so the impulsive force on X is larger.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "21f342ec-39c8-4212-a87e-c4180b56f2ca",
+      "topic": "2.7 Impulse and Impulsive Force",
+      "question": "A cricket ball of mass 0.16 kg moving at 30 m s⁻¹ is caught. The fielder pulls his hands back so that the ball stops in 0.20 s.\n\nWhat is the average force on the ball?",
+      "choices": [
+        "24 N",
+        "0.96 N",
+        "150 N",
+        "4.8 N"
+      ],
+      "answer": "A",
+      "explanation": "F = (mv − mu) ÷ t = (0.16 × 30) ÷ 0.20 = 4.8 ÷ 0.20 = 24 N.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "3e86c9d7-9e1b-4e34-b277-2a5ddc867f8a",
+      "topic": "2.7 Impulse and Impulsive Force",
+      "question": "What is meant by impulsive force?",
+      "choices": [
+        "The rate of change of momentum in a collision",
+        "The total change of momentum in a collision",
+        "The product of the force and the time of impact",
+        "The product of the mass and the velocity"
+      ],
+      "answer": "A",
+      "explanation": "Impulsive force = change in momentum ÷ time of impact. The change in momentum itself, or force × time, is the impulse.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "d6b5a79a-08fc-4b3e-bce3-ada4b00ae1e4",
+      "topic": "2.7 Impulse and Impulsive Force",
+      "question": "A high jumper lands at the same speed on two mattresses. On the thicker mattress, the time taken to stop is twice as long.\n\nWhat happens to the average impulsive force on the jumper on the thicker mattress?",
+      "choices": [
+        "It becomes a quarter",
+        "It is halved",
+        "It stays the same",
+        "It is doubled"
+      ],
+      "answer": "B",
+      "explanation": "F = change in momentum ÷ time. The change in momentum is the same, so doubling the time halves the force.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "b775edf9-d54e-4119-9450-21c53e283a36",
+      "topic": "2.8 Weight",
+      "question": "What is the unit of gravitational field strength?",
+      "choices": [
+        "kg N⁻¹",
+        "N s",
+        "N m⁻¹",
+        "N kg⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Gravitational field strength is the force acting per unit mass, g = W ÷ m, so its unit is N kg⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "059993e5-9b16-4fb3-9f34-b8ee45b020ef",
+      "topic": "2.8 Weight",
+      "question": "A student has a mass of 60 kg.\n\nWhat is her weight on the Earth? [g = 9.81 N kg⁻¹]",
+      "choices": [
+        "589 N",
+        "98 N",
+        "6.1 N",
+        "60 N"
+      ],
+      "answer": "A",
+      "explanation": "W = mg = 60 × 9.81 = 588.6 N, about 589 N.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "b43f241a-210e-438a-856a-2661c74daf23",
+      "topic": "2.8 Weight",
+      "question": "A rock has a weight of 49.05 N on the Earth.\n\nWhat is its mass? [g = 9.81 N kg⁻¹]",
+      "choices": [
+        "481 kg",
+        "5.0 kg",
+        "0.20 kg",
+        "49 kg"
+      ],
+      "answer": "B",
+      "explanation": "m = W ÷ g = 49.05 ÷ 9.81 = 5.0 kg.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "4514b201-0425-46e5-84ce-c0976d853c87",
+      "topic": "2.8 Weight",
+      "question": "A box has a weight of 100 N on the Moon. The gravitational field strength on the Moon is 1/6 of that on the Earth.\n\nWhat is the weight of the box on the Earth?",
+      "choices": [
+        "16.7 N",
+        "981 N",
+        "100 N",
+        "600 N"
+      ],
+      "answer": "D",
+      "explanation": "The mass is the same in both places, so the weight is proportional to g. On the Earth g is 6 times larger, so W = 6 × 100 = 600 N.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "0e8d1b17-b9af-41ab-8419-f2094c128811",
+      "topic": "2.8 Weight",
+      "question": "Which statement compares mass and weight correctly?",
+      "choices": [
+        "Mass is a vector in kg; weight is a scalar in N",
+        "Mass is a scalar in N; weight is a vector in kg",
+        "Mass is a vector in N; weight is a scalar in kg",
+        "Mass is a scalar in kg; weight is a vector in N"
+      ],
+      "answer": "D",
+      "explanation": "Mass is the amount of matter: a scalar measured in kg. Weight is the gravitational force on the object: a vector measured in N that acts towards the centre of the Earth.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "8e39d2dd-db6b-4060-9f32-e9b163a3916e",
+      "topic": "2.8 Weight",
+      "question": "A 2.0 kg object falls freely near the surface of the Earth, where g = 9.81 N kg⁻¹.\n\nWhat are the gravitational force on it and its acceleration?",
+      "choices": [
+        "19.6 N and 19.6 m s⁻²",
+        "19.6 N and 9.81 m s⁻²",
+        "9.81 N and 9.81 m s⁻²",
+        "2.0 N and 4.9 m s⁻²"
+      ],
+      "answer": "B",
+      "explanation": "W = mg = 2.0 × 9.81 = 19.6 N. In free fall, a = W ÷ m = 9.81 m s⁻²: the value of g in N kg⁻¹ is the same as the acceleration in m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "5f0f6b7b-9e56-44e1-bf40-5b3740027136",
+      "topic": "2.8 Weight",
+      "question": "A spring balance shows 9.81 N when a 1.0 kg mass hangs from it at sea level. On top of a very high mountain, the same balance shows slightly less for the same mass.\n\nWhy?",
+      "choices": [
+        "The mass of the object is slightly smaller there",
+        "The spring becomes stiffer in the thin air",
+        "The inertia of the object is slightly smaller there",
+        "The gravitational field strength is slightly smaller"
+      ],
+      "answer": "D",
+      "explanation": "A spring balance measures weight, W = mg. The mass does not change, so a smaller reading means g is slightly smaller at that place.",
+      "diagram": false
     }
   ]
 }
