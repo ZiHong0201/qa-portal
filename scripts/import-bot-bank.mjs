@@ -42,6 +42,8 @@ import path from "path";
 const BANK_DIR = path.join(process.cwd(), "scripts", "bot-bank");
 const BOT_SUBJECT = { science: "Science", physics: "Physics", chemistry: "Chemistry", biology: "Biology" };
 const LETTERS = ["A", "B", "C", "D"];
+// Copies of exam pictures with the leftover question text around them cropped off, by source question id.
+const tidied = JSON.parse(readFileSync(path.join(BANK_DIR, "pictures.json"), "utf8"));
 
 const args = process.argv.slice(2);
 const apply = args.includes("--apply");
@@ -60,7 +62,7 @@ function syllabusChapters() {
   for (const line of src.split(/\r?\n/)) {
     const s = line.match(/^  (\w+): \{$/);
     if (s) subject = s[1];
-    const f = line.match(/^    "(Form \d)": \[$/);
+    const f = line.match(/^    "(Form \d(?: KP2027)?)": \[$/);
     if (f) form = f[1];
     const c = line.match(/number: (\d+),/);
     if (c && subject && form) keys.add(`${subject}|${form}|${c[1]}`);
@@ -142,7 +144,8 @@ for (const q of loaded) {
   const src = sources.get(q.source);
   if (q.source && !src) problems.push(`${q.ref}: source question ${q.source} not found`);
   if (q.diagram && src && !src.diagramUrl) problems.push(`${q.ref}: "diagram": true but its source has no diagram`);
-  q.diagramUrl = q.diagram && src ? src.diagramUrl : null;
+  // The bots show a tidied copy where there is one; the exam question keeps its own picture.
+  q.diagramUrl = q.diagram && src ? (tidied[q.source] ?? src.diagramUrl) : null;
 }
 
 const esc = (s) =>
