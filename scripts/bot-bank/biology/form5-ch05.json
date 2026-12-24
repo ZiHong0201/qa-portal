@@ -1651,6 +1651,1356 @@
       "answer": "C",
       "explanation": "Auxin sprayed on unpollinated flowers gives seedless fruits. Rooting and weed control also use auxin, and ripening uses ethylene.",
       "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "In an experiment on hydrotropism, germinating seeds are placed on a wire mesh inside a closed box. Wet cotton wool is placed on the left side and anhydrous calcium chloride on the right side.\n\nWhat is the function of the anhydrous calcium chloride?",
+      "choices": [
+        "To give out light on the right side",
+        "To keep the air on the right side dry",
+        "To kill microorganisms on the seeds",
+        "To supply minerals to the seedlings"
+      ],
+      "answer": "B",
+      "explanation": "Anhydrous calcium chloride absorbs water vapour. One side of the box is moist and the other is dry, so water comes from one direction only.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "An experiment on hydrotropism of radicles is carried out inside a dark cupboard.\n\nWhy must the seedlings be kept in the dark?",
+      "choices": [
+        "So that light does not affect the direction of growth",
+        "So that gravity does not act on the growing roots",
+        "So that the seedlings can carry out photosynthesis",
+        "So that the roots absorb water at a much faster rate"
+      ],
+      "answer": "A",
+      "explanation": "Roots also respond to light. Keeping the seedlings in the dark makes sure that any bending is not caused by light.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "In an experiment on geotropism, one seedling is fixed horizontally on a clinostat that is rotating. An identical seedling is fixed horizontally on a clinostat that is switched off.\n\nWhat is the purpose of the second seedling?",
+      "choices": [
+        "To show that a seedling can grow without any gravity",
+        "To measure how fast the clinostat is able to rotate",
+        "To show the response when gravity acts from one direction",
+        "To give the seedling more light than the first one"
+      ],
+      "answer": "C",
+      "explanation": "On the stationary clinostat gravity acts on one side only, so the shoot and root bend. This is compared with the seedling on the rotating clinostat.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "The angle of bending of a shoot lit from one side was recorded.\n\n0 hours: 0°\n2 hours: 5°\n4 hours: 15°\n6 hours: 35°\n8 hours: 42°\n\nDuring which period did the shoot bend fastest?",
+      "choices": [
+        "6 to 8 hours",
+        "0 to 2 hours",
+        "4 to 6 hours",
+        "2 to 4 hours"
+      ],
+      "answer": "C",
+      "explanation": "The increases are 5°, 10°, 20° and 7°. The largest increase in two hours, 20°, is between 4 and 6 hours.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "Pollen grains are placed on agar jelly with a small piece of ovary from the same type of flower on the right side. After a few hours all the pollen tubes have grown towards the right.\n\nWhat is the best inference?",
+      "choices": [
+        "The pollen tubes grow away from the agar jelly",
+        "The ovary gives out light that attracts the tubes",
+        "Gravity pulls all the pollen tubes to the right",
+        "Chemicals from the ovary attract the pollen tubes"
+      ],
+      "answer": "D",
+      "explanation": "Chemicals diffuse from the ovary into the agar. The pollen tubes grow towards them, which is positive chemotropism.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "The roots of a plant grow away from a patch of soil that contains a toxic substance.\n\nWhich response is shown by the roots?",
+      "choices": [
+        "Negative chemotropism",
+        "Positive hydrotropism",
+        "Positive chemotropism",
+        "Negative phototropism"
+      ],
+      "answer": "A",
+      "explanation": "The stimulus is a chemical and the roots grow away from it, so this is negative chemotropism.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "addee52c-394a-4c2d-95aa-9143733bcf85",
+      "topic": "5.1 Types of Responses",
+      "question": "A student compares a flower that opens in bright light with a shoot that bends towards a lamp.\n\nWhat is the main difference between the two responses?",
+      "choices": [
+        "Only the bending of the shoot can be completed in a few seconds",
+        "Only the bending of the shoot depends on the direction of light",
+        "Only the opening of the flower always occurs towards the light",
+        "Only the opening of the flower is caused by the stimulus of light"
+      ],
+      "answer": "B",
+      "explanation": "The flower opens the same way wherever the light comes from (photonasty). The shoot bends towards the source of light (phototropism).",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "The tendril of a bitter gourd and the leaf of a Venus flytrap both respond to touch.\n\nHow does the response of the tendril differ from that of the flytrap leaf?",
+      "choices": [
+        "It takes place without the plant receiving a stimulus",
+        "It is a growth response towards the object touched",
+        "It is always the same whichever side has been touched",
+        "It is a sudden movement that does not need growth"
+      ],
+      "answer": "B",
+      "explanation": "The tendril grows and coils around the object that touches it (thigmotropism). The flytrap leaf closes in the same way wherever it is touched (thigmonasty).",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "addee52c-394a-4c2d-95aa-9143733bcf85",
+      "topic": "5.1 Types of Responses",
+      "question": "The Venus flytrap grows in soil that contains very little nitrogen.\n\nHow does closing its leaf on an insect help the plant?",
+      "choices": [
+        "It uses the insect's oxygen for photosynthesis",
+        "It digests the insect to obtain nitrogen compounds",
+        "It uses the insect to pollinate its closed leaves",
+        "It stops the insect from laying eggs on the soil"
+      ],
+      "answer": "B",
+      "explanation": "The trapped insect is digested. This gives the plant nitrogen compounds that it cannot get in sufficient amounts from the soil.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "A farmer drops maize seeds into the soil without checking which way up they lie. All the seedlings still grow normally.\n\nWhat explains this?",
+      "choices": [
+        "Plumules grow towards the water found at the soil surface",
+        "Seeds turn themselves upright in the soil before germinating",
+        "Radicles grow from the upper side of every seed in the soil",
+        "Radicles always grow downwards and plumules grow upwards"
+      ],
+      "answer": "D",
+      "explanation": "The radicle shows positive geotropism and the plumule shows negative geotropism, so the position of the seed does not matter.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "addee52c-394a-4c2d-95aa-9143733bcf85",
+      "topic": "5.1 Types of Responses",
+      "question": "Which pair of response and stimulus is NOT correct?",
+      "choices": [
+        "Seismonasty – shaking by the wind",
+        "Photonasty – change in light intensity",
+        "Thermonasty – touch by an insect",
+        "Nyctinasty – change from day to night"
+      ],
+      "answer": "C",
+      "explanation": "Thermonasty is a response to a change in temperature. A response to touch by an insect is thigmonasty.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "addee52c-394a-4c2d-95aa-9143733bcf85",
+      "topic": "5.1 Types of Responses",
+      "question": "The width of a tulip flower was measured at different temperatures. The light intensity was kept the same.\n\n10 °C: 0.5 cm\n15 °C: 2.0 cm\n20 °C: 5.0 cm\n25 °C: 7.5 cm\n\nWhich conclusion is correct?",
+      "choices": [
+        "The flower opens wider when the light gets brighter",
+        "The temperature has no effect on the tulip flower",
+        "The flower opens wider when the temperature rises",
+        "The flower closes when the temperature reaches 25 °C"
+      ],
+      "answer": "C",
+      "explanation": "The width increases from 0.5 cm to 7.5 cm as the temperature rises. The flower shows thermonasty.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "addee52c-394a-4c2d-95aa-9143733bcf85",
+      "topic": "5.1 Types of Responses",
+      "question": "A student wants to prove that a flower opens because of bright light and not because of heat from the lamp.\n\nWhich factor must be kept the same for the flower in bright light and the flower in dim light?",
+      "choices": [
+        "The distance between the two flowers",
+        "The temperature around the flowers",
+        "The intensity of light on the flowers",
+        "The time taken for the flowers to open"
+      ],
+      "answer": "B",
+      "explanation": "Light intensity is the manipulated variable. If the temperature is the same in both, only light can cause the difference.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "85ee614e-19ea-4ff5-a85c-16d36c390385",
+      "topic": "5.1 Types of Responses",
+      "question": "A plant with leaflets that fold every evening is placed in a completely dark cupboard at noon. After some time its leaflets fold.\n\nWhat does this show?",
+      "choices": [
+        "The folding of the leaflets is a response to gravity",
+        "The leaflets fold only when they are being touched",
+        "The folding of the leaflets is a response to darkness",
+        "The leaflets fold only when the air becomes warm"
+      ],
+      "answer": "C",
+      "explanation": "The leaflets fold although it is still daytime, so the absence of light is the stimulus. This is a nyctinastic response.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "The shoot of a potted plant on a window sill has bent towards the window. The pot is then turned so that the shoot points into the room.\n\nWhat will be observed after a week?",
+      "choices": [
+        "The shoot has bent back towards the window",
+        "The shoot has stopped growing completely",
+        "The shoot has bent further into the room",
+        "The shoot has bent down towards the pot"
+      ],
+      "answer": "A",
+      "explanation": "The light still comes from the window, so the growing tip bends towards it again. This is positive phototropism.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "Aina wants the plant on her window sill to grow straight instead of leaning towards the window.\n\nWhat should she do?",
+      "choices": [
+        "Add more fertiliser to the soil",
+        "Move the pot nearer the window",
+        "Turn the pot a little every day",
+        "Water one side of the pot only"
+      ],
+      "answer": "C",
+      "explanation": "When the pot is turned regularly, every side of the shoot receives about the same amount of light, so the shoot does not bend to one side.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "The following are plant structures.\n\nI. Tendril of a cucumber plant\nII. Leaf of a Venus flytrap\nIII. Leaflets of Mimosa pudica\nIV. Petals of a tulip\n\nWhich of them respond to being touched?",
+      "choices": [
+        "I, III and IV only",
+        "I, II and IV only",
+        "I, II and III only",
+        "II, III and IV only"
+      ],
+      "answer": "C",
+      "explanation": "The tendril coils, the flytrap closes and the Mimosa leaflets fold when touched. Tulip petals respond to temperature.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "A tendril touches a thin stick and begins to coil around it.\n\nHow does the tendril grow to form the coil?",
+      "choices": [
+        "Cells on the side away from the stick elongate faster",
+        "Cells on both sides of the tendril elongate equally",
+        "Cells on the side touching the stick elongate faster",
+        "Cells on both sides of the tendril stop elongating"
+      ],
+      "answer": "A",
+      "explanation": "The side that is not in contact with the stick grows faster than the side touching it, so the tendril curves around the stick.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "Seedlings P, Q and R are kept under different conditions for three days.\n\nP: light from above\nQ: light from the right only\nR: complete darkness\n\nWhich seedlings have shoots that grow straight upwards?",
+      "choices": [
+        "P only",
+        "P and Q only",
+        "Q and R only",
+        "P and R only"
+      ],
+      "answer": "D",
+      "explanation": "P is lit from above, and R grows upwards because of negative geotropism. Only Q bends, towards the light on its right.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "addee52c-394a-4c2d-95aa-9143733bcf85",
+      "topic": "5.1 Types of Responses",
+      "question": "A student says, \"My balsam shoot bent towards the lamp, so it showed photonasty.\"\n\nWhy is the student wrong?",
+      "choices": [
+        "The bending was caused by the heat of the air in the room",
+        "The balsam shoot is a part that cannot respond to light",
+        "The bending of the shoot took place without any light",
+        "The direction of bending depends on where the lamp is"
+      ],
+      "answer": "D",
+      "explanation": "Bending towards the light source is a directional growth response, so it is phototropism. A nastic response does not depend on direction.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "Seeds germinate in a space station where the effect of gravity is almost absent. The seeds are kept in the dark in evenly moist soil.\n\nHow will the roots most likely grow?",
+      "choices": [
+        "Towards the shoots",
+        "In various directions",
+        "Not at all",
+        "Straight down only"
+      ],
+      "answer": "B",
+      "explanation": "Without the pull of gravity there is no stimulus for geotropism. Water and light do not give any direction either, so roots grow in various directions.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "addee52c-394a-4c2d-95aa-9143733bcf85",
+      "topic": "5.1 Types of Responses",
+      "question": "The leaflets of a Mimosa pudica plant open again about 15 minutes after being touched.\n\nWhat happens in the cells at the base of the leaflets during this time?",
+      "choices": [
+        "Water leaves the cells and they become flaccid",
+        "The cells die and are replaced by new cells",
+        "The cells divide and form a new leaf stalk",
+        "Water enters the cells and they become turgid"
+      ],
+      "answer": "D",
+      "explanation": "The leaflets folded because the cells lost water. When water enters again, the cells regain turgor and the leaflets open.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "addee52c-394a-4c2d-95aa-9143733bcf85",
+      "topic": "5.1 Types of Responses",
+      "question": "Drops of water were allowed to fall on the leaves of a Mimosa pudica plant.\n\n1 drop: 4 leaflets folded\n3 drops: 11 leaflets folded\n5 drops: 20 leaflets folded\n\nWhat can be concluded?",
+      "choices": [
+        "A stronger stimulus makes fewer leaflets fold",
+        "The leaflets fold only when they become warm",
+        "A stronger stimulus makes more leaflets fold",
+        "The same number of leaflets fold every time"
+      ],
+      "answer": "C",
+      "explanation": "More drops give a stronger disturbance to the plant, and the number of folded leaflets rises from 4 to 20.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "A mutant plant has pollen tubes that cannot respond to chemicals.\n\nWhat is the most likely effect on the plant?",
+      "choices": [
+        "More flowers will open",
+        "Its shoots stop bending",
+        "Fewer seeds are formed",
+        "Its roots grow upwards"
+      ],
+      "answer": "C",
+      "explanation": "Pollen tubes reach the ovules by chemotropism. Without this response fewer ovules are fertilised, so fewer seeds form.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "A potted seedling is placed horizontally in a dark box. A lamp is then switched on so that light reaches the shoot from below only.\n\nWhich two responses make the shoot tend to bend in opposite directions?",
+      "choices": [
+        "Hydrotropism and geotropism",
+        "Phototropism and geotropism",
+        "Thigmotropism and chemotropism",
+        "Phototropism and hydrotropism"
+      ],
+      "answer": "B",
+      "explanation": "Positive phototropism would bend the shoot down towards the light, while negative geotropism would bend it upwards.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "The roots of a seedling are growing straight down in a pot of soil. The pot is then tilted by 45° and left in the dark.\n\nIn which direction will the new parts of the roots grow after two days?",
+      "choices": [
+        "Straight down again",
+        "They will not grow at all",
+        "Straight upwards",
+        "In line with the tilted pot"
+      ],
+      "answer": "A",
+      "explanation": "Gravity still acts vertically. The root tips respond to the new position, so the new growth curves until it is vertical again.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "A shoot placed in one-sided light bent through 36° in 9 hours.\n\nWhat was the average rate of bending?",
+      "choices": [
+        "27° per hour",
+        "4° per hour",
+        "45° per hour",
+        "0.25° per hour"
+      ],
+      "answer": "B",
+      "explanation": "Rate = 36° ÷ 9 hours = 4° per hour.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "addee52c-394a-4c2d-95aa-9143733bcf85",
+      "topic": "5.1 Types of Responses",
+      "question": "The flowers of a plant open when the air becomes warm and close when it becomes cold.\n\nHow does this response help the plant to reproduce?",
+      "choices": [
+        "The flowers can make seeds without pollination",
+        "The flowers are open when no pollen is available",
+        "The flowers are open when insects are more active",
+        "The flowers can grow towards insects in warm air"
+      ],
+      "answer": "C",
+      "explanation": "Insects are more active in warm conditions. Opening the flowers at this time increases the chance of pollination.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "addee52c-394a-4c2d-95aa-9143733bcf85",
+      "topic": "5.1 Types of Responses",
+      "question": "The responses of four plant parts were recorded.\n\nW: moves in 2 seconds, not affected by direction of stimulus\nX: bends in 2 days, towards the stimulus\nY: closes in 1 hour, not affected by direction of stimulus\nZ: bends in 3 days, away from the stimulus\n\nWhich parts show tropism?",
+      "choices": [
+        "X and Z",
+        "W and X",
+        "W and Y",
+        "Y and Z"
+      ],
+      "answer": "A",
+      "explanation": "X and Z bend towards or away from the stimulus, so the direction matters. W and Y show nastic responses.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "addee52c-394a-4c2d-95aa-9143733bcf85",
+      "topic": "5.1 Types of Responses",
+      "question": "Which of the following can cause seismonasty in Mimosa pudica?\n\nI. Falling raindrops\nII. Strong wind\nIII. Shaking by hand\nIV. Light from one side",
+      "choices": [
+        "II, III and IV only",
+        "I, II and IV only",
+        "I, II and III only",
+        "I, III and IV only"
+      ],
+      "answer": "C",
+      "explanation": "Seismonasty is a response to mechanical disturbance such as raindrops, wind and shaking. Light from one side causes phototropism in shoots.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "Which comparison of a tendril and a root tip that each touch a solid object is correct?",
+      "choices": [
+        "Tendril grows around it; root tip grows away from it",
+        "Both the tendril and the root tip stop growing for good",
+        "Both the tendril and the root tip coil tightly around it",
+        "Tendril grows away from it; root tip coils around it"
+      ],
+      "answer": "A",
+      "explanation": "Tendrils show positive thigmotropism and coil around the object. Root tips show negative thigmotropism and grow away from it.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "81ac32b8-8ed6-432d-9f14-e9db7b880d9d",
+      "topic": "5.1 Types of Responses",
+      "question": "A shoot receives bright light from the left and dim light from the right at the same time.\n\nWhat will most likely happen to the shoot?",
+      "choices": [
+        "It grows straight up",
+        "It bends downwards",
+        "It bends to the right",
+        "It bends to the left"
+      ],
+      "answer": "D",
+      "explanation": "The right side is the more shaded side, so more auxin gathers there. Its cells elongate more and the shoot bends to the left.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "addee52c-394a-4c2d-95aa-9143733bcf85",
+      "topic": "5.1 Types of Responses",
+      "question": "Why does a shoot take many hours to bend towards light, while an animal can move towards food in seconds?",
+      "choices": [
+        "Plant tropisms depend on muscle tissue",
+        "Plant tropisms depend on the growth of cells",
+        "Plants can only respond when it is dark",
+        "Plant cells do not receive stimuli at all"
+      ],
+      "answer": "B",
+      "explanation": "A tropism takes place through unequal elongation of cells, which is slow. Animals use nerves and muscles to move quickly.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "A coleoptile tip was placed on two separate agar blocks and lit from the left. The auxin that diffused into the blocks was measured.\n\nIn the dark: left block 50 units, right block 50 units\nLit from the left: left block 32 units, right block 68 units\n\nWhat can be concluded?",
+      "choices": [
+        "Light destroys all the auxin on the lit side",
+        "Light stops auxin from entering agar blocks",
+        "Light causes auxin to move to the shaded side",
+        "Light doubles the total amount of auxin made"
+      ],
+      "answer": "C",
+      "explanation": "The total stays at 100 units in both cases, so auxin was not destroyed or added. It moved from the lit side to the shaded side.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "Agar blocks with different auxin concentrations were placed on one side of cut coleoptiles in the dark. The angle of bending was measured.\n\n0.05 mg/l: 5°\n0.10 mg/l: 10°\n0.15 mg/l: 15°\n0.20 mg/l: 20°\n\nAn agar block of unknown concentration gives an angle of 13°. What is its auxin concentration?",
+      "choices": [
+        "0.13 mg/l",
+        "0.26 mg/l",
+        "0.08 mg/l",
+        "0.65 mg/l"
+      ],
+      "answer": "A",
+      "explanation": "Every 0.01 mg/l gives an angle of 1°, so 13° means 0.13 mg/l.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "A shoot was lit from one side for a day. The mean length of the cells was then measured.\n\nLit side: 80 µm\nShaded side: 120 µm\n\nBy what percentage are the cells on the shaded side longer than those on the lit side?",
+      "choices": [
+        "50%",
+        "40%",
+        "33%",
+        "67%"
+      ],
+      "answer": "A",
+      "explanation": "Difference = 120 − 80 = 40 µm. Percentage = 40 ÷ 80 × 100% = 50%.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "The tip of a coleoptile is cut off and then put back in the same position. The coleoptile is lit from the right.\n\nWhat will be observed?",
+      "choices": [
+        "It does not grow",
+        "It bends to the left",
+        "It bends to the right",
+        "It grows straight up"
+      ],
+      "answer": "C",
+      "explanation": "The tip still makes auxin, which diffuses down into the coleoptile. More auxin gathers on the left side, so the coleoptile bends to the right.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "A coleoptile tip is separated from the part below it by a thin layer. The coleoptile is then lit from one side.\n\nLayer of agar jelly: the coleoptile bends\nLayer of mica that no substance can pass through: the coleoptile does not bend\n\nWhat does this show about the signal from the tip?",
+      "choices": [
+        "It is an electric current",
+        "It is the weight of the tip",
+        "It is a chemical that can diffuse",
+        "It is light passing down the tip"
+      ],
+      "answer": "C",
+      "explanation": "Chemicals can diffuse through agar but not through mica. The signal from the tip is therefore a chemical, which is auxin.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "In an experiment on phototropism, the tip of one coleoptile is covered with a black cap and the tip of another is covered with a transparent cap.\n\nWhat is the purpose of the transparent cap?",
+      "choices": [
+        "To keep the water inside the tip from evaporating",
+        "To stop the coleoptile from making any more auxin",
+        "To make the light that reaches the tip much brighter",
+        "To show that a cap itself does not prevent bending"
+      ],
+      "answer": "D",
+      "explanation": "The coleoptile with the transparent cap still bends. The failure to bend under the black cap is therefore due to the lack of light at the tip.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "A bending shoot stops curving once its tip points directly at the source of light.\n\nWhy does it stop curving?",
+      "choices": [
+        "The cells of the shoot have started to divide",
+        "All the cells of the shoot have lost their water",
+        "Auxin is no longer produced in the shoot tip",
+        "Auxin becomes evenly distributed in the shoot tip"
+      ],
+      "answer": "D",
+      "explanation": "When the tip faces the light, all its sides receive equal light. Auxin is then evenly distributed and all sides elongate equally.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "The following are events when a shoot is lit from one side.\n\nP: Cells on the shaded side elongate more\nQ: Auxin moves to the shaded side of the tip\nR: The shoot bends towards the light\nS: Auxin moves down to the region of elongation\n\nWhich is the correct sequence?",
+      "choices": [
+        "S → P → Q → R",
+        "P → Q → S → R",
+        "Q → P → R → S",
+        "Q → S → P → R"
+      ],
+      "answer": "D",
+      "explanation": "Light makes auxin move to the shaded side, it moves down the shoot, the cells there elongate more and the shoot bends.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "The root tip of a seedling is cut off. The seedling is then placed horizontally in the dark. The root does not bend downwards.\n\nWhat is the best inference?",
+      "choices": [
+        "The root tip is needed to respond to gravity",
+        "Roots bend only when they receive light",
+        "Roots without tips are not affected by water",
+        "The root tip stops the root from bending"
+      ],
+      "answer": "A",
+      "explanation": "The tip is where the root detects gravity and where the uneven distribution of auxin begins. Without the tip the root does not bend.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "An organ of a seedling was laid horizontally in the dark for a day. The mean length of the cells was then measured.\n\nUpper side: 95 µm\nLower side: 45 µm\n\nWhich organ is this and in which direction does it bend?",
+      "choices": [
+        "Shoot, bending upwards",
+        "Root, bending downwards",
+        "Root, bending upwards",
+        "Shoot, bending downwards"
+      ],
+      "answer": "B",
+      "explanation": "The upper cells are longer, so the organ bends downwards. Auxin on the lower side has inhibited elongation, which happens in a root.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "The growth of roots and shoots treated with auxin was compared with untreated plants.\n\n0.01 mg/l: root +30%, shoot 0%\n1 mg/l: root −40%, shoot +90%\n\nWhich conclusion can be made?",
+      "choices": [
+        "Shoots are affected by a lower auxin concentration than roots",
+        "Roots and shoots respond in the same way to all concentrations",
+        "Roots are affected by a lower auxin concentration than shoots",
+        "Auxin stimulates roots more when its concentration becomes higher"
+      ],
+      "answer": "C",
+      "explanation": "At 0.01 mg/l the root is already stimulated but the shoot is not affected. At 1 mg/l the shoot is stimulated while the root is inhibited.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "Untreated roots grew by 20 mm in a week. Roots treated with a high concentration of auxin grew by only 5 mm.\n\nWhat is the percentage of inhibition of root growth?",
+      "choices": [
+        "75%",
+        "25%",
+        "80%",
+        "15%"
+      ],
+      "answer": "A",
+      "explanation": "Decrease in growth = 20 − 5 = 15 mm. Inhibition = 15 ÷ 20 × 100% = 75%.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "The growth of four coleoptiles after a day in the dark was measured.\n\nK: intact, 8 mm\nL: tip removed, 1 mm\nM: tip removed, agar block with auxin added, 7 mm\nN: tip removed, plain agar block added, 1 mm\n\nWhich two coleoptiles are compared to show that agar alone does not cause growth?",
+      "choices": [
+        "M and N",
+        "L and N",
+        "K and L",
+        "K and M"
+      ],
+      "answer": "B",
+      "explanation": "L and N differ only in the plain agar block. Both grew by 1 mm, so the agar itself has no effect.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "A coleoptile tip is lit from the left. The auxin from its lit half is collected in agar block X, and the auxin from its shaded half in agar block Y. In the dark, X is placed on the right half and Y on the left half of a cut coleoptile.\n\nWhat will happen to the cut coleoptile?",
+      "choices": [
+        "It grows straight up",
+        "It bends to the right",
+        "It bends to the left",
+        "It bends to and fro"
+      ],
+      "answer": "B",
+      "explanation": "Y contains more auxin than X. The cells on the left side under Y elongate more, so the coleoptile bends to the right.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.2 Phytohormone",
+      "question": "Auxin makes the cell walls in a growing shoot looser and easier to stretch.\n\nWhat then causes the cells to become longer?",
+      "choices": [
+        "The cell walls dissolve and the cells join together",
+        "Water enters by osmosis and pushes against the walls",
+        "The nucleus grows and stretches the cell walls",
+        "Water leaves by osmosis and pulls the walls inwards"
+      ],
+      "answer": "B",
+      "explanation": "Once the walls can stretch, water entering the vacuole raises the turgor pressure, and this makes the cell longer.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "The shoot tip of a plant is left intact. A paste containing cytokinin is applied to one of its lateral buds.\n\nWhat is the most likely result?",
+      "choices": [
+        "All the untreated lateral buds grow",
+        "The treated lateral bud becomes a root",
+        "The shoot tip falls from the plant",
+        "The treated lateral bud starts to grow"
+      ],
+      "answer": "D",
+      "explanation": "Cytokinin stimulates the growth of lateral buds, so it can overcome the inhibition by auxin from the shoot tip.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "Pieces of plant tissue were grown in media with different phytohormones.\n\nNo phytohormone: no change\nAuxin only: cells become larger, few new cells\nAuxin and cytokinin: many new cells\n\nWhat is the role of cytokinin in this experiment?",
+      "choices": [
+        "It stops the cells from growing",
+        "It stops the action of auxin",
+        "It makes the cells larger only",
+        "It makes the cells divide"
+      ],
+      "answer": "D",
+      "explanation": "Many new cells form only when cytokinin is added, so cytokinin stimulates cell division when auxin is present.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "In an experiment, the left half of a leaf that is still on the plant is painted with cytokinin solution and the right half with water. The right half turns yellow first.\n\nWhy is it good to use two halves of the same leaf?",
+      "choices": [
+        "Only one half of any leaf is able to make chlorophyll",
+        "Both halves have the same age and growing conditions",
+        "Only one half of any leaf can take in a phytohormone",
+        "Both halves will always turn yellow at the same time"
+      ],
+      "answer": "B",
+      "explanation": "Using the same leaf keeps factors such as age, light and minerals constant, so the difference is due to cytokinin.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "Gibberellin was sprayed on two varieties of pea plants. The increase in height compared with unsprayed plants was measured.\n\nDwarf variety: 60 cm\nTall variety: 3 cm\n\nWhat explains the small effect on the tall variety?",
+      "choices": [
+        "It already makes enough gibberellin",
+        "It is not able to absorb any water",
+        "It has no cells that can elongate",
+        "It cannot make cytokinin or auxin"
+      ],
+      "answer": "A",
+      "explanation": "The tall variety already has enough gibberellin for normal growth, so extra gibberellin makes little difference. The dwarf variety lacks it.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "The mean height of cabbage plants after a month was 20 cm without gibberellin and 50 cm with gibberellin.\n\nWhat was the percentage increase in height due to gibberellin?",
+      "choices": [
+        "250%",
+        "60%",
+        "150%",
+        "30%"
+      ],
+      "answer": "C",
+      "explanation": "Increase = 50 − 20 = 30 cm. Percentage increase = 30 ÷ 20 × 100% = 150%.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "Which effect on plant growth is shared by auxin and gibberellin?",
+      "choices": [
+        "Both stop the leaf stalks from lengthening",
+        "Both stimulate the elongation of stem cells",
+        "Both make the buds dormant in dry weather",
+        "Both cause fruits to ripen more quickly"
+      ],
+      "answer": "B",
+      "explanation": "Auxin and gibberellin are growth promoters and both stimulate cell elongation in stems.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "During germination of a barley grain, gibberellin from the embryo causes an enzyme that breaks down starch to be produced.\n\nWhy is this enzyme important to the grain?",
+      "choices": [
+        "It supplies sugar for the growing embryo",
+        "It makes the seed coat become waterproof",
+        "It keeps the embryo dormant for a long time",
+        "It changes the sugar in the seed to starch"
+      ],
+      "answer": "A",
+      "explanation": "Stored starch is insoluble. The enzyme breaks it down into sugar, which the embryo uses for respiration and growth.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "The levels of two phytohormones in stored seeds were measured.\n\nWeek 0: abscisic acid 40 units, gibberellin 5 units\nWeek 4: abscisic acid 25 units, gibberellin 12 units\nWeek 8: abscisic acid 10 units, gibberellin 28 units\nWeek 12: abscisic acid 3 units, gibberellin 45 units\n\nWhen should the seeds be sown to get the highest percentage of germination?",
+      "choices": [
+        "Week 0",
+        "Week 4",
+        "Week 12",
+        "Week 8"
+      ],
+      "answer": "C",
+      "explanation": "Abscisic acid inhibits germination and gibberellin stimulates it. At week 12 the inhibitor is lowest and the stimulator is highest.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "The seeds of a desert plant contain a lot of abscisic acid. They germinate only after heavy rain, not after a light shower.\n\nWhat is the best explanation?",
+      "choices": [
+        "Heavy rain washes the abscisic acid out of the seeds",
+        "Heavy rain adds more abscisic acid to the seeds",
+        "Heavy rain makes the seeds produce ethylene gas",
+        "Heavy rain cools the seeds and keeps them dormant"
+      ],
+      "answer": "A",
+      "explanation": "Abscisic acid keeps the seeds dormant. When enough of it has been washed out, the seeds can germinate while the soil is wet.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "A mutant tomato plant cannot produce abscisic acid.\n\nWhat will happen to the plant when the soil becomes dry?",
+      "choices": [
+        "It drops its fruits because more ethylene is made",
+        "It wilts slowly because its stomata stay closed",
+        "It grows faster because more water is absorbed",
+        "It wilts quickly because its stomata stay open"
+      ],
+      "answer": "D",
+      "explanation": "Abscisic acid makes stomata close when water is short. Without it the stomata stay open and the plant loses water quickly by transpiration.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "The following are events in a plant during a drought.\n\nP: The guard cells become flaccid\nQ: The level of abscisic acid in the leaves rises\nR: The rate of transpiration falls\nS: The stomata close\n\nWhich is the correct sequence?",
+      "choices": [
+        "S → P → Q → R",
+        "Q → R → P → S",
+        "Q → P → S → R",
+        "P → Q → R → S"
+      ],
+      "answer": "C",
+      "explanation": "Abscisic acid makes the guard cells lose water and become flaccid. The stomata then close, and less water vapour is lost.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "4ac8be29-625b-4c30-ac6b-aa6f8d192b2e",
+      "topic": "5.2 Phytohormone",
+      "question": "The amount of ethylene released by a mango was measured on different days after picking.\n\nDay 1: 0.1 units\nDay 3: 0.2 units\nDay 5: 9.0 units\nDay 7: 4.0 units\n\nWhen did the mango most likely begin to ripen quickly?",
+      "choices": [
+        "Between day 5 and day 7",
+        "Between day 1 and day 3",
+        "Between day 3 and day 5",
+        "Before the first day"
+      ],
+      "answer": "C",
+      "explanation": "Ethylene triggers ripening. Its level rises sharply from 0.2 to 9.0 units between day 3 and day 5.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "4ac8be29-625b-4c30-ac6b-aa6f8d192b2e",
+      "topic": "5.2 Phytohormone",
+      "question": "A papaya becomes sweeter as it ripens under the influence of ethylene.\n\nWhich change causes this?",
+      "choices": [
+        "Starch is broken down into sugar",
+        "Acid is changed into cellulose",
+        "Protein is changed into chlorophyll",
+        "Sugar is built up into starch"
+      ],
+      "answer": "A",
+      "explanation": "Ethylene stimulates ripening, during which enzymes break down the stored starch into sugar.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "7a79b112-049e-43a2-955f-dd7d94a2954f",
+      "topic": "5.2 Phytohormone",
+      "question": "Leaves are shed when a special layer of cells called the abscission layer forms.\n\nWhere does this layer form?",
+      "choices": [
+        "Along the main vein of the leaf",
+        "At the base of the leaf stalk",
+        "On the lower surface of the leaf",
+        "At the tip of the leaf blade"
+      ],
+      "answer": "B",
+      "explanation": "The abscission layer forms where the leaf stalk joins the stem. When it weakens, the leaf breaks off there.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "7a79b112-049e-43a2-955f-dd7d94a2954f",
+      "topic": "5.2 Phytohormone",
+      "question": "The blades of two leaves on a plant are cut off, leaving only the stalks. Paste with auxin is put on stalk X and plain paste on stalk Y. Stalk Y falls off after four days, but stalk X stays on the stem.\n\nWhat does this show?",
+      "choices": [
+        "The leaf blade causes the leaf stalk to fall",
+        "Auxin prevents the leaf stalk from being shed",
+        "Auxin causes the leaf stalk to be shed sooner",
+        "The paste alone keeps the leaf stalk in place"
+      ],
+      "answer": "B",
+      "explanation": "Auxin from a young leaf blade normally prevents abscission. The auxin paste on X replaces it, so the stalk is not shed.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "7a79b112-049e-43a2-955f-dd7d94a2954f",
+      "topic": "5.2 Phytohormone",
+      "question": "The effects of three phytohormones are listed.\n\nP: causes stomata to close\nQ: causes ripe fruits to drop\nR: slows down the yellowing of leaves\n\nWhich are phytohormones P, Q and R?",
+      "choices": [
+        "P: abscisic acid | Q: ethylene | R: cytokinin",
+        "P: cytokinin | Q: ethylene | R: abscisic acid",
+        "P: abscisic acid | Q: cytokinin | R: ethylene",
+        "P: ethylene | Q: abscisic acid | R: cytokinin"
+      ],
+      "answer": "A",
+      "explanation": "Abscisic acid closes stomata, ethylene promotes the shedding of ripe fruits and cytokinin delays the ageing of leaves.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "In which parts of a plant is gibberellin mainly produced?",
+      "choices": [
+        "Old bark, dead xylem and root caps",
+        "Guard cells, sepals and dead cork cells",
+        "Old leaves, petals and ripe fruit skin",
+        "Young leaves, root tips and embryos"
+      ],
+      "answer": "D",
+      "explanation": "Gibberellin is produced in actively growing parts such as young leaves, root tips and the embryos of seeds.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "4ac8be29-625b-4c30-ac6b-aa6f8d192b2e",
+      "topic": "5.2 Phytohormone",
+      "question": "Which statement about ethylene is NOT correct?",
+      "choices": [
+        "It promotes the shedding of old leaves",
+        "It makes the internodes of stems much longer",
+        "It can move out of a fruit into the air",
+        "It stimulates the ripening of many fruits"
+      ],
+      "answer": "B",
+      "explanation": "Lengthening of the internodes is an effect of gibberellin, not ethylene.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "Which statement about cytokinin is NOT correct?",
+      "choices": [
+        "It causes the stomata to close in dry weather",
+        "It delays the yellowing of the leaves",
+        "It stimulates the division of plant cells",
+        "It stimulates the growth of lateral buds"
+      ],
+      "answer": "A",
+      "explanation": "Closing the stomata during dry weather is a function of abscisic acid.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "7a79b112-049e-43a2-955f-dd7d94a2954f",
+      "topic": "5.2 Phytohormone",
+      "question": "The following are events before a leaf falls from a tree.\n\nP: The abscission layer forms at the leaf stalk\nQ: The leaf makes less auxin as it becomes old\nR: The leaf breaks off from the stem\nS: Ethylene has a greater effect on the leaf stalk\n\nWhich is the correct sequence?",
+      "choices": [
+        "Q → P → R → S",
+        "Q → S → P → R",
+        "S → Q → R → P",
+        "P → Q → S → R"
+      ],
+      "answer": "B",
+      "explanation": "An ageing leaf makes less auxin, so ethylene has a greater effect. The abscission layer then forms and the leaf breaks off.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.2 Phytohormone",
+      "question": "Two identical pots of balsam plants are left without water for six hours. The leaves of one pot were sprayed with abscisic acid before the experiment.\n\nMass lost by unsprayed pot: 60 g\nMass lost by sprayed pot: 24 g\n\nWhat explains the difference?",
+      "choices": [
+        "Less light is absorbed by the sprayed leaves",
+        "More food is made by the leaves after spraying",
+        "More water is absorbed by the roots from the soil",
+        "Less water vapour is lost through closed stomata"
+      ],
+      "answer": "D",
+      "explanation": "Abscisic acid makes the stomata close, so transpiration is lower and the sprayed pot loses less mass.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "7a79b112-049e-43a2-955f-dd7d94a2954f",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "A greenhouse tomato grower has no insects to pollinate the flowers, but he sprays the flowers with auxin.\n\nWhat is the advantage of this?",
+      "choices": [
+        "Flowers can stay open for the year",
+        "Fruits can form without pollination",
+        "Fruits will contain many more seeds",
+        "Flowers can make more pollen grains"
+      ],
+      "answer": "B",
+      "explanation": "Auxin stimulates the ovary to develop into a fruit without fertilisation, so the farmer still gets a crop.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "When rooting powder containing auxin is used, only the lower end of the stem cutting is dipped into it.\n\nWhy?",
+      "choices": [
+        "The upper end is unable to absorb water",
+        "The lower end needs to produce new leaves",
+        "New roots need to form at the lower end",
+        "The upper end would become a new root"
+      ],
+      "answer": "C",
+      "explanation": "The lower end is placed in the soil. Auxin stimulates the growth of adventitious roots there, which can then absorb water.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "How does a synthetic auxin weedkiller kill broad-leaved weeds?",
+      "choices": [
+        "It causes abnormal, uncontrolled growth in the weeds",
+        "It blocks sunlight from reaching the leaves of the weeds",
+        "It removes all the water from the soil near the weeds",
+        "It makes the weeds flower and form seeds before dying"
+      ],
+      "answer": "A",
+      "explanation": "A large dose of synthetic auxin makes the weeds grow abnormally and too fast, which upsets their normal processes and kills them.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "A farmer wants to spray a synthetic auxin weedkiller that kills eudicots.\n\nIn which field should it NOT be used?",
+      "choices": [
+        "Sugar cane",
+        "Paddy",
+        "Long beans",
+        "Maize"
+      ],
+      "answer": "C",
+      "explanation": "Long bean is a eudicot with broad leaves, so it would be killed too. Paddy, maize and sugar cane are monocots.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "The number of weeds in a plot was counted before and after a synthetic auxin was sprayed.\n\nBroad-leaved weeds: 40 before, 6 after\nGrasses: 30 before, 29 after\n\nWhat percentage of the broad-leaved weeds was killed?",
+      "choices": [
+        "50%",
+        "34%",
+        "15%",
+        "85%"
+      ],
+      "answer": "D",
+      "explanation": "Weeds killed = 40 − 6 = 34. Percentage = 34 ÷ 40 × 100% = 85%.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "A plot of sugar cane sprayed with gibberellin gave 92 tonnes per hectare. An unsprayed plot gave 80 tonnes per hectare.\n\nWhat was the percentage increase in yield?",
+      "choices": [
+        "13%",
+        "87%",
+        "15%",
+        "12%"
+      ],
+      "answer": "C",
+      "explanation": "Increase = 92 − 80 = 12 tonnes. Percentage increase = 12 ÷ 80 × 100% = 15%.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "The time cut roses stayed fresh in solutions of cytokinin was recorded.\n\n0 units: 4 days\n1 unit: 7 days\n5 units: 11 days\n20 units: 6 days\n\nWhich advice should be given to a florist?",
+      "choices": [
+        "Use 20 units, because more is always better",
+        "Use none, because cytokinin has no effect",
+        "Use 1 unit, because the roses last longest",
+        "Use 5 units, because the roses last longest"
+      ],
+      "answer": "D",
+      "explanation": "The roses last 11 days in 5 units, the longest time. A higher concentration of 20 units gives a poorer result.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "4ac8be29-625b-4c30-ac6b-aa6f8d192b2e",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "Green bananas take 4 days to ripen after they are treated with ethylene. They are picked on 1 March and must be ripe for sale on 20 March.\n\nOn which date should they be treated with ethylene?",
+      "choices": [
+        "16 March",
+        "5 March",
+        "24 March",
+        "19 March"
+      ],
+      "answer": "A",
+      "explanation": "20 March − 4 days = 16 March. Before that date the bananas are kept green, so they are not spoilt.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "4ac8be29-625b-4c30-ac6b-aa6f8d192b2e",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "A fruit packer puts a small packet of a chemical that absorbs ethylene into each box of pears.\n\nWhat is the effect on the pears?",
+      "choices": [
+        "They grow larger in the box",
+        "They stay unripe for a longer time",
+        "They form more seeds inside",
+        "They ripen earlier than usual"
+      ],
+      "answer": "B",
+      "explanation": "Removing ethylene from the air in the box slows down ripening, so the pears can be stored longer.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "4ac8be29-625b-4c30-ac6b-aa6f8d192b2e",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "Unripe bananas are sealed in similar bags with 0, 1 or 2 ripe apples. The number of days taken for the bananas to turn yellow is recorded.\n\nWhich factor must be the same for all the bags?",
+      "choices": [
+        "The ripeness of the bananas at the start",
+        "The number of ripe apples in the bag",
+        "The amount of ethylene released in the bag",
+        "The number of days for bananas to turn yellow"
+      ],
+      "answer": "A",
+      "explanation": "The bananas must be equally unripe at the start for a fair test. The number of apples is the manipulated variable.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "4ac8be29-625b-4c30-ac6b-aa6f8d192b2e",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "Unripe bananas were sealed in bags with ripe apples. The time taken for the bananas to turn yellow was recorded.\n\nNo apple: 8 days\n1 apple: 5 days\n2 apples: 3 days\n\nWhat is the best explanation for the results?",
+      "choices": [
+        "More apples cool the air in the bag",
+        "More apples use up all the oxygen",
+        "More apples absorb more ethylene",
+        "More apples release more ethylene"
+      ],
+      "answer": "D",
+      "explanation": "Ripe apples release ethylene. With more apples the ethylene level in the bag is higher, so the bananas ripen faster.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "4ac8be29-625b-4c30-ac6b-aa6f8d192b2e",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "Some farmers spray cherry trees with a chemical that releases ethylene a few days before harvest by machine.\n\nHow does this make harvesting easier?",
+      "choices": [
+        "The fruits stay firmly attached to the branches",
+        "The ripe fruits separate from the branches easily",
+        "The branches grow longer and bend to the ground",
+        "The leaves become larger and cover all the fruits"
+      ],
+      "answer": "B",
+      "explanation": "Ethylene promotes abscission at the fruit stalks, so the ripe fruits fall easily when the tree is shaken.",
+      "diagram": false
+    },
+    {
+      "id": "201",
+      "source": "7a79b112-049e-43a2-955f-dd7d94a2954f",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "Which pair of phytohormone and use in agriculture is NOT correct?",
+      "choices": [
+        "Ethylene – ripening fruits before they are sold",
+        "Auxin – helping stem cuttings to form roots",
+        "Gibberellin – making bunches of grapes larger",
+        "Abscisic acid – making seeds germinate faster"
+      ],
+      "answer": "D",
+      "explanation": "Abscisic acid inhibits germination. Gibberellin is the phytohormone used to make seeds germinate.",
+      "diagram": false
+    },
+    {
+      "id": "202",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "A gardener has to prune a topiary plant again and again to keep its dense shape.\n\nWhy is one pruning not enough?",
+      "choices": [
+        "The roots produce auxin that makes the plant shorter",
+        "New shoots grow longer and their tips produce auxin",
+        "New shoots lose all their leaves after the pruning",
+        "The lateral buds die each time the plant is pruned"
+      ],
+      "answer": "B",
+      "explanation": "The lateral shoots grow out and get their own apical buds, which inhibit lateral buds again. Pruning removes these new tips.",
+      "diagram": false
+    },
+    {
+      "id": "203",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "In tissue culture, a mass of cells was moved to media with different amounts of phytohormones.\n\nMedium P: high auxin, low cytokinin – roots form\nMedium Q: equal amounts – more cells form\nMedium R: low auxin, high cytokinin – shoots form\n\nA technician wants shoots to form first, followed by roots. Which order of media should be used?",
+      "choices": [
+        "R, then P",
+        "R, then Q",
+        "Q, then P",
+        "P, then R"
+      ],
+      "answer": "A",
+      "explanation": "Medium R causes shoots to form. The shoots are then moved to medium P so that they form roots.",
+      "diagram": false
+    },
+    {
+      "id": "204",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "A company wants to store potatoes for several months without their buds growing.\n\nWhich phytohormone could keep the buds dormant?",
+      "choices": [
+        "Gibberellin",
+        "Abscisic acid",
+        "Ethylene",
+        "Cytokinin"
+      ],
+      "answer": "B",
+      "explanation": "Abscisic acid inhibits growth and keeps buds dormant. Gibberellin would end the dormancy and cytokinin stimulates cell division.",
+      "diagram": false
+    },
+    {
+      "id": "205",
+      "source": "4ee57744-151d-4a26-b172-e944d664fdb7",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "In a nursery, 90% of cuttings dipped in auxin form roots, but only 40% of untreated cuttings do so.\n\nHow many more rooted cuttings are expected from 200 cuttings if all of them are treated with auxin?",
+      "choices": [
+        "50",
+        "100",
+        "80",
+        "180"
+      ],
+      "answer": "B",
+      "explanation": "Treated: 90% × 200 = 180. Untreated: 40% × 200 = 80. Difference = 180 − 80 = 100 cuttings.",
+      "diagram": false
+    },
+    {
+      "id": "206",
+      "source": "4c4ca7c3-bebc-47a6-872e-c4b078d982fe",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "A nursery grows chrysanthemums in small pots. It uses a chemical that stops the plants from making gibberellin.\n\nWhy is this chemical used?",
+      "choices": [
+        "To produce plants that have very long stems",
+        "To make the plants shed all of their flowers",
+        "To produce plants that are short and compact",
+        "To make the plants wilt before they are sold"
+      ],
+      "answer": "C",
+      "explanation": "Without gibberellin the internodes do not elongate much, so the plants stay short and suit small pots.",
+      "diagram": false
+    },
+    {
+      "id": "207",
+      "source": "4ac8be29-625b-4c30-ac6b-aa6f8d192b2e",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "A farmer sprays a chemical that releases ethylene on an orchard while the fruits are still very small.\n\nWhat is the most likely harmful effect?",
+      "choices": [
+        "The seeds in the fruits germinate at once",
+        "The fruits stay green and never soften",
+        "The fruits fall before reaching full size",
+        "The trees produce no new roots or stems"
+      ],
+      "answer": "C",
+      "explanation": "Ethylene promotes ripening and the shedding of fruits. If it is used too early, small fruits drop and the yield falls.",
+      "diagram": false
+    },
+    {
+      "id": "208",
+      "source": "7a79b112-049e-43a2-955f-dd7d94a2954f",
+      "topic": "5.3 Application of Phytohormones in Agriculture",
+      "question": "In an orchard, 30% of the young fruits on untreated trees drop, but only 10% drop on trees sprayed with auxin.\n\nA tree has 500 young fruits. How many more fruits stay on the tree if it is sprayed?",
+      "choices": [
+        "450",
+        "100",
+        "150",
+        "50"
+      ],
+      "answer": "B",
+      "explanation": "Untreated: 70% × 500 = 350 fruits stay. Sprayed: 90% × 500 = 450 stay. Difference = 450 − 350 = 100 fruits.",
+      "diagram": false
+    },
+    {
+      "id": "209",
+      "source": "7a79b112-049e-43a2-955f-dd7d94a2954f",
+      "topic": "5.2 Phytohormone",
+      "question": "Auxin is made in the shoot tip, but it affects the growth of cells lower down the stem.\n\nWhat does this show about phytohormones?",
+      "choices": [
+        "They are transported from where they are made to other parts",
+        "They are effective only in the cells where they are produced",
+        "They are produced in equal amounts by every part of a plant",
+        "They are absorbed from the soil by the cells of the stem"
+      ],
+      "answer": "A",
+      "explanation": "A phytohormone is made in one part of the plant and moves to other parts, where it brings about its effect.",
+      "diagram": false
     }
   ]
 }
