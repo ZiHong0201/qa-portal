@@ -31,7 +31,7 @@ const DESCRIPTION =
   "Force and Motion, Heat, and Sound Waves.";
 const SUBJECT = "Science";
 const GRADE = "Form 2";
-const POINTS = 10;
+const POINTS = 1; // every objective (MCQ) question is worth 1 mark
 
 // [body, options A-D, answer, diagram in imageDir]
 // prettier-ignore
