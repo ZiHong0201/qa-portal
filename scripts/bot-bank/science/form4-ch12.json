@@ -1501,6 +1501,1506 @@
       "answer": "C",
       "explanation": "Gamma rays cause mutations in the seeds. Plants with useful new characteristics, such as higher yield, are then selected.",
       "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "3886db6f-cae9-4fe1-a2a8-fb78831db8a7",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "Which country has the largest number of nuclear power reactors in operation?",
+      "choices": [
+        "Australia",
+        "Italy",
+        "Germany",
+        "United States"
+      ],
+      "answer": "D",
+      "explanation": "The United States has about 90 working reactors, more than any other country. Germany and Italy have closed theirs and Australia has never had a nuclear power station.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "3886db6f-cae9-4fe1-a2a8-fb78831db8a7",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "The table shows the share of electricity generated from nuclear energy in four countries.\n\nCountry P: 5%\nCountry Q: 68%\nCountry R: 30%\nCountry S: 0%\n\nWhich country would be affected most if the supply of uranium stopped?",
+      "choices": [
+        "Country P",
+        "Country S",
+        "Country R",
+        "Country Q"
+      ],
+      "answer": "D",
+      "explanation": "Country Q gets 68% of its electricity from nuclear energy, the largest share, so it depends most on uranium.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "8877613c-a068-4291-b346-b3121a9c4406",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "1 kg of uranium-235 releases as much energy as about 3 000 000 kg of coal.\n\nA coal-fired power station burns 9 000 000 kg of coal in a day. About how much uranium-235 would release the same energy?",
+      "choices": [
+        "12 kg",
+        "6 kg",
+        "27 kg",
+        "3 kg"
+      ],
+      "answer": "D",
+      "explanation": "9 000 000 kg ÷ 3 000 000 kg = 3, so about 3 kg of uranium-235 is needed.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "099c4606-16cf-4431-bf97-5f76e373500a",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "A space probe travelling far beyond Jupiter gets its electricity from the heat given out by a radioisotope, not from solar panels.\n\nWhy?",
+      "choices": [
+        "Solar panels cannot work in a vacuum",
+        "Solar panels work only on a planet",
+        "Radioisotopes have no weight in space",
+        "Sunlight is too weak so far from the Sun"
+      ],
+      "answer": "D",
+      "explanation": "Far from the Sun the light is too weak for solar panels to give enough power. A radioisotope gives out heat steadily for many years wherever the probe is.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "9c1ce018-c34e-4532-a5f5-c216e346c179",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "Why is a radioactive tracer useful for examining organs inside the body?",
+      "choices": [
+        "It makes the organ larger and easier to feel",
+        "Its radiation repairs the damaged cells in the organ",
+        "It stays in the organ for the rest of the patient's life",
+        "Its radiation can be detected from outside the body"
+      ],
+      "answer": "D",
+      "explanation": "The radiation from the tracer passes out of the body to a detector, so doctors can follow where the tracer goes without an operation.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "9c1ce018-c34e-4532-a5f5-c216e346c179",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "A radioisotope injected into a patient as a tracer should have a short half-life.\n\nWhy?",
+      "choices": [
+        "It becomes more and more radioactive each day",
+        "It can be kept in the hospital store for many years",
+        "Its radiation cannot be picked up by any detector",
+        "Its radiation falls to a low level soon after the test"
+      ],
+      "answer": "D",
+      "explanation": "With a short half-life the activity drops quickly, so the patient receives only a small dose of radiation.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "9c1ce018-c34e-4532-a5f5-c216e346c179",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "The table shows the half-lives of four radioisotopes.\n\nW: 5 seconds\nX: 6 hours\nY: 30 years\nZ: 5 000 years\n\nA medical scan takes about two hours. Which radioisotope is the most suitable tracer?",
+      "choices": [
+        "X",
+        "Z",
+        "W",
+        "Y"
+      ],
+      "answer": "A",
+      "explanation": "X lasts long enough for a two-hour scan but its activity falls quickly afterwards. W is gone within seconds, while Y and Z would stay radioactive in the body for far too long.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "4ee9ccf5-b80c-4659-a34d-f2bda93fadd8",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "A radioisotope is added to the water in a pipe buried 1 m under the ground so that a leak can be found from the surface.\n\nWhich property must its radiation have?",
+      "choices": [
+        "It makes the leaking water glow in the dark",
+        "It is stopped by a thin layer of wet soil",
+        "It can pass through the soil to the surface",
+        "It turns the soil around the leak hard"
+      ],
+      "answer": "C",
+      "explanation": "The detector is above the ground, so the radiation must be able to pass through the soil. The reading is highest above the leak.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "4ee9ccf5-b80c-4659-a34d-f2bda93fadd8",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "In a paper mill, a radioisotope and a detector on opposite sides of the moving sheet control the rollers. The detector reading rises above the set value.\n\nWhat does the machine do?",
+      "choices": [
+        "Presses the rollers closer together",
+        "Switches off the detector",
+        "Removes the radioisotope",
+        "Moves the rollers further apart"
+      ],
+      "answer": "D",
+      "explanation": "A higher reading means more radiation is passing through, so the sheet is too thin. The rollers move apart to make the sheet thicker.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "4ee9ccf5-b80c-4659-a34d-f2bda93fadd8",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "Gamma rays are passed through a welded steel pipe onto a photographic film behind it. One spot on the film is much darker than the rest.\n\nWhat does this show?",
+      "choices": [
+        "The pipe is very much hotter at that spot",
+        "No gamma rays at all reached that spot",
+        "There is a crack in the weld at that spot",
+        "The steel is much thicker at that spot"
+      ],
+      "answer": "C",
+      "explanation": "More gamma rays pass through a crack than through solid steel, so the film behind the crack is darkened more.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "4ee9ccf5-b80c-4659-a34d-f2bda93fadd8",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "Cans of drink pass between a radioisotope and a detector on a conveyor belt. For one can, the detector reading is much higher than usual.\n\nWhat is wrong with this can?",
+      "choices": [
+        "It contains far too much of the drink",
+        "It is not filled to the correct level",
+        "It is colder than all the other cans",
+        "It is made of a much thicker metal"
+      ],
+      "answer": "B",
+      "explanation": "Less drink in the path of the radiation absorbs less of it, so more radiation reaches the detector. The can is under-filled.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "9c1ce018-c34e-4532-a5f5-c216e346c179",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "Potatoes and onions are exposed to a low dose of gamma rays before they are stored for a long time.\n\nWhat is the purpose?",
+      "choices": [
+        "To give them more vitamins",
+        "To make them grow larger",
+        "To make them taste sweeter",
+        "To stop them from sprouting"
+      ],
+      "answer": "D",
+      "explanation": "A low dose of gamma rays stops the buds from growing, so the potatoes and onions do not sprout during storage.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "4ee9ccf5-b80c-4659-a34d-f2bda93fadd8",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "A smoke detector contains a tiny radioactive source that keeps a small electric current flowing through the air inside it.\n\nWhat sets off the alarm?",
+      "choices": [
+        "Smoke particles reduce the current",
+        "Light from the flames raises the current",
+        "Heat from the fire melts the source",
+        "Smoke makes the source more radioactive"
+      ],
+      "answer": "A",
+      "explanation": "Smoke particles entering the detector absorb the radiation, so the current through the air falls. The fall in current switches on the alarm.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "abc59ed8-e082-41cb-bbe0-8dbc3a8af0ca",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "A plant is supplied with carbon dioxide that contains radioactive carbon. Later, radiation is detected in the starch stored in its leaves.\n\nWhat does this show?",
+      "choices": [
+        "Starch is taken in from the soil by the roots",
+        "Carbon dioxide is given out by the leaves",
+        "Carbon from carbon dioxide is used to make food",
+        "Radiation is needed for photosynthesis"
+      ],
+      "answer": "C",
+      "explanation": "The radioactive carbon ends up in the starch, so the carbon in carbon dioxide is used in photosynthesis to make food.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "4ee9ccf5-b80c-4659-a34d-f2bda93fadd8",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "Which pair of field and use of radioactive substances is correct?",
+      "choices": [
+        "Medicine — measuring paper thickness",
+        "Archaeology — sterilising insect pests",
+        "Agriculture — driving large ships",
+        "Industry — checking welds for cracks"
+      ],
+      "answer": "D",
+      "explanation": "In industry, radiation is passed through welds to find cracks. Measuring thickness is an industrial use, sterilising pests is agricultural and driving ships belongs to defence and transport.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "266014a2-3b82-4bea-a7e7-0e94b3d0567c",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "A country gets its electricity from solar farms, wind farms and a nuclear power station.\n\nWhich advantage does the nuclear power station have over the other two?",
+      "choices": [
+        "It works day and night in any weather",
+        "It is cheaper and quicker to build",
+        "It produces no waste of any kind",
+        "It uses a renewable source of energy"
+      ],
+      "answer": "A",
+      "explanation": "A nuclear power station does not depend on sunshine or wind, so it gives a steady supply all the time. It is not renewable, is costly to build and produces radioactive waste.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "8877613c-a068-4291-b346-b3121a9c4406",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "The table shows the mass of carbon dioxide released for each unit of electricity generated.\n\nCoal: 900 g\nNatural gas: 450 g\nNuclear: 12 g\n\nHow much less carbon dioxide is released when 1 000 units are generated by nuclear energy instead of natural gas?",
+      "choices": [
+        "450 kg",
+        "462 kg",
+        "438 kg",
+        "888 kg"
+      ],
+      "answer": "C",
+      "explanation": "Saving per unit = 450 g − 12 g = 438 g. For 1 000 units: 438 g × 1 000 = 438 000 g = 438 kg.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "08ab177a-e98e-4ff2-ab3b-c7d31e13aeea",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "In one year a coal-fired power station burns 2 500 000 tonnes of coal. A nuclear power station that generates the same amount of electricity uses 25 tonnes of uranium fuel.\n\nHow many times more fuel does the coal-fired station use?",
+      "choices": [
+        "1 000 times",
+        "100 000 times",
+        "1 000 000 times",
+        "10 000 times"
+      ],
+      "answer": "B",
+      "explanation": "2 500 000 ÷ 25 = 100 000. The coal-fired station needs 100 000 times more fuel.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "08ab177a-e98e-4ff2-ab3b-c7d31e13aeea",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "What is a radioisotope?",
+      "choices": [
+        "An isotope whose stable nucleus absorbs radio waves",
+        "An isotope whose unstable nucleus emits radiation",
+        "An element found only inside nuclear reactors",
+        "An atom that has lost all of its electrons"
+      ],
+      "answer": "B",
+      "explanation": "A radioisotope has an unstable nucleus. The nucleus decays and gives out radiation.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "9c1ce018-c34e-4532-a5f5-c216e346c179",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "A doctor injects a small amount of a radioisotope into a patient's blood and moves a detector along the patient's leg. The reading falls sharply below the knee.\n\nWhat does this show?",
+      "choices": [
+        "The blood flows faster below the knee",
+        "The muscles are stronger below the knee",
+        "The leg bone is broken near the knee",
+        "A blood vessel is blocked near the knee"
+      ],
+      "answer": "D",
+      "explanation": "The radioisotope travels with the blood. A sharp fall in the reading shows that little blood gets past that point, so a vessel is blocked there.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "4ee9ccf5-b80c-4659-a34d-f2bda93fadd8",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "Why is a radioisotope gauge better than a ruler or callipers for checking the thickness of plastic sheet as it is made in a factory?",
+      "choices": [
+        "It changes the colour of sheets that are too thin",
+        "It measures the moving sheet without touching it",
+        "It needs no detector or power supply to work",
+        "It makes the plastic sheet stronger as it passes"
+      ],
+      "answer": "B",
+      "explanation": "The radiation passes through the sheet to a detector, so the thickness is checked all the time without stopping or touching the sheet.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "4ee9ccf5-b80c-4659-a34d-f2bda93fadd8",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "An engineer fits a slightly radioactive piston ring in an engine. After the engine has run for some time, the engine oil is found to be radioactive.\n\nWhat can the engineer work out from the radioactivity of the oil?",
+      "choices": [
+        "How fast the piston has been moving",
+        "How much the piston ring has worn away",
+        "How hot the engine oil has become",
+        "How much fuel the engine has burnt"
+      ],
+      "answer": "B",
+      "explanation": "Metal worn off the ring is carried into the oil. The more radioactive the oil, the more the ring has worn, and the engine does not have to be taken apart.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "3886db6f-cae9-4fe1-a2a8-fb78831db8a7",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "The table shows how Country Z generates its electricity.\n\nCoal: 43%\nNatural gas: 38%\nHydroelectric: 16%\nSolar: 3%\n\nCountry Z plans to replace half of its coal-fired generation with nuclear energy. What percentage of its electricity will then come from fossil fuels?",
+      "choices": [
+        "59.5%",
+        "40.5%",
+        "81%",
+        "21.5%"
+      ],
+      "answer": "A",
+      "explanation": "Coal falls to 43% ÷ 2 = 21.5%. Fossil fuels = 21.5% + 38% (natural gas) = 59.5%.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "099c4606-16cf-4431-bf97-5f76e373500a",
+      "topic": "12.1 The Use of Nuclear Energy",
+      "question": "The energy released when one uranium-235 nucleus splits is very small.\n\nWhy can 1 kg of uranium-235 still release a very large amount of energy?",
+      "choices": [
+        "Each nucleus can split many times",
+        "It burns at a very high temperature",
+        "It takes in energy from the coolant",
+        "It contains a huge number of nuclei"
+      ],
+      "answer": "D",
+      "explanation": "1 kg of uranium-235 contains an enormous number of nuclei. The small amounts of energy from each fission add up to a very large total.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "20125224-8dbb-4734-89d6-9ba263d5f407",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "Which particle is NOT found in the nucleus of an atom?",
+      "choices": [
+        "Nucleon",
+        "Electron",
+        "Proton",
+        "Neutron"
+      ],
+      "answer": "B",
+      "explanation": "Electrons move around the nucleus. Protons and neutrons, together called nucleons, are inside the nucleus.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "20125224-8dbb-4734-89d6-9ba263d5f407",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "The diagram shows an isotope of lead.\n\nWhat does the number 82 tell us about this isotope?",
+      "choices": [
+        "Its nucleus has 82 nucleons",
+        "Its nucleus has 82 protons",
+        "Its atom has 82 electron shells",
+        "Its nucleus has 82 neutrons"
+      ],
+      "answer": "B",
+      "explanation": "The lower number is the proton number, so the nucleus has 82 protons. The upper number, 207, is the nucleon number.",
+      "diagram": true
+    },
+    {
+      "id": "127",
+      "source": "20125224-8dbb-4734-89d6-9ba263d5f407",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "Isotopes of the same element have the same chemical properties.\n\nWhy?",
+      "choices": [
+        "They have the same number of electrons",
+        "They have the same number of neutrons",
+        "They have the same number of nucleons",
+        "They have the same mass"
+      ],
+      "answer": "A",
+      "explanation": "Chemical properties depend on the electrons. Isotopes have the same number of protons and so the same number of electrons; only their neutron numbers differ.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "20125224-8dbb-4734-89d6-9ba263d5f407",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "The table shows the numbers of protons and nucleons in four atoms.\n\nW: 6 protons, 12 nucleons\nX: 7 protons, 14 nucleons\nY: 6 protons, 14 nucleons\nZ: 8 protons, 16 nucleons\n\nWhich two atoms are isotopes of the same element?",
+      "choices": [
+        "W and Z",
+        "X and Y",
+        "X and Z",
+        "W and Y"
+      ],
+      "answer": "D",
+      "explanation": "W and Y both have 6 protons, so they are the same element, but they have different nucleon numbers. X and Y have the same nucleon number but different proton numbers, so they are different elements.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "08ab177a-e98e-4ff2-ab3b-c7d31e13aeea",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "A uranium-235 nucleus has 92 protons.\n\nHow many protons does a uranium-238 nucleus have?",
+      "choices": [
+        "95",
+        "92",
+        "146",
+        "238"
+      ],
+      "answer": "B",
+      "explanation": "Both are isotopes of uranium, so both have 92 protons. Uranium-238 has more neutrons, not more protons.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "08ab177a-e98e-4ff2-ab3b-c7d31e13aeea",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "Which isotope makes up most of natural uranium?",
+      "choices": [
+        "Plutonium-239",
+        "Uranium-235",
+        "Thorium-232",
+        "Uranium-238"
+      ],
+      "answer": "D",
+      "explanation": "More than 99% of natural uranium is uranium-238. Only about 0.7% is uranium-235, the isotope that undergoes fission easily.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "099c4606-16cf-4431-bf97-5f76e373500a",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "Natural uranium is enriched before it is made into fuel for most nuclear reactors.\n\nWhat does enrichment do?",
+      "choices": [
+        "Removes all of the uranium-235",
+        "Changes the uranium into plutonium",
+        "Raises the percentage of uranium-235",
+        "Makes the uranium less radioactive"
+      ],
+      "answer": "C",
+      "explanation": "Natural uranium has too little uranium-235 to keep a chain reaction going in most reactors, so its percentage is raised.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "099c4606-16cf-4431-bf97-5f76e373500a",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "Natural uranium contains about 0.7% uranium-235.\n\nWhat mass of uranium-235 is there in 2 000 kg of natural uranium?",
+      "choices": [
+        "1.4 kg",
+        "140 kg",
+        "7 kg",
+        "14 kg"
+      ],
+      "answer": "D",
+      "explanation": "0.7% of 2 000 kg = 0.7 ÷ 100 × 2 000 = 14 kg.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "c75d8b1e-8c2b-456a-821c-faa67e507f58",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "The diagram shows a nuclear reaction, X.\n\nWhat happens to the large nucleus straight after it absorbs the small particle?",
+      "choices": [
+        "It joins with another nucleus",
+        "It changes into one neutron",
+        "It becomes unstable and splits",
+        "It becomes stable and shrinks"
+      ],
+      "answer": "C",
+      "explanation": "After absorbing the neutron the nucleus is unstable. It stretches and then splits into lighter nuclei, releasing neutrons and energy.",
+      "diagram": true
+    },
+    {
+      "id": "134",
+      "source": "c75d8b1e-8c2b-456a-821c-faa67e507f58",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "The diagram shows a nuclear reaction, X.\n\nHow can the small particles released at the end keep reaction X going?",
+      "choices": [
+        "By hitting other heavy nuclei",
+        "By joining to form a new nucleus",
+        "By returning to the same nucleus",
+        "By changing into heat energy"
+      ],
+      "answer": "A",
+      "explanation": "The neutrons released can hit other heavy nuclei and split them, which releases more neutrons. This is a chain reaction.",
+      "diagram": true
+    },
+    {
+      "id": "135",
+      "source": "20f44e42-eb92-451f-8bdb-ef25d9bcb324",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "The diagram shows a process that produces nuclear energy.\n\nHow do the two nuclei formed compare with the uranium-235 nucleus?",
+      "choices": [
+        "Each has more nucleons",
+        "Each has more protons",
+        "Each is the same size",
+        "Each has fewer nucleons"
+      ],
+      "answer": "D",
+      "explanation": "The uranium-235 nucleus splits, so its nucleons are shared between two lighter nuclei and the neutrons released. Each new nucleus has fewer nucleons.",
+      "diagram": true
+    },
+    {
+      "id": "136",
+      "source": "7aa8b1b3-a003-4fde-a74a-3c9be7f716fe",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "The diagram shows the process that occurs in a nuclear reactor.\n\nWhat happens to the rate at which energy is released if every particle R splits another uranium-235 nucleus?",
+      "choices": [
+        "It stays the same",
+        "It drops to zero",
+        "It falls slowly",
+        "It rises very quickly"
+      ],
+      "answer": "D",
+      "explanation": "Each fission would cause three more, so the number of fissions would multiply at every stage and the energy released would rise very quickly.",
+      "diagram": true
+    },
+    {
+      "id": "137",
+      "source": "e3b4316e-bb03-488d-8e3c-21270cd01a1f",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "What is needed for a chain reaction in uranium-235 to keep going?",
+      "choices": [
+        "Neutrons from each fission split more nuclei",
+        "Protons from each fission join other nuclei",
+        "Nuclei from each fission fuse together again",
+        "Electrons from each fission heat the fuel"
+      ],
+      "answer": "A",
+      "explanation": "A chain reaction continues only if neutrons released by one fission go on to split other uranium-235 nuclei.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "e3b4316e-bb03-488d-8e3c-21270cd01a1f",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "A neutron (nucleon number 1) hits a uranium-235 nucleus. The nucleus splits into xenon-140, strontium-94 and some neutrons.\n\nHow many neutrons are released?",
+      "choices": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "answer": "D",
+      "explanation": "Nucleons before = 235 + 1 = 236. Xenon and strontium have 140 + 94 = 234. So 236 − 234 = 2 neutrons are released.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "e3b4316e-bb03-488d-8e3c-21270cd01a1f",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "A uranium nucleus has 92 protons. It splits into a barium nucleus with 56 protons and a krypton nucleus. No protons are lost.\n\nHow many protons does the krypton nucleus have?",
+      "choices": [
+        "46",
+        "36",
+        "56",
+        "148"
+      ],
+      "answer": "B",
+      "explanation": "The protons are shared between the two new nuclei: 92 − 56 = 36.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "e3b4316e-bb03-488d-8e3c-21270cd01a1f",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "In a chain reaction, one nucleus splits in stage 1. Each nucleus that splits releases 2 neutrons, and each neutron splits one more nucleus in the next stage.\n\nHow many nuclei have split altogether by the end of stage 4?",
+      "choices": [
+        "8",
+        "7",
+        "15",
+        "16"
+      ],
+      "answer": "C",
+      "explanation": "Nuclei split in stages 1 to 4: 1, 2, 4 and 8. Total = 1 + 2 + 4 + 8 = 15.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "e3b4316e-bb03-488d-8e3c-21270cd01a1f",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "A nuclear reactor is supplying a steady amount of power.\n\nHow does the number of uranium nuclei that split each second change with time?",
+      "choices": [
+        "It keeps falling to zero",
+        "It stays about the same",
+        "It rises without stopping",
+        "It doubles every second"
+      ],
+      "answer": "B",
+      "explanation": "In a controlled chain reaction, on average one neutron from each fission causes one more fission, so the number of fissions each second stays steady.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "20f44e42-eb92-451f-8bdb-ef25d9bcb324",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "A teacher covers a table with set mousetraps, each holding two ping-pong balls. One ball is dropped in, and soon balls are flying everywhere.\n\nIn this model of the fission of uranium-235, what do the ping-pong balls represent?",
+      "choices": [
+        "Neutrons",
+        "Uranium nuclei",
+        "Control rods",
+        "Fuel rods"
+      ],
+      "answer": "A",
+      "explanation": "Each ball that lands sets off a trap, which throws out more balls, just as a neutron splits a nucleus that releases more neutrons. The traps represent the uranium nuclei.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "7aa8b1b3-a003-4fde-a74a-3c9be7f716fe",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "Which pair of substances can both be used as the moderator in a nuclear reactor?",
+      "choices": [
+        "Uranium and plutonium",
+        "Boron and cadmium",
+        "Lead and concrete",
+        "Graphite and water"
+      ],
+      "answer": "D",
+      "explanation": "Graphite and water slow down fast neutrons, so both are used as moderators. Lead and concrete are used for shielding, and uranium and plutonium are fuels.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "7aa8b1b3-a003-4fde-a74a-3c9be7f716fe",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "Water is often used as the coolant in a nuclear reactor.\n\nWhich property makes water suitable?",
+      "choices": [
+        "It stops the fuel being radioactive",
+        "It can absorb a large amount of heat",
+        "It boils at a very low temperature",
+        "It is a good conductor of electricity"
+      ],
+      "answer": "B",
+      "explanation": "Water has a high specific heat capacity, so it can take in a lot of heat from the reactor core.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "7aa8b1b3-a003-4fde-a74a-3c9be7f716fe",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "Which pair of reactor part and function is correct?",
+      "choices": [
+        "Coolant — slows down fast neutrons",
+        "Moderator — turns steam into water",
+        "Fuel rod — contains the uranium",
+        "Concrete shield — drives the turbine"
+      ],
+      "answer": "C",
+      "explanation": "The fuel rods hold the uranium that undergoes fission. The moderator slows neutrons, the coolant removes heat and the concrete shield absorbs radiation.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "bf1c0b9a-7c42-4552-a10c-a0f88966e72a",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "In many nuclear power stations, the water heated in the reactor flows in a closed loop and passes its heat to a separate supply of water, which becomes steam.\n\nWhy are the two supplies of water kept apart?",
+      "choices": [
+        "So that less uranium is needed in the reactor",
+        "So that the steam can be hotter than the reactor",
+        "So that radioactive water does not reach the turbine",
+        "So that the turbine can spin without any steam"
+      ],
+      "answer": "C",
+      "explanation": "Water that has passed through the reactor core may be radioactive. Keeping it in its own closed loop stops radioactive substances reaching the turbine and the surroundings.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "7aa8b1b3-a003-4fde-a74a-3c9be7f716fe",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "The water that carries heat out of a reactor core is at about 300 °C but is still a liquid.\n\nWhy does it not boil?",
+      "choices": [
+        "It is mixed with graphite powder",
+        "It has had its oxygen removed",
+        "It is kept under very high pressure",
+        "It flows too fast to change state"
+      ],
+      "answer": "C",
+      "explanation": "The boiling point of water rises when the pressure is raised. Under very high pressure the water stays liquid at 300 °C.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "c687402c-2805-41c1-9bd2-86dd09c76fdd",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "A coal-fired power station is converted into a nuclear power station.\n\nWhich part of the coal-fired station is replaced by the reactor?",
+      "choices": [
+        "The generator",
+        "The transformer",
+        "The turbine",
+        "The furnace"
+      ],
+      "answer": "D",
+      "explanation": "The furnace, where coal is burnt to give heat, is replaced by the reactor, where fission gives the heat. The turbine, generator and transformer are still needed.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "c687402c-2805-41c1-9bd2-86dd09c76fdd",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "The diagram shows a nuclear power station.\n\nWhich structure would NOT be found at a coal-fired power station?",
+      "choices": [
+        "The pylons and cables",
+        "The tall cooling towers",
+        "The domed reactor building",
+        "The wall round the site"
+      ],
+      "answer": "C",
+      "explanation": "Only a nuclear power station has a reactor building. Coal-fired stations also have cooling towers, pylons and boundary walls.",
+      "diagram": true
+    },
+    {
+      "id": "150",
+      "source": "bf1c0b9a-7c42-4552-a10c-a0f88966e72a",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "A reactor releases 3 000 MW of heat. The power station sends out 1 000 MW of electrical power.\n\nHow much power is lost, mostly as heat to the surroundings?",
+      "choices": [
+        "2 000 MW",
+        "3 000 MW",
+        "4 000 MW",
+        "1 500 MW"
+      ],
+      "answer": "A",
+      "explanation": "Power lost = 3 000 MW − 1 000 MW = 2 000 MW.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "bf1c0b9a-7c42-4552-a10c-a0f88966e72a",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "Before electricity leaves a nuclear power station for the national grid, its voltage is raised to a very high value.\n\nWhich device does this?",
+      "choices": [
+        "Step-up transformer",
+        "Steam condenser",
+        "Cooling tower",
+        "Step-down transformer"
+      ],
+      "answer": "A",
+      "explanation": "A step-up transformer raises the voltage so that less energy is lost in the transmission cables.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "7aa8b1b3-a003-4fde-a74a-3c9be7f716fe",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "Which statement about a nuclear reactor is NOT correct?",
+      "choices": [
+        "The fuel rods are placed in the reactor core",
+        "The core is surrounded by thick shielding",
+        "The heat released is used to make steam",
+        "The turbine spins inside the reactor core"
+      ],
+      "answer": "D",
+      "explanation": "The turbine is outside the reactor. Heat from the core is used to make steam, and the steam is piped to the turbine.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "099c4606-16cf-4431-bf97-5f76e373500a",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "The fuel rods in a nuclear reactor are replaced every few years.\n\nWhy?",
+      "choices": [
+        "Most of the uranium-235 has been used up",
+        "Most of the coolant has leaked away",
+        "The rods have stopped being radioactive",
+        "The rods have turned into control rods"
+      ],
+      "answer": "A",
+      "explanation": "As uranium-235 nuclei are split, less and less fuel is left, so the chain reaction can no longer be kept going well. The used rods are still highly radioactive.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "2b96c6ca-67ea-430a-8267-5285fc98f28e",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "The diagram shows the nuclear fusion process. Deuterium has 2 nucleons, tritium has 3 nucleons and the helium nucleus formed has 4 nucleons.\n\nHow many nucleons does X have?",
+      "choices": [
+        "3",
+        "2",
+        "1",
+        "5"
+      ],
+      "answer": "C",
+      "explanation": "Nucleons before = 2 + 3 = 5. Helium has 4, so X has 5 − 4 = 1 nucleon. X is a neutron.",
+      "diagram": true
+    },
+    {
+      "id": "155",
+      "source": "079378ab-d1f2-42cb-8be7-7fcdc54a0269",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "The diagram shows a reaction that produces nuclear energy.\n\nWhat are the particles marked + in the nuclei?",
+      "choices": [
+        "Molecules",
+        "Protons",
+        "Neutrons",
+        "Electrons"
+      ],
+      "answer": "B",
+      "explanation": "Protons are the positively charged particles in a nucleus. The unmarked particles are neutrons, which have no charge.",
+      "diagram": true
+    },
+    {
+      "id": "156",
+      "source": "079378ab-d1f2-42cb-8be7-7fcdc54a0269",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "Which weapon gets its energy mainly from nuclear fusion?",
+      "choices": [
+        "Dynamite",
+        "Atomic bomb",
+        "Hydrogen bomb",
+        "Torpedo"
+      ],
+      "answer": "C",
+      "explanation": "In a hydrogen bomb, hydrogen nuclei fuse and release energy in an uncontrolled way. An atomic bomb uses nuclear fission.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "2b96c6ca-67ea-430a-8267-5285fc98f28e",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "Deuterium, a fuel for nuclear fusion, could be obtained in very large amounts.\n\nWhere does it come from?",
+      "choices": [
+        "Limestone",
+        "Uranium ore",
+        "Crude oil",
+        "Sea water"
+      ],
+      "answer": "D",
+      "explanation": "Deuterium is an isotope of hydrogen, and a small fraction of the hydrogen in water is deuterium. The oceans hold a huge supply.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "2b96c6ca-67ea-430a-8267-5285fc98f28e",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "Why would a fusion power station produce less dangerous waste than a fission power station?",
+      "choices": [
+        "Its main product, uranium, can be used again",
+        "Its main product, carbon, can be burnt",
+        "Its main product, helium, is not radioactive",
+        "Its main product, steam, is easy to store"
+      ],
+      "answer": "C",
+      "explanation": "Fusion of hydrogen isotopes forms helium, a stable gas. Fission forms radioactive nuclei that stay dangerous for a very long time.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "079378ab-d1f2-42cb-8be7-7fcdc54a0269",
+      "topic": "12.2 The Production of Nuclear Energy",
+      "question": "For two nuclei to fuse, they must collide at very high speed.\n\nWhy?",
+      "choices": [
+        "Both are too heavy to move at low speeds",
+        "Both are neutral and do not attract each other",
+        "Both are positively charged and repel each other",
+        "Both are negatively charged and repel each other"
+      ],
+      "answer": "C",
+      "explanation": "Nuclei contain protons, so they are positively charged and push each other away. Only very fast nuclei can get close enough to fuse.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "a2767378-3a09-407a-bfc6-89ffd8495d2e",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "In which present-day country is the Chernobyl nuclear power station?",
+      "choices": [
+        "Ukraine",
+        "Germany",
+        "United States",
+        "Japan"
+      ],
+      "answer": "A",
+      "explanation": "Chernobyl is in Ukraine, which was part of the Soviet Union at the time of the accident.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "50ca6f61-9b63-45c3-a23c-f404683c34bb",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "After a nuclear accident, people living nearby are given tablets of ordinary, non-radioactive iodine.\n\nWhy?",
+      "choices": [
+        "So the skin reflects radiation from outside",
+        "So the thyroid takes in less radioactive iodine",
+        "So the blood carries more oxygen to the cells",
+        "So the lungs breathe out the radioactive dust"
+      ],
+      "answer": "B",
+      "explanation": "The thyroid gland absorbs iodine. If it is already full of ordinary iodine, it takes in less of the radioactive iodine released by the accident.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "a2767378-3a09-407a-bfc6-89ffd8495d2e",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "The pumps that circulate the coolant in a reactor stop working while the fuel is still very hot.\n\nWhat is likely to happen?",
+      "choices": [
+        "The fuel rods turn into control rods",
+        "The fuel rods overheat and may melt",
+        "The fuel rods cool down and harden",
+        "The fuel rods stop being radioactive"
+      ],
+      "answer": "B",
+      "explanation": "Without coolant the heat is not carried away, so the core gets hotter and hotter and the fuel may melt. This happened at Fukushima.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "50ca6f61-9b63-45c3-a23c-f404683c34bb",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Radioactive substances leak into the sea and are taken in by plankton. Small fish eat the plankton, tuna eat the small fish, and people eat the tuna.\n\nWhy is it dangerous for people to eat the tuna?",
+      "choices": [
+        "Plankton make the tuna grow much too quickly",
+        "Tuna give out radiation only when they are cooked",
+        "Radioactive substances build up along the food chain",
+        "Sea water removes all the nutrients from tuna"
+      ],
+      "answer": "C",
+      "explanation": "Each consumer eats many of the organisms below it, so the radioactive substances are passed on and collect in the top consumers, including humans.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "266014a2-3b82-4bea-a7e7-0e94b3d0567c",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "The activity of a radioactive substance in nuclear waste is 640 counts per minute. Its half-life is 12 years.\n\nHow long does it take for the activity to fall to 40 counts per minute?",
+      "choices": [
+        "48 years",
+        "36 years",
+        "60 years",
+        "24 years"
+      ],
+      "answer": "A",
+      "explanation": "640 → 320 → 160 → 80 → 40 is 4 half-lives. 4 × 12 years = 48 years.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "266014a2-3b82-4bea-a7e7-0e94b3d0567c",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "The table shows the activity of a radioactive sample.\n\n0 hours: 960 counts per minute\n6 hours: 480 counts per minute\n12 hours: 240 counts per minute\n18 hours: 120 counts per minute\n\nWhat is the half-life of the sample?",
+      "choices": [
+        "6 hours",
+        "3 hours",
+        "18 hours",
+        "12 hours"
+      ],
+      "answer": "A",
+      "explanation": "Half-life is the time taken for the activity to halve. The activity halves from 960 to 480 in 6 hours, and again every 6 hours after that.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "8877613c-a068-4291-b346-b3121a9c4406",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "The table shows the half-lives of four radioactive substances found in nuclear waste.\n\nIodine-131: 8 days\nStrontium-90: 29 years\nCaesium-137: 30 years\nPlutonium-239: 24 000 years\n\nWhich substance makes it necessary to store the waste for the longest time?",
+      "choices": [
+        "Strontium-90",
+        "Plutonium-239",
+        "Iodine-131",
+        "Caesium-137"
+      ],
+      "answer": "B",
+      "explanation": "Plutonium-239 has the longest half-life, so its activity falls the most slowly and it stays dangerous the longest.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "266014a2-3b82-4bea-a7e7-0e94b3d0567c",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Which of the following is high-level radioactive waste?",
+      "choices": [
+        "Old overalls of reactor workers",
+        "Used syringes from a hospital scan",
+        "Used gloves from a laboratory",
+        "Used fuel rods from a reactor"
+      ],
+      "answer": "D",
+      "explanation": "Used fuel rods are very radioactive and hot, so they are high-level waste. Gloves, clothing and syringes are only slightly radioactive: low-level waste.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "266014a2-3b82-4bea-a7e7-0e94b3d0567c",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Liquid radioactive waste is often mixed with molten glass and left to harden into solid blocks before it is buried.\n\nWhy?",
+      "choices": [
+        "Solid glass turns the waste back into fuel",
+        "Solid glass stops the waste being radioactive",
+        "Solid glass makes the waste safe to recycle",
+        "Solid glass cannot leak into underground water"
+      ],
+      "answer": "D",
+      "explanation": "A liquid could leak out and spread through underground water. Locked inside solid glass, the waste stays in place, although it is still radioactive.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "266014a2-3b82-4bea-a7e7-0e94b3d0567c",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Which site is the most suitable for burying sealed containers of radioactive waste?",
+      "choices": [
+        "Deep, dry rock in a stable area",
+        "Soft, wet soil beside a river",
+        "A sandy beach near a fishing port",
+        "Shallow soil under a farm field"
+      ],
+      "answer": "A",
+      "explanation": "Deep, dry, stable rock keeps the containers away from people, water and earthquakes. Water could carry leaked waste into rivers, the sea or crops.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "8877613c-a068-4291-b346-b3121a9c4406",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Why is it unsafe to dump drums of radioactive waste in the sea?",
+      "choices": [
+        "The waste makes the sea water boil",
+        "The waste makes the sea level rise",
+        "The drums rust and the waste leaks out",
+        "The drums float and block the ships"
+      ],
+      "answer": "C",
+      "explanation": "Sea water corrodes the drums. The waste then leaks out and contaminates marine life and the seafood people eat.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "8877613c-a068-4291-b346-b3121a9c4406",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Some people suggest sending radioactive waste into space by rocket.\n\nWhat is the main danger of this idea?",
+      "choices": [
+        "A rocket failure could scatter the waste",
+        "The waste would pull the Moon closer",
+        "Space would make the waste explode",
+        "The waste would make the Sun hotter"
+      ],
+      "answer": "A",
+      "explanation": "If the rocket exploded during launch, the radioactive waste would be spread through the atmosphere over a very wide area.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "291fa2b9-ccc8-4164-a4ad-aa986fc81a53",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "A technician must repair a pipe in a part of a power station where there is radiation. Her supervisor limits the job to 10 minutes.\n\nWhy?",
+      "choices": [
+        "A shorter job uses less electricity",
+        "Radiation gets stronger every minute",
+        "A shorter exposure gives a smaller dose",
+        "Radiation only starts after 10 minutes"
+      ],
+      "answer": "C",
+      "explanation": "The dose received depends on how long a person is exposed. Keeping the time short keeps the dose low.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "291fa2b9-ccc8-4164-a4ad-aa986fc81a53",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "A door in a hospital has a yellow sign with a black symbol of three blades around a small circle.\n\nWhat does the sign warn of?",
+      "choices": [
+        "Corrosive material",
+        "Radioactive material",
+        "Explosive material",
+        "Flammable material"
+      ],
+      "answer": "B",
+      "explanation": "The three-bladed black symbol on a yellow background is the international warning sign for radioactive material or radiation.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "291fa2b9-ccc8-4164-a4ad-aa986fc81a53",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Why is eating and drinking forbidden in a laboratory where radioactive substances are used?",
+      "choices": [
+        "Crumbs could damage the lead containers",
+        "Drinks absorb the radiation that detectors need",
+        "Food makes the substances more radioactive",
+        "Radioactive substances could enter the body"
+      ],
+      "answer": "D",
+      "explanation": "Radioactive dust on hands or food could be swallowed. Inside the body it would irradiate the organs directly.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "291fa2b9-ccc8-4164-a4ad-aa986fc81a53",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "A company allows each worker a radiation dose of no more than 20 mSv in a year. The table shows the doses received by four workers in each quarter of one year.\n\nWorker P: 4, 5, 3, 6 mSv\nWorker Q: 6, 7, 5, 4 mSv\nWorker R: 2, 9, 4, 3 mSv\nWorker S: 5, 5, 5, 4 mSv\n\nWhich worker went over the limit?",
+      "choices": [
+        "Worker P",
+        "Worker Q",
+        "Worker R",
+        "Worker S"
+      ],
+      "answer": "B",
+      "explanation": "Totals: P = 18 mSv, Q = 22 mSv, R = 18 mSv, S = 19 mSv. Only Q received more than 20 mSv.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "291fa2b9-ccc8-4164-a4ad-aa986fc81a53",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Which instrument is used to check whether a worker's hands and clothes carry radioactive dust?",
+      "choices": [
+        "Geiger-Müller counter",
+        "Photographic light meter",
+        "Bourdon pressure gauge",
+        "Moving-coil voltmeter"
+      ],
+      "answer": "A",
+      "explanation": "A Geiger-Müller counter detects radioactive radiation. A high count near the hands or clothes shows that they are contaminated.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "a2767378-3a09-407a-bfc6-89ffd8495d2e",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Which international agreement bans all nuclear test explosions?",
+      "choices": [
+        "Kyoto Protocol on climate change",
+        "Comprehensive Nuclear-Test-Ban Treaty",
+        "Convention on Biological Diversity",
+        "Montreal Protocol on the ozone layer"
+      ],
+      "answer": "B",
+      "explanation": "The Comprehensive Nuclear-Test-Ban Treaty bans every nuclear explosion, whether in the air, under water or underground.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "a2767378-3a09-407a-bfc6-89ffd8495d2e",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Nuclear weapons were tested on a Pacific island many years ago. Coconuts grown there today are still unsafe to eat.\n\nWhy?",
+      "choices": [
+        "The coconuts are damaged by the salty sea wind",
+        "The palms take in radioactive substances from the soil",
+        "The coconuts absorb heat left by the explosions",
+        "The palms give out radiation when the sunlight is strong"
+      ],
+      "answer": "B",
+      "explanation": "Long-lived radioactive substances from the tests remain in the soil. The palms absorb them through their roots and they collect in the coconuts.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "a2767378-3a09-407a-bfc6-89ffd8495d2e",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Some countries moved their nuclear weapon tests from the open air to deep underground.\n\nWhich hazard does this reduce?",
+      "choices": [
+        "Radioactive dust carried by the wind",
+        "Number of weapons a country owns",
+        "Cost of making each weapon",
+        "Use of uranium to make weapons"
+      ],
+      "answer": "A",
+      "explanation": "An underground explosion traps most of the radioactive material in the rock, so much less of it is blown through the atmosphere.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "50ca6f61-9b63-45c3-a23c-f404683c34bb",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Which effect of an atomic bomb can go on harming survivors many years after the explosion?",
+      "choices": [
+        "The flash of bright light",
+        "The blast of hot wind",
+        "The sound of the blast",
+        "The radiation released"
+      ],
+      "answer": "D",
+      "explanation": "Radiation damages cells and can cause cancers such as leukaemia years later. The blast, flash and sound last only moments.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "50ca6f61-9b63-45c3-a23c-f404683c34bb",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Uranium miners work underground in dusty tunnels.\n\nWhich health risk is higher for them than for other miners?",
+      "choices": [
+        "Blindness from the bright glow of the rock",
+        "Deafness from the sound of nuclear fission",
+        "Lung cancer from breathing radioactive dust",
+        "Skin burns from touching hot uranium ore"
+      ],
+      "answer": "C",
+      "explanation": "Uranium ore is radioactive. Dust and gas breathed in stay in the lungs and their radiation can cause lung cancer.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "266014a2-3b82-4bea-a7e7-0e94b3d0567c",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Closing down an old nuclear power station takes many years and costs a lot of money.\n\nWhy?",
+      "choices": [
+        "The radioactive parts must be taken apart safely",
+        "The turbines must be buried deep underground",
+        "The unused uranium must be burnt in a furnace",
+        "The cooling towers must be filled with lead"
+      ],
+      "answer": "A",
+      "explanation": "Parts of the reactor have become radioactive. They must be dismantled carefully and stored as radioactive waste.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "8877613c-a068-4291-b346-b3121a9c4406",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Which row correctly compares the waste from a nuclear power station with the waste from a coal-fired power station?",
+      "choices": [
+        "Nuclear: acidic gases | Coal: used fuel rods",
+        "Nuclear: no waste at all | Coal: ash and smoke",
+        "Nuclear: radioactive waste | Coal: ash and smoke",
+        "Nuclear: ash and smoke | Coal: radioactive waste"
+      ],
+      "answer": "C",
+      "explanation": "A nuclear power station produces a small amount of radioactive waste. A coal-fired power station produces ash, smoke and waste gases.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "a2767378-3a09-407a-bfc6-89ffd8495d2e",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "International inspectors regularly visit nuclear power stations and count the fuel rods.\n\nWhat is the main purpose?",
+      "choices": [
+        "To check that no fuel is taken to make weapons",
+        "To check that the fuel is cheap enough",
+        "To check that the station is making a profit",
+        "To check that the workers are paid on time"
+      ],
+      "answer": "A",
+      "explanation": "Nuclear fuel could be used to make weapons. Inspections make sure that all of it is used only for peaceful purposes.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "50ca6f61-9b63-45c3-a23c-f404683c34bb",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "After a leak from a nuclear power station, people in a nearby town are told to stay indoors with the windows closed.\n\nWhy?",
+      "choices": [
+        "To keep radioactive dust out of their homes",
+        "To keep their homes warm during the leak",
+        "To save electricity until the leak is fixed",
+        "To stop the noise from the power station"
+      ],
+      "answer": "A",
+      "explanation": "Radioactive dust is carried in the air. Staying inside with the windows shut reduces the amount that people breathe in or touch.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "50ca6f61-9b63-45c3-a23c-f404683c34bb",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Radiation can damage the bone marrow, where blood cells are made.\n\nWhich disease may result?",
+      "choices": [
+        "Asthma",
+        "Malaria",
+        "Diabetes",
+        "Leukaemia"
+      ],
+      "answer": "D",
+      "explanation": "Leukaemia is a cancer of the blood-forming cells in the bone marrow. It can be caused by exposure to radiation.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "291fa2b9-ccc8-4164-a4ad-aa986fc81a53",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "A cataract is one harmful effect of exposure to radiation.\n\nWhich part of the body does it affect?",
+      "choices": [
+        "Skin of the hand",
+        "Lining of the lung",
+        "Lens of the eye",
+        "Root of the hair"
+      ],
+      "answer": "C",
+      "explanation": "A cataract is a clouding of the lens of the eye, which makes vision blurred.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "f9a79a3a-9d6b-4011-997c-7be51cb39d56",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Pregnant women are not allowed to work with radioactive sources.\n\nWhy is a foetus harmed more easily than an adult?",
+      "choices": [
+        "Its blood cannot carry oxygen",
+        "Its cells have no nucleus yet",
+        "Its bones are already fully hard",
+        "Its cells are dividing very quickly"
+      ],
+      "answer": "D",
+      "explanation": "Cells that are dividing quickly are damaged most easily by radiation, and damage to a few cells of a foetus affects many of the cells that grow from them.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "266014a2-3b82-4bea-a7e7-0e94b3d0567c",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Used nuclear fuel is moved by train in thick steel flasks that have been tested in crashes and fires.\n\nWhy are the flasks tested like this?",
+      "choices": [
+        "To find out how heavy the fuel has become",
+        "To warm the fuel before it is stored",
+        "To be sure they stay sealed in an accident",
+        "To make the fuel inside less radioactive"
+      ],
+      "answer": "C",
+      "explanation": "The flasks must not break open even in a serious accident, or radioactive material would escape along the route.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "a2767378-3a09-407a-bfc6-89ffd8495d2e",
+      "topic": "12.3 The Impact of Using Nuclear Energy",
+      "question": "Robots are used to remove the melted fuel from a damaged reactor.\n\nWhy are people not sent in to do this work?",
+      "choices": [
+        "The air there has too much oxygen",
+        "The radiation level there is too high",
+        "The fuel is too light to pick up",
+        "The reactor is too bright to look at"
+      ],
+      "answer": "B",
+      "explanation": "The radiation near melted fuel would give a person a dangerous dose within minutes, so machines are used.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "bb9ee426-a490-43d2-8cd4-bfcc447284a5",
+      "topic": "12.4 Nuclear Energy in Malaysia",
+      "question": "Which body was set up under the Atomic Energy Licensing Act 1984 to license and control the use of radioactive materials in Malaysia?",
+      "choices": [
+        "Atomic Energy Licensing Board",
+        "Tenaga Nasional Berhad",
+        "Ministry of Health Malaysia",
+        "Department of Environment"
+      ],
+      "answer": "A",
+      "explanation": "The Atomic Energy Licensing Board (AELB) was set up to make sure radioactive materials and nuclear technology are used safely in Malaysia.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "bb9ee426-a490-43d2-8cd4-bfcc447284a5",
+      "topic": "12.4 Nuclear Energy in Malaysia",
+      "question": "Which feature of Malaysia makes it a safer place than Japan for a nuclear power station?",
+      "choices": [
+        "The forests are very thick",
+        "Rain falls all year round",
+        "The weather is always hot",
+        "Strong earthquakes are rare"
+      ],
+      "answer": "D",
+      "explanation": "Malaysia lies outside the Pacific Ring of Fire, so strong earthquakes and tsunamis that could damage a reactor are rare.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "a434da9f-a0f2-4ee1-8489-4acf37dae203",
+      "topic": "12.4 Nuclear Energy in Malaysia",
+      "question": "The diagram shows a newspaper clipping.\n\nWhat must Malaysia build up first for the plan to succeed?",
+      "choices": [
+        "Large reserves of coal and natural gas",
+        "A fleet of nuclear-powered submarines",
+        "Local experts trained in nuclear technology",
+        "More petrol stations along the highways"
+      ],
+      "answer": "C",
+      "explanation": "A nuclear power plant needs many trained engineers, operators and safety officers. Malaysia still has few such experts.",
+      "diagram": true
+    },
+    {
+      "id": "194",
+      "source": "a434da9f-a0f2-4ee1-8489-4acf37dae203",
+      "topic": "12.4 Nuclear Energy in Malaysia",
+      "question": "A nuclear power station usually takes ten years or more from planning to its first day of generating electricity.\n\nWhich is a reason for this?",
+      "choices": [
+        "The cooling water must be collected slowly",
+        "Turbines must be tested for ten years",
+        "Strict safety studies and approvals are needed",
+        "Uranium takes ten years to become radioactive"
+      ],
+      "answer": "C",
+      "explanation": "The site, the design and the safety systems must all be studied and approved before and during building, which takes many years.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "a434da9f-a0f2-4ee1-8489-4acf37dae203",
+      "topic": "12.4 Nuclear Energy in Malaysia",
+      "question": "Before a nuclear power station can be built, a study must be made of how it would affect the nearby land, water, wildlife and people.\n\nWhat is the purpose of this study?",
+      "choices": [
+        "To find the cheapest supplier of uranium",
+        "To find and reduce harm to the environment",
+        "To choose the colour of the buildings",
+        "To decide the price of the electricity"
+      ],
+      "answer": "B",
+      "explanation": "An environmental impact study identifies the possible harm of a project so that it can be avoided or reduced before building starts.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "bb9ee426-a490-43d2-8cd4-bfcc447284a5",
+      "topic": "12.4 Nuclear Energy in Malaysia",
+      "question": "Some radioisotopes used in Malaysian hospitals are produced in Malaysia, not imported.\n\nWhy is this an advantage?",
+      "choices": [
+        "Local isotopes give out no radiation at all",
+        "Short-lived isotopes decay less before they are used",
+        "Imported isotopes cannot be detected by scanners",
+        "Local isotopes never need to be stored in lead"
+      ],
+      "answer": "B",
+      "explanation": "Medical radioisotopes have short half-lives. Made nearby, they reach the hospital quickly, before much of their activity is lost.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "bb9ee426-a490-43d2-8cd4-bfcc447284a5",
+      "topic": "12.4 Nuclear Energy in Malaysia",
+      "question": "The Malaysian Nuclear Agency holds exhibitions and school visits about nuclear technology.\n\nWhat is the main purpose?",
+      "choices": [
+        "To help the public understand nuclear technology",
+        "To test nuclear weapons in front of students",
+        "To sell radioactive sources to the visitors",
+        "To collect radioactive waste from the schools"
+      ],
+      "answer": "A",
+      "explanation": "Many people fear nuclear technology because they know little about it. Exhibitions and visits explain its uses and the safety measures taken.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "a2767378-3a09-407a-bfc6-89ffd8495d2e",
+      "topic": "12.4 Nuclear Energy in Malaysia",
+      "question": "What is Malaysia's policy on the use of nuclear technology?",
+      "choices": [
+        "It is used for peaceful purposes only",
+        "It is used only by the army",
+        "It is used mainly to make weapons",
+        "It is banned in every field"
+      ],
+      "answer": "A",
+      "explanation": "Malaysia uses nuclear technology only for peaceful purposes such as medicine, agriculture, industry and research, and has signed the treaty against the spread of nuclear weapons.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "bb9ee426-a490-43d2-8cd4-bfcc447284a5",
+      "topic": "12.4 Nuclear Energy in Malaysia",
+      "question": "Malaysia has no nuclear power station.\n\nIn which fields is nuclear technology already used in Malaysia?",
+      "choices": [
+        "Electricity, defence and mining",
+        "Medicine, agriculture and industry",
+        "Fishing, tourism and banking",
+        "Shipping, aviation and railways"
+      ],
+      "answer": "B",
+      "explanation": "Radioisotopes and radiation are already used in Malaysian hospitals, in crop research and in industry, for example to check welds and sterilise products.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "bb9ee426-a490-43d2-8cd4-bfcc447284a5",
+      "topic": "12.4 Nuclear Energy in Malaysia",
+      "question": "Which of the following is a challenge Malaysia would face in building its first nuclear power station?",
+      "choices": [
+        "Surplus of trained nuclear engineers",
+        "Lack of demand for electricity",
+        "Very high cost of construction",
+        "Shortage of sea water for cooling"
+      ],
+      "answer": "C",
+      "explanation": "A nuclear power station costs far more to build than a gas or coal station. Malaysia has plenty of sea water and a rising demand for electricity, and it lacks, not has too many, nuclear experts.",
+      "diagram": false
     }
   ]
 }
