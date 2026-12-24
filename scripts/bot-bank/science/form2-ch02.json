@@ -676,6 +676,1506 @@
       "answer": "B",
       "explanation": "Replanting trees (reforestation) restores habitats and helps keep the carbon and oxygen cycles in balance.",
       "diagram": false
+    },
+    {
+      "id": "46",
+      "source": "d25408e6-eb3a-4913-9d2f-5b10a9b12bdc",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web in a paddy field.\n\nAt which feeding levels does the snake feed?",
+      "choices": [
+        "Primary consumer and secondary consumer",
+        "Primary consumer only",
+        "Secondary consumer and tertiary consumer",
+        "Producer and primary consumer"
+      ],
+      "answer": "C",
+      "explanation": "The snake is a secondary consumer when it eats the rat, and a tertiary consumer when it eats the frog.",
+      "diagram": true
+    },
+    {
+      "id": "47",
+      "source": "565482ae-9ed3-4865-9b71-a21da8c5165d",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a pyramid of numbers for an ecosystem.\n\nOn average, how many grasshoppers are there for each frog?",
+      "choices": [
+        "110",
+        "10",
+        "1",
+        "100"
+      ],
+      "answer": "B",
+      "explanation": "There are 100 grasshoppers and 10 frogs, so 100 ÷ 10 = 10 grasshoppers for each frog.",
+      "diagram": true
+    },
+    {
+      "id": "48",
+      "source": "52ce6876-51cf-4061-aff4-9d4173d6f94d",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web.\n\nHow many types of animal does the eagle feed on?",
+      "choices": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": "A",
+      "explanation": "Three arrows point to the eagle: from the sparrow, the snake and the rabbit.",
+      "diagram": true
+    },
+    {
+      "id": "49",
+      "source": "63298857-9f63-4d04-b457-0d556ea63e90",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web.\n\nHow many food chains are there in this food web?",
+      "choices": [
+        "5",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": "A",
+      "explanation": "Paddy → bird → snake → eagle; paddy → grasshopper → bird → snake → eagle; paddy → grasshopper → chicken → eagle; paddy → rat → snake → eagle; paddy → rat → eagle. That makes 5.",
+      "diagram": true
+    },
+    {
+      "id": "50",
+      "source": "63298857-9f63-4d04-b457-0d556ea63e90",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web.\n\nWhich is the longest food chain in this food web?",
+      "choices": [
+        "Paddy → Grasshopper → Chicken → Eagle",
+        "Paddy → Rat → Snake → Eagle",
+        "Paddy → Bird → Snake → Eagle",
+        "Paddy → Grasshopper → Bird → Snake → Eagle"
+      ],
+      "answer": "D",
+      "explanation": "This chain has five organisms. The other three have only four organisms each.",
+      "diagram": true
+    },
+    {
+      "id": "51",
+      "source": "944b24aa-a196-4580-b620-2acb44069654",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web in a paddy field.\n\nWhich two animals compete with each other for grasshoppers?",
+      "choices": [
+        "Snake and grasshopper",
+        "Frog and bird",
+        "Frog and snake",
+        "Bird and snake"
+      ],
+      "answer": "B",
+      "explanation": "Arrows go from the grasshopper to both the frog and the bird, so both feed on it.",
+      "diagram": true
+    },
+    {
+      "id": "52",
+      "source": "944b24aa-a196-4580-b620-2acb44069654",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The diagram shows a food web in a paddy field.\n\nAll the birds leave the paddy field. How will this affect the snakes?",
+      "choices": [
+        "They will depend on frogs only for food",
+        "They will feed on grasshoppers only",
+        "They will feed directly on paddy plants",
+        "They will have more types of food"
+      ],
+      "answer": "A",
+      "explanation": "The snake feeds on birds and frogs. When the birds are gone, only frogs are left as its food.",
+      "diagram": true
+    },
+    {
+      "id": "53",
+      "source": "ca8636f1-b350-482e-bf8e-0168844c1713",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "Why is a hibiscus plant called a producer?",
+      "choices": [
+        "It makes its own food by photosynthesis",
+        "It absorbs ready-made food from the soil",
+        "It feeds on dead insects around its roots",
+        "It supplies water to the animals near it"
+      ],
+      "answer": "A",
+      "explanation": "Producers are green plants that make their own food by photosynthesis, using light energy.",
+      "diagram": false
+    },
+    {
+      "id": "54",
+      "source": "4b556b7c-8674-4932-a8ed-1e3ea3d12722",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The table shows the food eaten by four animals.\n\nAnimal | Food\nJ | Grass and leaves\nK | Rats and frogs\nL | Fruits, seeds and insects\nM | Fish only\n\nWhich animal is an omnivore?",
+      "choices": [
+        "L",
+        "J",
+        "K",
+        "M"
+      ],
+      "answer": "A",
+      "explanation": "An omnivore eats both plants and animals. L eats fruits and seeds (plants) and insects (animals).",
+      "diagram": false
+    },
+    {
+      "id": "55",
+      "source": "c8bebcd5-f0c6-4808-9314-d3c5b377fdad",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "What do the arrows in a food chain show?",
+      "choices": [
+        "The direction in which the animals move",
+        "The direction in which energy is transferred",
+        "The direction in which predators hunt",
+        "The order in which the organisms were born"
+      ],
+      "answer": "B",
+      "explanation": "Each arrow points from the organism that is eaten to the organism that eats it, which is the direction of energy transfer.",
+      "diagram": false
+    },
+    {
+      "id": "56",
+      "source": "c8bebcd5-f0c6-4808-9314-d3c5b377fdad",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "What is a food web?",
+      "choices": [
+        "A group of animals that share the same nest",
+        "A diagram of the numbers at each feeding level",
+        "A single line of organisms that eat each other",
+        "Several food chains that are linked together"
+      ],
+      "answer": "D",
+      "explanation": "Most animals eat more than one type of food, so food chains in a habitat are linked to form a food web.",
+      "diagram": false
+    },
+    {
+      "id": "57",
+      "source": "ff75bc72-03ee-4b95-980f-adb91eb1f4d8",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "In the food chain Grass → Goat → Tiger, at which point is the total amount of energy greatest?",
+      "choices": [
+        "In the goats",
+        "It is equal in all three",
+        "In the tigers",
+        "In the grass"
+      ],
+      "answer": "D",
+      "explanation": "Energy is lost at every transfer, so the producer level holds the most energy.",
+      "diagram": false
+    },
+    {
+      "id": "58",
+      "source": "ff75bc72-03ee-4b95-980f-adb91eb1f4d8",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "A rabbit eats some grass. Consider these statements.\n\nI. Some energy is lost as heat\nII. Some energy is used for respiration and movement\nIII. Some energy is lost in faeces\nIV. All of the energy passes on to the fox that eats the rabbit\n\nWhich statements are correct?",
+      "choices": [
+        "II, III and IV",
+        "I, II and III",
+        "I, II and IV",
+        "I, III and IV"
+      ],
+      "answer": "B",
+      "explanation": "Energy is lost as heat, through living processes and in waste, so only a small part passes to the next consumer.",
+      "diagram": false
+    },
+    {
+      "id": "59",
+      "source": "b389d1fd-878d-41e6-a7f1-7b4048940e9d",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "Which type of organism is usually found at the base of a pyramid of numbers?",
+      "choices": [
+        "Tertiary consumer",
+        "Primary consumer",
+        "Secondary consumer",
+        "Producer"
+      ],
+      "answer": "D",
+      "explanation": "The base of the pyramid is the first feeding level, which is the producer.",
+      "diagram": false
+    },
+    {
+      "id": "60",
+      "source": "8cc21af4-2ad1-479f-af79-c9f3f22a7730",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "A student counts the organisms in a vegetable garden.\n\nOrganism | Number\nBirds | 20\nCabbages | 600\nCats | 2\nCaterpillars | 150\n\nThe organisms form one food chain. Which is the correct order from the bottom to the top of the pyramid of numbers?",
+      "choices": [
+        "Cabbages, caterpillars, birds, cats",
+        "Cats, birds, caterpillars, cabbages",
+        "Cabbages, birds, caterpillars, cats",
+        "Caterpillars, cabbages, birds, cats"
+      ],
+      "answer": "A",
+      "explanation": "The producer (cabbages, 600) is at the bottom, followed by caterpillars (150), birds (20) and cats (2).",
+      "diagram": false
+    },
+    {
+      "id": "61",
+      "source": "b389d1fd-878d-41e6-a7f1-7b4048940e9d",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "In the food chain Grass → Grasshopper → Bird → Eagle, what usually happens to the organisms from the grasshopper to the eagle?",
+      "choices": [
+        "Their size increases and their number decreases",
+        "Their size increases and their number increases",
+        "Their size decreases and their number decreases",
+        "Their size decreases and their number increases"
+      ],
+      "answer": "A",
+      "explanation": "In this chain each consumer is larger than the one it eats, but there are fewer of them at each higher level.",
+      "diagram": false
+    },
+    {
+      "id": "62",
+      "source": "ff75bc72-03ee-4b95-980f-adb91eb1f4d8",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "In a food chain, plants contain 1 000 units of energy. Only 10% of the energy is passed on at each transfer.\n\nHow much energy reaches the secondary consumer?",
+      "choices": [
+        "1 unit",
+        "10 units",
+        "900 units",
+        "100 units"
+      ],
+      "answer": "B",
+      "explanation": "Primary consumer: 10% × 1 000 = 100 units. Secondary consumer: 10% × 100 = 10 units.",
+      "diagram": false
+    },
+    {
+      "id": "63",
+      "source": "cdfed332-b1a7-4574-a964-a2291264a0f9",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "Rabbits in a field take in 500 units of energy from grass. They lose 450 units, and the rest is passed on to foxes.\n\nWhat percentage of the energy is passed on to the foxes?",
+      "choices": [
+        "10%",
+        "90%",
+        "5%",
+        "50%"
+      ],
+      "answer": "A",
+      "explanation": "Energy passed on = 500 − 450 = 50 units. 50 ÷ 500 × 100% = 10%.",
+      "diagram": false
+    },
+    {
+      "id": "64",
+      "source": "ff75bc72-03ee-4b95-980f-adb91eb1f4d8",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "A field of maize can be eaten directly by people, or fed to chickens that people then eat.\n\nWhy does eating the maize directly give people more of the energy in the field?",
+      "choices": [
+        "People do not lose any energy as heat",
+        "Maize gains energy after it has been harvested",
+        "Chickens make their own energy from sunlight",
+        "Less energy is lost in a shorter food chain"
+      ],
+      "answer": "D",
+      "explanation": "Energy is lost at each transfer. A shorter food chain has fewer transfers, so less energy is lost.",
+      "diagram": false
+    },
+    {
+      "id": "65",
+      "source": "c8bebcd5-f0c6-4808-9314-d3c5b377fdad",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "In a field, the food chain is Grass → Grasshopper → Lizard → Hawk. An insecticide kills most of the grasshoppers.\n\nWhat is most likely to happen first?",
+      "choices": [
+        "The grass increases and the lizards decrease",
+        "The grass decreases and the lizards increase",
+        "The grass and the lizards both decrease",
+        "The grass and the lizards both increase"
+      ],
+      "answer": "A",
+      "explanation": "With fewer grasshoppers, less grass is eaten and the lizards have less food.",
+      "diagram": false
+    },
+    {
+      "id": "66",
+      "source": "cb723369-7b6b-4a52-8856-1cfb3f813737",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "What would most likely happen to a forest if all its decomposers disappeared?",
+      "choices": [
+        "Dead matter would rot faster and the soil would become richer",
+        "The plants would obtain all their nutrients from sunlight",
+        "Dead matter would pile up and the soil would lose fertility",
+        "The animals would make their own food from dead leaves"
+      ],
+      "answer": "C",
+      "explanation": "Decomposers break down dead matter and return nutrients to the soil. Without them, nutrients stay locked in the dead matter.",
+      "diagram": false
+    },
+    {
+      "id": "67",
+      "source": "f9a95684-6d7b-498e-83c0-ee0e7c036bd0",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "A student buries identical dead leaves in two pots of moist soil. The soil in pot X is untreated. The soil in pot Y has been strongly heated to kill microorganisms. After several weeks, the leaves in X have rotted much more than those in Y.\n\nWhat can be concluded?",
+      "choices": [
+        "Dead leaves need sunlight in order to rot",
+        "Heated soil contains more microorganisms",
+        "Dead leaves rot only when the soil is dry",
+        "Microorganisms in the soil break down dead leaves"
+      ],
+      "answer": "D",
+      "explanation": "The only difference is the presence of living microorganisms, so they cause the leaves to decompose.",
+      "diagram": false
+    },
+    {
+      "id": "68",
+      "source": "cdfed332-b1a7-4574-a964-a2291264a0f9",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "Aina eats rice with chicken. The chicken was fed on maize.\n\nWhat is Aina's role in this meal?",
+      "choices": [
+        "Primary consumer and secondary consumer",
+        "Primary consumer only",
+        "Secondary consumer and decomposer",
+        "Producer and primary consumer"
+      ],
+      "answer": "A",
+      "explanation": "She is a primary consumer when she eats rice (a plant) and a secondary consumer when she eats a chicken that ate maize.",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "605ca2fc-1f34-41c0-9f09-6795fe51b051",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "How many consumers are there in the food chain Mango leaves → Caterpillar → Bird → Python?",
+      "choices": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": "A",
+      "explanation": "The mango leaves are the producer. The caterpillar, bird and python are all consumers.",
+      "diagram": false
+    },
+    {
+      "id": "70",
+      "source": "c8bebcd5-f0c6-4808-9314-d3c5b377fdad",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "Which statement about food chains and food webs is wrong?",
+      "choices": [
+        "A food chain begins with a primary consumer",
+        "A food web contains more than one food chain",
+        "An animal can belong to several food chains",
+        "Energy moves from producers to consumers"
+      ],
+      "answer": "A",
+      "explanation": "A food chain begins with a producer, not a primary consumer.",
+      "diagram": false
+    },
+    {
+      "id": "71",
+      "source": "c8bebcd5-f0c6-4808-9314-d3c5b377fdad",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "Owl X eats only rats. Owl Y eats rats, frogs and small birds. A disease kills most of the rats in their habitat.\n\nWhy is owl Y more likely to survive?",
+      "choices": [
+        "It competes with rats for food",
+        "It has other sources of food",
+        "It does not need any energy",
+        "It can make its own food"
+      ],
+      "answer": "B",
+      "explanation": "An animal that feeds on several organisms can turn to other food when one type becomes scarce.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "c8bebcd5-f0c6-4808-9314-d3c5b377fdad",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "The table shows what some animals eat in a field.\n\nAnimal | Food\nRabbit | Grass\nGrasshopper | Grass\nFrog | Grasshopper\nSnake | Rabbit, frog\n\nHow many complete food chains from grass to snake can be made?",
+      "choices": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": "C",
+      "explanation": "Grass → rabbit → snake, and grass → grasshopper → frog → snake. That makes 2.",
+      "diagram": false
+    },
+    {
+      "id": "73",
+      "source": "c8bebcd5-f0c6-4808-9314-d3c5b377fdad",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "A student writes this food chain: Eagle → Snake → Rat → Paddy.\n\nWhat mistake has the student made?",
+      "choices": [
+        "The food chain does not have a producer",
+        "The rat should come between eagle and snake",
+        "The food chain has too many consumers",
+        "The arrows show energy moving the wrong way"
+      ],
+      "answer": "D",
+      "explanation": "A food chain starts with the producer. It should be Paddy → Rat → Snake → Eagle.",
+      "diagram": false
+    },
+    {
+      "id": "74",
+      "source": "f9a95684-6d7b-498e-83c0-ee0e7c036bd0",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "Mushrooms grow on a fallen tree trunk in a forest. How do the mushrooms obtain their energy?",
+      "choices": [
+        "By absorbing heat from the air",
+        "By breaking down the dead wood",
+        "By eating insects on the trunk",
+        "By trapping light with chlorophyll"
+      ],
+      "answer": "B",
+      "explanation": "Mushrooms are fungi. They are decomposers that break down dead matter to obtain energy.",
+      "diagram": false
+    },
+    {
+      "id": "75",
+      "source": "c54b5506-e30b-4f62-830a-79747901a9d7",
+      "topic": "2.1 Energy Flow in the Ecosystem",
+      "question": "A group of animals consists of a cow, a caterpillar and a goat. Why are they all placed at the same feeding level?",
+      "choices": [
+        "They feed on other animals",
+        "They feed directly on plants",
+        "They break down dead matter",
+        "They live in the same habitat"
+      ],
+      "answer": "B",
+      "explanation": "Animals that eat plants directly are herbivores and are primary consumers.",
+      "diagram": false
+    },
+    {
+      "id": "76",
+      "source": "f118d7bf-af81-4ee0-ad02-bd1c7ff44028",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "The diagram shows the carbon and oxygen cycles in an ecosystem.\n\nWhat do the arrows from the plants and the animals to the decomposers show?",
+      "choices": [
+        "Carbon dioxide from the air is absorbed by decomposers",
+        "Oxygen in living organisms is used up by decomposers",
+        "Light energy is passed from plants to decomposers",
+        "Carbon in dead organisms and waste passes to decomposers"
+      ],
+      "answer": "D",
+      "explanation": "When plants and animals die or produce waste, decomposers break down the matter, which contains carbon.",
+      "diagram": true
+    },
+    {
+      "id": "77",
+      "source": "9ed0fe99-14d6-49e1-9413-fe7a26bc8bda",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "The diagram shows the water cycle.\n\nWhat does the unlabelled arrow down the slope of the hill show?",
+      "choices": [
+        "Water vapour rising from the land",
+        "Water flowing back to the sea",
+        "Water droplets forming a cloud",
+        "Water being absorbed by the tree"
+      ],
+      "answer": "B",
+      "explanation": "Some of the rain that falls on the land flows downhill and returns to the sea.",
+      "diagram": true
+    },
+    {
+      "id": "78",
+      "source": "4eb4587e-9864-4c78-a7f2-2b893d93ed96",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "What is meant by a nutrient cycle?",
+      "choices": [
+        "Animals moving from one habitat to another in search of food",
+        "Energy moving continuously from the Sun to producers and consumers",
+        "Nutrients being used up by plants and never being replaced",
+        "Nutrients moving continuously between organisms and the environment"
+      ],
+      "answer": "D",
+      "explanation": "In a nutrient cycle, substances such as carbon, oxygen and water are used and returned again and again.",
+      "diagram": false
+    },
+    {
+      "id": "79",
+      "source": "6d83cd7f-4281-40e1-a360-537bd8692d57",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "What supplies the heat that causes seawater to evaporate in the water cycle?",
+      "choices": [
+        "The clouds",
+        "The wind",
+        "The sea bed",
+        "The Sun"
+      ],
+      "answer": "D",
+      "explanation": "Heat from the Sun changes water on the surface of seas, lakes and rivers into water vapour.",
+      "diagram": false
+    },
+    {
+      "id": "80",
+      "source": "6d83cd7f-4281-40e1-a360-537bd8692d57",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "What is transpiration?",
+      "choices": [
+        "Absorption of water and mineral salts by plant roots",
+        "Loss of water vapour from plants, mainly through the leaves",
+        "Release of oxygen from leaves during photosynthesis",
+        "Loss of water vapour from the surface of seas and lakes"
+      ],
+      "answer": "B",
+      "explanation": "Transpiration is the loss of water from a plant as water vapour, mostly through the stomata of its leaves.",
+      "diagram": false
+    },
+    {
+      "id": "81",
+      "source": "6d83cd7f-4281-40e1-a360-537bd8692d57",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "Rainwater falls on a garden and seeps into the soil. Which part of a plant takes in this water?",
+      "choices": [
+        "Roots",
+        "Flowers",
+        "Leaves",
+        "Fruits"
+      ],
+      "answer": "A",
+      "explanation": "Plant roots absorb water from the soil. Much of it later returns to the air by transpiration.",
+      "diagram": false
+    },
+    {
+      "id": "82",
+      "source": "6d83cd7f-4281-40e1-a360-537bd8692d57",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "The table shows what happens to rain falling on two surfaces.\n\nSurface | Seeps into the ground | Flows over the surface\nForest floor | 85% | 15%\nConcrete car park | 10% | 90%\n\nWhat is a likely effect of replacing the forest with car parks?",
+      "choices": [
+        "Fewer flash floods and more underground water",
+        "More flash floods and more underground water",
+        "Fewer flash floods and less underground water",
+        "More flash floods and less underground water"
+      ],
+      "answer": "D",
+      "explanation": "On concrete, much more rain runs over the surface and much less seeps in. This leads to floods and less underground water.",
+      "diagram": false
+    },
+    {
+      "id": "83",
+      "source": "6d83cd7f-4281-40e1-a360-537bd8692d57",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "Water droplets form on the outside of a glass of iced water. Which stage of the water cycle takes place in the same way?",
+      "choices": [
+        "Evaporation of seawater",
+        "Falling of rain",
+        "Flow of river water",
+        "Formation of clouds"
+      ],
+      "answer": "D",
+      "explanation": "Water vapour in the air condenses into droplets when it is cooled. Clouds form in the same way.",
+      "diagram": false
+    },
+    {
+      "id": "84",
+      "source": "6d83cd7f-4281-40e1-a360-537bd8692d57",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "A student covers a beaker of warm water with plastic film and puts ice cubes on the film. Droplets form under the film and drip back into the water.\n\nWhat is the purpose of the ice cubes?",
+      "choices": [
+        "To stop water vapour from forming in the beaker",
+        "To cool the water vapour so that it condenses",
+        "To warm the water so that it evaporates faster",
+        "To add more water to the beaker as they melt"
+      ],
+      "answer": "B",
+      "explanation": "The ice cools the film. Water vapour touching the film condenses into droplets, which fall like rain.",
+      "diagram": false
+    },
+    {
+      "id": "85",
+      "source": "6d83cd7f-4281-40e1-a360-537bd8692d57",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "A clear plastic bag is tied over a leafy branch of a tree. An identical bag is tied over a similar branch with its leaves removed. After a few hours, only the first bag has many water droplets.\n\nWhat does this show?",
+      "choices": [
+        "Branches lose more water than leaves do",
+        "Plastic bags produce water in sunlight",
+        "Leaves absorb water vapour from the bag",
+        "Leaves release water vapour into the air"
+      ],
+      "answer": "D",
+      "explanation": "The leaves lose water vapour by transpiration. The vapour condenses on the inside of the bag.",
+      "diagram": false
+    },
+    {
+      "id": "86",
+      "source": "4eb4587e-9864-4c78-a7f2-2b893d93ed96",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "By which process does carbon from the air enter a food chain?",
+      "choices": [
+        "Condensation",
+        "Combustion",
+        "Photosynthesis",
+        "Respiration"
+      ],
+      "answer": "C",
+      "explanation": "Green plants take in carbon dioxide and use it to make food. The carbon then passes to consumers.",
+      "diagram": false
+    },
+    {
+      "id": "87",
+      "source": "4eb4587e-9864-4c78-a7f2-2b893d93ed96",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "How does a cow obtain the carbon it needs to build its body?",
+      "choices": [
+        "By breathing in oxygen",
+        "By drinking water",
+        "By absorbing sunlight",
+        "By eating grass"
+      ],
+      "answer": "D",
+      "explanation": "Grass contains carbon compounds made in photosynthesis. The carbon passes to the cow when it feeds.",
+      "diagram": false
+    },
+    {
+      "id": "88",
+      "source": "cb723369-7b6b-4a52-8856-1cfb3f813737",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "Which gas do bacteria and fungi release when they break down a dead animal, and which gas do they use up?",
+      "choices": [
+        "Release oxygen and use up nitrogen",
+        "Release nitrogen and use up carbon dioxide",
+        "Release carbon dioxide and use up oxygen",
+        "Release oxygen and use up carbon dioxide"
+      ],
+      "answer": "C",
+      "explanation": "During decomposition, the decomposers respire. They use oxygen and release carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "89",
+      "source": "4eb4587e-9864-4c78-a7f2-2b893d93ed96",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "Why does burning coal add carbon dioxide to the air?",
+      "choices": [
+        "Coal contains carbon from plants that died long ago",
+        "Coal takes in carbon dioxide as it is being burnt",
+        "Coal contains oxygen stored by living animals",
+        "Coal carries out respiration when it is heated"
+      ],
+      "answer": "A",
+      "explanation": "Coal is a fossil fuel formed from the remains of ancient plants. The carbon in it forms carbon dioxide when burnt.",
+      "diagram": false
+    },
+    {
+      "id": "90",
+      "source": "4eb4587e-9864-4c78-a7f2-2b893d93ed96",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "Consider these processes.\n\nI. Combustion\nII. Photosynthesis\nIII. Respiration\nIV. Decomposition\n\nWhich processes use up oxygen from the air?",
+      "choices": [
+        "I, II and IV",
+        "II, III and IV",
+        "I, II and III",
+        "I, III and IV"
+      ],
+      "answer": "D",
+      "explanation": "Combustion, respiration and decomposition use oxygen. Photosynthesis releases oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "91",
+      "source": "4eb4587e-9864-4c78-a7f2-2b893d93ed96",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "The table shows the concentration of carbon dioxide in the air of a region.\n\nYear | Carbon dioxide (ppm)\n1980 | 340\n2000 | 370\n2020 | 415\n\nWhat is the best explanation for the change?",
+      "choices": [
+        "More rain fell and more seawater evaporated",
+        "More fossil fuels were burnt and forests were cleared",
+        "More plants carried out photosynthesis every year",
+        "More trees were planted and fewer cars were used"
+      ],
+      "answer": "B",
+      "explanation": "Carbon dioxide rose by 75 ppm. Burning fuels adds the gas, and clearing forests reduces the plants that absorb it.",
+      "diagram": false
+    },
+    {
+      "id": "92",
+      "source": "4eb4587e-9864-4c78-a7f2-2b893d93ed96",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "A water plant and a snail live in a sealed glass jar of water placed in bright light. Both stay alive for many days.\n\nWhat does the snail provide that helps the plant to make food?",
+      "choices": [
+        "Light energy",
+        "Chlorophyll",
+        "Carbon dioxide",
+        "Oxygen"
+      ],
+      "answer": "C",
+      "explanation": "The snail releases carbon dioxide during respiration. The plant uses it for photosynthesis and gives out oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "93",
+      "source": "4eb4587e-9864-4c78-a7f2-2b893d93ed96",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "A sealed jar containing a water plant and small fish is moved from bright light into a dark cupboard.\n\nHow do the gases in the water change?",
+      "choices": [
+        "Oxygen and carbon dioxide both decrease",
+        "Oxygen increases and carbon dioxide decreases",
+        "Oxygen and carbon dioxide both increase",
+        "Oxygen decreases and carbon dioxide increases"
+      ],
+      "answer": "D",
+      "explanation": "Without light there is no photosynthesis. The plant and fish still respire, using oxygen and releasing carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "94",
+      "source": "0a813287-5f8e-4ad5-bdaf-e887214aa5ab",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "A large forest is cleared. Why may the area receive less rain afterwards?",
+      "choices": [
+        "The soil takes in water vapour from the clouds",
+        "The Sun stops heating the surface of the land",
+        "Less water vapour enters the air by transpiration",
+        "More water vapour enters the air by transpiration"
+      ],
+      "answer": "C",
+      "explanation": "Trees release a lot of water vapour. With fewer trees, there is less water vapour to form clouds.",
+      "diagram": false
+    },
+    {
+      "id": "95",
+      "source": "e85c122a-5184-4eb8-b7cc-3ae133060732",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "How does the open burning of rubbish affect the gases in the air?",
+      "choices": [
+        "It adds both oxygen and carbon dioxide",
+        "It uses both oxygen and carbon dioxide",
+        "It uses oxygen and adds carbon dioxide",
+        "It adds oxygen and uses carbon dioxide"
+      ],
+      "answer": "C",
+      "explanation": "Burning is combustion. It needs oxygen and produces carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "96",
+      "source": "0a813287-5f8e-4ad5-bdaf-e887214aa5ab",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "Too much carbon dioxide in the atmosphere traps more heat around the Earth. What is the result?",
+      "choices": [
+        "The oceans freeze more easily",
+        "The Earth's temperature falls",
+        "The amount of sunlight increases",
+        "The Earth's temperature rises"
+      ],
+      "answer": "D",
+      "explanation": "Extra carbon dioxide increases the greenhouse effect, which leads to global warming.",
+      "diagram": false
+    },
+    {
+      "id": "97",
+      "source": "e85c122a-5184-4eb8-b7cc-3ae133060732",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "Which pair of actions helps most to keep the carbon cycle balanced?",
+      "choices": [
+        "Planting trees and burning more coal",
+        "Clearing forests and burning more petrol",
+        "Clearing forests and using solar energy",
+        "Planting trees and using less fossil fuel"
+      ],
+      "answer": "D",
+      "explanation": "Trees absorb carbon dioxide, and using less fossil fuel means less carbon dioxide is released.",
+      "diagram": false
+    },
+    {
+      "id": "98",
+      "source": "4eb4587e-9864-4c78-a7f2-2b893d93ed96",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "Which statement about the gases used by a green plant at night is correct?",
+      "choices": [
+        "It takes in oxygen for respiration",
+        "It stops exchanging gases completely",
+        "It gives out oxygen from photosynthesis",
+        "It takes in carbon dioxide for respiration"
+      ],
+      "answer": "A",
+      "explanation": "There is no light for photosynthesis at night, but the plant respires all the time, using oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "99",
+      "source": "4eb4587e-9864-4c78-a7f2-2b893d93ed96",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "Which statement about the oxygen cycle is wrong?",
+      "choices": [
+        "Animals return oxygen to the air when they respire",
+        "Burning fuels removes some oxygen from the air",
+        "Green plants release oxygen when there is light",
+        "Decomposers use oxygen to break down dead matter"
+      ],
+      "answer": "A",
+      "explanation": "Animals use up oxygen in respiration and release carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "100",
+      "source": "6d83cd7f-4281-40e1-a360-537bd8692d57",
+      "topic": "2.2 Nutrient Cycle in the Ecosystem",
+      "question": "Animals drink water from rivers and lakes. Which is one way that an animal returns water to the environment?",
+      "choices": [
+        "By precipitation",
+        "By photosynthesis",
+        "By sweating and urinating",
+        "By absorbing mineral salts"
+      ],
+      "answer": "C",
+      "explanation": "Animals return water to the environment in sweat, urine and the air they breathe out.",
+      "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "c9e20648-1254-40c2-b052-a567702a0e4e",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows the changes in populations of two organisms, P and Q, over 10 years.\n\nHow long does it take for the number of P to go from one highest point to the next?",
+      "choices": [
+        "8 years",
+        "2 years",
+        "4 years",
+        "1 year"
+      ],
+      "answer": "C",
+      "explanation": "P is highest at year 1, year 5 and year 9, so the peaks are 4 years apart.",
+      "diagram": true
+    },
+    {
+      "id": "102",
+      "source": "884c11ed-e491-42d3-a4cb-fff4e199d49f",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows an interaction between organisms P and Q.\n\nHow does P benefit from having Q nearby?",
+      "choices": [
+        "It sucks blood from the body of Q",
+        "It is carried to new places by Q",
+        "It gets leftover food from Q",
+        "It uses the body of Q for shelter"
+      ],
+      "answer": "C",
+      "explanation": "P is the sea anemone and Q is the clownfish. The sea anemone obtains scraps of food from the clownfish.",
+      "diagram": true
+    },
+    {
+      "id": "103",
+      "source": "884c11ed-e491-42d3-a4cb-fff4e199d49f",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows an interaction between organisms P and Q.\n\nMost of P in a coral reef dies. What is the most likely effect on Q?",
+      "choices": [
+        "Q becomes a parasite of the coral",
+        "Q begins to make its own food",
+        "Fewer of Q are eaten by predators",
+        "More of Q are eaten by predators"
+      ],
+      "answer": "D",
+      "explanation": "Q (the clownfish) shelters among the tentacles of P (the sea anemone). Without this shelter, it is easier for predators to catch.",
+      "diagram": true
+    },
+    {
+      "id": "104",
+      "source": "ba5a7358-5394-47db-94af-718dccfc2960",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows the interaction between two organisms.\n\nWhat does the butterfly obtain from the flower?",
+      "choices": [
+        "Dead matter",
+        "Nectar as food",
+        "Carbon dioxide",
+        "Mineral salts"
+      ],
+      "answer": "B",
+      "explanation": "The butterfly feeds on nectar, a sugary liquid made by the flower.",
+      "diagram": true
+    },
+    {
+      "id": "105",
+      "source": "ba5a7358-5394-47db-94af-718dccfc2960",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows the interaction between two organisms.\n\nA chemical spray kills most of these insects in an orchard. What is most likely to happen to the plants that depend on them?",
+      "choices": [
+        "They stop carrying out respiration",
+        "They start to feed on other insects",
+        "They produce more fruits and seeds",
+        "They produce fewer fruits and seeds"
+      ],
+      "answer": "D",
+      "explanation": "Fewer insects carry pollen, so fewer flowers are pollinated and fewer fruits and seeds form.",
+      "diagram": true
+    },
+    {
+      "id": "106",
+      "source": "e52bde7c-4db2-4131-9f40-990f6a407cb6",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows a type of interaction.\n\nWhich shows the correct role of each animal?",
+      "choices": [
+        "Eagle: predator | Fish: prey",
+        "Eagle: parasite | Fish: host",
+        "Eagle: host | Fish: parasite",
+        "Eagle: prey | Fish: predator"
+      ],
+      "answer": "A",
+      "explanation": "The eagle hunts and eats the fish, so the eagle is the predator and the fish is the prey.",
+      "diagram": true
+    },
+    {
+      "id": "107",
+      "source": "e52bde7c-4db2-4131-9f40-990f6a407cb6",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows a type of interaction.\n\nWhich feature helps the eagle to grip its food firmly?",
+      "choices": [
+        "Sharp, curved claws",
+        "A long, thin tongue",
+        "Webbed feet",
+        "Thick body feathers"
+      ],
+      "answer": "A",
+      "explanation": "The eagle seizes the slippery fish with its sharp, curved claws.",
+      "diagram": true
+    },
+    {
+      "id": "108",
+      "source": "e52bde7c-4db2-4131-9f40-990f6a407cb6",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows a type of interaction.\n\nA disease kills most of the eagles at a lake. What is likely to happen to the number of fish at first?",
+      "choices": [
+        "It decreases because food runs out at once",
+        "It increases because fewer are eaten",
+        "It decreases because fewer are eaten",
+        "It stays the same because fish have no predators"
+      ],
+      "answer": "B",
+      "explanation": "The eagle is a predator of the fish. With fewer eagles, more fish survive.",
+      "diagram": true
+    },
+    {
+      "id": "109",
+      "source": "a69a8883-f4c6-4d67-b56d-8840b1bf7fba",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows a tapeworm that lives in the human intestine.\n\nWhat is the human called in this interaction?",
+      "choices": [
+        "Prey",
+        "Predator",
+        "Parasite",
+        "Host"
+      ],
+      "answer": "D",
+      "explanation": "A parasite lives on or in another organism, called the host, and harms it.",
+      "diagram": true
+    },
+    {
+      "id": "110",
+      "source": "a69a8883-f4c6-4d67-b56d-8840b1bf7fba",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The diagram shows a tapeworm that lives in the human intestine.\n\nWhy is the intestine a suitable habitat for the tapeworm?",
+      "choices": [
+        "It has many predators of the human body",
+        "It has plenty of light for photosynthesis",
+        "It has a steady supply of digested food",
+        "It has other tapeworms for it to feed on"
+      ],
+      "answer": "C",
+      "explanation": "The tapeworm absorbs food that the host has already digested.",
+      "diagram": true
+    },
+    {
+      "id": "111",
+      "source": "5eb3d80f-2b29-4c14-b581-bce7951072ef",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Which description best defines an ecosystem?",
+      "choices": [
+        "Communities interacting with each other and with their non-living environment",
+        "Populations of different species that live together in the same habitat",
+        "Organisms of one species living together and breeding in the same habitat",
+        "The natural place where an animal or a plant lives and obtains its food"
+      ],
+      "answer": "A",
+      "explanation": "An ecosystem includes both the living communities and the non-living environment, such as water, air and soil.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "7a0fafb7-fbc6-4df2-ab24-56e229158def",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Two animals belong to the same species if they",
+      "choices": [
+        "have the same body mass and height",
+        "live together in the same type of habitat",
+        "eat the same type of food every day",
+        "can breed and produce fertile offspring"
+      ],
+      "answer": "D",
+      "explanation": "Members of a species share common characteristics and can breed with one another to produce fertile offspring.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "7a0fafb7-fbc6-4df2-ab24-56e229158def",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "A pond contains 40 tilapia, 15 catfish, 25 frogs of one species and 60 water hyacinth plants.\n\nHow many populations are described?",
+      "choices": [
+        "140",
+        "4",
+        "3",
+        "1"
+      ],
+      "answer": "B",
+      "explanation": "Each species forms one population: tilapia, catfish, frogs and water hyacinth. That makes 4.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "5eb3d80f-2b29-4c14-b581-bce7951072ef",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Which list contains only non-living components of a pond ecosystem?",
+      "choices": [
+        "Water, light and dissolved oxygen",
+        "Stones, snails and light",
+        "Water, algae and dissolved oxygen",
+        "Light, mud and bacteria"
+      ],
+      "answer": "A",
+      "explanation": "Algae, bacteria and snails are living things. Water, light and dissolved oxygen are non-living.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "5eb3d80f-2b29-4c14-b581-bce7951072ef",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "A camel can live for many days in a desert with little food. Which feature helps it to do this?",
+      "choices": [
+        "A hump that stores fat",
+        "Wide feet with thick soles",
+        "Long eyelashes on both eyes",
+        "Nostrils that can be closed"
+      ],
+      "answer": "A",
+      "explanation": "The fat stored in the hump is used as a source of energy when food is scarce. The other features protect it from sand.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "5eb3d80f-2b29-4c14-b581-bce7951072ef",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The leaves of a cactus are in the form of needles. How does this help the cactus in a desert?",
+      "choices": [
+        "It reduces the loss of water",
+        "It increases the loss of water",
+        "It absorbs water from the sand",
+        "It stores food for dry seasons"
+      ],
+      "answer": "A",
+      "explanation": "Needle-like leaves have a small surface area, so less water is lost by transpiration.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "5eb3d80f-2b29-4c14-b581-bce7951072ef",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "A polar bear has thick fur and a thick layer of fat under its skin. What is the main purpose of these features?",
+      "choices": [
+        "To make its body lighter for running",
+        "To reduce heat loss from the body",
+        "To increase heat loss from the body",
+        "To help its body to absorb oxygen"
+      ],
+      "answer": "B",
+      "explanation": "Fur and fat keep heat in the body, so the polar bear can live in a very cold habitat.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "5eb3d80f-2b29-4c14-b581-bce7951072ef",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Some mangrove trees have roots that grow upwards out of the muddy soil. What is the function of these roots?",
+      "choices": [
+        "To take in air for respiration",
+        "To trap insects for food",
+        "To carry out pollination",
+        "To store seeds until low tide"
+      ],
+      "answer": "A",
+      "explanation": "Mangrove mud contains very little air. The breathing roots take in oxygen from the air above.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "5eb3d80f-2b29-4c14-b581-bce7951072ef",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Desert foxes have large, thin ears, but foxes in polar regions have small ears. How do large ears help the desert fox?",
+      "choices": [
+        "They lose body heat quickly",
+        "They store water for the day",
+        "They keep in body heat",
+        "They stop sand from blowing"
+      ],
+      "answer": "A",
+      "explanation": "Large ears have a large surface area, so excess heat is lost easily and the body stays cool.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "c61d84ed-6987-4536-851f-84b2bedc1d75",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "A bird's nest fern grows high on the trunk of a large tree without harming it. What does the fern gain?",
+      "choices": [
+        "Pollen carried from the tree flowers",
+        "Food taken from inside the tree trunk",
+        "Support and better access to sunlight",
+        "Water sucked from the roots of the tree"
+      ],
+      "answer": "C",
+      "explanation": "The fern uses the tree for support and gets more light. The tree is not affected, so this is commensalism.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "815e154f-c9ec-4557-aa1b-283cfdc8bde6",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Algae and fungi live together on tree bark. What do the algae provide for the fungi?",
+      "choices": [
+        "Water absorbed from tree roots",
+        "Food made by photosynthesis",
+        "Protection from strong sunlight",
+        "Mineral salts from dead wood"
+      ],
+      "answer": "B",
+      "explanation": "The algae make food, while the fungi provide the algae with water and mineral salts. Both benefit.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "ba5a7358-5394-47db-94af-718dccfc2960",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Mynah birds stand on the back of a buffalo and eat the ticks on its skin. How does the buffalo benefit?",
+      "choices": [
+        "Its parasites are removed",
+        "It gets nutrients from the ticks",
+        "It is given food by the birds",
+        "Its body is kept warm"
+      ],
+      "answer": "A",
+      "explanation": "The birds get food and the buffalo is freed of blood-sucking ticks. This is mutualism.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "3913e25c-8431-4b49-b0dd-ddf2b2410fbf",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "A student grows maize seedlings in identical pots. All pots get the same water and light.\n\nNumber of seedlings per pot | Average height after 3 weeks (cm)\n5 | 28\n15 | 21\n30 | 13\n\nWhat explains the results?",
+      "choices": [
+        "Competition is greater when there are more seedlings",
+        "Seedlings in crowded pots help each other to grow",
+        "Seedlings grow to the same height in every pot",
+        "Competition is greater when there are fewer seedlings"
+      ],
+      "answer": "A",
+      "explanation": "In crowded pots the seedlings compete more for water, mineral salts, light and space, so they grow less.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "aabf3a7d-eb7b-4b76-9318-b7b1b1848353",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "What is the main difference between a parasite and a predator?",
+      "choices": [
+        "A parasite lives on or in its host, but a predator hunts and kills its prey",
+        "A parasite helps its host to grow, but a predator causes harm to its prey",
+        "A parasite hunts and kills its host, but a predator lives on or in its prey",
+        "A parasite makes its own food, but a predator obtains food from its prey"
+      ],
+      "answer": "A",
+      "explanation": "A parasite usually keeps feeding on a living host. A predator kills its prey for food.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "e374c8d6-6437-4e96-9669-3aa8743b320f",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Aphids suck the sap of young plants, so the plants grow poorly. Which pair names the organisms correctly?",
+      "choices": [
+        "Aphid: parasite | Plant: host",
+        "Aphid: host | Plant: parasite",
+        "Aphid: prey | Plant: predator",
+        "Aphid: predator | Plant: prey"
+      ],
+      "answer": "A",
+      "explanation": "The aphids live on the plant and take food from it. The plant is harmed, so this is parasitism.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "3913e25c-8431-4b49-b0dd-ddf2b2410fbf",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Two male deer of the same species fight in a forest. What are they most likely to be competing for?",
+      "choices": [
+        "A mate or a territory",
+        "Carbon dioxide in the air",
+        "Dead leaves on the ground",
+        "Sunlight to make food"
+      ],
+      "answer": "A",
+      "explanation": "Animals of the same species compete for mates, territory, food and water.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "c9e20648-1254-40c2-b052-a567702a0e4e",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "A grassland has a long drought. What is most likely to happen to the population of zebras there?",
+      "choices": [
+        "It falls because grass and water are scarce",
+        "It stays the same because zebras do not need water",
+        "It rises because there are fewer plants to hide in",
+        "It rises because grass and water are scarce"
+      ],
+      "answer": "A",
+      "explanation": "Drought reduces both food and water. Some zebras die or move to other places.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "c9e20648-1254-40c2-b052-a567702a0e4e",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Every year, thousands of birds fly from cold countries to a wetland in Malaysia and stay for a few months.\n\nWhat happens to the bird population in the wetland when they arrive?",
+      "choices": [
+        "It increases because of a disease",
+        "It increases because of migration",
+        "It decreases because of more predators",
+        "It decreases because of migration"
+      ],
+      "answer": "B",
+      "explanation": "Animals that migrate into a habitat increase the size of the population there.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "c9e20648-1254-40c2-b052-a567702a0e4e",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "The population of a type of bird on an island is 240. In one year, 60 chicks hatch, 45 birds die and 15 birds fly away. No birds arrive.\n\nWhat is the population at the end of the year?",
+      "choices": [
+        "285",
+        "300",
+        "255",
+        "240"
+      ],
+      "answer": "D",
+      "explanation": "240 + 60 − 45 − 15 = 240 birds.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "c9e20648-1254-40c2-b052-a567702a0e4e",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Why can a disease spread quickly in a large population living in a small area?",
+      "choices": [
+        "The organisms produce more oxygen",
+        "The organisms have no competition",
+        "The organisms are in close contact",
+        "The organisms have too much food"
+      ],
+      "answer": "C",
+      "explanation": "In a crowded habitat, organisms touch or come near each other often, so a disease passes on easily.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "a1e8bc26-246d-4351-8e96-ba48356da811",
+      "topic": "2.3 Interdependence and Interaction among Organisms, and between Organisms and the Environment",
+      "question": "Barn owls are brought into an oil palm plantation.\n\nYear | Number of rats\n0 | 800\n1 | 520\n2 | 260\n3 | 110\n\nWhat may happen to the owls after year 3 if they eat only these rats?",
+      "choices": [
+        "Their number falls because food is scarce",
+        "Their number rises because food is plentiful",
+        "Their number stays high because rats are few",
+        "Their number rises because rats hunt them"
+      ],
+      "answer": "A",
+      "explanation": "The rats, which are the prey, have dropped from 800 to 110. With less prey, some owls will die or leave.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "73dc44e5-b174-4a42-83ad-870289ee15be",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "What is one disadvantage of biological control?",
+      "choices": [
+        "It makes all pests resistant to poison",
+        "It leaves poisonous chemicals on crops",
+        "It pollutes nearby rivers with poison",
+        "It takes a long time to show results"
+      ],
+      "answer": "D",
+      "explanation": "The natural enemy needs time to reduce the pests. The other problems are linked to chemical pesticides.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "73dc44e5-b174-4a42-83ad-870289ee15be",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "A fruit farmer sprays a large amount of insecticide. The following season, he harvests less fruit although there are few pests.\n\nWhat is the most likely reason?",
+      "choices": [
+        "The insecticide made the trees respire less",
+        "Insects that pollinate the flowers were killed",
+        "Insects that eat the leaves became too many",
+        "The insecticide increased the light on the trees"
+      ],
+      "answer": "B",
+      "explanation": "Insecticides also kill useful insects such as bees. Fewer flowers are pollinated, so fewer fruits form.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "ed701365-8b9b-4a63-980c-2e6e9841550a",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "Why must humans keep the ecosystem in balance?",
+      "choices": [
+        "Humans are not affected by changes to other organisms",
+        "Humans can make oxygen when the plants have died out",
+        "Humans are the producers in most of the food chains",
+        "Humans depend on it for food, clean water and oxygen"
+      ],
+      "answer": "D",
+      "explanation": "Humans are part of the ecosystem and depend on other organisms and the environment to live.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "ed701365-8b9b-4a63-980c-2e6e9841550a",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "A sea turtle eats jellyfish. Why are plastic bags thrown into the sea dangerous to it?",
+      "choices": [
+        "They dissolve quickly and make the sea sweeter",
+        "They increase the number of jellyfish in the sea",
+        "It may mistake them for food and swallow them",
+        "It may use them to build a nest on the beach"
+      ],
+      "answer": "C",
+      "explanation": "A floating plastic bag looks like a jellyfish. Swallowed plastic can block the turtle's gut and kill it.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "ed701365-8b9b-4a63-980c-2e6e9841550a",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "A factory produces liquid waste that contains poisonous substances. What should it do to protect river life?",
+      "choices": [
+        "Treat the waste before releasing it",
+        "Release the waste only at night",
+        "Release the waste through a longer pipe",
+        "Mix the waste with rubbish and burn it"
+      ],
+      "answer": "A",
+      "explanation": "Treatment removes the harmful substances. The other actions still pollute the river or the air.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "ed701365-8b9b-4a63-980c-2e6e9841550a",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "Which action is an example of reusing?",
+      "choices": [
+        "Throwing broken glass jars into a rubbish bin",
+        "Buying fewer drinks that come in glass bottles",
+        "Filling an old glass jar with home-made biscuits",
+        "Melting old glass bottles to make new glass"
+      ],
+      "answer": "C",
+      "explanation": "Reusing means using an item again without changing it. Melting glass to make new glass is recycling.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "ed701365-8b9b-4a63-980c-2e6e9841550a",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "Illegal hunting greatly reduces the number of tigers in a forest where tigers feed on deer.\n\nWhat is the most likely effect on the forest?",
+      "choices": [
+        "Deer increase and more young plants survive",
+        "Deer increase and more young plants are eaten",
+        "Deer decrease and more young plants are eaten",
+        "Deer decrease and more young plants survive"
+      ],
+      "answer": "B",
+      "explanation": "With fewer predators, the deer increase and eat more plants, which upsets the balance of the ecosystem.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "ed701365-8b9b-4a63-980c-2e6e9841550a",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "A person releases large meat-eating fish from another country into a local river. Why can this harm the ecosystem?",
+      "choices": [
+        "They may supply more food to all the local fish",
+        "They may turn the river water into seawater",
+        "They may eat the local fish and compete with them",
+        "They may carry out photosynthesis in the river"
+      ],
+      "answer": "C",
+      "explanation": "The new fish may have few natural enemies there. They can eat local species and compete with them for food.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "0a813287-5f8e-4ad5-bdaf-e887214aa5ab",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "What is the main purpose of making an area of forest a protected reserve?",
+      "choices": [
+        "To provide more land for houses and factories",
+        "To conserve the habitats of plants and animals",
+        "To let people hunt wild animals more easily",
+        "To allow more trees to be cut down for timber"
+      ],
+      "answer": "B",
+      "explanation": "Protected areas keep natural habitats safe, so the species living there can survive.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "ed701365-8b9b-4a63-980c-2e6e9841550a",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "A fisherman changes to a net with larger holes. How does this help to maintain the fish population?",
+      "choices": [
+        "Large fish can escape and small fish are caught",
+        "Fish are attracted to the net and lay eggs there",
+        "More fish of every size are caught each day",
+        "Young fish can escape and grow to breed"
+      ],
+      "answer": "D",
+      "explanation": "Small, young fish pass through the holes. They grow up and reproduce, so the population is maintained.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "ed701365-8b9b-4a63-980c-2e6e9841550a",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "A school produced 120 kg of rubbish a week. After starting a recycling programme, it sends only 90 kg a week to the rubbish dump.\n\nBy what percentage has the rubbish sent to the dump been reduced?",
+      "choices": [
+        "25%",
+        "75%",
+        "30%",
+        "33%"
+      ],
+      "answer": "A",
+      "explanation": "Reduction = 120 − 90 = 30 kg. 30 ÷ 120 × 100% = 25%.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "0a813287-5f8e-4ad5-bdaf-e887214aa5ab",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "A farmer grows vegetables on a hill slope. Which step best reduces soil erosion?",
+      "choices": [
+        "Planting cover crops between the vegetables",
+        "Clearing the trees at the top of the slope",
+        "Removing all grass between the vegetables",
+        "Ploughing the slope before heavy rain falls"
+      ],
+      "answer": "A",
+      "explanation": "The leaves of cover crops shield the soil from rain, and their roots hold the soil together.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "ed701365-8b9b-4a63-980c-2e6e9841550a",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "The table shows the number of fish species found in a river.\n\nPlace | Number of fish species\nBefore the river passes a factory | 14\nJust after the factory | 3\n10 km after the factory | 8\n\nWhat is the most likely conclusion?",
+      "choices": [
+        "Waste from the factory harms the fish",
+        "Waste from the factory feeds the fish",
+        "The fish prefer to live near the factory",
+        "The factory has no effect on the river"
+      ],
+      "answer": "A",
+      "explanation": "The number of species drops sharply from 14 to 3 at the factory and rises again only further away, where the waste is more diluted.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "e85c122a-5184-4eb8-b7cc-3ae133060732",
+      "topic": "2.4 Role of Humans in Maintaining the Balance in Nature",
+      "question": "Which change in producing electricity would reduce the carbon dioxide released into the air?",
+      "choices": [
+        "Using solar panels in place of coal",
+        "Using coal in place of solar panels",
+        "Using diesel in place of wind power",
+        "Using natural gas in place of water power"
+      ],
+      "answer": "A",
+      "explanation": "Solar panels do not burn fuel. Coal, diesel and natural gas are fossil fuels that release carbon dioxide.",
+      "diagram": false
     }
   ]
 }
