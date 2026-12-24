@@ -2371,6 +2371,636 @@
       "answer": "A",
       "explanation": "2000 − 1600 = 400 mg is left for the day. Going above the limit often increases the risk of hypertension.",
       "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "5cfda45e-a689-4ed3-a442-50b3f62fe071",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The calorific value of cooked rice is 5.4 kJ/g. What mass of cooked rice supplies 1350 kJ of energy?",
+      "choices": [
+        "729 g",
+        "540 g",
+        "250 g",
+        "135 g"
+      ],
+      "answer": "C",
+      "explanation": "Mass = 1350 ÷ 5.4 = 250 g.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "c6781189-2600-4db4-b367-18beb367f1a6",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "A 15-year-old boy and his 75-year-old grandfather have the same body mass. Why does the boy usually need more energy each day?",
+      "choices": [
+        "His body stores no fat under the skin",
+        "His body no longer makes any new cells",
+        "He digests food without using enzymes",
+        "He is still growing and is more active"
+      ],
+      "answer": "D",
+      "explanation": "Teenagers need energy for growth and are usually more active than old people.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "eea355e7-03f5-4639-af0c-ae5ac798411e",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "A 0.4 g piece of biscuit is burnt under a test tube that holds 20 g of water. The temperature of the water rises by 30 °C. What is the calorific value of the biscuit from this experiment?\n[Specific heat capacity of water = 4.2 J/g °C]",
+      "choices": [
+        "2.5 kJ/g",
+        "63 kJ/g",
+        "1.0 kJ/g",
+        "6.3 kJ/g"
+      ],
+      "answer": "D",
+      "explanation": "Heat absorbed = 20 × 4.2 × 30 = 2520 J = 2.52 kJ. Calorific value = 2.52 ÷ 0.4 = 6.3 kJ/g.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "eea355e7-03f5-4639-af0c-ae5ac798411e",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "A pupil burns a cashew nut under a test tube of water to find its calorific value. Which change would make the result closer to the true value?",
+      "choices": [
+        "Placing a shield around the burning nut",
+        "Holding the nut further from the test tube",
+        "Placing a fan beside the burning nut",
+        "Using a test tube with much thicker glass"
+      ],
+      "answer": "A",
+      "explanation": "A shield reduces the heat lost to the surroundings, so more of the heat goes into the water.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "c6781189-2600-4db4-b367-18beb367f1a6",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "A burger supplies 2000 kJ of energy and contains 20 g of fat. One gram of fat supplies 37 kJ. What percentage of the energy in the burger comes from fat?",
+      "choices": [
+        "74%",
+        "37%",
+        "54%",
+        "20%"
+      ],
+      "answer": "B",
+      "explanation": "Energy from fat = 20 × 37 = 740 kJ. 740 ÷ 2000 × 100% = 37%.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "eea355e7-03f5-4639-af0c-ae5ac798411e",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "In a bomb calorimeter, a food sample is burnt in a container filled with oxygen. What is the purpose of the oxygen?",
+      "choices": [
+        "To make sure the food burns completely",
+        "To keep the water around it from boiling",
+        "To stop the food from getting too hot",
+        "To dissolve the food before it is burnt"
+      ],
+      "answer": "A",
+      "explanation": "All the energy in the food is released only when it burns completely, and this needs plenty of oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "c6781189-2600-4db4-b367-18beb367f1a6",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The energy used by a pupil each minute is:\nSitting: 6 kJ\nWalking: 15 kJ\nSwimming: 35 kJ\nHow much energy does the pupil use by walking for 40 minutes and then swimming for 20 minutes?",
+      "choices": [
+        "1000 kJ",
+        "1700 kJ",
+        "1300 kJ",
+        "3000 kJ"
+      ],
+      "answer": "C",
+      "explanation": "(40 × 15) + (20 × 35) = 600 + 700 = 1300 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "627b7474-ddd2-4f81-b5f6-b0309ea2e1ee",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "Which nutrient is correctly matched with its function in plants?",
+      "choices": [
+        "Nitrogen – prevention of protein production",
+        "Calcium – part of the chlorophyll molecule",
+        "Magnesium – strengthening of cell walls",
+        "Phosphorus – healthy root growth"
+      ],
+      "answer": "D",
+      "explanation": "Phosphorus is needed for root growth. Magnesium is found in chlorophyll, calcium strengthens cell walls and nitrogen is needed to make proteins.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "9a1c1622-6adc-44d9-8fae-c67ce95d33b8",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "Which list contains only macronutrients for plants?",
+      "choices": [
+        "Phosphorus, iron, copper",
+        "Nitrogen, zinc, boron",
+        "Nitrogen, potassium, sulphur",
+        "Calcium, manganese, zinc"
+      ],
+      "answer": "C",
+      "explanation": "Nitrogen, potassium and sulphur are needed in large amounts. Iron, copper, zinc, boron and manganese are micronutrients.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "7612347c-cc82-48df-b968-d7ceaa80ff2c",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "A crop needs soil with at least 40 mg/kg of nitrogen, 20 mg/kg of phosphorus and 30 mg/kg of potassium. A soil test gives nitrogen 45 mg/kg, phosphorus 8 mg/kg and potassium 34 mg/kg. What should the farmer do?",
+      "choices": [
+        "Plant the crop without fertiliser",
+        "Add a fertiliser rich in potassium",
+        "Add a fertiliser rich in phosphorus",
+        "Add a fertiliser rich in nitrogen"
+      ],
+      "answer": "C",
+      "explanation": "Only phosphorus is below the amount needed: 8 mg/kg is less than 20 mg/kg.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "9a1c1622-6adc-44d9-8fae-c67ce95d33b8",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "A gardener puts far too much fertiliser on a potted plant. The plant wilts the next day even though the soil is moist. What is the reason?",
+      "choices": [
+        "Water leaves the root cells by osmosis",
+        "The roots take in too much water",
+        "Nutrients block sunlight from the leaves",
+        "The leaves produce too much oxygen"
+      ],
+      "answer": "A",
+      "explanation": "The solution in the soil becomes more concentrated than the cell sap in the roots, so water moves out of the root cells.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "627b7474-ddd2-4f81-b5f6-b0309ea2e1ee",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "A bean seedling is grown in distilled water in good light. It grows normally for some days and then becomes weak and stops growing. What is the best explanation?",
+      "choices": [
+        "The light has destroyed all the minerals in the distilled water",
+        "The seedling has taken in too many minerals from the distilled water",
+        "The food store in the seed is used up and no minerals are supplied",
+        "The roots can absorb distilled water only during the first few days"
+      ],
+      "answer": "C",
+      "explanation": "At first, the seedling uses the nutrients stored in the seed. Distilled water contains no mineral salts, so growth stops later.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "7612347c-cc82-48df-b968-d7ceaa80ff2c",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "The diagram shows a plant that lacks potassium.\n\nHow is potassium classified, and where does the plant get it?",
+      "choices": [
+        "A macronutrient, from the air",
+        "A micronutrient, from the air",
+        "A macronutrient, from the soil",
+        "A micronutrient, from the soil"
+      ],
+      "answer": "C",
+      "explanation": "Potassium is a macronutrient because the plant needs it in large amounts. The roots absorb it from the soil. A lack of it causes brown spots on the older leaves.",
+      "diagram": true
+    },
+    {
+      "id": "172",
+      "source": "9a1c1622-6adc-44d9-8fae-c67ce95d33b8",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "A field needs 60 kg of nitrogen. A fertiliser contains 20% nitrogen by mass. What mass of this fertiliser is needed?",
+      "choices": [
+        "300 kg",
+        "80 kg",
+        "12 kg",
+        "120 kg"
+      ],
+      "answer": "A",
+      "explanation": "Mass of fertiliser = 60 ÷ 0.20 = 300 kg. Multiplying 60 by 0.20 wrongly gives 12 kg.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "60d8b9ed-cbbc-4da0-b2ef-98336b91594f",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "Which human activity directly adds nitrogen compounds to farm soil?",
+      "choices": [
+        "Draining water off the field",
+        "Harvesting a field of maize",
+        "Using ammonium fertilisers",
+        "Covering seedlings with nets"
+      ],
+      "answer": "C",
+      "explanation": "Ammonium fertilisers contain nitrogen compounds. Harvesting a crop takes nitrogen away from the field.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "60d8b9ed-cbbc-4da0-b2ef-98336b91594f",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "During a thunderstorm, lightning adds nitrogen compounds to the soil. How does this happen?",
+      "choices": [
+        "Lightning kills the soil bacteria, which turn into nitrogen gas",
+        "Nitrogen and oxygen combine, and the product dissolves in rain",
+        "Nitrogen gas turns into liquid nitrogen and falls with the rain",
+        "Lightning splits rainwater into nitrogen gas and oxygen gas"
+      ],
+      "answer": "B",
+      "explanation": "The energy of lightning makes nitrogen react with oxygen. The nitrogen oxides formed dissolve in rainwater and reach the soil as nitrates.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "f500cda6-b0d5-4a06-a851-e63896f2171b",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "Some nitrogen in the body of a living cow returns to the soil every day. How does this happen?",
+      "choices": [
+        "Its hooves fix nitrogen gas as the cow walks",
+        "It breathes out nitrates that sink into the soil",
+        "It changes nitrates into nitrogen gas in its skin",
+        "Its dung and urine are decomposed in the soil"
+      ],
+      "answer": "D",
+      "explanation": "Dung and urine contain nitrogen compounds. Decomposers turn them into ammonium compounds in the soil.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "9e995dd6-3ea7-44d6-bf0e-3e65450e7022",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "Which bacteria live in the root nodules of leguminous plants?",
+      "choices": [
+        "Nitrobacter",
+        "Nitrosomonas",
+        "Rhizobium",
+        "Lactobacillus"
+      ],
+      "answer": "C",
+      "explanation": "Rhizobium fixes nitrogen in root nodules. Nitrosomonas and Nitrobacter are nitrifying bacteria in the soil.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "9e995dd6-3ea7-44d6-bf0e-3e65450e7022",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "Long bean seeds are planted in two pots of soil that has very little nitrogen compounds. The soil in pot P contains nitrogen-fixing bacteria. The soil in pot Q has been heated to kill all bacteria. What is expected after six weeks?",
+      "choices": [
+        "Plants in Q are greener and taller than those in P",
+        "Plants in both pots have the same number of nodules",
+        "Plants in P are greener and taller than those in Q",
+        "Plants in both pots die because they are legumes"
+      ],
+      "answer": "C",
+      "explanation": "In pot P, the bacteria form root nodules and supply nitrogen compounds. In pot Q, there are no bacteria to fix nitrogen.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "1f00ab5f-e285-4522-acc4-a03fbe4af50e",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "A farmer has 60 kg of nitrate fertiliser for a season with frequent heavy rain. Which way of using it loses the least nitrate by leaching?",
+      "choices": [
+        "Adding small amounts several times on dry days",
+        "Adding all 60 kg on the first day of heavy rain",
+        "Adding it only to bare soil where nothing grows",
+        "Adding all 60 kg before the seeds are planted"
+      ],
+      "answer": "A",
+      "explanation": "Small amounts are absorbed by the crop before much can be washed away. Heavy rain quickly carries away a large single dose.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "f500cda6-b0d5-4a06-a851-e63896f2171b",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "In a forest, the soil stays fertile for many years without fertiliser. In a field where the whole crop is taken away every harvest, the soil soon lacks nitrogen. What is the main reason?",
+      "choices": [
+        "Lightning adds nitrogen only to soil under the trees",
+        "Little plant matter is left in the field to decompose",
+        "Crops in a field do not need any nitrogen to grow",
+        "Trees in a forest do not absorb nitrates from the soil"
+      ],
+      "answer": "B",
+      "explanation": "In a forest, dead leaves and animals decompose and return nitrogen to the soil. In the field, the nitrogen is carried away in the crop.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "fe5924df-99b1-4d8f-befa-ade57e60ab21",
+      "topic": "2.4 Food Production Technology",
+      "question": "A paddy farmer uses a drone instead of a worker on foot to spray pesticide. Which is an advantage of using the drone?",
+      "choices": [
+        "The paddy plants no longer need any water",
+        "The pesticide becomes harmless to all insects",
+        "The paddy plants make their own pesticide",
+        "Workers have less contact with the pesticide"
+      ],
+      "answer": "D",
+      "explanation": "The drone sprays a large area quickly while the operator stays away from the chemical.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "ca99cb02-27c0-47c9-992f-5adb42a2be7a",
+      "topic": "2.4 Food Production Technology",
+      "question": "A large plantation grows only one variety of banana, and all the plants are identical. What is the main risk?",
+      "choices": [
+        "Every fruit would have a different taste",
+        "The plants would stop using soil nutrients",
+        "One disease could destroy the whole crop",
+        "The plants could not be harvested together"
+      ],
+      "answer": "C",
+      "explanation": "Identical plants have the same weakness. If a disease can attack one plant, it can attack them all.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "fe5924df-99b1-4d8f-befa-ade57e60ab21",
+      "topic": "2.4 Food Production Technology",
+      "question": "Why can vegetables be grown all year round inside a modern greenhouse?",
+      "choices": [
+        "Plants in a greenhouse do not need light, water or nutrients",
+        "Greenhouse plants are never attacked by any kind of disease",
+        "The greenhouse roof turns sunlight directly into fertiliser",
+        "Conditions such as temperature and humidity are controlled"
+      ],
+      "answer": "D",
+      "explanation": "In a greenhouse, the farmer can control the temperature, humidity and water, so crops do not depend on the weather.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "0c8a6dc6-5bf0-42f6-9271-41e33994b425",
+      "topic": "2.4 Food Production Technology",
+      "question": "A 3-hectare paddy field yields 5 tonnes per hectare each season. After an irrigation canal is built, the farmer can plant two seasons a year instead of one. What is the total yield in a year now?",
+      "choices": [
+        "45 tonnes",
+        "30 tonnes",
+        "15 tonnes",
+        "10 tonnes"
+      ],
+      "answer": "B",
+      "explanation": "5 tonnes × 3 hectares × 2 seasons = 30 tonnes. Before the canal was built, it was 15 tonnes a year.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "ca99cb02-27c0-47c9-992f-5adb42a2be7a",
+      "topic": "2.4 Food Production Technology",
+      "question": "A farmer grows tall coconut trees with short pineapple plants between them on the same land. How does this make good use of the land?",
+      "choices": [
+        "The coconut trees need no nutrients from soil",
+        "Light and space at different heights are used",
+        "Both crops must be harvested on the same day",
+        "The pineapple plants stop all rain from falling"
+      ],
+      "answer": "B",
+      "explanation": "Crops of different heights use the space and light that would be wasted if only one crop were grown.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "ca99cb02-27c0-47c9-992f-5adb42a2be7a",
+      "topic": "2.4 Food Production Technology",
+      "question": "A farmer cuts steps, called terraces, into a hill slope before planting crops. What is the main purpose of the terraces?",
+      "choices": [
+        "To keep sunlight away from the crops",
+        "To let rainwater flow down faster",
+        "To reduce soil erosion by rainwater",
+        "To increase the number of crop pests"
+      ],
+      "answer": "C",
+      "explanation": "Terraces slow the flow of water down the slope, so less fertile topsoil is washed away.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "fe5924df-99b1-4d8f-befa-ade57e60ab21",
+      "topic": "2.4 Food Production Technology",
+      "question": "Watering by hose uses 12 litres of water per plant each day. Drip irrigation uses 3 litres per plant each day. How much water does a farmer with 200 plants save in 30 days by using drip irrigation?",
+      "choices": [
+        "18 000 litres",
+        "1 800 litres",
+        "54 000 litres",
+        "72 000 litres"
+      ],
+      "answer": "C",
+      "explanation": "Water saved = (12 − 3) × 200 × 30 = 54 000 litres.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "0c72d618-31c8-4798-bc27-81c416ec8a26",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a substance used in cooking.\n\nA man feels unwell each time he eats food that contains this substance. What should he do when buying packaged food?",
+      "choices": [
+        "Read the list of ingredients for this substance",
+        "Choose the packets with the brightest colours",
+        "Choose the packets with the largest net weight",
+        "Buy only food that is close to its expiry date"
+      ],
+      "answer": "A",
+      "explanation": "The ingredients on a food label show whether additives such as monosodium glutamate have been used.",
+      "diagram": true
+    },
+    {
+      "id": "188",
+      "source": "e9097c2f-79c4-4636-b8e9-b862cfa294e3",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows fish and squid being preserved.\n\nWhat is the effect if a fish is cut open and spread flat before this step?",
+      "choices": [
+        "It stays moist because its water cannot escape",
+        "It dries slower because more surface is exposed",
+        "It gains mass because it takes in more sunlight",
+        "It dries faster because more surface is exposed"
+      ],
+      "answer": "D",
+      "explanation": "Cutting the fish open gives a larger surface area, so water evaporates from it faster.",
+      "diagram": true
+    },
+    {
+      "id": "189",
+      "source": "edfda313-37c2-4b16-8cd4-f1496b6a63fb",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows fish being processed at a fishing village.\n\nWhy are the fish spread in a single layer and not piled up?",
+      "choices": [
+        "Each fish gets sunlight and moving air",
+        "Each fish keeps all of its original mass",
+        "The fish absorb more water from the air",
+        "The fish at the bottom stay cold and wet"
+      ],
+      "answer": "A",
+      "explanation": "When the fish do not cover one another, water evaporates from all of them. Fish in a pile would stay moist and spoil.",
+      "diagram": true
+    },
+    {
+      "id": "190",
+      "source": "5165e66a-c9b7-4f9d-8434-44a7aa8ffa0b",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a bottle of milk and the storage instructions on its label.\n\nThe expiry date is two days away, but the bottle has been left in a hot car since yesterday. What is the best action?",
+      "choices": [
+        "Sell it quickly before the expiry date is reached",
+        "Put it in a refrigerator to make it fresh again",
+        "Drink it, as the expiry date has not yet been reached",
+        "Do not drink it, as it was not stored as instructed"
+      ],
+      "answer": "D",
+      "explanation": "The expiry date is reliable only when the milk is kept refrigerated. In a hot car, microorganisms multiply quickly, and cooling the milk later does not make it safe.",
+      "diagram": true
+    },
+    {
+      "id": "191",
+      "source": "ab7fcd1d-50e1-47ec-941e-ef1816a385e9",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows the label on a can of mangoes. It gives the name of the food, the ingredients (fresh mango, sugar, salt, benzoic acid, flavouring and sunset yellow), the net weight and the expiry date.\n\nWhich required information is missing from the part of the label shown?",
+      "choices": [
+        "Net weight of the food in the can",
+        "Name of the food in the can",
+        "Name and address of the manufacturer",
+        "List of ingredients used in the food"
+      ],
+      "answer": "C",
+      "explanation": "Food labels must also state the name and address of the manufacturer, so that consumers know who made the food.",
+      "diagram": true
+    },
+    {
+      "id": "192",
+      "source": "6b9bd72a-2375-41bc-853a-f70e6c6d2233",
+      "topic": "2.5 Food Processing Technology",
+      "question": "Which health problem is linked to eating too much processed meat that contains sodium nitrite over many years?",
+      "choices": [
+        "Rickets",
+        "Scurvy",
+        "Influenza",
+        "Cancer"
+      ],
+      "answer": "D",
+      "explanation": "Taking in too much nitrite over a long time increases the risk of cancer. Scurvy and rickets are caused by a lack of vitamins.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "68b52ec9-1b5a-4766-91c6-d71618e3932c",
+      "topic": "2.5 Food Processing Technology",
+      "question": "Why is powdered milk more suitable than fresh milk to be sent to flood victims who have no electricity?",
+      "choices": [
+        "It is light and keeps well without a refrigerator",
+        "It contains live bacteria that purify flood water",
+        "It contains more water than the same mass of fresh milk",
+        "It needs to be kept frozen until it is used"
+      ],
+      "answer": "A",
+      "explanation": "Most of the water has been removed, so the milk powder is light and microorganisms cannot grow in it easily.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "489eca4c-9b7c-44f5-92ff-0f6120261c85",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The permitted limit of a preservative in a certain sauce is 750 mg per kilogram. What is the largest amount of the preservative allowed in a 400 g bottle of the sauce?",
+      "choices": [
+        "750 mg",
+        "350 mg",
+        "300 mg",
+        "188 mg"
+      ],
+      "answer": "C",
+      "explanation": "400 g = 0.4 kg. 750 × 0.4 = 300 mg.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "c4b248fd-e955-4d46-9c4b-8e99dfbefaeb",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The vitamin C content of the same mass of a vegetable was measured.\nFresh: 60 mg\nFrozen: 54 mg\nCanned: 24 mg\nWhat percentage of the vitamin C was lost when the vegetable was canned?",
+      "choices": [
+        "40%",
+        "24%",
+        "60%",
+        "36%"
+      ],
+      "answer": "C",
+      "explanation": "Vitamin C lost = 60 − 24 = 36 mg. 36 ÷ 60 × 100% = 60%. The high temperature used in canning destroys vitamin C.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "cce4cff9-fdbb-41ed-916e-2798b449d086",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "The diagram shows a girl with an eating disorder looking into a mirror.\n\nWhich behaviour is this girl most likely to show?",
+      "choices": [
+        "Following a balanced diet with regular meals",
+        "Eating large meals because she wants to grow",
+        "Refusing food because she fears gaining weight",
+        "Taking extra snacks because she feels too thin"
+      ],
+      "answer": "C",
+      "explanation": "She sees herself as fat although she is very thin, so she eats too little.",
+      "diagram": true
+    },
+    {
+      "id": "197",
+      "source": "97ebf983-5ef8-4cba-ae8f-78d1b6a8e808",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "The diagram shows the favourite foods of a teenage girl.\n\nIf she often eats these foods instead of proper meals, which part of her diet will most likely be lacking?",
+      "choices": [
+        "Sugar",
+        "Dietary fibre",
+        "Carbohydrate",
+        "Fat"
+      ],
+      "answer": "B",
+      "explanation": "Cupcakes, sweets and ice cream are high in sugar, and some are high in fat, but they contain very little fibre.",
+      "diagram": true
+    },
+    {
+      "id": "198",
+      "source": "761cf0ff-5278-40f3-ba3f-41c2fe82529c",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "A healthy man takes three times the recommended dose of vitamin tablets every day because he believes that more is better. What is the best advice for him?",
+      "choices": [
+        "Three times the dose will protect him from all diseases",
+        "Too much can harm the body, so follow the dose",
+        "Tablets can replace his meals, so he can stop eating",
+        "Any amount is safe, so he may take even more"
+      ],
+      "answer": "B",
+      "explanation": "Some vitamins build up in the body and are harmful in large amounts. Supplements should be taken only as recommended.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "98515066-66e6-4ef1-be50-e98b27af569d",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "An elderly woman's bones are becoming less dense. Which nutrient is a supplement most likely to provide to help keep her bones strong?",
+      "choices": [
+        "Iodine",
+        "Iron",
+        "Sodium",
+        "Calcium"
+      ],
+      "answer": "D",
+      "explanation": "Calcium is needed for strong bones and helps to prevent osteoporosis. Iron is needed to make red blood cells.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "97ebf983-5ef8-4cba-ae8f-78d1b6a8e808",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "A pupil drinks three cans of an energy drink that is high in caffeine on the night before an examination. Which effect is most likely?",
+      "choices": [
+        "His body no longer needs any food or water",
+        "His body stores the caffeine as muscle protein",
+        "He has difficulty sleeping and his heart beats faster",
+        "He falls asleep at once and his heart beats slower"
+      ],
+      "answer": "C",
+      "explanation": "Caffeine stimulates the nervous system. Too much of it causes a fast heartbeat and makes it hard to sleep.",
+      "diagram": false
     }
   ]
 }
