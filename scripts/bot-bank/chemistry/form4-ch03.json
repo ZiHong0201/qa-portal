@@ -796,6 +796,1506 @@
       "answer": "B",
       "explanation": "0.5 mol O₂ forms 2 × 0.5 = 1 mol H₂O. Mass = 1 × 18 = 18 g.",
       "diagram": false
+    },
+    {
+      "id": "054",
+      "source": "60075901-9dc8-448c-a025-8ebf776f0d1c",
+      "topic": "3.1 Relative Atomic Mass and Relative Molecular Mass",
+      "question": "Why is carbon-12 chosen as the standard atom for comparing the masses of other atoms?",
+      "choices": [
+        "It is the only element that does not have isotopes",
+        "It is the most reactive element in the Periodic Table",
+        "It is a solid at room temperature, so it is easily handled",
+        "It is the lightest atom among all of the elements"
+      ],
+      "answer": "C",
+      "explanation": "Carbon-12 is a solid at room temperature and easily handled, and it is the reference used in mass spectrometers. Hydrogen is the lightest atom, and carbon does have isotopes.",
+      "diagram": false
+    },
+    {
+      "id": "055",
+      "source": "450266f8-afc7-4f1b-b689-011f794f6019",
+      "topic": "3.1 Relative Atomic Mass and Relative Molecular Mass",
+      "question": "The relative atomic mass of magnesium is 24 and that of carbon is 12. Which statement is correct?",
+      "choices": [
+        "One magnesium atom has an actual mass of exactly 24 g",
+        "One magnesium atom is 24 times as heavy as one carbon atom",
+        "One magnesium atom is 2 times as heavy as one carbon atom",
+        "One carbon atom is 2 times as heavy as one magnesium atom"
+      ],
+      "answer": "C",
+      "explanation": "Relative atomic mass compares masses: 24 ÷ 12 = 2, so a magnesium atom is twice as heavy as a carbon atom. 24 g is the mass of one mole of atoms, not of one atom.",
+      "diagram": false
+    },
+    {
+      "id": "056",
+      "source": "450266f8-afc7-4f1b-b689-011f794f6019",
+      "topic": "3.1 Relative Atomic Mass and Relative Molecular Mass",
+      "question": "How many helium atoms have the same total mass as one sulphur atom?\n[Relative atomic mass: He = 4, S = 32]",
+      "choices": [
+        "8",
+        "28",
+        "4",
+        "16"
+      ],
+      "answer": "A",
+      "explanation": "32 ÷ 4 = 8, so eight helium atoms have the same mass as one sulphur atom.",
+      "diagram": false
+    },
+    {
+      "id": "057",
+      "source": "450266f8-afc7-4f1b-b689-011f794f6019",
+      "topic": "3.1 Relative Atomic Mass and Relative Molecular Mass",
+      "question": "Why does relative atomic mass have no unit?",
+      "choices": [
+        "It is a mass that changes with temperature and pressure",
+        "It is a value that is too small to be measured in grams",
+        "It is a ratio that compares two masses with each other",
+        "It is the number of protons counted in one atom"
+      ],
+      "answer": "C",
+      "explanation": "Relative atomic mass is the average mass of an atom divided by 1/12 of the mass of a carbon-12 atom. A mass divided by a mass has no unit.",
+      "diagram": false
+    },
+    {
+      "id": "058",
+      "source": "67b38f7d-44f6-4683-8325-c4556c93f6b2",
+      "topic": "3.1 Relative Atomic Mass and Relative Molecular Mass",
+      "question": "What is the relative molecular mass of ethanol, C₂H₅OH?\n[Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "46",
+        "45",
+        "62",
+        "30"
+      ],
+      "answer": "A",
+      "explanation": "2(12) + 6(1) + 16 = 46. Remember that there are 6 hydrogen atoms: 5 in C₂H₅ and 1 in OH.",
+      "diagram": false
+    },
+    {
+      "id": "059",
+      "source": "6a28224b-9714-442c-90ab-3e74fbe788d1",
+      "topic": "3.1 Relative Atomic Mass and Relative Molecular Mass",
+      "question": "What is the relative formula mass of ammonium nitrate, NH₄NO₃?\n[Relative atomic mass: H = 1, N = 14, O = 16]",
+      "choices": [
+        "80",
+        "94",
+        "64",
+        "66"
+      ],
+      "answer": "A",
+      "explanation": "2(14) + 4(1) + 3(16) = 28 + 4 + 48 = 80. There are two nitrogen atoms in the formula.",
+      "diagram": false
+    },
+    {
+      "id": "060",
+      "source": "eb8a5b7b-1d0d-4d36-a196-03ab0bcc0849",
+      "topic": "3.1 Relative Atomic Mass and Relative Molecular Mass",
+      "question": "Hydrated sodium carbonate, Na₂CO₃.xH₂O, has a relative formula mass of 286. What is the value of x?\n[Relative atomic mass: H = 1, C = 12, O = 16, Na = 23]",
+      "choices": [
+        "5",
+        "7",
+        "10",
+        "18"
+      ],
+      "answer": "C",
+      "explanation": "Na₂CO₃ = 2(23) + 12 + 3(16) = 106. Mass of water = 286 − 106 = 180, and 180 ÷ 18 = 10.",
+      "diagram": false
+    },
+    {
+      "id": "061",
+      "source": "71363673-0023-4e81-8cbc-7ff3fe221c6e",
+      "topic": "3.1 Relative Atomic Mass and Relative Molecular Mass",
+      "question": "Element Z exists as two isotopes, Z-20 and Z-22. The relative atomic mass of Z is 20.2. What is the percentage of Z-20 in a sample of Z?",
+      "choices": [
+        "20%",
+        "90%",
+        "10%",
+        "80%"
+      ],
+      "answer": "B",
+      "explanation": "Let the fraction of Z-20 be p: 20p + 22(1 − p) = 20.2, so 2p = 1.8 and p = 0.9, which is 90%.",
+      "diagram": false
+    },
+    {
+      "id": "062",
+      "source": "6a28224b-9714-442c-90ab-3e74fbe788d1",
+      "topic": "3.1 Relative Atomic Mass and Relative Molecular Mass",
+      "question": "For which substance is the term relative formula mass used instead of relative molecular mass?",
+      "choices": [
+        "Carbon dioxide, CO₂",
+        "Ammonia, NH₃",
+        "Water, H₂O",
+        "Sodium chloride, NaCl"
+      ],
+      "answer": "D",
+      "explanation": "Sodium chloride is an ionic compound made of ions, not molecules, so relative formula mass is used. The other three are made of molecules.",
+      "diagram": false
+    },
+    {
+      "id": "063",
+      "source": "67b38f7d-44f6-4683-8325-c4556c93f6b2",
+      "topic": "3.1 Relative Atomic Mass and Relative Molecular Mass",
+      "question": "Which pair of substances has the same relative molecular mass?\n[Relative atomic mass: H = 1, C = 12, N = 14, O = 16, S = 32]",
+      "choices": [
+        "Water, H₂O, and ammonia, NH₃",
+        "Methane, CH₄, and oxygen, O₂",
+        "Carbon dioxide, CO₂, and sulphur dioxide, SO₂",
+        "Carbon monoxide, CO, and nitrogen, N₂"
+      ],
+      "answer": "D",
+      "explanation": "CO = 12 + 16 = 28 and N₂ = 2(14) = 28. The others are 18 and 17, 16 and 32, 44 and 64.",
+      "diagram": false
+    },
+    {
+      "id": "064",
+      "source": "a4bd1944-7a32-4dcc-a90d-2d3ef89209b0",
+      "topic": "3.1 Relative Atomic Mass and Relative Molecular Mass",
+      "question": "Metal M forms a hydroxide with the formula M(OH)₂ and a relative formula mass of 74. Which element is M?\n[Relative atomic mass: H = 1, O = 16, Mg = 24, Ca = 40, Cu = 64, Zn = 65]",
+      "choices": [
+        "Copper",
+        "Zinc",
+        "Calcium",
+        "Magnesium"
+      ],
+      "answer": "C",
+      "explanation": "M + 2(16 + 1) = 74, so M = 74 − 34 = 40, which is calcium.",
+      "diagram": false
+    },
+    {
+      "id": "065",
+      "source": "6b7fabd7-4d3f-4488-a32f-c8bb2245a035",
+      "topic": "3.2 Mole Concept",
+      "question": "One mole of a substance contains the same number of particles as the number of atoms in",
+      "choices": [
+        "12 g of oxygen-16",
+        "1 g of carbon-12",
+        "12 g of carbon-12",
+        "24 g of carbon-12"
+      ],
+      "answer": "C",
+      "explanation": "One mole is the quantity of substance that contains as many particles as there are atoms in exactly 12 g of carbon-12, which is 6.02 × 10²³.",
+      "diagram": false
+    },
+    {
+      "id": "066",
+      "source": "06b04601-5a74-45ce-a073-1556fa36dc3c",
+      "topic": "3.2 Mole Concept",
+      "question": "Which substance is correctly matched with the type of particles it is made of?",
+      "choices": [
+        "Neon – molecules",
+        "Copper – ions",
+        "Carbon dioxide – molecules",
+        "Sodium chloride – molecules"
+      ],
+      "answer": "C",
+      "explanation": "Carbon dioxide is a covalent compound made of molecules. Sodium chloride is made of ions, while copper and neon are made of atoms.",
+      "diagram": false
+    },
+    {
+      "id": "067",
+      "source": "976cfa41-e6ba-4830-ab5b-fc14ce8e381b",
+      "topic": "3.2 Mole Concept",
+      "question": "How many hydrogen atoms are there in 0.5 mol of ethane, C₂H₆?\n[Avogadro constant: 6.02 × 10²³ mol⁻¹]",
+      "choices": [
+        "3.01 × 10²³",
+        "2.408 × 10²⁴",
+        "1.806 × 10²⁴",
+        "3.612 × 10²⁴"
+      ],
+      "answer": "C",
+      "explanation": "Each molecule has 6 hydrogen atoms, so there are 0.5 × 6 = 3 mol of hydrogen atoms. 3 × 6.02 × 10²³ = 1.806 × 10²⁴.",
+      "diagram": false
+    },
+    {
+      "id": "068",
+      "source": "880a1778-13ee-4264-bf5e-105f2264bc92",
+      "topic": "3.2 Mole Concept",
+      "question": "A piece of iron contains 3.01 × 10²³ iron atoms. What is the mass of the piece of iron?\n[Relative atomic mass: Fe = 56; Avogadro constant: 6.02 × 10²³ mol⁻¹]",
+      "choices": [
+        "112 g",
+        "28 g",
+        "14 g",
+        "56 g"
+      ],
+      "answer": "B",
+      "explanation": "Number of moles = 3.01 × 10²³ ÷ 6.02 × 10²³ = 0.5 mol. Mass = 0.5 × 56 = 28 g.",
+      "diagram": false
+    },
+    {
+      "id": "069",
+      "source": "880a1778-13ee-4264-bf5e-105f2264bc92",
+      "topic": "3.2 Mole Concept",
+      "question": "How many molecules are there in 3.2 g of oxygen gas, O₂?\n[Relative atomic mass: O = 16; Avogadro constant: 6.02 × 10²³ mol⁻¹]",
+      "choices": [
+        "1.204 × 10²³",
+        "1.926 × 10²⁴",
+        "6.02 × 10²³",
+        "6.02 × 10²²"
+      ],
+      "answer": "D",
+      "explanation": "Molar mass of O₂ = 32 g mol⁻¹, so 3.2 ÷ 32 = 0.1 mol. 0.1 × 6.02 × 10²³ = 6.02 × 10²² molecules.",
+      "diagram": false
+    },
+    {
+      "id": "070",
+      "source": "eaf2f75c-18b7-4ed9-bc0d-a5a6c4e71d82",
+      "topic": "3.2 Mole Concept",
+      "question": "How many sodium ions are there in 0.2 mol of sodium sulphate, Na₂SO₄?\n[Avogadro constant: 6.02 × 10²³ mol⁻¹]",
+      "choices": [
+        "3.612 × 10²³",
+        "8.428 × 10²³",
+        "1.204 × 10²³",
+        "2.408 × 10²³"
+      ],
+      "answer": "D",
+      "explanation": "Each formula unit has 2 sodium ions, so there are 0.2 × 2 = 0.4 mol of Na⁺. 0.4 × 6.02 × 10²³ = 2.408 × 10²³.",
+      "diagram": false
+    },
+    {
+      "id": "071",
+      "source": "6a28224b-9714-442c-90ab-3e74fbe788d1",
+      "topic": "3.2 Mole Concept",
+      "question": "Which sample has the greatest mass?\n[Relative atomic mass: C = 12, Mg = 24, Cu = 64, Zn = 65]",
+      "choices": [
+        "2 mol of carbon",
+        "1 mol of magnesium",
+        "0.5 mol of copper",
+        "0.25 mol of zinc"
+      ],
+      "answer": "C",
+      "explanation": "Copper: 0.5 × 64 = 32 g. Magnesium: 24 g. Carbon: 2 × 12 = 24 g. Zinc: 0.25 × 65 = 16.25 g.",
+      "diagram": false
+    },
+    {
+      "id": "072",
+      "source": "7d5fce66-d9c9-4ba6-804c-38dadc8230ae",
+      "topic": "3.2 Mole Concept",
+      "question": "Which sample contains the largest number of molecules?\n[Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "8 g of oxygen, O₂",
+        "22 g of carbon dioxide, CO₂",
+        "16 g of methane, CH₄",
+        "9 g of water, H₂O"
+      ],
+      "answer": "C",
+      "explanation": "Methane: 16 ÷ 16 = 1 mol. Water: 9 ÷ 18 = 0.5 mol. Carbon dioxide: 22 ÷ 44 = 0.5 mol. Oxygen: 8 ÷ 32 = 0.25 mol. The most moles means the most molecules.",
+      "diagram": false
+    },
+    {
+      "id": "073",
+      "source": "6a28224b-9714-442c-90ab-3e74fbe788d1",
+      "topic": "3.2 Mole Concept",
+      "question": "0.2 mol of a compound has a mass of 11.2 g. What is the molar mass of the compound?",
+      "choices": [
+        "2.24 g mol⁻¹",
+        "112 g mol⁻¹",
+        "28 g mol⁻¹",
+        "56 g mol⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Molar mass = mass ÷ number of moles = 11.2 ÷ 0.2 = 56 g mol⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "074",
+      "source": "1150b0ef-ea21-4d05-92a8-39636e50fd88",
+      "topic": "3.2 Mole Concept",
+      "question": "An antacid tablet contains 0.5 g of calcium carbonate, CaCO₃. How many moles of calcium carbonate are in the tablet?\n[Relative atomic mass: C = 12, O = 16, Ca = 40]",
+      "choices": [
+        "50.0 mol",
+        "0.200 mol",
+        "0.050 mol",
+        "0.005 mol"
+      ],
+      "answer": "D",
+      "explanation": "Molar mass of CaCO₃ = 40 + 12 + 48 = 100 g mol⁻¹. Number of moles = 0.5 ÷ 100 = 0.005 mol.",
+      "diagram": false
+    },
+    {
+      "id": "075",
+      "source": "28ddcb18-0274-49b3-a629-cbe12bd3cdbb",
+      "topic": "3.2 Mole Concept",
+      "question": "Which statement about the molar volume of gases is correct?",
+      "choices": [
+        "One mole of a heavier gas occupies a larger volume than one mole of a lighter gas",
+        "One mole of any gas occupies the same volume at the same temperature and pressure",
+        "One mole of any gas occupies 24 dm³ at every temperature and pressure",
+        "One mole of any gas has the same mass at the same temperature and pressure"
+      ],
+      "answer": "B",
+      "explanation": "Molar volume is the volume of one mole of a gas. It is the same for all gases under the same conditions: 24 dm³ at room conditions and 22.4 dm³ at STP.",
+      "diagram": false
+    },
+    {
+      "id": "076",
+      "source": "28ddcb18-0274-49b3-a629-cbe12bd3cdbb",
+      "topic": "3.2 Mole Concept",
+      "question": "What is the volume of 0.02 mol of hydrogen gas at room conditions?\n[Molar volume = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "1200 cm³",
+        "448 cm³",
+        "48 cm³",
+        "480 cm³"
+      ],
+      "answer": "D",
+      "explanation": "Volume = 0.02 × 24 = 0.48 dm³ = 480 cm³ (1 dm³ = 1000 cm³).",
+      "diagram": false
+    },
+    {
+      "id": "077",
+      "source": "28ddcb18-0274-49b3-a629-cbe12bd3cdbb",
+      "topic": "3.2 Mole Concept",
+      "question": "How many moles of ammonia gas are there in 560 cm³ of the gas at STP?\n[Molar volume = 22.4 dm³ mol⁻¹ at STP]",
+      "choices": [
+        "0.023 mol",
+        "0.025 mol",
+        "0.25 mol",
+        "25 mol"
+      ],
+      "answer": "B",
+      "explanation": "560 cm³ = 0.56 dm³. Number of moles = 0.56 ÷ 22.4 = 0.025 mol.",
+      "diagram": false
+    },
+    {
+      "id": "078",
+      "source": "002dd570-d6cb-47b6-a857-ad27dcc2c876",
+      "topic": "3.2 Mole Concept",
+      "question": "6.0 dm³ of a gas at room conditions has a mass of 11 g. What is the relative molecular mass of the gas?\n[Molar volume = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "22",
+        "44",
+        "264",
+        "66"
+      ],
+      "answer": "B",
+      "explanation": "Number of moles = 6.0 ÷ 24 = 0.25 mol. Molar mass = 11 ÷ 0.25 = 44 g mol⁻¹, so the relative molecular mass is 44.",
+      "diagram": false
+    },
+    {
+      "id": "079",
+      "source": "002dd570-d6cb-47b6-a857-ad27dcc2c876",
+      "topic": "3.2 Mole Concept",
+      "question": "Which gas sample occupies the largest volume at room conditions?\n[Relative atomic mass: H = 1, He = 4, C = 12, N = 14, O = 16]",
+      "choices": [
+        "44 g of carbon dioxide, CO₂",
+        "32 g of oxygen, O₂",
+        "8 g of helium, He",
+        "17 g of ammonia, NH₃"
+      ],
+      "answer": "C",
+      "explanation": "Helium: 8 ÷ 4 = 2 mol. Oxygen, carbon dioxide and ammonia are each 1 mol. The gas with the most moles occupies the largest volume.",
+      "diagram": false
+    },
+    {
+      "id": "080",
+      "source": "002dd570-d6cb-47b6-a857-ad27dcc2c876",
+      "topic": "3.2 Mole Concept",
+      "question": "A gas jar holds 2.4 dm³ of carbon dioxide and another holds 2.4 dm³ of hydrogen, both at room conditions. What is the same for the two samples?",
+      "choices": [
+        "The mass of gas",
+        "The density of gas",
+        "The number of atoms",
+        "The number of molecules"
+      ],
+      "answer": "D",
+      "explanation": "Equal volumes of gases at the same temperature and pressure contain the same number of moles, so the same number of molecules. Their masses, atoms per molecule and densities differ.",
+      "diagram": false
+    },
+    {
+      "id": "081",
+      "source": "7d5fce66-d9c9-4ba6-804c-38dadc8230ae",
+      "topic": "3.2 Mole Concept",
+      "question": "Which sample of gas at room conditions contains the same number of molecules as 11 g of carbon dioxide, CO₂?\n[Relative atomic mass: C = 12, O = 16; molar volume = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "24 dm³ of hydrogen gas, H₂",
+        "6 dm³ of nitrogen gas, N₂",
+        "12 dm³ of oxygen gas, O₂",
+        "3 dm³ of ammonia gas, NH₃"
+      ],
+      "answer": "B",
+      "explanation": "11 g of CO₂ = 11 ÷ 44 = 0.25 mol. 6 dm³ of nitrogen = 6 ÷ 24 = 0.25 mol, so both have the same number of molecules.",
+      "diagram": false
+    },
+    {
+      "id": "082",
+      "source": "be56b994-9f3c-475b-9599-2c0933990916",
+      "topic": "3.2 Mole Concept",
+      "question": "What is the mass of one carbon atom?\n[Relative atomic mass: C = 12; Avogadro constant: 6.02 × 10²³ mol⁻¹]",
+      "choices": [
+        "5.02 × 10²² g",
+        "7.22 × 10²⁴ g",
+        "1.99 × 10⁻²³ g",
+        "1.66 × 10⁻²⁴ g"
+      ],
+      "answer": "C",
+      "explanation": "One mole of carbon atoms (6.02 × 10²³ atoms) has a mass of 12 g. Mass of one atom = 12 ÷ 6.02 × 10²³ = 1.99 × 10⁻²³ g.",
+      "diagram": false
+    },
+    {
+      "id": "083",
+      "source": "be56b994-9f3c-475b-9599-2c0933990916",
+      "topic": "3.2 Mole Concept",
+      "question": "A gold ring contains 3.94 g of gold. How many gold atoms are in the ring?\n[Relative atomic mass: Au = 197; Avogadro constant: 6.02 × 10²³ mol⁻¹]",
+      "choices": [
+        "2.372 × 10²⁴",
+        "1.204 × 10²²",
+        "1.204 × 10²³",
+        "6.02 × 10²¹"
+      ],
+      "answer": "B",
+      "explanation": "Number of moles = 3.94 ÷ 197 = 0.02 mol. Number of atoms = 0.02 × 6.02 × 10²³ = 1.204 × 10²².",
+      "diagram": false
+    },
+    {
+      "id": "084",
+      "source": "976cfa41-e6ba-4830-ab5b-fc14ce8e381b",
+      "topic": "3.2 Mole Concept",
+      "question": "A cooking gas cylinder contains 2.9 kg of butane, C₄H₁₀. How many moles of butane are in the cylinder?\n[Relative atomic mass: H = 1, C = 12]",
+      "choices": [
+        "50 mol",
+        "5 mol",
+        "0.05 mol",
+        "500 mol"
+      ],
+      "answer": "A",
+      "explanation": "Molar mass of C₄H₁₀ = 4(12) + 10(1) = 58 g mol⁻¹. 2.9 kg = 2900 g, and 2900 ÷ 58 = 50 mol.",
+      "diagram": false
+    },
+    {
+      "id": "085",
+      "source": "eaf2f75c-18b7-4ed9-bc0d-a5a6c4e71d82",
+      "topic": "3.2 Mole Concept",
+      "question": "How many moles of ions are there in 0.3 mol of aluminium sulphate, Al₂(SO₄)₃?",
+      "choices": [
+        "0.6 mol",
+        "0.9 mol",
+        "1.5 mol",
+        "5.1 mol"
+      ],
+      "answer": "C",
+      "explanation": "One formula unit has 2 Al³⁺ ions and 3 SO₄²⁻ ions, which is 5 ions. 0.3 × 5 = 1.5 mol of ions.",
+      "diagram": false
+    },
+    {
+      "id": "086",
+      "source": "eaf2f75c-18b7-4ed9-bc0d-a5a6c4e71d82",
+      "topic": "3.2 Mole Concept",
+      "question": "How many moles of chloride ions are there in 9.5 g of magnesium chloride, MgCl₂?\n[Relative atomic mass: Mg = 24, Cl = 35.5]",
+      "choices": [
+        "0.3 mol",
+        "0.05 mol",
+        "0.2 mol",
+        "0.1 mol"
+      ],
+      "answer": "C",
+      "explanation": "Molar mass of MgCl₂ = 24 + 2(35.5) = 95 g mol⁻¹, so 9.5 g is 0.1 mol. Each unit has 2 Cl⁻ ions: 0.1 × 2 = 0.2 mol.",
+      "diagram": false
+    },
+    {
+      "id": "087",
+      "source": "06b04601-5a74-45ce-a073-1556fa36dc3c",
+      "topic": "3.2 Mole Concept",
+      "question": "Which statement about 1 mol of nitrogen gas, N₂, is NOT correct?\n[Relative atomic mass: N = 14; Avogadro constant: 6.02 × 10²³ mol⁻¹; molar volume = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "It occupies 24 dm³ at room conditions",
+        "It has a mass of 28 g",
+        "It contains 6.02 × 10²³ nitrogen atoms",
+        "It contains 6.02 × 10²³ nitrogen molecules"
+      ],
+      "answer": "C",
+      "explanation": "1 mol of N₂ has 6.02 × 10²³ molecules, and each molecule has 2 atoms, so it contains 1.204 × 10²⁴ atoms.",
+      "diagram": false
+    },
+    {
+      "id": "088",
+      "source": "28ddcb18-0274-49b3-a629-cbe12bd3cdbb",
+      "topic": "3.2 Mole Concept",
+      "question": "What is the volume of 1.505 × 10²³ molecules of chlorine gas at STP?\n[Avogadro constant: 6.02 × 10²³ mol⁻¹; molar volume = 22.4 dm³ mol⁻¹ at STP]",
+      "choices": [
+        "5.6 dm³",
+        "6.0 dm³",
+        "22.4 dm³",
+        "11.2 dm³"
+      ],
+      "answer": "A",
+      "explanation": "Number of moles = 1.505 × 10²³ ÷ 6.02 × 10²³ = 0.25 mol. Volume = 0.25 × 22.4 = 5.6 dm³.",
+      "diagram": false
+    },
+    {
+      "id": "089",
+      "source": "6b7fabd7-4d3f-4488-a32f-c8bb2245a035",
+      "topic": "3.2 Mole Concept",
+      "question": "One mole of water has a mass of 18 g but one mole of carbon dioxide has a mass of 44 g. Why are the masses different?",
+      "choices": [
+        "One mole of carbon dioxide contains more molecules than water",
+        "Carbon dioxide is a gas but water is a liquid at room conditions",
+        "A carbon dioxide molecule is larger in volume than a water molecule",
+        "A carbon dioxide molecule is heavier than a water molecule"
+      ],
+      "answer": "D",
+      "explanation": "One mole of each contains the same number of molecules (6.02 × 10²³). The masses differ because each CO₂ molecule (44) is heavier than each H₂O molecule (18).",
+      "diagram": false
+    },
+    {
+      "id": "090",
+      "source": "335e8d3e-20e8-4b84-8196-f1d7a10f5d3a",
+      "topic": "3.2 Mole Concept",
+      "question": "The diagram shows the structural formula of ascorbic acid (vitamin C). A tablet contains 0.88 g of ascorbic acid. How many moles of ascorbic acid are in the tablet?\n[Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "0.010 mol",
+        "0.050 mol",
+        "0.005 mol",
+        "0.500 mol"
+      ],
+      "answer": "C",
+      "explanation": "The molecular formula is C₆H₈O₆, so the molar mass = 6(12) + 8(1) + 6(16) = 176 g mol⁻¹. Number of moles = 0.88 ÷ 176 = 0.005 mol.",
+      "diagram": true
+    },
+    {
+      "id": "091",
+      "source": "335e8d3e-20e8-4b84-8196-f1d7a10f5d3a",
+      "topic": "3.2 Mole Concept",
+      "question": "The diagram shows the structural formula of ascorbic acid (vitamin C). How many hydrogen atoms are there in 0.5 mol of ascorbic acid?\n[Avogadro constant: 6.02 × 10²³ mol⁻¹]",
+      "choices": [
+        "1.806 × 10²⁴",
+        "4.816 × 10²⁴",
+        "2.408 × 10²⁴",
+        "3.01 × 10²³"
+      ],
+      "answer": "C",
+      "explanation": "One molecule has 8 hydrogen atoms (C₆H₈O₆). Moles of hydrogen atoms = 0.5 × 8 = 4 mol. 4 × 6.02 × 10²³ = 2.408 × 10²⁴.",
+      "diagram": true
+    },
+    {
+      "id": "092",
+      "source": "04c5a7e0-0104-4c1c-ac9b-c2eb2f492b06",
+      "topic": "3.2 Mole Concept",
+      "question": "The diagram shows the structural formula of compound X. What is the mass of 0.25 mol of X?\n[Relative atomic mass: H = 1, C = 12]",
+      "choices": [
+        "21.5 g",
+        "18.0 g",
+        "3.5 g",
+        "21.0 g"
+      ],
+      "answer": "D",
+      "explanation": "X is C₆H₁₂, so its molar mass = 6(12) + 12(1) = 84 g mol⁻¹. Mass = 0.25 × 84 = 21.0 g.",
+      "diagram": true
+    },
+    {
+      "id": "093",
+      "source": "0f75c9b7-8d04-4675-9db0-6554c69346ee",
+      "topic": "3.2 Mole Concept",
+      "question": "The diagram shows the structural formula of compound X. How many carbon atoms are there in 0.1 mol of X?\n[Avogadro constant: 6.02 × 10²³ mol⁻¹]",
+      "choices": [
+        "1.0836 × 10²⁴",
+        "3.612 × 10²³",
+        "7.224 × 10²³",
+        "6.02 × 10²²"
+      ],
+      "answer": "B",
+      "explanation": "One molecule of X has 6 carbon atoms. Moles of carbon atoms = 0.1 × 6 = 0.6 mol. 0.6 × 6.02 × 10²³ = 3.612 × 10²³.",
+      "diagram": true
+    },
+    {
+      "id": "094",
+      "source": "8f659189-7d71-43c7-9cd2-6e9883d3c77f",
+      "topic": "3.3 Chemical Formula",
+      "question": "Which pair of compounds has the same empirical formula?",
+      "choices": [
+        "Water, H₂O, and hydrogen peroxide, H₂O₂",
+        "Carbon monoxide, CO, and carbon dioxide, CO₂",
+        "Methane, CH₄, and ethane, C₂H₆",
+        "Ethene, C₂H₄, and propene, C₃H₆"
+      ],
+      "answer": "D",
+      "explanation": "C₂H₄ and C₃H₆ both simplify to CH₂. The other pairs give different simplest ratios, such as CH₄ and CH₃.",
+      "diagram": false
+    },
+    {
+      "id": "095",
+      "source": "607713e1-344d-4b13-be6c-acb8a72b776b",
+      "topic": "3.3 Chemical Formula",
+      "question": "For which compound is the empirical formula the same as the molecular formula?",
+      "choices": [
+        "Benzene, C₆H₆",
+        "Water, H₂O",
+        "Hydrogen peroxide, H₂O₂",
+        "Ethane, C₂H₆"
+      ],
+      "answer": "B",
+      "explanation": "The ratio 2 : 1 in H₂O cannot be simplified further. The others simplify to CH₃, CH and HO.",
+      "diagram": false
+    },
+    {
+      "id": "096",
+      "source": "9ca20c30-39ed-4772-819c-40785f1234d7",
+      "topic": "3.3 Chemical Formula",
+      "question": "3.2 g of sulphur burns in oxygen to form 8.0 g of an oxide of sulphur. What is the empirical formula of the oxide?\n[Relative atomic mass: O = 16, S = 32]",
+      "choices": [
+        "S₂O₃",
+        "SO₃",
+        "SO₂",
+        "SO"
+      ],
+      "answer": "B",
+      "explanation": "Mass of oxygen = 8.0 − 3.2 = 4.8 g. Moles of S = 3.2 ÷ 32 = 0.1; moles of O = 4.8 ÷ 16 = 0.3. Ratio S : O = 1 : 3, so SO₃.",
+      "diagram": false
+    },
+    {
+      "id": "097",
+      "source": "6e9e7e4e-5184-4ffd-9401-1cdd644164a5",
+      "topic": "3.3 Chemical Formula",
+      "question": "A compound contains 80% copper and 20% sulphur by mass. What is its empirical formula?\n[Relative atomic mass: S = 32, Cu = 64]",
+      "choices": [
+        "Cu₄S",
+        "CuS₂",
+        "CuS",
+        "Cu₂S"
+      ],
+      "answer": "D",
+      "explanation": "In 100 g: moles of Cu = 80 ÷ 64 = 1.25; moles of S = 20 ÷ 32 = 0.625. Ratio Cu : S = 2 : 1, so Cu₂S.",
+      "diagram": false
+    },
+    {
+      "id": "098",
+      "source": "21750c12-1742-42bf-9ace-444ccda866ed",
+      "topic": "3.3 Chemical Formula",
+      "question": "A hydrocarbon contains 85.7% carbon and 14.3% hydrogen by mass. Its relative molecular mass is 42. What is its molecular formula?\n[Relative atomic mass: H = 1, C = 12]",
+      "choices": [
+        "C₃H₈",
+        "C₃H₆",
+        "C₂H₄",
+        "CH₂"
+      ],
+      "answer": "B",
+      "explanation": "Moles of C = 85.7 ÷ 12 = 7.14; moles of H = 14.3. Ratio 1 : 2, so the empirical formula is CH₂ (mass 14). 42 ÷ 14 = 3, so the molecular formula is C₃H₆.",
+      "diagram": false
+    },
+    {
+      "id": "099",
+      "source": "9ca20c30-39ed-4772-819c-40785f1234d7",
+      "topic": "3.3 Chemical Formula",
+      "question": "5.4 g of metal M combines with 4.8 g of oxygen to form an oxide with the empirical formula M₂O₃. What is the relative atomic mass of M?\n[Relative atomic mass: O = 16]",
+      "choices": [
+        "18",
+        "36",
+        "54",
+        "27"
+      ],
+      "answer": "D",
+      "explanation": "Moles of O = 4.8 ÷ 16 = 0.3 mol. Moles of M = 0.3 × 2/3 = 0.2 mol. Relative atomic mass = 5.4 ÷ 0.2 = 27.",
+      "diagram": false
+    },
+    {
+      "id": "100",
+      "source": "eb8a5b7b-1d0d-4d36-a196-03ab0bcc0849",
+      "topic": "3.3 Chemical Formula",
+      "question": "What is the percentage by mass of water in hydrated copper(II) sulphate, CuSO₄.5H₂O?\n[Relative atomic mass: H = 1, O = 16, S = 32, Cu = 64]",
+      "choices": [
+        "56.3%",
+        "64.0%",
+        "36.0%",
+        "7.2%"
+      ],
+      "answer": "C",
+      "explanation": "Relative formula mass = 64 + 32 + 64 + 5(18) = 250. Percentage of water = 90 ÷ 250 × 100 = 36.0%.",
+      "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "03e10359-ec3f-47d7-9407-fca1e86a47f4",
+      "topic": "3.3 Chemical Formula",
+      "question": "A farmer wants the fertiliser with the highest percentage of nitrogen by mass. Which should he choose?\n[Relative atomic mass: H = 1, C = 12, N = 14, O = 16, S = 32, K = 39]",
+      "choices": [
+        "Ammonium nitrate, NH₄NO₃",
+        "Urea, CO(NH₂)₂",
+        "Potassium nitrate, KNO₃",
+        "Ammonium sulphate, (NH₄)₂SO₄"
+      ],
+      "answer": "B",
+      "explanation": "Urea: 28 ÷ 60 × 100 = 46.7%. Ammonium nitrate: 28 ÷ 80 = 35.0%. Ammonium sulphate: 28 ÷ 132 = 21.2%. Potassium nitrate: 14 ÷ 101 = 13.9%.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "a4bd1944-7a32-4dcc-a90d-2d3ef89209b0",
+      "topic": "3.3 Chemical Formula",
+      "question": "A chalk stick contains 25 g of calcium carbonate, CaCO₃. What is the mass of calcium in it?\n[Relative atomic mass: C = 12, O = 16, Ca = 40]",
+      "choices": [
+        "12 g",
+        "3 g",
+        "15 g",
+        "10 g"
+      ],
+      "answer": "D",
+      "explanation": "Relative formula mass of CaCO₃ = 100. Mass of calcium = 40 ÷ 100 × 25 = 10 g.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "e0b51b08-7732-4da5-a563-7e30a97b0d1d",
+      "topic": "3.3 Chemical Formula",
+      "question": "Calcium ions, Ca²⁺, combine with phosphate ions, PO₄³⁻, to form an ionic compound. What is the chemical formula of the compound?",
+      "choices": [
+        "Ca₃(PO₄)₂",
+        "Ca₂(PO₄)₃",
+        "Ca₃PO₄",
+        "CaPO₄"
+      ],
+      "answer": "A",
+      "explanation": "Three Ca²⁺ ions carry a charge of 6+ and two PO₄³⁻ ions carry 6−, so the charges balance in Ca₃(PO₄)₂.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "682e54d0-e1f8-4885-870a-653961e05dce",
+      "topic": "3.3 Chemical Formula",
+      "question": "What does the Roman numeral in the name iron(III) oxide show?",
+      "choices": [
+        "One formula unit has three iron atoms",
+        "The oxide ion has a charge of 3−",
+        "Iron is in Group 3 of the Periodic Table",
+        "The iron ion has a charge of 3+"
+      ],
+      "answer": "D",
+      "explanation": "Iron can form more than one type of ion, so the Roman numeral shows the charge of the ion: iron(III) is Fe³⁺. The formula is Fe₂O₃.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "682e54d0-e1f8-4885-870a-653961e05dce",
+      "topic": "3.3 Chemical Formula",
+      "question": "What is the name of the compound with the formula Cu₂O?",
+      "choices": [
+        "Dicopper(II) oxide",
+        "Copper(I) oxide",
+        "Copper dioxide",
+        "Copper(II) oxide"
+      ],
+      "answer": "B",
+      "explanation": "The oxide ion is O²⁻, so the two copper ions share a charge of 2+, which is 1+ each: Cu⁺. The compound is copper(I) oxide.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "26c2e445-a8b8-4e6a-9bd1-f52111e5ba0b",
+      "topic": "3.3 Chemical Formula",
+      "question": "What is the name of the compound with the formula N₂O₄?",
+      "choices": [
+        "Dinitrogen trioxide",
+        "Tetranitrogen dioxide",
+        "Nitrogen tetroxide",
+        "Dinitrogen tetroxide"
+      ],
+      "answer": "D",
+      "explanation": "For simple molecular compounds, Greek prefixes show the number of atoms: di- for 2 nitrogen atoms and tetra- for 4 oxygen atoms.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "26c2e445-a8b8-4e6a-9bd1-f52111e5ba0b",
+      "topic": "3.3 Chemical Formula",
+      "question": "Which formula is correctly matched with its name?",
+      "choices": [
+        "CS₂ – carbon disulphide",
+        "NO₂ – nitrogen monoxide",
+        "CCl₄ – carbon trichloride",
+        "SO₃ – sulphur dioxide"
+      ],
+      "answer": "A",
+      "explanation": "CS₂ has two sulphur atoms, so it is carbon disulphide. NO₂ is nitrogen dioxide, SO₃ is sulphur trioxide and CCl₄ is carbon tetrachloride.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "e8426bad-9622-4f93-95df-292699c6a8cb",
+      "topic": "3.3 Chemical Formula",
+      "question": "Metal M forms a sulphate with the formula M₂(SO₄)₃. What is the charge of the M ion?",
+      "choices": [
+        "6+",
+        "3+",
+        "1+",
+        "2+"
+      ],
+      "answer": "B",
+      "explanation": "Three SO₄²⁻ ions have a total charge of 6−. Two M ions must have 6+, so each M ion is 3+.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "e8426bad-9622-4f93-95df-292699c6a8cb",
+      "topic": "3.3 Chemical Formula",
+      "question": "Element Y forms the ion Y²⁻. What is the formula of the compound formed between aluminium and Y?",
+      "choices": [
+        "Al₂Y₃",
+        "AlY",
+        "Al₃Y₂",
+        "AlY₃"
+      ],
+      "answer": "A",
+      "explanation": "The aluminium ion is Al³⁺. Two Al³⁺ (6+) balance three Y²⁻ (6−), giving Al₂Y₃.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "e0b51b08-7732-4da5-a563-7e30a97b0d1d",
+      "topic": "3.3 Chemical Formula",
+      "question": "Which compound is correctly matched with its chemical formula?",
+      "choices": [
+        "Aluminium chloride – AlCl₂",
+        "Sodium sulphate – NaSO₄",
+        "Ammonium carbonate – (NH₄)₂CO₃",
+        "Calcium hydroxide – CaOH₂"
+      ],
+      "answer": "C",
+      "explanation": "Two NH₄⁺ ions balance one CO₃²⁻ ion. The correct formulae of the others are Ca(OH)₂, Na₂SO₄ and AlCl₃.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "c26751c0-1386-453d-b7b2-7efa817ae4e6",
+      "topic": "3.3 Chemical Formula",
+      "question": "How many atoms are there in one formula unit of calcium nitrate, Ca(NO₃)₂?",
+      "choices": [
+        "8",
+        "6",
+        "9",
+        "5"
+      ],
+      "answer": "C",
+      "explanation": "1 calcium atom + 2 nitrogen atoms + 6 oxygen atoms = 9 atoms. The subscript 2 outside the brackets multiplies everything inside.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "c26751c0-1386-453d-b7b2-7efa817ae4e6",
+      "topic": "3.3 Chemical Formula",
+      "question": "What does the chemical formula C₂H₅OH show about one molecule of ethanol?",
+      "choices": [
+        "It has 1 carbon atom, 6 hydrogen atoms and 1 oxygen atom",
+        "It has 2 carbon atoms, 6 hydrogen atoms and 1 oxygen atom",
+        "It has 2 carbon atoms, 5 hydrogen atoms and 2 oxygen atoms",
+        "It has 2 carbon atoms, 5 hydrogen atoms and 1 oxygen atom"
+      ],
+      "answer": "B",
+      "explanation": "A chemical formula shows the elements and the number of atoms of each. In C₂H₅OH there are 5 + 1 = 6 hydrogen atoms.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "0b8b2ba5-72b4-4887-91b0-8d07655d2333",
+      "topic": "3.3 Chemical Formula",
+      "question": "In the experiment to determine the empirical formula of magnesium oxide, the magnesium ribbon is cleaned with sandpaper first. Why?",
+      "choices": [
+        "To make the ribbon lighter so that it burns faster",
+        "To remove the oxide layer on the surface of the ribbon",
+        "To make the ribbon shorter so that it fits the crucible",
+        "To remove the water on the surface of the ribbon"
+      ],
+      "answer": "B",
+      "explanation": "Magnesium is coated with a thin layer of magnesium oxide. It is removed so that the mass weighed is the mass of magnesium only.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "157b54cc-d784-4101-80ac-efe10abcebcb",
+      "topic": "3.3 Chemical Formula",
+      "question": "Why is the empirical formula of magnesium oxide NOT determined by passing hydrogen gas over the heated oxide?",
+      "choices": [
+        "Magnesium is more reactive than hydrogen",
+        "Hydrogen is more reactive than magnesium",
+        "Magnesium oxide reacts with the glass tube",
+        "Magnesium oxide melts when it is heated"
+      ],
+      "answer": "A",
+      "explanation": "Hydrogen can only remove oxygen from the oxides of metals less reactive than hydrogen, such as copper. Magnesium is more reactive, so its oxide is not changed.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "0b8b2ba5-72b4-4887-91b0-8d07655d2333",
+      "topic": "3.3 Chemical Formula",
+      "question": "A student determines the empirical formula of magnesium oxide by heating magnesium in a crucible. He leaves the lid off for too long and a lot of white fumes escape. How does this affect his results?",
+      "choices": [
+        "The mass of oxygen calculated is higher than the true value",
+        "The mass of magnesium weighed is lower than the true value",
+        "The mass of magnesium weighed is higher than the true value",
+        "The mass of oxygen calculated is lower than the true value"
+      ],
+      "answer": "D",
+      "explanation": "The white fumes are magnesium oxide. If they escape, the final mass is too low, so the mass of oxygen that seems to have combined is too low.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "dc105a75-2e8b-48c6-a526-178539c780aa",
+      "topic": "3.3 Chemical Formula",
+      "question": "In the experiment to determine the empirical formula of copper(II) oxide, the hydrogen gas coming out of the apparatus is collected and tested with a lighted wooden splinter before heating begins. Which result shows that it is safe to start heating?",
+      "choices": [
+        "The gas relights a glowing splinter",
+        "The gas burns quietly without a pop sound",
+        "The gas burns with a loud pop sound",
+        "The gas puts out the lighted splinter"
+      ],
+      "answer": "B",
+      "explanation": "When all the air has been removed, pure hydrogen burns quietly. A pop sound shows that the hydrogen is still mixed with air, which may explode when heated.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "157b54cc-d784-4101-80ac-efe10abcebcb",
+      "topic": "3.3 Chemical Formula",
+      "question": "A student heats an oxide of copper in a stream of dry hydrogen gas. The results are:\nMass of combustion tube = 20.00 g\nMass of combustion tube + copper oxide = 24.00 g\nMass of combustion tube + copper = 23.20 g\nWhat is the empirical formula of the oxide?\n[Relative atomic mass: O = 16, Cu = 64]",
+      "choices": [
+        "CuO",
+        "CuO₂",
+        "Cu₂O₃",
+        "Cu₂O"
+      ],
+      "answer": "A",
+      "explanation": "Mass of copper = 3.20 g, so 3.20 ÷ 64 = 0.05 mol. Mass of oxygen = 24.00 − 23.20 = 0.80 g, so 0.80 ÷ 16 = 0.05 mol. Ratio 1 : 1, so CuO.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "eb8a5b7b-1d0d-4d36-a196-03ab0bcc0849",
+      "topic": "3.3 Chemical Formula",
+      "question": "2.46 g of hydrated magnesium sulphate, MgSO₄.xH₂O, is heated until all the water is driven off. 1.20 g of anhydrous magnesium sulphate, MgSO₄, remains. What is the value of x?\n[Relative atomic mass: H = 1, O = 16, Mg = 24, S = 32]",
+      "choices": [
+        "7",
+        "5",
+        "2",
+        "10"
+      ],
+      "answer": "A",
+      "explanation": "Moles of MgSO₄ = 1.20 ÷ 120 = 0.01. Mass of water = 2.46 − 1.20 = 1.26 g, so 1.26 ÷ 18 = 0.07 mol. Ratio 1 : 7, so x = 7.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "c43ffb94-7462-4b32-abac-81e3b5a5bab7",
+      "topic": "3.3 Chemical Formula",
+      "question": "The diagram shows the symbols of atoms A and E. What is the percentage by mass of A in the compound formed between A and E?",
+      "choices": [
+        "47.06%",
+        "52.94%",
+        "36.00%",
+        "62.79%"
+      ],
+      "answer": "B",
+      "explanation": "A (2.8.3) forms A³⁺ and E (2.6) forms E²⁻, so the compound is A₂E₃. Relative formula mass = 2(27) + 3(16) = 102. Percentage of A = 54 ÷ 102 × 100 = 52.94%.",
+      "diagram": true
+    },
+    {
+      "id": "120",
+      "source": "0b8b2ba5-72b4-4887-91b0-8d07655d2333",
+      "topic": "3.3 Chemical Formula",
+      "question": "The diagram shows the apparatus used to determine the empirical formula of magnesium oxide. Why is the lid lifted slightly from time to time during heating?",
+      "choices": [
+        "To let oxygen from the air enter so that the magnesium burns",
+        "To let the crucible cool down a little between each heating",
+        "To let the student see the colour of the magnesium flame",
+        "To let the white fumes of magnesium oxide leave the crucible"
+      ],
+      "answer": "A",
+      "explanation": "Magnesium needs oxygen to burn completely. The lid is lifted only slightly and closed quickly so that oxygen enters but the white fumes do not escape.",
+      "diagram": true
+    },
+    {
+      "id": "121",
+      "source": "0b8b2ba5-72b4-4887-91b0-8d07655d2333",
+      "topic": "3.3 Chemical Formula",
+      "question": "The diagram shows the apparatus used to determine the empirical formula of magnesium oxide. How can the student make sure that all the magnesium has reacted?",
+      "choices": [
+        "Heat the crucible until the Bunsen flame under it turns yellow",
+        "Repeat the heating, cooling and weighing until the mass is constant",
+        "Heat the crucible strongly without its lid for another five minutes",
+        "Weigh the crucible with its lid straight away while it is still hot"
+      ],
+      "answer": "B",
+      "explanation": "When the mass no longer changes after further heating, no more oxygen is combining, so all the magnesium has reacted.",
+      "diagram": true
+    },
+    {
+      "id": "122",
+      "source": "dc105a75-2e8b-48c6-a526-178539c780aa",
+      "topic": "3.3 Chemical Formula",
+      "question": "The diagram shows the apparatus used to determine the empirical formula of copper(II) oxide. What is the purpose of the zinc and hydrochloric acid?",
+      "choices": [
+        "To produce heat that decomposes the copper(II) oxide powder",
+        "To absorb the water vapour formed in the heated glass tube",
+        "To produce hydrogen gas that removes oxygen from the oxide",
+        "To produce chlorine gas that removes copper from the oxide"
+      ],
+      "answer": "C",
+      "explanation": "Zinc reacts with hydrochloric acid to give hydrogen gas: Zn + 2HCl → ZnCl₂ + H₂. The hydrogen removes oxygen from hot copper(II) oxide, leaving copper.",
+      "diagram": true
+    },
+    {
+      "id": "123",
+      "source": "dc105a75-2e8b-48c6-a526-178539c780aa",
+      "topic": "3.3 Chemical Formula",
+      "question": "The diagram shows the apparatus used to determine the empirical formula of copper(II) oxide. After heating is stopped, hydrogen gas is still passed through the tube until it has cooled to room temperature. Why?",
+      "choices": [
+        "To make sure that all of the zinc granules are used up",
+        "To cool the copper much faster than the air would do",
+        "To stop the hot copper from reacting with oxygen in the air",
+        "To change the copper left in the tube back to its oxide"
+      ],
+      "answer": "C",
+      "explanation": "Hot copper would react with oxygen from the air to form copper(II) oxide again. Keeping hydrogen flowing keeps air out until the copper is cool.",
+      "diagram": true
+    },
+    {
+      "id": "124",
+      "source": "04c5a7e0-0104-4c1c-ac9b-c2eb2f492b06",
+      "topic": "3.3 Chemical Formula",
+      "question": "The diagram shows the structural formula of compound X. What is the molecular formula of X?",
+      "choices": [
+        "C₆H₁₂",
+        "C₆H₁₀",
+        "C₅H₁₀",
+        "C₆H₁₄"
+      ],
+      "answer": "A",
+      "explanation": "Counting the atoms in the structure gives 6 carbon atoms and 12 hydrogen atoms, so the molecular formula is C₆H₁₂.",
+      "diagram": true
+    },
+    {
+      "id": "125",
+      "source": "21750c12-1742-42bf-9ace-444ccda866ed",
+      "topic": "3.3 Chemical Formula",
+      "question": "The diagram shows the percentage by mass of the elements in citral. What is the mass of oxygen in 76 g of citral?",
+      "choices": [
+        "8.0 g",
+        "60.0 g",
+        "10.5 g",
+        "16.0 g"
+      ],
+      "answer": "A",
+      "explanation": "Citral is 10.52% oxygen by mass. Mass of oxygen = 10.52 ÷ 100 × 76 = 8.0 g.",
+      "diagram": true
+    },
+    {
+      "id": "126",
+      "source": "21750c12-1742-42bf-9ace-444ccda866ed",
+      "topic": "3.3 Chemical Formula",
+      "question": "The diagram shows the percentage by mass of the elements in citral. How many moles of hydrogen atoms are there in 100 g of citral?\n[Relative atomic mass: H = 1]",
+      "choices": [
+        "0.66 mol",
+        "6.58 mol",
+        "5.27 mol",
+        "10.53 mol"
+      ],
+      "answer": "D",
+      "explanation": "100 g of citral contains 10.53 g of hydrogen. Moles of hydrogen atoms = 10.53 ÷ 1 = 10.53 mol.",
+      "diagram": true
+    },
+    {
+      "id": "127",
+      "source": "6e9e7e4e-5184-4ffd-9401-1cdd644164a5",
+      "topic": "3.3 Chemical Formula",
+      "question": "The diagram shows the percentage by mass of elements X, Y and Z in compound P. How many moles of Y atoms are there in 100 g of P?\n[Relative atomic mass: Y = 32]",
+      "choices": [
+        "22.55 mol",
+        "2.82 mol",
+        "0.70 mol",
+        "1.41 mol"
+      ],
+      "answer": "C",
+      "explanation": "100 g of P contains 22.55 g of Y. Moles of Y atoms = 22.55 ÷ 32 = 0.70 mol.",
+      "diagram": true
+    },
+    {
+      "id": "128",
+      "source": "6e9e7e4e-5184-4ffd-9401-1cdd644164a5",
+      "topic": "3.3 Chemical Formula",
+      "question": "The diagram shows the percentage by mass of elements X, Y and Z in compound P. What mass of P contains 9.0 g of Z?",
+      "choices": [
+        "27.8 g",
+        "20.0 g",
+        "4.1 g",
+        "39.9 g"
+      ],
+      "answer": "B",
+      "explanation": "Z makes up 45.04% of the mass of P. Mass of P = 9.0 ÷ 0.4504 = 20.0 g.",
+      "diagram": true
+    },
+    {
+      "id": "129",
+      "source": "8afcb816-6969-4cbf-8201-b06e6999f4b1",
+      "topic": "3.4 Chemical Equation",
+      "question": "In a chemical equation, what does the symbol (aq) after a formula mean?",
+      "choices": [
+        "The substance is a pure liquid",
+        "The substance is in excess",
+        "The substance is a precipitate",
+        "The substance is dissolved in water"
+      ],
+      "answer": "D",
+      "explanation": "(aq) stands for aqueous, which means dissolved in water. The other state symbols are (s) solid, (l) liquid and (g) gas.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "61b4061b-335c-4a9e-be2c-03765eece5fe",
+      "topic": "3.4 Chemical Equation",
+      "question": "Why must a chemical equation be balanced?",
+      "choices": [
+        "The reactants and products must have the same volume",
+        "The reactants and products must be in the same physical state",
+        "Molecules are not created or destroyed in a chemical reaction",
+        "Atoms are not created or destroyed in a chemical reaction"
+      ],
+      "answer": "D",
+      "explanation": "The number of atoms of each element must be the same on both sides because atoms are only rearranged in a reaction. Molecules can be broken up and formed.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "8afcb816-6969-4cbf-8201-b06e6999f4b1",
+      "topic": "3.4 Chemical Equation",
+      "question": "Which is the balanced chemical equation for the reaction between sodium and water?",
+      "choices": [
+        "2Na + 2H₂O → 2NaOH + H₂",
+        "2Na + H₂O → 2NaOH + H₂",
+        "Na + H₂O → NaOH + H₂",
+        "Na + 2H₂O → NaOH + 2H₂"
+      ],
+      "answer": "A",
+      "explanation": "2Na + 2H₂O → 2NaOH + H₂ has 2 Na, 4 H and 2 O on each side.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "61b4061b-335c-4a9e-be2c-03765eece5fe",
+      "topic": "3.4 Chemical Equation",
+      "question": "Which chemical equation is balanced?",
+      "choices": [
+        "H₂ + Cl₂ → 2HCl",
+        "Mg + HCl → MgCl₂ + H₂",
+        "CH₄ + O₂ → CO₂ + 2H₂O",
+        "Na + Cl₂ → NaCl"
+      ],
+      "answer": "A",
+      "explanation": "H₂ + Cl₂ → 2HCl has 2 hydrogen atoms and 2 chlorine atoms on each side. In each of the others, at least one element has different numbers of atoms on the two sides.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "2fecd96f-3440-418d-b9ff-f737649915bc",
+      "topic": "3.4 Chemical Equation",
+      "question": "Hydrogen burns in oxygen:\n2H₂(g) + O₂(g) → 2H₂O(l)\nWhat volume of oxygen reacts completely with 40 cm³ of hydrogen at the same temperature and pressure?",
+      "choices": [
+        "80 cm³",
+        "10 cm³",
+        "40 cm³",
+        "20 cm³"
+      ],
+      "answer": "D",
+      "explanation": "2 mol of hydrogen react with 1 mol of oxygen. For gases at the same conditions, the volume ratio equals the mole ratio, so 40 cm³ of hydrogen needs 20 cm³ of oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "b823f04e-07ab-40f9-9625-fcef10c233af",
+      "topic": "3.4 Chemical Equation",
+      "question": "Magnesium burns in oxygen:\n2Mg + O₂ → 2MgO\nWhat mass of magnesium oxide is formed when 1.2 g of magnesium burns completely?\n[Relative atomic mass: O = 16, Mg = 24]",
+      "choices": [
+        "1.6 g",
+        "4.0 g",
+        "2.0 g",
+        "1.0 g"
+      ],
+      "answer": "C",
+      "explanation": "Moles of Mg = 1.2 ÷ 24 = 0.05 mol. Moles of MgO = 0.05 mol. Mass = 0.05 × 40 = 2.0 g.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "243de8bb-1111-42c4-8f2e-6b725c7f056b",
+      "topic": "3.4 Chemical Equation",
+      "question": "Hydrogen peroxide decomposes:\n2H₂O₂ → 2H₂O + O₂\nWhat volume of oxygen is produced at room conditions when 6.8 g of hydrogen peroxide decomposes completely?\n[Relative atomic mass: H = 1, O = 16; molar volume = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "9.6 dm³",
+        "2.4 dm³",
+        "1.2 dm³",
+        "4.8 dm³"
+      ],
+      "answer": "B",
+      "explanation": "Moles of H₂O₂ = 6.8 ÷ 34 = 0.2 mol. Moles of O₂ = 0.2 ÷ 2 = 0.1 mol. Volume = 0.1 × 24 = 2.4 dm³.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "243de8bb-1111-42c4-8f2e-6b725c7f056b",
+      "topic": "3.4 Chemical Equation",
+      "question": "When a cake is baked, sodium hydrogen carbonate decomposes:\n2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O\nWhat mass of sodium hydrogen carbonate produces 1.2 dm³ of carbon dioxide at room conditions?\n[Relative atomic mass: H = 1, C = 12, O = 16, Na = 23; molar volume = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "8.4 g",
+        "4.2 g",
+        "2.1 g",
+        "16.8 g"
+      ],
+      "answer": "A",
+      "explanation": "Moles of CO₂ = 1.2 ÷ 24 = 0.05 mol. Moles of NaHCO₃ = 0.05 × 2 = 0.1 mol. Mass = 0.1 × 84 = 8.4 g.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "b823f04e-07ab-40f9-9625-fcef10c233af",
+      "topic": "3.4 Chemical Equation",
+      "question": "Methane burns completely in oxygen:\nCH₄ + 2O₂ → CO₂ + 2H₂O\nWhat mass of water is produced when 3.2 g of methane burns completely?\n[Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "7.2 g",
+        "14.4 g",
+        "1.8 g",
+        "3.6 g"
+      ],
+      "answer": "A",
+      "explanation": "Moles of CH₄ = 3.2 ÷ 16 = 0.2 mol. Moles of H₂O = 0.2 × 2 = 0.4 mol. Mass = 0.4 × 18 = 7.2 g.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "beb6a61c-c05e-4e1f-80a4-a8f4f7e2759b",
+      "topic": "3.4 Chemical Equation",
+      "question": "Sodium reacts with water:\n2Na + 2H₂O → 2NaOH + H₂\nHow many hydrogen molecules are produced when 4.6 g of sodium reacts completely?\n[Relative atomic mass: Na = 23; Avogadro constant: 6.02 × 10²³ mol⁻¹]",
+      "choices": [
+        "1.204 × 10²³",
+        "6.02 × 10²²",
+        "6.02 × 10²³",
+        "3.01 × 10²²"
+      ],
+      "answer": "B",
+      "explanation": "Moles of Na = 4.6 ÷ 23 = 0.2 mol. Moles of H₂ = 0.2 ÷ 2 = 0.1 mol. Number of molecules = 0.1 × 6.02 × 10²³ = 6.02 × 10²².",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "4ee6ef7e-26e7-43b0-9ecf-3a96e1c57197",
+      "topic": "3.4 Chemical Equation",
+      "question": "0.3 mol of hydrogen is mixed with 0.2 mol of oxygen and ignited:\n2H₂ + O₂ → 2H₂O\nWhich reactant is left over, and how much of it?",
+      "choices": [
+        "0.10 mol of hydrogen",
+        "0.05 mol of oxygen",
+        "0.05 mol of hydrogen",
+        "0.10 mol of oxygen"
+      ],
+      "answer": "B",
+      "explanation": "0.3 mol of hydrogen needs only 0.3 ÷ 2 = 0.15 mol of oxygen. Oxygen left over = 0.2 − 0.15 = 0.05 mol.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "015959b9-3a49-4e24-a099-f82fe23a1581",
+      "topic": "3.4 Chemical Equation",
+      "question": "Barium chloride solution is added to sodium sulphate solution and a white precipitate of barium sulphate, BaSO₄, forms. Which is the ionic equation for the reaction?",
+      "choices": [
+        "Ba²⁺ + 2SO₄²⁻ → BaSO₄",
+        "Ba²⁺ + SO₄²⁻ → BaSO₄",
+        "2Ba²⁺ + SO₄²⁻ → BaSO₄",
+        "Ba⁺ + SO₄⁻ → BaSO₄"
+      ],
+      "answer": "B",
+      "explanation": "One Ba²⁺ ion combines with one SO₄²⁻ ion because their charges are equal and opposite. The Na⁺ and Cl⁻ ions do not take part.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "beb6a61c-c05e-4e1f-80a4-a8f4f7e2759b",
+      "topic": "3.4 Chemical Equation",
+      "question": "Iron rusts according to the equation:\n4Fe + 3O₂ → 2Fe₂O₃\nHow many moles of oxygen are needed to react completely with 0.8 mol of iron?",
+      "choices": [
+        "0.6 mol",
+        "1.2 mol",
+        "0.4 mol",
+        "2.4 mol"
+      ],
+      "answer": "A",
+      "explanation": "4 mol of iron react with 3 mol of oxygen. Moles of oxygen = 0.8 × 3/4 = 0.6 mol.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "61b4061b-335c-4a9e-be2c-03765eece5fe",
+      "topic": "3.4 Chemical Equation",
+      "question": "Copper(II) nitrate decomposes when heated:\n2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂\nWhat is the total volume of gas produced at room conditions when 37.6 g of copper(II) nitrate decomposes completely?\n[Relative atomic mass: N = 14, O = 16, Cu = 64; molar volume = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "12.0 dm³",
+        "4.8 dm³",
+        "2.4 dm³",
+        "9.6 dm³"
+      ],
+      "answer": "A",
+      "explanation": "Moles of Cu(NO₃)₂ = 37.6 ÷ 188 = 0.2 mol. This gives 0.4 mol of NO₂ and 0.1 mol of O₂, a total of 0.5 mol of gas. Volume = 0.5 × 24 = 12.0 dm³.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "4ee6ef7e-26e7-43b0-9ecf-3a96e1c57197",
+      "topic": "3.4 Chemical Equation",
+      "question": "Zinc reacts with excess dilute sulphuric acid:\nZn + H₂SO₄ → ZnSO₄ + H₂\nWhat mass of zinc is needed to produce 600 cm³ of hydrogen at room conditions?\n[Relative atomic mass: Zn = 65; molar volume = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "1.625 g",
+        "3.250 g",
+        "0.813 g",
+        "16.250 g"
+      ],
+      "answer": "A",
+      "explanation": "Moles of H₂ = 0.6 ÷ 24 = 0.025 mol. Moles of Zn = 0.025 mol. Mass = 0.025 × 65 = 1.625 g.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "2fecd96f-3440-418d-b9ff-f737649915bc",
+      "topic": "3.4 Chemical Equation",
+      "question": "Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g)\nWhich information is NOT given by this chemical equation?",
+      "choices": [
+        "How fast the reaction takes place",
+        "The mole ratio of the reactants",
+        "The products of the reaction",
+        "The physical state of each substance"
+      ],
+      "answer": "A",
+      "explanation": "An equation shows the reactants, the products, their physical states and the mole ratios. It does not show the rate of the reaction.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "2fecd96f-3440-418d-b9ff-f737649915bc",
+      "topic": "3.4 Chemical Equation",
+      "question": "Aluminium reacts with chlorine gas to form aluminium chloride. Which is the balanced chemical equation?",
+      "choices": [
+        "Al + Cl₂ → AlCl₂",
+        "Al + 3Cl → AlCl₃",
+        "2Al + 3Cl₂ → 2AlCl₃",
+        "2Al + Cl₂ → 2AlCl"
+      ],
+      "answer": "C",
+      "explanation": "Aluminium forms Al³⁺, so the chloride is AlCl₃, and chlorine exists as Cl₂ molecules. 2Al + 3Cl₂ → 2AlCl₃ has 2 Al and 6 Cl on each side.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "34287451-d238-4d59-9ea0-b2220626e26b",
+      "topic": "3.4 Chemical Equation",
+      "question": "4.8 g of magnesium burns completely in oxygen to form 8.0 g of magnesium oxide. How many moles of oxygen molecules, O₂, reacted?\n[Relative atomic mass: O = 16]",
+      "choices": [
+        "0.40 mol",
+        "0.05 mol",
+        "0.10 mol",
+        "0.20 mol"
+      ],
+      "answer": "C",
+      "explanation": "Mass of oxygen = 8.0 − 4.8 = 3.2 g. Moles of O₂ = 3.2 ÷ 32 = 0.10 mol.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "243de8bb-1111-42c4-8f2e-6b725c7f056b",
+      "topic": "3.4 Chemical Equation",
+      "question": "A car airbag is inflated by nitrogen from the decomposition of sodium azide:\n2NaN₃ → 2Na + 3N₂\nWhat volume of nitrogen is produced at room conditions from 13 g of sodium azide?\n[Relative atomic mass: N = 14, Na = 23; molar volume = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "7.2 dm³",
+        "14.4 dm³",
+        "3.2 dm³",
+        "4.8 dm³"
+      ],
+      "answer": "A",
+      "explanation": "Moles of NaN₃ = 13 ÷ 65 = 0.2 mol. Moles of N₂ = 0.2 × 3/2 = 0.3 mol. Volume = 0.3 × 24 = 7.2 dm³.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "ae7d199b-adf5-4009-894d-5fec1cd61d9c",
+      "topic": "3.4 Chemical Equation",
+      "question": "An antacid tablet contains 0.58 g of magnesium hydroxide, which neutralises stomach acid:\nMg(OH)₂ + 2HCl → MgCl₂ + 2H₂O\nHow many moles of hydrochloric acid can the tablet neutralise?\n[Relative atomic mass: H = 1, O = 16, Mg = 24]",
+      "choices": [
+        "0.005 mol",
+        "0.01 mol",
+        "0.04 mol",
+        "0.02 mol"
+      ],
+      "answer": "D",
+      "explanation": "Moles of Mg(OH)₂ = 0.58 ÷ 58 = 0.01 mol. Moles of HCl = 0.01 × 2 = 0.02 mol.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "b823f04e-07ab-40f9-9625-fcef10c233af",
+      "topic": "3.4 Chemical Equation",
+      "question": "Green plants make glucose by photosynthesis:\n6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂\nWhat mass of glucose is made from 0.3 mol of carbon dioxide?\n[Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "30 g",
+        "54 g",
+        "18 g",
+        "9 g"
+      ],
+      "answer": "D",
+      "explanation": "Moles of glucose = 0.3 ÷ 6 = 0.05 mol. Molar mass of glucose = 180 g mol⁻¹. Mass = 0.05 × 180 = 9 g.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "ae7d199b-adf5-4009-894d-5fec1cd61d9c",
+      "topic": "3.4 Chemical Equation",
+      "question": "Aluminium reacts with iron(III) oxide to produce molten iron for welding railway tracks:\n2Al + Fe₂O₃ → Al₂O₃ + 2Fe\nWhat mass of aluminium is needed to react completely with 16 g of iron(III) oxide?\n[Relative atomic mass: O = 16, Al = 27, Fe = 56]",
+      "choices": [
+        "10.8 g",
+        "2.7 g",
+        "5.4 g",
+        "8.1 g"
+      ],
+      "answer": "C",
+      "explanation": "Moles of Fe₂O₃ = 16 ÷ 160 = 0.1 mol. Moles of Al = 0.1 × 2 = 0.2 mol. Mass = 0.2 × 27 = 5.4 g.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "8afcb816-6969-4cbf-8201-b06e6999f4b1",
+      "topic": "3.4 Chemical Equation",
+      "question": "Which equation shows the correct state symbols for the reaction between solid calcium carbonate and dilute hydrochloric acid?",
+      "choices": [
+        "CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(g) + CO₂(l)",
+        "CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)",
+        "CaCO₃(aq) + 2HCl(aq) → CaCl₂(aq) + H₂O(aq) + CO₂(g)",
+        "CaCO₃(s) + 2HCl(l) → CaCl₂(s) + H₂O(l) + CO₂(g)"
+      ],
+      "answer": "B",
+      "explanation": "Calcium carbonate is a solid (s), the acid and calcium chloride are dissolved in water (aq), water is a liquid (l) and carbon dioxide is a gas (g).",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "c43ffb94-7462-4b32-abac-81e3b5a5bab7",
+      "topic": "3.4 Chemical Equation",
+      "question": "The diagram shows the symbols of atoms A and E. What mass of A combines completely with 4.8 g of E?",
+      "choices": [
+        "2.7 g",
+        "5.4 g",
+        "8.1 g",
+        "10.8 g"
+      ],
+      "answer": "B",
+      "explanation": "The compound is A₂E₃. Moles of E = 4.8 ÷ 16 = 0.3 mol, so moles of A = 0.3 × 2/3 = 0.2 mol. Mass of A = 0.2 × 27 = 5.4 g.",
+      "diagram": true
+    },
+    {
+      "id": "153",
+      "source": "0f75c9b7-8d04-4675-9db0-6554c69346ee",
+      "topic": "3.4 Chemical Equation",
+      "question": "The diagram shows the structural formula of compound X. X burns completely in excess oxygen to form carbon dioxide and water. What mass of carbon dioxide is formed from 0.1 mol of X?\n[Relative atomic mass: C = 12, O = 16]",
+      "choices": [
+        "4.4 g",
+        "52.8 g",
+        "26.4 g",
+        "13.2 g"
+      ],
+      "answer": "C",
+      "explanation": "X is C₆H₁₂: C₆H₁₂ + 9O₂ → 6CO₂ + 6H₂O. Moles of CO₂ = 0.1 × 6 = 0.6 mol. Mass = 0.6 × 44 = 26.4 g.",
+      "diagram": true
     }
   ]
 }
