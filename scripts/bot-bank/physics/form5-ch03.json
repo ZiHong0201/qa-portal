@@ -406,6 +406,1506 @@
       "answer": "A",
       "explanation": "Charge is measured in coulombs. One coulomb is the charge carried by a current of 1 A in 1 s.",
       "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "01cce9a7-ad46-46d3-9093-a834818648d6",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows a 12 V battery, an ammeter, a 6 Ω resistor and a switch connected across a 2 Ω and a 4 Ω resistor. Ignore the internal resistance of the battery.\n\nWhat is the ammeter reading when the switch is open?",
+      "choices": [
+        "1.64 A",
+        "1.00 A",
+        "2.00 A",
+        "9.00 A"
+      ],
+      "answer": "A",
+      "explanation": "Switch open: 2 Ω ∥ 4 Ω = 1.33 Ω, total = 6 + 1.33 = 7.33 Ω. I = 12/7.33 = 1.64 A.",
+      "diagram": true
+    },
+    {
+      "id": "29",
+      "source": "01cce9a7-ad46-46d3-9093-a834818648d6",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows a 12 V battery, an ammeter, a 6 Ω resistor and a switch connected across a 2 Ω and a 4 Ω resistor. Ignore the internal resistance of the battery.\n\nWhat is the potential difference across the 6 Ω resistor when the switch is closed?",
+      "choices": [
+        "9.8 V",
+        "6.0 V",
+        "12.0 V",
+        "2.2 V"
+      ],
+      "answer": "C",
+      "explanation": "The closed switch short-circuits the 2 Ω and 4 Ω resistors, so the whole 12 V is across the 6 Ω resistor.",
+      "diagram": true
+    },
+    {
+      "id": "30",
+      "source": "a430e823-d61d-41af-a32a-5aff7eee8ab4",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "The diagram shows a graph of potential difference, V, against current, I, for a cell.\n\nWhat is the electromotive force of the cell?",
+      "choices": [
+        "1.20 V",
+        "1.47 V",
+        "1.33 V",
+        "1.60 V"
+      ],
+      "answer": "B",
+      "explanation": "r = (1.2 − 0.4)/(0.80 − 0.20) = 1.33 Ω. E = V + Ir = 1.2 + (0.20 × 1.33) = 1.47 V.",
+      "diagram": true
+    },
+    {
+      "id": "31",
+      "source": "a430e823-d61d-41af-a32a-5aff7eee8ab4",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "The diagram shows a graph of potential difference, V, against current, I, for a cell.\n\nWhat is the potential difference across the cell when the current is 0.50 A?",
+      "choices": [
+        "0.80 V",
+        "0.60 V",
+        "0.67 V",
+        "1.00 V"
+      ],
+      "answer": "A",
+      "explanation": "The line falls 0.8 V over 0.60 A, which is 0.4 V for every 0.30 A. At 0.50 A: V = 1.2 − 0.4 = 0.80 V.",
+      "diagram": true
+    },
+    {
+      "id": "32",
+      "source": "e7fd31c7-d544-4821-bac6-24bf42429a86",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows the label on the box of an LED bulb.\n\nWhat is the current through the bulb when it works normally?",
+      "choices": [
+        "0.067 A",
+        "0.15 A",
+        "6.7 A",
+        "15 A"
+      ],
+      "answer": "A",
+      "explanation": "I = P/V = 16/240 = 0.067 A.",
+      "diagram": true
+    },
+    {
+      "id": "33",
+      "source": "e7fd31c7-d544-4821-bac6-24bf42429a86",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows the label on the box of an LED bulb.\n\nThe bulb is switched on for 5 hours a day. What is the cost of using it for 30 days if electricity costs RM0.30 per unit?",
+      "choices": [
+        "RM2.40",
+        "RM7.20",
+        "RM0.72",
+        "RM72.00"
+      ],
+      "answer": "C",
+      "explanation": "E = 0.016 kW × 5 h × 30 = 2.4 kWh. Cost = 2.4 × RM0.30 = RM0.72.",
+      "diagram": true
+    },
+    {
+      "id": "34",
+      "source": "214d5135-a438-4374-a512-0181950e733f",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows a toaster and its rating label.\n\nWhat is the current through the toaster when it works normally?",
+      "choices": [
+        "0.12 A",
+        "8.33 A",
+        "4.17 A",
+        "28.8 A"
+      ],
+      "answer": "B",
+      "explanation": "I = P/V = 2000/240 = 8.33 A.",
+      "diagram": true
+    },
+    {
+      "id": "35",
+      "source": "214d5135-a438-4374-a512-0181950e733f",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows a toaster and its rating label.\n\nHow much electrical energy does the toaster use in 3 minutes?",
+      "choices": [
+        "3.6 × 10⁵ J",
+        "6.0 × 10³ J",
+        "4.3 × 10⁴ J",
+        "1.2 × 10⁵ J"
+      ],
+      "answer": "A",
+      "explanation": "E = Pt = 2000 × (3 × 60) = 360 000 J = 3.6 × 10⁵ J.",
+      "diagram": true
+    },
+    {
+      "id": "36",
+      "source": "214d5135-a438-4374-a512-0181950e733f",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows a toaster and its rating label.\n\nWhich fuse is the most suitable for the plug of this toaster?",
+      "choices": [
+        "3 A",
+        "5 A",
+        "10 A",
+        "30 A"
+      ],
+      "answer": "C",
+      "explanation": "The normal current is 2000/240 = 8.33 A. The fuse rating should be slightly higher than this, so 10 A is suitable.",
+      "diagram": true
+    },
+    {
+      "id": "37",
+      "source": "474c463b-c7c0-4bb2-ae59-436647d8615b",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows three electrical appliances and their power.\n\nAll three are connected to a 240 V supply and switched on at the same time. What is the total current drawn?",
+      "choices": [
+        "3.1 A",
+        "6.0 A",
+        "9.2 A",
+        "15.2 A"
+      ],
+      "answer": "D",
+      "explanation": "Total power = 750 + 700 + 2200 = 3650 W. I = P/V = 3650/240 = 15.2 A.",
+      "diagram": true
+    },
+    {
+      "id": "38",
+      "source": "474c463b-c7c0-4bb2-ae59-436647d8615b",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows three electrical appliances and their power. All three work on the same 240 V supply.\n\nWhich appliance has the lowest resistance?",
+      "choices": [
+        "The air fryer, because its power is the highest",
+        "The rice cooker, because its power is the lowest",
+        "The toaster, because its power is in the middle",
+        "They are equal, because the voltage is the same"
+      ],
+      "answer": "A",
+      "explanation": "R = V²/P. At the same voltage, the appliance with the highest power has the lowest resistance.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "474c463b-c7c0-4bb2-ae59-436647d8615b",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows three electrical appliances and their power.\n\nThe air fryer is used for 30 minutes a day. What is the cost of using it for 30 days if electricity costs RM0.40 per unit?",
+      "choices": [
+        "RM1.32",
+        "RM26.40",
+        "RM13.20",
+        "RM33.00"
+      ],
+      "answer": "C",
+      "explanation": "E = 2.2 kW × 0.5 h × 30 = 33 kWh. Cost = 33 × RM0.40 = RM13.20.",
+      "diagram": true
+    },
+    {
+      "id": "40",
+      "source": "afd97b72-563f-42de-a163-a2fb604bd762",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "The diagram shows a 10 Ω resistor connected to a 6 V battery. Ignore the internal resistance of the battery.\n\nHow much charge flows through the resistor in 2 minutes?",
+      "choices": [
+        "1.2 C",
+        "12 C",
+        "720 C",
+        "72 C"
+      ],
+      "answer": "D",
+      "explanation": "I = V/R = 6/10 = 0.6 A. Q = It = 0.6 × 120 = 72 C.",
+      "diagram": true
+    },
+    {
+      "id": "41",
+      "source": "afd97b72-563f-42de-a163-a2fb604bd762",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows a 10 Ω resistor connected to a 6 V battery. Ignore the internal resistance of the battery.\n\nWhat is the power dissipated in the resistor?",
+      "choices": [
+        "3.6 W",
+        "0.6 W",
+        "60 W",
+        "360 W"
+      ],
+      "answer": "A",
+      "explanation": "P = V²/R = 6²/10 = 3.6 W.",
+      "diagram": true
+    },
+    {
+      "id": "42",
+      "source": "46a84197-c917-4309-a5dd-7eea16e80372",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows two cells connected to a 6.0 Ω resistor and a 12.0 Ω resistor.\n\nWhat is the effective resistance of the two resistors?",
+      "choices": [
+        "4.0 Ω",
+        "6.0 Ω",
+        "9.0 Ω",
+        "18.0 Ω"
+      ],
+      "answer": "A",
+      "explanation": "The resistors are in parallel: 1/R = 1/6 + 1/12 = 3/12, so R = 4.0 Ω.",
+      "diagram": true
+    },
+    {
+      "id": "43",
+      "source": "46a84197-c917-4309-a5dd-7eea16e80372",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "The diagram shows two identical cells, each of e.m.f. 6.0 V and internal resistance 2.0 Ω, connected to two resistors.\n\nWhat are the effective e.m.f. and the effective internal resistance of the two cells?",
+      "choices": [
+        "12.0 V and 4.0 Ω",
+        "6.0 V and 4.0 Ω",
+        "12.0 V and 1.0 Ω",
+        "6.0 V and 1.0 Ω"
+      ],
+      "answer": "D",
+      "explanation": "Identical cells in parallel: the e.m.f. stays at 6.0 V and the internal resistance is 2.0/2 = 1.0 Ω.",
+      "diagram": true
+    },
+    {
+      "id": "44",
+      "source": "46a84197-c917-4309-a5dd-7eea16e80372",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "The diagram shows two identical cells, each of e.m.f. 6.0 V and internal resistance 2.0 Ω, connected to two resistors.\n\nOne of the cells is removed. What is the new ammeter reading?",
+      "choices": [
+        "0.6 A",
+        "1.2 A",
+        "1.0 A",
+        "1.5 A"
+      ],
+      "answer": "C",
+      "explanation": "External resistance = 6 ∥ 12 = 4.0 Ω. With one cell: I = E/(R + r) = 6.0/(4.0 + 2.0) = 1.0 A.",
+      "diagram": true
+    },
+    {
+      "id": "45",
+      "source": "84f1277a-1bde-45ed-bcee-42792a9f5c2b",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows an electricity tariff.\n\nA family uses 350 units of electricity in a month. What is the cost?",
+      "choices": [
+        "RM39.00",
+        "RM77.00",
+        "RM91.00",
+        "RM83.00"
+      ],
+      "answer": "D",
+      "explanation": "First 200 units: 200 × RM0.22 = RM44.00. Next 150 units: 150 × RM0.26 = RM39.00. Total = RM83.00.",
+      "diagram": true
+    },
+    {
+      "id": "46",
+      "source": "84f1277a-1bde-45ed-bcee-42792a9f5c2b",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows an electricity tariff.\n\nA shop pays RM70.00 for the electricity it used in a month. How many units did it use?",
+      "choices": [
+        "250 units",
+        "269 units",
+        "300 units",
+        "318 units"
+      ],
+      "answer": "C",
+      "explanation": "First 200 units cost RM44.00. The other RM26.00 buys 26.00/0.26 = 100 units. Total = 300 units.",
+      "diagram": true
+    },
+    {
+      "id": "47",
+      "source": "84f1277a-1bde-45ed-bcee-42792a9f5c2b",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows an electricity tariff.\n\nA house has already used 200 units this month. A 75 W fan is then used for 8 hours a day for 30 days. What is the extra cost of using the fan?",
+      "choices": [
+        "RM3.96",
+        "RM18.00",
+        "RM4.68",
+        "RM46.80"
+      ],
+      "answer": "C",
+      "explanation": "E = 0.075 kW × 8 h × 30 = 18 kWh. These units are charged at RM0.26: 18 × 0.26 = RM4.68.",
+      "diagram": true
+    },
+    {
+      "id": "48",
+      "source": "62d35ada-8f3c-4090-ac55-bb5082116748",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows three 4 Ω resistors, a switch and an ammeter connected to a 6 V battery. Ignore the internal resistance of the battery.\n\nWhat is the ammeter reading when the switch is open?",
+      "choices": [
+        "0.5 A",
+        "1.5 A",
+        "1.0 A",
+        "3.0 A"
+      ],
+      "answer": "C",
+      "explanation": "Switch open: 4 Ω in series with (4 Ω ∥ 4 Ω = 2 Ω), total 6 Ω. I = 6/6 = 1.0 A.",
+      "diagram": true
+    },
+    {
+      "id": "49",
+      "source": "62d35ada-8f3c-4090-ac55-bb5082116748",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows three 4 Ω resistors, a switch and an ammeter connected to a 6 V battery. Ignore the internal resistance of the battery.\n\nThe switch is closed. What is the current through each of the two resistors on the right?",
+      "choices": [
+        "0.75 A",
+        "3.0 A",
+        "6.0 A",
+        "1.5 A"
+      ],
+      "answer": "D",
+      "explanation": "The closed switch bypasses the left resistor, so each right-hand resistor has 6 V across it: I = 6/4 = 1.5 A.",
+      "diagram": true
+    },
+    {
+      "id": "50",
+      "source": "62d35ada-8f3c-4090-ac55-bb5082116748",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows three 4 Ω resistors, a switch and an ammeter connected to a 6 V battery.\n\nWhat happens to the ammeter reading when the switch is closed?",
+      "choices": [
+        "It falls, because the switch adds another current path",
+        "It stays the same, because the battery is still 6 V",
+        "It rises, because the switch bypasses one 4 Ω resistor",
+        "It falls to zero, because the battery is short-circuited"
+      ],
+      "answer": "C",
+      "explanation": "The closed switch short-circuits the left 4 Ω resistor, so the total resistance falls from 6 Ω to 2 Ω and the current rises.",
+      "diagram": true
+    },
+    {
+      "id": "51",
+      "source": "91633dd5-2509-4958-8a3f-7b761601e9e5",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "The diagram shows a battery of e.m.f. 4.5 V connected to an 8 Ω resistor. The ammeter reads 0.5 A.\n\nWhat is the potential difference across the terminals of the battery?",
+      "choices": [
+        "4.0 V",
+        "0.5 V",
+        "3.6 V",
+        "4.5 V"
+      ],
+      "answer": "A",
+      "explanation": "Terminal p.d. = p.d. across the resistor = IR = 0.5 × 8 = 4.0 V. The other 0.5 V is lost across the internal resistance.",
+      "diagram": true
+    },
+    {
+      "id": "52",
+      "source": "91633dd5-2509-4958-8a3f-7b761601e9e5",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows a battery of e.m.f. 4.5 V connected to an 8 Ω resistor. The ammeter reads 0.5 A.\n\nHow much energy is dissipated in the 8 Ω resistor in 2 minutes?",
+      "choices": [
+        "240 J",
+        "30 J",
+        "270 J",
+        "480 J"
+      ],
+      "answer": "A",
+      "explanation": "E = I²Rt = 0.5² × 8 × 120 = 240 J. (270 J is the total energy supplied by the battery.)",
+      "diagram": true
+    },
+    {
+      "id": "53",
+      "source": "91633dd5-2509-4958-8a3f-7b761601e9e5",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "The diagram shows a battery of e.m.f. 4.5 V connected to an 8 Ω resistor. The ammeter reads 0.5 A.\n\nThe 8 Ω resistor is replaced by a 2 Ω resistor. What is the new ammeter reading?",
+      "choices": [
+        "0.5 A",
+        "2.0 A",
+        "1.5 A",
+        "2.25 A"
+      ],
+      "answer": "C",
+      "explanation": "First r = E/I − R = 4.5/0.5 − 8 = 1 Ω. Then I = E/(R + r) = 4.5/(2 + 1) = 1.5 A.",
+      "diagram": true
+    },
+    {
+      "id": "54",
+      "source": "6435ebca-a739-462c-af00-ca83c814251d",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows three resistors connected in series, with voltmeters V₁, V₂ and V₃ across them.\n\nWhich comparison of the voltmeter readings is correct?",
+      "choices": [
+        "V₁ = V₂ = V₃",
+        "V₁ = V₂ < V₃",
+        "V₁ = V₂ > V₃",
+        "V₁ > V₂ > V₃"
+      ],
+      "answer": "C",
+      "explanation": "The same current flows through all three. V = IR, so the two 4 Ω resistors have equal p.d. and the 1 Ω resistor has the smallest.",
+      "diagram": true
+    },
+    {
+      "id": "55",
+      "source": "6435ebca-a739-462c-af00-ca83c814251d",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows three resistors connected in series to a cell.\n\nAmmeter A reads 0.4 A. What is the reading of voltmeter V, which is connected across the cell?",
+      "choices": [
+        "0.4 V",
+        "1.6 V",
+        "22.5 V",
+        "3.6 V"
+      ],
+      "answer": "D",
+      "explanation": "Total resistance = 4 + 4 + 1 = 9 Ω. V = IR = 0.4 × 9 = 3.6 V.",
+      "diagram": true
+    },
+    {
+      "id": "56",
+      "source": "b682e18d-8fd2-42b3-b5c2-6a0b6ff883f0",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows three identical resistors connected to a 1.5 V cell. Each resistor is 3 Ω. Ignore the internal resistance of the cell.\n\nWhat is the reading of ammeter A₁?",
+      "choices": [
+        "0.25 A",
+        "0.75 A",
+        "0.50 A",
+        "1.50 A"
+      ],
+      "answer": "B",
+      "explanation": "A₂ branch: 1.5/3 = 0.50 A. A₃ branch (two resistors in series): 1.5/6 = 0.25 A. A₁ = 0.50 + 0.25 = 0.75 A.",
+      "diagram": true
+    },
+    {
+      "id": "57",
+      "source": "1d32e057-b1b3-4a62-8c28-05d55fb60c24",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows a bulb, a 5 Ω resistor and a 10 Ω resistor connected to a 9 V battery. The ammeter reads 1.5 A when switch S is open. Ignore the internal resistance of the battery.\n\nWhat is the resistance of the bulb?",
+      "choices": [
+        "3.5 Ω",
+        "5.0 Ω",
+        "6.0 Ω",
+        "1.0 Ω"
+      ],
+      "answer": "D",
+      "explanation": "Switch open: total resistance = 9/1.5 = 6 Ω. The bulb is in series with the 5 Ω resistor, so its resistance is 6 − 5 = 1.0 Ω.",
+      "diagram": true
+    },
+    {
+      "id": "58",
+      "source": "1d32e057-b1b3-4a62-8c28-05d55fb60c24",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows a bulb, a 5 Ω resistor and a 10 Ω resistor connected to a 9 V battery.\n\nWhat happens to the bulb when switch S is closed?",
+      "choices": [
+        "It gets dimmer, because the current is now shared",
+        "It stays the same, because the battery is unchanged",
+        "It goes out, because the 10 Ω resistor bypasses it",
+        "It gets brighter, because the total resistance falls"
+      ],
+      "answer": "D",
+      "explanation": "Closing S puts the 10 Ω resistor in parallel with the 5 Ω resistor. The total resistance falls, so more current flows through the bulb.",
+      "diagram": true
+    },
+    {
+      "id": "59",
+      "source": "a7478bb3-4e8b-4d37-b922-d35a7903fbbb",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows three identical bulbs, X, Y and Z, connected to a battery.\n\nWhich statement about their brightness is correct?",
+      "choices": [
+        "Y and Z are the brightest; X is dimmer",
+        "X is the brightest; Y and Z are equally dim",
+        "X, Y and Z are all equally bright",
+        "Z is the brightest; X and Y are equally dim"
+      ],
+      "answer": "B",
+      "explanation": "X has the full battery voltage across it. Y and Z are in series on the other branch, so each gets only half the voltage.",
+      "diagram": true
+    },
+    {
+      "id": "60",
+      "source": "a7478bb3-4e8b-4d37-b922-d35a7903fbbb",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows three identical bulbs, X, Y and Z, connected to a battery.\n\nThe filament of bulb Y breaks. What happens to bulbs X and Z?",
+      "choices": [
+        "X goes out and Z stays lit",
+        "X stays lit and Z goes out",
+        "X and Z both go out",
+        "X and Z both stay lit"
+      ],
+      "answer": "B",
+      "explanation": "Z is in series with Y, so its branch is broken. X is on a separate parallel branch and still has a complete circuit.",
+      "diagram": true
+    },
+    {
+      "id": "61",
+      "source": "bf9d4629-15cf-45d0-8db1-31caa66f3172",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "The diagram shows two identical dry cells connected in series to a bulb and an ammeter. Each cell has an e.m.f. of 1.5 V and an internal resistance of 0.25 Ω. The bulb has a resistance of 5.5 Ω.\n\nWhat is the ammeter reading?",
+      "choices": [
+        "0.25 A",
+        "0.26 A",
+        "0.50 A",
+        "0.55 A"
+      ],
+      "answer": "C",
+      "explanation": "I = E/(R + r) = (1.5 + 1.5)/(5.5 + 0.25 + 0.25) = 3.0/6.0 = 0.50 A.",
+      "diagram": true
+    },
+    {
+      "id": "62",
+      "source": "15211ef7-9b7e-43d9-8887-db8a683dbdfd",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The diagram shows an electric kettle and its rating.\n\nHow long does the kettle take to supply 6.0 × 10⁵ J of heat?",
+      "choices": [
+        "3 minutes",
+        "42 minutes",
+        "300 minutes",
+        "5 minutes"
+      ],
+      "answer": "D",
+      "explanation": "t = E/P = (6.0 × 10⁵)/2000 = 300 s = 5 minutes.",
+      "diagram": true
+    },
+    {
+      "id": "63",
+      "source": "53856548-2ed9-49dc-94b9-edfeb627bf24",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows three identical bulbs, P, Q and R, connected in series to a 3 V battery. Ignore the internal resistance of the battery.\n\nWhat is the potential difference across bulb Q?",
+      "choices": [
+        "1.5 V",
+        "3.0 V",
+        "9.0 V",
+        "1.0 V"
+      ],
+      "answer": "D",
+      "explanation": "In series the 3 V is shared equally among three identical bulbs: 3/3 = 1.0 V each.",
+      "diagram": true
+    },
+    {
+      "id": "64",
+      "source": "53856548-2ed9-49dc-94b9-edfeb627bf24",
+      "topic": "3.2 Resistance",
+      "question": "The diagram shows three identical bulbs, P, Q and R, connected in series to a 3 V battery.\n\nThe filament of bulb Q breaks. What happens to bulbs P and R?",
+      "choices": [
+        "Both get brighter",
+        "Both stay the same",
+        "Both go out",
+        "Only R goes out"
+      ],
+      "answer": "C",
+      "explanation": "A series circuit has only one path. When Q breaks the circuit is open, so no current flows through P or R.",
+      "diagram": true
+    },
+    {
+      "id": "65",
+      "source": "6ad09509-ae4d-4e6f-b362-4fe5061baf60",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "The diagram shows the electric field lines for a pair of charged particles, Q₁ and Q₂.\n\nA small positive charge is placed midway between Q₁ and Q₂ and released. Which way does it move?",
+      "choices": [
+        "Towards Q₁",
+        "It does not move",
+        "Towards Q₂",
+        "At right angles to the lines"
+      ],
+      "answer": "C",
+      "explanation": "Field lines show the direction of the force on a positive charge. They point from Q₁ to Q₂, so it moves towards Q₂.",
+      "diagram": true
+    },
+    {
+      "id": "66",
+      "source": "6f84a794-732a-4b0f-a029-e5a82770861e",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "The diagram shows a bird standing on a high-voltage cable with its feet at R and S.\n\nWhy does the bird not get an electric shock?",
+      "choices": [
+        "The cable carries no current while the bird is on it",
+        "The potential difference between R and S is very small",
+        "The resistance of the cable between R and S is very large",
+        "The current in the cable flows only on the far side of S"
+      ],
+      "answer": "B",
+      "explanation": "R and S are close together on a low-resistance cable, so there is almost no potential difference across the bird and almost no current through it.",
+      "diagram": true
+    },
+    {
+      "id": "67",
+      "source": "6c79eae0-1dc3-40ac-b07c-743c9b3ba58f",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "The diagram shows a lighted candle between two metal plates, P and Q, connected to an E.H.T. supply.\n\nWhen the supply is switched on, which ions in the flame move towards each plate?",
+      "choices": [
+        "P: negative ions | Q: positive ions",
+        "P: positive ions | Q: negative ions",
+        "P: positive ions | Q: positive ions",
+        "P: negative ions | Q: negative ions"
+      ],
+      "answer": "A",
+      "explanation": "P is joined to the positive terminal, so it attracts negative ions. Q is negative, so it attracts positive ions.",
+      "diagram": true
+    },
+    {
+      "id": "68",
+      "source": "a2b60359-a05d-4dfc-a291-5c94648ed9fe",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "What is an electric field?",
+      "choices": [
+        "A region where an electric charge experiences a force",
+        "A region where a magnet experiences a magnetic force",
+        "A path along which electric current flows in a wire",
+        "A region where a mass experiences a pull of gravity"
+      ],
+      "answer": "A",
+      "explanation": "An electric field is a region in which an electric charge experiences an electric force.",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "a2b60359-a05d-4dfc-a291-5c94648ed9fe",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "A charge of 2.0 × 10⁻⁶ C experiences a force of 0.06 N at a point in an electric field. What is the electric field strength at that point?",
+      "choices": [
+        "1.2 × 10⁻⁷ N C⁻¹",
+        "3.3 × 10⁻⁵ N C⁻¹",
+        "3.0 × 10² N C⁻¹",
+        "3.0 × 10⁴ N C⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "E = F/q = 0.06/(2.0 × 10⁻⁶) = 3.0 × 10⁴ N C⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "70",
+      "source": "853b16ad-9fbc-4dc1-b077-1a3bc67049e0",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "Two parallel metal plates are 3.0 cm apart. The potential difference between them is 600 V. What is the electric field strength between the plates?",
+      "choices": [
+        "2.0 × 10⁴ V m⁻¹",
+        "1.8 × 10¹ V m⁻¹",
+        "2.0 × 10² V m⁻¹",
+        "1.8 × 10³ V m⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "E = V/d = 600/0.030 = 2.0 × 10⁴ V m⁻¹. Remember to change cm to m.",
+      "diagram": false
+    },
+    {
+      "id": "71",
+      "source": "0ac121e4-ff77-4b40-b1eb-decdb74c3f62",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "Two parallel plates are 1.0 cm apart with a potential difference of 500 V between them. What is the force on a charge of 4.0 × 10⁻⁹ C placed between the plates?",
+      "choices": [
+        "2.0 × 10⁻⁶ N",
+        "2.0 × 10⁻⁴ N",
+        "8.0 × 10⁻¹⁴ N",
+        "1.25 × 10¹³ N"
+      ],
+      "answer": "B",
+      "explanation": "E = V/d = 500/0.010 = 5.0 × 10⁴ V m⁻¹. F = qE = 4.0 × 10⁻⁹ × 5.0 × 10⁴ = 2.0 × 10⁻⁴ N.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "97a8bff5-e3a6-4317-ab43-7f400741faf2",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "A light metal-coated ball hangs on a nylon thread between two plates connected to an E.H.T. supply. The ball is made to touch the positive plate. What happens next?",
+      "choices": [
+        "It becomes positive and is pushed to the negative plate",
+        "It becomes negative and is pushed to the negative plate",
+        "It becomes positive and stays on the positive plate",
+        "It becomes neutral and hangs still between the plates"
+      ],
+      "answer": "A",
+      "explanation": "On touching the positive plate the ball loses electrons and becomes positive. Like charges repel, so it is pushed towards the negative plate.",
+      "diagram": false
+    },
+    {
+      "id": "73",
+      "source": "6159892c-3027-4719-b5ff-4fa8005b7f8f",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "A metal-coated ball swings back and forth between two charged parallel plates. Which change makes the ball swing more slowly?",
+      "choices": [
+        "Moving the plates closer together",
+        "Moving the plates further apart",
+        "Raising the voltage of the supply",
+        "Using a lighter ball of equal size"
+      ],
+      "answer": "B",
+      "explanation": "E = V/d. A larger plate separation gives a weaker field and a smaller force on the ball, so it moves more slowly.",
+      "diagram": false
+    },
+    {
+      "id": "74",
+      "source": "35cd7a99-2f60-44de-b838-604c1e030770",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "A current of 0.8 A flows in a wire for 4.0 s. How many electrons pass a point in the wire? [Charge of an electron = 1.6 × 10⁻¹⁹ C]",
+      "choices": [
+        "5.0 × 10¹⁸",
+        "2.0 × 10¹⁸",
+        "5.1 × 10⁻¹⁹",
+        "2.0 × 10¹⁹"
+      ],
+      "answer": "D",
+      "explanation": "Q = It = 0.8 × 4.0 = 3.2 C. n = Q/e = 3.2/(1.6 × 10⁻¹⁹) = 2.0 × 10¹⁹ electrons.",
+      "diagram": false
+    },
+    {
+      "id": "75",
+      "source": "4105d2bc-1ced-410b-8260-81305299146c",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "A phone battery is charged with a steady current of 0.5 A. How long does it take for 900 C of charge to flow into the battery?",
+      "choices": [
+        "7.5 minutes",
+        "30 minutes",
+        "15 minutes",
+        "45 minutes"
+      ],
+      "answer": "B",
+      "explanation": "t = Q/I = 900/0.5 = 1800 s = 30 minutes.",
+      "diagram": false
+    },
+    {
+      "id": "76",
+      "source": "63f7f1a9-ef44-4755-a9ea-b0ec56acc42b",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "36 J of work is done to move 3 C of charge from one point to another. What is the potential difference between the two points?",
+      "choices": [
+        "33 V",
+        "39 V",
+        "12 V",
+        "108 V"
+      ],
+      "answer": "C",
+      "explanation": "V = W/Q = 36/3 = 12 V.",
+      "diagram": false
+    },
+    {
+      "id": "77",
+      "source": "ec460b43-9413-4cb7-a992-eb80bf1e1733",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "A charge of 50 C flows through an electric iron connected to a 240 V supply. How much electrical energy is transferred?",
+      "choices": [
+        "1.2 × 10⁴ J",
+        "4.8 J",
+        "2.9 × 10² J",
+        "1.2 × 10³ J"
+      ],
+      "answer": "A",
+      "explanation": "E = VQ = 240 × 50 = 12 000 J = 1.2 × 10⁴ J.",
+      "diagram": false
+    },
+    {
+      "id": "78",
+      "source": "ff170804-17d5-45d6-a592-678bcf82c863",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "Which statement about the electric current in a metal wire is correct?",
+      "choices": [
+        "Conventional current flows the same way as the electrons",
+        "Conventional current flows opposite to the electron flow",
+        "The current is carried by positive ions moving in the wire",
+        "The current gets smaller after it passes each component"
+      ],
+      "answer": "B",
+      "explanation": "Electrons flow from the negative terminal to the positive terminal. Conventional current is taken to flow from positive to negative.",
+      "diagram": false
+    },
+    {
+      "id": "79",
+      "source": "5525e8e0-33ec-4d95-983c-a24f8400b169",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "Which statement about electric field lines is NOT correct?",
+      "choices": [
+        "They start on positive charges and end on negative charges",
+        "They are closer together where the field is stronger",
+        "They show the direction of the force on a positive charge",
+        "Two field lines can cross each other at a point"
+      ],
+      "answer": "D",
+      "explanation": "Field lines never cross: at any point the force on a charge has only one direction.",
+      "diagram": false
+    },
+    {
+      "id": "80",
+      "source": "7a562568-7898-42c7-bbd1-2f8772a1c872",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "Which describes the electric field lines around a single negative point charge?",
+      "choices": [
+        "Straight lines pointing outwards from the charge",
+        "Straight lines pointing inwards to the charge",
+        "Parallel lines pointing from left to right",
+        "Circles drawn around the charge"
+      ],
+      "answer": "B",
+      "explanation": "Field lines show the force on a positive charge, which is attracted to a negative charge, so the lines point radially inwards.",
+      "diagram": false
+    },
+    {
+      "id": "81",
+      "source": "4dac09c9-3303-4c8d-afb1-704fe8233491",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "During a lightning flash, 20 C of charge flows from a cloud to the ground in 4.0 × 10⁻³ s. What is the average current?",
+      "choices": [
+        "8.0 × 10⁻² A",
+        "2.0 × 10⁻⁴ A",
+        "5.0 × 10³ A",
+        "5.0 × 10² A"
+      ],
+      "answer": "C",
+      "explanation": "I = Q/t = 20/(4.0 × 10⁻³) = 5.0 × 10³ A.",
+      "diagram": false
+    },
+    {
+      "id": "82",
+      "source": "35cd7a99-2f60-44de-b838-604c1e030770",
+      "topic": "3.1 Current and Potential Difference",
+      "question": "A student records the total charge that has passed through a lamp: 5 C after 2 s, 10 C after 4 s and 15 C after 6 s. If the current stays the same, how much charge passes in 1 minute?",
+      "choices": [
+        "150 C",
+        "24 C",
+        "60 C",
+        "300 C"
+      ],
+      "answer": "A",
+      "explanation": "I = Q/t = 5/2 = 2.5 A. In 60 s: Q = It = 2.5 × 60 = 150 C.",
+      "diagram": false
+    },
+    {
+      "id": "83",
+      "source": "b3822d41-9e3e-47ae-a36b-db91e46e01fc",
+      "topic": "3.2 Resistance",
+      "question": "Which condition must be met for a conductor to obey Ohm's law?",
+      "choices": [
+        "Its length must keep increasing",
+        "Its temperature must stay constant",
+        "The current must stay constant",
+        "The voltage must stay constant"
+      ],
+      "answer": "B",
+      "explanation": "Ohm's law: the current is directly proportional to the potential difference, provided the temperature and other physical conditions are constant.",
+      "diagram": false
+    },
+    {
+      "id": "84",
+      "source": "b64325c7-8450-4974-a92b-4f195a7ef5cf",
+      "topic": "3.2 Resistance",
+      "question": "What is the SI unit of resistivity?",
+      "choices": [
+        "Ω m",
+        "Ω m⁻¹",
+        "Ω m²",
+        "Ω m⁻²"
+      ],
+      "answer": "A",
+      "explanation": "ρ = RA/l, so its unit is Ω × m²/m = Ω m.",
+      "diagram": false
+    },
+    {
+      "id": "85",
+      "source": "b64325c7-8450-4974-a92b-4f195a7ef5cf",
+      "topic": "3.2 Resistance",
+      "question": "A constantan wire is 2.0 m long and has a cross-sectional area of 2.0 × 10⁻⁷ m². The resistivity of constantan is 4.9 × 10⁻⁷ Ω m. What is the resistance of the wire?",
+      "choices": [
+        "0.049 Ω",
+        "0.49 Ω",
+        "4.9 Ω",
+        "49 Ω"
+      ],
+      "answer": "C",
+      "explanation": "R = ρl/A = (4.9 × 10⁻⁷ × 2.0)/(2.0 × 10⁻⁷) = 4.9 Ω.",
+      "diagram": false
+    },
+    {
+      "id": "86",
+      "source": "d3ae1201-ec23-443e-99e1-7664ea1cc336",
+      "topic": "3.2 Resistance",
+      "question": "A heater needs a nichrome wire of resistance 6.0 Ω. The wire has a cross-sectional area of 5.5 × 10⁻⁷ m² and nichrome has a resistivity of 1.1 × 10⁻⁶ Ω m. What length of wire is needed?",
+      "choices": [
+        "0.33 m",
+        "3.0 m",
+        "1.2 m",
+        "12 m"
+      ],
+      "answer": "B",
+      "explanation": "l = RA/ρ = (6.0 × 5.5 × 10⁻⁷)/(1.1 × 10⁻⁶) = 3.0 m.",
+      "diagram": false
+    },
+    {
+      "id": "87",
+      "source": "2682dd9f-84ed-4b81-88fd-da2504b42669",
+      "topic": "3.2 Resistance",
+      "question": "A wire is replaced by another wire of the same material that has twice the length and twice the cross-sectional area. What happens to the resistance?",
+      "choices": [
+        "It stays the same",
+        "It doubles",
+        "It halves",
+        "It becomes four times larger"
+      ],
+      "answer": "A",
+      "explanation": "R = ρl/A. Doubling l doubles R, and doubling A halves R, so the two changes cancel.",
+      "diagram": false
+    },
+    {
+      "id": "88",
+      "source": "f219e1d4-47c8-4e44-928f-fd02cec9b159",
+      "topic": "3.2 Resistance",
+      "question": "Two wires are made of the same material and have the same length. Wire Y has twice the diameter of wire X. How does the resistance of Y compare with that of X?",
+      "choices": [
+        "It is one half of X",
+        "It is twice that of X",
+        "It is four times that of X",
+        "It is one quarter of X"
+      ],
+      "answer": "D",
+      "explanation": "Twice the diameter gives four times the cross-sectional area (A = πd²/4). R is inversely proportional to A, so R is one quarter.",
+      "diagram": false
+    },
+    {
+      "id": "89",
+      "source": "3f4fdf3a-9841-4f2e-af57-cd706a323771",
+      "topic": "3.2 Resistance",
+      "question": "A student investigates how the length of a constantan wire affects its resistance. Which variables must be kept constant?",
+      "choices": [
+        "The length and the resistance of the wire",
+        "The diameter and the material of the wire",
+        "The length of the wire and the voltmeter reading",
+        "The resistance of the wire and the ammeter reading"
+      ],
+      "answer": "B",
+      "explanation": "Only the length is changed. The thickness (diameter), material and temperature of the wire are kept the same.",
+      "diagram": false
+    },
+    {
+      "id": "90",
+      "source": "3f4fdf3a-9841-4f2e-af57-cd706a323771",
+      "topic": "3.2 Resistance",
+      "question": "A student measures the resistance of different lengths of the same wire: 20 cm gives 1.2 Ω, 40 cm gives 2.4 Ω and 60 cm gives 3.6 Ω. What is the resistance of 90 cm of this wire?",
+      "choices": [
+        "4.8 Ω",
+        "6.0 Ω",
+        "5.4 Ω",
+        "7.2 Ω"
+      ],
+      "answer": "C",
+      "explanation": "R is directly proportional to length: 0.06 Ω per cm. For 90 cm: 90 × 0.06 = 5.4 Ω.",
+      "diagram": false
+    },
+    {
+      "id": "91",
+      "source": "d3ae1201-ec23-443e-99e1-7664ea1cc336",
+      "topic": "3.2 Resistance",
+      "question": "Why is nichrome used for the heating element of an electric iron?",
+      "choices": [
+        "It has a low resistivity and a high melting point",
+        "It has a high resistivity and a high melting point",
+        "It has a high resistivity and a low melting point",
+        "It has a low resistivity and a low melting point"
+      ],
+      "answer": "B",
+      "explanation": "High resistivity gives a high resistance in a short wire so it heats up, and a high melting point stops it melting.",
+      "diagram": false
+    },
+    {
+      "id": "92",
+      "source": "fc0e85d7-c312-478b-8d58-609829bac265",
+      "topic": "3.2 Resistance",
+      "question": "Why is copper used for the connecting wires in house wiring?",
+      "choices": [
+        "Its high resistivity keeps the current small and safe",
+        "Its high melting point lets it glow without melting",
+        "Its low resistivity makes the supply voltage higher",
+        "Its low resistivity means little energy is lost as heat"
+      ],
+      "answer": "D",
+      "explanation": "Copper has a very low resistivity, so the wires have a low resistance and waste little energy as heat.",
+      "diagram": false
+    },
+    {
+      "id": "93",
+      "source": "e3cccfdf-5dce-45a7-8f62-fa06c0d5590f",
+      "topic": "3.2 Resistance",
+      "question": "What is the critical temperature of a superconductor?",
+      "choices": [
+        "The temperature above which its resistance is zero",
+        "The temperature above which it melts into a liquid",
+        "The temperature below which its resistance is zero",
+        "The temperature below which it stops conducting"
+      ],
+      "answer": "C",
+      "explanation": "A superconductor loses all its resistance when it is cooled below its critical temperature.",
+      "diagram": false
+    },
+    {
+      "id": "94",
+      "source": "f70522a5-26a0-4abc-a2a2-d312f6b42682",
+      "topic": "3.2 Resistance",
+      "question": "A 10 Ω resistor and a 15 Ω resistor are connected in parallel. Which single resistor can replace them without changing the current from the supply?",
+      "choices": [
+        "6 Ω",
+        "5 Ω",
+        "12.5 Ω",
+        "25 Ω"
+      ],
+      "answer": "A",
+      "explanation": "1/R = 1/10 + 1/15 = 5/30, so R = 6 Ω.",
+      "diagram": false
+    },
+    {
+      "id": "95",
+      "source": "f70522a5-26a0-4abc-a2a2-d312f6b42682",
+      "topic": "3.2 Resistance",
+      "question": "A 4 Ω resistor is connected in series with a parallel pair of 6 Ω and 3 Ω resistors across a 12 V supply of negligible internal resistance. What is the current through the 3 Ω resistor?",
+      "choices": [
+        "0.67 A",
+        "1.33 A",
+        "2.00 A",
+        "4.00 A"
+      ],
+      "answer": "B",
+      "explanation": "6 Ω ∥ 3 Ω = 2 Ω, total = 6 Ω, I = 12/6 = 2 A. P.d. across the pair = 2 × 2 = 4 V, so I in 3 Ω = 4/3 = 1.33 A.",
+      "diagram": false
+    },
+    {
+      "id": "96",
+      "source": "25c4c08d-a461-4320-937c-5e86cc67ff45",
+      "topic": "3.2 Resistance",
+      "question": "Three resistors of different resistance are connected in parallel to a cell. Which statement is correct?",
+      "choices": [
+        "The potential difference across each resistor is the same",
+        "The current through each of the three resistors is the same",
+        "The largest resistor carries the largest share of current",
+        "The effective resistance is larger than the largest resistor"
+      ],
+      "answer": "A",
+      "explanation": "In parallel, every branch has the same potential difference. The current is larger in the smaller resistor, and the effective resistance is smaller than the smallest resistor.",
+      "diagram": false
+    },
+    {
+      "id": "97",
+      "source": "7ac7d289-df70-4799-a6fb-ea673ecd5be8",
+      "topic": "3.2 Resistance",
+      "question": "Why are the lamps and sockets in a house connected in parallel?",
+      "choices": [
+        "Each one gets the full voltage and can be switched alone",
+        "Each one gets the same current and uses the same power",
+        "The total resistance rises as more of them are switched on",
+        "The supply voltage is shared equally among those in use"
+      ],
+      "answer": "A",
+      "explanation": "In parallel, every appliance is connected across the full supply voltage and has its own complete path, so one can be off while others stay on.",
+      "diagram": false
+    },
+    {
+      "id": "98",
+      "source": "16c88f7c-898e-4b98-b690-371cef36ee8c",
+      "topic": "3.2 Resistance",
+      "question": "The current through a filament bulb is 0.40 A when the potential difference is 2.0 V, and 0.80 A when it is 6.0 V. Which conclusion is correct?",
+      "choices": [
+        "Its resistance rises from 5.0 Ω to 7.5 Ω, so it is non-ohmic",
+        "Its resistance stays at 5.0 Ω, so it obeys Ohm's law",
+        "Its resistance falls from 7.5 Ω to 5.0 Ω, so it is non-ohmic",
+        "Its resistance rises from 0.8 Ω to 4.8 Ω, so it is ohmic"
+      ],
+      "answer": "A",
+      "explanation": "R = V/I: 2.0/0.40 = 5.0 Ω and 6.0/0.80 = 7.5 Ω. The resistance rises as the filament gets hotter, so V is not proportional to I.",
+      "diagram": false
+    },
+    {
+      "id": "99",
+      "source": "5ec6717e-9cba-4c4a-b567-ca037c136520",
+      "topic": "3.2 Resistance",
+      "question": "Why does the resistance of a metal wire increase when it gets hotter?",
+      "choices": [
+        "Its electrons move faster, so fewer are needed for the current",
+        "Its length shrinks, so the electrons have less room to move",
+        "Its free electrons escape, so very few are left in the wire",
+        "Its ions vibrate more, so electrons collide with them more"
+      ],
+      "answer": "D",
+      "explanation": "At a higher temperature the metal ions vibrate with larger amplitude, so the moving electrons collide with them more often.",
+      "diagram": false
+    },
+    {
+      "id": "100",
+      "source": "1b908952-6156-4b06-8146-c9d64bb23e53",
+      "topic": "3.2 Resistance",
+      "question": "Four wires of the same length and thickness are made of silver (ρ = 1.6 × 10⁻⁸ Ω m), copper (1.7 × 10⁻⁸ Ω m), tungsten (5.6 × 10⁻⁸ Ω m) and nichrome (1.1 × 10⁻⁶ Ω m). Each is connected in turn to the same cell. Which wire carries the smallest current?",
+      "choices": [
+        "Nichrome",
+        "Silver",
+        "Copper",
+        "Tungsten"
+      ],
+      "answer": "A",
+      "explanation": "For the same length and area, R is proportional to resistivity. Nichrome has the highest resistivity, so the highest resistance and the smallest current.",
+      "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "62d35ada-8f3c-4090-ac55-bb5082116748",
+      "topic": "3.2 Resistance",
+      "question": "A bulb is lit by a cell. A thick copper wire is then connected directly across the two terminals of the bulb. What happens?",
+      "choices": [
+        "The bulb gets brighter and the current from the cell rises",
+        "The bulb goes out and the current from the cell rises",
+        "The bulb goes out and the current from the cell is zero",
+        "The bulb stays lit and the current from the cell falls"
+      ],
+      "answer": "B",
+      "explanation": "The wire short-circuits the bulb: nearly all the current takes the low-resistance wire, so the bulb goes out and the total current increases.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "aced53d3-9e92-4437-bf33-c65645b24139",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "A voltmeter across a battery reads 3.0 V when the switch is open. When the switch is closed, a current of 0.5 A flows and the voltmeter reads 2.6 V. What is the internal resistance of the battery?",
+      "choices": [
+        "0.8 Ω",
+        "0.2 Ω",
+        "5.2 Ω",
+        "6.0 Ω"
+      ],
+      "answer": "A",
+      "explanation": "r = (E − V)/I = (3.0 − 2.6)/0.5 = 0.8 Ω.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "0436a924-e56b-4109-8070-b36f3114a70f",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "A car battery has an e.m.f. of 12.0 V and an internal resistance of 0.05 Ω. What is the potential difference across its terminals when the starter motor draws 100 A?",
+      "choices": [
+        "7.0 V",
+        "5.0 V",
+        "11.5 V",
+        "12.0 V"
+      ],
+      "answer": "A",
+      "explanation": "V = E − Ir = 12.0 − (100 × 0.05) = 12.0 − 5.0 = 7.0 V.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "91633dd5-2509-4958-8a3f-7b761601e9e5",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "A cell is connected to a 2.0 Ω resistor and the current is 1.0 A. When the resistor is changed to 5.0 Ω, the current is 0.5 A. What is the e.m.f. of the cell?",
+      "choices": [
+        "3.0 V",
+        "2.0 V",
+        "2.5 V",
+        "4.5 V"
+      ],
+      "answer": "A",
+      "explanation": "E = I(R + r): 1.0(2.0 + r) = 0.5(5.0 + r), so r = 1.0 Ω and E = 1.0 × 3.0 = 3.0 V.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "236e594f-5563-4c57-96d0-e7c0ba75df69",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "Three identical dry cells, each of e.m.f. 1.5 V and internal resistance 0.4 Ω, are connected in series. What are the total e.m.f. and the total internal resistance?",
+      "choices": [
+        "4.5 V and 0.13 Ω",
+        "4.5 V and 1.2 Ω",
+        "1.5 V and 1.2 Ω",
+        "1.5 V and 0.13 Ω"
+      ],
+      "answer": "B",
+      "explanation": "In series both add up: E = 3 × 1.5 = 4.5 V and r = 3 × 0.4 = 1.2 Ω.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "563d7ca2-a624-4d26-a00b-c5874f021824",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "A torch uses two identical cells connected in parallel instead of one cell. What is the advantage?",
+      "choices": [
+        "A lower internal resistance, so less voltage is lost",
+        "A higher e.m.f., so the bulb becomes much brighter",
+        "A higher internal resistance, so less energy is lost",
+        "A lower e.m.f., so the cells take longer to run down"
+      ],
+      "answer": "A",
+      "explanation": "Identical cells in parallel give the same e.m.f. as one cell but half the internal resistance, so less voltage is lost inside the cells.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "d76e952b-d2d8-4977-a916-f326ccad121d",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "A cell has an e.m.f. of 1.5 V. When it drives a current through a lamp, the potential difference across its terminals is 1.3 V. How much energy is dissipated inside the cell for each coulomb of charge?",
+      "choices": [
+        "0.2 J",
+        "1.3 J",
+        "1.5 J",
+        "2.8 J"
+      ],
+      "answer": "A",
+      "explanation": "Each coulomb is given 1.5 J and delivers 1.3 J to the lamp. The other 0.2 J is dissipated in the internal resistance.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "d1884ab4-48f8-4591-ae6b-47f04d1a1b9f",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "What causes the internal resistance of a dry cell?",
+      "choices": [
+        "The connecting wires outside the cell oppose the current",
+        "The voltmeter across the cell draws a very large current",
+        "The lamp in the circuit heats up and opposes the current",
+        "The electrolyte in the cell opposes the flow of charge"
+      ],
+      "answer": "D",
+      "explanation": "Internal resistance is the resistance of the electrolyte (and electrodes) inside the cell to the flow of charge.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "aced53d3-9e92-4437-bf33-c65645b24139",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "A torch with old batteries is dim, although a voltmeter placed across the batteries with the torch switched off still reads almost 3.0 V. What is the most likely reason?",
+      "choices": [
+        "The electromotive force of the batteries has doubled",
+        "The internal resistance of the batteries has increased",
+        "The internal resistance of the batteries is now zero",
+        "The resistance of the torch bulb has become very small"
+      ],
+      "answer": "B",
+      "explanation": "As a battery ages its internal resistance increases. More voltage is lost inside it when current flows, so the bulb gets less.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "b1d08cb9-f0e9-45c5-9620-c942dd7c4abb",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "In an experiment to find the e.m.f. and internal resistance of a dry cell, a rheostat is adjusted and several pairs of V and I are recorded. What is plotted, and what shape is obtained?",
+      "choices": [
+        "V against I: a straight line that passes through the origin",
+        "V against I: a straight line with a negative gradient",
+        "I against V: a curve that rises more and more steeply",
+        "V against I: a horizontal line at the value of the e.m.f."
+      ],
+      "answer": "B",
+      "explanation": "V = −rI + E, so V against I is a straight line with gradient −r and intercept E on the V-axis.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "deeffcee-87a4-4ff7-b653-bc1750f96c40",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "In an experiment with a dry cell, the readings are: I = 0.2 A, V = 2.8 V; I = 0.4 A, V = 2.6 V; I = 0.6 A, V = 2.4 V. What is the internal resistance of the cell?",
+      "choices": [
+        "1.0 Ω",
+        "0.5 Ω",
+        "2.0 Ω",
+        "14 Ω"
+      ],
+      "answer": "A",
+      "explanation": "r = −(change in V)/(change in I) = (2.8 − 2.4)/(0.6 − 0.2) = 1.0 Ω.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "d90519ff-877e-4eb4-b36d-90b306b00d44",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "Four identical cells, each of e.m.f. 1.5 V and internal resistance 0.5 Ω, are connected in series to a 10 Ω lamp. What is the current through the lamp?",
+      "choices": [
+        "0.14 A",
+        "0.57 A",
+        "0.50 A",
+        "0.60 A"
+      ],
+      "answer": "C",
+      "explanation": "E = 4 × 1.5 = 6.0 V and r = 4 × 0.5 = 2.0 Ω. I = E/(R + r) = 6.0/(10 + 2.0) = 0.50 A.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "24fc3bc1-0158-4a46-8a2c-f1767d45f063",
+      "topic": "3.3 Electromotive Force and Internal Resistance",
+      "question": "A dry cell has an e.m.f. of 1.5 V and an internal resistance of 0.5 Ω. Its terminals are accidentally joined by a thick wire of negligible resistance. What current flows?",
+      "choices": [
+        "0.33 A",
+        "0.75 A",
+        "3.0 A",
+        "2.0 A"
+      ],
+      "answer": "C",
+      "explanation": "With no external resistance, I = E/r = 1.5/0.5 = 3.0 A. This is the largest current the cell can give.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "9dcd4c42-c6de-479d-a8c0-50d40bb61822",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "A hair dryer draws a current of 5.0 A from a 240 V supply. What is its power?",
+      "choices": [
+        "48 W",
+        "245 W",
+        "1200 W",
+        "6000 W"
+      ],
+      "answer": "C",
+      "explanation": "P = VI = 240 × 5.0 = 1200 W.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "afd97b72-563f-42de-a163-a2fb604bd762",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "A current of 2.0 A flows through a 25 Ω heating coil. What is the power dissipated in the coil?",
+      "choices": [
+        "12.5 W",
+        "50 W",
+        "100 W",
+        "1250 W"
+      ],
+      "answer": "C",
+      "explanation": "P = I²R = 2.0² × 25 = 100 W.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "c01c0dca-8e33-43db-be03-1ab61b47648a",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "A 12 V toy car motor draws a current of 2.0 A. How much electrical energy does it use in 5 minutes?",
+      "choices": [
+        "120 J",
+        "7200 J",
+        "1440 J",
+        "72 000 J"
+      ],
+      "answer": "B",
+      "explanation": "E = VIt = 12 × 2.0 × (5 × 60) = 7200 J.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "e31df05e-1fa9-43d4-9253-c2c6ca00b382",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "How many joules are there in 1 kWh of electrical energy?",
+      "choices": [
+        "1.0 × 10³ J",
+        "3.6 × 10³ J",
+        "6.0 × 10⁴ J",
+        "3.6 × 10⁶ J"
+      ],
+      "answer": "D",
+      "explanation": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "651d9b3d-8ee6-4bc9-af74-57c5b3c372de",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "A 120 W freezer runs 24 hours a day. What is the cost of running it for 30 days if electricity costs RM0.25 per unit?",
+      "choices": [
+        "RM2.16",
+        "RM8.64",
+        "RM21.60",
+        "RM86.40"
+      ],
+      "answer": "C",
+      "explanation": "E = 0.12 kW × 24 h × 30 = 86.4 kWh. Cost = 86.4 × RM0.25 = RM21.60.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "8235a754-ca92-4095-a4cd-2e36796d9f99",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "A bulb is labelled 12 V, 24 W. It is connected to a 6 V supply. Assuming its resistance does not change, what is its power now?",
+      "choices": [
+        "12 W",
+        "6 W",
+        "24 W",
+        "48 W"
+      ],
+      "answer": "B",
+      "explanation": "R = V²/P = 12²/24 = 6 Ω. At 6 V: P = V²/R = 6²/6 = 6 W. Halving the voltage gives a quarter of the power.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "53856548-2ed9-49dc-94b9-edfeb627bf24",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "Two lamps labelled 240 V, 60 W and 240 V, 100 W are connected in series to a 240 V supply. Which lamp is brighter, and why?",
+      "choices": [
+        "The 60 W lamp, because it has the higher resistance",
+        "The 100 W lamp, because it has the higher resistance",
+        "The 100 W lamp, because it carries the larger current",
+        "Neither, because the current in both lamps is the same"
+      ],
+      "answer": "A",
+      "explanation": "R = V²/P, so the 60 W lamp has the higher resistance. In series the current is the same, and P = I²R is larger for the larger resistance.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "c01c0dca-8e33-43db-be03-1ab61b47648a",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "A current of 20 A flows through an extension cable that has a resistance of 0.5 Ω. How much power is wasted as heat in the cable?",
+      "choices": [
+        "200 W",
+        "10 W",
+        "40 W",
+        "800 W"
+      ],
+      "answer": "A",
+      "explanation": "P = I²R = 20² × 0.5 = 200 W.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "8bc8a937-20c0-4ef1-a4e8-5695e889a92b",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "A 10 W LED lamp gives the same brightness as a 60 W filament lamp. How much money is saved by using the LED lamp for 1000 hours if electricity costs RM0.30 per unit?",
+      "choices": [
+        "RM3.00",
+        "RM15.00",
+        "RM18.00",
+        "RM21.00"
+      ],
+      "answer": "B",
+      "explanation": "Energy saved = (60 − 10) W × 1000 h = 50 kWh. Saving = 50 × RM0.30 = RM15.00.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "6a14c1e7-7831-4943-83a7-2db84a82949b",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The battery of an electric car stores 60 kWh of energy when full. How long does a 7.5 kW charger take to charge it from empty, assuming no energy is wasted?",
+      "choices": [
+        "0.125 hours",
+        "4.5 hours",
+        "45 hours",
+        "8.0 hours"
+      ],
+      "answer": "D",
+      "explanation": "t = E/P = 60 kWh/7.5 kW = 8.0 hours.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "9b7c7362-78b0-49e8-981f-d112eb2ea995",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "In one day a family uses an iron (1000 W) for 30 minutes, a television (100 W) for 6 hours, a fan (75 W) for 10 hours and a kettle (2000 W) for 12 minutes. Which appliance uses the most electrical energy?",
+      "choices": [
+        "The fan",
+        "The iron",
+        "The kettle",
+        "The television"
+      ],
+      "answer": "A",
+      "explanation": "E = Pt: iron 0.50 kWh, television 0.60 kWh, fan 0.75 kWh, kettle 0.40 kWh. The fan uses the most.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "3cf70dd5-9803-446f-8bc2-e19c8379a6bc",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "The battery of an electric car supplies a current of 150 A to the motor at 400 V. What is the electrical power supplied?",
+      "choices": [
+        "60 kW",
+        "0.375 kW",
+        "2.67 kW",
+        "6000 kW"
+      ],
+      "answer": "A",
+      "explanation": "P = VI = 400 × 150 = 60 000 W = 60 kW.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "3d789bfc-728c-41d5-a760-3cc4934ce3a8",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "Which action reduces the electrical energy used by an air conditioner?",
+      "choices": [
+        "Keeping the windows open while it runs",
+        "Leaving it on when the room is empty",
+        "Setting it to 25 °C instead of 18 °C",
+        "Letting dust build up on its air filter"
+      ],
+      "answer": "C",
+      "explanation": "At a higher temperature setting the compressor works less, so less energy is used. The other actions make it work harder or longer.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "2ea7a8ce-c069-43c1-8eab-35c461d5dd57",
+      "topic": "3.4 Electrical Energy and Power",
+      "question": "A 1200 W iron and a 720 W microwave oven are plugged into the same extension socket on a 240 V supply and used together. What is the total current in the extension cable?",
+      "choices": [
+        "2.0 A",
+        "3.0 A",
+        "5.0 A",
+        "8.0 A"
+      ],
+      "answer": "D",
+      "explanation": "Total power = 1920 W. I = P/V = 1920/240 = 8.0 A (5.0 A + 3.0 A).",
+      "diagram": false
     }
   ]
 }
