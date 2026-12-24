@@ -2161,6 +2161,846 @@
       "answer": "B",
       "explanation": "The first dose starts antibody production. The second dose makes the body respond faster and produce more antibodies.",
       "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "6725e3df-c77e-4d50-9d17-5c48144a2688",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Which feature is found in Amoeba but not in a bacterium?",
+      "choices": [
+        "Cytoplasm inside the cell",
+        "A membrane around the cell",
+        "A nucleus enclosed by a membrane",
+        "Genetic material in the cell"
+      ],
+      "answer": "C",
+      "explanation": "The genetic material of a bacterium lies free in the cytoplasm. Amoeba has a true nucleus with a membrane. Both have a cell membrane, cytoplasm and genetic material.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "6725e3df-c77e-4d50-9d17-5c48144a2688",
+      "topic": "1.1 World of Microorganisms",
+      "question": "The bacteria that cause cholera are shaped like a comma. Which name is given to bacteria of this shape?",
+      "choices": [
+        "Spirillum",
+        "Coccus",
+        "Vibrio",
+        "Bacillus"
+      ],
+      "answer": "C",
+      "explanation": "Comma-shaped bacteria are called vibrio. Cocci are round, bacilli are rod-shaped and spirilla are spiral.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "c0a6acc2-3c48-43af-996f-1232032bf1a3",
+      "topic": "1.1 World of Microorganisms",
+      "question": "The hyphae of Mucor grow into a slice of bread. How do the hyphae obtain nutrients from the bread?",
+      "choices": [
+        "They sweep pieces of bread in with their cilia",
+        "They surround bits of bread and take them in whole",
+        "They use sunlight to turn the bread into glucose",
+        "They release enzymes and absorb the digested food"
+      ],
+      "answer": "D",
+      "explanation": "Fungi digest food outside their bodies. The hyphae release enzymes onto the bread and then absorb the simple substances formed.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "6725e3df-c77e-4d50-9d17-5c48144a2688",
+      "topic": "1.1 World of Microorganisms",
+      "question": "A certain bacterium is 2 µm long and a certain virus is 0.1 µm long. How many times longer is the bacterium than the virus?",
+      "choices": [
+        "5 times",
+        "200 times",
+        "20 times",
+        "2 times"
+      ],
+      "answer": "C",
+      "explanation": "2 ÷ 0.1 = 20.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "b4f7a67c-ff8f-4ffb-bd9b-413b9e654f9f",
+      "topic": "1.1 World of Microorganisms",
+      "question": "A Paramecium is 0.2 mm long. In a printed photograph taken through a microscope, it is 40 mm long. What is the magnification of the photograph?",
+      "choices": [
+        "8 times",
+        "80 times",
+        "200 times",
+        "20 times"
+      ],
+      "answer": "C",
+      "explanation": "Magnification = size of image ÷ actual size = 40 ÷ 0.2 = 200 times.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "c0a6acc2-3c48-43af-996f-1232032bf1a3",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Which of these fungi is made of a single cell?",
+      "choices": [
+        "Mucor",
+        "Yeast",
+        "Rhizopus",
+        "Penicillium"
+      ],
+      "answer": "B",
+      "explanation": "Yeast is a unicellular fungus. Mucor, Rhizopus and Penicillium are moulds made of thread-like hyphae.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "d4744231-ffa0-439e-b2ee-4f4ed114448d",
+      "topic": "1.1 World of Microorganisms",
+      "question": "One Paramecium is placed alone in a dish of pond water that is rich in food. A few days later, there are many identical Paramecium in the dish. How were they produced?",
+      "choices": [
+        "By spore formation",
+        "By binary fission",
+        "By budding",
+        "By conjugation"
+      ],
+      "answer": "B",
+      "explanation": "In good conditions, a Paramecium reproduces asexually by dividing into two. Conjugation needs two cells.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "c0a6acc2-3c48-43af-996f-1232032bf1a3",
+      "topic": "1.1 World of Microorganisms",
+      "question": "On a sunny afternoon, many small gas bubbles are seen among the green algae in a pond. Which gas do the algae give out most during this time?",
+      "choices": [
+        "Nitrogen",
+        "Carbon dioxide",
+        "Oxygen",
+        "Methane"
+      ],
+      "answer": "C",
+      "explanation": "In bright light, algae carry out photosynthesis quickly and give out oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "c0a6acc2-3c48-43af-996f-1232032bf1a3",
+      "topic": "1.1 World of Microorganisms",
+      "question": "A long strand of Spirogyra breaks into three pieces, and each piece grows into a new strand. What is this method of reproduction called?",
+      "choices": [
+        "Fragmentation",
+        "Conjugation",
+        "Budding",
+        "Spore formation"
+      ],
+      "answer": "A",
+      "explanation": "In fragmentation, the organism breaks into parts and each part grows into a new organism.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "b4f7a67c-ff8f-4ffb-bd9b-413b9e654f9f",
+      "topic": "1.1 World of Microorganisms",
+      "question": "A key is used to identify four microorganisms:\n1. Cannot be seen with a light microscope: P. Can be seen: go to 2.\n2. Has chlorophyll: Q. No chlorophyll: go to 3.\n3. Has hyphae and spores: R. No hyphae or spores: S.\nWhich letter would be given to Amoeba?",
+      "choices": [
+        "Q",
+        "P",
+        "S",
+        "R"
+      ],
+      "answer": "C",
+      "explanation": "Amoeba can be seen with a light microscope, has no chlorophyll, and has no hyphae or spores, so it is S.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "354559cb-c0d8-4936-a4ef-0ec4acc32239",
+      "topic": "1.1 World of Microorganisms",
+      "question": "After bacteria are spread on nutrient agar, the lid of the Petri dish is fixed to the base with adhesive tape. What is the main reason for this?",
+      "choices": [
+        "To keep the agar at a constant temperature",
+        "To stop microorganisms from entering or leaving",
+        "To stop light from reaching the bacteria",
+        "To supply more nutrients to the bacteria"
+      ],
+      "answer": "B",
+      "explanation": "Fixing the lid prevents contamination of the culture and prevents the bacteria from spreading to people.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "354559cb-c0d8-4936-a4ef-0ec4acc32239",
+      "topic": "1.1 World of Microorganisms",
+      "question": "A wire loop is heated in a flame until it is red hot before it is used to pick up bacteria. What is the purpose of the heating?",
+      "choices": [
+        "To make the wire loop easier to bend",
+        "To help the bacteria stick to the loop",
+        "To make the bacteria multiply faster",
+        "To kill microorganisms on the loop"
+      ],
+      "answer": "D",
+      "explanation": "Heating sterilises the loop, so only the bacteria being studied are transferred to the agar.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "354559cb-c0d8-4936-a4ef-0ec4acc32239",
+      "topic": "1.1 World of Microorganisms",
+      "question": "A pupil heats a wire loop until it is red hot and dips it at once into a bacterial culture. She then streaks the loop on nutrient agar, but no colonies grow. What is her mistake?",
+      "choices": [
+        "She did not wash the loop with soap",
+        "She heated the loop for far too long",
+        "She did not let the loop cool first",
+        "She used agar that contains nutrients"
+      ],
+      "answer": "C",
+      "explanation": "A red-hot loop kills the bacteria it touches. It must be left to cool before it is used.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "60d8e2e5-ac16-487a-a3d7-63dc7a042f93",
+      "topic": "1.1 World of Microorganisms",
+      "question": "The number of bacteria in a closed flask of nutrient solution was recorded.\n0 h: 1 thousand\n4 h: 60 thousand\n8 h: 900 thousand\n12 h: 900 thousand\n16 h: 300 thousand\nWhat best explains the change after 12 hours?",
+      "choices": [
+        "The bacteria grew too large to divide",
+        "Nutrients ran out and waste substances built up",
+        "The bacteria changed into fungal spores",
+        "New nutrients were added to the flask"
+      ],
+      "answer": "B",
+      "explanation": "In a closed flask, food is used up and waste collects. Bacteria then die faster than they are formed.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "7f02357c-e92f-457c-8104-ae3b9a4f895d",
+      "topic": "1.1 World of Microorganisms",
+      "question": "A type of bacteria doubles in number every 30 minutes. How long does it take for 500 bacteria to become 16 000 bacteria?",
+      "choices": [
+        "3 hours",
+        "2 hours",
+        "16 hours",
+        "2 hours 30 minutes"
+      ],
+      "answer": "D",
+      "explanation": "16 000 ÷ 500 = 32 = 2 × 2 × 2 × 2 × 2, which is 5 doublings. 5 × 30 minutes = 150 minutes = 2 hours 30 minutes.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "ea745675-c4f2-4649-8637-8eee28abaf76",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Fingerprints pressed on nutrient agar before washing gave 80 colonies. After washing with soap, the fingerprints gave 12 colonies. What is the percentage decrease in the number of colonies?",
+      "choices": [
+        "85%",
+        "15%",
+        "68%",
+        "80%"
+      ],
+      "answer": "A",
+      "explanation": "(80 − 12) ÷ 80 × 100% = 85%.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "ea745675-c4f2-4649-8637-8eee28abaf76",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Some bacteria live harmlessly in the human intestines, but they cause an infection if they enter the urinary tract. What does this show about normal flora?",
+      "choices": [
+        "They are viruses that turn into bacteria outside the intestines",
+        "They cannot survive in any other part of the human body",
+        "They always cause disease wherever they are found in the body",
+        "They may cause disease if they move to another part of the body"
+      ],
+      "answer": "D",
+      "explanation": "Normal flora are harmless in their usual place, but they can cause disease when they enter other parts of the body or when the body is weak.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "ea745675-c4f2-4649-8637-8eee28abaf76",
+      "topic": "1.1 World of Microorganisms",
+      "question": "In which part of a healthy person's body are microorganisms NOT normally found?",
+      "choices": [
+        "Blood",
+        "Skin",
+        "Large intestine",
+        "Mouth"
+      ],
+      "answer": "A",
+      "explanation": "Normal flora live on the skin and in the mouth and intestines. The blood of a healthy person is normally free of microorganisms.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "7f02357c-e92f-457c-8104-ae3b9a4f895d",
+      "topic": "1.1 World of Microorganisms",
+      "question": "A photographer keeps small packets of silica gel in the box with his camera lenses to prevent mould. How does the silica gel work?",
+      "choices": [
+        "It gives out a gas that destroys all fungi",
+        "It lowers the temperature of the air in the box",
+        "It absorbs moisture, so the air in the box is dry",
+        "It supplies light, which mould cannot stand"
+      ],
+      "answer": "C",
+      "explanation": "Mould needs moisture to grow. Silica gel absorbs water vapour and keeps the humidity low.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "7f02357c-e92f-457c-8104-ae3b9a4f895d",
+      "topic": "1.1 World of Microorganisms",
+      "question": "The time taken for the same type of milk to turn sour was recorded.\n5 °C: 8 days\n15 °C: 3 days\n25 °C: 1 day\nWhat is the most likely time taken for the milk to turn sour at 20 °C?",
+      "choices": [
+        "About 12 hours",
+        "About 9 days",
+        "About 5 days",
+        "About 2 days"
+      ],
+      "answer": "D",
+      "explanation": "20 °C lies between 15 °C and 25 °C, so the time should be between 3 days and 1 day.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "354559cb-c0d8-4936-a4ef-0ec4acc32239",
+      "topic": "1.1 World of Microorganisms",
+      "question": "To study the effect of light on bacteria, a pupil places one dish beside a sunny window and an identical dish in a dark refrigerator. Why is this experiment not fair?",
+      "choices": [
+        "The two dishes are left for the same length of time",
+        "The temperature is also different for the two dishes",
+        "The two dishes contain the same type of bacteria",
+        "The amount of light is different for the two dishes"
+      ],
+      "answer": "B",
+      "explanation": "Only the light should be different. The refrigerator is also much colder, so the results cannot be explained by light alone.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "354559cb-c0d8-4936-a4ef-0ec4acc32239",
+      "topic": "1.1 World of Microorganisms",
+      "question": "To study the effect of acid on bacteria, a pupil adds 2 cm³ of dilute acid to the culture in dish A and adds nothing to the culture in dish B. How can the control be improved?",
+      "choices": [
+        "Add 2 cm³ of disinfectant to dish B",
+        "Add 2 cm³ of dilute alkali to dish B",
+        "Add 2 cm³ of distilled water to dish B",
+        "Add 4 cm³ of dilute acid to dish B"
+      ],
+      "answer": "C",
+      "explanation": "Both dishes should receive the same volume of liquid, so that the only difference is the pH.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "7f02357c-e92f-457c-8104-ae3b9a4f895d",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Some bacteria live in hot springs at 80 °C, while most bacteria that infect humans grow best at about 37 °C. What can be concluded?",
+      "choices": [
+        "Temperature has no effect on the growth of bacteria",
+        "All bacteria grow faster as the temperature increases",
+        "Different bacteria have different suitable temperatures",
+        "Bacteria that infect humans can also live in hot springs"
+      ],
+      "answer": "C",
+      "explanation": "Each type of bacteria has its own optimum temperature for growth.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "d4744231-ffa0-439e-b2ee-4f4ed114448d",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Besides helping it to move, how do the cilia of Paramecium help it to stay alive?",
+      "choices": [
+        "They store genetic material for the cell",
+        "They sweep food towards its oral groove",
+        "They form a hard coat in dry conditions",
+        "They trap sunlight to make its own food"
+      ],
+      "answer": "B",
+      "explanation": "The beating cilia create a water current that carries food such as bacteria into the oral groove.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "b4f7a67c-ff8f-4ffb-bd9b-413b9e654f9f",
+      "topic": "1.1 World of Microorganisms",
+      "question": "The following steps occur when Amoeba feeds:\nP: Enzymes digest the food.\nQ: Pseudopodia surround the food.\nR: Undigested matter is left behind.\nS: A food vacuole forms around the food.\nWhat is the correct order?",
+      "choices": [
+        "S, Q, P, R",
+        "P, Q, S, R",
+        "Q, S, P, R",
+        "Q, P, S, R"
+      ],
+      "answer": "C",
+      "explanation": "Amoeba surrounds the food with pseudopodia, encloses it in a food vacuole, digests it with enzymes and leaves the undigested matter behind.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "41fd715e-f1eb-4c5f-ac18-c43ee91bd353",
+      "topic": "1.1 World of Microorganisms",
+      "question": "A type of bacteria from deep soil grows well in a sealed container with no oxygen but dies when it is exposed to air. How do these bacteria respire?",
+      "choices": [
+        "Aerobically only",
+        "By binary fission",
+        "By photosynthesis",
+        "Anaerobically only"
+      ],
+      "answer": "D",
+      "explanation": "Bacteria that live without oxygen respire anaerobically. For this type, oxygen is harmful.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "60d8e2e5-ac16-487a-a3d7-63dc7a042f93",
+      "topic": "1.1 World of Microorganisms",
+      "question": "Why do some scientists consider viruses to be non-living when they are outside a host cell?",
+      "choices": [
+        "They do not respire, feed, grow or reproduce there",
+        "They are too large to enter another living cell there",
+        "They change into dead bacteria after leaving the host",
+        "They have no genetic material until they find a host"
+      ],
+      "answer": "A",
+      "explanation": "Outside a host, viruses show no life processes. They have genetic material, but they need a host cell to multiply.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "53ff8d2f-90b1-498b-b86f-9d214c0b7948",
+      "topic": "1.1 World of Microorganisms",
+      "question": "After a bacteriophage has multiplied inside a bacterium, how do the new bacteriophages leave the bacterium?",
+      "choices": [
+        "They swim out by using their flagella",
+        "The bacterium bursts and is destroyed",
+        "The bacterium divides into two halves",
+        "They grow out as buds on spore cases"
+      ],
+      "answer": "B",
+      "explanation": "The new bacteriophages cause the bacterial cell to break open, which kills it. They then infect other bacteria.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "4fa44c43-9f41-479e-a86d-40bd093f6165",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Which pair of product and microorganism is NOT correct?",
+      "choices": [
+        "Penicillin – protozoa",
+        "Biofuel – algae",
+        "Bread – yeast",
+        "Yoghurt – bacteria"
+      ],
+      "answer": "A",
+      "explanation": "Penicillin is obtained from the fungus Penicillium, not from protozoa.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "36c051d2-47e2-4265-861e-4dd69d90d9dc",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Why should a compost heap be turned over from time to time?",
+      "choices": [
+        "To kill the bacteria and fungi with direct sunlight",
+        "To supply oxygen to the decomposing microorganisms",
+        "To stop the microorganisms from decomposing waste",
+        "To remove the minerals formed by the microorganisms"
+      ],
+      "answer": "B",
+      "explanation": "Turning the heap lets air in, so the bacteria and fungi can respire aerobically and decompose the waste faster.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "36c051d2-47e2-4265-861e-4dd69d90d9dc",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Two compost bins hold the same amount of dry leaves. Bin X is sprinkled with a little water every few days, but bin Y is left dry. The leaves in bin X rot much faster. Why?",
+      "choices": [
+        "Water kills the microorganisms in the bin",
+        "Dry leaves contain no organic matter",
+        "Water turns leaves into compost by itself",
+        "Microorganisms need moisture to be active"
+      ],
+      "answer": "D",
+      "explanation": "Bacteria and fungi need water to grow and to break down organic matter.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "41fd715e-f1eb-4c5f-ac18-c43ee91bd353",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Cows eat grass, which contains a lot of cellulose. How do the bacteria in a cow's digestive system help the cow?",
+      "choices": [
+        "They kill the cells in the walls of the stomach",
+        "They produce an enzyme that digests cellulose",
+        "They stop the cow from absorbing the nutrients",
+        "They change cellulose in the grass into protein"
+      ],
+      "answer": "B",
+      "explanation": "The bacteria release cellulase, which breaks cellulose down into glucose. The cow cannot make this enzyme itself.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "3de29d13-f647-468b-8022-37ad4c6b8e68",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "A patient takes strong antibiotics for a long time, and many useful bacteria in his large intestine die. Which substance may his body then receive less of?",
+      "choices": [
+        "Iron",
+        "Starch",
+        "Vitamin C",
+        "Vitamin K"
+      ],
+      "answer": "D",
+      "explanation": "Some useful bacteria in the large intestine make vitamins such as vitamin K and vitamin B12.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "96de7404-3a48-4787-99bf-7566108b1c00",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Eco enzyme is made by mixing brown sugar, fruit waste and water in the ratio 1 : 3 : 10 by mass. A container can safely hold 2.8 kg of the mixture. What mass of brown sugar is needed for this amount?",
+      "choices": [
+        "2.0 kg",
+        "0.2 kg",
+        "0.28 kg",
+        "0.6 kg"
+      ],
+      "answer": "B",
+      "explanation": "There are 1 + 3 + 10 = 14 parts. One part = 2.8 ÷ 14 = 0.2 kg.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "96de7404-3a48-4787-99bf-7566108b1c00",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "A family cleans the kitchen floor with eco enzyme instead of a strong chemical cleaner. What is the main benefit to the environment?",
+      "choices": [
+        "It uses up more petroleum than other cleaners",
+        "It releases more plastic waste into the drains",
+        "It kills all the plants and insects in the river",
+        "It reduces organic waste and pollutes water less"
+      ],
+      "answer": "D",
+      "explanation": "Eco enzyme is made from fruit and vegetable waste, and it breaks down naturally.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "36c051d2-47e2-4265-861e-4dd69d90d9dc",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "In a sewage treatment plant, air is pumped into tanks that hold sewage and bacteria. What is the purpose of the air?",
+      "choices": [
+        "To cool the sewage to below 0 °C",
+        "To turn the sewage into solid plastic",
+        "To let the bacteria respire aerobically",
+        "To kill the bacteria in the sewage"
+      ],
+      "answer": "C",
+      "explanation": "Aerobic bacteria need oxygen to break down the organic matter in sewage quickly.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "96de7404-3a48-4787-99bf-7566108b1c00",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "A pupil wants to test whether a serum of lactic acid bacteria reduces the smell of drain water. She adds 10 cm³ of the serum to 1 litre of drain water. Which set-up is the best control?",
+      "choices": [
+        "2 litres of the drain water with 20 cm³ of the serum",
+        "1 litre of the drain water with 10 cm³ of perfume",
+        "1 litre of clean tap water with 10 cm³ of the serum",
+        "1 litre of the drain water with 10 cm³ of distilled water"
+      ],
+      "answer": "D",
+      "explanation": "The control must be the same except for the serum, so an equal volume of distilled water replaces the serum.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "96de7404-3a48-4787-99bf-7566108b1c00",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Certain bacteria can produce a material used to make biodegradable plastic bags. What is the advantage of these bags over ordinary plastic bags?",
+      "choices": [
+        "They are made from petroleum like other bags",
+        "They last for hundreds of years in a landfill",
+        "They never need to be thrown away after use",
+        "They can be broken down by microorganisms in soil"
+      ],
+      "answer": "D",
+      "explanation": "Biodegradable plastic can be decomposed by microorganisms, so less plastic waste builds up.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "36c051d2-47e2-4265-861e-4dd69d90d9dc",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Certain bacteria are sprayed on seawater after an oil spill. What do these bacteria do?",
+      "choices": [
+        "Absorb salt so that the oil dissolves",
+        "Harden the oil so that it sinks as rock",
+        "Kill the fish that swallowed the oil",
+        "Break the oil down into simpler substances"
+      ],
+      "answer": "D",
+      "explanation": "The bacteria use the oil as food and break it down into simpler, less harmful substances.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "87bce8bd-2402-47ce-be3e-9696678aaeea",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Yeast is mixed with warm sugar solution in a test tube. The gas given off is passed into another liquid to show that it is carbon dioxide. Which liquid is used, and what is seen?",
+      "choices": [
+        "Iodine solution, which turns colourless",
+        "Limewater, which turns cloudy",
+        "Iodine solution, which turns blue-black",
+        "Limewater, which turns bright red"
+      ],
+      "answer": "B",
+      "explanation": "Yeast ferments sugar and gives off carbon dioxide, which turns limewater cloudy.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "87bce8bd-2402-47ce-be3e-9696678aaeea",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Bottle X contains yeast, sugar and warm water. Bottle Y contains yeast and warm water only. A balloon is fitted over the mouth of each bottle. After one hour, only the balloon on X has swollen. What can be concluded?",
+      "choices": [
+        "Sugar produces gas without any yeast",
+        "Yeast needs sugar to produce the gas",
+        "Warm water stops yeast from working",
+        "Yeast is killed by the warm water"
+      ],
+      "answer": "B",
+      "explanation": "The only difference is the sugar. Yeast ferments the sugar and releases carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "15c307ef-c76d-46a5-883d-427c1b0757d7",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "Biofuel can be made from algae or from food crops such as maize. What is one advantage of using algae?",
+      "choices": [
+        "Algae biofuel never releases any gas when burnt",
+        "Algae grow much more slowly than maize plants",
+        "Algae grow well without any light or water",
+        "Algae do not take up farmland needed for food"
+      ],
+      "answer": "D",
+      "explanation": "Algae grow quickly in ponds or tanks, so land for growing food is not used up.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "4fa44c43-9f41-479e-a86d-40bd093f6165",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "In making linen, the stems of flax plants are soaked in water that contains bacteria. How do the bacteria help the textile industry?",
+      "choices": [
+        "They weave the plant fibres into a long thread",
+        "They change the plant fibres into animal hair",
+        "They break down soft tissue so the fibres separate",
+        "They coat the fibres so that water cannot enter"
+      ],
+      "answer": "C",
+      "explanation": "The bacteria decompose the soft tissue that holds the fibres together, so the fibres can be pulled out easily.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "96de7404-3a48-4787-99bf-7566108b1c00",
+      "topic": "1.2 Useful Microorganisms",
+      "question": "The diagram shows the uses of a serum of bacteria P.\n\nWaste from the toilets of a village flows into a river without being cleaned. Which use of the serum would help the most to solve this problem?",
+      "choices": [
+        "Treating sewage",
+        "Producing enzyme",
+        "Making compost",
+        "Removing odour"
+      ],
+      "answer": "A",
+      "explanation": "Toilet waste is sewage. Bacteria P can break down the organic matter in it before the water reaches the river.",
+      "diagram": true
+    },
+    {
+      "id": "189",
+      "source": "aff6eb90-8bff-4f92-a153-796243532aea",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "Bleach is used to disinfect a bathroom floor. Why must it not be used to clean a cut on the skin?",
+      "choices": [
+        "It is too weak to kill any microorganisms",
+        "It makes microorganisms multiply in the cut",
+        "It is too strong and can damage living tissue",
+        "It contains live bacteria that cause disease"
+      ],
+      "answer": "C",
+      "explanation": "Disinfectants are for non-living surfaces. An antiseptic is milder and is safe to use on skin.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "aff6eb90-8bff-4f92-a153-796243532aea",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "What does it mean when a surgical blade is described as sterile?",
+      "choices": [
+        "It carries only bacteria that are useful to humans",
+        "It has been coated with a thin layer of antibodies",
+        "It is free from all microorganisms and their spores",
+        "It has been rinsed with water and looks clean"
+      ],
+      "answer": "C",
+      "explanation": "Sterilisation kills or removes all microorganisms, including spores. An object that looks clean may still carry microorganisms.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "fda79e9d-1e63-41dd-98ff-59da627cc79b",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "What is the main difference between a vaccine and an antibiotic?",
+      "choices": [
+        "A vaccine is only for adults; an antibiotic is only for young children",
+        "A vaccine helps prevent disease; an antibiotic treats bacterial infection",
+        "A vaccine kills bacteria directly; an antibiotic makes the body form antibodies",
+        "A vaccine treats fungal infection; an antibiotic helps prevent all disease"
+      ],
+      "answer": "B",
+      "explanation": "A vaccine makes the body produce antibodies before an infection. An antibiotic kills or stops bacteria in an infected person.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "aff6eb90-8bff-4f92-a153-796243532aea",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "Equal samples of bacteria were treated with different concentrations of a disinfectant and then grown on agar.\n0%: 200 colonies\n1%: 80 colonies\n2%: 10 colonies\n3%: 0 colonies\n4%: 0 colonies\nWhat is the lowest concentration tested that killed all the bacteria?",
+      "choices": [
+        "3%",
+        "1%",
+        "2%",
+        "4%"
+      ],
+      "answer": "A",
+      "explanation": "No colonies grew at 3% and 4%. The lower of these is 3%. At 2%, some bacteria survived.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "25020047-4834-41fd-ad11-04711a58a3e6",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "A disc soaked in an antifungal medicine is placed on a dish full of bacteria. After two days, there is no clear region around the disc. What is the best explanation?",
+      "choices": [
+        "The medicine acts on fungi, not on these bacteria",
+        "The agar in the dish does not contain any nutrients",
+        "The bacteria have used the medicine to make spores",
+        "The medicine has changed all the bacteria into fungi"
+      ],
+      "answer": "A",
+      "explanation": "An antifungal medicine works on fungi. The bacteria keep growing up to the edge of the disc.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "25020047-4834-41fd-ad11-04711a58a3e6",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "In an antibiotic test, the circular clear region on the agar, measured across the disc, has a diameter of 28 mm. What is the total area of the circle? [π = 22/7]",
+      "choices": [
+        "88 mm²",
+        "616 mm²",
+        "196 mm²",
+        "2464 mm²"
+      ],
+      "answer": "B",
+      "explanation": "Radius = 28 ÷ 2 = 14 mm. Area = 22/7 × 14 × 14 = 616 mm².",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "ea745675-c4f2-4649-8637-8eee28abaf76",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "Why do surgeons wear face masks and sterile gloves during an operation?",
+      "choices": [
+        "To kill the microorganisms already in the blood",
+        "To keep the surgical tools at room temperature",
+        "To help the patient's wound produce antibodies",
+        "To stop microorganisms from passing to the patient"
+      ],
+      "answer": "D",
+      "explanation": "Masks and gloves are part of aseptic technique. They act as a barrier between the microorganisms on the surgeon and the open wound.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "ea745675-c4f2-4649-8637-8eee28abaf76",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "The number of colonies grown from pupils' hands after washing with soap for different times was recorded.\n0 s: 120\n10 s: 60\n20 s: 15\n40 s: 14\nWhich advice is best supported by the data?",
+      "choices": [
+        "Wash for at least 20 s, as longer washing adds little",
+        "Wash for 10 s, as this removes the most microorganisms",
+        "Do not use soap, as washing has no effect on colonies",
+        "Wash for 40 s, as fewer than 20 s removes nothing at all"
+      ],
+      "answer": "A",
+      "explanation": "The number drops sharply up to 20 s and then hardly changes. Washing for 10 s still leaves 60 colonies.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "ea745675-c4f2-4649-8637-8eee28abaf76",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "A cook uses one cutting board for raw chicken and a different one for salad vegetables. How does this prevent food poisoning?",
+      "choices": [
+        "The salad vegetables stay at a lower temperature",
+        "Bacteria in the raw chicken are killed by the board",
+        "Bacteria from the raw chicken do not reach the salad",
+        "The salad vegetables become too acidic for bacteria"
+      ],
+      "answer": "C",
+      "explanation": "Raw chicken may carry bacteria. The salad is eaten uncooked, so bacteria transferred to it would not be killed.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "fda79e9d-1e63-41dd-98ff-59da627cc79b",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "Why must a new, sterile needle be used for each person who is given an injection?",
+      "choices": [
+        "A used needle makes the medicine lose all its effect",
+        "A used needle turns the medicine into an antibiotic",
+        "Viruses such as HIV are killed only by used needles",
+        "Viruses such as HIV can be passed on in traces of blood"
+      ],
+      "answer": "D",
+      "explanation": "A used needle carries traces of blood that may contain pathogens such as HIV. A new needle prevents them from spreading.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "fda79e9d-1e63-41dd-98ff-59da627cc79b",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "In a district, the percentage of children vaccinated against a disease and the number of cases were recorded.\nYear 1: 60%, 400 cases\nYear 3: 80%, 120 cases\nYear 5: 95%, 20 cases\nWhich conclusion is supported by the data?",
+      "choices": [
+        "As more children are vaccinated, there are fewer cases",
+        "The number of cases does not depend on vaccination",
+        "As more children are vaccinated, there are more cases",
+        "The disease disappears once 80% are vaccinated"
+      ],
+      "answer": "A",
+      "explanation": "The number of cases falls from 400 to 20 as vaccination rises from 60% to 95%.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "ca9861f9-6854-4822-9b8d-df3588a019e5",
+      "topic": "1.3 Prevention and Treatment of Diseases Caused by Microorganisms",
+      "question": "A doctor tells a patient to take 500 mg of an antibiotic three times a day for 7 days. Each capsule contains 250 mg. How many capsules must the patient take to finish the course?",
+      "choices": [
+        "42",
+        "14",
+        "84",
+        "21"
+      ],
+      "answer": "A",
+      "explanation": "Each dose = 500 ÷ 250 = 2 capsules. 2 × 3 × 7 = 42 capsules.",
+      "diagram": false
     }
   ]
 }
