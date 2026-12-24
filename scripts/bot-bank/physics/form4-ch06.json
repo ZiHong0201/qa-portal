@@ -2131,6 +2131,876 @@
       "answer": "B",
       "explanation": "Rays from a distant object are almost parallel, so a concave mirror focuses them at its focal point. The mirror-to-screen distance is f = 18 cm.",
       "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "6b82159f-7f1c-4453-b5ff-5d0f9b0f53a4",
+      "topic": "6.1 Refraction of Light",
+      "question": "The diagram shows a coach beside a pool and a diver in the water. In Diagram 8(b), the diver sees the image of the coach at P.\n\nWhat happens to the light from the coach as it enters the water?",
+      "choices": [
+        "It speeds up and bends away from the normal",
+        "It speeds up and bends towards the normal",
+        "It slows down and bends away from the normal",
+        "It slows down and bends towards the normal"
+      ],
+      "answer": "D",
+      "explanation": "Light enters an optically denser medium, so it slows down and bends towards the normal. The diver sees the light as if it came in a straight line from P, higher than the coach.",
+      "diagram": true
+    },
+    {
+      "id": "144",
+      "source": "e642a88d-7c64-42cd-b5d4-990a77736016",
+      "topic": "6.1 Refraction of Light",
+      "question": "The diagram shows a glass filled with a liquid to a height of 9 cm. A liquid of refractive index 1.50 is replaced with water of refractive index 1.33, filled to the same height.\n\nHow does the apparent depth of the base change?",
+      "choices": [
+        "It increases from 6.0 cm to 6.8 cm",
+        "It stays the same at 9.0 cm",
+        "It decreases from 6.8 cm to 6.0 cm",
+        "It increases from 9.0 cm to 12.0 cm"
+      ],
+      "answer": "A",
+      "explanation": "Apparent depth = real depth ÷ n. With n = 1.50 it is 9 ÷ 1.50 = 6.0 cm; with water it is 9 ÷ 1.33 = 6.8 cm.",
+      "diagram": true
+    },
+    {
+      "id": "145",
+      "source": "cmtvahpef00vbz0wkwthqnafq",
+      "topic": "6.1 Refraction of Light",
+      "question": "The diagram shows a light ray travelling from medium X to medium Y. The angle i is 40° and the angle r is 69°.\n\nIf medium Y is air, with a refractive index of 1.00, what is the refractive index of medium X?",
+      "choices": [
+        "1.45",
+        "1.33",
+        "0.69",
+        "1.73"
+      ],
+      "answer": "A",
+      "explanation": "n(X) sin 40° = 1.00 × sin 69°, so n(X) = 0.934 ÷ 0.643 = 1.45.",
+      "diagram": true
+    },
+    {
+      "id": "146",
+      "source": "554c3622-822e-48c8-837f-a9d62186104f",
+      "topic": "6.1 Refraction of Light",
+      "question": "The diagram shows a light ray propagating from water to air, with θ = 49.7°. A second ray is now sent from the air back along the path of the refracted ray.\n\nWhat is the angle of refraction of this second ray in the water?",
+      "choices": [
+        "40.3°",
+        "49.7°",
+        "35.0°",
+        "55.0°"
+      ],
+      "answer": "C",
+      "explanation": "A light ray follows the same path when its direction is reversed. The second ray enters the water at 49.7° and is refracted at 35.0°.",
+      "diagram": true
+    },
+    {
+      "id": "147",
+      "source": "fdf9c1b9-6ab9-4bbe-bfad-22f680906bd2",
+      "topic": "6.1 Refraction of Light",
+      "question": "The diagram shows Amira standing below a pool with a transparent Perspex base. Her brother swims 1.20 m above the base. The refractive index of water is 1.33 and the effect of the Perspex can be ignored.\n\nHow far above the base does he appear to be?",
+      "choices": [
+        "1.33 m",
+        "1.20 m",
+        "1.60 m",
+        "0.90 m"
+      ],
+      "answer": "D",
+      "explanation": "Apparent distance = real distance ÷ n = 1.20 ÷ 1.33 = 0.90 m. He looks closer to Amira than he really is.",
+      "diagram": true
+    },
+    {
+      "id": "148",
+      "source": "9e41baff-543e-40a0-8452-ecbec33b1c9f",
+      "topic": "6.1 Refraction of Light",
+      "question": "A student looks from above at a pin under different depths of a liquid. The results are:\n\nReal depth: 4.0 cm, 8.0 cm, 12.0 cm\nApparent depth: 2.9 cm, 5.7 cm, 8.6 cm\n\nWhat is the refractive index of the liquid?",
+      "choices": [
+        "1.4",
+        "0.7",
+        "1.3",
+        "1.6"
+      ],
+      "answer": "A",
+      "explanation": "n = real depth ÷ apparent depth. 4.0 ÷ 2.9, 8.0 ÷ 5.7 and 12.0 ÷ 8.6 all give about 1.4.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "7ccb52de-e192-473a-aae2-3587000ee443",
+      "topic": "6.1 Refraction of Light",
+      "question": "To find the apparent depth of a pin in a beaker of water, a student moves a second pin outside the beaker up and down until there is no parallax between it and the image of the first pin.\n\nWhat does the position of the second pin show?",
+      "choices": [
+        "The focal point of the water in the beaker",
+        "The position of the surface of the water",
+        "The position of the image in the water",
+        "The real position of the pin in the water"
+      ],
+      "answer": "C",
+      "explanation": "With no parallax, the second pin is at the same level as the image. The apparent depth is then measured from the water surface to this level.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "56b1971e-22d5-42c5-8574-8af6167227fc",
+      "topic": "6.1 Refraction of Light",
+      "question": "A light ray travels from water into glass at an angle of incidence of 45°. The refractive indices of water and glass are 1.33 and 1.50.\n\nWhat is the angle of refraction in the glass?",
+      "choices": [
+        "52.9°",
+        "38.8°",
+        "45.0°",
+        "28.1°"
+      ],
+      "answer": "B",
+      "explanation": "1.33 × sin 45° = 1.50 × sin r, so sin r = 0.627 and r = 38.8°.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "d26fbb33-7b73-42f0-b3c8-f71b97019479",
+      "topic": "6.1 Refraction of Light",
+      "question": "A light ray in air strikes the surface of a glass block along the normal.\n\nWhat happens to the light as it enters the glass?",
+      "choices": [
+        "It keeps the same speed and direction",
+        "It speeds up but does not change direction",
+        "It slows down but does not change direction",
+        "It slows down and bends towards the normal"
+      ],
+      "answer": "C",
+      "explanation": "Light always slows down when it enters glass from air. Its direction does not change because the angle of incidence is 0°.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "d6aed2f3-49e6-4476-af24-c81dd7b8a994",
+      "topic": "6.1 Refraction of Light",
+      "question": "A student measures the speed of light in air and in a plastic, and calculates the refractive index of the plastic as 0.67.\n\nWhat mistake did the student most likely make?",
+      "choices": [
+        "The speed in air was divided by the speed in plastic",
+        "The two speeds were added together",
+        "The speed in plastic was divided by the speed in air",
+        "The two speeds were multiplied together"
+      ],
+      "answer": "C",
+      "explanation": "n = speed in air ÷ speed in the medium. Light is slower in the plastic, so n must be more than 1. The correct value is 1 ÷ 0.67 = 1.5.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "d6aed2f3-49e6-4476-af24-c81dd7b8a994",
+      "topic": "6.1 Refraction of Light",
+      "question": "An optical fibre 3000 m long has a core of refractive index 1.50. The speed of light in a vacuum is 3.00 × 10⁸ m s⁻¹.\n\nHow long does light take to travel straight along the core?",
+      "choices": [
+        "1.0 × 10⁻⁵ s",
+        "6.7 × 10⁻⁶ s",
+        "1.5 × 10⁻⁴ s",
+        "1.5 × 10⁻⁵ s"
+      ],
+      "answer": "D",
+      "explanation": "Speed in the core = 3.00 × 10⁸ ÷ 1.50 = 2.00 × 10⁸ m s⁻¹. Time = 3000 ÷ (2.00 × 10⁸) = 1.5 × 10⁻⁵ s.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "e7fde030-f9b9-4c3b-b67f-e9a6ff01d838",
+      "topic": "6.1 Refraction of Light",
+      "question": "The table shows the results for a ray of light entering a glass block from air.\n\nAngle of incidence: 20°, 30°, 40°, 50°\nAngle of refraction: 13°, 19°, 30°, 31°\n\nWhich angle of refraction should be measured again?",
+      "choices": [
+        "31°",
+        "13°",
+        "30°",
+        "19°"
+      ],
+      "answer": "C",
+      "explanation": "sin i ÷ sin r is about 1.5 for the readings at 20°, 30° and 50°, but only 1.29 for the one at 40°. The angle there should be about 25°.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "7ccb52de-e192-473a-aae2-3587000ee443",
+      "topic": "6.1 Refraction of Light",
+      "question": "A glass rod can hardly be seen when it is dipped into a certain clear oil.\n\nWhat is the best explanation?",
+      "choices": [
+        "The oil and the glass have the same refractive index",
+        "The oil has a much lower refractive index than the glass",
+        "Light travels faster in the oil than in air",
+        "The oil absorbs all the light that enters it"
+      ],
+      "answer": "A",
+      "explanation": "When the refractive indices are equal, light passes from oil to glass without changing speed or direction. No light is bent or reflected at the edge of the rod, so it is hard to see.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "9e41baff-543e-40a0-8452-ecbec33b1c9f",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "The diagram shows a coin at the bottom of a container of liquid and the image of the coin.\n\nWhat is the critical angle of the liquid in air?",
+      "choices": [
+        "52.0°",
+        "38.0°",
+        "42.0°",
+        "22.6°"
+      ],
+      "answer": "B",
+      "explanation": "n = real depth ÷ apparent depth = 13 ÷ 8 = 1.625. sin c = 1 ÷ 1.625 = 0.615, so c = 38.0°.",
+      "diagram": true
+    },
+    {
+      "id": "157",
+      "source": "3d78bed7-6cec-4f8a-bd56-82304ef3b76b",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "The diagram shows a ray of light passing from medium Q to medium P, and another ray passing from medium R to medium P. The angles of incidence are then increased.\n\nWhich ray can undergo total internal reflection?",
+      "choices": [
+        "Neither ray, as P is the densest medium",
+        "Only the ray from Q, as Q is denser than P",
+        "Only the ray from R, as R is denser than P",
+        "Both of the rays, as P is the densest medium"
+      ],
+      "answer": "C",
+      "explanation": "The ray from R bends away from the normal in P, so R is optically denser than P. The ray from Q bends towards the normal, so Q is less dense than P and it cannot be totally reflected.",
+      "diagram": true
+    },
+    {
+      "id": "158",
+      "source": "3368f33a-ab2e-48c9-9f7a-2fb1e20ad4d3",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "The diagram shows a ray of light propagating in a transparent semicircular block.\n\nWhich could be the critical angle of the block?",
+      "choices": [
+        "35°",
+        "49°",
+        "39°",
+        "42°"
+      ],
+      "answer": "A",
+      "explanation": "The ray is totally reflected at an angle of incidence of 37°, so the critical angle must be smaller than 37°.",
+      "diagram": true
+    },
+    {
+      "id": "159",
+      "source": "cmtvagw3c00p5z0wkkz7p9n2r",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "The diagram shows a light ray PO in water and four possible paths of the light after point O. The critical angle of water is 48° and θ is 54°.\n\nWhich path does the light follow?",
+      "choices": [
+        "OT",
+        "OR",
+        "OS",
+        "OU"
+      ],
+      "answer": "A",
+      "explanation": "54° is greater than the critical angle, so the ray is totally reflected in the water. The angle of reflection equals the angle of incidence, which is path OT.",
+      "diagram": true
+    },
+    {
+      "id": "160",
+      "source": "4405913b-8b84-48ac-a226-5a43c43b8a42",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "The diagram shows a diamond. A cheap copy is cut to the same shape from a material of refractive index 1.70. The critical angle of diamond is 24°.\n\nWhat is the critical angle of the copy, and how does it compare in sparkle?",
+      "choices": [
+        "36°, so it sparkles more",
+        "36°, so it sparkles less",
+        "54°, so it sparkles less",
+        "17°, so it sparkles more"
+      ],
+      "answer": "B",
+      "explanation": "sin c = 1 ÷ 1.70 = 0.588, so c = 36°. With a larger critical angle, less light is totally reflected inside it.",
+      "diagram": true
+    },
+    {
+      "id": "161",
+      "source": "3cf9b442-e291-4768-b24e-da8ac915145f",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "The critical angles of two liquids in air are 50° for liquid X and 40° for liquid Y.\n\nWhich statement is correct?",
+      "choices": [
+        "Light travels slower in Y than in X",
+        "X has a higher refractive index than Y",
+        "X is optically denser than Y",
+        "Light travels slower in X than in Y"
+      ],
+      "answer": "A",
+      "explanation": "sin c = 1/n, so a smaller critical angle means a higher refractive index. Y has the higher refractive index, so light is slower in Y.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "c8ce2d6d-9d0b-4070-b20a-9c7834f67760",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "A doctor uses an endoscope made of bundles of optical fibres to look inside a patient's stomach.\n\nHow do the fibres bring the image out of the body?",
+      "choices": [
+        "Light travels round the bends in the air between fibres",
+        "Light is totally reflected many times along each fibre",
+        "Light is refracted out of the side of each fibre",
+        "Light is changed into electric current in each fibre"
+      ],
+      "answer": "B",
+      "explanation": "Light meets the wall of each fibre at more than the critical angle, so it is totally internally reflected again and again until it reaches the other end.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "72f2c8d3-4e46-46c2-8229-9a75a75b4988",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "A ray of light enters a 45°–90°–45° glass prism along the normal to its longest side. The critical angle of the glass is 42°.\n\nThrough what angle has the ray turned when it leaves the prism?",
+      "choices": [
+        "90°",
+        "180°",
+        "135°",
+        "45°"
+      ],
+      "answer": "B",
+      "explanation": "The ray meets each short side at 45°, which is more than 42°, so it is totally reflected twice. Each reflection turns it through 90°, so it comes out travelling the opposite way.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "dcbbe611-250f-4066-9b4a-bcf88d9e2ed9",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "A ray inside a glass prism strikes one face at 45° and is totally reflected. A layer of water is then put on the outside of that face. The refractive indices of the glass and the water are 1.50 and 1.33.\n\nWhat happens to the ray at the face now?",
+      "choices": [
+        "It is still totally reflected, as the critical angle is still 42°",
+        "It is refracted into the water, as the critical angle is now 62°",
+        "It is still totally reflected, as the critical angle is now 28°",
+        "It travels along the face, as the critical angle is now 45°"
+      ],
+      "answer": "B",
+      "explanation": "At the glass-water boundary, sin c = 1.33 ÷ 1.50, so c = 62°. The angle of incidence of 45° is less than this, so the ray passes into the water.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "82726f1a-0a58-4bfc-9f27-1b44a618a766",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "A student uses a semicircular glass block and a ray box to measure the critical angle of glass. The ray enters through the curved side and reaches the centre of the flat side.\n\nAt which moment should the angle of incidence at the flat side be read?",
+      "choices": [
+        "When the refracted ray first becomes visible",
+        "When the refracted ray lies along the normal",
+        "When the reflected ray lies along the normal",
+        "When the refracted ray lies along the flat side"
+      ],
+      "answer": "D",
+      "explanation": "The critical angle is the angle of incidence in the denser medium when the angle of refraction is 90°, which means the refracted ray lies along the surface.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "b702ceca-6054-4105-af79-50a6251bafcc",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "A technician bends an optical fibre very sharply. The signal at the other end becomes much weaker.\n\nWhat is the most likely reason?",
+      "choices": [
+        "The refractive index of the core has fallen below 1.00",
+        "Some light meets the wall at more than the critical angle",
+        "Some light meets the wall at less than the critical angle",
+        "The light travels faster in the bent part of the fibre"
+      ],
+      "answer": "C",
+      "explanation": "At a very sharp bend the angle of incidence at the wall can become smaller than the critical angle. Some of the light is then refracted out of the core.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "f9dca2c3-96e5-4c1b-9824-2205977d60e4",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "A small lamp shines in all directions at the bottom of a deep pool at night. From above, light is seen coming out through only a circular patch of the water surface.\n\nWhy does no light come out beyond the edge of the circle?",
+      "choices": [
+        "Light there is refracted out along the normal",
+        "Light there is totally reflected back into the water",
+        "Light there is absorbed by the surface of the water",
+        "Light from the lamp cannot travel that far in water"
+      ],
+      "answer": "B",
+      "explanation": "Further from the point above the lamp, the angle of incidence is larger. Beyond the edge it is greater than the critical angle, so the light is totally internally reflected.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "468d6a88-87c0-4259-b506-3d51bc29bf3b",
+      "topic": "6.2 Total Internal Reflection",
+      "question": "A driver sees a mirage on a hot road. As the car moves towards it, the \"pool of water\" at that place disappears.\n\nWhy does it disappear?",
+      "choices": [
+        "The water on the road has been dried by the heat of the car",
+        "The air near the road has become denser than the air above it",
+        "Its light now meets the hot air below the critical angle",
+        "Light from the sky has stopped travelling towards the road"
+      ],
+      "answer": "C",
+      "explanation": "A mirage needs light that strikes the hot layer of air at an angle greater than the critical angle. When the driver is close, light reaching the eye from that spot meets the layer at a smaller angle, so it is not totally reflected.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "ecb1db29-0552-40bc-b629-dc2c8be6ecf2",
+      "topic": "6.3 Image Formation by Lenses",
+      "question": "The diagram shows an arrangement of apparatus used to study the image formed by a convex lens.\n\nWhy is this experiment best carried out in a dark room?",
+      "choices": [
+        "The focal length of the lens becomes longer",
+        "The image on the screen can be seen clearly",
+        "The bulb gives out light of a higher speed",
+        "The image becomes virtual instead of real"
+      ],
+      "answer": "B",
+      "explanation": "Other light falling on the screen makes the image look faint. In a dark room it is easier to judge when the image is sharp.",
+      "diagram": true
+    },
+    {
+      "id": "170",
+      "source": "ecb1db29-0552-40bc-b629-dc2c8be6ecf2",
+      "topic": "6.3 Image Formation by Lenses",
+      "question": "The diagram shows an arrangement of apparatus used to study the image formed by a convex lens.\n\nWhat should be done to the object, the lens and the screen before the readings are taken?",
+      "choices": [
+        "Set the lens nearer to the bulb than the object is",
+        "Set the screen at the focal point and keep it fixed there",
+        "Set their centres at the same height, in a straight line",
+        "Set the object and the screen on the same side of the lens"
+      ],
+      "answer": "C",
+      "explanation": "The centres must lie along the principal axis of the lens. Otherwise the image is not formed at the centre of the screen and may miss it.",
+      "diagram": true
+    },
+    {
+      "id": "171",
+      "source": "f8c49ca0-9c0a-42c2-96ea-ed8582b43e5c",
+      "topic": "6.3 Image Formation by Lenses",
+      "question": "The table shows the image formed by a convex lens for four object distances.\n\n10 cm: virtual and magnified\n15 cm: image at infinity\n20 cm: real and magnified\n30 cm: real and same size\n\nWhat is the focal length of the lens?",
+      "choices": [
+        "10 cm",
+        "15 cm",
+        "20 cm",
+        "30 cm"
+      ],
+      "answer": "B",
+      "explanation": "The image is at infinity when the object is at the focal point, so f = 15 cm. This agrees with a same-size image at 2f = 30 cm.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "9d280f51-8a0c-4518-9baf-32eafccb0a0b",
+      "topic": "6.3 Image Formation by Lenses",
+      "question": "A light ray in air travels towards a concave lens. It is aimed at the focal point on the far side of the lens.\n\nHow does the ray travel after the lens?",
+      "choices": [
+        "Parallel to the principal axis",
+        "Through the focal point on the far side",
+        "Straight on without bending at all",
+        "Back along its original path"
+      ],
+      "answer": "A",
+      "explanation": "A ray aimed at the focal point on the far side of a concave lens is bent outwards and leaves parallel to the principal axis.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "40a99ef3-5cbd-41e2-928a-e113846aa84d",
+      "topic": "6.3 Image Formation by Lenses",
+      "question": "A student draws two rays from the tip of an object to a concave lens: one parallel to the principal axis and one through the optical centre. After the lens the two rays spread apart.\n\nHow can he find the position of the image?",
+      "choices": [
+        "Mark the point where the ray through the centre leaves the lens",
+        "Extend both of the rays forwards until they meet beyond the lens",
+        "Mark the point where the parallel ray first enters the lens",
+        "Extend the bent ray backwards until it meets the central ray"
+      ],
+      "answer": "D",
+      "explanation": "The image is where the rays appear to come from. The diverging ray is extended backwards with a dotted line, and the image tip is where it crosses the central ray.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "2070bc07-ac76-4755-8aae-8b4d79f31556",
+      "topic": "6.3 Image Formation by Lenses",
+      "question": "Aina looks at an insect through a lens. The image is upright, larger than the insect and on the same side of the lens as the insect.\n\nWhich lens is she using, and where is the insect?",
+      "choices": [
+        "A convex lens, with the insect between F and 2F",
+        "A concave lens, with the insect further than 2F",
+        "A concave lens, with the insect nearer than the focal point",
+        "A convex lens, with the insect nearer than the focal point"
+      ],
+      "answer": "D",
+      "explanation": "Only a convex lens gives a magnified upright image, and only when the object distance is less than f. A concave lens always gives a diminished image.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "5db5b9a6-3b31-4de9-a77d-4668e279fa9b",
+      "topic": "6.3 Image Formation by Lenses",
+      "question": "An object moves from very far away to the point 2F in front of a convex lens.\n\nHow does the position of its image change?",
+      "choices": [
+        "From F to 2F on the other side",
+        "From 2F to F on the other side",
+        "From infinity to 2F on the other side",
+        "From F to 2F on the same side"
+      ],
+      "answer": "A",
+      "explanation": "The image of a very distant object is formed at F. As the object comes nearer the image moves away from the lens, reaching 2F when the object is at 2F.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "6e2ccc1d-a15e-4dd7-b9c4-0e9852a654d6",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "The diagram shows a word on a page seen through a magnifying glass of focal length 8 cm. The lens is held 4 cm above the page. A letter on the page is 0.5 cm tall.\n\nHow tall is the letter seen through the lens?",
+      "choices": [
+        "1.0 cm",
+        "0.25 cm",
+        "1.5 cm",
+        "2.0 cm"
+      ],
+      "answer": "A",
+      "explanation": "1/v = 1/8 − 1/4 = −1/8, so v = −8 cm. The magnification is 8 ÷ 4 = 2, so the letter looks 1.0 cm tall.",
+      "diagram": true
+    },
+    {
+      "id": "177",
+      "source": "0976cb30-422d-4716-9677-cc30f814a1bc",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "The diagram shows an object in front of a convex lens. A sharp image of the same size as the object is formed on a screen.\n\nWhat is the focal length of the lens?",
+      "choices": [
+        "32 cm",
+        "4 cm",
+        "16 cm",
+        "8 cm"
+      ],
+      "answer": "D",
+      "explanation": "A real image of the same size is formed when u = 2f. So 2f = 16 cm and f = 8 cm.",
+      "diagram": true
+    },
+    {
+      "id": "178",
+      "source": "b0522bb8-43e9-4340-950a-4e2dbb977483",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "The diagram shows a graph of 1/v against 1/u for a convex lens. The experiment is repeated with a thinner convex lens made of the same glass.\n\nHow does the new line compare with the original line?",
+      "choices": [
+        "Parallel to it and further from the origin",
+        "Parallel to it and nearer to the origin",
+        "Steeper, with the same intercept on the 1/v axis",
+        "Less steep, with the same intercept on the 1/v axis"
+      ],
+      "answer": "B",
+      "explanation": "A thinner lens has a longer focal length, so both intercepts, 1/f, are smaller. The gradient is always −1, so the lines are parallel.",
+      "diagram": true
+    },
+    {
+      "id": "179",
+      "source": "b0522bb8-43e9-4340-950a-4e2dbb977483",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "The diagram shows a graph of 1/v against 1/u for a convex lens. Both intercepts are 0.05 cm⁻¹. At one point on the line, 1/u is 0.03 cm⁻¹.\n\nWhat is the image distance at that point?",
+      "choices": [
+        "33 cm",
+        "50 cm",
+        "12.5 cm",
+        "20 cm"
+      ],
+      "answer": "B",
+      "explanation": "1/v = 1/f − 1/u = 0.05 − 0.03 = 0.02 cm⁻¹, so v = 50 cm.",
+      "diagram": true
+    },
+    {
+      "id": "180",
+      "source": "df44b588-f276-453f-8ca1-9e179135b1af",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "An object is placed 40 cm from a concave lens. The image is one third as tall as the object.\n\nWhat is the focal length of the lens?",
+      "choices": [
+        "−20 cm",
+        "−13 cm",
+        "−10 cm",
+        "−60 cm"
+      ],
+      "answer": "A",
+      "explanation": "The image is virtual, so v = −40/3 cm. 1/f = 1/40 − 3/40 = −1/20, so f = −20 cm.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "2070bc07-ac76-4755-8aae-8b4d79f31556",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "A convex lens of focal length 12 cm is used as a magnifying glass. The upright image is three times as tall as the object.\n\nWhat is the object distance?",
+      "choices": [
+        "4 cm",
+        "16 cm",
+        "24 cm",
+        "8 cm"
+      ],
+      "answer": "D",
+      "explanation": "The image is virtual, so v = −3u. 1/12 = 1/u − 1/(3u) = 2/(3u), so u = 8 cm. At 16 cm the image would be three times as tall but inverted.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "36940883-74d3-4160-ac78-2c6a44f0f4e1",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "A lit object and a screen are 60 cm apart. A convex lens midway between them forms a sharp image on the screen.\n\nWhat is the focal length of the lens?",
+      "choices": [
+        "20 cm",
+        "30 cm",
+        "60 cm",
+        "15 cm"
+      ],
+      "answer": "D",
+      "explanation": "u = v = 30 cm. 1/f = 1/30 + 1/30 = 1/15, so f = 15 cm.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "79f36454-1a28-422c-913f-917eb5d4b04c",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "Four pairs of readings are taken with the same convex lens.\n\nP: u = 12 cm, v = 36 cm\nQ: u = 18 cm, v = 18 cm\nR: u = 27 cm, v = 16 cm\nS: u = 45 cm, v = 11 cm\n\nWhich pair is most likely to be wrong?",
+      "choices": [
+        "R",
+        "Q",
+        "P",
+        "S"
+      ],
+      "answer": "A",
+      "explanation": "P and Q give f = 9.0 cm and S gives 8.8 cm. R gives 10.0 cm; for u = 27 cm, v should be 13.5 cm.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "36a95545-4d54-4a60-8a16-78993231e653",
+      "topic": "6.4 Thin Lens Formula",
+      "question": "A sharp image of a bulb is formed on a screen by a convex lens of focal length 10 cm. The bulb is moved from 30 cm to 15 cm from the lens.\n\nHow must the screen be moved to get a sharp image again?",
+      "choices": [
+        "15 cm further from the lens",
+        "15 cm nearer to the lens",
+        "5 cm nearer to the lens",
+        "30 cm further from the lens"
+      ],
+      "answer": "A",
+      "explanation": "At u = 30 cm, v = 15 cm. At u = 15 cm, v = 30 cm. The screen moves 30 − 15 = 15 cm away from the lens.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "c96ad9b9-f4a5-40fa-9dc4-26ec3f7bc6a5",
+      "topic": "6.5 Optical Instruments",
+      "question": "The diagram shows two lenses, P and Q, made of the same glass. A student now wants to use them to build a compound microscope.\n\nWhich lens should be the objective lens, and why?",
+      "choices": [
+        "Q, because its focal length is longer",
+        "P, because its focal length is shorter",
+        "Q, because its focal length is shorter",
+        "P, because its focal length is longer"
+      ],
+      "answer": "B",
+      "explanation": "In a compound microscope the objective lens has a shorter focal length than the eyepiece. P is thicker, so its focal length is shorter.",
+      "diagram": true
+    },
+    {
+      "id": "186",
+      "source": "cmtvahjfz00u9z0wkiq4gvm5o",
+      "topic": "6.5 Optical Instruments",
+      "question": "The diagram shows the ray diagram of a compound microscope.\n\nWhich image could be formed on a screen placed at its position?",
+      "choices": [
+        "Both the first image and the final image",
+        "Neither the first image nor the final image",
+        "Only the image formed by the objective lens",
+        "Only the final image formed by the eyepiece"
+      ],
+      "answer": "C",
+      "explanation": "The first image is real because light rays actually meet there. The final image is virtual: the dotted lines show that the rays only appear to come from it.",
+      "diagram": true
+    },
+    {
+      "id": "187",
+      "source": "a0fb6d3f-e66f-44b1-b9e8-f5959864f7ba",
+      "topic": "6.5 Optical Instruments",
+      "question": "A student wants to build an astronomical telescope with a magnification of 12. At normal adjustment the lenses must be 65 cm apart.\n\nWhich pair of lenses should be chosen?",
+      "choices": [
+        "Objective 55 cm, eyepiece 10 cm",
+        "Objective 5 cm, eyepiece 60 cm",
+        "Objective 48 cm, eyepiece 4 cm",
+        "Objective 60 cm, eyepiece 5 cm"
+      ],
+      "answer": "D",
+      "explanation": "Magnification = 60 ÷ 5 = 12 and L = 60 + 5 = 65 cm. The 48 cm and 4 cm pair also gives 12, but its length is only 52 cm.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "7163d078-3c0c-4cee-807b-1dbfbcad22fc",
+      "topic": "6.5 Optical Instruments",
+      "question": "At normal adjustment, the lenses of an astronomical telescope are 105 cm apart and its magnification is 20.\n\nWhat is the focal length of the objective lens?",
+      "choices": [
+        "85 cm",
+        "5 cm",
+        "100 cm",
+        "125 cm"
+      ],
+      "answer": "C",
+      "explanation": "fₒ = 20fₑ and fₒ + fₑ = 105 cm, so 21fₑ = 105 and fₑ = 5 cm. The objective lens has fₒ = 100 cm.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "087856ef-6482-419b-838a-11c064adaf50",
+      "topic": "6.5 Optical Instruments",
+      "question": "The objective lens and the eyepiece of a compound microscope have focal lengths of 2 cm and 5 cm.\n\nWhich could be the distance between the two lenses at normal adjustment?",
+      "choices": [
+        "3 cm",
+        "7 cm",
+        "5 cm",
+        "20 cm"
+      ],
+      "answer": "D",
+      "explanation": "In a compound microscope at normal adjustment, L is greater than fₒ + fₑ = 7 cm. Only 20 cm is greater than 7 cm.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "2578f4aa-ba35-4d86-8033-d569dc6ad1c1",
+      "topic": "6.5 Optical Instruments",
+      "question": "Why is the camera lens of a smartphone made with a very short focal length?",
+      "choices": [
+        "So that the image on the sensor is larger than the object",
+        "So that the sensor can be close to the lens in a thin phone",
+        "So that the sensor can be placed between the lens and F",
+        "So that the image on the sensor becomes virtual and upright"
+      ],
+      "answer": "B",
+      "explanation": "The image of a distant object is formed close to the focal point. A short focal length lets the lens and sensor fit into a thin phone.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "cmtvahn5i00uyz0wk1g0p64m5",
+      "topic": "6.5 Optical Instruments",
+      "question": "A student looks at the Moon through an astronomical telescope and sees it upside down.\n\nWhat is the reason?",
+      "choices": [
+        "The two lenses are fixed too far apart at normal adjustment",
+        "The objective lens inverts the image and the eyepiece does not turn it back",
+        "The eyepiece inverts the image and the objective lens does not turn it back",
+        "The objective lens and the eyepiece each turn the image upside down"
+      ],
+      "answer": "B",
+      "explanation": "The objective lens forms a real, inverted first image. The eyepiece acts as a magnifying glass, so its image stays the same way up as the first image, which is inverted.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "cmtvah9v800sgz0wkbnn8kvf1",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "The diagram shows an object placed in front of a concave mirror.\n\nWhat should be done to get an upright, magnified image?",
+      "choices": [
+        "Move the object to 5 cm from the mirror",
+        "Move the object to 7 cm from the mirror",
+        "Move the object to 15 cm from the mirror",
+        "Move the object to 3 cm from the mirror"
+      ],
+      "answer": "D",
+      "explanation": "The focal length is 5 cm. A concave mirror gives an upright, magnified image only when the object distance is less than f.",
+      "diagram": true
+    },
+    {
+      "id": "193",
+      "source": "cmtvahosk00v7z0wkz52fjd6p",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "The diagram shows two cars approaching a junction. A convex mirror at X helps the drivers to see each other. A worker suggests using a concave mirror instead.\n\nWhy is the concave mirror not suitable?",
+      "choices": [
+        "It has a much wider field of view",
+        "It always gives an image larger than the car",
+        "Cars far from it could not be reflected",
+        "Cars far from it would look inverted"
+      ],
+      "answer": "D",
+      "explanation": "Cars further than the focal length from a concave mirror give real, inverted images, which would confuse drivers. A convex mirror always gives an upright image and a wide view.",
+      "diagram": true
+    },
+    {
+      "id": "194",
+      "source": "19bd6d31-233f-44c9-acae-65aba88e9c23",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "The diagram shows a shiny dome that acts as a convex mirror. A visitor holds up a sheet of white paper in front of the dome, hoping to catch the image of the buildings on it.\n\nWhat happens?",
+      "choices": [
+        "No image forms, because the dome absorbs light",
+        "A small upright image forms on the paper",
+        "No image forms, because the image is virtual",
+        "A large inverted image forms on the paper"
+      ],
+      "answer": "C",
+      "explanation": "Rays reflected by a convex mirror diverge and only appear to come from an image behind it. A virtual image cannot be formed on a screen.",
+      "diagram": true
+    },
+    {
+      "id": "195",
+      "source": "b6904b50-fe54-4138-b804-4e797d3d5acd",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "The diagram shows an object O in front of a concave mirror and two rays reflected by the mirror.\n\nHow is the position of the image found from these rays?",
+      "choices": [
+        "Extend the reflected rays behind the mirror until they meet",
+        "Mark the point where one ray passes through the point C",
+        "Extend the reflected rays in front of the mirror until they meet",
+        "Mark the point where one ray passes through the point F"
+      ],
+      "answer": "A",
+      "explanation": "The two reflected rays spread apart in front of the mirror, so they do not meet there. Extended backwards, they meet behind the mirror, where the virtual image is.",
+      "diagram": true
+    },
+    {
+      "id": "196",
+      "source": "139dc099-83bb-4f5c-a38c-02a34928c09e",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "A light ray travels towards a convex mirror. It is aimed at the focal point behind the mirror.\n\nHow is the ray reflected?",
+      "choices": [
+        "Through the centre of curvature",
+        "At a right angle to the principal axis",
+        "Parallel to the principal axis",
+        "Back along its original path"
+      ],
+      "answer": "C",
+      "explanation": "A ray aimed at the focal point of a convex mirror is reflected parallel to the principal axis. A ray aimed at the centre of curvature would go back along its own path.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "1db6ccac-5ef2-4d4c-a79b-0ffa3f3a9c3a",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "A make-up mirror is a concave mirror of focal length 30 cm.\n\nAt which distance from the mirror should a person's face be to see an upright, magnified image?",
+      "choices": [
+        "45 cm",
+        "60 cm",
+        "20 cm",
+        "30 cm"
+      ],
+      "answer": "C",
+      "explanation": "The face must be nearer than the focal length, so less than 30 cm. At 30 cm the image is at infinity, and further away it is real and inverted.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "cmtvah6cm00rmz0wkk7od1j3k",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "An object is placed 20 cm in turn from four concave mirrors with focal lengths of 5 cm, 10 cm, 15 cm and 25 cm.\n\nWhich mirror forms a virtual image?",
+      "choices": [
+        "The 15 cm mirror",
+        "The 10 cm mirror",
+        "The 5 cm mirror",
+        "The 25 cm mirror"
+      ],
+      "answer": "D",
+      "explanation": "A concave mirror forms a virtual image only when u is less than f. Only the 25 cm mirror has a focal length greater than 20 cm.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "cmtvah6v500rrz0wksdhogxvw",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "A student stands far from three mirrors and looks at her image in each.\n\nX: inverted\nY: upright and the same size as her\nZ: upright and smaller than her\n\nWhat types of mirror are X, Y and Z?",
+      "choices": [
+        "X concave, Y plane, Z convex",
+        "X convex, Y plane, Z concave",
+        "X concave, Y convex, Z plane",
+        "X plane, Y concave, Z convex"
+      ],
+      "answer": "A",
+      "explanation": "A concave mirror gives an inverted image of a distant object, a plane mirror gives an upright image of the same size and a convex mirror gives an upright, diminished image.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "008b6c14-1c2c-453d-83a7-c4f753b9463b",
+      "topic": "6.6 Image Formation by Spherical Mirrors",
+      "question": "A concave mirror and a convex lens can each form a real image of a candle on a screen.\n\nWhich statement about the position of the screen is correct?",
+      "choices": [
+        "In front of the mirror, but on the candle side of the lens",
+        "In front of the mirror, but on the far side of the lens",
+        "Behind the mirror, but on the far side of the lens",
+        "Behind the mirror, but on the candle side of the lens"
+      ],
+      "answer": "B",
+      "explanation": "A mirror reflects light back, so its real image is on the same side as the candle. Light passes through a lens, so its real image is on the opposite side.",
+      "diagram": false
     }
   ]
 }
