@@ -52,7 +52,12 @@
       "source": "cmtvahw6e00wnz0wk6g6e206c",
       "topic": "2.7 Impulse and Impulsive Force",
       "question": "A hammer is used to drive a nail into a piece of wood. Which physics concept explains why the nail goes in?",
-      "choices": ["Impulsive force", "Inertia", "Resonance", "Buoyancy"],
+      "choices": [
+        "Impulsive force",
+        "Inertia",
+        "Resonance",
+        "Buoyancy"
+      ],
       "answer": "A",
       "explanation": "The fast-moving hammer stops in a very short time, so it exerts a large impulsive force on the nail.",
       "diagram": false
@@ -62,7 +67,12 @@
       "source": "cmtvahya300x2z0wk8xewykjg",
       "topic": "2.7 Impulse and Impulsive Force",
       "question": "A hammer of mass 0.5 kg moving at 4 m s⁻¹ is stopped by a nail in 0.01 s. What is the size of the impulsive force on the hammer?",
-      "choices": ["200 N", "20 N", "2 N", "0.2 N"],
+      "choices": [
+        "200 N",
+        "20 N",
+        "2 N",
+        "0.2 N"
+      ],
       "answer": "A",
       "explanation": "Change in momentum = 0.5 × 4 = 2 kg m s⁻¹. Force = 2 ÷ 0.01 = 200 N.",
       "diagram": false
@@ -117,7 +127,12 @@
       "source": "cmtvai4z600y6z0wk923kdpzo",
       "topic": "2.5 Momentum",
       "question": "The diagram shows a 70 kg man on a skateboard moving at 5 m s⁻¹ before he collides with a boy at rest. They move together after the collision.\n\nIf the boy's mass were 30 kg instead of 40 kg, what would their common velocity be?",
-      "choices": ["3.5 m s⁻¹", "3.2 m s⁻¹", "5.0 m s⁻¹", "2.3 m s⁻¹"],
+      "choices": [
+        "3.5 m s⁻¹",
+        "3.2 m s⁻¹",
+        "5.0 m s⁻¹",
+        "2.3 m s⁻¹"
+      ],
       "answer": "A",
       "explanation": "Momentum before = 70 × 5 = 350 kg m s⁻¹. After, (70 + 30)v = 350, so v = 3.5 m s⁻¹.",
       "diagram": true
@@ -127,7 +142,12 @@
       "source": "cmtvai4z600y6z0wk923kdpzo",
       "topic": "2.5 Momentum",
       "question": "The diagram shows a 70 kg man on a skateboard moving at 5 m s⁻¹ before he collides with a 40 kg boy at rest.\n\nWhat is the total momentum before the collision?",
-      "choices": ["350 kg m s⁻¹", "200 kg m s⁻¹", "550 kg m s⁻¹", "0 kg m s⁻¹"],
+      "choices": [
+        "350 kg m s⁻¹",
+        "200 kg m s⁻¹",
+        "550 kg m s⁻¹",
+        "0 kg m s⁻¹"
+      ],
       "answer": "A",
       "explanation": "Only the man is moving: 70 kg × 5 m s⁻¹ = 350 kg m s⁻¹. The boy at rest has no momentum.",
       "diagram": true
@@ -152,7 +172,12 @@
       "source": "cmtvai7vu00ylz0wkxsgqt70w",
       "topic": "2.5 Momentum",
       "question": "A 2 kg trolley moving at 3 m s⁻¹ collides with a 1 kg trolley at rest. They stick together. What is their common velocity?",
-      "choices": ["2 m s⁻¹", "3 m s⁻¹", "1.5 m s⁻¹", "6 m s⁻¹"],
+      "choices": [
+        "2 m s⁻¹",
+        "3 m s⁻¹",
+        "1.5 m s⁻¹",
+        "6 m s⁻¹"
+      ],
       "answer": "A",
       "explanation": "Momentum before = 2 × 3 = 6 kg m s⁻¹. After, (2 + 1)v = 6, so v = 2 m s⁻¹.",
       "diagram": false
