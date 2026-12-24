@@ -1501,6 +1501,1506 @@
       "answer": "D",
       "explanation": "Inertia depends only on mass, so only a bigger body mass gives him a greater inertia.",
       "diagram": true
+    },
+    {
+      "id": "101",
+      "source": "a2c38cf4-36e6-4c71-9a3b-41bbe988d0f1",
+      "topic": "11.1 Linear Motion",
+      "question": "What is meant by linear motion?",
+      "choices": [
+        "Motion around a circular path",
+        "Motion that repeats to and fro",
+        "Motion along a straight line",
+        "Motion that keeps changing direction"
+      ],
+      "answer": "C",
+      "explanation": "Linear motion is motion in a straight line.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "37b9b4f1-927c-41a5-9219-806960fe3b69",
+      "topic": "11.1 Linear Motion",
+      "question": "What is the SI unit of acceleration?",
+      "choices": [
+        "m² s⁻¹",
+        "m s⁻¹",
+        "m s",
+        "m s⁻²"
+      ],
+      "answer": "D",
+      "explanation": "Acceleration = change in velocity ÷ time, so its unit is m s⁻¹ ÷ s = m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "a2c38cf4-36e6-4c71-9a3b-41bbe988d0f1",
+      "topic": "11.1 Linear Motion",
+      "question": "A square field has sides of 30 m. A student starts at one corner and walks along three sides of the field.\n\nWhat are the distance she walks and the size of her displacement?",
+      "choices": [
+        "Distance: 90 m | Displacement: 30 m",
+        "Distance: 90 m | Displacement: 90 m",
+        "Distance: 120 m | Displacement: 0 m",
+        "Distance: 30 m | Displacement: 90 m"
+      ],
+      "answer": "A",
+      "explanation": "Distance = 3 × 30 = 90 m. After three sides she is at the corner next to her starting corner, so her displacement is one side, 30 m.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "9974702e-730e-4420-be1e-5f4cc01263d0",
+      "topic": "11.1 Linear Motion",
+      "question": "A swimmer swims one length of a 50 m pool, turns and swims back to the starting end. The whole swim takes 80 s.\n\nWhat are her average speed and average velocity?",
+      "choices": [
+        "Average speed: 0.625 m s⁻¹ | Average velocity: 0 m s⁻¹",
+        "Average speed: 1.25 m s⁻¹ | Average velocity: 1.25 m s⁻¹",
+        "Average speed: 0 m s⁻¹ | Average velocity: 1.25 m s⁻¹",
+        "Average speed: 1.25 m s⁻¹ | Average velocity: 0 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Average speed = 100 ÷ 80 = 1.25 m s⁻¹. She ends where she started, so her displacement and her average velocity are zero.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "83948d07-fdc1-4906-ad6d-15f5f2fc6aa3",
+      "topic": "11.1 Linear Motion",
+      "question": "An aeroplane flies 600 km due north in 1.5 hours along a straight path.\n\nWhat is the velocity of the aeroplane?",
+      "choices": [
+        "900 km/h to the south",
+        "400 km/h to the north",
+        "400 km/h to the south",
+        "900 km/h to the north"
+      ],
+      "answer": "B",
+      "explanation": "Velocity = displacement ÷ time = 600 ÷ 1.5 = 400 km/h, in the direction of the displacement (north).",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "9974702e-730e-4420-be1e-5f4cc01263d0",
+      "topic": "11.1 Linear Motion",
+      "question": "A train moves at a steady speed of 25 m s⁻¹.\n\nHow long does it take to travel 2 km?",
+      "choices": [
+        "500 s",
+        "125 s",
+        "50 s",
+        "80 s"
+      ],
+      "answer": "D",
+      "explanation": "2 km = 2 000 m. Time = distance ÷ speed = 2 000 ÷ 25 = 80 s.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "9974702e-730e-4420-be1e-5f4cc01263d0",
+      "topic": "11.1 Linear Motion",
+      "question": "A jogger runs at a steady speed of 3 m s⁻¹ for 5 minutes.\n\nHow far does he run?",
+      "choices": [
+        "100 m",
+        "180 m",
+        "15 m",
+        "900 m"
+      ],
+      "answer": "D",
+      "explanation": "5 minutes = 300 s. Distance = speed × time = 3 × 300 = 900 m.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "37b9b4f1-927c-41a5-9219-806960fe3b69",
+      "topic": "11.1 Linear Motion",
+      "question": "A cheetah runs at 15 m s⁻¹.\n\nWhat is this speed in km/h?",
+      "choices": [
+        "150 km/h",
+        "4.2 km/h",
+        "54 km/h",
+        "90 km/h"
+      ],
+      "answer": "C",
+      "explanation": "15 m s⁻¹ = 15 × 3 600 ÷ 1 000 = 54 km/h.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "37b9b4f1-927c-41a5-9219-806960fe3b69",
+      "topic": "11.1 Linear Motion",
+      "question": "A lorry on a straight road increases its velocity from 12 m s⁻¹ to 30 m s⁻¹ in 9 s.\n\nWhat is its acceleration?\n\n[Acceleration = (Final velocity − Initial velocity) ÷ Time taken]",
+      "choices": [
+        "18 m s⁻²",
+        "2 m s⁻²",
+        "3.3 m s⁻²",
+        "4.7 m s⁻²"
+      ],
+      "answer": "B",
+      "explanation": "Acceleration = (30 − 12) ÷ 9 = 2 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "77475515-219d-4db5-97cf-62158eb07f86",
+      "topic": "11.1 Linear Motion",
+      "question": "A car moving at 24 m s⁻¹ brakes with a uniform deceleration of 6 m s⁻².\n\nHow long does the car take to stop?",
+      "choices": [
+        "144 s",
+        "30 s",
+        "4 s",
+        "18 s"
+      ],
+      "answer": "C",
+      "explanation": "The velocity drops by 6 m s⁻¹ every second, so time = 24 ÷ 6 = 4 s.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "77475515-219d-4db5-97cf-62158eb07f86",
+      "topic": "11.1 Linear Motion",
+      "question": "A motorcycle moving at 28 m s⁻¹ slows down with a uniform deceleration of 3 m s⁻² for 5 s.\n\nWhat is its velocity after the 5 s?",
+      "choices": [
+        "13 m s⁻¹",
+        "15 m s⁻¹",
+        "25 m s⁻¹",
+        "43 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Decrease in velocity = 3 × 5 = 15 m s⁻¹. Final velocity = 28 − 15 = 13 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "37b9b4f1-927c-41a5-9219-806960fe3b69",
+      "topic": "11.1 Linear Motion",
+      "question": "A car accelerates uniformly at 2 m s⁻² for 6 s and reaches a velocity of 20 m s⁻¹.\n\nWhat was its initial velocity?",
+      "choices": [
+        "8 m s⁻¹",
+        "32 m s⁻¹",
+        "26 m s⁻¹",
+        "12 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Increase in velocity = 2 × 6 = 12 m s⁻¹. Initial velocity = 20 − 12 = 8 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "37b9b4f1-927c-41a5-9219-806960fe3b69",
+      "topic": "11.1 Linear Motion",
+      "question": "The change in velocity of four vehicles is recorded.\n\nP: 0 m s⁻¹ to 20 m s⁻¹ in 10 s\nQ: 10 m s⁻¹ to 25 m s⁻¹ in 5 s\nR: 5 m s⁻¹ to 15 m s⁻¹ in 4 s\nS: 0 m s⁻¹ to 12 m s⁻¹ in 8 s\n\nWhich vehicle has the greatest acceleration?",
+      "choices": [
+        "Vehicle S",
+        "Vehicle P",
+        "Vehicle R",
+        "Vehicle Q"
+      ],
+      "answer": "D",
+      "explanation": "P: 2 m s⁻², Q: 3 m s⁻², R: 2.5 m s⁻², S: 1.5 m s⁻². Q has the greatest acceleration.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "b4d94f2e-e1ff-4ab9-864c-cd85a30d6779",
+      "topic": "11.1 Linear Motion",
+      "question": "A trolley moves with a uniform acceleration.\n\nWhat does this mean?",
+      "choices": [
+        "It moves the same distance during every second",
+        "Its velocity stays the same during every second",
+        "Its velocity increases by the same amount every second",
+        "Its acceleration increases by the same amount every second"
+      ],
+      "answer": "C",
+      "explanation": "Uniform acceleration means the velocity changes at a constant rate.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "b4d94f2e-e1ff-4ab9-864c-cd85a30d6779",
+      "topic": "11.1 Linear Motion",
+      "question": "A car goes round a roundabout at a steady 30 km/h.\n\nWhich statement about the car is correct?",
+      "choices": [
+        "Its velocity is constant but its speed changes",
+        "Its speed is constant but its velocity changes",
+        "Its speed and its velocity are both constant",
+        "Its speed and its velocity are both changing"
+      ],
+      "answer": "B",
+      "explanation": "Velocity includes direction. The direction of the car keeps changing, so its velocity changes although its speed does not.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "b4d94f2e-e1ff-4ab9-864c-cd85a30d6779",
+      "topic": "11.1 Linear Motion",
+      "question": "Which object has zero acceleration?",
+      "choices": [
+        "A durian falling from a branch to the ground",
+        "A bus slowing down as it comes to a bus stop",
+        "A racing car speeding up from the starting line",
+        "A train at a steady 80 km/h on a straight track"
+      ],
+      "answer": "D",
+      "explanation": "Zero acceleration means the velocity does not change: steady speed in a straight line.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "448b8ae2-63f0-402e-85f5-e6fe7d6ed04a",
+      "topic": "11.1 Linear Motion",
+      "question": "A ticker timer is used to study the motion of a trolley.\n\nWhat is one tick?",
+      "choices": [
+        "The distance between two neighbouring dots",
+        "The number of dots made in one second",
+        "The time interval between two neighbouring dots",
+        "The total length of the ticker tape used"
+      ],
+      "answer": "C",
+      "explanation": "One tick is the time between one dot and the next. For a 50 Hz ticker timer, one tick is 0.02 s.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "448b8ae2-63f0-402e-85f5-e6fe7d6ed04a",
+      "topic": "11.1 Linear Motion",
+      "question": "A ticker timer has a frequency of 50 Hz. A strip of ticker tape has 6 dots, counted from the first dot to the last.\n\nHow many ticks are on the strip, and how long did it take to make?",
+      "choices": [
+        "5 ticks | 0.10 s",
+        "6 ticks | 0.12 s",
+        "5 ticks | 0.25 s",
+        "6 ticks | 0.30 s"
+      ],
+      "answer": "A",
+      "explanation": "6 dots have 5 gaps, so there are 5 ticks. One tick = 1 ÷ 50 = 0.02 s, so the time is 5 × 0.02 = 0.10 s.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "448b8ae2-63f0-402e-85f5-e6fe7d6ed04a",
+      "topic": "11.1 Linear Motion",
+      "question": "On a ticker tape, the dots made first are far apart and the dots made later are closer and closer together.\n\nWhat is the motion of the object that pulled the tape?",
+      "choices": [
+        "Its velocity is increasing",
+        "Its velocity is uniform",
+        "Its velocity is decreasing",
+        "Its velocity is zero"
+      ],
+      "answer": "C",
+      "explanation": "Each gap is made in the same time. Shorter and shorter gaps mean the object moves less and less in each tick, so it is slowing down.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "448b8ae2-63f0-402e-85f5-e6fe7d6ed04a",
+      "topic": "11.1 Linear Motion",
+      "question": "A ticker timer of frequency 50 Hz is used. Two 10-tick strips next to each other on a tape are 4 cm and 6 cm long. The time between the middle of the first strip and the middle of the second strip is 0.2 s.\n\nWhat is the acceleration of the trolley?",
+      "choices": [
+        "100 cm s⁻²",
+        "50 cm s⁻²",
+        "25 cm s⁻²",
+        "10 cm s⁻²"
+      ],
+      "answer": "B",
+      "explanation": "Each strip takes 10 × 0.02 = 0.2 s. Velocities: 4 ÷ 0.2 = 20 cm s⁻¹ and 6 ÷ 0.2 = 30 cm s⁻¹. Acceleration = (30 − 20) ÷ 0.2 = 50 cm s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "448b8ae2-63f0-402e-85f5-e6fe7d6ed04a",
+      "topic": "11.1 Linear Motion",
+      "question": "A tape chart is made from 10-tick strips pasted side by side in order. Each strip is shorter than the one before it by the same length.\n\nWhat is the motion of the trolley?",
+      "choices": [
+        "Uniform deceleration",
+        "Increasing acceleration",
+        "Uniform acceleration",
+        "Uniform velocity"
+      ],
+      "answer": "A",
+      "explanation": "Shorter strips mean a lower velocity. The length falls by the same amount each time, so the velocity decreases at a uniform rate.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "448b8ae2-63f0-402e-85f5-e6fe7d6ed04a",
+      "topic": "11.1 Linear Motion",
+      "question": "Two trolleys, P and Q, each pull a ticker tape through the same ticker timer. The dots on both tapes are evenly spaced, but the dots on the tape of P are further apart.\n\nWhich statement is correct?",
+      "choices": [
+        "Both move at uniform velocity, and P is faster",
+        "P accelerates while Q moves at uniform velocity",
+        "Both move at uniform velocity, and Q is faster",
+        "Both accelerate, and P accelerates more than Q"
+      ],
+      "answer": "A",
+      "explanation": "Evenly spaced dots show uniform velocity. P moves further in each tick, so P is faster.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "9974702e-730e-4420-be1e-5f4cc01263d0",
+      "topic": "11.1 Linear Motion",
+      "question": "A boy walks 80 m to the east in 50 s. He then turns round and walks 20 m to the west in 10 s.\n\nWhat is his average velocity?\n\n[Average velocity = Total displacement ÷ Total time]",
+      "choices": [
+        "1.6 m s⁻¹ to the east",
+        "1.0 m s⁻¹ to the east",
+        "1.0 m s⁻¹ to the west",
+        "1.7 m s⁻¹ to the east"
+      ],
+      "answer": "B",
+      "explanation": "Displacement = 80 − 20 = 60 m to the east. Total time = 60 s. Average velocity = 60 ÷ 60 = 1.0 m s⁻¹ to the east.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "9974702e-730e-4420-be1e-5f4cc01263d0",
+      "topic": "11.1 Linear Motion",
+      "question": "A lorry travels 150 m in 10 s, stops for 5 s at a junction, and then travels another 90 m in 15 s in the same direction.\n\nWhich statement is correct?",
+      "choices": [
+        "The total time for the whole journey is 25 s",
+        "The average speed for the whole journey is 8 m s⁻¹",
+        "The speed before the lorry stops is 10 m s⁻¹",
+        "The total distance travelled by the lorry is 150 m"
+      ],
+      "answer": "B",
+      "explanation": "Total distance = 240 m and total time = 30 s, so average speed = 240 ÷ 30 = 8 m s⁻¹. The speed before stopping is 150 ÷ 10 = 15 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "b4d94f2e-e1ff-4ab9-864c-cd85a30d6779",
+      "topic": "11.1 Linear Motion",
+      "question": "Three situations are described below.\n\nI. A bus speeds up as it leaves a bus stop\nII. A lift moves upwards at a steady speed\nIII. A bicycle slows down at a junction\n\nIn which situations does the velocity change, so that the acceleration is not zero?",
+      "choices": [
+        "I and III only",
+        "II and III only",
+        "I, II and III",
+        "I and II only"
+      ],
+      "answer": "A",
+      "explanation": "Speeding up and slowing down are both changes in velocity. The lift moves at a steady speed in a straight line, so its acceleration is zero.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "83948d07-fdc1-4906-ad6d-15f5f2fc6aa3",
+      "topic": "11.1 Linear Motion",
+      "question": "A car travels 5 km along a highway in 3 minutes.\n\nWhat is its average speed in km/h?",
+      "choices": [
+        "15 km/h",
+        "60 km/h",
+        "300 km/h",
+        "100 km/h"
+      ],
+      "answer": "D",
+      "explanation": "3 minutes = 3 ÷ 60 = 0.05 hour. Speed = 5 ÷ 0.05 = 100 km/h.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "77475515-219d-4db5-97cf-62158eb07f86",
+      "topic": "11.1 Linear Motion",
+      "question": "The acceleration of a van is −2 m s⁻².\n\nWhat does this mean?",
+      "choices": [
+        "Its velocity decreases by 2 m s⁻¹ every second",
+        "It moves 2 m backwards during every second",
+        "It takes 2 s for the van to come to a stop",
+        "Its velocity increases by 2 m s⁻¹ every second"
+      ],
+      "answer": "A",
+      "explanation": "A negative acceleration is a deceleration: the velocity falls by 2 m s⁻¹ in each second.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "a2c38cf4-36e6-4c71-9a3b-41bbe988d0f1",
+      "topic": "11.1 Linear Motion",
+      "question": "Two students walk from the same house to the same school. One takes a path of 900 m and the other takes a path of 1 200 m.\n\nWhich quantity must be the same for both students?",
+      "choices": [
+        "Their distance travelled",
+        "Their average speed",
+        "Their displacement",
+        "Their time taken"
+      ],
+      "answer": "C",
+      "explanation": "Displacement is the straight line from the starting point to the end point, and both students have the same start and end.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "a2c38cf4-36e6-4c71-9a3b-41bbe988d0f1",
+      "topic": "11.1 Linear Motion",
+      "question": "The diagram shows the position of a grocery shop (kedai runcit) and a house. U shows north. A boy walks from the house to the shop along the dotted path.\n\nIn which directions does he walk along the dotted path?",
+      "choices": [
+        "East first, and then north",
+        "West first, and then south",
+        "North first, and then west",
+        "West first, and then north"
+      ],
+      "answer": "D",
+      "explanation": "With north (U) at the top, the dotted path first goes to the left, which is west, and then goes up, which is north.",
+      "diagram": true
+    },
+    {
+      "id": "130",
+      "source": "a2c38cf4-36e6-4c71-9a3b-41bbe988d0f1",
+      "topic": "11.1 Linear Motion",
+      "question": "The diagram shows the position of a grocery shop (kedai runcit) and a house. U shows north. A boy walks from the house to the shop along the dotted path at a steady speed of 1.6 m s⁻¹.\n\nHow long does he take to reach the shop?",
+      "choices": [
+        "50 s",
+        "100 s",
+        "128 s",
+        "256 s"
+      ],
+      "answer": "B",
+      "explanation": "Distance along the dotted path = 80 + 80 = 160 m. Time = distance ÷ speed = 160 ÷ 1.6 = 100 s.",
+      "diagram": true
+    },
+    {
+      "id": "131",
+      "source": "448b8ae2-63f0-402e-85f5-e6fe7d6ed04a",
+      "topic": "11.1 Linear Motion",
+      "question": "The diagram shows a section of a ticker tape pulled by a trolley in the direction shown. The dots on the right were made first.\n\nWhich of the following describes the velocity-time graph of the trolley?",
+      "choices": [
+        "A line that falls as time goes on",
+        "A horizontal line above the time axis",
+        "A line that rises as time goes on",
+        "A horizontal line along the time axis"
+      ],
+      "answer": "C",
+      "explanation": "The first dots (right) are close together and the later dots are further apart, so the velocity increases with time. The velocity-time graph rises.",
+      "diagram": true
+    },
+    {
+      "id": "132",
+      "source": "37b9b4f1-927c-41a5-9219-806960fe3b69",
+      "topic": "11.1 Linear Motion",
+      "question": "The displacement of a toy train from its starting point is recorded every second.\n\nTime (s): 0, 1, 2, 3, 4\nDisplacement (m): 0, 4, 8, 12, 16\n\nWhat can be concluded about the toy train?",
+      "choices": [
+        "It moves at a uniform velocity of 16 m s⁻¹",
+        "It moves at a uniform velocity of 4 m s⁻¹",
+        "It has a uniform deceleration of 4 m s⁻²",
+        "It has a uniform acceleration of 4 m s⁻²"
+      ],
+      "answer": "B",
+      "explanation": "The displacement increases by 4 m in every second, so the velocity is a steady 4 m s⁻¹ and the acceleration is zero.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "428a37b8-7832-48de-99f3-bd8682312c24",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "A displacement-time graph is a curve that rises but becomes less and less steep.\n\nWhat is happening to the object?",
+      "choices": [
+        "Its velocity is increasing",
+        "It is moving backwards",
+        "Its velocity is decreasing",
+        "Its velocity is constant"
+      ],
+      "answer": "C",
+      "explanation": "The gradient of a displacement-time graph is the velocity. A gradient that gets smaller means the velocity is decreasing.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "393bc6fa-c353-40da-8564-23170892dfe9",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "On a displacement-time graph, a straight line falls from 60 m at 0 s to 0 m at 12 s.\n\nWhat is the velocity of the object?",
+      "choices": [
+        "−5 m s⁻¹",
+        "5 m s⁻¹",
+        "0.2 m s⁻¹",
+        "−0.2 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Velocity = gradient = (0 − 60) ÷ 12 = −5 m s⁻¹. The negative sign shows that the object moves back towards the reference point.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "f5d0c356-426d-4f31-bff0-460620efcfdb",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "Aina walks 300 m from her house to a shop in 200 s. She stays at the shop for 100 s and then walks home along the same path in 150 s.\n\nWhat is the size of her velocity on the way home?",
+      "choices": [
+        "1.3 m s⁻¹",
+        "1.5 m s⁻¹",
+        "0.7 m s⁻¹",
+        "2.0 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "On the way home she covers 300 m in 150 s, so the size of her velocity is 300 ÷ 150 = 2.0 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "f5d0c356-426d-4f31-bff0-460620efcfdb",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "A boy cycles 240 m from his house to a field in 60 s, rests there, and then cycles home along the same path in 40 s. A displacement-time graph is drawn for his journey.\n\nWhich part of it has the steepest slope?",
+      "choices": [
+        "The part for the rest at the field",
+        "The part for the ride to the field",
+        "All the parts have the same slope",
+        "The part for the ride home"
+      ],
+      "answer": "D",
+      "explanation": "The steepness shows the size of the velocity. Going: 240 ÷ 60 = 4 m s⁻¹. Returning: 240 ÷ 40 = 6 m s⁻¹, which is faster, so that part is steepest.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "393bc6fa-c353-40da-8564-23170892dfe9",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "A displacement-time graph for a cat starts at the origin, rises, and then falls back to the time axis at 40 s.\n\nWhat is the average velocity of the cat for the 40 s?",
+      "choices": [
+        "Zero, because its total displacement is zero",
+        "Positive, because it moves away first",
+        "Negative, because it moves back last",
+        "Zero, because it is at rest all the time"
+      ],
+      "answer": "A",
+      "explanation": "The cat ends where it started, so its total displacement is 0 m. Average velocity = 0 ÷ 40 = 0 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "2eccc1f9-3b8d-496d-b973-069b745926b7",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "On a displacement-time graph, a straight line passes through the origin and the point (5 s, 15 m). The object keeps moving in the same way.\n\nWhat is its displacement at 8 s?",
+      "choices": [
+        "120 m",
+        "40 m",
+        "18 m",
+        "24 m"
+      ],
+      "answer": "D",
+      "explanation": "Velocity = 15 ÷ 5 = 3 m s⁻¹. Displacement at 8 s = 3 × 8 = 24 m.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "2eccc1f9-3b8d-496d-b973-069b745926b7",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "Runner P covers 100 m in 20 s and runner Q covers 100 m in 25 s. Both give straight lines through the origin on the same displacement-time axes.\n\nHow much greater is the velocity of P than the velocity of Q?",
+      "choices": [
+        "9 m s⁻¹",
+        "4 m s⁻¹",
+        "1 m s⁻¹",
+        "5 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "P: 100 ÷ 20 = 5 m s⁻¹. Q: 100 ÷ 25 = 4 m s⁻¹. Difference = 1 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "03f592b3-9c62-4b15-a74c-d979feda9094",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "On a velocity-time graph, a horizontal line is drawn at 15 m s⁻¹ from 0 s to 8 s.\n\nWhat is the displacement of the object in the 8 s?",
+      "choices": [
+        "7 m",
+        "120 m",
+        "23 m",
+        "60 m"
+      ],
+      "answer": "B",
+      "explanation": "Displacement = area under the graph = 15 × 8 = 120 m.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "b4d94f2e-e1ff-4ab9-864c-cd85a30d6779",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "On a velocity-time graph, a horizontal straight line is drawn at 12 m s⁻¹.\n\nWhat does this line show?",
+      "choices": [
+        "The object has a uniform acceleration",
+        "The object moves at a uniform velocity",
+        "The object stays at rest at 12 m",
+        "The object slows down to a stop"
+      ],
+      "answer": "B",
+      "explanation": "The velocity stays at 12 m s⁻¹, so the object moves at a uniform velocity with zero acceleration. It is not at rest.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "11d8e1cd-a3ea-43ff-9d06-440dedcd1d63",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "On a velocity-time graph, a straight line rises from 5 m s⁻¹ at 0 s to 25 m s⁻¹ at 8 s.\n\nWhat is the acceleration of the object?",
+      "choices": [
+        "3.1 m s⁻²",
+        "3.75 m s⁻²",
+        "2.5 m s⁻²",
+        "20 m s⁻²"
+      ],
+      "answer": "C",
+      "explanation": "Acceleration = gradient = (25 − 5) ÷ 8 = 2.5 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "03f592b3-9c62-4b15-a74c-d979feda9094",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "On a velocity-time graph, a straight line rises from 4 m s⁻¹ at 0 s to 16 m s⁻¹ at 10 s.\n\nWhat is the displacement of the object in the 10 s?\n\n[Displacement = area under a velocity-time graph]",
+      "choices": [
+        "100 m",
+        "160 m",
+        "200 m",
+        "60 m"
+      ],
+      "answer": "A",
+      "explanation": "Area of the trapezium = ½ × (4 + 16) × 10 = 100 m.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "77475515-219d-4db5-97cf-62158eb07f86",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "A car brakes. On its velocity-time graph, a straight line falls from 24 m s⁻¹ at 0 s to 0 m s⁻¹ at 6 s.\n\nHow far does the car travel while it is braking?",
+      "choices": [
+        "144 m",
+        "4 m",
+        "30 m",
+        "72 m"
+      ],
+      "answer": "D",
+      "explanation": "Distance = area of the triangle under the graph = ½ × 6 × 24 = 72 m.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "e89f14bc-ad35-4a74-b3a6-f5e6a3315fc0",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "A bus starts from rest and accelerates uniformly to 12 m s⁻¹ in 4 s. It keeps this velocity for 10 s, and then decelerates uniformly to rest in 6 s.\n\nWhat is the average velocity of the bus for the whole journey?\n\n[Average velocity = Total displacement ÷ Total time]",
+      "choices": [
+        "6.0 m s⁻¹",
+        "12.0 m s⁻¹",
+        "9.0 m s⁻¹",
+        "7.2 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "Displacement = area under the velocity-time graph = 24 + 120 + 36 = 180 m. Total time = 20 s. Average velocity = 180 ÷ 20 = 9.0 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "e89f14bc-ad35-4a74-b3a6-f5e6a3315fc0",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "Two straight lines on the same velocity-time axes are parallel to each other, but one is higher than the other.\n\nWhat does this show about the two objects?",
+      "choices": [
+        "They are both at rest",
+        "They have the same displacement",
+        "They have the same acceleration",
+        "They have the same velocity"
+      ],
+      "answer": "C",
+      "explanation": "Parallel lines have the same gradient, and the gradient of a velocity-time graph is the acceleration.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "2eccc1f9-3b8d-496d-b973-069b745926b7",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "On a displacement-time graph, a straight line rises from the origin to 30 m at 6 s.\n\nWhich of the following describes the velocity-time graph for the same motion?",
+      "choices": [
+        "A horizontal line at 5 m s⁻¹",
+        "A line rising from 0 to 5 m s⁻¹",
+        "A line rising from 0 to 30 m s⁻¹",
+        "A horizontal line at 30 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "The velocity is constant at 30 ÷ 6 = 5 m s⁻¹, so the velocity-time graph is a horizontal line at 5 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "428a37b8-7832-48de-99f3-bd8682312c24",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "An object starts from rest and moves with uniform acceleration.\n\nWhich of the following describes its displacement-time graph?",
+      "choices": [
+        "A straight line through the origin",
+        "A horizontal straight line",
+        "A curve that becomes less steep",
+        "A curve that becomes steeper"
+      ],
+      "answer": "D",
+      "explanation": "Its velocity keeps increasing, so the gradient of the displacement-time graph keeps increasing: the curve gets steeper.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "77475515-219d-4db5-97cf-62158eb07f86",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "The velocity of a lorry is recorded as it brakes uniformly.\n\nTime (s): 0, 2, 4, 6\nVelocity (m s⁻¹): 20, 15, 10, 5\n\nIf the lorry keeps braking in the same way, at what time does it stop?",
+      "choices": [
+        "10 s",
+        "8 s",
+        "12 s",
+        "7 s"
+      ],
+      "answer": "B",
+      "explanation": "The velocity falls by 5 m s⁻¹ every 2 s. From 5 m s⁻¹ at 6 s it needs another 2 s, so it stops at 8 s.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "428a37b8-7832-48de-99f3-bd8682312c24",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "A ball is thrown vertically upwards.\n\nWhich of the following describes its displacement-time graph while it is rising?",
+      "choices": [
+        "A straight line that rises evenly",
+        "A rising curve that becomes steeper",
+        "A straight line that falls evenly",
+        "A rising curve that becomes less steep"
+      ],
+      "answer": "D",
+      "explanation": "The displacement increases as the ball rises, but the ball slows down, so the gradient (velocity) gets smaller and the curve flattens.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "428a37b8-7832-48de-99f3-bd8682312c24",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "A ball is thrown vertically upwards. Air resistance is ignored.\n\nWhich of the following describes its velocity-time graph while it is rising?",
+      "choices": [
+        "A straight line falling to zero",
+        "A curve that becomes steeper",
+        "A straight line rising from zero",
+        "A horizontal straight line"
+      ],
+      "answer": "A",
+      "explanation": "The velocity decreases at a uniform rate because of gravitational acceleration, and reaches zero at the highest point.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "e89f14bc-ad35-4a74-b3a6-f5e6a3315fc0",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "A lift starts from rest at the ground floor, speeds up uniformly, moves at a steady velocity, and then slows down uniformly to stop at the fifth floor.\n\nWhich of the following describes its velocity-time graph?",
+      "choices": [
+        "It stays level, rises, then falls to zero",
+        "It rises, stays level, then rises again",
+        "It rises, stays level, then falls to zero",
+        "It rises all the way to the fifth floor"
+      ],
+      "answer": "C",
+      "explanation": "Speeding up gives a rising line, steady velocity gives a horizontal line, and slowing down to a stop gives a line that falls to zero.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "f5d0c356-426d-4f31-bff0-460620efcfdb",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "On a displacement-time graph, which feature tells us that an object has turned round and is moving back towards its starting point?",
+      "choices": [
+        "The line passes through the origin",
+        "The gradient changes from positive to negative",
+        "The line becomes steeper and steeper",
+        "The gradient changes from zero to positive"
+      ],
+      "answer": "B",
+      "explanation": "A positive gradient means the displacement is increasing. A negative gradient means the displacement is decreasing, so the object is coming back.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "2eccc1f9-3b8d-496d-b973-069b745926b7",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "The diagram shows a displacement-time graph of an object.\n\nIn which unit is the velocity found from the gradient of this graph?",
+      "choices": [
+        "m s⁻¹",
+        "cm s⁻²",
+        "cm s",
+        "cm s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Gradient = displacement ÷ time. The axes are in cm and s, so the velocity is in cm s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "155",
+      "source": "11d8e1cd-a3ea-43ff-9d06-440dedcd1d63",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "Car X starts from rest with a uniform acceleration of 2 m s⁻². Car Y moves at a uniform velocity of 10 m s⁻¹. Their lines on the same velocity-time axes cross at 5 s.\n\nWhat is true at the moment the lines cross?",
+      "choices": [
+        "Both cars have come to a stop",
+        "Both cars have the same velocity",
+        "Both cars have the same acceleration",
+        "Both cars have the same displacement"
+      ],
+      "answer": "B",
+      "explanation": "At 5 s the velocity of X is 2 × 5 = 10 m s⁻¹, the same as Y. Their displacements (areas under the lines) are different.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "11d8e1cd-a3ea-43ff-9d06-440dedcd1d63",
+      "topic": "11.2 Linear Motion Graphs",
+      "question": "Cars X and Y start from the same place at the same time. X starts from rest with a uniform acceleration of 3 m s⁻². Y moves at a uniform velocity of 12 m s⁻¹.\n\nHow much further than X has Y travelled after 4 s?\n\n[Displacement = area under the velocity-time graph]",
+      "choices": [
+        "48 m",
+        "12 m",
+        "36 m",
+        "24 m"
+      ],
+      "answer": "D",
+      "explanation": "After 4 s, X reaches 12 m s⁻¹, so X travels ½ × 4 × 12 = 24 m. Y travels 12 × 4 = 48 m. Difference = 24 m.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "b54563f5-2b96-4d8d-9659-cf5f52ea6890",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "The gravitational acceleration on the Moon is about 1.6 m s⁻². A rock is dropped from rest on the Moon.\n\nWhat is its velocity after 3 s?",
+      "choices": [
+        "4.8 m s⁻¹",
+        "0.5 m s⁻¹",
+        "29.4 m s⁻¹",
+        "1.9 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Velocity = gravitational acceleration × time = 1.6 × 3 = 4.8 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "b54563f5-2b96-4d8d-9659-cf5f52ea6890",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "A stone falls freely from rest.\n\nHow long does it take to reach a velocity of 24.5 m s⁻¹?\n\n[Gravitational acceleration = 9.8 m s⁻²]",
+      "choices": [
+        "34.3 s",
+        "14.7 s",
+        "2.5 s",
+        "0.4 s"
+      ],
+      "answer": "C",
+      "explanation": "Time = change in velocity ÷ acceleration = 24.5 ÷ 9.8 = 2.5 s.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "d70ed755-9871-48a2-be3c-425d6862cfc3",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "A durian falls freely from rest and hits the ground after 2 s.\n\nFrom what height does it fall?\n\n[Gravitational acceleration = 10 m s⁻²; Displacement = area under the velocity-time graph]",
+      "choices": [
+        "40 m",
+        "5 m",
+        "20 m",
+        "10 m"
+      ],
+      "answer": "C",
+      "explanation": "Final velocity = 10 × 2 = 20 m s⁻¹. Height = area of the triangle = ½ × 2 × 20 = 20 m.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "428a37b8-7832-48de-99f3-bd8682312c24",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "A ball is thrown vertically upwards at 15 m s⁻¹. Air resistance is ignored.\n\nWhat is its velocity after 1 s?\n\n[Gravitational acceleration = 10 m s⁻²]",
+      "choices": [
+        "15 m s⁻¹ upwards",
+        "25 m s⁻¹ upwards",
+        "5 m s⁻¹ upwards",
+        "5 m s⁻¹ downwards"
+      ],
+      "answer": "C",
+      "explanation": "The ball loses 10 m s⁻¹ every second on the way up. After 1 s: 15 − 10 = 5 m s⁻¹, still moving upwards.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "428a37b8-7832-48de-99f3-bd8682312c24",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "A ball is thrown vertically upwards at 25 m s⁻¹ and is caught at the same height. Air resistance is ignored.\n\nFor how long is the ball in the air?\n\n[Gravitational acceleration = 10 m s⁻²]",
+      "choices": [
+        "2.5 s",
+        "5.0 s",
+        "10.0 s",
+        "7.5 s"
+      ],
+      "answer": "B",
+      "explanation": "Time to the highest point = 25 ÷ 10 = 2.5 s. It takes the same time to come down, so the total is 5.0 s.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "428a37b8-7832-48de-99f3-bd8682312c24",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "A ball is thrown vertically upwards at 12 m s⁻¹ and comes back to the hand at the same height. Air resistance is ignored.\n\nWhat is its speed when it reaches the hand again?",
+      "choices": [
+        "12 m s⁻¹",
+        "0 m s⁻¹",
+        "24 m s⁻¹",
+        "6 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "The ball loses velocity at 10 m s⁻¹ every second going up and gains it at the same rate coming down, so it returns at the speed it was thrown.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "428a37b8-7832-48de-99f3-bd8682312c24",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "A ball is thrown vertically upwards. Air resistance is ignored.\n\nWhat happens to its velocity and its acceleration while it is rising?",
+      "choices": [
+        "Velocity: decreases | Acceleration: decreases",
+        "Velocity: decreases | Acceleration: stays the same",
+        "Velocity: increases | Acceleration: stays the same",
+        "Velocity: stays the same | Acceleration: decreases"
+      ],
+      "answer": "B",
+      "explanation": "The velocity falls as the ball rises, but the gravitational acceleration stays constant.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "b54563f5-2b96-4d8d-9659-cf5f52ea6890",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "In which direction does the gravitational acceleration of a falling object act?",
+      "choices": [
+        "Towards the centre of the Earth",
+        "In the direction of the wind",
+        "Parallel to the surface of the Earth",
+        "Away from the centre of the Earth"
+      ],
+      "answer": "A",
+      "explanation": "The gravitational force pulls objects towards the centre of the Earth, so the acceleration is in that direction.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "34226f84-28b5-45d6-a1a5-17cf5f44df5d",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "Which motion is closest to free fall?",
+      "choices": [
+        "A feather drifting down in the air",
+        "A skydiver with an open parachute",
+        "A steel ball dropped from a table",
+        "A paper aeroplane gliding to the floor"
+      ],
+      "answer": "C",
+      "explanation": "Free fall means only the gravitational force acts. Air resistance on a small, heavy steel ball over a short fall is very small.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "d70ed755-9871-48a2-be3c-425d6862cfc3",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "A student finds the gravitational acceleration by letting a falling weight pull a ticker tape through a ticker timer.\n\nWhich change gives a value closer to 9.8 m s⁻²?",
+      "choices": [
+        "Use a heavier weight to pull the tape",
+        "Use a longer and wider piece of tape",
+        "Hold the tape firmly as it moves",
+        "Use a lighter weight to pull the tape"
+      ],
+      "answer": "A",
+      "explanation": "Friction on the tape and air resistance slow the fall. With a heavier weight these forces are small compared with the gravitational force, so their effect is smaller.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "d70ed755-9871-48a2-be3c-425d6862cfc3",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "A weight falls freely and pulls a ticker tape through a ticker timer.\n\nHow do the dots on the tape look?",
+      "choices": [
+        "The spacing changes in no regular pattern at all",
+        "The spacing decreases by the same amount each time",
+        "The spacing stays the same all along the tape",
+        "The spacing increases by the same amount each time"
+      ],
+      "answer": "D",
+      "explanation": "Free fall is uniform acceleration, so the weight moves further in each tick, and the gap grows by the same amount each time.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "d70ed755-9871-48a2-be3c-425d6862cfc3",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "For an object in free fall, what is represented by the gradient of its velocity-time graph?",
+      "choices": [
+        "Air resistance on the object",
+        "Gravitational acceleration",
+        "Displacement of the object",
+        "Gravitational force on it"
+      ],
+      "answer": "B",
+      "explanation": "The gradient of a velocity-time graph is the acceleration, which for free fall is the gravitational acceleration, g.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "d70ed755-9871-48a2-be3c-425d6862cfc3",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "The velocity of a ball falling freely from rest is recorded.\n\nTime (s): 0, 0.1, 0.2, 0.3\nVelocity (m s⁻¹): 0, 0.98, 1.96, 2.94\n\nWhat is the acceleration of the ball?",
+      "choices": [
+        "2.94 m s⁻²",
+        "0.98 m s⁻²",
+        "29.4 m s⁻²",
+        "9.8 m s⁻²"
+      ],
+      "answer": "D",
+      "explanation": "Acceleration = change in velocity ÷ time = 2.94 ÷ 0.3 = 9.8 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "b54563f5-2b96-4d8d-9659-cf5f52ea6890",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "On planet X, a stone dropped from rest reaches a velocity of 7.4 m s⁻¹ after 2 s. There is no air resistance.\n\nWhat is the gravitational acceleration on planet X?",
+      "choices": [
+        "9.4 m s⁻²",
+        "3.7 m s⁻²",
+        "14.8 m s⁻²",
+        "5.4 m s⁻²"
+      ],
+      "answer": "B",
+      "explanation": "Gravitational acceleration = change in velocity ÷ time = 7.4 ÷ 2 = 3.7 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "b54563f5-2b96-4d8d-9659-cf5f52ea6890",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "A stone is thrown vertically downwards at 4 m s⁻¹ from a bridge. Air resistance is ignored.\n\nWhat is its velocity after 2 s?\n\n[Gravitational acceleration = 10 m s⁻²]",
+      "choices": [
+        "14 m s⁻¹",
+        "20 m s⁻¹",
+        "24 m s⁻¹",
+        "16 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "Increase in velocity = 10 × 2 = 20 m s⁻¹. Final velocity = 4 + 20 = 24 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "b54563f5-2b96-4d8d-9659-cf5f52ea6890",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "One ball is dropped from rest and an identical ball is thrown downwards from the same height. Air resistance is ignored.\n\nWhich statement compares their accelerations while they are falling?",
+      "choices": [
+        "The thrown ball has a greater acceleration",
+        "Neither ball has any acceleration",
+        "Both have the same acceleration",
+        "The dropped ball has a greater acceleration"
+      ],
+      "answer": "C",
+      "explanation": "Once released, only the gravitational force acts on each ball, so both have the gravitational acceleration. The thrown ball only has a higher starting velocity.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "b54563f5-2b96-4d8d-9659-cf5f52ea6890",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "Two identical stones are dropped from rest, one from a height of 5 m and one from a height of 20 m. Air resistance is ignored.\n\nWhich statement is correct?",
+      "choices": [
+        "The stone from 20 m falls with a greater acceleration",
+        "Both stones hit the ground with the same velocity",
+        "Both stones take the same time to reach the ground",
+        "The stone from 20 m hits the ground with a higher velocity"
+      ],
+      "answer": "D",
+      "explanation": "Both have the same gravitational acceleration, but the stone from 20 m falls for a longer time, so it gains more velocity.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "d70ed755-9871-48a2-be3c-425d6862cfc3",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "Three statements about an object in free fall are given below.\n\nI. Its velocity increases at a uniform rate\nII. Its acceleration increases as it falls\nIII. Only the gravitational force acts on it\n\nWhich statements are correct?",
+      "choices": [
+        "II and III only",
+        "I and II only",
+        "I, II and III",
+        "I and III only"
+      ],
+      "answer": "D",
+      "explanation": "In free fall only the gravitational force acts, and the acceleration is constant, so the velocity rises at a uniform rate. Statement II is wrong.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "b54563f5-2b96-4d8d-9659-cf5f52ea6890",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "The same hammer is dropped from the same height on the Earth and on the Moon. Air resistance on the Earth is ignored.\n\nWhy does it take longer to land on the Moon?",
+      "choices": [
+        "The air resistance on the Moon is much larger",
+        "The gravitational acceleration on the Moon is smaller",
+        "The mass of the hammer on the Moon is smaller",
+        "The inertia of the hammer on the Moon is larger"
+      ],
+      "answer": "B",
+      "explanation": "The Moon has a weaker gravitational pull, so the hammer gains velocity more slowly. Its mass and inertia do not change.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "d70ed755-9871-48a2-be3c-425d6862cfc3",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "Water drips from a tap at equal time intervals. The gap between one drop and the next becomes larger as the drops fall.\n\nWhat does this show?",
+      "choices": [
+        "The drops are accelerating as they fall",
+        "The drops are slowing down as they fall",
+        "The drops lose mass as they fall",
+        "The drops fall at a uniform velocity"
+      ],
+      "answer": "A",
+      "explanation": "A drop that has been falling longer moves faster, so it pulls ahead of the drop behind it. The widening gaps show acceleration.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "d70ed755-9871-48a2-be3c-425d6862cfc3",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "In a vacuum tube, a coin is released from rest and reaches the bottom after 0.5 s.\n\nWhat is its velocity when it reaches the bottom?\n\n[Gravitational acceleration = 9.8 m s⁻²]",
+      "choices": [
+        "4.9 m s⁻¹",
+        "9.8 m s⁻¹",
+        "19.6 m s⁻¹",
+        "10.3 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Velocity = gravitational acceleration × time = 9.8 × 0.5 = 4.9 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "d70ed755-9871-48a2-be3c-425d6862cfc3",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "What is a vacuum?",
+      "choices": [
+        "A space that contains no air",
+        "A space kept at a low temperature",
+        "A space that has no gravity",
+        "A space filled with dense gas"
+      ],
+      "answer": "A",
+      "explanation": "A vacuum has no air, so there is no air resistance on objects falling in it. Gravity still acts.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "34226f84-28b5-45d6-a1a5-17cf5f44df5d",
+      "topic": "11.3 Gravitational Acceleration and Free Fall",
+      "question": "A table tennis ball is dropped from a tall building. Its acceleration is found to be less than 9.8 m s⁻².\n\nWhat causes this?",
+      "choices": [
+        "The gravitational force acts upwards on it",
+        "Its mass is too small for gravity to act",
+        "Air resistance acts against its motion",
+        "Its inertia increases as it falls"
+      ],
+      "answer": "C",
+      "explanation": "Air resistance opposes the fall of the light ball, so its acceleration is smaller than the gravitational acceleration.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "6fef3fd3-07ba-4795-b681-0bf136ca86ce",
+      "topic": "11.4 Mass and Inertia",
+      "question": "A stack of five coins stands on a table. The bottom coin is knocked away with a quick, sharp hit from a ruler, and the other four coins drop straight down.\n\nWhy must the hit be quick?",
+      "choices": [
+        "So that the inertia of the other coins is taken away quickly",
+        "So that the force on the other coins acts for a very short time",
+        "So that the friction between the coins becomes much larger",
+        "So that the mass of the other coins becomes much smaller"
+      ],
+      "answer": "B",
+      "explanation": "With a quick hit, friction from the bottom coin acts on the stack for too short a time to move it, so the inertia of the stack keeps it at rest.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "1d5fa0f5-763e-4eca-aedb-e4f3a5791071",
+      "topic": "11.4 Mass and Inertia",
+      "question": "A bus moving forward turns sharply to the left. The standing passengers lean to the right.\n\nWhy?",
+      "choices": [
+        "A force pushes their bodies towards the right",
+        "The gravitational force on them acts sideways",
+        "Their bodies tend to keep moving straight ahead",
+        "Their bodies become heavier during the turn"
+      ],
+      "answer": "C",
+      "explanation": "Inertia makes the passengers tend to continue in a straight line while the bus turns left under them, so they seem to lean to the right.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "f37037f9-17b4-451e-90d1-821214a7b638",
+      "topic": "11.4 Mass and Inertia",
+      "question": "By what other name is Newton's First Law of Motion known?",
+      "choices": [
+        "The law of inertia",
+        "The law of gravitation",
+        "The law of free fall",
+        "The law of acceleration"
+      ],
+      "answer": "A",
+      "explanation": "Newton's First Law says an object keeps its state of rest or uniform motion unless an external force acts. This is the law of inertia.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "e977ba61-633c-4dec-b76c-a436f5f923dc",
+      "topic": "11.4 Mass and Inertia",
+      "question": "Which statement about inertia is correct?",
+      "choices": [
+        "It is measured in newtons like a force",
+        "It is a force that pushes a moving object",
+        "It only exists while an object is moving",
+        "It is a property of every object that has mass"
+      ],
+      "answer": "D",
+      "explanation": "Inertia is not a force. It is the tendency of any object with mass to resist a change in its state of rest or motion.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "e977ba61-633c-4dec-b76c-a436f5f923dc",
+      "topic": "11.4 Mass and Inertia",
+      "question": "Plasticine balls of different masses are fixed in turn to the end of a hacksaw blade, and the time for 10 oscillations is measured each time.\n\nWhich variable must be kept constant?",
+      "choices": [
+        "Period of one oscillation",
+        "Time for 10 oscillations",
+        "Mass of the plasticine ball",
+        "Length of the hacksaw blade"
+      ],
+      "answer": "D",
+      "explanation": "The mass is the manipulated variable and the time (period) is the responding variable. The length of the blade must stay the same for a fair test.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "e977ba61-633c-4dec-b76c-a436f5f923dc",
+      "topic": "11.4 Mass and Inertia",
+      "question": "In an inertia experiment, a student times 10 complete oscillations of a loaded hacksaw blade and divides the time by 10, instead of timing a single oscillation.\n\nWhy?",
+      "choices": [
+        "To keep the mass of the load constant",
+        "To increase the inertia of the load",
+        "To get a more accurate value of the period",
+        "To make the blade oscillate more slowly"
+      ],
+      "answer": "C",
+      "explanation": "One oscillation is too quick to time well. Timing 10 and dividing by 10 reduces the error from starting and stopping the stopwatch.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "6fef3fd3-07ba-4795-b681-0bf136ca86ce",
+      "topic": "11.4 Mass and Inertia",
+      "question": "Which situation shows a useful effect of inertia?",
+      "choices": [
+        "A hammer head is tightened by knocking its handle down",
+        "Boxes slide off a lorry when it takes a sharp corner",
+        "A loaded ship needs a long distance to come to a stop",
+        "A passenger is thrown forward when a car brakes hard"
+      ],
+      "answer": "A",
+      "explanation": "When the handle hits a hard surface and stops, the head keeps moving down and fits more tightly. The other situations are harmful effects of inertia.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "6fef3fd3-07ba-4795-b681-0bf136ca86ce",
+      "topic": "11.4 Mass and Inertia",
+      "question": "Dust comes out of a carpet when the carpet is beaten with a stick.\n\nWhy?",
+      "choices": [
+        "The dust tends to stay at rest when the carpet moves",
+        "The dust becomes lighter when the carpet is hit",
+        "The dust is pulled out by the force of the moving stick",
+        "The dust is pulled out by the gravitational force"
+      ],
+      "answer": "A",
+      "explanation": "The stick moves the carpet suddenly, but the inertia of the dust keeps it at rest, so the dust is left behind and separates from the carpet.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "6fef3fd3-07ba-4795-b681-0bf136ca86ce",
+      "topic": "11.4 Mass and Inertia",
+      "question": "A boy shakes the branch of a rambutan tree hard, and ripe fruits drop from it.\n\nWhich statement explains this?",
+      "choices": [
+        "The fruits tend to stay at rest while the branch moves",
+        "The shaking removes the inertia of the fruits",
+        "The shaking increases the gravitational acceleration",
+        "The fruits gain extra mass when the branch moves"
+      ],
+      "answer": "A",
+      "explanation": "The branch moves suddenly but the inertia of the fruits keeps them at rest, so the stalks snap and the fruits fall.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "f37037f9-17b4-451e-90d1-821214a7b638",
+      "topic": "11.4 Mass and Inertia",
+      "question": "A sprinter crosses the finishing line of a 100 m race at full speed and runs on for several more metres.\n\nWhy can he not stop at once?",
+      "choices": [
+        "His velocity is zero at the finishing line",
+        "His weight pushes his body further forward",
+        "His inertia keeps his body moving forward",
+        "The track exerts no friction on his shoes"
+      ],
+      "answer": "C",
+      "explanation": "A moving body tends to keep moving because of its inertia, so he needs time and distance to stop.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "f37037f9-17b4-451e-90d1-821214a7b638",
+      "topic": "11.4 Mass and Inertia",
+      "question": "A long jumper takes a fast run-up before jumping.\n\nHow does this help him?",
+      "choices": [
+        "The gravitational force on him becomes much weaker",
+        "His mass becomes smaller when he is running fast",
+        "The air resistance pushes him forward during the jump",
+        "His inertia carries him forward while he is in the air"
+      ],
+      "answer": "D",
+      "explanation": "After take-off his body tends to keep its forward motion because of inertia, so a faster run-up carries him further.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "f37037f9-17b4-451e-90d1-821214a7b638",
+      "topic": "11.4 Mass and Inertia",
+      "question": "An ice hockey puck slides on perfectly smooth ice. There is no friction and no air resistance.\n\nWhat happens to the puck?",
+      "choices": [
+        "It slows down and finally stops",
+        "It speeds up as it moves along",
+        "It keeps moving at a uniform velocity",
+        "It stops at once when released"
+      ],
+      "answer": "C",
+      "explanation": "By Newton's First Law, with no external force acting along its motion the puck keeps the same speed in the same direction.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "e977ba61-633c-4dec-b76c-a436f5f923dc",
+      "topic": "11.4 Mass and Inertia",
+      "question": "A ball rolling on a grass field slows down and stops.\n\nWhy?",
+      "choices": [
+        "The mass of the ball decreases as it rolls",
+        "No force is acting on the ball any more",
+        "The inertia of the ball has been used up",
+        "Friction, an external force, acts on the ball"
+      ],
+      "answer": "D",
+      "explanation": "Inertia is not used up. By Newton's First Law the ball would keep moving, but friction from the grass acts on it and stops it.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "6fef3fd3-07ba-4795-b681-0bf136ca86ce",
+      "topic": "11.4 Mass and Inertia",
+      "question": "After a cup of tea is stirred and the spoon is taken out, the tea keeps on swirling for a while.\n\nWhy?",
+      "choices": [
+        "The tea tends to continue its motion",
+        "The spoon leaves a force in the tea",
+        "The tea becomes lighter when stirred",
+        "The cup pushes the tea round and round"
+      ],
+      "answer": "A",
+      "explanation": "Because of inertia, the moving tea tends to keep moving until friction slowly brings it to rest.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "6fef3fd3-07ba-4795-b681-0bf136ca86ce",
+      "topic": "11.4 Mass and Inertia",
+      "question": "Three situations are described below.\n\nI. Raindrops fly off a raincoat when it is shaken hard\nII. A dropped mango speeds up as it falls to the ground\nIII. A skater keeps gliding after she stops pushing\n\nWhich situations are explained by inertia?",
+      "choices": [
+        "II and III only",
+        "I and II only",
+        "I, II and III",
+        "I and III only"
+      ],
+      "answer": "D",
+      "explanation": "The raindrops and the skater tend to keep their state of motion (inertia). The mango speeds up because of the gravitational force, not inertia.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "7254c280-5801-44d8-a238-184cdfa5e048",
+      "topic": "11.4 Mass and Inertia",
+      "question": "Which action does not reduce the harmful effects of inertia?",
+      "choices": [
+        "Dividing the tank of a tanker into compartments",
+        "Tying goods firmly to the back of a lorry",
+        "Driving faster when a lorry carries a heavy load",
+        "Wearing a seat belt whenever travelling in a car"
+      ],
+      "answer": "C",
+      "explanation": "A heavy load has a large inertia and is hard to stop, so driving faster makes it more dangerous. The other actions reduce the effects of inertia.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "b4d94f2e-e1ff-4ab9-864c-cd85a30d6779",
+      "topic": "11.4 Mass and Inertia",
+      "question": "A car moves along a straight road at a uniform velocity.\n\nAccording to Newton's First Law of Motion, what can be said about the forces acting on the car?",
+      "choices": [
+        "No forces are acting on the car",
+        "The forward force is the greater",
+        "The backward force is the greater",
+        "The forces on the car are balanced"
+      ],
+      "answer": "D",
+      "explanation": "An object keeps moving at a uniform velocity when there is no unbalanced external force on it, so the forces on the car are balanced.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "1d5fa0f5-763e-4eca-aedb-e4f3a5791071",
+      "topic": "11.4 Mass and Inertia",
+      "question": "A bus travels along a straight road.\n\nWhen do the passengers feel the effects of inertia?",
+      "choices": [
+        "Only when the bus moves at a high velocity",
+        "All the time while the bus is moving",
+        "Only when the bus moves at uniform velocity",
+        "Only when the velocity of the bus changes"
+      ],
+      "answer": "D",
+      "explanation": "Inertia resists a change in motion. The passengers feel it only when the bus speeds up, slows down or turns.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "6fef3fd3-07ba-4795-b681-0bf136ca86ce",
+      "topic": "11.4 Mass and Inertia",
+      "question": "A heavy metal block hangs from a thin thread, and a second thin thread hangs from the bottom of the block. The lower thread is pulled down with a sudden, sharp jerk.\n\nWhat happens?",
+      "choices": [
+        "The upper thread breaks because the block tends to stay at rest",
+        "The lower thread breaks because the block tends to stay at rest",
+        "The lower thread breaks because the block becomes much lighter",
+        "The upper thread breaks because the block becomes much heavier"
+      ],
+      "answer": "B",
+      "explanation": "The large inertia of the block keeps it at rest during the sudden jerk, so the pull is not passed on to the upper thread and the lower thread snaps.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "1d5fa0f5-763e-4eca-aedb-e4f3a5791071",
+      "topic": "11.4 Mass and Inertia",
+      "question": "The diagram shows what happens to a passenger when a car stops suddenly.\n\nWhich other safety feature inflates in a collision to cushion a person who is thrown forward like this?",
+      "choices": [
+        "Headrest",
+        "Air bag",
+        "Brake pad",
+        "Bumper"
+      ],
+      "answer": "B",
+      "explanation": "An air bag inflates quickly in a collision and cushions the person, whose inertia keeps the body moving forward.",
+      "diagram": true
+    },
+    {
+      "id": "200",
+      "source": "7254c280-5801-44d8-a238-184cdfa5e048",
+      "topic": "11.4 Mass and Inertia",
+      "question": "The diagram shows a lorry carrying a load. The lorry stops suddenly when it hits a mound of earth.\n\nWhich statement about the load just before the lorry hits the mound is correct?",
+      "choices": [
+        "It moves faster than the lorry beneath it",
+        "It moves with the same velocity as the lorry",
+        "It moves in the opposite direction to the lorry",
+        "It is at rest and has no velocity at all"
+      ],
+      "answer": "B",
+      "explanation": "The load is carried by the lorry, so it has the same velocity. When the lorry stops, the load tends to keep this velocity and is thrown forward.",
+      "diagram": true
     }
   ]
 }
