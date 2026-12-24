@@ -2071,6 +2071,936 @@
       "answer": "B",
       "explanation": "Asking questions about what we see around us shows interest in and curiosity about the environment.",
       "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "665a7b52-28ec-46c1-a544-20b72fc2ccc5",
+      "topic": "1.1 Science is Part of Daily Life",
+      "question": "How is scientific knowledge built up?",
+      "choices": [
+        "Through stories told by older people",
+        "Through observation and planned experiments",
+        "Through votes taken among many people",
+        "Through guesses that are never tested"
+      ],
+      "answer": "B",
+      "explanation": "Science is a systematic field of knowledge. Its explanations come from observation and planned experiments.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "665a7b52-28ec-46c1-a544-20b72fc2ccc5",
+      "topic": "1.1 Science is Part of Daily Life",
+      "question": "Which question can be answered by a scientific investigation?",
+      "choices": [
+        "Does a wet shirt dry faster in windy air?",
+        "Is football more enjoyable than badminton?",
+        "Who is the kindest teacher in the school?",
+        "Which shirt colour is the most beautiful?"
+      ],
+      "answer": "A",
+      "explanation": "The drying time of a shirt can be observed and measured. The other questions depend on personal opinion.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "665a7b52-28ec-46c1-a544-20b72fc2ccc5",
+      "topic": "1.1 Science is Part of Daily Life",
+      "question": "Puan Salmah lowers the flame of her stove so that her curry does not burn. Which scientific knowledge is she using?",
+      "choices": [
+        "Knowledge about rocks",
+        "Knowledge about heat",
+        "Knowledge about weather",
+        "Knowledge about stars"
+      ],
+      "answer": "B",
+      "explanation": "Cooking uses knowledge about heat. A smaller flame supplies heat to the food more slowly.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "c6fae1c3-f54d-4c88-8edd-a805338791ba",
+      "topic": "1.1 Science is Part of Daily Life",
+      "question": "A worker studies how medicines act and prepares them for patients based on a doctor's instructions. What is the career of this worker?",
+      "choices": [
+        "Geologist",
+        "Pharmacist",
+        "Optician",
+        "Zoologist"
+      ],
+      "answer": "B",
+      "explanation": "A pharmacist prepares and supplies medicines. This career needs knowledge of chemistry.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "c6fae1c3-f54d-4c88-8edd-a805338791ba",
+      "topic": "1.1 Science is Part of Daily Life",
+      "question": "A forensic scientist tests an unknown white powder found at a crime scene to find out what it is made of. Which field of science is used most in this test?",
+      "choices": [
+        "Chemistry",
+        "Meteorology",
+        "Geology",
+        "Astronomy"
+      ],
+      "answer": "A",
+      "explanation": "Chemistry is the study of the properties, structure and composition of matter.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "a1ea5344-97d4-454f-bf3d-075742bd36bf",
+      "topic": "1.1 Science is Part of Daily Life",
+      "question": "Which field of science is wrongly matched with what it studies?",
+      "choices": [
+        "Biology: living things",
+        "Physics: energy and its effects",
+        "Astronomy: stars and planets",
+        "Meteorology: rocks and minerals"
+      ],
+      "answer": "D",
+      "explanation": "Meteorology is the study of weather and climate change. Rocks and minerals are studied in geology.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "f31516b6-a36c-4785-b746-2b748e928722",
+      "topic": "1.1 Science is Part of Daily Life",
+      "question": "Which situation shows a limitation of science and technology?",
+      "choices": [
+        "A train carries many passengers in a short time",
+        "A smartphone sends a message in a few seconds",
+        "A vaccine lowers the number of flu patients",
+        "A medicine cannot cure every patient who takes it"
+      ],
+      "answer": "D",
+      "explanation": "Science and technology help to solve many problems, but they cannot solve all of them completely.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "8f622d2b-d09c-4ca1-9087-c24b8ffebc32",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "A student is heating a liquid in a test tube. A friend stands on her left and another friend stands on her right. Where should the mouth of the test tube point?",
+      "choices": [
+        "Towards the friend on her left",
+        "Towards the friend on her right",
+        "Towards her own face",
+        "Towards an empty space"
+      ],
+      "answer": "D",
+      "explanation": "Hot liquid may shoot out of the test tube, so its mouth must not point at anyone.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "a753e3fc-693e-4f9c-b19b-17b08205da50",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "Four bottles are placed near a lit Bunsen burner. Which bottle must be moved away first?",
+      "choices": [
+        "Salt solution",
+        "Distilled water",
+        "Ethanol",
+        "Sugar solution"
+      ],
+      "answer": "C",
+      "explanation": "Ethanol is flammable, so it must be kept away from sources of heat.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "c1755acd-7c15-4bf7-8fec-cb33d80175c5",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "Which apparatus is the most suitable for transferring exactly 25 cm³ of a solution into a flask?",
+      "choices": [
+        "Test tube",
+        "Beaker",
+        "Conical flask",
+        "Pipette"
+      ],
+      "answer": "D",
+      "explanation": "A pipette is used to measure and transfer a fixed volume of liquid.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "c1755acd-7c15-4bf7-8fec-cb33d80175c5",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "A glass container has a flat base, sloping sides and a narrow neck. It is used to hold a large quantity of a chemical. What is this apparatus?",
+      "choices": [
+        "Gas jar",
+        "Round-bottom flask",
+        "Conical flask",
+        "Boiling tube"
+      ],
+      "answer": "C",
+      "explanation": "A conical flask is shaped like a cone with a flat base and a narrow neck. A round-bottom flask has a ball-shaped base.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "a250b039-39b0-4a18-86e9-f71d4b214ab8",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "In a pupil's scientific diagram, the label line for the beaker crosses the label line for the thermometer. What should the pupil do?",
+      "choices": [
+        "Remove all the label lines from the diagram",
+        "Colour the two label lines differently",
+        "Redraw the label lines so that they do not cross",
+        "Change both label lines into curved lines"
+      ],
+      "answer": "C",
+      "explanation": "In a scientific diagram, label lines must be straight and must not cross one another.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "a250b039-39b0-4a18-86e9-f71d4b214ab8",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "A pupil draws a test tube that is bigger than the retort stand that holds it. Which rule of scientific diagrams is broken?",
+      "choices": [
+        "Sizes must be in proportion to one another",
+        "Label lines must be straight",
+        "Drawings must be two-dimensional",
+        "Lines must be clear and continuous"
+      ],
+      "answer": "A",
+      "explanation": "Each part must be drawn in the correct position and in proportion to the other parts.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "58c19fc2-0f2d-4b52-8e80-0fd9095b03b6",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "The label on a bottle shows a skull and two crossed bones. Which substance is most likely in the bottle?",
+      "choices": [
+        "Distilled water",
+        "Sodium chloride solution",
+        "Mercury",
+        "Detergent"
+      ],
+      "answer": "C",
+      "explanation": "A skull and crossbones means acute toxicity. Mercury is a very poisonous substance.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "58c19fc2-0f2d-4b52-8e80-0fd9095b03b6",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "A bottle of ammonia solution has a symbol with an exclamation mark. What does the symbol mean?",
+      "choices": [
+        "Harmful",
+        "Flammable",
+        "Oxidising",
+        "Explosive"
+      ],
+      "answer": "A",
+      "explanation": "The exclamation mark is the symbol for a harmful substance.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "8f622d2b-d09c-4ca1-9087-c24b8ffebc32",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "Why must leftover pieces of sodium NOT be thrown into the sink?",
+      "choices": [
+        "Sodium is a radioactive waste",
+        "Sodium is a volatile liquid",
+        "Sodium is a reactive substance",
+        "Sodium is an organic waste"
+      ],
+      "answer": "C",
+      "explanation": "Sodium is a very reactive metal. It can react dangerously with the water in the sink.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "a97e1469-6f76-4237-86e9-41fb84013ab3",
+      "topic": "1.2 Your Science Laboratory",
+      "question": "The diagram shows a bottle of acetone with a hazard symbol on its label.\n\nWhy must leftover acetone NOT be poured into the sink?",
+      "choices": [
+        "It is a solid waste that does not dissolve",
+        "It is a radioactive waste that gives off rays",
+        "It is an organic solvent that burns easily",
+        "It is a heavy metal that blocks the pipe"
+      ],
+      "answer": "C",
+      "explanation": "Acetone is an organic solvent. The flame symbol shows that it is flammable, so it must not go into the sink.",
+      "diagram": true
+    },
+    {
+      "id": "159",
+      "source": "30d3a43d-f9f2-4e51-b29d-d1dbbfc6cdeb",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "A weather app shows that the air temperature is 31 °C. What is the SI unit for this physical quantity?",
+      "choices": [
+        "Kelvin",
+        "Second",
+        "Degree Celsius",
+        "Ampere"
+      ],
+      "answer": "A",
+      "explanation": "The SI unit of temperature is the kelvin (K). Degree Celsius is commonly used but is not the SI unit.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "30d3a43d-f9f2-4e51-b29d-d1dbbfc6cdeb",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "Which row gives the correct SI unit and symbol for the physical quantity?",
+      "choices": [
+        "Mass | gram | g",
+        "Time | minute | min",
+        "Length | metre | m",
+        "Electric current | ampere | a"
+      ],
+      "answer": "C",
+      "explanation": "Length is measured in metres (m). The other SI units are kilogram (kg), second (s) and ampere (A).",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "What are the name and value of the prefix with the symbol µ?",
+      "choices": [
+        "Micro, 0.000 001",
+        "Milli, 0.001",
+        "Mega, 1 000 000",
+        "Nano, 0.000 000 001"
+      ],
+      "answer": "A",
+      "explanation": "The symbol µ stands for micro, which has the value 0.000 001.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "The prefix deci (d) has a value of 0.1. What is the length of 1 decimetre?",
+      "choices": [
+        "0.01 metre",
+        "0.1 metre",
+        "10 metres",
+        "0.001 metre"
+      ],
+      "answer": "B",
+      "explanation": "1 decimetre = 0.1 × 1 metre = 0.1 metre.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "A pupil writes 5 Mg instead of 5 mg for the mass of a medicine. Why is this a serious mistake?",
+      "choices": [
+        "M means metre but m means milli",
+        "M means mega but m means milli",
+        "M means micro but m means mega",
+        "M means milli but m means micro"
+      ],
+      "answer": "B",
+      "explanation": "M (mega) is 1 000 000, while m (milli) is only 0.001. The two values are very different.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "A bacterium is 0.000 002 m long. How can this length be written using a prefix?",
+      "choices": [
+        "2 mm",
+        "2 µm",
+        "2 cm",
+        "2 nm"
+      ],
+      "answer": "B",
+      "explanation": "Micro (µ) means 0.000 001, so 0.000 002 m = 2 µm.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "Four power stations produce the power below.\n\nP: 2 GW\nQ: 900 MW\nR: 50 000 kW\nS: 700 000 000 W\n\nWhich power station produces the most power?",
+      "choices": [
+        "P",
+        "S",
+        "R",
+        "Q"
+      ],
+      "answer": "A",
+      "explanation": "P = 2 000 000 000 W, Q = 900 000 000 W, R = 50 000 000 W and S = 700 000 000 W. P is the largest.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "The mass limit for a suitcase is 20 kg. A suitcase has a mass of 18.6 kg. Books with a mass of 1700 g are then put into it. Which statement is correct?",
+      "choices": [
+        "The suitcase is over the limit by 0.3 kg",
+        "The suitcase is under the limit by 0.3 kg",
+        "The suitcase is over the limit by 1.7 kg",
+        "The suitcase is exactly at the limit"
+      ],
+      "answer": "A",
+      "explanation": "1700 g = 1.7 kg. Total mass = 18.6 kg + 1.7 kg = 20.3 kg, which is 0.3 kg over the limit.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "A packet of spice has a mass of 75 g. What is its mass in kilograms?",
+      "choices": [
+        "0.0075 kg",
+        "0.075 kg",
+        "0.75 kg",
+        "7.5 kg"
+      ],
+      "answer": "B",
+      "explanation": "75 g ÷ 1000 = 0.075 kg.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "A corridor is 1240 cm long. What is its length in metres?",
+      "choices": [
+        "124 m",
+        "0.124 m",
+        "12.4 m",
+        "1.24 m"
+      ],
+      "answer": "C",
+      "explanation": "1240 cm ÷ 100 = 12.4 m.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "The distance from a classroom to the canteen is 0.36 km. What is this distance in centimetres?",
+      "choices": [
+        "36 000 cm",
+        "360 000 cm",
+        "360 cm",
+        "3600 cm"
+      ],
+      "answer": "A",
+      "explanation": "0.36 km × 1000 = 360 m. Then 360 m × 100 = 36 000 cm.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "How is a distance in metres changed into kilometres?",
+      "choices": [
+        "Divide the value by 100",
+        "Divide the value by 1000",
+        "Multiply the value by 100",
+        "Multiply the value by 1000"
+      ],
+      "answer": "B",
+      "explanation": "1 km = 1000 m, so a value in metres is divided by 1000 to give kilometres.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "Suria writes that 3.06 kg = 306 g. What mistake has she made?",
+      "choices": [
+        "She divided by 100 instead of 1000",
+        "She divided by 1000 instead of 100",
+        "She multiplied by 100 instead of 1000",
+        "She multiplied by 10 instead of 100"
+      ],
+      "answer": "C",
+      "explanation": "1 kg = 1000 g, so 3.06 kg × 1000 = 3060 g. Suria multiplied by only 100.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "b0d3ea8a-ca02-42d2-ba6c-af54cb3e064c",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "Which of the following masses is the largest?",
+      "choices": [
+        "750 g",
+        "0.08 kg",
+        "805 g",
+        "0.8 kg"
+      ],
+      "answer": "C",
+      "explanation": "In grams, the masses are 805 g, 800 g, 750 g and 80 g. The largest is 805 g.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "30d3a43d-f9f2-4e51-b29d-d1dbbfc6cdeb",
+      "topic": "1.3 Physical Quantities and Their Units",
+      "question": "Factory X makes bolts in centimetres. Factory Y makes nuts in inches but does not write the unit on its drawings. What is the most likely result?",
+      "choices": [
+        "The nuts and bolts become heavier",
+        "The nuts and bolts are made faster",
+        "The nuts and bolts rust more slowly",
+        "The nuts and bolts do not fit together"
+      ],
+      "answer": "D",
+      "explanation": "Using different units causes measurement errors. Standard units help to avoid this problem.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "edfbd587-9328-4726-954e-a9ab359b3c8e",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "Wei Jie's hand span is 18 cm. The length of a table is about 12 of his hand spans. What is the estimated length of the table?",
+      "choices": [
+        "30 cm",
+        "216 cm",
+        "180 cm",
+        "150 cm"
+      ],
+      "answer": "B",
+      "explanation": "Estimated length = 18 cm × 12 = 216 cm.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "edfbd587-9328-4726-954e-a9ab359b3c8e",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The mass of one marble is about 5 g. A bag contains 1 kg of these marbles. About how many marbles are in the bag?",
+      "choices": [
+        "50",
+        "200",
+        "2000",
+        "500"
+      ],
+      "answer": "B",
+      "explanation": "1 kg = 1000 g. Number of marbles = 1000 g ÷ 5 g = 200.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "edfbd587-9328-4726-954e-a9ab359b3c8e",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "How does making an estimate first help a pupil who is about to measure an object?",
+      "choices": [
+        "It makes the true size of the object smaller",
+        "It removes the need to write down the unit",
+        "It makes the instrument show a larger value",
+        "It helps the pupil to choose a suitable instrument"
+      ],
+      "answer": "D",
+      "explanation": "An estimate gives a rough idea of the size, so an instrument with a suitable range can be chosen.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "9f640083-182e-4fd2-b509-69b201a86cfd",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The body temperatures of four pupils are given below.\n\nAdam: 36.7 °C\nBella: 37.2 °C\nChandra: 38.4 °C\nDevi: 36.9 °C\n\nWho may have a fever?",
+      "choices": [
+        "Chandra",
+        "Devi",
+        "Bella",
+        "Adam"
+      ],
+      "answer": "A",
+      "explanation": "Normal body temperature is about 36.5 °C to 37.5 °C. Chandra's temperature is higher than this.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "edfbd587-9328-4726-954e-a9ab359b3c8e",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "A tailor wants to measure the distance around a customer's waist directly. Which instrument is the most suitable?",
+      "choices": [
+        "An electronic balance",
+        "A measuring cylinder",
+        "A measuring tape",
+        "A metre ruler"
+      ],
+      "answer": "C",
+      "explanation": "A measuring tape can bend around the waist. A metre ruler is stiff and straight.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "9f640083-182e-4fd2-b509-69b201a86cfd",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "A circuit has a dry cell, a bulb, a switch and an ammeter. The switch is open. What is the reading on the ammeter?",
+      "choices": [
+        "0.5 A",
+        "1.0 A",
+        "1.5 A",
+        "0 A"
+      ],
+      "answer": "D",
+      "explanation": "No current flows when the switch is open, so the ammeter reads 0 A.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "9f640083-182e-4fd2-b509-69b201a86cfd",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "A measuring cylinder reads to the nearest 1 cm³. A burette reads to the nearest 0.1 cm³. Which volume was most likely measured with the burette?",
+      "choices": [
+        "30 cm³",
+        "25 cm³",
+        "24.6 cm³",
+        "24 cm³"
+      ],
+      "answer": "C",
+      "explanation": "Only the burette can give a reading such as 24.6 cm³, which is read to the nearest 0.1 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "9f640083-182e-4fd2-b509-69b201a86cfd",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "An analogue stopwatch measures to the nearest 0.2 s. Which reading can NOT be taken directly from its scale?",
+      "choices": [
+        "12.2 s",
+        "12.4 s",
+        "12.3 s",
+        "12.6 s"
+      ],
+      "answer": "C",
+      "explanation": "The scale goes up in steps of 0.2 s: 12.0, 12.2, 12.4, 12.6 and so on. The value 12.3 s is not on the scale.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "edfbd587-9328-4726-954e-a9ab359b3c8e",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "A mechanical balance measures to the nearest 20 g. Why is it NOT suitable for finding the mass of a 6 g ring?",
+      "choices": [
+        "The balance gives readings in seconds",
+        "The ring is too heavy for the balance",
+        "The balance can measure only liquids",
+        "The ring is lighter than its smallest reading"
+      ],
+      "answer": "D",
+      "explanation": "A mass of 6 g is much smaller than 20 g. An electronic balance that reads to the nearest 0.01 g is needed.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "edfbd587-9328-4726-954e-a9ab359b3c8e",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "A ruler and a measuring tape both measure to the nearest 0.1 cm. What can be said about them?",
+      "choices": [
+        "They are equally accurate",
+        "They cannot measure the same object",
+        "The measuring tape is more accurate",
+        "The ruler is more accurate"
+      ],
+      "answer": "A",
+      "explanation": "Both instruments have the same smallest reading of 0.1 cm, so they are equally accurate.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "9f640083-182e-4fd2-b509-69b201a86cfd",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "In a 100 m race, two runners finish 0.05 s apart. Why is a digital stopwatch better than an analogue one for timing this race?",
+      "choices": [
+        "It can make the runners start earlier",
+        "It can measure the distance as well",
+        "It can be used without any batteries",
+        "It can measure to the nearest 0.01 s"
+      ],
+      "answer": "D",
+      "explanation": "An analogue stopwatch reads only to the nearest 0.2 s, so it cannot show a difference of 0.05 s.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "b58a303d-447b-4059-962b-fc7d744ce701",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "What causes parallax error?",
+      "choices": [
+        "The eye is in the wrong position when reading a scale",
+        "The measurement is repeated too many times",
+        "The object is too heavy for the measuring instrument",
+        "The reading is recorded in the wrong table"
+      ],
+      "answer": "A",
+      "explanation": "Parallax error happens when the observer's eye is not placed correctly in front of the scale.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "b58a303d-447b-4059-962b-fc7d744ce701",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "A laboratory thermometer contains mercury. Where should the eye be when the temperature is read?",
+      "choices": [
+        "Above the top end of the thermometer",
+        "Below the bottom of the mercury thread",
+        "Level with the top of the mercury meniscus",
+        "Level with the bulb of the thermometer"
+      ],
+      "answer": "C",
+      "explanation": "The eye must be level with the top of the mercury meniscus to avoid parallax error.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "b58a303d-447b-4059-962b-fc7d744ce701",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The diagram shows three eye positions, P, Q and R, when reading the volume of water in a measuring cylinder.\n\nWhich positions cause parallax error?",
+      "choices": [
+        "P, Q and R",
+        "P and Q only",
+        "P and R only",
+        "Q and R only"
+      ],
+      "answer": "B",
+      "explanation": "Only R is level with the bottom of the water meniscus. P is too high and Q is too low.",
+      "diagram": true
+    },
+    {
+      "id": "188",
+      "source": "b58a303d-447b-4059-962b-fc7d744ce701",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The diagram shows three eye positions, P, Q and R, when reading the volume of water in a measuring cylinder. A pupil's eye is at position P.\n\nWhat should the pupil do to get the correct reading?",
+      "choices": [
+        "Raise the eye higher above the cylinder",
+        "Lower the eye to the level of the meniscus",
+        "Pour out some water until it reaches 10",
+        "Tilt the cylinder towards the eye"
+      ],
+      "answer": "B",
+      "explanation": "The eye should move down to position R, which is level with the bottom of the water meniscus.",
+      "diagram": true
+    },
+    {
+      "id": "189",
+      "source": "9f640083-182e-4fd2-b509-69b201a86cfd",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The diagram shows a laboratory apparatus.\n\nWhy is this apparatus chosen instead of a measuring cylinder?",
+      "choices": [
+        "It measures the volume of a liquid more accurately",
+        "It collects a gas and measures its mass",
+        "It heats the liquid while the volume is measured",
+        "It filters the liquid before it is measured"
+      ],
+      "answer": "A",
+      "explanation": "The burette reads to the nearest 0.1 cm³, while a measuring cylinder reads to the nearest 1 cm³.",
+      "diagram": true
+    },
+    {
+      "id": "190",
+      "source": "9f640083-182e-4fd2-b509-69b201a86cfd",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The reading on a burette is 12.4 cm³ before some liquid is let out and 27.9 cm³ after that. What volume of liquid was let out?",
+      "choices": [
+        "15.5 cm³",
+        "40.3 cm³",
+        "14.5 cm³",
+        "27.9 cm³"
+      ],
+      "answer": "A",
+      "explanation": "Volume let out = 27.9 cm³ − 12.4 cm³ = 15.5 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "edfbd587-9328-4726-954e-a9ab359b3c8e",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The diagram shows a pencil being measured with a ruler.\n\nWhere should the eye be when the position of the pencil tip is read?",
+      "choices": [
+        "To the right of the 10 cm mark",
+        "Directly above the 0 cm mark",
+        "To the left of the 2 cm mark",
+        "Directly above the 7.4 cm mark"
+      ],
+      "answer": "D",
+      "explanation": "The eye must be perpendicular to the scale at the point being read. The pencil tip is at 7.4 cm.",
+      "diagram": true
+    },
+    {
+      "id": "192",
+      "source": "edfbd587-9328-4726-954e-a9ab359b3c8e",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "The true length of a rod is 25.0 cm. Four pupils record the lengths below. Whose reading is the most accurate?\n\nAnis: 24.2 cm\nBoon: 25.6 cm\nCarol: 24.9 cm\nDinesh: 25.3 cm",
+      "choices": [
+        "Carol",
+        "Anis",
+        "Boon",
+        "Dinesh"
+      ],
+      "answer": "A",
+      "explanation": "An accurate reading is close to the true value. Carol's reading differs from it by only 0.1 cm.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "9f640083-182e-4fd2-b509-69b201a86cfd",
+      "topic": "1.4 The Use of Measuring Instruments, Accuracy, Consistency, Sensitivity and Errors",
+      "question": "Which instrument is the most suitable for measuring a small electric current of 0.005 A?",
+      "choices": [
+        "An electronic balance that reads to 0.01 g",
+        "A digital ammeter that reads to 0.001 A",
+        "A digital stopwatch that reads to 0.01 s",
+        "An analogue ammeter that reads to 0.02 A"
+      ],
+      "answer": "B",
+      "explanation": "The current is smaller than 0.02 A, so the analogue ammeter cannot show it. The digital ammeter can.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "41903303-08da-4367-8ffa-26c13b916f40",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "What should be done after a hypothesis is made and before the experiment is planned?",
+      "choices": [
+        "Write the complete report of the experiment",
+        "Collect the data and put them in a table",
+        "Identify the variables and how to control them",
+        "Decide if the hypothesis is accepted"
+      ],
+      "answer": "C",
+      "explanation": "The first steps are identifying the problem, constructing a hypothesis, controlling variables and then planning the experiment.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "41903303-08da-4367-8ffa-26c13b916f40",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "Which of the following is a problem statement?",
+      "choices": [
+        "The smaller the sugar grains, the faster they dissolve.",
+        "To study how the size of sugar grains affects dissolving.",
+        "Sugar grains, water, a beaker and a stopwatch are used.",
+        "Does the size of sugar grains affect how fast they dissolve?"
+      ],
+      "answer": "D",
+      "explanation": "A problem statement is written as a question about what is being investigated.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "41903303-08da-4367-8ffa-26c13b916f40",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "Which sentence is written in the correct style for the procedure in an experiment report?",
+      "choices": [
+        "We are going to fill the beaker with water.",
+        "Fill the beaker with 100 cm³ of water, please.",
+        "The beaker is filled with 100 cm³ of water.",
+        "I fill the beaker with 100 cm³ of water."
+      ],
+      "answer": "C",
+      "explanation": "The procedure in a report is written in the passive voice, such as \"the beaker is filled\".",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "41903303-08da-4367-8ffa-26c13b916f40",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "Mira puts the same mass of salt into equal volumes of water at 30 °C, 50 °C and 70 °C. She records the time taken for the salt to dissolve. What is the manipulated variable?",
+      "choices": [
+        "Mass of the salt",
+        "Temperature of the water",
+        "Volume of the water",
+        "Time taken to dissolve"
+      ],
+      "answer": "B",
+      "explanation": "The manipulated variable is the one that is changed on purpose, which is the temperature of the water.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "41903303-08da-4367-8ffa-26c13b916f40",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "\"To investigate the relationship between the thickness of a string and the load it can hold.\" In which part of a report is this sentence written?",
+      "choices": [
+        "Aim",
+        "Hypothesis",
+        "Conclusion",
+        "Results"
+      ],
+      "answer": "A",
+      "explanation": "The aim states what the experiment is meant to find out. It often begins with \"To investigate\".",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "41903303-08da-4367-8ffa-26c13b916f40",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "A pendulum takes 1.27 s for one complete oscillation when its length is 40 cm, and 1.42 s when its length is 50 cm. What is the best prediction for a length of 45 cm?",
+      "choices": [
+        "1.20 s",
+        "1.45 s",
+        "2.69 s",
+        "1.35 s"
+      ],
+      "answer": "D",
+      "explanation": "The time increases with length, so the value for 45 cm lies between 1.27 s and 1.42 s.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "41903303-08da-4367-8ffa-26c13b916f40",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "A pendulum bob is released from X. It passes the lowest point Y and reaches Z on the other side. Which path is one complete oscillation?",
+      "choices": [
+        "X → Y → Z → Y → X",
+        "Z → Y → X",
+        "X → Y",
+        "X → Y → Z"
+      ],
+      "answer": "A",
+      "explanation": "One complete oscillation ends when the bob returns to its starting point, which is X.",
+      "diagram": false
+    },
+    {
+      "id": "201",
+      "source": "41903303-08da-4367-8ffa-26c13b916f40",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "In a graph of the results of an experiment, what is usually plotted on the horizontal axis?",
+      "choices": [
+        "The manipulated variable",
+        "The constant variable",
+        "The responding variable",
+        "The title of the graph"
+      ],
+      "answer": "A",
+      "explanation": "The manipulated variable is plotted on the horizontal axis and the responding variable on the vertical axis.",
+      "diagram": false
+    },
+    {
+      "id": "202",
+      "source": "41903303-08da-4367-8ffa-26c13b916f40",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "Why does a pupil measure the time for 10 oscillations of a pendulum instead of 1 oscillation?",
+      "choices": [
+        "To keep the mass of the bob the same",
+        "To get a more accurate time for one oscillation",
+        "To change the length of the pendulum",
+        "To make the pendulum swing more quickly"
+      ],
+      "answer": "B",
+      "explanation": "One oscillation is very short and hard to time. Dividing the time for 10 oscillations by 10 gives a more accurate value.",
+      "diagram": false
+    },
+    {
+      "id": "203",
+      "source": "785479b1-fe29-45fa-98f6-2ebb77cec0a9",
+      "topic": "1.6 Steps in a Scientific Investigation",
+      "question": "Yusof's reading is different from the readings of all the other groups. What should he do to show an honest scientific attitude?",
+      "choices": [
+        "Copy the reading obtained by most groups",
+        "Leave the space in his table empty",
+        "Write a number between the other readings",
+        "Record his actual reading and check it by repeating"
+      ],
+      "answer": "D",
+      "explanation": "Data must be recorded honestly. Repeating the measurement helps to check whether it is accurate.",
+      "diagram": false
     }
   ]
 }

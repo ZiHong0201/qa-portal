@@ -2026,6 +2026,981 @@
       "answer": "A",
       "explanation": "In bright light, the green plant releases more oxygen by photosynthesis than it uses in cell respiration. The others only use oxygen.",
       "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which part of a microscope does an observer look through?",
+      "choices": [
+        "Stage clip",
+        "Eyepiece",
+        "Base",
+        "Diaphragm"
+      ],
+      "answer": "B",
+      "explanation": "The eyepiece is the lens at the top of the microscope, where the observer places the eye.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A glass slide keeps sliding when a student looks at it under a microscope. Which part of the microscope should be used to hold it?",
+      "choices": [
+        "Objective lens",
+        "Arm",
+        "Stage clips",
+        "Fine adjustment knob"
+      ],
+      "answer": "C",
+      "explanation": "Stage clips hold the glass slide firmly on the stage so that it does not move.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The view under a microscope is too bright. Which part should be adjusted to control the light that reaches the specimen?",
+      "choices": [
+        "Arm",
+        "Coarse adjustment knob",
+        "Diaphragm",
+        "Stage clips"
+      ],
+      "answer": "C",
+      "explanation": "The diaphragm controls the amount of light that passes to the specimen.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A student changes from the 4× objective lens to the 40× objective lens. The image is slightly blurred. What should be used to make the image clear?",
+      "choices": [
+        "Fine adjustment knob only",
+        "Coarse adjustment knob only",
+        "Diaphragm and stage clips",
+        "Light switch and base"
+      ],
+      "answer": "A",
+      "explanation": "At higher magnification, only the fine adjustment knob is used. The coarse knob may push the slide against the lens.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "What is the correct way to carry a microscope?",
+      "choices": [
+        "Hold the objective lenses with both hands near the body",
+        "Hold the stage with both hands and tilt it to one side",
+        "Hold the arm with one hand and support the base with the other",
+        "Hold the eyepiece with one hand and swing it at the side"
+      ],
+      "answer": "C",
+      "explanation": "Two hands are used, one on the arm and one under the base, so that the microscope does not fall.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "There is dust on the eyepiece of a microscope. What should be used to clean it?",
+      "choices": [
+        "A fingertip",
+        "Lens-cleaning paper",
+        "A piece of sandpaper",
+        "A wet towel"
+      ],
+      "answer": "B",
+      "explanation": "Lenses are cleaned only with lens-cleaning paper. Fingers and rough materials can dirty or scratch them.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Why is a microscope covered after it is used?",
+      "choices": [
+        "To keep the lamp shining brightly",
+        "To keep dust from collecting on it",
+        "To stop the slide from drying",
+        "To increase its magnification"
+      ],
+      "answer": "B",
+      "explanation": "A cover prevents dust from building up on the microscope and its lenses.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The total magnification of a microscope is 40×. The magnification of its eyepiece is 10×. What is the magnification of the objective lens?",
+      "choices": [
+        "50×",
+        "30×",
+        "400×",
+        "4×"
+      ],
+      "answer": "D",
+      "explanation": "Total magnification = objective lens × eyepiece, so the objective lens is 40 ÷ 10 = 4×.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Four students use the lenses below.\n\nAmin: eyepiece 10×, objective lens 4×\nBaljit: eyepiece 5×, objective lens 40×\nChin: eyepiece 15×, objective lens 10×\nDayang: eyepiece 10×, objective lens 10×\n\nWho sees the image with the greatest magnification?",
+      "choices": [
+        "Amin",
+        "Baljit",
+        "Dayang",
+        "Chin"
+      ],
+      "answer": "B",
+      "explanation": "The total magnifications are Amin 40×, Baljit 200×, Chin 150× and Dayang 100×.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Before scraping cells from the inside of her cheek, a student rinses her mouth with clean water. Why is this done?",
+      "choices": [
+        "To remove bits of food from the mouth",
+        "To make the cheek cells divide",
+        "To add chloroplasts to the cheek cells",
+        "To give the cheek cells a blue colour"
+      ],
+      "answer": "A",
+      "explanation": "Rinsing removes food particles, so mainly cheek cells are seen on the slide.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Why is the blunt end of a toothpick, and not the sharp end, used to scrape the inside of the cheek?",
+      "choices": [
+        "To collect cells with a cell wall",
+        "To avoid injuring the cheek",
+        "To stain the cells at the same time",
+        "To make the cells become larger"
+      ],
+      "answer": "B",
+      "explanation": "The sharp end of a toothpick can hurt the inside of the cheek.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "After a stain is added at one edge of a cover slip, a piece of filter paper is placed at the opposite edge. What is the use of the filter paper?",
+      "choices": [
+        "To make the specimen thinner",
+        "To absorb the extra stain",
+        "To clean the objective lens",
+        "To hold the slide on the stage"
+      ],
+      "answer": "B",
+      "explanation": "Filter paper soaks up the extra stain and helps to draw the stain under the cover slip.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which apparatus is used to peel off a thin layer of epidermis from a piece of onion?",
+      "choices": [
+        "Cover slip",
+        "Forceps",
+        "Dropper",
+        "Filter paper"
+      ],
+      "answer": "B",
+      "explanation": "Forceps are used to grip and peel off the thin epidermis from the inner surface of the onion.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A student looks at stained cheek cells under a school microscope. Which structure is the most difficult to see?",
+      "choices": [
+        "Nucleus",
+        "Cell membrane",
+        "Cytoplasm",
+        "Mitochondrion"
+      ],
+      "answer": "D",
+      "explanation": "Mitochondria are very small, so they are difficult to see under a school microscope.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The steps for preparing a slide of onion cells are given below, but not in order.\n\nP: Lower a cover slip slowly over the epidermis\nQ: Put a drop of distilled water on the slide\nR: Add iodine solution at the edge of the cover slip\nS: Place the onion epidermis in the drop of water\n\nWhat is the correct order?",
+      "choices": [
+        "Q, S, P, R",
+        "S, R, Q, P",
+        "Q, P, S, R",
+        "R, Q, P, S"
+      ],
+      "answer": "A",
+      "explanation": "Water is placed first, followed by the epidermis and the cover slip. The stain is then added at the edge.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A student looks into a microscope but sees only darkness. What should he check first?",
+      "choices": [
+        "Whether the light source is switched on",
+        "Whether the base of the microscope is heavy",
+        "Whether the specimen has a cell wall",
+        "Whether the cover is on the microscope box"
+      ],
+      "answer": "A",
+      "explanation": "Light must pass through the specimen. If the light source is off, nothing can be seen.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Besides the labels, what should be written next to a drawing of cells seen under a microscope?",
+      "choices": [
+        "The price of the microscope",
+        "The brand of the stain",
+        "The magnification used",
+        "The mass of the glass slide"
+      ],
+      "answer": "C",
+      "explanation": "The magnification tells the reader how many times the cells have been enlarged.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Slides of a nerve cell, a red blood cell and a palisade cell are observed. What do these slides show about cells?",
+      "choices": [
+        "Cells have different shapes and sizes",
+        "Cells all have a cell wall",
+        "Cells all contain chloroplasts",
+        "Cells are found only in animals"
+      ],
+      "answer": "A",
+      "explanation": "Living things are made up of cells with many different shapes and sizes.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A football player needs energy to run for the whole match. Through which life process do his cells produce this energy?",
+      "choices": [
+        "Excretion",
+        "Growth",
+        "Respiration",
+        "Reproduction"
+      ],
+      "answer": "C",
+      "explanation": "Cells produce energy through respiration. The energy is used for daily activities.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A sperm and an ovum combine and develop into a baby. Which importance of cells does this show?",
+      "choices": [
+        "Excretion",
+        "Movement",
+        "Reproduction",
+        "Respiration"
+      ],
+      "answer": "C",
+      "explanation": "Reproductive cells combine and develop into a new individual.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "What does the green substance in a chloroplast help a plant cell to do?",
+      "choices": [
+        "Stop water from entering the cell",
+        "Control all activities of the cell",
+        "Make glucose by photosynthesis",
+        "Divide into two daughter cells"
+      ],
+      "answer": "C",
+      "explanation": "Chloroplasts contain chlorophyll, which is needed for photosynthesis to produce glucose.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A cell has a cell wall, a nucleus and a large vacuole but no chloroplasts. Where was this cell most likely taken from?",
+      "choices": [
+        "A human cheek",
+        "A green leaf surface that makes food",
+        "An onion bulb",
+        "A chicken liver"
+      ],
+      "answer": "C",
+      "explanation": "The cell wall and large vacuole show that it is a plant cell. An onion bulb cell does not carry out photosynthesis, so it has no chloroplasts.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which structure in a plant cell stores water, minerals and waste materials?",
+      "choices": [
+        "Nucleus",
+        "Mitochondrion",
+        "Vacuole",
+        "Cell membrane"
+      ],
+      "answer": "C",
+      "explanation": "The large vacuole stores these substances and also helps the plant cell to keep its shape.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A student makes a model of an animal cell. She uses a thin plastic bag, clear jelly and one large marble. Which cell structure does the marble represent?",
+      "choices": [
+        "Nucleus",
+        "Cell wall",
+        "Cytoplasm",
+        "Cell membrane"
+      ],
+      "answer": "A",
+      "explanation": "The bag represents the cell membrane, the jelly represents the cytoplasm and the marble represents the nucleus.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A student changes her model of an animal cell into a model of a plant cell. What should she add around the outside of the plastic bag?",
+      "choices": [
+        "A few beads to represent the mitochondria",
+        "A layer of jelly to represent the cytoplasm",
+        "A second marble to represent the nucleus",
+        "A firm box to represent the cell wall"
+      ],
+      "answer": "D",
+      "explanation": "A plant cell has a cell wall outside its cell membrane. The cell wall is firm and gives a fixed shape.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Cell X changes its shape when it is pressed gently. Cell Y keeps its shape. What is the best explanation?",
+      "choices": [
+        "Cell Y has cytoplasm but cell X does not",
+        "Cell X has a membrane but cell Y does not",
+        "Cell Y has a cell wall but cell X does not",
+        "Cell X has a nucleus but cell Y does not"
+      ],
+      "answer": "C",
+      "explanation": "The cell wall supports a plant cell and keeps its shape fixed.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "What is cell division?",
+      "choices": [
+        "A parent cell joins with another cell",
+        "A parent cell divides to form new cells",
+        "A cell takes in oxygen from the blood",
+        "A cell stores water in its vacuole"
+      ],
+      "answer": "B",
+      "explanation": "In cell division, a parent cell divides and forms new cells called daughter cells.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "One parent cell divides once. What is formed?",
+      "choices": [
+        "Two cells with different functions",
+        "One cell that is twice as large",
+        "Two identical daughter cells",
+        "Four cells without a nucleus"
+      ],
+      "answer": "C",
+      "explanation": "A parent cell divides to form two daughter cells that are identical.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Daughter cells keep dividing until there are millions of cells with the same shape and function. What is formed?",
+      "choices": [
+        "A virus",
+        "A tissue",
+        "A vacuole",
+        "A nucleus"
+      ],
+      "answer": "B",
+      "explanation": "A tissue is made up of many cells that have the same shape and function.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The surface of our skin loses many dead cells every day, but the skin does not become thinner. Why?",
+      "choices": [
+        "Red blood cells harden and cover the skin",
+        "New cells from cell division replace the dead cells",
+        "Each remaining cell grows as large as a coin",
+        "Dead cells change back into living cells"
+      ],
+      "answer": "B",
+      "explanation": "Cell division keeps producing new skin cells to replace the old cells that are shed.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The height of a seedling was measured on three days.\n\nDay 1: 2 cm\nDay 5: 5 cm\nDay 9: 9 cm\n\nWhich process in the shoot tip causes the change in height?",
+      "choices": [
+        "Removal of nuclei from the cells",
+        "Loss of cell walls from the cells",
+        "Spread of cancer cells in the stem",
+        "Division of cells to form new cells"
+      ],
+      "answer": "D",
+      "explanation": "Cells at the tips of shoots divide continuously. The number of cells increases and the plant grows taller.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A house gecko loses its tail when it escapes from a cat. A new tail grows after some weeks. How is the new tail formed?",
+      "choices": [
+        "Old cells of the lost tail return to the body",
+        "Cells from the cat grow on the gecko",
+        "Cells divide to produce many new cells",
+        "Water in the air changes into new cells"
+      ],
+      "answer": "C",
+      "explanation": "Cell division produces the new cells that are needed to replace the lost part.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which statement about uncontrolled cell division is correct?",
+      "choices": [
+        "Not all tumours that form will cause cancer",
+        "Tumours are formed only in plants",
+        "Tumours are formed only in the lungs",
+        "All tumours that form will cause cancer"
+      ],
+      "answer": "A",
+      "explanation": "Uncontrolled cell division usually forms a tumour. Some tumours are harmless and do not cause cancer.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "c782682b-039e-4c0f-aedb-cf4c19e374cd",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which statement about cell division is WRONG?",
+      "choices": [
+        "It increases the number of cells in the body",
+        "It helps to heal a wound on the skin",
+        "It takes place only in children and not in adults",
+        "It helps living things to grow in size"
+      ],
+      "answer": "C",
+      "explanation": "Adults also need cell division, for example to replace dead skin cells and to heal wounds.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which type of cell produces bone to support the body and protect internal organs?",
+      "choices": [
+        "Epithelial cell",
+        "Bone cell",
+        "Nerve cell",
+        "White blood cell"
+      ],
+      "answer": "B",
+      "explanation": "Bone cells produce bone. Bones support the body and protect the internal organs.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "What do muscle cells do to produce movement?",
+      "choices": [
+        "Divide and spread",
+        "Contract and relax",
+        "Carry oxygen",
+        "Destroy pathogens"
+      ],
+      "answer": "B",
+      "explanation": "Muscle cells contract and relax. This moves parts of the body.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which two cells are reproductive cells in humans?",
+      "choices": [
+        "Sperm and nerve cell",
+        "Ovum and bone cell",
+        "Muscle cell and red blood cell",
+        "Sperm and ovum"
+      ],
+      "answer": "D",
+      "explanation": "The sperm is the male reproductive cell and the ovum is the female reproductive cell.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Cells scraped from the inner surface of the cheek are observed under a microscope. Which type of cell are they?",
+      "choices": [
+        "Palisade cells",
+        "Nerve cells",
+        "Epithelial cells",
+        "Bone cells"
+      ],
+      "answer": "C",
+      "explanation": "Epithelial cells line and protect the inner and outer surfaces of the body, including the inside of the mouth.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which two gases are transported by red blood cells?",
+      "choices": [
+        "Oxygen and hydrogen",
+        "Methane and hydrogen",
+        "Nitrogen and carbon dioxide",
+        "Oxygen and carbon dioxide"
+      ],
+      "answer": "D",
+      "explanation": "Red blood cells contain haemoglobin, which transports oxygen and carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The number of white blood cells in a patient is far lower than normal. What is the patient likely to suffer from?",
+      "choices": [
+        "Frequent infections",
+        "Better eyesight",
+        "Stronger bones",
+        "Faster growth of hair"
+      ],
+      "answer": "A",
+      "explanation": "White blood cells protect the body by destroying pathogens. With too few of them, the body is infected easily.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "43d06618-7dae-4804-8cf1-d8a268dca791",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which row matches the cells with their functions correctly?",
+      "choices": [
+        "Nerve cell: sends impulses | Muscle cell: produces movement",
+        "Nerve cell: fights pathogens | Muscle cell: carries oxygen",
+        "Nerve cell: carries oxygen | Muscle cell: sends impulses",
+        "Nerve cell: produces bone | Muscle cell: fights pathogens"
+      ],
+      "answer": "A",
+      "explanation": "Nerve cells transmit information as impulses. Muscle cells contract and relax to produce movement.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "471fb199-5275-4e9b-a6aa-be3214be0166",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which group consists only of plant cells?",
+      "choices": [
+        "Muscle cell, root hair cell, sperm",
+        "Palisade cell, guard cell, root hair cell",
+        "Epithelial cell, guard cell, nerve cell",
+        "Bone cell, palisade cell, ovum"
+      ],
+      "answer": "B",
+      "explanation": "Palisade, guard and root hair cells are found in plants. The other groups contain human or animal cells.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "471fb199-5275-4e9b-a6aa-be3214be0166",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Why do the stomata of most plants open during the day?",
+      "choices": [
+        "To let the leaf absorb more pathogens",
+        "To allow gas exchange for photosynthesis",
+        "To stop light from reaching the leaf",
+        "To absorb mineral salts from the soil"
+      ],
+      "answer": "B",
+      "explanation": "Guard cells open the stomata in the day so that gases can be exchanged for photosynthesis.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "471fb199-5275-4e9b-a6aa-be3214be0166",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A root has a very large number of root hair cells. How does this help the plant?",
+      "choices": [
+        "It protects the leaves from being eaten",
+        "It increases the surface area for absorbing water",
+        "It increases the light absorbed by the roots",
+        "It decreases the mineral ions that enter the roots"
+      ],
+      "answer": "B",
+      "explanation": "Many root hair cells give the root a larger surface area, so water and mineral ions are absorbed faster.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "471fb199-5275-4e9b-a6aa-be3214be0166",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which cell is NOT found in a leaf?",
+      "choices": [
+        "Palisade cell",
+        "Root hair cell",
+        "Epidermal cell",
+        "Guard cell"
+      ],
+      "answer": "B",
+      "explanation": "Root hair cells are found in roots. The other three cells are found in leaves.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "What is an organ?",
+      "choices": [
+        "Different types of tissues working together",
+        "A group of similar cells working together",
+        "One cell that performs all functions",
+        "Several systems working together"
+      ],
+      "answer": "A",
+      "explanation": "An organ is a combination of different tissues that work together to perform a specific function.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "What is formed when several organs work together to carry out a specific function?",
+      "choices": [
+        "A cell",
+        "A system",
+        "A tissue",
+        "A nucleus"
+      ],
+      "answer": "B",
+      "explanation": "A system, or organ system, is a group of organs that work together.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The levels of organisation in a tree include the following.\n\nEpidermal cell → X → leaf → Y → tree\n\nWhat are X and Y?",
+      "choices": [
+        "X: epidermal tissue | Y: root hair cell",
+        "X: palisade cell | Y: root hair cell",
+        "X: epidermal tissue | Y: shoot system",
+        "X: shoot system | Y: epidermal tissue"
+      ],
+      "answer": "C",
+      "explanation": "Cells form tissue, tissues form an organ (the leaf), and organs form a system (the shoot system).",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The stomach contains epithelial tissue, muscle tissue and other tissues. Why is the stomach called an organ?",
+      "choices": [
+        "It is made of different tissues that work together",
+        "It is made of similar cells of only one type",
+        "It is a complete living thing by itself",
+        "It is made of several systems joined together"
+      ],
+      "answer": "A",
+      "explanation": "An organ consists of different types of tissues that work together to perform a specific function.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which part of an animal is at the same level of organisation as the leaf of a plant?",
+      "choices": [
+        "Epithelial tissue",
+        "Digestive system",
+        "Nerve cell",
+        "Heart"
+      ],
+      "answer": "D",
+      "explanation": "A leaf and a heart are both organs.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A house can be compared to a multicellular organism. If one brick represents a cell, what does a wall made of many similar bricks represent?",
+      "choices": [
+        "An organ",
+        "A system",
+        "An organism",
+        "A tissue"
+      ],
+      "answer": "D",
+      "explanation": "A tissue is a group of similar cells, just as a wall is a group of similar bricks.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "In the levels of organisation, which level comes directly before the system?",
+      "choices": [
+        "Organism",
+        "Cell",
+        "Tissue",
+        "Organ"
+      ],
+      "answer": "D",
+      "explanation": "The order is cell → tissue → organ → system → organism.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which statement about the levels of organisation is WRONG?",
+      "choices": [
+        "An organ is made up of different tissues",
+        "A tissue is made up of different organs",
+        "An organism is made up of systems",
+        "A system is made up of different organs"
+      ],
+      "answer": "B",
+      "explanation": "A tissue is made up of similar cells, not organs.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which level of organisation is formed when all the systems in the body work together to carry out life processes?",
+      "choices": [
+        "Organism",
+        "Tissue",
+        "Organ",
+        "Cell"
+      ],
+      "answer": "A",
+      "explanation": "A complete organism, such as a human, is formed by all the systems working together.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Many muscle cells in the arm join and contract together. What do these cells form?",
+      "choices": [
+        "Skeletal system",
+        "Muscle organism",
+        "Muscle tissue",
+        "Epidermal tissue"
+      ],
+      "answer": "C",
+      "explanation": "A group of similar muscle cells working together forms muscle tissue.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "13eba794-1bc9-4008-88e8-ed9149fa75ff",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "The parts of the human body are sorted into three groups.\n\nGroup 1: ovum, nerve cell\nGroup 2: lung, kidney\nGroup 3: nervous system, digestive system\n\nWhat does Group 2 represent?",
+      "choices": [
+        "Tissues",
+        "Organisms",
+        "Organs",
+        "Cells"
+      ],
+      "answer": "C",
+      "explanation": "The lung and kidney are organs. Group 1 consists of cells and Group 3 consists of systems.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which group of organs belongs to the respiratory system?",
+      "choices": [
+        "Mouth, oesophagus and stomach",
+        "Nose, trachea and lungs",
+        "Heart and blood vessels",
+        "Brain and spinal cord"
+      ],
+      "answer": "B",
+      "explanation": "Air passes through the nose and trachea into the lungs, which are parts of the respiratory system.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Which organs remove waste materials from the body?",
+      "choices": [
+        "Stomach, biceps and ovaries",
+        "Heart, brain and skull",
+        "Kidneys, skin and lungs",
+        "Spleen, trachea and backbone"
+      ],
+      "answer": "C",
+      "explanation": "The kidneys, skin and lungs are organs of the excretory system.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "What is the main function of the digestive system?",
+      "choices": [
+        "To carry oxygen to all the body cells",
+        "To detect changes in the surroundings",
+        "To break down food into simpler forms",
+        "To support the body and protect organs"
+      ],
+      "answer": "C",
+      "explanation": "Food is broken down into simpler forms so that the body can absorb it easily.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A hormone is released by a gland in the head and acts on an organ in the lower body. Which system carries the hormone there?",
+      "choices": [
+        "Digestive system",
+        "Skeletal system",
+        "Muscular system",
+        "Blood circulatory system"
+      ],
+      "answer": "D",
+      "explanation": "The blood circulatory system transports oxygen, nutrients, hormones and waste substances.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A boy hears a car horn and quickly steps back. Which system detects the sound and controls his action?",
+      "choices": [
+        "Endocrine system",
+        "Digestive system",
+        "Nervous system",
+        "Excretory system"
+      ],
+      "answer": "C",
+      "explanation": "The nervous system detects stimuli and controls the activities of the body.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "Nutrients from a plate of rice are needed by the cells in the arm. Which two systems work together to supply these nutrients?",
+      "choices": [
+        "Integumentary system and nervous system",
+        "Skeletal system and respiratory system",
+        "Digestive system and blood circulatory system",
+        "Excretory system and reproductive system"
+      ],
+      "answer": "C",
+      "explanation": "The digestive system breaks down the rice, and the blood circulatory system transports the nutrients to the cells.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A badminton player sees a shuttlecock and jumps to hit it. Which systems are directly involved in detecting it and moving the body?",
+      "choices": [
+        "Nervous, muscular and skeletal systems",
+        "Digestive, excretory and lymphatic systems",
+        "Endocrine, digestive and reproductive systems",
+        "Integumentary, excretory and digestive systems"
+      ],
+      "answer": "A",
+      "explanation": "The nervous system detects the stimulus and controls the response. Muscles and bones work together to move the body.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "A student records his body before and after running.\n\nBefore: 16 breaths and 72 heartbeats per minute\nAfter: 34 breaths and 130 heartbeats per minute\n\nWhat does the data show?",
+      "choices": [
+        "Two systems work harder together to supply oxygen",
+        "The digestive system takes in more oxygen",
+        "The heart stops pumping blood during a run",
+        "Only the respiratory system works during a run"
+      ],
+      "answer": "A",
+      "explanation": "The respiratory system takes in more oxygen and the blood circulatory system transports it faster to the cells.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "4b739981-6baa-4eb8-9e00-12c6f2164063",
+      "topic": "2.1 Cell – Structure, Function and Organisation",
+      "question": "What is the correct path of food through the digestive system?",
+      "choices": [
+        "Mouth → intestines → stomach → oesophagus",
+        "Mouth → stomach → oesophagus → intestines",
+        "Mouth → oesophagus → stomach → intestines",
+        "Oesophagus → mouth → intestines → stomach"
+      ],
+      "answer": "C",
+      "explanation": "Food passes from the mouth into the oesophagus, then the stomach and finally the intestines.",
+      "diagram": false
     }
   ]
 }
