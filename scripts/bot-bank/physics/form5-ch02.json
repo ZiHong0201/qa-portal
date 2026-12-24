@@ -2056,6 +2056,951 @@
       "answer": "D",
       "explanation": "A hydraulic jack uses Pascal's principle. The sprayer, the wing and the Bunsen burner all depend on low pressure where a fluid moves fast.",
       "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "d56becb2-7789-40f4-a57b-7d90ed4d8522",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "The diagram shows a thistle funnel in water, joined to a manometer. The water is replaced by cooking oil, which is less dense, and the funnel is held at the same depth. What happens to the length X?",
+      "choices": [
+        "It becomes zero, because oil does not exert any pressure",
+        "It stays the same, because the depth has not been changed",
+        "It increases, because the oil pressure at that depth is higher",
+        "It decreases, because the oil pressure at that depth is lower"
+      ],
+      "answer": "D",
+      "explanation": "P = hρg. At the same depth, the less dense oil gives a lower pressure, so the difference in levels, X, is smaller.",
+      "diagram": true
+    },
+    {
+      "id": "139",
+      "source": "d56becb2-7789-40f4-a57b-7d90ed4d8522",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "The diagram shows an experiment with a thistle funnel in water, joined to a manometer. The funnel is moved to different depths. What is the responding variable in this experiment?",
+      "choices": [
+        "The depth of the thistle funnel",
+        "The length X in the manometer",
+        "The density of the water",
+        "The size of the thistle funnel"
+      ],
+      "answer": "B",
+      "explanation": "The depth is changed by the student. The pressure, shown by the length X, responds to this change.",
+      "diagram": true
+    },
+    {
+      "id": "140",
+      "source": "c2b85be2-c48d-4f63-b0a2-900720b38f0d",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "The diagram shows three U-tubes. In the first U-tube, liquid W has a density of 1000 kg m⁻³. What is the density of liquid X?",
+      "choices": [
+        "1100 kg m⁻³",
+        "1000 kg m⁻³",
+        "909 kg m⁻³",
+        "1650 kg m⁻³"
+      ],
+      "answer": "C",
+      "explanation": "The two columns give equal pressures: 15.0 × 1000 = 16.5 × ρ, so ρ = 909 kg m⁻³.",
+      "diagram": true
+    },
+    {
+      "id": "141",
+      "source": "c2b85be2-c48d-4f63-b0a2-900720b38f0d",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "The diagram shows three U-tubes. Look at the columns in the first two U-tubes. Which list puts liquids W, X and Y in order from the most dense to the least dense?",
+      "choices": [
+        "W, X, Y",
+        "W, Y, X",
+        "X, W, Y",
+        "Y, X, W"
+      ],
+      "answer": "A",
+      "explanation": "For equal pressures the denser liquid has the shorter column. W (15.0 cm) is denser than X (16.5 cm), and X (14.7 cm) is denser than Y (20.6 cm).",
+      "diagram": true
+    },
+    {
+      "id": "142",
+      "source": "cmtvaisy5012gz0wkfwty7hxf",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "The diagram shows a U-tube that holds liquid X and liquid Y. The column of X above point Q is 10.0 cm long. The column of Y above point P is 4.0 cm long. The density of Y is 2000 kg m⁻³. What is the density of X?",
+      "choices": [
+        "2000 kg m⁻³",
+        "5000 kg m⁻³",
+        "800 kg m⁻³",
+        "500 kg m⁻³"
+      ],
+      "answer": "C",
+      "explanation": "P and Q are at the same level in the same liquid, so the pressures are equal: 10.0 × ρ = 4.0 × 2000 and ρ = 800 kg m⁻³.",
+      "diagram": true
+    },
+    {
+      "id": "143",
+      "source": "cmtvaio5l011hz0wk5ri26u95",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "The diagram shows a siphon. The height h is 0.40 m. What water pressure difference makes the water flow out at D? [Density of water = 1000 kg m⁻³, g = 9.81 m s⁻²]",
+      "choices": [
+        "981 Pa",
+        "39 240 Pa",
+        "3924 Pa",
+        "400 Pa"
+      ],
+      "answer": "C",
+      "explanation": "P = hρg = 0.40 × 1000 × 9.81 = 3924 Pa.",
+      "diagram": true
+    },
+    {
+      "id": "144",
+      "source": "cmtvaio5l011hz0wk5ri26u95",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "The diagram shows a siphon. The end D of the tube is slowly raised but stays below the level of the water surface in the container. What happens to the flow of water?",
+      "choices": [
+        "It becomes faster, because h is smaller",
+        "It becomes faster, because h is larger",
+        "It stays the same, because the tube is full",
+        "It becomes slower, because h is smaller"
+      ],
+      "answer": "D",
+      "explanation": "The pressure difference is hρg. Raising D makes h smaller, so the water is pushed out more slowly.",
+      "diagram": true
+    },
+    {
+      "id": "145",
+      "source": "904acea8-6e0b-49e5-aeea-7fd198950c01",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "The diagram shows a container with tubes of different shapes joined at the bottom. More water is poured into the wide tube on the left. What happens after the water settles?",
+      "choices": [
+        "The level rises the most in the widest tube",
+        "Only the water level in the left tube rises",
+        "The water levels in all the tubes rise and are equal",
+        "The level rises the most in the narrowest tube"
+      ],
+      "answer": "C",
+      "explanation": "At the same level the pressure in the joined liquid must be equal, so the water stands at the same height in every tube, whatever its shape.",
+      "diagram": true
+    },
+    {
+      "id": "146",
+      "source": "cmtvai9sn00z1z0wk9uoqw5zz",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "A diver's watch works safely up to a water pressure of 5.0 × 10⁵ Pa. What is the greatest depth in the sea at which it can be used? [Density of sea water = 1030 kg m⁻³, g = 9.81 m s⁻²]",
+      "choices": [
+        "485 m",
+        "20.6 m",
+        "49.5 m",
+        "51.0 m"
+      ],
+      "answer": "C",
+      "explanation": "h = P ÷ ρg = 5.0 × 10⁵ ÷ (1030 × 9.81) = 49.5 m.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "068a8e08-6af8-4fa1-8022-a966c4be6f3c",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "The hatch of a submarine has an area of 0.50 m² and is 50 m below the surface of the sea. What force does the sea water exert on the hatch? [Density of sea water = 1030 kg m⁻³, g = 9.81 m s⁻²]",
+      "choices": [
+        "2.53 × 10⁵ N",
+        "5.05 × 10⁵ N",
+        "2.58 × 10⁴ N",
+        "1.01 × 10⁶ N"
+      ],
+      "answer": "A",
+      "explanation": "P = 50 × 1030 × 9.81 = 5.05 × 10⁵ Pa. F = PA = 5.05 × 10⁵ × 0.50 = 2.53 × 10⁵ N.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "82106e99-a3c1-404d-a331-44dc506cf580",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "A beaker holds a 0.20 m layer of oil floating on a 0.30 m layer of water. What is the pressure on the base caused by the two liquids? [Density of oil = 800 kg m⁻³, density of water = 1000 kg m⁻³, g = 9.81 m s⁻²]",
+      "choices": [
+        "4513 Pa",
+        "4905 Pa",
+        "1570 Pa",
+        "2943 Pa"
+      ],
+      "answer": "A",
+      "explanation": "Add the two pressures: 0.20 × 800 × 9.81 + 0.30 × 1000 × 9.81 = 1570 + 2943 = 4513 Pa.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "0d667d6f-7ce0-4bac-887b-a1b393a621fb",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "Which statement about the pressure in a liquid is NOT correct?",
+      "choices": [
+        "It increases with depth",
+        "It is equal at points on the same level",
+        "It acts downwards only",
+        "It is greater in a denser liquid"
+      ],
+      "answer": "C",
+      "explanation": "At any point in a liquid the pressure acts in all directions, not only downwards.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "c3815347-cf9f-48f0-809d-f24d7c4dd57a",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "The density of mercury is 13.6 times the density of water. At what depth in water is the pressure caused by the water equal to the pressure caused by 5 cm of mercury?",
+      "choices": [
+        "5 cm",
+        "2.7 cm",
+        "68 cm",
+        "18.6 cm"
+      ],
+      "answer": "C",
+      "explanation": "h₁ρ₁ = h₂ρ₂, so the depth in water = 5 × 13.6 = 68 cm.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "0bd8ac4a-de4c-4c06-b87a-6bbb95f7146d",
+      "topic": "2.1 Pressure in Liquids",
+      "question": "A student wants to show that the pressure in a liquid depends on the density of the liquid. Which plan is the best?",
+      "choices": [
+        "Measure the pressure at the same depth in different liquids",
+        "Measure the pressure at the same depth in one liquid twice",
+        "Measure the pressure at different depths in the same liquid",
+        "Measure the pressure at different depths in different liquids"
+      ],
+      "answer": "A",
+      "explanation": "Only the density should change, so different liquids are used while the depth is kept the same.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "aa37356e-0199-477c-837d-28b46afa1840",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "The diagram shows a simple mercury barometer. The glass tube is replaced by a wider tube of the same length. What happens to the height h?",
+      "choices": [
+        "It becomes zero",
+        "It stays the same",
+        "It becomes larger",
+        "It becomes smaller"
+      ],
+      "answer": "B",
+      "explanation": "The pressure of the mercury column, hρg, does not depend on the width of the tube, so h is unchanged.",
+      "diagram": true
+    },
+    {
+      "id": "153",
+      "source": "aa37356e-0199-477c-837d-28b46afa1840",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "The diagram shows a simple mercury barometer. What is in the space above the mercury inside the tube?",
+      "choices": [
+        "Water vapour",
+        "A vacuum",
+        "Air at atmospheric pressure",
+        "Compressed air"
+      ],
+      "answer": "B",
+      "explanation": "The closed tube was first filled completely with mercury, so there is no air left in the space above the column.",
+      "diagram": true
+    },
+    {
+      "id": "154",
+      "source": "aa37356e-0199-477c-837d-28b46afa1840",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "The diagram shows a simple mercury barometer. The tube is pushed a little further down into the mercury in the dish, with some space still left at the top. What happens?",
+      "choices": [
+        "h stays the same and the empty space gets longer",
+        "h decreases and the empty space gets longer",
+        "h increases and the empty space gets shorter",
+        "h stays the same and the empty space gets shorter"
+      ],
+      "answer": "D",
+      "explanation": "h depends only on atmospheric pressure. As the tube goes down, there is less empty space above the column.",
+      "diagram": true
+    },
+    {
+      "id": "155",
+      "source": "6447ac5d-864a-43dd-a897-ea3fb0f2f1c3",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "The diagram shows a simple water barometer. On a certain day h is 10.0 m. What is the atmospheric pressure? [Density of water = 1000 kg m⁻³, g = 9.81 m s⁻²]",
+      "choices": [
+        "9.81 × 10³ Pa",
+        "9.81 × 10⁴ Pa",
+        "1.00 × 10⁴ Pa",
+        "1.03 × 10⁵ Pa"
+      ],
+      "answer": "B",
+      "explanation": "P = hρg = 10.0 × 1000 × 9.81 = 9.81 × 10⁴ Pa.",
+      "diagram": true
+    },
+    {
+      "id": "156",
+      "source": "afd9fdff-334c-4657-a75c-ebae8fff3b42",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "The diagram shows two instruments, P and Q, that measure atmospheric pressure. What are they?",
+      "choices": [
+        "P is an aneroid barometer and Q is a mercury manometer",
+        "P is an aneroid barometer and Q is a Fortin barometer",
+        "P is a Fortin barometer and Q is an aneroid barometer",
+        "P is a Bourdon gauge and Q is a mercury manometer"
+      ],
+      "answer": "B",
+      "explanation": "P has a dial with a pointer and no liquid, so it is an aneroid barometer. Q has a tall mercury column, so it is a Fortin barometer.",
+      "diagram": true
+    },
+    {
+      "id": "157",
+      "source": "1b4be83f-d28c-4d4b-b6e4-ef6dc52667f8",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "The diagram shows a glass of water turned upside down on a piece of cardboard. The mouth of the glass has an area of 40 cm². What upward force does the atmosphere exert on this area of the cardboard? [Atmospheric pressure = 1.0 × 10⁵ Pa]",
+      "choices": [
+        "4000 N",
+        "400 N",
+        "40 N",
+        "2500 N"
+      ],
+      "answer": "B",
+      "explanation": "F = PA = 1.0 × 10⁵ × 40 × 10⁻⁴ = 400 N. This is much larger than the weight of the water.",
+      "diagram": true
+    },
+    {
+      "id": "158",
+      "source": "96f1ed44-36ab-464e-8a3f-cc1db80d246e",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "The diagram shows glass lifters holding a piece of glass. One rubber pad has an area of 0.020 m². The air pressure is 4.0 × 10⁴ Pa under the pad and 1.0 × 10⁵ Pa outside. What force presses the pad onto the glass?",
+      "choices": [
+        "1200 N",
+        "2800 N",
+        "800 N",
+        "2000 N"
+      ],
+      "answer": "A",
+      "explanation": "F = pressure difference × area = (1.0 × 10⁵ − 4.0 × 10⁴) × 0.020 = 1200 N.",
+      "diagram": true
+    },
+    {
+      "id": "159",
+      "source": "96f1ed44-36ab-464e-8a3f-cc1db80d246e",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "The diagram shows glass lifters holding a piece of glass. How can a worker take a lifter off the glass easily?",
+      "choices": [
+        "Pump more air out from under the rubber pad",
+        "Let air enter the space under the rubber pad",
+        "Use a rubber pad that has a larger area",
+        "Press the rubber pad harder against the glass"
+      ],
+      "answer": "B",
+      "explanation": "When air enters, the pressure under the pad becomes equal to atmospheric pressure, so there is no longer a force holding it on.",
+      "diagram": true
+    },
+    {
+      "id": "160",
+      "source": "cmtvaizjf013kz0wkjbhs5vqo",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "There is no atmosphere on the surface of the Moon. Why would it be impossible to drink from an open cup through a straw there?",
+      "choices": [
+        "The drink has no weight on the surface of the Moon",
+        "The straw is blocked by the vacuum around it",
+        "There is no atmospheric pressure to push the drink up",
+        "The drink becomes too dense to flow up the straw"
+      ],
+      "answer": "C",
+      "explanation": "A straw works because atmospheric pressure pushes on the surface of the drink. With no air there is nothing to push it up.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "cmtvaidjv00zlz0wk9nof8kag",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "The atmosphere presses on our bodies with a very large force. Why are we not crushed by it?",
+      "choices": [
+        "Our skin is hard enough to stop all of the pressure",
+        "Atmospheric pressure acts only on hard, solid surfaces",
+        "Atmospheric pressure acts only downwards on our heads",
+        "The pressure inside our bodies balances atmospheric pressure"
+      ],
+      "answer": "D",
+      "explanation": "The blood and fluids inside the body push outwards with a pressure that is about equal to atmospheric pressure.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "50e2a061-2534-4519-8e68-fe5ba3c7fce2",
+      "topic": "2.2 Atmospheric Pressure",
+      "question": "A barometer on a hill reads 70 cm Hg. What is this pressure in pascals? [Density of mercury = 13 600 kg m⁻³, g = 9.81 m s⁻²]",
+      "choices": [
+        "9.34 × 10⁴ Pa",
+        "1.01 × 10⁵ Pa",
+        "9.52 × 10³ Pa",
+        "9.34 × 10⁶ Pa"
+      ],
+      "answer": "A",
+      "explanation": "P = hρg = 0.70 × 13 600 × 9.81 = 9.34 × 10⁴ Pa. Remember to change cm to m.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "c7b6b952-17b1-41e5-a513-73f621bac0ee",
+      "topic": "2.3 Gas Pressure",
+      "question": "The diagram shows a syringe with its tip sealed. The plunger is being pulled up. What happens to the air trapped inside the syringe?",
+      "choices": [
+        "Its volume decreases and its pressure increases",
+        "Its volume increases and its pressure increases",
+        "Its volume increases and its pressure decreases",
+        "Its volume increases and its pressure is unchanged"
+      ],
+      "answer": "C",
+      "explanation": "The same amount of air fills a bigger space, so its molecules hit each part of the wall less often and the pressure falls.",
+      "diagram": true
+    },
+    {
+      "id": "164",
+      "source": "ba4dff18-9d39-4cde-91be-52e49055772a",
+      "topic": "2.3 Gas Pressure",
+      "question": "The diagram shows a water manometer joined to a gas supply. The rubber tube is pulled off the manometer, so that both arms are open to the air. What happens to the water levels?",
+      "choices": [
+        "The difference h becomes twice as large",
+        "All the water flows out of the left arm",
+        "They become equal in both arms",
+        "The levels stay exactly as they were"
+      ],
+      "answer": "C",
+      "explanation": "Both water surfaces are now under atmospheric pressure, so there is no pressure difference and the levels are the same.",
+      "diagram": true
+    },
+    {
+      "id": "165",
+      "source": "e858a2f1-7119-49c0-a3d7-6feda1bb5b0f",
+      "topic": "2.3 Gas Pressure",
+      "question": "The diagram shows a mercury manometer joined to a gas supply. The pressure of the gas is raised from 86 cm Hg to 96 cm Hg. Atmospheric pressure is 76 cm Hg. How does the height h change?",
+      "choices": [
+        "From 10 cm to 96 cm",
+        "From 86 cm to 96 cm",
+        "From 20 cm to 10 cm",
+        "From 10 cm to 20 cm"
+      ],
+      "answer": "D",
+      "explanation": "h = gas pressure − atmospheric pressure. At first h = 86 − 76 = 10 cm, and later h = 96 − 76 = 20 cm.",
+      "diagram": true
+    },
+    {
+      "id": "166",
+      "source": "3d58fc43-2b3a-4a55-ba2e-50e997f4c62b",
+      "topic": "2.3 Gas Pressure",
+      "question": "The diagram shows a manometer joined to a container of gas. The whole apparatus is carried to the top of a mountain, while the gas pressure stays the same. What happens to the difference in mercury levels?",
+      "choices": [
+        "It becomes zero",
+        "It stays at exactly 20 cm",
+        "It becomes smaller than 20 cm",
+        "It becomes larger than 20 cm"
+      ],
+      "answer": "D",
+      "explanation": "Atmospheric pressure is lower on the mountain. The gas pressure is then further above atmospheric pressure, so the difference is larger.",
+      "diagram": true
+    },
+    {
+      "id": "167",
+      "source": "21503807-75d3-496f-b6ed-03a375651848",
+      "topic": "2.3 Gas Pressure",
+      "question": "The diagram shows a balloon joined to a mercury manometer. A student gently squeezes the balloon with his hands. What happens to the height h, and why?",
+      "choices": [
+        "It increases, because the gas pressure rises",
+        "It decreases, because the gas pressure falls",
+        "It decreases, because the gas pressure rises",
+        "It stays the same, because no gas escapes"
+      ],
+      "answer": "A",
+      "explanation": "Squeezing reduces the volume of the gas, so its pressure rises and pushes the mercury further up the open arm.",
+      "diagram": true
+    },
+    {
+      "id": "168",
+      "source": "807eadbc-09fc-43e4-a128-cd1341127244",
+      "topic": "2.3 Gas Pressure",
+      "question": "The diagram shows air bubbles rising from a fish. Why is the bubble at X bigger than the bubble at Y?",
+      "choices": [
+        "The water pressure at X is lower, so the air expands",
+        "The bubble at X is older, so it contains less air",
+        "The water pressure at X is higher, so the air expands",
+        "The water at X is denser, so the bubble is pulled apart"
+      ],
+      "answer": "A",
+      "explanation": "X is nearer the surface. With less water pressure on it, the air in the bubble expands.",
+      "diagram": true
+    },
+    {
+      "id": "169",
+      "source": "500ef818-1bd7-49d8-823d-68f97ce40709",
+      "topic": "2.3 Gas Pressure",
+      "question": "Two mercury manometers are joined to the same gas supply. One has a narrow glass tube and the other has a tube that is twice as wide. How do the differences in mercury levels compare?",
+      "choices": [
+        "The narrow tube shows four times the difference",
+        "The narrow tube shows twice the difference",
+        "They are the same in both manometers",
+        "The wide tube shows twice the difference"
+      ],
+      "answer": "C",
+      "explanation": "The difference h depends on the pressure difference and the density of the liquid (P = hρg), not on the width of the tube.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "1237f7f8-3a22-48f1-a6d4-463a2662584d",
+      "topic": "2.3 Gas Pressure",
+      "question": "According to the kinetic theory, what causes the pressure of a gas on the walls of its container?",
+      "choices": [
+        "Gas molecules sticking to all of the walls",
+        "Gas molecules hitting the walls all the time",
+        "Gas molecules resting on the bottom wall",
+        "Gas molecules growing larger and pushing out"
+      ],
+      "answer": "B",
+      "explanation": "Each collision pushes on the wall. The many collisions give a steady force on each unit of area, which is the gas pressure.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "4518c12b-a573-4e53-bb6d-fb60f1ba5217",
+      "topic": "2.4 Pascal's Principle",
+      "question": "The diagram shows a hydraulic system before and after a force F is applied to piston X. What is the multiplying factor of this system?",
+      "choices": [
+        "10",
+        "0.1",
+        "135",
+        "165"
+      ],
+      "answer": "A",
+      "explanation": "Multiplying factor = area of Y ÷ area of X = 150 ÷ 15 = 10.",
+      "diagram": true
+    },
+    {
+      "id": "172",
+      "source": "37867d16-f8c2-4880-8132-e51733a0b636",
+      "topic": "2.4 Pascal's Principle",
+      "question": "The diagram shows a barber's chair with a hydraulic system. The small piston has an area of 12 cm² and is pushed with a force of 60 N. What pressure is passed on to the big piston?",
+      "choices": [
+        "7.2 × 10⁴ Pa",
+        "5.0 × 10² Pa",
+        "7.2 × 10² Pa",
+        "5.0 × 10⁴ Pa"
+      ],
+      "answer": "D",
+      "explanation": "P = F ÷ A = 60 ÷ (12 × 10⁻⁴) = 5.0 × 10⁴ Pa. The same pressure acts on the big piston.",
+      "diagram": true
+    },
+    {
+      "id": "173",
+      "source": "dcc1cd5d-6f11-4160-a4b4-56b314b9637c",
+      "topic": "2.4 Pascal's Principle",
+      "question": "The diagram shows a dentist using a pedal to raise a dental chair. Which change would let him raise the same patient with a smaller force F?",
+      "choices": [
+        "Use a longer pipe between the pistons",
+        "Use a small piston with a smaller area",
+        "Use a large piston with a smaller area",
+        "Use a small piston with a larger area"
+      ],
+      "answer": "B",
+      "explanation": "F = PA. The pressure needed to hold up the chair is fixed, so a smaller piston area at the pedal needs a smaller force.",
+      "diagram": true
+    },
+    {
+      "id": "174",
+      "source": "7ec617f2-27c6-4166-b98c-b11e5a68120a",
+      "topic": "2.4 Pascal's Principle",
+      "question": "The diagram shows a hydraulic system in which a small force F₁ lifts a car with a much larger force F₂. Why does this not break the principle of conservation of energy?",
+      "choices": [
+        "The pressure at the output piston is larger than at the input",
+        "The input piston moves a much larger distance than the car",
+        "The hydraulic liquid makes extra energy as it is squeezed",
+        "The input piston moves a much smaller distance than the car"
+      ],
+      "answer": "B",
+      "explanation": "Work = force × distance. The large force moves the car only a short distance, so the output work is not more than the input work.",
+      "diagram": true
+    },
+    {
+      "id": "175",
+      "source": "5b2fc820-6f18-48bd-9867-5041cc10bcff",
+      "topic": "2.4 Pascal's Principle",
+      "question": "The diagram shows part of a hydraulic brake system. When piston A is pushed in, it displaces 24 cm³ of oil. The area of piston B is 12 cm². What is the distance x moved by piston B?",
+      "choices": [
+        "12 cm",
+        "2.0 cm",
+        "36 cm",
+        "0.5 cm"
+      ],
+      "answer": "B",
+      "explanation": "The same volume of oil moves piston B: 12 × x = 24, so x = 2.0 cm.",
+      "diagram": true
+    },
+    {
+      "id": "176",
+      "source": "1967afd0-5c7b-488f-91eb-fe0bad605db9",
+      "topic": "2.4 Pascal's Principle",
+      "question": "The diagram shows the hydraulic brake system of a vehicle. The pressure in the brake fluid is 4.0 × 10⁵ Pa and the large piston has an area of 1.5 × 10⁻³ m². What force does the large piston exert on the brake?",
+      "choices": [
+        "60 N",
+        "267 N",
+        "6000 N",
+        "600 N"
+      ],
+      "answer": "D",
+      "explanation": "F = PA = 4.0 × 10⁵ × 1.5 × 10⁻³ = 600 N.",
+      "diagram": true
+    },
+    {
+      "id": "177",
+      "source": "39b0e39c-e2f6-49eb-a7f3-730bf4953b76",
+      "topic": "2.4 Pascal's Principle",
+      "question": "The diagram shows a hydraulic system with a force of 15 N on the small piston. What is the largest load that this force can hold up on the large piston?",
+      "choices": [
+        "150 N",
+        "500 N",
+        "45 N",
+        "5000 N"
+      ],
+      "answer": "B",
+      "explanation": "P = 15 ÷ 0.003 = 5000 Pa. F = 5000 × 0.1 = 500 N.",
+      "diagram": true
+    },
+    {
+      "id": "178",
+      "source": "6a17b8d6-0348-42b7-bda8-0b06523ed980",
+      "topic": "2.4 Pascal's Principle",
+      "question": "The diagram shows a hydraulic jack with pistons X and Y. Which equation links the two forces and the two areas?",
+      "choices": [
+        "F₁ ÷ A₁ = F₂ ÷ A₂",
+        "F₁ ÷ A₂ = F₂ ÷ A₁",
+        "F₁ + A₁ = F₂ + A₂",
+        "F₁ × A₁ = F₂ × A₂"
+      ],
+      "answer": "A",
+      "explanation": "By Pascal's principle the pressure is the same at both pistons, and pressure = force ÷ area.",
+      "diagram": true
+    },
+    {
+      "id": "179",
+      "source": "4e4ec18a-1dff-4fac-900b-6ebed3fe9796",
+      "topic": "2.4 Pascal's Principle",
+      "question": "The diagram shows a hydraulic jack. What is the job of the valves?",
+      "choices": [
+        "To let air enter and mix with the liquid",
+        "To increase the area of the slave piston",
+        "To let the liquid flow in one direction only",
+        "To make the liquid denser under the block"
+      ],
+      "answer": "C",
+      "explanation": "The valves stop the liquid from flowing back, so the metal block stays up while the handle is raised for the next push.",
+      "diagram": true
+    },
+    {
+      "id": "180",
+      "source": "4e4ec18a-1dff-4fac-900b-6ebed3fe9796",
+      "topic": "2.4 Pascal's Principle",
+      "question": "The diagram shows a hydraulic jack. How is the metal block brought down again after the work is finished?",
+      "choices": [
+        "The master piston is replaced by a larger one",
+        "The handle is pushed down faster many times",
+        "More liquid is pumped under the slave piston",
+        "The liquid is allowed to flow back to the reservoir"
+      ],
+      "answer": "D",
+      "explanation": "When the release valve is opened, the weight of the block pushes the liquid from under the slave piston back into the reservoir.",
+      "diagram": true
+    },
+    {
+      "id": "181",
+      "source": "cmtvaippc011rz0wkjsjryrwe",
+      "topic": "2.4 Pascal's Principle",
+      "question": "The diagram shows a car's hydraulic brake system. The brake line cracks and hydraulic liquid leaks out. Why do the brakes fail to work well?",
+      "choices": [
+        "The hydraulic liquid in the brake line becomes much denser",
+        "The area of piston Q becomes smaller than that of piston P",
+        "The pressure from piston P is not fully passed on to piston Q",
+        "The pressure at piston Q becomes much larger than at piston P"
+      ],
+      "answer": "C",
+      "explanation": "Pascal's principle needs an enclosed liquid. When the liquid leaks, the pressure is not passed on fully, so the force at Q is small.",
+      "diagram": true
+    },
+    {
+      "id": "182",
+      "source": "e433d95b-276c-47bc-a2a1-e0593dd988b0",
+      "topic": "2.4 Pascal's Principle",
+      "question": "Which device does NOT work on Pascal's principle?",
+      "choices": [
+        "A hydraulic brake",
+        "A siphon",
+        "A hydraulic press",
+        "A hydraulic jack"
+      ],
+      "answer": "B",
+      "explanation": "A siphon works because of a difference in liquid pressure between two levels. The others pass on pressure through an enclosed liquid.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "1e819921-6e4c-4487-b638-c671b909f764",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "The diagram shows an apple floating in water. The apple has a mass of 0.18 kg. What volume of water does it displace? [Density of water = 1000 kg m⁻³]",
+      "choices": [
+        "1.8 × 10⁻¹ m³",
+        "5.6 × 10³ m³",
+        "1.8 × 10⁻⁴ m³",
+        "1.8 × 10⁻³ m³"
+      ],
+      "answer": "C",
+      "explanation": "A floating object displaces its own mass of water, 0.18 kg. V = m ÷ ρ = 0.18 ÷ 1000 = 1.8 × 10⁻⁴ m³.",
+      "diagram": true
+    },
+    {
+      "id": "184",
+      "source": "31bb7981-7d40-4fc4-bf62-74fec3da5f5d",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "The diagram shows a man in a kayak floating on water. He gets out of the kayak at the river bank. What happens to the empty kayak?",
+      "choices": [
+        "It floats at the same level, because it still floats",
+        "It floats higher, because it displaces less water",
+        "It floats lower, because it displaces less water",
+        "It floats higher, because the water is denser"
+      ],
+      "answer": "B",
+      "explanation": "The total weight is smaller, so a smaller buoyant force is needed. The kayak displaces less water and rises.",
+      "diagram": true
+    },
+    {
+      "id": "185",
+      "source": "c684977a-7e98-4497-a520-ac481e27fd27",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "The diagram shows a hydrometer floating in a liquid. Why are heavy balls placed in the bulb at the bottom?",
+      "choices": [
+        "To make the hydrometer sink to the bottom",
+        "To make the scale on the stem longer",
+        "To make the liquid in the beaker denser",
+        "To make the hydrometer float upright"
+      ],
+      "answer": "D",
+      "explanation": "The weight at the bottom keeps the hydrometer steady and vertical, so its scale can be read at the liquid surface.",
+      "diagram": true
+    },
+    {
+      "id": "186",
+      "source": "c684977a-7e98-4497-a520-ac481e27fd27",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "The diagram shows a hydrometer floating in a liquid. Some salt is dissolved in the liquid, which makes it denser. What happens to the hydrometer?",
+      "choices": [
+        "It sinks lower, and the buoyant force is unchanged",
+        "It sinks lower, and the buoyant force is smaller",
+        "It rises, and the buoyant force on it is larger",
+        "It rises, and the buoyant force on it is unchanged"
+      ],
+      "answer": "D",
+      "explanation": "It still floats, so the buoyant force equals its weight as before. A smaller volume of the denser liquid is enough, so it rises.",
+      "diagram": true
+    },
+    {
+      "id": "187",
+      "source": "e197e236-6ab8-4c32-b91f-2aefb340f4ad",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "The diagram shows identical ships floating in winter water and in fresh water. The ship in fresh water displaces 5150 m³. What volume does the ship in winter water displace? [Density of fresh water = 1000 kg m⁻³, density of winter water = 1030 kg m⁻³]",
+      "choices": [
+        "5150 m³",
+        "5000 m³",
+        "5305 m³",
+        "4850 m³"
+      ],
+      "answer": "B",
+      "explanation": "Both ships displace the same mass: 5150 × 1000 = V × 1030, so V = 5000 m³.",
+      "diagram": true
+    },
+    {
+      "id": "188",
+      "source": "3c62c22f-fe13-40cd-90e4-461d389a5a95",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "The diagram shows the forces on a hot air balloon: Y upwards, and Wₐ and W_b downwards. Y is 9000 N, Wₐ is 5000 N and W_b is 3600 N. What is the resultant force on the balloon?",
+      "choices": [
+        "4000 N upwards",
+        "5400 N upwards",
+        "400 N upwards",
+        "400 N downwards"
+      ],
+      "answer": "C",
+      "explanation": "Resultant = 9000 − (5000 + 3600) = 400 N upwards, so the balloon accelerates upwards.",
+      "diagram": true
+    },
+    {
+      "id": "189",
+      "source": "cmtvaiff600zvz0wkdr3kwn0d",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "An iceberg floats in the sea with most of its volume below the surface. Why is only a small part of it above the water?",
+      "choices": [
+        "The weight of the ice is less than that of the water it displaces",
+        "The density of ice is much greater than that of sea water",
+        "The buoyant force on the ice is less than its weight",
+        "The density of ice is only a little less than that of sea water"
+      ],
+      "answer": "D",
+      "explanation": "A floating object with a density close to that of the liquid must displace nearly its whole volume to balance its weight.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "59b710e9-f9f0-42ee-8d57-d62ecc31b737",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "A stone weighs 6.0 N in air, 4.0 N when it is fully in water and 4.4 N when it is fully in oil. What is the density of the oil? [Density of water = 1000 kg m⁻³]",
+      "choices": [
+        "733 kg m⁻³",
+        "800 kg m⁻³",
+        "900 kg m⁻³",
+        "1250 kg m⁻³"
+      ],
+      "answer": "B",
+      "explanation": "Buoyant force in water = 2.0 N and in oil = 1.6 N. The volume is the same, so ρ = (1.6 ÷ 2.0) × 1000 = 800 kg m⁻³.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "cmtvaibjm00zbz0wk6yd66ep4",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "A hot air balloon has a total mass of 400 kg, including the air inside it. The buoyant force on it is 4200 N. What is its upward acceleration? [g = 9.81 m s⁻²]",
+      "choices": [
+        "0.07 m s⁻²",
+        "10.5 m s⁻²",
+        "1.45 m s⁻²",
+        "0.69 m s⁻²"
+      ],
+      "answer": "D",
+      "explanation": "Resultant force = 4200 − 400 × 9.81 = 276 N. a = 276 ÷ 400 = 0.69 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "31622b57-3b36-4b0d-8c04-8a06de3bb2cc",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "A metal cube hangs from a spring balance and is slowly lowered into deep water. What happens to the reading after the cube is completely under water and goes deeper, without touching the bottom?",
+      "choices": [
+        "It starts to increase",
+        "It falls to zero",
+        "It keeps decreasing",
+        "It stays constant"
+      ],
+      "answer": "D",
+      "explanation": "Once the whole cube is under water, the volume of water displaced no longer changes, so the buoyant force and the reading stay constant.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "43bcb6b4-5e0a-48b2-a7e4-51dd8bd129ab",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "An egg sinks in a glass of tap water. Salt is stirred into the water until the egg floats. Why does the egg float now?",
+      "choices": [
+        "The egg takes in water, so its volume becomes much larger",
+        "The salt water is denser, so it can give a larger buoyant force",
+        "The salt water is less dense, so it pushes the egg upwards",
+        "The egg takes in salt, so its weight becomes much smaller"
+      ],
+      "answer": "B",
+      "explanation": "Denser water gives a larger buoyant force for the same volume displaced. It becomes large enough to support the weight of the egg.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "86f09229-b793-4861-b48e-469e2566a3d9",
+      "topic": "2.5 Archimedes' Principle",
+      "question": "A submarine is resting deep in the sea. How does it get back up to the surface?",
+      "choices": [
+        "Compressed air pushes water out of its ballast tanks",
+        "Sea water is pumped into its ballast tanks",
+        "The volume of its steel hull is made smaller",
+        "The air in its cabin is pumped out into the sea"
+      ],
+      "answer": "A",
+      "explanation": "With less water in the tanks, the submarine weighs less than the buoyant force, so it rises.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "812df805-9bcc-475a-8a22-d8505170e2b9",
+      "topic": "2.6 Bernoulli's Principle",
+      "question": "The diagram shows a ping pong ball held in a filter funnel by flowing water. What happens to the ball when the tap is closed?",
+      "choices": [
+        "It falls, because there is no more pressure difference",
+        "It rises, because the pressure at Y becomes higher",
+        "It stays, because the funnel holds it from below",
+        "It stays, because the pressure at X is still lower"
+      ],
+      "answer": "A",
+      "explanation": "Without the fast flow at X, the pressure there is no longer lower than at Y, so nothing holds the ball up against its weight.",
+      "diagram": true
+    },
+    {
+      "id": "196",
+      "source": "b1837987-bd47-4abb-ba39-a958c2590338",
+      "topic": "2.6 Bernoulli's Principle",
+      "question": "The diagram shows a sprayer with a plunger. The plunger is pushed in very slowly and no spray comes out. Why?",
+      "choices": [
+        "The air at the nozzle is too slow to lower the pressure enough",
+        "The liquid in the container becomes too dense to move up",
+        "The pressure on the liquid surface becomes equal to zero",
+        "The air at the nozzle is too fast to lower the pressure enough"
+      ],
+      "answer": "A",
+      "explanation": "By Bernoulli's principle, only fast-moving air gives a pressure low enough for the liquid to be pushed up the tube.",
+      "diagram": true
+    },
+    {
+      "id": "197",
+      "source": "20732d82-f68a-4530-a8ba-6d908c2782f6",
+      "topic": "2.6 Bernoulli's Principle",
+      "question": "The diagram shows a player making a football curve by kicking it with a spin. What would the path of the ball look like from above if it were kicked with no spin?",
+      "choices": [
+        "Curved to the right, because the pressure there is lower",
+        "Straight, because the pressure on both sides is equal",
+        "Curved to the left, because the pressure there is lower",
+        "Straight, because there is no air pressure on the ball"
+      ],
+      "answer": "B",
+      "explanation": "Without spin, the air moves past both sides of the ball at the same speed, so there is no sideways pressure difference.",
+      "diagram": true
+    },
+    {
+      "id": "198",
+      "source": "2634b81f-fe04-49f7-ada6-6afa5be9ad02",
+      "topic": "2.6 Bernoulli's Principle",
+      "question": "Two boats move side by side in the same direction and very close to each other. They are pushed together. Why?",
+      "choices": [
+        "The water outside them moves faster, so its pressure is higher",
+        "The water between them moves faster, so its pressure is higher",
+        "The water between them moves slower, so its pressure is lower",
+        "The water between them moves faster, so its pressure is lower"
+      ],
+      "answer": "D",
+      "explanation": "The water is squeezed through the narrow gap and speeds up. Its pressure falls, and the higher pressure on the outer sides pushes the boats together.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "606d14ad-9ff1-4478-a438-bfc8ec91752a",
+      "topic": "2.6 Bernoulli's Principle",
+      "question": "A student holds one end of a strip of paper just below her lips, so that the other end hangs down. She blows hard over the top of the paper. What happens?",
+      "choices": [
+        "The paper rises, because the pressure above it is higher",
+        "The paper rises, because the pressure above it is lower",
+        "The paper falls further, because the air pushes it down",
+        "The paper does not move, because it is only held at one end"
+      ],
+      "answer": "B",
+      "explanation": "The fast air above the paper has a lower pressure than the still air below, so the paper is pushed up.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "b2bd6f06-eada-48dd-b514-97f784d60409",
+      "topic": "2.6 Bernoulli's Principle",
+      "question": "An aeroplane flies level. The pressure below its wings is 3000 Pa higher than above them, and the wings have a total area of 40 m². What is the mass of the aeroplane? [g = 9.81 m s⁻²]",
+      "choices": [
+        "1.22 × 10⁴ kg",
+        "7.65 × 10² kg",
+        "1.18 × 10⁶ kg",
+        "1.20 × 10⁵ kg"
+      ],
+      "answer": "A",
+      "explanation": "Lift = 3000 × 40 = 1.2 × 10⁵ N. In level flight the lift equals the weight, so m = 1.2 × 10⁵ ÷ 9.81 = 1.22 × 10⁴ kg.",
+      "diagram": false
     }
   ]
 }
