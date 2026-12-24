@@ -2191,6 +2191,816 @@
       "answer": "D",
       "explanation": "A lower temperature means a lower average kinetic energy, so the molecules move more slowly. The smaller volume means they are closer together (Charles' law).",
       "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "7eb6f9ec-a98b-4d93-9ee7-0e1a4e959920",
+      "topic": "4.1 Thermal Equilibrium",
+      "question": "The diagram shows two objects in thermal contact. The arrows represent the heat transferred between them each second.\n\nWhat do the two arrows of equal size tell us?",
+      "choices": [
+        "The objects have the same heat capacity",
+        "The objects are both getting hotter",
+        "Heat flows both ways at the same rate",
+        "Heat has completely stopped flowing"
+      ],
+      "answer": "C",
+      "explanation": "Equal arrows in opposite directions mean equal rates of heat transfer, so the net heat flow is zero. Heat still flows both ways at thermal equilibrium.",
+      "diagram": true
+    },
+    {
+      "id": "148",
+      "source": "e98ec82e-f85b-434c-ae31-dcb27c522da1",
+      "topic": "4.1 Thermal Equilibrium",
+      "question": "The diagram shows a mercury thermometer.\n\nThe bulb is replaced with a larger one that holds more mercury. The capillary tube is not changed. How does this affect the thermometer?",
+      "choices": [
+        "The thread moves further for each 1 °C rise",
+        "The thread moves less for each 1 °C rise",
+        "The thread moves the same for each 1 °C rise",
+        "The thread no longer moves when it is heated"
+      ],
+      "answer": "A",
+      "explanation": "A larger volume of mercury expands by a larger volume for each 1 °C, so the thread in the same tube moves further.",
+      "diagram": true
+    },
+    {
+      "id": "149",
+      "source": "23d90201-1c90-48b8-8339-64615506a080",
+      "topic": "4.1 Thermal Equilibrium",
+      "question": "A hot metal block is put into a beaker of water at time 0. The readings are:\n\nTime 0 min: block 90 °C, water 28 °C\nTime 2 min: block 66 °C, water 37 °C\nTime 4 min: block 53 °C, water 43 °C\nTime 6 min: block 46 °C, water 46 °C\nTime 8 min: block 46 °C, water 46 °C\n\nWhich reading is the first to show thermal equilibrium?",
+      "choices": [
+        "At 8 min",
+        "At 4 min",
+        "At 6 min",
+        "At 2 min"
+      ],
+      "answer": "C",
+      "explanation": "The two temperatures are first equal at 6 min (46 °C). At 8 min they are only staying at equilibrium.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "b3c6e432-6742-4743-9177-b64aecc518cf",
+      "topic": "4.1 Thermal Equilibrium",
+      "question": "The diagram shows hot water being poured into a cup. The water is at 90 °C and the cup is at 28 °C.\n\nWhat is the temperature of the cup and the water when they first reach thermal equilibrium with each other?",
+      "choices": [
+        "Exactly 90 °C",
+        "Above 90 °C",
+        "Above 28 °C but below 90 °C",
+        "Exactly 28 °C"
+      ],
+      "answer": "C",
+      "explanation": "The water loses heat and the cup gains heat, so they meet at a temperature between 28 °C and 90 °C.",
+      "diagram": true
+    },
+    {
+      "id": "151",
+      "source": "e95b2407-9859-41b5-bcc1-4514d450485f",
+      "topic": "4.1 Thermal Equilibrium",
+      "question": "The mercury thread of an unmarked thermometer is 4.0 cm long in melting ice and 29.0 cm long in steam above boiling water.\n\nBy how much does the thread lengthen for each 1 °C rise in temperature?",
+      "choices": [
+        "0.33 cm",
+        "4.00 cm",
+        "0.29 cm",
+        "0.25 cm"
+      ],
+      "answer": "D",
+      "explanation": "The thread lengthens by 29.0 − 4.0 = 25.0 cm for 100 °C, which is 0.25 cm for each 1 °C.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "e95b2407-9859-41b5-bcc1-4514d450485f",
+      "topic": "4.1 Thermal Equilibrium",
+      "question": "A student marks the 0 °C point of a thermometer in melting ice that has salt in it. The salt makes the temperature of the ice lower than 0 °C.\n\nWhat does this thermometer read when it is put into pure melting ice?",
+      "choices": [
+        "Exactly 100 °C",
+        "Exactly 0 °C",
+        "A value below 0 °C",
+        "A value above 0 °C"
+      ],
+      "answer": "D",
+      "explanation": "The 0 °C mark was made at a temperature below 0 °C. In pure melting ice the thread is longer than at that mark, so the reading is above 0 °C.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "f9ae9d8e-420c-43b9-ae9e-a94bdc28bc67",
+      "topic": "4.1 Thermal Equilibrium",
+      "question": "Three metal blocks are placed in a row. Block X at 70 °C touches block Y at 40 °C, and block Y touches block Z at 20 °C. X and Z do not touch each other.\n\nWhat are the directions of the net heat flow at first?",
+      "choices": [
+        "From Y to X, and from Y to Z",
+        "From X to Y, and from Y to Z",
+        "From X to Y, and from Z to Y",
+        "From Y to X, and from Z to Y"
+      ],
+      "answer": "B",
+      "explanation": "Net heat flows from the hotter object to the cooler one wherever two objects touch: X to Y, then Y to Z.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "17ac4788-30b1-49a4-840d-e62bd89dec51",
+      "topic": "4.1 Thermal Equilibrium",
+      "question": "Which situation is an application of thermal equilibrium?",
+      "choices": [
+        "A steam iron releases a jet of steam to make a shirt smooth",
+        "The gas pressure in a tyre increases during a long journey on a hot road",
+        "Sweat evaporates from the skin of a runner and cools the runner down",
+        "A thermometer is left in a child's armpit to measure body temperature"
+      ],
+      "answer": "D",
+      "explanation": "The thermometer shows the body temperature when it and the body reach the same temperature. The other cases use latent heat or a gas law.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "4dd4d138-c825-45a8-84cf-bdc89fc76a25",
+      "topic": "4.1 Thermal Equilibrium",
+      "question": "A thermometer at 28 °C is put into a test tube with only 5 cm³ of hot water. The steady reading is a little lower than the temperature of the water before the thermometer was put in.\n\nWhy?",
+      "choices": [
+        "The thermometer lost some heat to the water",
+        "The water lost some heat to the thermometer",
+        "The mercury in the thermometer contracted",
+        "The thermometer never reached thermal equilibrium"
+      ],
+      "answer": "B",
+      "explanation": "The water gives heat to the cooler thermometer until both are at the same temperature. With so little water, its temperature drops noticeably.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "7f6e4ee6-e543-42ff-b7ee-e1350bbecd8e",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "Object P at 80 °C and object Q at 20 °C are put in thermal contact. No heat is lost to the surroundings. Both end up at 35 °C.\n\nWhat can be concluded about their heat capacities?",
+      "choices": [
+        "Q has 4 times the heat capacity of P",
+        "Q has 3 times the heat capacity of P",
+        "P and Q have the same heat capacity",
+        "P has 3 times the heat capacity of Q"
+      ],
+      "answer": "B",
+      "explanation": "P loses as much heat as Q gains: C(P) × 45 = C(Q) × 15, so the heat capacity of Q is 3 times that of P.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "33c9ad1c-51eb-468b-819e-24b5d6dfe78b",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "A spark from a sparkler is at about 1000 °C but does not burn the hand badly. A bucket of water at 80 °C can cause a serious burn.\n\nWhat is the best explanation?",
+      "choices": [
+        "The spark cannot make thermal contact with the skin",
+        "The spark has a very large specific latent heat",
+        "The spark has a lower temperature than the hot water",
+        "The spark has a tiny mass, so it gives out little heat"
+      ],
+      "answer": "D",
+      "explanation": "Heat released is Q = mcΔθ. The mass of the spark is so small that it releases very little heat even though its temperature is high.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "f34e8ffb-f1b8-4114-ab4c-f95bc1139cdc",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "The diagram shows a balloon with water in it above a candle flame. The balloon takes a long time to burst.\n\nWhat would happen if the balloon held only air?",
+      "choices": [
+        "It would shrink slowly, as air loses heat fast",
+        "It would burst quickly, as air absorbs little heat",
+        "It would never burst, as air absorbs no heat",
+        "It would take longer to burst, as air is lighter"
+      ],
+      "answer": "B",
+      "explanation": "Water has a high specific heat capacity and takes heat away from the rubber. Air absorbs far less heat, so the rubber soon gets hot enough to burst.",
+      "diagram": true
+    },
+    {
+      "id": "159",
+      "source": "f34e8ffb-f1b8-4114-ab4c-f95bc1139cdc",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "The diagram shows a balloon with water in it above a candle flame. The mass of the water is 0.2 kg.\n\nWhat is the temperature rise of the water after it absorbs 12 600 J of heat? [Specific heat capacity of water = 4200 J kg⁻¹ °C⁻¹]",
+      "choices": [
+        "30 °C",
+        "75 °C",
+        "3 °C",
+        "15 °C"
+      ],
+      "answer": "D",
+      "explanation": "Δθ = Q ÷ mc = 12 600 ÷ (0.2 × 4200) = 15 °C.",
+      "diagram": true
+    },
+    {
+      "id": "160",
+      "source": "5aa64bc2-afc1-4bee-828f-d06fe750981d",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "The diagram shows three metal blocks, P, Q and R. Each has a mass of 0.5 kg and is given 4000 J of heat. The temperature rises are 10 °C for P, 40 °C for Q and 20 °C for R.\n\nWhat is the specific heat capacity of R?",
+      "choices": [
+        "800 J kg⁻¹ °C⁻¹",
+        "400 J kg⁻¹ °C⁻¹",
+        "1600 J kg⁻¹ °C⁻¹",
+        "200 J kg⁻¹ °C⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "c = Q ÷ mΔθ = 4000 ÷ (0.5 × 20) = 400 J kg⁻¹ °C⁻¹. The value 800 is for P and 200 is for Q.",
+      "diagram": true
+    },
+    {
+      "id": "161",
+      "source": "409c925c-cf37-4117-93a4-228f99577d69",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "The diagram shows a stainless steel wok with a wooden handle. The mass of the steel part is 1.2 kg and its specific heat capacity is 500 J kg⁻¹ °C⁻¹.\n\nWhat is the temperature rise of the steel part when it absorbs 48 000 J of heat?",
+      "choices": [
+        "40 °C",
+        "20 °C",
+        "96 °C",
+        "80 °C"
+      ],
+      "answer": "D",
+      "explanation": "Δθ = Q ÷ mc = 48 000 ÷ (1.2 × 500) = 80 °C.",
+      "diagram": true
+    },
+    {
+      "id": "162",
+      "source": "9702715e-51db-49df-aa1a-b77889f478f1",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "The table shows the specific heat capacities of three materials.\n\nHow much heat is released by an iron ball of mass 0.2 kg when it cools from 120 °C to 40 °C?",
+      "choices": [
+        "7200 J",
+        "3600 J",
+        "14 400 J",
+        "10 800 J"
+      ],
+      "answer": "A",
+      "explanation": "Q = mcΔθ = 0.2 × 450 × (120 − 40) = 7200 J.",
+      "diagram": true
+    },
+    {
+      "id": "163",
+      "source": "0989c1ce-30f4-4bdf-af32-bbd85029ea66",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "The diagram shows blocks of lead, iron and aluminium, each fitted with a heater and a thermometer. The student wraps each block in thick cotton wool before switching on the heaters.\n\nWhat is the purpose of the cotton wool?",
+      "choices": [
+        "To reduce heat loss to the surroundings",
+        "To lower the heat capacity of the blocks",
+        "To make the thermometers more sensitive",
+        "To increase the power of the heaters"
+      ],
+      "answer": "A",
+      "explanation": "Cotton wool is a heat insulator. With less heat lost, Pt is closer to the heat really absorbed by the block.",
+      "diagram": true
+    },
+    {
+      "id": "164",
+      "source": "0ac25b3e-8926-4f79-a572-2dacac5e18b4",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "A 60 W heater warms 0.5 kg of oil. The readings are:\n\nTime 0 min: 28.0 °C\nTime 1 min: 31.0 °C\nTime 2 min: 34.0 °C\nTime 3 min: 37.0 °C\n\nWhat is the specific heat capacity of the oil if no heat is lost?",
+      "choices": [
+        "800 J kg⁻¹ °C⁻¹",
+        "40 J kg⁻¹ °C⁻¹",
+        "1200 J kg⁻¹ °C⁻¹",
+        "2400 J kg⁻¹ °C⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Each minute the oil absorbs 60 × 60 = 3600 J and warms by 3.0 °C. c = 3600 ÷ (0.5 × 3.0) = 2400 J kg⁻¹ °C⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "b185ddb2-519a-40ba-9ba7-15a93e2961cf",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "Water and cooking oil of the same mass and the same starting temperature are heated by identical heaters for 5 minutes. The oil becomes much hotter than the water.\n\nWhat does this show?",
+      "choices": [
+        "The oil has absorbed much more heat",
+        "The oil has a higher specific latent heat",
+        "The oil has a higher specific heat capacity",
+        "The oil has a lower specific heat capacity"
+      ],
+      "answer": "D",
+      "explanation": "Both absorb the same amount of heat. For the same mass, the liquid with the lower specific heat capacity has the larger temperature rise.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "274c5738-297e-46d2-8e9f-455740d0efbc",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "A rubber bag is filled with hot water and used to warm a painful back.\n\nWhy is water a better choice than the same mass of hot oil at the same temperature?",
+      "choices": [
+        "Water cools to body temperature more quickly",
+        "Water has a lower specific heat capacity than oil",
+        "Water releases more heat for each 1 °C it cools",
+        "Water releases less heat for each 1 °C it cools"
+      ],
+      "answer": "C",
+      "explanation": "Water has a high specific heat capacity, so it gives out more heat as it cools and stays warm for longer.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "0ac25b3e-8926-4f79-a572-2dacac5e18b4",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "A car of mass 1000 kg moving at 20 m s⁻¹ is brought to rest. All of its kinetic energy becomes heat in the brake discs, which have a total mass of 8 kg and a specific heat capacity of 500 J kg⁻¹ °C⁻¹.\n\nWhat is the temperature rise of the brake discs?",
+      "choices": [
+        "5 °C",
+        "50 °C",
+        "25 °C",
+        "100 °C"
+      ],
+      "answer": "B",
+      "explanation": "Kinetic energy = ½ × 1000 × 20² = 200 000 J. Δθ = 200 000 ÷ (8 × 500) = 50 °C.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "7f6e4ee6-e543-42ff-b7ee-e1350bbecd8e",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "A mother mixes boiling water at 100 °C with tap water at 25 °C to get bath water at 40 °C. No heat is lost.\n\nWhat is the ratio of the mass of boiling water to the mass of tap water?",
+      "choices": [
+        "2 : 5",
+        "1 : 4",
+        "4 : 1",
+        "1 : 3"
+      ],
+      "answer": "B",
+      "explanation": "Heat lost = heat gained: m₁ × (100 − 40) = m₂ × (40 − 25), so m₁ : m₂ = 15 : 60 = 1 : 4.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "0ac25b3e-8926-4f79-a572-2dacac5e18b4",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "In an experiment to find the specific heat capacity of a metal block, the thermometer reading goes on rising for a short time after the heater is switched off, and then falls.\n\nWhich reading should be used as the final temperature?",
+      "choices": [
+        "The highest reading reached after switching off",
+        "The reading at the moment of switching off",
+        "The reading when the block is at room temperature",
+        "The reading five minutes after switching off"
+      ],
+      "answer": "A",
+      "explanation": "Heat needs time to spread from the heater through the block to the thermometer, so the highest reading shows the full temperature rise.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "1a8e359e-ae06-4a35-b1d7-2a0a42013b73",
+      "topic": "4.2 Specific Heat Capacity",
+      "question": "The diagram shows an electric kettle. It is used to heat 2.0 kg of water, supplying 168 000 J of energy. The temperature of the water rises by 16 °C.\n\nWhat percentage of the energy supplied is absorbed by the water? [Specific heat capacity of water = 4200 J kg⁻¹ °C⁻¹]",
+      "choices": [
+        "50%",
+        "20%",
+        "125%",
+        "80%"
+      ],
+      "answer": "D",
+      "explanation": "Heat absorbed = 2.0 × 4200 × 16 = 134 400 J. Percentage = 134 400 ÷ 168 000 × 100% = 80%.",
+      "diagram": true
+    },
+    {
+      "id": "171",
+      "source": "68fea7e4-ff2e-4152-85db-3e192094277b",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "The table shows the heat needed to melt 50 g of ice at 0 °C and to boil 50 g of water at 100 °C.\n\nHow much heat is needed to change 200 g of water at 100 °C into steam at 100 °C?",
+      "choices": [
+        "66 kJ",
+        "113 kJ",
+        "452 kJ",
+        "226 kJ"
+      ],
+      "answer": "C",
+      "explanation": "200 g is 4 times 50 g, so the heat needed is 4 × 113 kJ = 452 kJ.",
+      "diagram": true
+    },
+    {
+      "id": "172",
+      "source": "68fea7e4-ff2e-4152-85db-3e192094277b",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "The table shows the heat needed to melt 50 g of ice at 0 °C and to boil 50 g of water at 100 °C. A heater takes 2.0 minutes to melt 50 g of ice at 0 °C.\n\nHow long does the same heater take to change 50 g of water at 100 °C into steam if no heat is lost?",
+      "choices": [
+        "0.3 minutes",
+        "2.0 minutes",
+        "13.7 minutes",
+        "6.8 minutes"
+      ],
+      "answer": "C",
+      "explanation": "The heater supplies 16.5 ÷ 2.0 = 8.25 kJ each minute. Time = 113 ÷ 8.25 = 13.7 minutes.",
+      "diagram": true
+    },
+    {
+      "id": "173",
+      "source": "3a8564ab-53b6-4a7c-bbc4-f6ef52d1ba18",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "The diagram shows the cooling curve of a substance that is a gas at P.\n\nWhat is the state of the substance at R?",
+      "choices": [
+        "Liquid only",
+        "Gas only",
+        "A mixture of liquid and solid",
+        "A mixture of gas and liquid"
+      ],
+      "answer": "A",
+      "explanation": "The flat part at Q is where the gas condenses. After it, all of the substance is liquid and its temperature falls again.",
+      "diagram": true
+    },
+    {
+      "id": "174",
+      "source": "3a8564ab-53b6-4a7c-bbc4-f6ef52d1ba18",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "The diagram shows the cooling curve of a substance that is a gas at P.\n\nWhat happens to the molecules at Q?",
+      "choices": [
+        "They move further apart and latent heat is absorbed",
+        "They come closer together and latent heat is released",
+        "They move further apart and latent heat is released",
+        "They come closer together and latent heat is absorbed"
+      ],
+      "answer": "B",
+      "explanation": "At Q the gas condenses into a liquid. The molecules come closer together and give out the latent heat of vaporisation.",
+      "diagram": true
+    },
+    {
+      "id": "175",
+      "source": "e1c56847-6627-4134-b76c-4ec7bb368226",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "The diagram shows a glass of water with ice cubes in it, all at 0 °C. The ice gains heat from the warm surroundings at a rate of 20 J each second.\n\nWhat mass of ice melts in 10 minutes? [Specific latent heat of fusion of ice = 3.34 × 10⁵ J kg⁻¹]",
+      "choices": [
+        "35.9 g",
+        "27.8 g",
+        "3.6 g",
+        "0.6 g"
+      ],
+      "answer": "A",
+      "explanation": "Q = 20 × 600 = 12 000 J. m = Q ÷ l = 12 000 ÷ (3.34 × 10⁵) = 0.0359 kg = 35.9 g.",
+      "diagram": true
+    },
+    {
+      "id": "176",
+      "source": "64eb1ce3-63cc-42e2-b631-18f3288f4e81",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "The diagram shows how the temperature of water in an electric kettle changes with time. The kettle supplies 2260 J of heat to the water each second.\n\nWhat mass of water changes into steam from t = 200 s to t = 300 s if no heat is lost? [Specific latent heat of vaporisation of water = 2.26 × 10⁶ J kg⁻¹]",
+      "choices": [
+        "0.01 kg",
+        "0.20 kg",
+        "0.30 kg",
+        "0.10 kg"
+      ],
+      "answer": "D",
+      "explanation": "From t = 200 s the water is boiling at 100 °C. Heat supplied in 100 s = 226 000 J, so m = 226 000 ÷ (2.26 × 10⁶) = 0.10 kg.",
+      "diagram": true
+    },
+    {
+      "id": "177",
+      "source": "1865d716-144d-4f65-9525-88f898dedbd7",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "The diagram shows the cooling curve of naphthalene, which is a liquid at E.\n\nWhich quantity decreases in section GH but stays constant in section FG?",
+      "choices": [
+        "The heat stored as latent heat",
+        "The average kinetic energy of the molecules",
+        "The total mass of the naphthalene",
+        "The melting point of the naphthalene"
+      ],
+      "answer": "B",
+      "explanation": "Temperature is a measure of average kinetic energy. It is constant while the naphthalene freezes (FG) and falls while the solid cools (GH).",
+      "diagram": true
+    },
+    {
+      "id": "178",
+      "source": "e1c56847-6627-4134-b76c-4ec7bb368226",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "In an experiment to plot the heating curve of naphthalene, the test tube of naphthalene is heated in a beaker of water and not directly over the flame.\n\nWhy is this done?",
+      "choices": [
+        "To heat the naphthalene evenly",
+        "To stop it from absorbing latent heat",
+        "To heat it to more than 100 °C",
+        "To lower its melting point"
+      ],
+      "answer": "A",
+      "explanation": "The water surrounds the tube, so all parts of the naphthalene are heated gently and evenly.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "50743aa6-2eda-4556-a794-89b86dabfd43",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "A solid has a melting point of 120 °C. A student tries to melt it by placing a test tube of the solid in a beaker of boiling water.\n\nWhy does the solid not melt?",
+      "choices": [
+        "The solid has a specific heat capacity of zero",
+        "Boiling water does not have any latent heat to give",
+        "The heat flows from the solid to the boiling water",
+        "Boiling water stays at 100 °C, below the melting point"
+      ],
+      "answer": "D",
+      "explanation": "The solid can only be heated until it is in thermal equilibrium with the water at 100 °C, which is lower than 120 °C.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "1865d716-144d-4f65-9525-88f898dedbd7",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "A hot liquid is left to cool. Its temperature is read every minute:\n\n0 min: 78 °C\n1 min: 69 °C\n2 min: 62 °C\n3 min: 62 °C\n4 min: 62 °C\n5 min: 55 °C\n6 min: 49 °C\n\nWhat is the freezing point of the liquid?",
+      "choices": [
+        "78 °C",
+        "69 °C",
+        "49 °C",
+        "62 °C"
+      ],
+      "answer": "D",
+      "explanation": "The temperature stays at 62 °C while the liquid freezes, because latent heat is released.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "cmtvafvm600hbz0wka4mqcxj1",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "1 g of steam at 100 °C and 1 g of water at 100 °C both touch the skin and cool to 37 °C.\n\nAbout how many times as much heat does the steam release? [Specific heat capacity of water = 4200 J kg⁻¹ °C⁻¹] [Specific latent heat of vaporisation of water = 2.26 × 10⁶ J kg⁻¹]",
+      "choices": [
+        "1.1 times",
+        "2.3 times",
+        "9.5 times",
+        "540 times"
+      ],
+      "answer": "C",
+      "explanation": "Water: 0.001 × 4200 × 63 = 265 J. Steam: 0.001 × 2.26 × 10⁶ + 265 = 2525 J. 2525 ÷ 265 = 9.5.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "cmtvafqsw00g7z0wkq0hbmj9d",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "A drop of alcohol and a drop of water, both at room temperature, are placed on the back of the hand. The alcohol feels colder.\n\nWhat is the reason?",
+      "choices": [
+        "Alcohol condenses faster and gives heat to the skin",
+        "Alcohol starts at a lower temperature than the water",
+        "Alcohol evaporates faster and takes heat from the skin",
+        "Alcohol does not absorb any heat from the skin"
+      ],
+      "answer": "C",
+      "explanation": "A liquid needs latent heat to evaporate. Alcohol evaporates faster than water, so it takes heat from the skin at a higher rate.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "cmtvafqsw00g7z0wkq0hbmj9d",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "A hiker wraps a wet cloth around a bottle of drinking water and hangs it in the wind.\n\nHow does the wet cloth keep the drinking water cool?",
+      "choices": [
+        "Water in the cloth gives latent heat to the bottle as it evaporates",
+        "The cloth lowers the boiling point of the drinking water",
+        "The cloth raises the specific heat capacity of the drinking water",
+        "Water in the cloth takes latent heat from the bottle to evaporate"
+      ],
+      "answer": "D",
+      "explanation": "Evaporation needs latent heat. This heat comes from the bottle, so the drinking water cools.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "50743aa6-2eda-4556-a794-89b86dabfd43",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "A solid of mass 0.5 kg at 20 °C is heated until all of it has just melted at its melting point of 70 °C.\n\nHow much heat does it absorb?\n\n[Specific heat capacity of the solid = 2000 J kg⁻¹ °C⁻¹; specific latent heat of fusion of the solid = 1.2 × 10⁵ J kg⁻¹]",
+      "choices": [
+        "1.70 × 10⁵ J",
+        "5.00 × 10⁴ J",
+        "1.10 × 10⁵ J",
+        "6.00 × 10⁴ J"
+      ],
+      "answer": "C",
+      "explanation": "Heating: 0.5 × 2000 × 50 = 50 000 J. Melting: 0.5 × 1.2 × 10⁵ = 60 000 J. Total = 1.10 × 10⁵ J.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "07f3f3e1-e716-4936-b519-9759297bcda8",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "A freezer removes heat from a tray of water at a rate of 100 J each second. The tray holds 0.4 kg of water that is already at 0 °C.\n\nHow long does it take to change all the water into ice at 0 °C? [Specific latent heat of fusion of ice = 3.34 × 10⁵ J kg⁻¹]",
+      "choices": [
+        "1336 s",
+        "3340 s",
+        "835 s",
+        "134 s"
+      ],
+      "answer": "A",
+      "explanation": "Heat removed = ml = 0.4 × 3.34 × 10⁵ = 133 600 J. Time = 133 600 ÷ 100 = 1336 s, about 22 minutes.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "433f6b86-e5de-40af-bae2-ff8b99c08ab3",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "0.1 kg of ice at 0 °C is put into 0.1 kg of water at 50 °C. No heat is exchanged with the surroundings.\n\nWhat is there at thermal equilibrium?\n\n[Specific heat capacity of water = 4200 J kg⁻¹ °C⁻¹] [Specific latent heat of fusion of ice = 3.34 × 10⁵ J kg⁻¹]",
+      "choices": [
+        "A mixture of ice and water at 0 °C",
+        "Only water at 25 °C",
+        "Only ice at 0 °C",
+        "Only water at 0 °C"
+      ],
+      "answer": "A",
+      "explanation": "Cooling the water to 0 °C releases 0.1 × 4200 × 50 = 21 000 J. Melting all the ice needs 33 400 J, so some ice is left and the temperature is 0 °C.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "0dc976f7-8325-45fb-8c95-b7138768706f",
+      "topic": "4.3 Specific Latent Heat",
+      "question": "To find the specific latent heat of vaporisation of water, a student heats a beaker of water on a balance with an immersion heater. He starts the stopwatch only after the water is boiling steadily.\n\nWhy does he wait?",
+      "choices": [
+        "So that no heat is lost from the beaker to the air",
+        "So that the power of the heater becomes larger",
+        "So that the heat supplied only raises the temperature",
+        "So that the heat supplied only changes water into steam"
+      ],
+      "answer": "D",
+      "explanation": "Before boiling, some heat is used to raise the temperature. Once the water boils at a constant temperature, the heat supplied goes to vaporisation.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "b4d435f0-8cc9-4ba7-b9e4-8d5a15b6c4a4",
+      "topic": "4.4 Gas Laws",
+      "question": "The diagram shows a man checking the air pressure of a car tyre.\n\nWhy is it better to check the pressure before a long journey than just after it?",
+      "choices": [
+        "The volume of the tyre becomes much smaller after a journey",
+        "The mass of air in the tyre increases during a journey",
+        "The hot air after a journey gives a higher pressure reading",
+        "The hot air after a journey gives a lower pressure reading"
+      ],
+      "answer": "C",
+      "explanation": "The tyre gets hot during a journey. At nearly constant volume, the pressure of the air rises with temperature, so the reading is higher than normal.",
+      "diagram": true
+    },
+    {
+      "id": "189",
+      "source": "968f9dca-4674-4d29-a2d3-df96ba3f864f",
+      "topic": "4.4 Gas Laws",
+      "question": "The diagram shows a balloon in an airtight container. The piston is pushed slowly from X to Y at constant temperature.\n\nWhat happens to the air molecules outside the balloon?",
+      "choices": [
+        "They hit the balloon more often",
+        "They increase in number",
+        "They hit the balloon less often",
+        "They move faster than before"
+      ],
+      "answer": "A",
+      "explanation": "The same number of molecules is in a smaller volume, so they collide with the balloon more often. Their speed does not change at constant temperature.",
+      "diagram": true
+    },
+    {
+      "id": "190",
+      "source": "d5fee6f7-688d-408a-b445-f68536c21b42",
+      "topic": "4.4 Gas Laws",
+      "question": "The diagram shows the volume, V, of a fixed mass of gas against its temperature, θ, at constant pressure. The volume of the gas is 273 cm³ at 0 °C.\n\nWhat is its volume at 100 °C?",
+      "choices": [
+        "273 cm³",
+        "546 cm³",
+        "173 cm³",
+        "373 cm³"
+      ],
+      "answer": "D",
+      "explanation": "V ÷ T is constant: 273 ÷ 273 = V ÷ 373, so V = 373 cm³.",
+      "diagram": true
+    },
+    {
+      "id": "191",
+      "source": "d5fee6f7-688d-408a-b445-f68536c21b42",
+      "topic": "4.4 Gas Laws",
+      "question": "The diagram shows the volume, V, of a fixed mass of gas against its temperature, θ, at constant pressure. Part of the line is dashed.\n\nWhy can the dashed line not be obtained by experiment all the way to V = 0?",
+      "choices": [
+        "The gas changes into a hotter gas before it gets that cold",
+        "The mass of the gas becomes zero as it gets colder",
+        "The gas changes into a liquid before it gets that cold",
+        "The gas pressure becomes too high as it gets colder"
+      ],
+      "answer": "C",
+      "explanation": "A real gas condenses into a liquid before −273 °C is reached. The dashed part is only an extension of the measured line.",
+      "diagram": true
+    },
+    {
+      "id": "192",
+      "source": "9fcdf637-96c1-4a3b-ae4c-3b4450da6769",
+      "topic": "4.4 Gas Laws",
+      "question": "The diagram shows a gas being compressed by a piston. The volume of the gas is halved and its temperature does not change.\n\nWhich quantity of the gas becomes 2 times its original value?",
+      "choices": [
+        "Its number of molecules",
+        "Its mass",
+        "Its average molecular speed",
+        "Its density"
+      ],
+      "answer": "D",
+      "explanation": "The mass is unchanged and the volume is halved, so the density (mass ÷ volume) doubles.",
+      "diagram": true
+    },
+    {
+      "id": "193",
+      "source": "0cc5c96e-13b0-4360-b9bc-f69d035dfd69",
+      "topic": "4.4 Gas Laws",
+      "question": "The diagram shows a vertical capillary tube, open at the top, with air trapped below a mercury thread. The atmospheric pressure is 76 cm Hg.\n\nThe tube is turned upside down at the same temperature and no mercury runs out. What is the new length of the trapped air column?",
+      "choices": [
+        "12.0 cm",
+        "10.5 cm",
+        "13.7 cm",
+        "12.8 cm"
+      ],
+      "answer": "C",
+      "explanation": "The pressure changes from 76 + 5 = 81 cm Hg to 76 − 5 = 71 cm Hg. 81 × 12 = 71 × l, so l = 13.7 cm.",
+      "diagram": true
+    },
+    {
+      "id": "194",
+      "source": "cmtvafte700gwz0wkfdmwia3u",
+      "topic": "4.4 Gas Laws",
+      "question": "A student records the pressure and volume of a fixed mass of gas at constant temperature:\n\nReading 1: 50 kPa, 48 cm³\nReading 2: 80 kPa, 30 cm³\nReading 3: 100 kPa, 28 cm³\nReading 4: 120 kPa, 20 cm³\n\nWhich reading is most likely to be wrong?",
+      "choices": [
+        "Reading 1",
+        "Reading 3",
+        "Reading 2",
+        "Reading 4"
+      ],
+      "answer": "B",
+      "explanation": "By Boyle's law PV is constant. Readings 1, 2 and 4 each give 2400, but reading 3 gives 2800. Its volume should be 24 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "b87ebe2f-5828-4a9c-beaf-92931f1beceb",
+      "topic": "4.4 Gas Laws",
+      "question": "In an experiment on Gay-Lussac's law, a flask of air joined to a pressure gauge is pushed down until all of the flask is under the water in a beaker.\n\nWhy must the whole flask be under the water?",
+      "choices": [
+        "So that the water can enter the flask and mix with the air",
+        "So that the pressure of the air stays the same throughout",
+        "So that the volume of the air increases when it is heated",
+        "So that all the air is at the temperature of the water"
+      ],
+      "answer": "D",
+      "explanation": "The thermometer measures the temperature of the water. All the trapped air is at this temperature only if the whole flask is surrounded by the water.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "9ea99f21-ad09-48b9-804e-badfafe99c77",
+      "topic": "4.4 Gas Laws",
+      "question": "A sealed metal tank holds a gas at 27 °C and 100 kPa. Its safety valve opens when the pressure reaches 130 kPa. The volume of the tank is constant.\n\nAt what temperature does the valve open?",
+      "choices": [
+        "127 °C",
+        "117 °C",
+        "390 °C",
+        "35 °C"
+      ],
+      "answer": "B",
+      "explanation": "P ÷ T is constant: 100 ÷ 300 = 130 ÷ T, so T = 390 K = 117 °C.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "cmtvafppb00fxz0wk0ynxgt5n",
+      "topic": "4.4 Gas Laws",
+      "question": "A bicycle pump holds 100 cm³ of air at 100 kPa. The pump is connected to a tyre whose valve opens only when the air in the pump reaches 400 kPa. The temperature is constant.\n\nWhat is the volume of air in the pump when the valve opens?",
+      "choices": [
+        "25 cm³",
+        "400 cm³",
+        "75 cm³",
+        "40 cm³"
+      ],
+      "answer": "A",
+      "explanation": "P₁V₁ = P₂V₂: 100 × 100 = 400 × V₂, so V₂ = 25 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "66bbfb09-0ad3-4c7d-99df-69fc17a35ad5",
+      "topic": "4.4 Gas Laws",
+      "question": "Solid carbon dioxide (dry ice) used to keep vaccines cold is at 195 K.\n\nWhat is this temperature in degrees Celsius?",
+      "choices": [
+        "−195 °C",
+        "−78 °C",
+        "78 °C",
+        "468 °C"
+      ],
+      "answer": "B",
+      "explanation": "θ = T − 273 = 195 − 273 = −78 °C.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "1cad8726-ccc7-4109-a610-59ee8e029e5d",
+      "topic": "4.4 Gas Laws",
+      "question": "A fixed mass of gas is at 27 °C. It is heated at constant pressure until its volume has increased by 10%.\n\nWhat is its final temperature?",
+      "choices": [
+        "57 °C",
+        "330 °C",
+        "30 °C",
+        "37 °C"
+      ],
+      "answer": "A",
+      "explanation": "V ÷ T is constant, so T must also increase by 10%: 300 × 1.1 = 330 K = 57 °C.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "cmtvafr3l00gcz0wkgft97ga8",
+      "topic": "4.4 Gas Laws",
+      "question": "Air is trapped in a syringe with its nozzle sealed. The piston can slide freely. The syringe is moved from warm water into icy water.\n\nWhat happens to the piston?",
+      "choices": [
+        "It moves out until the inside pressure equals the outside pressure",
+        "It moves in until the inside pressure equals the outside pressure",
+        "It stays still because the mass of trapped air does not change",
+        "It moves in and out because the pressure keeps on changing"
+      ],
+      "answer": "B",
+      "explanation": "The air cools and its pressure tends to fall, so the atmosphere pushes the piston in. It stops when the pressures are equal, so the volume falls at constant pressure (Charles' law).",
+      "diagram": false
     }
   ]
 }
