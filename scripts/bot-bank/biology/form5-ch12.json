@@ -1486,6 +1486,1521 @@
       "answer": "D",
       "explanation": "Crossing over is a normal exchange between homologous chromosomes in prophase I. Translocation is a mutation in which a segment joins a non-homologous chromosome.",
       "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "34bd7eec-d7bd-4d50-ac85-9e8d21e7ba99",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "The diagram shows the distribution of a trait in humans. What can be said about the individuals at the two ends of the curve?",
+      "choices": [
+        "They have a different number of chromosomes",
+        "They are few in number and have extreme values",
+        "They are many in number and have average values",
+        "They do not show the trait that was measured"
+      ],
+      "answer": "B",
+      "explanation": "The curve is lowest at the two ends, so only a few individuals have very low or very high values of the trait.",
+      "diagram": true
+    },
+    {
+      "id": "104",
+      "source": "34bd7eec-d7bd-4d50-ac85-9e8d21e7ba99",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "The diagram shows the distribution of a trait in humans. Which trait can NOT be shown by a curve of this shape?",
+      "choices": [
+        "Body height",
+        "Length of foot",
+        "Body mass",
+        "Type of earlobe"
+      ],
+      "answer": "D",
+      "explanation": "Type of earlobe has separate categories (free or attached) with no values in between, so it cannot give a smooth curve.",
+      "diagram": true
+    },
+    {
+      "id": "105",
+      "source": "34bd7eec-d7bd-4d50-ac85-9e8d21e7ba99",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "The diagram shows the distribution of a trait in humans. Which factors usually influence a trait with this distribution?",
+      "choices": [
+        "Neither genetic nor environmental factors",
+        "Both genetic and environmental factors",
+        "Environmental factors only, such as diet",
+        "Genetic factors only, through a single gene"
+      ],
+      "answer": "B",
+      "explanation": "The bell-shaped curve shows continuous variation, which is influenced by genes and by the environment.",
+      "diagram": true
+    },
+    {
+      "id": "106",
+      "source": "8101a09c-fce0-4424-bdb4-cedd92d18aaa",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "A student draws a bar chart of the ABO blood groups in her school. Why are the bars drawn separately, with gaps between them?",
+      "choices": [
+        "The blood group of a student changes with age",
+        "There are no intermediates between the groups",
+        "There are too many students to measure one by one",
+        "The number of students in each group is the same"
+      ],
+      "answer": "B",
+      "explanation": "Blood groups show discontinuous variation. Each person belongs to one distinct group, so the bars are not joined.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "87a05693-d2da-444d-9bd5-5727e4b655c2",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "Human height shows a wide range of values with many intermediates, but tongue rolling has only two forms. What is the genetic reason for this difference?",
+      "choices": [
+        "Height is controlled by genes on the Y chromosome",
+        "Height is not controlled by any genes at all",
+        "Height is controlled by one gene with two alleles",
+        "Height is controlled by many genes acting together"
+      ],
+      "answer": "D",
+      "explanation": "The effects of many genes add up to give many slightly different heights. A trait controlled by one gene has only a few forms.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "b5decbcc-915e-42c7-9e77-0e79d28ae237",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "What is the point called where non-sister chromatids of homologous chromosomes cross each other during prophase I?",
+      "choices": [
+        "Centromere",
+        "Equator",
+        "Centriole",
+        "Chiasma"
+      ],
+      "answer": "D",
+      "explanation": "Segments of chromatids are exchanged at the chiasma (plural: chiasmata). The centromere joins two sister chromatids.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "b5decbcc-915e-42c7-9e77-0e79d28ae237",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "In a cell, one chromosome carries the alleles A and B, and its homologue carries a and b. Crossing over takes place between the two genes. Which gametes are new combinations?",
+      "choices": [
+        "AA and bb",
+        "Aa and Bb",
+        "Ab and aB",
+        "AB and ab"
+      ],
+      "answer": "C",
+      "explanation": "Without crossing over, the gametes are AB and ab. Exchange of segments between the genes gives the new combinations Ab and aB.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "b5decbcc-915e-42c7-9e77-0e79d28ae237",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "The number of chromosome combinations in gametes from independent assortment is 2^n, where n is the haploid number. Which value is correct for humans, ignoring crossing over?",
+      "choices": [
+        "2^22",
+        "2^46",
+        "2^2",
+        "2^23"
+      ],
+      "answer": "D",
+      "explanation": "Humans have 23 pairs of chromosomes, so n = 23 and there are 2^23 (more than 8 million) combinations.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "b5decbcc-915e-42c7-9e77-0e79d28ae237",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "An organism has a diploid number of 4. Ignoring crossing over, each parent can form 4 types of gametes. How many combinations of gametes are possible at fertilisation?",
+      "choices": [
+        "8",
+        "16",
+        "4",
+        "32"
+      ],
+      "answer": "B",
+      "explanation": "Any of the 4 types of male gamete can fuse with any of the 4 types of female gamete: 4 x 4 = 16.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "b5decbcc-915e-42c7-9e77-0e79d28ae237",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "Why are non-identical twins genetically different from each other?",
+      "choices": [
+        "They develop from one ovum fertilised by one sperm",
+        "They receive all their chromosomes from one parent",
+        "They develop from one zygote that divides into two",
+        "They develop from two ova fertilised by two sperms"
+      ],
+      "answer": "D",
+      "explanation": "Each of the two zygotes receives a different set of alleles. Identical twins come from a single zygote that divides into two.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "b5decbcc-915e-42c7-9e77-0e79d28ae237",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "A species of bacteria reproduces only by binary fission. Which process can give rise to new variation among the daughter cells?",
+      "choices": [
+        "Independent assortment",
+        "Crossing over",
+        "Random fertilisation",
+        "Mutation"
+      ],
+      "answer": "D",
+      "explanation": "Binary fission has no meiosis or fertilisation, so a change in the DNA (mutation) is the source of new variation.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "87a05693-d2da-444d-9bd5-5727e4b655c2",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "A species of moth has pale and dark forms. Birds find pale moths easily on dark tree trunks. When smoke from factories blackens the trees in an area, what is expected to happen to the moths there?",
+      "choices": [
+        "All moths become pale in colour",
+        "Pale moths become more common",
+        "Dark moths become more common",
+        "The two forms remain equal in number"
+      ],
+      "answer": "C",
+      "explanation": "Dark moths are better hidden, so more of them survive and reproduce. Variation helps a species survive in a changed environment.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "87a05693-d2da-444d-9bd5-5727e4b655c2",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "Which of the following is NOT an example of variation?",
+      "choices": [
+        "Some people can roll the tongue, but others cannot",
+        "One goat has brown fur, but its sister has white fur",
+        "A cat has claws, but a duck has webbed feet",
+        "One rose plant is taller than another rose plant"
+      ],
+      "answer": "C",
+      "explanation": "Variation means differences between individuals of the same species. A cat and a duck belong to different species.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "56e79da2-5369-4e12-9721-5c0cb7233015",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "A student investigates the effect of the amount of fertiliser on the height of corn plants. Which of the following must be kept the same for all the plants?",
+      "choices": [
+        "Height of the plants at the end",
+        "Variety of corn",
+        "Amount of fertiliser",
+        "Number of new leaves formed"
+      ],
+      "answer": "B",
+      "explanation": "The amount of fertiliser is changed on purpose and height is measured. The variety must be constant so that genetic differences do not affect the result.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "56e79da2-5369-4e12-9721-5c0cb7233015",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "Corn plants in plot P have large, dark green leaves. Plants of the same variety in plot Q have small, pale leaves. Some young plants from Q are moved to P. Which result would show that the difference is caused by the environment?",
+      "choices": [
+        "Their seeds grow into a new species of plant",
+        "Their chromosome number becomes doubled",
+        "Their new leaves become large and dark green",
+        "Their new leaves remain small and pale"
+      ],
+      "answer": "C",
+      "explanation": "If the plants change when only the surroundings change, the cause is an environmental factor such as light or nutrients, not the genotype.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "56e79da2-5369-4e12-9721-5c0cb7233015",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "The leaves of some chilli plants turn yellow. After a fertiliser containing magnesium is added to the soil, the new leaves are green. Which factor caused the yellow leaves?",
+      "choices": [
+        "Lack of a mineral nutrient",
+        "Crossing over during meiosis",
+        "Inheritance of a recessive allele",
+        "A mutation in the leaf cells"
+      ],
+      "answer": "A",
+      "explanation": "Magnesium is needed to make chlorophyll. The plants recovered when it was supplied, so the cause was environmental.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "56e79da2-5369-4e12-9721-5c0cb7233015",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "Seeds from one self-pollinated purebreed plant are grown at two places. At the foot of a mountain the plants reach 80 cm, but near the cold, windy top they reach only 25 cm. What is the best conclusion?",
+      "choices": [
+        "The environment affects the height of the plants",
+        "Height in this plant is not controlled by genes",
+        "The plants at the top have lost some chromosomes",
+        "The two groups of plants have different genotypes"
+      ],
+      "answer": "A",
+      "explanation": "Seeds from a self-pollinated purebreed plant have the same genotype, so the difference in height is due to conditions such as temperature and wind.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "56e79da2-5369-4e12-9721-5c0cb7233015",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "The average differences between pairs of identical twins were recorded.\nRaised together: height 1.7 cm; body mass 1.9 kg\nRaised apart: height 1.8 cm; body mass 4.5 kg\nWhat can be concluded?",
+      "choices": [
+        "Body mass and height are controlled only by the environment",
+        "Identical twins who are raised apart have different genes",
+        "Height is affected more by the environment than body mass",
+        "Body mass is affected more by the environment than height"
+      ],
+      "answer": "D",
+      "explanation": "Living apart hardly changes the height difference, but the difference in body mass more than doubles.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "8b769387-a023-4022-af26-9e4d288a5448",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "In a study of 200 pairs of identical twins who grew up in different homes, both twins in every pair had the same blood group. What does this show?",
+      "choices": [
+        "Blood group depends on genes and the home",
+        "Blood group is a type of continuous variation",
+        "Blood group is determined by diet only",
+        "Blood group is determined by genes only"
+      ],
+      "answer": "D",
+      "explanation": "The twins have the same genes but different environments. As the blood group is always the same, the environment has no effect on it.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "87a05693-d2da-444d-9bd5-5727e4b655c2",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "The lengths of 40 leaves from a tree are recorded.\n4.0-4.9 cm: 3 leaves\n5.0-5.9 cm: 9 leaves\n6.0-6.9 cm: 17 leaves\n7.0-7.9 cm: 8 leaves\n8.0-8.9 cm: 3 leaves\nWhat percentage of the leaves are 6.0 cm or longer?",
+      "choices": [
+        "28%",
+        "70%",
+        "30%",
+        "42.5%"
+      ],
+      "answer": "B",
+      "explanation": "17 + 8 + 3 = 28 leaves. 28/40 x 100% = 70%.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "8101a09c-fce0-4424-bdb4-cedd92d18aaa",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "In Class X, 24 out of 40 students can roll their tongues. In Class Y, 27 out of 45 students can do so. Which statement is correct?",
+      "choices": [
+        "The percentage of tongue rollers is the same in both classes",
+        "The percentage of tongue rollers is higher in Class Y",
+        "The percentage of tongue rollers is higher in Class X",
+        "The two classes cannot be compared as their sizes differ"
+      ],
+      "answer": "A",
+      "explanation": "Class X: 24/40 = 60%. Class Y: 27/45 = 60%. Percentages allow groups of different sizes to be compared.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "56e79da2-5369-4e12-9721-5c0cb7233015",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "Which of the following causes variation through an environmental factor?",
+      "choices": [
+        "Different light intensity in two gardens",
+        "Fusion of a sperm with any one of many ova",
+        "Exchange of chromatid segments in meiosis",
+        "Random arrangement of chromosomes in meiosis"
+      ],
+      "answer": "A",
+      "explanation": "Light intensity is a condition of the surroundings. The other three are genetic factors linked to sexual reproduction.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "b5decbcc-915e-42c7-9e77-0e79d28ae237",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "A farmer sows seeds from one very sweet durian fruit. The new trees bear fruits of different sweetness. What is the best explanation?",
+      "choices": [
+        "The seeds all have exactly the same genotype",
+        "The seeds were formed by sexual reproduction",
+        "The seeds received alleles only from the soil",
+        "The seeds were formed by mitosis in the fruit"
+      ],
+      "answer": "B",
+      "explanation": "Seeds form after meiosis and fertilisation, so each has a different combination of alleles. Grafting would keep the traits of the parent tree.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "87a05693-d2da-444d-9bd5-5727e4b655c2",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "Seeds of many old and wild varieties of paddy are kept in a seed bank. How does this help plant breeders in the future?",
+      "choices": [
+        "It makes all paddy plants in the world look the same",
+        "It stops all paddy plants from undergoing mutation",
+        "It changes the old varieties into high-yield varieties",
+        "It keeps alleles that may be needed for new varieties"
+      ],
+      "answer": "D",
+      "explanation": "Wild and old varieties may have useful alleles, such as for disease resistance. Losing them reduces genetic variation.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "56e79da2-5369-4e12-9721-5c0cb7233015",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "Twenty cuttings from one plant are grown in the same soil with equal light and water. What result is expected?",
+      "choices": [
+        "The plants look almost the same",
+        "The plants have different blood groups",
+        "The plants have different flower colours",
+        "The plants show three separate heights"
+      ],
+      "answer": "A",
+      "explanation": "The cuttings have the same genotype and the same environment, so there is very little variation among them.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "8101a09c-fce0-4424-bdb4-cedd92d18aaa",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "Which trait in plants shows discontinuous variation?",
+      "choices": [
+        "Mass of the fruits on a papaya tree",
+        "Height of the corn plants in a field",
+        "Purple or white flowers in pea plants",
+        "Length of the leaves on a mango tree"
+      ],
+      "answer": "C",
+      "explanation": "Pea flowers fall into two distinct groups. Length, mass and height are measured and have many intermediate values.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "87a05693-d2da-444d-9bd5-5727e4b655c2",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "A farmer records four features of his hens. Which feature shows continuous variation?",
+      "choices": [
+        "Sex of each chick hatched",
+        "Mass of the eggs laid",
+        "Black or white feathers",
+        "Presence or absence of a comb"
+      ],
+      "answer": "B",
+      "explanation": "The mass of an egg can have any value within a range. The other features fall into separate categories.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "87a05693-d2da-444d-9bd5-5727e4b655c2",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "Over 50 years, the average height of adults in a country rose from 162 cm to 167 cm. What is the most likely cause of this increase?",
+      "choices": [
+        "Better nutrition during childhood",
+        "A change in the number of chromosomes",
+        "Loss of the alleles for shortness by mutation",
+        "More crossing over in the cells of adults"
+      ],
+      "answer": "A",
+      "explanation": "Fifty years is only about two generations, too short for a large genetic change. Better food lets more people reach their full height.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "8101a09c-fce0-4424-bdb4-cedd92d18aaa",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "Which statement about discontinuous variation is NOT correct?",
+      "choices": [
+        "The trait does not have any intermediate forms",
+        "The trait changes when a person eats different food",
+        "The trait can be passed from parents to children",
+        "The trait falls into groups that are easy to tell apart"
+      ],
+      "answer": "B",
+      "explanation": "Discontinuous traits such as blood group are determined by genes and are not changed by diet.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "b5decbcc-915e-42c7-9e77-0e79d28ae237",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "The following processes give rise to genetic variation.\nP: Random fertilisation\nQ: Independent assortment of chromosomes\nR: Crossing over\nWhich is the order in which they take place in sexual reproduction?",
+      "choices": [
+        "R, Q, P",
+        "Q, R, P",
+        "R, P, Q",
+        "P, R, Q"
+      ],
+      "answer": "A",
+      "explanation": "Crossing over is in prophase I, independent assortment starts at metaphase I, and fertilisation takes place after gametes are formed.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "56e79da2-5369-4e12-9721-5c0cb7233015",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "On the same mango tree, leaves in the shade are larger and thinner than leaves in bright sunlight. What causes this difference?",
+      "choices": [
+        "Different parent plants for each of the leaves",
+        "Different genotypes in the cells of the two leaves",
+        "Different numbers of chromosomes in the leaves",
+        "Different light intensity acting on the same genotype"
+      ],
+      "answer": "D",
+      "explanation": "All the leaves grew by mitosis from one plant, so their genotype is the same. Light intensity affects how they develop.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "56e79da2-5369-4e12-9721-5c0cb7233015",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "Young fish from one batch of eggs are placed in a small crowded tank and in a large pond. Three months later, the pond fish are much bigger on average. Which factor is most likely to cause this?",
+      "choices": [
+        "Mutation in all of the pond fish",
+        "Amount of space and food available",
+        "Number of alleles in each body cell",
+        "Crossing over in the body cells"
+      ],
+      "answer": "B",
+      "explanation": "The two groups come from the same parents, so the clear difference in average size is mainly due to living conditions.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "87a05693-d2da-444d-9bd5-5727e4b655c2",
+      "topic": "12.1 Types and Factors of Variation",
+      "question": "A disease spreads in two plots of 100 plants. In plot P, grown from cuttings of one plant, all the plants die. In plot Q, grown from seeds, 38 plants survive. What do the results show?",
+      "choices": [
+        "The disease causes useful mutations in all plants",
+        "Plants grown from seeds cannot catch any disease",
+        "Genetic variation helps some plants to survive",
+        "Plants grown from cuttings have more variation"
+      ],
+      "answer": "C",
+      "explanation": "Plants from seeds have different genotypes, so some may be resistant. The cuttings are genetically the same and are all easily infected.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "8b769387-a023-4022-af26-9e4d288a5448",
+      "topic": "12.2 Variation in Humans",
+      "question": "A man's body mass changes from 90 kg to 72 kg in a year, but the type of his earlobes does not change. Why?",
+      "choices": [
+        "Body mass is determined by a single gene; earlobe type is not",
+        "Body mass is influenced by diet and exercise; earlobe type is not",
+        "Earlobe type is influenced by diet and exercise; body mass is not",
+        "Earlobe type changes only in people who are still growing"
+      ],
+      "answer": "B",
+      "explanation": "Body mass is affected by genes and the environment. Earlobe type is determined by genes only and stays the same.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "50c8ab80-ad56-4f1c-96f2-a5c870a5c854",
+      "topic": "12.2 Variation in Humans",
+      "question": "The fingerprints of three students show an arch, a loop and a whorl. Which row describes this variation?",
+      "choices": [
+        "Discontinuous; caused by the environment",
+        "Continuous; caused by a genetic factor",
+        "Discontinuous; caused by a genetic factor",
+        "Continuous; caused by the environment"
+      ],
+      "answer": "C",
+      "explanation": "Fingerprint patterns fall into distinct categories and are determined by genetic factors.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "8101a09c-fce0-4424-bdb4-cedd92d18aaa",
+      "topic": "12.2 Variation in Humans",
+      "question": "A group of students wants to record whether each classmate has dimples. Which table is the most suitable?",
+      "choices": [
+        "Two categories with a tally of students for each",
+        "Ten class intervals with a mean for each interval",
+        "A record of changes in each student every week",
+        "A list of the height and mass of each student"
+      ],
+      "answer": "A",
+      "explanation": "Dimples are either present or absent, so the students only need to count the number in each of the two categories.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "87a05693-d2da-444d-9bd5-5727e4b655c2",
+      "topic": "12.2 Variation in Humans",
+      "question": "Students measure the height of their classmates. Which step makes the measurements more accurate?",
+      "choices": [
+        "Ask each classmate to guess their height",
+        "Use a different instrument for each classmate",
+        "Ask each classmate to remove their shoes",
+        "Measure only the classmates who are tall"
+      ],
+      "answer": "C",
+      "explanation": "Shoes add different heights to different people. The same method and instrument must be used for everyone.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "8101a09c-fce0-4424-bdb4-cedd92d18aaa",
+      "topic": "12.2 Variation in Humans",
+      "question": "In a school survey of 200 students, 25% have blood group A, 30% have blood group B and 5% have blood group AB. How many students have blood group O?",
+      "choices": [
+        "40",
+        "120",
+        "60",
+        "80"
+      ],
+      "answer": "D",
+      "explanation": "Group O = 100% - 25% - 30% - 5% = 40%. 40% of 200 = 80 students.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "8b769387-a023-4022-af26-9e4d288a5448",
+      "topic": "12.2 Variation in Humans",
+      "question": "Which difference between two brothers is caused ONLY by the environment?",
+      "choices": [
+        "One can roll his tongue, the other cannot",
+        "One has a scar from a burn on his arm",
+        "One has blood group A, the other has O",
+        "One has free earlobes, the other attached"
+      ],
+      "answer": "B",
+      "explanation": "A scar results from an event in life and is not controlled by genes. The other three traits are inherited.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "8b769387-a023-4022-af26-9e4d288a5448",
+      "topic": "12.2 Variation in Humans",
+      "question": "A girl with straight hair has it curled at a salon. Months later, the new hair near her scalp grows straight. Why?",
+      "choices": [
+        "The genes for hair type in her cells were not changed",
+        "The genes for hair type are found only in curled hair",
+        "Her hair cells received new alleles at the salon",
+        "Her diet changed the hair back to its first form"
+      ],
+      "answer": "A",
+      "explanation": "Type of hair is controlled by genes. Curling changes only the existing hair, not the genes of the cells that form new hair.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "87a05693-d2da-444d-9bd5-5727e4b655c2",
+      "topic": "12.2 Variation in Humans",
+      "question": "Which observation best shows that human height is influenced by genes?",
+      "choices": [
+        "Children who sleep well grow faster than children who sleep late",
+        "Children who are ill for a long time grow more slowly than others",
+        "Children of tall parents tend to be tall even on a similar diet to others",
+        "Children who eat more protein grow taller than children who eat less"
+      ],
+      "answer": "C",
+      "explanation": "When diet is similar, a link between the heights of parents and children points to inherited genes. The others are environmental effects.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "b5decbcc-915e-42c7-9e77-0e79d28ae237",
+      "topic": "12.2 Variation in Humans",
+      "question": "Twin sisters Aina and Alia have blood groups A and B. What can be concluded?",
+      "choices": [
+        "They are not identical twins",
+        "They have different mothers",
+        "They are identical twins",
+        "One of them has changed her blood group"
+      ],
+      "answer": "A",
+      "explanation": "Identical twins come from one zygote and have the same genes, so they must have the same blood group.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "8101a09c-fce0-4424-bdb4-cedd92d18aaa",
+      "topic": "12.2 Variation in Humans",
+      "question": "In a survey, 65% of the people belong to one group for a trait and 35% belong to the other group. Nobody is in between. Which trait was surveyed?",
+      "choices": [
+        "Length of the middle finger",
+        "Presence or absence of dimples",
+        "Body mass in kilograms",
+        "Shade of skin colour"
+      ],
+      "answer": "B",
+      "explanation": "Two distinct groups with no intermediates show discontinuous variation. The other three traits have many intermediate values.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "b5decbcc-915e-42c7-9e77-0e79d28ae237",
+      "topic": "12.2 Variation in Humans",
+      "question": "Having dimples is controlled by a dominant allele. A husband and wife both have no dimples. What is expected of their children, if no mutation occurs?",
+      "choices": [
+        "Only the sons have dimples",
+        "All of them have dimples",
+        "None of them has dimples",
+        "Half of them have dimples"
+      ],
+      "answer": "C",
+      "explanation": "Both parents are homozygous recessive and have no dominant allele to pass on, so all the children have no dimples.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "8acff69a-5285-49ac-b6cb-588ecbd2f38b",
+      "topic": "12.3 Mutation",
+      "question": "A few bacteria in a colony are resistant to an antibiotic before the antibiotic is ever used. What does this show about mutation?",
+      "choices": [
+        "It occurs at random, not because the organism needs it",
+        "It occurs at the same time in every cell of a colony",
+        "It occurs only in organisms that reproduce sexually",
+        "It occurs only after an organism meets a new danger"
+      ],
+      "answer": "A",
+      "explanation": "Mutations happen by chance. The antibiotic does not cause the resistance; it only allows the resistant bacteria to survive.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "Which of the following is NOT a mutagen?",
+      "choices": [
+        "Ultraviolet rays",
+        "Glucose",
+        "Tar in cigarette smoke",
+        "X-rays"
+      ],
+      "answer": "B",
+      "explanation": "Glucose is a normal substance used in respiration. X-rays and ultraviolet rays are physical mutagens and tar is a chemical mutagen.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "A laboratory worker uses benzene inside a fume chamber and wears gloves. What is the main reason?",
+      "choices": [
+        "To increase the rate of reaction of the benzene",
+        "To keep the benzene free from microorganisms",
+        "To reduce contact with a chemical mutagen",
+        "To stop the benzene from turning into a solid"
+      ],
+      "answer": "C",
+      "explanation": "Benzene is a chemical mutagen. Its vapour can be breathed in and may change DNA, so contact should be kept as low as possible.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "After an accident at a nuclear power station, more cases of cancer are reported among people living nearby. What is the best explanation?",
+      "choices": [
+        "Viruses from the station infected their body cells",
+        "Heat from the station increased their rate of mitosis",
+        "Radioactive radiation removed all their chromosomes",
+        "Radioactive radiation caused mutations in their cells"
+      ],
+      "answer": "D",
+      "explanation": "Radioactive radiation is a physical mutagen. It can damage DNA in body cells and lead to uncontrolled cell division.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "Why do doctors avoid taking X-rays of a pregnant woman's abdomen unless it is really necessary?",
+      "choices": [
+        "The foetus has many dividing cells whose DNA may be damaged",
+        "The foetus will receive the mother's mutated body cells",
+        "The X-rays will turn the ova into sperm cells",
+        "The X-rays will change the blood group of the mother"
+      ],
+      "answer": "A",
+      "explanation": "X-rays are a mutagen. Damage to DNA in the rapidly dividing cells of a foetus may affect many cells and harm its development.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "How can a mutation in a body cell lead to cancer?",
+      "choices": [
+        "The cell loses its nucleus and cytoplasm",
+        "The cell stops dividing and dies at once",
+        "The cell divides by mitosis without control",
+        "The cell divides by meiosis to form gametes"
+      ],
+      "answer": "C",
+      "explanation": "If genes that control the cell cycle are mutated, the cell divides uncontrollably and forms a tumour.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "8acff69a-5285-49ac-b6cb-588ecbd2f38b",
+      "topic": "12.3 Mutation",
+      "question": "A DNA strand is read in groups of three bases: TAC GGA CTT. The first G in the second group is deleted. What does the second group become?",
+      "choices": [
+        "GCT",
+        "ACT",
+        "GGA",
+        "GAC"
+      ],
+      "answer": "D",
+      "explanation": "After the deletion the sequence is TACGACTT, which is read as TAC GAC TT. The next base, C, moves into the second group.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "A DNA strand is read in groups of three bases: TAC GGA CTT. A base A is inserted just after TAC. What does the third group become?",
+      "choices": [
+        "CTT",
+        "AGG",
+        "GAC",
+        "ACT"
+      ],
+      "answer": "D",
+      "explanation": "The new sequence is TACAGGACTT, read as TAC AGG ACT T. All groups after the insertion are changed.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "8acff69a-5285-49ac-b6cb-588ecbd2f38b",
+      "topic": "12.3 Mutation",
+      "question": "A gene has 900 bases. After a gene mutation, it still has 900 bases, but one triplet is different. Which type of mutation could this be?",
+      "choices": [
+        "Deletion of one triplet",
+        "Insertion of one base",
+        "Base substitution",
+        "Deletion of one base"
+      ],
+      "answer": "C",
+      "explanation": "In a substitution, one base is replaced by another, so the total stays the same. Insertion and deletion change the number of bases.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "The mRNA codons GAG and GAA both code for the amino acid glutamic acid. A mutation changes the codon GAG to GAA. What is the effect on the polypeptide?",
+      "choices": [
+        "It loses one amino acid",
+        "It gains one amino acid",
+        "It becomes much shorter",
+        "It does not change"
+      ],
+      "answer": "D",
+      "explanation": "Both codons give the same amino acid, so the polypeptide is the same. Not every gene mutation affects the phenotype.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "8acff69a-5285-49ac-b6cb-588ecbd2f38b",
+      "topic": "12.3 Mutation",
+      "question": "Which deletion in the middle of a gene will change the way ALL the later triplets are read?",
+      "choices": [
+        "Deletion of 6 bases side by side",
+        "Deletion of 3 bases side by side",
+        "Deletion of 9 bases side by side",
+        "Deletion of 2 bases side by side"
+      ],
+      "answer": "D",
+      "explanation": "Bases are read in threes. Losing 3, 6 or 9 bases removes whole triplets' worth of bases, but losing 2 shifts the reading of every later triplet.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "How do sickle-shaped red blood cells harm a person's body?",
+      "choices": [
+        "They produce antibodies that attack the platelets",
+        "They digest the walls of the blood vessels",
+        "They clot the blood too slowly after an injury",
+        "They can block capillaries and carry less oxygen"
+      ],
+      "answer": "D",
+      "explanation": "The abnormal haemoglobin changes the shape of the cells. They can get stuck in capillaries and carry oxygen less efficiently.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "A child is pale and tired because of a gene mutation that reduces the production of haemoglobin. The red blood cells are small and pale. Which disease does the child have?",
+      "choices": [
+        "Cystic fibrosis",
+        "Thalassaemia",
+        "Albinism",
+        "Haemophilia"
+      ],
+      "answer": "B",
+      "explanation": "In thalassaemia, the mutated gene causes little or abnormal haemoglobin to be made. Haemophilia affects blood clotting, not haemoglobin.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "Why must a person with albinism be extra careful about staying in strong sunlight?",
+      "choices": [
+        "The skin produces too much melanin in sunlight",
+        "The skin has no melanin to absorb ultraviolet rays",
+        "The skin has no sweat glands to cool the body",
+        "The skin cells contain an extra chromosome"
+      ],
+      "answer": "B",
+      "explanation": "Melanin protects skin cells from ultraviolet rays. Without it, the skin burns easily and has a higher risk of cancer.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "Albinism is caused by a recessive allele. Two parents with normal skin colour have a child with albinism. What is the probability that their next child has normal skin colour?",
+      "choices": [
+        "25%",
+        "50%",
+        "75%",
+        "100%"
+      ],
+      "answer": "C",
+      "explanation": "Both parents are carriers. The cross Aa x Aa gives 3 normal : 1 albino, so the chance of normal skin colour is 75%.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "21046d14-e9c4-44f8-9c6b-fe569bd5b04e",
+      "topic": "12.3 Mutation",
+      "question": "Why can sickle cell anaemia NOT be detected by looking at a karyotype?",
+      "choices": [
+        "The change is in a base of the DNA, too small to be seen",
+        "The person has 47 chromosomes, just like a normal person",
+        "The change is only in the cytoplasm of red blood cells",
+        "The person has no chromosomes in any of the body cells"
+      ],
+      "answer": "A",
+      "explanation": "A karyotype shows the number, size and shape of chromosomes. A gene mutation changes bases within a gene, so the chromosomes look normal.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "8acff69a-5285-49ac-b6cb-588ecbd2f38b",
+      "topic": "12.3 Mutation",
+      "question": "How is a deletion in a chromosomal mutation different from a base deletion in a gene mutation?",
+      "choices": [
+        "It adds an extra base between two genes",
+        "It removes only one base from a single gene",
+        "It removes a segment that may contain many genes",
+        "It always removes a whole pair of chromosomes"
+      ],
+      "answer": "C",
+      "explanation": "Chromosomal deletion is the loss of a chromosome segment with its genes. Base deletion is the loss of one or a few bases within a gene.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "8acff69a-5285-49ac-b6cb-588ecbd2f38b",
+      "topic": "12.3 Mutation",
+      "question": "Two non-homologous chromosomes have the genes A B C D E and P Q R S T. After a mutation they are A B C S T and P Q R D E. Which type of chromosomal mutation has taken place?",
+      "choices": [
+        "Translocation",
+        "Deletion",
+        "Duplication",
+        "Inversion"
+      ],
+      "answer": "A",
+      "explanation": "Segments DE and ST have been exchanged between two non-homologous chromosomes, which is translocation.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "8acff69a-5285-49ac-b6cb-588ecbd2f38b",
+      "topic": "12.3 Mutation",
+      "question": "Which chromosomal mutation changes the order of the genes on a chromosome but not the number of its genes?",
+      "choices": [
+        "Deletion",
+        "Non-disjunction",
+        "Inversion",
+        "Duplication"
+      ],
+      "answer": "C",
+      "explanation": "In inversion, a segment breaks off, turns through 180° and joins again. No genes are lost or added.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "21046d14-e9c4-44f8-9c6b-fe569bd5b04e",
+      "topic": "12.3 Mutation",
+      "question": "A baby has cri du chat syndrome. How many chromosomes are there in each of the baby's normal body cells?",
+      "choices": [
+        "23",
+        "47",
+        "46",
+        "45"
+      ],
+      "answer": "C",
+      "explanation": "Only part of chromosome 5 is missing. The structure of the chromosome changes, but the total number is still 46.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "18f05dfd-4f95-4fb3-87ce-72f754bef857",
+      "topic": "12.3 Mutation",
+      "question": "Which chromosome make-up is found in the body cells of a person with Klinefelter syndrome?",
+      "choices": [
+        "44 + XO",
+        "44 + XXY",
+        "44 + XYY",
+        "45 + XY"
+      ],
+      "answer": "B",
+      "explanation": "A person with Klinefelter syndrome has an extra X chromosome, giving 47 chromosomes. 45 + XY is a male with Down syndrome.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "18f05dfd-4f95-4fb3-87ce-72f754bef857",
+      "topic": "12.3 Mutation",
+      "question": "A sperm with the chromosomes 22 + YY fertilises a normal ovum. Which syndrome will the child have?",
+      "choices": [
+        "Turner syndrome",
+        "Klinefelter syndrome",
+        "Jacob syndrome",
+        "Down syndrome"
+      ],
+      "answer": "C",
+      "explanation": "22 + YY and 22 + X give 44 + XYY, which is Jacob syndrome.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "18f05dfd-4f95-4fb3-87ce-72f754bef857",
+      "topic": "12.3 Mutation",
+      "question": "Klinefelter syndrome may result from an abnormal ovum. Which gametes would then form the zygote?",
+      "choices": [
+        "Ovum 22 + XX and sperm 22 + Y",
+        "Ovum 22 + O and sperm 22 + Y",
+        "Ovum 22 + X and sperm 22 + YY",
+        "Ovum 22 + XX and sperm 22 + X"
+      ],
+      "answer": "A",
+      "explanation": "Ovum 22 + XX with a normal sperm 22 + Y gives 44 + XXY, which is Klinefelter syndrome.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "b2d7b101-0e1f-4053-ae52-0d9bf263ff13",
+      "topic": "12.3 Mutation",
+      "question": "Why is a woman with Turner syndrome usually unable to have children naturally?",
+      "choices": [
+        "Her uterus produces too many ova",
+        "Her body cells have an extra X chromosome",
+        "Her ova contain a Y chromosome",
+        "Her ovaries do not develop properly"
+      ],
+      "answer": "D",
+      "explanation": "With only one X chromosome (44 + XO), the ovaries fail to develop, so ova are not produced.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "b2d7b101-0e1f-4053-ae52-0d9bf263ff13",
+      "topic": "12.3 Mutation",
+      "question": "Which syndrome is caused by a body cell having FEWER chromosomes than normal?",
+      "choices": [
+        "Jacob syndrome",
+        "Turner syndrome",
+        "Down syndrome",
+        "Klinefelter syndrome"
+      ],
+      "answer": "B",
+      "explanation": "Turner syndrome has 45 chromosomes (44 + XO). The other three have 47 chromosomes.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "21046d14-e9c4-44f8-9c6b-fe569bd5b04e",
+      "topic": "12.3 Mutation",
+      "question": "Which features are commonly seen in a child with Down syndrome?",
+      "choices": [
+        "White hair, pale skin and eyes sensitive to light",
+        "Slanted eyes, a flat nose and slow mental development",
+        "A webbed neck and ovaries that do not develop",
+        "Thick mucus in the lungs and frequent infections"
+      ],
+      "answer": "B",
+      "explanation": "Down syndrome gives a typical facial appearance and learning difficulties. The others describe albinism, Turner syndrome and cystic fibrosis.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "21046d14-e9c4-44f8-9c6b-fe569bd5b04e",
+      "topic": "12.3 Mutation",
+      "question": "Which syndrome can be found in both males and females?",
+      "choices": [
+        "Jacob syndrome",
+        "Down syndrome",
+        "Turner syndrome",
+        "Klinefelter syndrome"
+      ],
+      "answer": "B",
+      "explanation": "Down syndrome is due to an extra autosome (chromosome 21). The other three involve the sex chromosomes and affect only one sex.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "b2d7b101-0e1f-4053-ae52-0d9bf263ff13",
+      "topic": "12.3 Mutation",
+      "question": "A zygote has 45 chromosomes instead of 46. Which pair of gametes could have formed it?",
+      "choices": [
+        "22 chromosomes and 24 chromosomes",
+        "21 chromosomes and 23 chromosomes",
+        "22 chromosomes and 23 chromosomes",
+        "23 chromosomes and 24 chromosomes"
+      ],
+      "answer": "C",
+      "explanation": "22 + 23 = 45. The gamete with 22 chromosomes lost one because of non-disjunction during meiosis.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "21046d14-e9c4-44f8-9c6b-fe569bd5b04e",
+      "topic": "12.3 Mutation",
+      "question": "Non-disjunction may take place in meiosis I or meiosis II. Which structures fail to separate when it takes place in meiosis II?",
+      "choices": [
+        "Sister chromatids",
+        "Homologous chromosomes",
+        "Two centrioles",
+        "Two daughter nuclei"
+      ],
+      "answer": "A",
+      "explanation": "In meiosis I homologous chromosomes separate, but in meiosis II the sister chromatids separate.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "18f05dfd-4f95-4fb3-87ce-72f754bef857",
+      "topic": "12.3 Mutation",
+      "question": "A man with normal body cells (44 + XY) produces a sperm that carries two Y chromosomes. During which process did non-disjunction take place?",
+      "choices": [
+        "Fertilisation",
+        "Mitosis II",
+        "Meiosis II",
+        "Meiosis I"
+      ],
+      "answer": "C",
+      "explanation": "The two Y chromosomes come from the sister chromatids of one Y chromosome, which failed to separate in meiosis II.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "18f05dfd-4f95-4fb3-87ce-72f754bef857",
+      "topic": "12.3 Mutation",
+      "question": "The X and Y chromosomes of a man fail to separate during meiosis I. One of the sperms formed carries both of them and fertilises a normal ovum. Which syndrome does the child have?",
+      "choices": [
+        "Turner syndrome",
+        "Down syndrome",
+        "Klinefelter syndrome",
+        "Jacob syndrome"
+      ],
+      "answer": "C",
+      "explanation": "The sperm is 22 + XY. With the ovum 22 + X, the zygote is 44 + XXY, which is Klinefelter syndrome.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "18f05dfd-4f95-4fb3-87ce-72f754bef857",
+      "topic": "12.3 Mutation",
+      "question": "A person with Klinefelter syndrome has two X chromosomes. Why is the person a male and not a female?",
+      "choices": [
+        "The extra X came from the father",
+        "Only 44 autosomes are present",
+        "A Y chromosome is also present",
+        "The two X chromosomes are identical"
+      ],
+      "answer": "C",
+      "explanation": "The Y chromosome determines the male sex, so a person with 44 + XXY is male.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "21046d14-e9c4-44f8-9c6b-fe569bd5b04e",
+      "topic": "12.3 Mutation",
+      "question": "In a country, about 1 in 800 babies is born with Down syndrome. If 60 000 babies are born in a year, about how many are expected to have Down syndrome?",
+      "choices": [
+        "750",
+        "75",
+        "48",
+        "133"
+      ],
+      "answer": "B",
+      "explanation": "60 000 divided by 800 = 75 babies.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "Seeds are exposed to different doses of gamma radiation. The number of mutant seedlings in every 1000 seeds is shown.\n0 units: 1\n10 units: 6\n20 units: 13\n30 units: 21\nWhat can be concluded?",
+      "choices": [
+        "Mutation takes place only when radiation is present",
+        "The dose of radiation has no effect on mutation",
+        "The mutation rate decreases as the dose increases",
+        "The mutation rate increases as the dose increases"
+      ],
+      "answer": "D",
+      "explanation": "The number of mutants rises with the dose. One mutant at 0 units shows that mutation can also occur spontaneously.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "In an experiment on the effect of gamma radiation on mutation in seeds, one group of seeds is not exposed to radiation. What is the purpose of this group?",
+      "choices": [
+        "To make sure that all the seeds will germinate",
+        "To prevent mutation in the other groups of seeds",
+        "To show the natural rate of mutation for comparison",
+        "To give a second dose of radiation at a later time"
+      ],
+      "answer": "C",
+      "explanation": "This is the control. Any mutants above the number in this group can be linked to the radiation.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "A student plans to study how the time of exposure to ultraviolet rays affects the number of mutant yeast colonies. What is the manipulated variable?",
+      "choices": [
+        "Type of yeast used in the experiment",
+        "Number of mutant yeast colonies formed",
+        "Temperature at which the yeast is grown",
+        "Time of exposure to ultraviolet rays"
+      ],
+      "answer": "D",
+      "explanation": "The manipulated variable is the one the student changes. The number of mutant colonies is the responding variable.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "21046d14-e9c4-44f8-9c6b-fe569bd5b04e",
+      "topic": "12.3 Mutation",
+      "question": "Why does a triploid (3n) watermelon plant produce fruits without proper seeds?",
+      "choices": [
+        "Its cells have no chromosomes to pass on to the ovules",
+        "Its body cells cannot divide by mitosis to form fruits",
+        "Its chromosomes cannot pair properly to form normal gametes",
+        "Its flowers have no ovary in which seeds may develop"
+      ],
+      "answer": "C",
+      "explanation": "With three sets of chromosomes, homologous chromosomes cannot pair evenly in meiosis, so normal gametes and seeds are not formed.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "8acff69a-5285-49ac-b6cb-588ecbd2f38b",
+      "topic": "12.3 Mutation",
+      "question": "Which process can produce a completely new allele of a gene?",
+      "choices": [
+        "Independent assortment",
+        "Gene mutation",
+        "Random fertilisation",
+        "Mitosis without error"
+      ],
+      "answer": "B",
+      "explanation": "A gene mutation changes the base sequence and may form a new allele. The other processes only combine or copy alleles that already exist.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "One branch of an orange tree bears seedless fruits because of a mutation in a bud cell. How can the grower produce more trees with this trait?",
+      "choices": [
+        "Pollinate the other branches with new pollen",
+        "Sow the seeds from other branches of the tree",
+        "Add more fertiliser to the soil near the tree",
+        "Graft buds from that branch onto other plants"
+      ],
+      "answer": "D",
+      "explanation": "The mutation is in the body cells of that branch only. Grafting uses mitosis, so the new branches keep the mutated gene.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "How does vaccination against the human papillomavirus (HPV) help to lower the number of cases of cervical cancer?",
+      "choices": [
+        "It prevents infection by a biological mutagen",
+        "It repairs mutated genes in cancer cells",
+        "It protects cells from ultraviolet radiation",
+        "It removes chemical mutagens from the food"
+      ],
+      "answer": "A",
+      "explanation": "HPV can change the DNA of cervical cells. If infection is prevented, this cause of mutation is avoided.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "A gamete with a mutated recessive allele takes part in fertilisation, and the other gamete has the normal dominant allele. What is the child expected to be?",
+      "choices": [
+        "Ill, because one mutated allele is enough",
+        "Healthy, but a carrier of the mutated allele",
+        "Healthy, with no mutated allele in the cells",
+        "Ill, because the normal allele is destroyed"
+      ],
+      "answer": "B",
+      "explanation": "The dominant allele masks the recessive one, so the child does not show the disease but can pass the allele on.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "56e79da2-5369-4e12-9721-5c0cb7233015",
+      "topic": "12.3 Mutation",
+      "question": "One plant in a field is much shorter than the rest. How can a farmer find out whether the shortness is due to a mutation or to poor soil?",
+      "choices": [
+        "Count the number of leaves on the tall plants nearby",
+        "Grow its seeds in the same poor soil and water them",
+        "Measure the height of the short plant again each day",
+        "Grow its seeds in good soil and observe their height"
+      ],
+      "answer": "D",
+      "explanation": "If self-pollinated offspring are still short in good soil, the cause is genetic. If they grow tall, the cause was the environment.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "21046d14-e9c4-44f8-9c6b-fe569bd5b04e",
+      "topic": "12.3 Mutation",
+      "question": "Which disorder is caused by a change in the STRUCTURE of a chromosome?",
+      "choices": [
+        "Down syndrome",
+        "Turner syndrome",
+        "Klinefelter syndrome",
+        "Cri du chat syndrome"
+      ],
+      "answer": "D",
+      "explanation": "In cri du chat syndrome, a segment of chromosome 5 is lost. The other three are caused by a change in chromosome number.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "8acff69a-5285-49ac-b6cb-588ecbd2f38b",
+      "topic": "12.3 Mutation",
+      "question": "The sentence THE CAT ATE THE RAT is used as a model of triplets in a gene. The letter C is removed and the letters are again read in threes. Which sentence is formed?",
+      "choices": [
+        "THE AT ATE THE RAT",
+        "THE CTA ATE THE RAT",
+        "THE BAT ATE THE RAT",
+        "THE ATA TET HER AT"
+      ],
+      "answer": "D",
+      "explanation": "All the letters after the deletion move forward by one place, so every later group is changed, just as in a base deletion.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "8acff69a-5285-49ac-b6cb-588ecbd2f38b",
+      "topic": "12.3 Mutation",
+      "question": "A normal polypeptide is Met-Lys-Phe-Pro-Glu-Gly. After a change of one base in the gene, it is Met-Lys-Phe-Pro-Asp-Gly. Which mutation most likely took place?",
+      "choices": [
+        "Base deletion",
+        "Base substitution",
+        "Chromosome inversion",
+        "Base insertion"
+      ],
+      "answer": "B",
+      "explanation": "Only one amino acid is different and the next one is normal, so the reading of later triplets did not shift. This fits a substitution.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "8acff69a-5285-49ac-b6cb-588ecbd2f38b",
+      "topic": "12.3 Mutation",
+      "question": "In a species of bacteria, a mutation for antibiotic resistance occurs in about 1 in every 1 000 000 cells. About how many resistant cells are expected in a population of 500 000 000 cells?",
+      "choices": [
+        "50",
+        "500",
+        "5 000 000",
+        "5000"
+      ],
+      "answer": "B",
+      "explanation": "500 000 000 divided by 1 000 000 = 500 cells.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "8acff69a-5285-49ac-b6cb-588ecbd2f38b",
+      "topic": "12.3 Mutation",
+      "question": "Why does a useful mutation spread through a bacterial population much faster than through an elephant population?",
+      "choices": [
+        "Bacteria have larger cells than elephants",
+        "Bacteria reproduce by meiosis and fertilisation",
+        "Bacteria reproduce in a much shorter time",
+        "Bacteria have more chromosomes than elephants"
+      ],
+      "answer": "C",
+      "explanation": "Bacteria may divide every 20 minutes or so, but elephants take many years to reproduce.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "Which statement about mutagens is NOT correct?",
+      "choices": [
+        "A mutagen can change the genetic material in a cell",
+        "A mutagen may be a type of radiation, chemical or virus",
+        "A mutagen raises the chance that a mutation will occur",
+        "A mutagen always causes a mutation that is inherited"
+      ],
+      "answer": "D",
+      "explanation": "Only mutations in gametes, or in the cells that form them, can be inherited. Mutations in body cells are not passed to the children.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "b2d7b101-0e1f-4053-ae52-0d9bf263ff13",
+      "topic": "12.3 Mutation",
+      "question": "Which comparison between Turner syndrome and Klinefelter syndrome is correct?",
+      "choices": [
+        "Turner: male, 47 chromosomes; Klinefelter: female, 46 chromosomes",
+        "Turner: male, 45 chromosomes; Klinefelter: female, 47 chromosomes",
+        "Turner: female, 47 chromosomes; Klinefelter: male, 45 chromosomes",
+        "Turner: female, 45 chromosomes; Klinefelter: male, 47 chromosomes"
+      ],
+      "answer": "D",
+      "explanation": "Turner syndrome is 44 + XO (female, 45). Klinefelter syndrome is 44 + XXY (male, 47).",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "The number of deaths from lung cancer per 100 000 men in a study is shown.\nNon-smokers: 10\n1-14 cigarettes a day: 75\n15-24 cigarettes a day: 130\n25 or more cigarettes a day: 250\nWhich statement is supported by the data?",
+      "choices": [
+        "Lung cancer is found only among men who smoke cigarettes",
+        "The death rate falls when more cigarettes are smoked",
+        "The heaviest smokers have 25 times the death rate of non-smokers",
+        "Smoking fewer than 15 cigarettes a day carries no added risk"
+      ],
+      "answer": "C",
+      "explanation": "250/10 = 25. The data also show that even light smokers have a higher rate, and that some non-smokers are affected.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "21046d14-e9c4-44f8-9c6b-fe569bd5b04e",
+      "topic": "12.3 Mutation",
+      "question": "A plant has a diploid number of 14. Because of an error in meiosis, one of its gametes is diploid. This gamete fuses with a normal haploid gamete. How many chromosomes does the zygote have?",
+      "choices": [
+        "14",
+        "28",
+        "21",
+        "15"
+      ],
+      "answer": "C",
+      "explanation": "The diploid gamete has 14 chromosomes and the normal gamete has 7, so the zygote has 14 + 7 = 21 (triploid).",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "An ovum with a mutated gene is fertilised. Why is the mutated gene found in nearly every body cell of the child?",
+      "choices": [
+        "The zygote divides by meiosis to form all the body cells",
+        "The zygote divides by mitosis to form all the body cells",
+        "The mutated gene moves through the blood to other cells",
+        "The same mutation takes place again in every body cell"
+      ],
+      "answer": "B",
+      "explanation": "Mitosis copies the genetic material exactly, so each cell that comes from the zygote receives a copy of the mutated gene.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "The mRNA codon UAG is a signal to stop making a polypeptide. A mutation in the middle of a gene changes the codon UAC to UAG. What happens to the polypeptide?",
+      "choices": [
+        "It becomes longer than normal",
+        "It has the same length as normal",
+        "It becomes shorter than normal",
+        "It gains one extra amino acid only"
+      ],
+      "answer": "C",
+      "explanation": "Translation stops at the new stop signal in the middle, so the amino acids after it are missing.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "The thinning of the ozone layer may cause more cases of skin cancer. Why?",
+      "choices": [
+        "More ultraviolet rays reach the Earth's surface",
+        "More visible light is reflected into space",
+        "More oxygen reaches the skin cells in the day",
+        "More carbon dioxide is absorbed by the skin"
+      ],
+      "answer": "A",
+      "explanation": "Ozone absorbs ultraviolet rays. With less ozone, skin cells receive more of this physical mutagen, which can damage their DNA.",
+      "diagram": false
+    },
+    {
+      "id": "201",
+      "source": "070d3bd6-af35-49e2-822a-94680a9798d3",
+      "topic": "12.3 Mutation",
+      "question": "One base is inserted into a gene. Nine bases later, another base is deleted. Which part of the polypeptide is likely to have the wrong amino acids?",
+      "choices": [
+        "Only the part before the insertion",
+        "Only the part between the two changes",
+        "The whole part after the deletion",
+        "The whole polypeptide from the start"
+      ],
+      "answer": "B",
+      "explanation": "The insertion shifts the reading of the triplets, and the deletion shifts it back. Triplets after the deletion are read normally again.",
+      "diagram": false
+    },
+    {
+      "id": "202",
+      "source": "18f05dfd-4f95-4fb3-87ce-72f754bef857",
+      "topic": "12.3 Mutation",
+      "question": "A karyotype shows 47 chromosomes with one X chromosome and two Y chromosomes. Who does it belong to?",
+      "choices": [
+        "A female with Turner syndrome",
+        "A male with Down syndrome",
+        "A male with Jacob syndrome",
+        "A male with Klinefelter syndrome"
+      ],
+      "answer": "C",
+      "explanation": "44 autosomes with XYY is Jacob syndrome. A male with Down syndrome has only one Y chromosome and three copies of chromosome 21.",
+      "diagram": false
+    },
+    {
+      "id": "203",
+      "source": "8acff69a-5285-49ac-b6cb-588ecbd2f38b",
+      "topic": "12.3 Mutation",
+      "question": "In which cell of a flowering plant must a mutation occur so that it can be passed on through the plant's seeds?",
+      "choices": [
+        "A cell at the tip of a root",
+        "A cell in the epidermis of a leaf",
+        "A cell that forms pollen in the anther",
+        "A cell in the petal of an open flower"
+      ],
+      "answer": "C",
+      "explanation": "Pollen carries the male gametes. Mutations in petal, leaf or root cells affect only that plant and do not enter its seeds.",
+      "diagram": false
     }
   ]
 }
