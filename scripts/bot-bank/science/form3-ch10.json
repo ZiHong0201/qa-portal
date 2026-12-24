@@ -1501,6 +1501,1506 @@
       "answer": "B",
       "explanation": "All known living things need water, so water on Mars could mean that life existed there or that humans could live there in future.",
       "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "c808dcda-76f8-481a-9ff3-040bb7281edd",
+      "topic": "10.1 Development in Astronomy",
+      "question": "In Ptolemy's model the bodies move around the Earth in this order, starting from the nearest: Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn.\n\nWhich bodies move around the Earth in orbits inside the orbit of the Sun?",
+      "choices": [
+        "Moon, Venus and Mars",
+        "Mercury, Venus and Mars",
+        "Moon, Mercury and Venus",
+        "Mars, Jupiter and Saturn"
+      ],
+      "answer": "C",
+      "explanation": "The bodies listed before the Sun are nearer to the Earth in this model: the Moon, Mercury and Venus.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "c808dcda-76f8-481a-9ff3-040bb7281edd",
+      "topic": "10.1 Development in Astronomy",
+      "question": "In Ptolemy's model, what lies outside the orbits of all the planets?",
+      "choices": [
+        "The stars",
+        "The Sun",
+        "The Moon",
+        "The comets"
+      ],
+      "answer": "A",
+      "explanation": "Ptolemy placed the stars on the outermost sphere, beyond Saturn.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "aaa2c8f7-6c54-4bd5-b75f-219ac98350a1",
+      "topic": "10.1 Development in Astronomy",
+      "question": "In Ptolemy's model, what causes day and night?",
+      "choices": [
+        "The Moon covers the Sun for half of each day",
+        "The Earth turns once on its axis each day",
+        "The Sun moves once around the Earth each day",
+        "The Earth moves once around the Sun each day"
+      ],
+      "answer": "C",
+      "explanation": "The Earth stands still in Ptolemy's model, so day and night are explained by the Sun moving around the Earth.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "0001cddd-0b2d-4de8-95f6-dda97d6f45c9",
+      "topic": "10.1 Development in Astronomy",
+      "question": "Mars is seen to slow down, move backwards for some weeks, and then move forwards again against the stars. How is this explained by the heliocentric model?",
+      "choices": [
+        "Mars changes places with the Earth once a year",
+        "Mars stops and turns back on its path around the Sun",
+        "The Earth overtakes Mars as both move around the Sun",
+        "The Moon pulls Mars backwards when it is full"
+      ],
+      "answer": "C",
+      "explanation": "The Earth is nearer to the Sun and moves faster. As it passes Mars, Mars only appears to move backwards.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "0001cddd-0b2d-4de8-95f6-dda97d6f45c9",
+      "topic": "10.1 Development in Astronomy",
+      "question": "Which list gives the planets in the model built by Copernicus in the correct order, starting from the Sun?",
+      "choices": [
+        "Earth, Venus, Mercury, Mars, Jupiter, Saturn",
+        "Venus, Mercury, Earth, Mars, Saturn, Jupiter",
+        "Mercury, Venus, Earth, Mars, Jupiter, Saturn",
+        "Mercury, Earth, Venus, Mars, Jupiter, Saturn"
+      ],
+      "answer": "C",
+      "explanation": "Copernicus placed the six known planets in this order around the Sun.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "9346abc5-305f-412c-9cd3-5cc925fd059f",
+      "topic": "10.1 Development in Astronomy",
+      "question": "In a classroom activity, Amin stands still in the centre holding a lamp as the Sun. His friends act as planets and walk around him in circles.\n\nWhose model of the Solar System are they showing?",
+      "choices": [
+        "Newton",
+        "Ptolemy",
+        "Kepler",
+        "Copernicus"
+      ],
+      "answer": "D",
+      "explanation": "The Sun is at the centre and the orbits are circular, as in the model of Copernicus. Kepler's orbits are elliptical.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "049b7dea-14d3-444f-8ec6-65ac13671bbb",
+      "topic": "10.1 Development in Astronomy",
+      "question": "A student pushes two pins into a board, puts a loop of string around them, and draws a curve with a pencil that keeps the string tight. The curve is used as the orbit of a planet in Kepler's model.\n\nWhere should the student draw the Sun?",
+      "choices": [
+        "Halfway between the two pins",
+        "At one of the two pins",
+        "At the pencil mark on the curve",
+        "Outside the loop of string"
+      ],
+      "answer": "B",
+      "explanation": "The curve is an ellipse and the pins are its two foci. In Kepler's model the Sun is at one focus.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "049b7dea-14d3-444f-8ec6-65ac13671bbb",
+      "topic": "10.1 Development in Astronomy",
+      "question": "The nearest and farthest distances of four planets from the Sun, in million km, are given.\n\nMercury: 46 and 70\nVenus: 107 and 109\nEarth: 147 and 152\nMars: 207 and 249\n\nWhich planet has an orbit closest to a circle?",
+      "choices": [
+        "Venus",
+        "Earth",
+        "Mercury",
+        "Mars"
+      ],
+      "answer": "A",
+      "explanation": "In a circular orbit the distance does not change. Venus has the smallest difference, only 2 million km.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "a22416b4-881f-4e2d-b531-6406e93af354",
+      "topic": "10.1 Development in Astronomy",
+      "question": "The average speeds of four planets in their orbits are given.\n\nMercury: 47 km/s\nEarth: 30 km/s\nJupiter: 13 km/s\nNeptune: 5 km/s\n\nWhich conclusion is correct?",
+      "choices": [
+        "Planets farther from the Sun move faster",
+        "All planets move at the same speed",
+        "Larger planets always move faster",
+        "Planets farther from the Sun move more slowly"
+      ],
+      "answer": "D",
+      "explanation": "From Mercury to Neptune the distance from the Sun increases and the speed decreases, because the Sun's pull is weaker farther away.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "049b7dea-14d3-444f-8ec6-65ac13671bbb",
+      "topic": "10.1 Development in Astronomy",
+      "question": "For the planets, T² = R³, where T is the time for one orbit in Earth years and R is the average distance from the Sun in astronomical units (AU).\n\nAn object takes 27 years to orbit the Sun once. What is its average distance from the Sun?",
+      "choices": [
+        "27 AU",
+        "18 AU",
+        "3 AU",
+        "9 AU"
+      ],
+      "answer": "D",
+      "explanation": "T² = 27 × 27 = 729. Since 9 × 9 × 9 = 729, R = 9 AU.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "a22416b4-881f-4e2d-b531-6406e93af354",
+      "topic": "10.1 Development in Astronomy",
+      "question": "What would happen to the planets if the gravitational pull of the Sun suddenly disappeared?",
+      "choices": [
+        "They would move off in straight lines",
+        "They would fall into the place of the Sun",
+        "They would keep moving in the same orbits",
+        "They would stop moving at once"
+      ],
+      "answer": "A",
+      "explanation": "The Sun's gravity keeps bending the paths of the planets. Without this pull they would carry on in straight lines.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "a22416b4-881f-4e2d-b531-6406e93af354",
+      "topic": "10.1 Development in Astronomy",
+      "question": "A student whirls a ball tied to a string in a circle above her head to model a planet moving around the Sun.\n\nWhat does the pull of the string represent?",
+      "choices": [
+        "The rotation of the planet on its axis",
+        "The gravitational pull of the Sun",
+        "The friction between planets and air",
+        "The light given out by the Sun"
+      ],
+      "answer": "B",
+      "explanation": "The string keeps pulling the ball towards the centre, just as the Sun's gravity keeps pulling a planet.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "0001cddd-0b2d-4de8-95f6-dda97d6f45c9",
+      "topic": "10.1 Development in Astronomy",
+      "question": "In the model built by Copernicus, which planet completes one orbit around the Sun in the shortest time?",
+      "choices": [
+        "Jupiter",
+        "Saturn",
+        "Earth",
+        "Mercury"
+      ],
+      "answer": "D",
+      "explanation": "Mercury is the nearest planet to the Sun, so it has the shortest orbit and the shortest year.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "6394a9d9-36c6-4b10-bc37-f45df25fc41a",
+      "topic": "10.1 Development in Astronomy",
+      "question": "Which statement is true for the Solar System models of Ptolemy, Copernicus and Kepler?",
+      "choices": [
+        "The Moon moves around the Earth",
+        "The planets move in elliptical orbits",
+        "The Earth stays in one place",
+        "The Sun is at the centre"
+      ],
+      "answer": "A",
+      "explanation": "The three models disagree about the centre and the shape of the orbits, but in all of them the Moon moves around the Earth.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "6394a9d9-36c6-4b10-bc37-f45df25fc41a",
+      "topic": "10.1 Development in Astronomy",
+      "question": "Which statement is true for Kepler's model but NOT for the model built by Copernicus?",
+      "choices": [
+        "The planets move around the Sun in elliptical orbits",
+        "The Sun does not move around the Earth",
+        "The Earth is one of the planets that move around the Sun",
+        "The Moon is a body that moves around the Earth"
+      ],
+      "answer": "A",
+      "explanation": "Copernicus described the orbits with circles. Kepler showed that each planet moves in an ellipse, so it is sometimes nearer to the Sun and sometimes farther. The other three statements are true for both models.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "9346abc5-305f-412c-9cd3-5cc925fd059f",
+      "topic": "10.1 Development in Astronomy",
+      "question": "Some people rejected the heliocentric model. They said, 'If the Earth moves, we should feel it.' Which explanation answers this argument?",
+      "choices": [
+        "The Earth moves too slowly to cover any distance",
+        "We feel the movement as the wind and the sea waves",
+        "The Earth moves only when we are asleep at night",
+        "We move together with the Earth at a steady speed"
+      ],
+      "answer": "D",
+      "explanation": "It is like sitting in an aircraft that flies smoothly. We share its motion, so we do not feel it.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "6394a9d9-36c6-4b10-bc37-f45df25fc41a",
+      "topic": "10.1 Development in Astronomy",
+      "question": "The heliocentric model of Copernicus was correct about the Sun, but the positions of the planets it predicted were slightly wrong. What was the main reason?",
+      "choices": [
+        "The Moon was placed at the centre of the model",
+        "The real planets do not move around the Sun",
+        "The real orbits of the planets are not circles",
+        "The planets had not yet been formed at that time"
+      ],
+      "answer": "C",
+      "explanation": "Copernicus used circular orbits. Kepler's elliptical orbits matched the observations much better.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "049b7dea-14d3-444f-8ec6-65ac13671bbb",
+      "topic": "10.1 Development in Astronomy",
+      "question": "Kepler studied many years of careful records of the position of Mars before he proposed elliptical orbits. Which scientific practice does this show?",
+      "choices": [
+        "Making a guess without any observation",
+        "Accepting an idea because it is very old",
+        "Making a conclusion based on accurate data",
+        "Changing the data to match the first idea"
+      ],
+      "answer": "C",
+      "explanation": "Kepler rejected circular orbits because they did not fit the recorded positions of Mars.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "6394a9d9-36c6-4b10-bc37-f45df25fc41a",
+      "topic": "10.1 Development in Astronomy",
+      "question": "Two models are used to predict the position of Mars in the sky.\n\nModel X: its predictions differ from the observed positions by up to 5 degrees\nModel Y: its predictions differ from the observed positions by up to 0.1 degree\n\nWhich model should scientists accept, and why?",
+      "choices": [
+        "Model X, because its predictions have larger numbers",
+        "Model Y, because its predictions match observations better",
+        "Model Y, because it must have been built by more people",
+        "Model X, because a model does not need observations"
+      ],
+      "answer": "B",
+      "explanation": "A scientific model is judged by how well it agrees with observations. Model Y has the smaller error.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "aaa2c8f7-6c54-4bd5-b75f-219ac98350a1",
+      "topic": "10.1 Development in Astronomy",
+      "question": "Long before telescopes were invented, people studied the positions of the stars. How was this useful to sailors?",
+      "choices": [
+        "It helped them find their direction at sea",
+        "It helped them lower the height of the waves",
+        "It helped them make fresh water from sea water",
+        "It helped them increase the speed of the wind"
+      ],
+      "answer": "A",
+      "explanation": "The stars keep a regular pattern in the sky, so sailors used them to find directions at night.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "aaa2c8f7-6c54-4bd5-b75f-219ac98350a1",
+      "topic": "10.1 Development in Astronomy",
+      "question": "In Malaysia, the start of the month of Ramadan is decided with the help of astronomy. What is observed?",
+      "choices": [
+        "The new crescent Moon after sunset",
+        "The planet Jupiter at midnight",
+        "The number of sunspots at noon",
+        "The first star seen before sunrise"
+      ],
+      "answer": "A",
+      "explanation": "Each month of the Islamic calendar begins with the new crescent Moon, which is seen low in the west after sunset.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "9346abc5-305f-412c-9cd3-5cc925fd059f",
+      "topic": "10.1 Development in Astronomy",
+      "question": "A student writes: 'Copernicus built a model with the Earth at the centre and the planets moving in circular orbits.'\n\nWhat must be changed to make the sentence correct?",
+      "choices": [
+        "Change 'planets' to 'stars'",
+        "Change 'Copernicus' to 'Kepler'",
+        "Change 'Earth' to 'Sun'",
+        "Change 'circular' to 'elliptical'"
+      ],
+      "answer": "C",
+      "explanation": "Copernicus placed the Sun at the centre. Changing only the name to Kepler or the shape to elliptical would still leave the Earth at the centre.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "049fb63c-d325-4019-abdb-75ab715feaf5",
+      "topic": "10.1 Development in Astronomy",
+      "question": "One astronomical unit (AU) is the average distance from the Earth to the Sun, about 150 million km. Jupiter is 5.2 AU from the Sun.\n\nWhat is this distance in km?",
+      "choices": [
+        "155 million km",
+        "29 million km",
+        "780 million km",
+        "78 million km"
+      ],
+      "answer": "C",
+      "explanation": "5.2 × 150 million km = 780 million km.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "049fb63c-d325-4019-abdb-75ab715feaf5",
+      "topic": "10.1 Development in Astronomy",
+      "question": "A class makes a scale model of the Solar System in which 1 AU is shown as 20 cm. Saturn is 9.5 AU from the Sun.\n\nHow far from the model Sun should Saturn be placed?",
+      "choices": [
+        "29.5 cm",
+        "190 cm",
+        "1 900 cm",
+        "95 cm"
+      ],
+      "answer": "B",
+      "explanation": "9.5 × 20 cm = 190 cm.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "a22416b4-881f-4e2d-b531-6406e93af354",
+      "topic": "10.1 Development in Astronomy",
+      "question": "A planet moves around the Sun in an elliptical orbit. At which point is the gravitational pull of the Sun on the planet the strongest?",
+      "choices": [
+        "At the point nearest to the Sun",
+        "At every point, because the pull is fixed",
+        "At the point farthest from the Sun",
+        "At the point where it moves slowest"
+      ],
+      "answer": "A",
+      "explanation": "Gravitational pull becomes stronger as the distance decreases, so it is strongest at the nearest point.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "049fb63c-d325-4019-abdb-75ab715feaf5",
+      "topic": "10.1 Development in Astronomy",
+      "question": "How many more planets are there in the modern Solar System than in the model built by Copernicus?",
+      "choices": [
+        "3",
+        "6",
+        "1",
+        "2"
+      ],
+      "answer": "D",
+      "explanation": "Copernicus's model had six planets, up to Saturn. Uranus and Neptune were found later, making eight.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "049fb63c-d325-4019-abdb-75ab715feaf5",
+      "topic": "10.1 Development in Astronomy",
+      "question": "Venus is seen only for a few hours after sunset or before sunrise, and never at midnight. How does the heliocentric model explain this?",
+      "choices": [
+        "The orbit of Venus is inside the orbit of the Earth",
+        "Venus moves around the Earth together with the Moon",
+        "The orbit of Venus is outside the orbit of the Earth",
+        "Venus gives out light only at sunrise and at sunset"
+      ],
+      "answer": "A",
+      "explanation": "Venus is nearer to the Sun than we are, so from the Earth it always appears quite close to the Sun in the sky.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "0001cddd-0b2d-4de8-95f6-dda97d6f45c9",
+      "topic": "10.1 Development in Astronomy",
+      "question": "According to the heliocentric model, which two movements does the Earth make?",
+      "choices": [
+        "It revolves around the Sun without any rotation",
+        "It stays still while the Sun and stars rotate",
+        "It rotates on its axis and revolves around the Moon",
+        "It rotates on its axis and revolves around the Sun"
+      ],
+      "answer": "D",
+      "explanation": "The Earth rotates once a day, which gives day and night, and revolves around the Sun once a year.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "9346abc5-305f-412c-9cd3-5cc925fd059f",
+      "topic": "10.1 Development in Astronomy",
+      "question": "The heliocentric model of Copernicus was published in 1543, but it took more than 100 years to be widely accepted. What was the main reason?",
+      "choices": [
+        "It was proved wrong by the first telescopes that were built",
+        "It went against a belief that people had held for a very long time",
+        "It was the same as the model that people were already using",
+        "It was written about the stars and did not mention any planets"
+      ],
+      "answer": "B",
+      "explanation": "Most people believed that the Earth was the centre of everything. Later evidence from the telescope helped to change this view.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "c808dcda-76f8-481a-9ff3-040bb7281edd",
+      "topic": "10.1 Development in Astronomy",
+      "question": "How did Ptolemy and Copernicus observe the planets?",
+      "choices": [
+        "With a reflecting telescope",
+        "With the naked eye",
+        "With an artificial satellite",
+        "With a radio telescope"
+      ],
+      "answer": "B",
+      "explanation": "The telescope was invented in the early 1600s, after the time of both astronomers.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "049b7dea-14d3-444f-8ec6-65ac13671bbb",
+      "topic": "10.1 Development in Astronomy",
+      "question": "A comet moves around the Sun in a very long, narrow ellipse. It passes near the Sun once every 60 years and was first recorded in 1790.\n\nIn which year was its third recorded visit?",
+      "choices": [
+        "1910",
+        "1960",
+        "1850",
+        "1970"
+      ],
+      "answer": "A",
+      "explanation": "First visit 1790, second visit 1790 + 60 = 1850, third visit 1850 + 60 = 1910.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "0001cddd-0b2d-4de8-95f6-dda97d6f45c9",
+      "topic": "10.1 Development in Astronomy",
+      "question": "Two students use a globe and a lamp to show the heliocentric model. How should they show one year on the Earth?",
+      "choices": [
+        "Carry the globe once around the lamp",
+        "Carry the lamp once around the globe",
+        "Turn the globe once on its axis",
+        "Switch the lamp on and off once"
+      ],
+      "answer": "A",
+      "explanation": "One year is the time for the Earth to revolve once around the Sun. Turning the globe once on its axis shows one day.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "b73073b0-abd4-44ea-9d0c-b282709a5c2e",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Early rockets used gunpowder. What is one advantage of the liquid fuel used in many modern rockets?",
+      "choices": [
+        "The rocket can fly without giving out any gas",
+        "The burning can be controlled during the flight",
+        "The fuel can burn without giving out any heat",
+        "The fuel does not need any tank to hold it"
+      ],
+      "answer": "B",
+      "explanation": "The flow of liquid fuel can be increased, reduced or stopped. Once gunpowder is lit, it burns until it is finished.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "b73073b0-abd4-44ea-9d0c-b282709a5c2e",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A student blows up a balloon and lets it go without tying its mouth. The balloon shoots forwards, like a rocket. What pushes the balloon forwards?",
+      "choices": [
+        "The cooler air inside the balloon",
+        "The light falling on its surface",
+        "The magnetic field of the Earth",
+        "The air rushing out of its mouth"
+      ],
+      "answer": "D",
+      "explanation": "Air is forced out backwards and the balloon is pushed in the opposite direction. A rocket works in the same way.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "b73073b0-abd4-44ea-9d0c-b282709a5c2e",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Students test how the volume of air in a balloon rocket affects the distance it travels along a string. Which of the following must be kept the same?",
+      "choices": [
+        "The distance travelled each time",
+        "The volume of air in the balloon",
+        "The number of breaths blown in",
+        "The type of string and balloon"
+      ],
+      "answer": "D",
+      "explanation": "The volume of air is manipulated and the distance is the responding variable. Everything else, such as the string and the balloon, is kept constant.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "b73073b0-abd4-44ea-9d0c-b282709a5c2e",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Which animal moves in a way most similar to a rocket?",
+      "choices": [
+        "A bird that flaps its wings in the air",
+        "A snake that bends its body on sand",
+        "A squid that squirts water out behind it",
+        "A frog that floats on the surface of a pond"
+      ],
+      "answer": "C",
+      "explanation": "The squid forces water out backwards and is pushed forwards, just as a rocket forces out hot gases.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "540487e9-8270-4559-8921-0f718e373613",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Why can an ordinary aeroplane NOT be used to place a satellite in orbit?",
+      "choices": [
+        "Its body is painted in the wrong colour",
+        "Its pilot cannot see the satellite at night",
+        "Its wheels are too small for a runway",
+        "Its wings and engines need air to work"
+      ],
+      "answer": "D",
+      "explanation": "The wings need air for lift and the engines need oxygen from the air. There is almost no air at the height of an orbit.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "540487e9-8270-4559-8921-0f718e373613",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A rocket has a total mass of 600 tonnes at launch. The fuel and oxygen it carries have a mass of 540 tonnes.\n\nWhat percentage of the total mass is fuel and oxygen?",
+      "choices": [
+        "10%",
+        "60%",
+        "54%",
+        "90%"
+      ],
+      "answer": "D",
+      "explanation": "540 ÷ 600 × 100% = 90%. Most of the mass of a rocket at launch is fuel and oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "540487e9-8270-4559-8921-0f718e373613",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Students add three fins to the lower part of a water rocket. What is the purpose of the fins?",
+      "choices": [
+        "To make the air pressure inside higher",
+        "To increase the mass of the rocket",
+        "To store more water for the flight",
+        "To keep the rocket flying straight"
+      ],
+      "answer": "D",
+      "explanation": "Air flowing past the fins keeps the rocket pointing in one direction, so it does not tumble.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "540487e9-8270-4559-8921-0f718e373613",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "The table shows the results of a water rocket experiment.\n\n200 ml of water: 28 m\n400 ml of water: 47 m\n600 ml of water: 59 m\n800 ml of water: 41 m\n1 000 ml of water: 22 m\n\nWhat can be concluded?",
+      "choices": [
+        "The distance is not affected by the volume of water",
+        "The distance increases and then decreases as more water is used",
+        "The distance always increases as more water is used",
+        "The distance always decreases as more water is used"
+      ],
+      "answer": "B",
+      "explanation": "The rocket goes farther up to about 600 ml. With more water than that, it is heavier and has less compressed air.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "540487e9-8270-4559-8921-0f718e373613",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Which safety step is the most important when a water rocket is launched on a school field?",
+      "choices": [
+        "Pump in air until the plastic bottle bursts",
+        "Stand far behind the launcher during the launch",
+        "Lean over the bottle while pumping air into it",
+        "Point the rocket towards an open classroom door"
+      ],
+      "answer": "B",
+      "explanation": "The bottle leaves the launcher at high speed, so everyone must keep a safe distance and stay behind it.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "540487e9-8270-4559-8921-0f718e373613",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Why is the front end of a space rocket pointed?",
+      "choices": [
+        "To make a hole in the ozone layer",
+        "To reduce air resistance as it rises",
+        "To collect oxygen from the clouds",
+        "To catch more sunlight for power"
+      ],
+      "answer": "B",
+      "explanation": "The rocket passes through the atmosphere at high speed. A pointed, smooth shape lets the air flow past more easily.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "540487e9-8270-4559-8921-0f718e373613",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "The force from a rocket's engines stays about the same, but the rocket gains speed more and more quickly as it rises. Why?",
+      "choices": [
+        "The Moon pulls it as strongly as the Earth",
+        "Its fuel becomes heavier in the cold air",
+        "The air pushes harder on it from below",
+        "Its mass decreases as the fuel is burnt"
+      ],
+      "answer": "D",
+      "explanation": "The same force acting on a smaller mass gives a greater increase in speed.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "2a92954a-be4c-4898-9489-291ea4d0e6fd",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Before humans were sent into space, animals such as dogs were sent there. What was the main purpose?",
+      "choices": [
+        "To let the animals find food on other planets",
+        "To find out if living things can survive in space",
+        "To find out if there are other animals in space",
+        "To let the animals steer the spacecraft in orbit"
+      ],
+      "answer": "B",
+      "explanation": "The flights showed the effects of launch and microgravity on a living body before a human took the risk.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "2a92954a-be4c-4898-9489-291ea4d0e6fd",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Yuri Gagarin's flight in 1961 began at 9.07 a.m. and ended at 10.55 a.m. How long did it last?",
+      "choices": [
+        "2 hours 48 minutes",
+        "1 hour 28 minutes",
+        "48 minutes",
+        "1 hour 48 minutes"
+      ],
+      "answer": "D",
+      "explanation": "From 9.07 a.m. to 10.55 a.m. is 1 hour 48 minutes. In this time he orbited the Earth once.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "2a92954a-be4c-4898-9489-291ea4d0e6fd",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "In 1963 Valentina Tereshkova travelled into orbit in Vostok 6. Why is she remembered?",
+      "choices": [
+        "She was the first woman in space",
+        "She was the first person to use a telescope",
+        "She was the first person to live on Mars",
+        "She was the first person on the Moon"
+      ],
+      "answer": "A",
+      "explanation": "Valentina Tereshkova was the first woman to travel into space, two years after Yuri Gagarin.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "519b30f9-7772-4ab0-ade5-aa31e9e271aa",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Three astronauts flew in the Apollo 11 mission: Neil Armstrong, Buzz Aldrin and Michael Collins. Two of them walked on the Moon. What did Michael Collins do?",
+      "choices": [
+        "He stayed on the Earth to repair the rocket",
+        "He flew on alone to the surface of Mars",
+        "He landed on the far side of the Moon",
+        "He stayed in the spacecraft orbiting the Moon"
+      ],
+      "answer": "D",
+      "explanation": "Collins looked after the main spacecraft in orbit while Armstrong and Aldrin landed. All three then returned to the Earth.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "519b30f9-7772-4ab0-ade5-aa31e9e271aa",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "The Apollo astronauts brought rocks from the Moon back to the Earth. How did scientists use these rocks?",
+      "choices": [
+        "To study how the Moon was formed",
+        "To increase the gravity of the Earth",
+        "To produce a new fuel for rockets",
+        "To grow plants that need no sunlight"
+      ],
+      "answer": "A",
+      "explanation": "The age and composition of the rocks give information about the history of the Moon.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "519b30f9-7772-4ab0-ade5-aa31e9e271aa",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Two astronauts stand close together on the Moon, but they must use radios to talk to each other. Why?",
+      "choices": [
+        "The dust on the Moon makes a very loud noise",
+        "There is no air to carry sound between them",
+        "The sunlight on the Moon destroys sound waves",
+        "The gravity of the Moon pulls sound downwards"
+      ],
+      "answer": "B",
+      "explanation": "Sound needs a medium to travel. Radio waves can travel through a vacuum.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "519b30f9-7772-4ab0-ade5-aa31e9e271aa",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "The gravitational pull of the Moon is about one-sixth of that of the Earth. A student can jump to a height of 0.4 m on the Earth.\n\nWith the same effort, about how high could the student jump on the Moon?",
+      "choices": [
+        "6.4 m",
+        "2.4 m",
+        "0.07 m",
+        "0.4 m"
+      ],
+      "answer": "B",
+      "explanation": "With one-sixth of the pull, the same jump reaches about 6 times the height: 0.4 × 6 = 2.4 m.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "519b30f9-7772-4ab0-ade5-aa31e9e271aa",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "The spacecraft that landed on the Moon used engines to slow down, not a parachute. Why?",
+      "choices": [
+        "A parachute is too heavy on the Moon",
+        "A parachute is pulled up by the Earth",
+        "A parachute needs air to work",
+        "A parachute burns in moonlight"
+      ],
+      "answer": "C",
+      "explanation": "A parachute slows an object by air resistance. The Moon has no atmosphere, so there is no air resistance.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "2a92954a-be4c-4898-9489-291ea4d0e6fd",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "The first Malaysian astronaut was launched on 10 October 2007 and returned to the Earth on 21 October 2007. About how many days did he spend in space?",
+      "choices": [
+        "31 days",
+        "21 days",
+        "11 days",
+        "5 days"
+      ],
+      "answer": "C",
+      "explanation": "From 10 October to 21 October is 11 days.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "2a92954a-be4c-4898-9489-291ea4d0e6fd",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "The first Malaysian astronaut studied cells and the growth of protein crystals in space. Why were these experiments done in space and not on the Earth?",
+      "choices": [
+        "To keep them away from all forms of energy",
+        "To let them grow in much stronger gravity",
+        "To let them grow in air that has more oxygen",
+        "To find out how they behave in microgravity"
+      ],
+      "answer": "D",
+      "explanation": "Objects in an orbiting space station are in microgravity, a condition that cannot be kept up for long on the Earth.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "2a92954a-be4c-4898-9489-291ea4d0e6fd",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "How did a space shuttle land when it returned to the Earth?",
+      "choices": [
+        "It dropped onto snow without any wings",
+        "It landed upside down in a deep lake",
+        "It was caught by a large flying aircraft",
+        "It glided down and landed on a runway"
+      ],
+      "answer": "D",
+      "explanation": "The space shuttle had wings and landed on a runway like a glider, so it could be used again.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "2a92954a-be4c-4898-9489-291ea4d0e6fd",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Why is waste water on a space station cleaned and used again?",
+      "choices": [
+        "Bringing water from the Earth is very costly",
+        "Astronauts do not need to drink water in space",
+        "Used water becomes too heavy to be stored",
+        "Clean water from the Earth turns acidic in space"
+      ],
+      "answer": "A",
+      "explanation": "Every kilogram sent into orbit needs a lot of rocket fuel, so water is recycled as much as possible.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "2a92954a-be4c-4898-9489-291ea4d0e6fd",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Bread and biscuits that break into crumbs are not suitable as food on a space station. Why?",
+      "choices": [
+        "The crumbs become heavier and break the floor",
+        "The crumbs use up the oxygen in the space station",
+        "The crumbs float around and may enter equipment",
+        "The crumbs become as hard as rock in the cabin"
+      ],
+      "answer": "C",
+      "explanation": "In microgravity crumbs do not settle on the floor. They may get into instruments or into the eyes and lungs of the astronauts.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "2a92954a-be4c-4898-9489-291ea4d0e6fd",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "On a space station, astronauts sleep in sleeping bags that are fastened to the wall. Why?",
+      "choices": [
+        "To help them see the Moon while asleep",
+        "To stop them from becoming too heavy at night",
+        "To help them breathe in air from outside",
+        "To stop them from floating around while asleep"
+      ],
+      "answer": "D",
+      "explanation": "In microgravity a sleeping person would drift about and could hit something.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "2a92954a-be4c-4898-9489-291ea4d0e6fd",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "An astronaut squeezes some water out of a bag on a space station. What does the water do?",
+      "choices": [
+        "It floats as a round drop",
+        "It falls quickly to the floor",
+        "It becomes a gas at once",
+        "It rises and sticks to the ceiling"
+      ],
+      "answer": "A",
+      "explanation": "In microgravity the water does not fall. The attraction between its particles pulls it into a ball.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "2a92954a-be4c-4898-9489-291ea4d0e6fd",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Scientists grow vegetables on a space station. How would this help astronauts on a very long journey?",
+      "choices": [
+        "The plants supply fresh food and oxygen",
+        "The plants increase the gravity in the cabin",
+        "The plants block all signals from the Earth",
+        "The plants supply fuel and new spacesuits"
+      ],
+      "answer": "A",
+      "explanation": "Plants can be eaten, and during photosynthesis they take in carbon dioxide and give out oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "2a92954a-be4c-4898-9489-291ea4d0e6fd",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "The International Space Station was built and is run by many countries together. What is one benefit of this cooperation?",
+      "choices": [
+        "The astronauts do not need any training",
+        "The station needs no supplies from the Earth",
+        "The cost and knowledge are shared",
+        "The station can land in every country"
+      ],
+      "answer": "C",
+      "explanation": "A space station is too costly for most countries to build alone. Working together spreads the cost and brings in many experts.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "519b30f9-7772-4ab0-ade5-aa31e9e271aa",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "The following are possible functions of a spacesuit worn during a spacewalk.\n\nI Supplies oxygen for breathing\nII Keeps the body at a suitable temperature\nIII Increases the pull of the Earth on the body\nIV Protects the body from tiny fast particles\n\nWhich are correct?",
+      "choices": [
+        "II, III and IV",
+        "I, II and IV",
+        "I, II and III",
+        "I, III and IV"
+      ],
+      "answer": "B",
+      "explanation": "A spacesuit supplies oxygen, controls temperature and pressure, and shields the body. It cannot change gravity.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "519b30f9-7772-4ab0-ade5-aa31e9e271aa",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Why is the outer layer of a spacesuit used for spacewalks usually white?",
+      "choices": [
+        "White reflects most of the heat from the Sun",
+        "White absorbs most of the heat from the Sun",
+        "White gives out light when there is no Sun",
+        "White makes the spacesuit much lighter"
+      ],
+      "answer": "A",
+      "explanation": "White surfaces are good reflectors of heat, so the astronaut does not become too hot in direct sunlight.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "f7e67efd-4448-4e78-b725-487fed28973b",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Which type of satellite is matched correctly with its use?",
+      "choices": [
+        "Weather satellite: sending telephone calls overseas",
+        "Navigation satellite: taking pictures of clouds",
+        "Communication satellite: finding the position of a ship",
+        "Astronomical satellite: observing stars and galaxies"
+      ],
+      "answer": "D",
+      "explanation": "Weather satellites observe clouds, navigation satellites are used to find positions, and communication satellites carry calls and broadcasts.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "f7e67efd-4448-4e78-b725-487fed28973b",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A school deep in the interior of Sarawak has no cables or telephone towers nearby. Why can it still have internet access by satellite?",
+      "choices": [
+        "The satellite sends signals directly to a dish at the school",
+        "The satellite is tied to the school by a very long cable",
+        "The satellite lands at the school to deliver the data",
+        "The satellite sends sound through the ground to the school"
+      ],
+      "answer": "A",
+      "explanation": "Radio signals travel between the satellite and the dish, so no cables or towers are needed on the ground.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "f7e67efd-4448-4e78-b725-487fed28973b",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "How can satellites help to strengthen the defence of a country?",
+      "choices": [
+        "They detect ships that enter its waters without permission",
+        "They stop other countries from using the oceans",
+        "They train soldiers to live without food or water",
+        "They build walls along the borders of the country"
+      ],
+      "answer": "A",
+      "explanation": "Images from satellites let a country watch a large area of its land and sea.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "f7e67efd-4448-4e78-b725-487fed28973b",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A satellite travels 42 000 km in one orbit around the Earth and takes 1.5 hours. What is its average speed?",
+      "choices": [
+        "28 000 km per hour",
+        "63 000 km per hour",
+        "2 800 km per hour",
+        "42 000 km per hour"
+      ],
+      "answer": "A",
+      "explanation": "Speed = distance ÷ time = 42 000 ÷ 1.5 = 28 000 km per hour.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "f7e67efd-4448-4e78-b725-487fed28973b",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A television signal is sent up to a satellite 36 000 km above the Earth and then sent back down. Radio waves travel at 300 000 km per second.\n\nHow long does the signal take for the whole journey?",
+      "choices": [
+        "8.3 s",
+        "0.24 s",
+        "0.12 s",
+        "2.4 s"
+      ],
+      "answer": "B",
+      "explanation": "Total distance = 2 × 36 000 = 72 000 km. Time = 72 000 ÷ 300 000 = 0.24 s.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "79960132-190e-4cc4-a729-dd8f2560a774",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Three Malaysian satellites are listed.\n\nK: RazakSAT\nL: MEASAT-1\nM: TiungSAT-1\n\nWhat is the correct order of launch, from the earliest to the latest?",
+      "choices": [
+        "L, M, K",
+        "K, M, L",
+        "L, K, M",
+        "M, L, K"
+      ],
+      "answer": "A",
+      "explanation": "MEASAT-1 was launched in 1996, TiungSAT-1 in 2000 and RazakSAT in 2009.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "79960132-190e-4cc4-a729-dd8f2560a774",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "TiungSAT-1 was a microsatellite with a mass of only about 50 kg. What is one advantage of such a small satellite?",
+      "choices": [
+        "It can carry astronauts",
+        "It costs less to launch",
+        "It can land on the Moon",
+        "It does not need a rocket"
+      ],
+      "answer": "B",
+      "explanation": "A rocket needs less fuel to carry a smaller mass, and several small satellites can share one rocket.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "540487e9-8270-4559-8921-0f718e373613",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A satellite passes through the shadow of the Earth for part of every orbit. How does it still get electrical energy during this time?",
+      "choices": [
+        "From sunlight that passes through the Earth",
+        "From power cables joined to the ground",
+        "From batteries charged by its solar cells",
+        "From wind that turns its solar panels"
+      ],
+      "answer": "C",
+      "explanation": "The solar cells charge the batteries in sunlight. The batteries supply the energy when the satellite is in shadow.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "540487e9-8270-4559-8921-0f718e373613",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Even a small piece of space debris, such as a loose screw, can badly damage a satellite. Why?",
+      "choices": [
+        "It is much hotter than the Sun",
+        "It moves at a very high speed",
+        "It is made of radioactive metal",
+        "It sends out strong radio signals"
+      ],
+      "answer": "B",
+      "explanation": "Debris in orbit moves at several kilometres per second, so even a small piece hits with a lot of energy.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "540487e9-8270-4559-8921-0f718e373613",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Which step helps to reduce the amount of space debris around the Earth?",
+      "choices": [
+        "Painting old satellites black so they cannot be seen",
+        "Launching a new satellite beside every old satellite",
+        "Breaking old satellites into many pieces while in orbit",
+        "Bringing old satellites down to burn up in the atmosphere"
+      ],
+      "answer": "D",
+      "explanation": "An old satellite that is guided into the atmosphere burns up. Breaking it up in orbit only makes more debris.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "540487e9-8270-4559-8921-0f718e373613",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "The Earth's gravity pulls on a satellite in orbit. Why does the satellite not fall straight down to the ground?",
+      "choices": [
+        "It is also moving forwards at a very high speed",
+        "It is pushed upwards by the clouds underneath it",
+        "It is lighter than the air that is found around it",
+        "It is held up by the light coming from the Sun"
+      ],
+      "answer": "A",
+      "explanation": "The satellite is always falling towards the Earth, but its high forward speed carries it around the Earth instead.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "79960132-190e-4cc4-a729-dd8f2560a774",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Remote sensing images show the area covered by forest in a district.\n\nYear 2000: 640 km²\nYear 2010: 560 km²\nYear 2020: 480 km²\n\nWhat can be concluded from the data?",
+      "choices": [
+        "The forest area did not change in the 20 years",
+        "The forest area became smaller by 80 km² every 10 years",
+        "The forest area became smaller by 160 km² every 10 years",
+        "The forest area became larger by 80 km² every 10 years"
+      ],
+      "answer": "B",
+      "explanation": "640 − 560 = 80 km² and 560 − 480 = 80 km². Images taken over many years help the authorities to monitor forests.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "79960132-190e-4cc4-a729-dd8f2560a774",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Images of Malaysia taken with visible light from a satellite are often incomplete. What is the most common reason?",
+      "choices": [
+        "The satellite is too near the Sun",
+        "The land gives out no gravity",
+        "The rivers move too quickly",
+        "Clouds cover the land below"
+      ],
+      "answer": "D",
+      "explanation": "Visible light cannot pass through thick clouds, and the sky over a tropical country is often cloudy.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "79960132-190e-4cc4-a729-dd8f2560a774",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A satellite detects forest fires even at night. Which type of radiation given out by the fires does its sensor detect best?",
+      "choices": [
+        "Sound waves",
+        "Seismic waves",
+        "Gamma rays",
+        "Infrared radiation"
+      ],
+      "answer": "D",
+      "explanation": "Hot objects give out strong infrared (heat) radiation, which can be detected in the dark.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "79960132-190e-4cc4-a729-dd8f2560a774",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Satellites measure the temperature of the sea surface and the amount of tiny green plankton in the water. Which group benefits most directly from this information?",
+      "choices": [
+        "Doctors looking for a new medicine",
+        "Fishermen looking for good fishing areas",
+        "Miners digging for tin under the ground",
+        "Drivers looking for a place to park"
+      ],
+      "answer": "B",
+      "explanation": "Plankton is food for fish, so areas with a lot of plankton and a suitable temperature are likely to have many fish.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "79960132-190e-4cc4-a729-dd8f2560a774",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A hill town often has landslides. Which information from remote sensing images helps most in finding areas at risk?",
+      "choices": [
+        "The names of the people who own the houses",
+        "Steep slopes where the trees have been cleared",
+        "The brightest stars seen above the hills at night",
+        "The number of students in each of the schools"
+      ],
+      "answer": "B",
+      "explanation": "Bare, steep slopes are more likely to slide after heavy rain, so people there can be warned early.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "79960132-190e-4cc4-a729-dd8f2560a774",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Which of the following is an example of remote sensing?",
+      "choices": [
+        "A student measures the height of a plant with a ruler",
+        "A farmer digs up soil and tests its pH in a dish",
+        "A drone takes images of a paddy field from the air",
+        "A nurse places a thermometer under a patient's tongue"
+      ],
+      "answer": "C",
+      "explanation": "Remote sensing collects information about an area from a distance, without touching it.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "79960132-190e-4cc4-a729-dd8f2560a774",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "The steps in remote sensing are given below.\n\nP: The sensor on the satellite detects the radiation\nQ: The data are processed into an image\nR: Sunlight is reflected by the surface of the Earth\nS: The data are sent to a ground station\n\nWhat is the correct order?",
+      "choices": [
+        "R, S, P, Q",
+        "P, R, Q, S",
+        "R, P, S, Q",
+        "S, Q, R, P"
+      ],
+      "answer": "C",
+      "explanation": "Reflected radiation is detected by the sensor, the data are sent to the ground station, and then they are processed into an image.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "79960132-190e-4cc4-a729-dd8f2560a774",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A town planner has to choose a place for a new housing area. How can remote sensing images help her?",
+      "choices": [
+        "They show the price of each house that will be built",
+        "They show the land, rivers and roads over a wide area",
+        "They show the names of all the families who will move in",
+        "They show the weather on each day of the next ten years"
+      ],
+      "answer": "B",
+      "explanation": "The images show how the land is used now, so unsuitable places such as flood areas can be avoided.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "5225af76-abdd-4ecf-b21e-b1aa9004947b",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "What is the main difference between a lander and a rover on the surface of a planet?",
+      "choices": [
+        "A rover can move from place to place",
+        "A rover cannot send any data back",
+        "A lander does not touch the surface",
+        "A lander can carry a crew of astronauts"
+      ],
+      "answer": "A",
+      "explanation": "A lander stays where it lands. A rover has wheels, so it can explore a larger area.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "fa90a355-e725-47c1-98a9-b77fa3568b34",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Why can a petrol engine NOT be used to drive a rover on Mars?",
+      "choices": [
+        "There is not enough oxygen to burn the petrol",
+        "There is no ground for the wheels to move on",
+        "There is too much gravity for the wheels to turn",
+        "There is too much rain on the surface of Mars"
+      ],
+      "answer": "A",
+      "explanation": "Petrol needs oxygen to burn. The thin atmosphere of Mars is mostly carbon dioxide, so rovers use electrical energy.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "fa90a355-e725-47c1-98a9-b77fa3568b34",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A radio signal takes about 12 minutes to travel from the Earth to Mars. How does this affect the way a Mars rover is controlled?",
+      "choices": [
+        "The rover must be able to avoid obstacles by itself",
+        "The rover must carry a driver to press the buttons",
+        "The rover must return to the Earth for each command",
+        "The rover must be steered live like a remote control car"
+      ],
+      "answer": "A",
+      "explanation": "The driver would see an obstacle 12 minutes late and the command would take another 12 minutes. The rover must make some decisions itself.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "fa90a355-e725-47c1-98a9-b77fa3568b34",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "The surface of Mars is covered with sand, stones and slopes. Which design is the most suitable for a rover?",
+      "choices": [
+        "A smooth flat base that slides along the ground",
+        "Two thin wheels placed one behind the other",
+        "A sail that is pushed by water from the rivers",
+        "Six wide wheels that can move up and down separately"
+      ],
+      "answer": "D",
+      "explanation": "Wide wheels do not sink easily into sand, and separate movement keeps the rover steady on rough ground.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "5225af76-abdd-4ecf-b21e-b1aa9004947b",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Which space probe was sent to study the planet Saturn, its rings and its moons?",
+      "choices": [
+        "RazakSAT",
+        "Cassini",
+        "Curiosity",
+        "Sputnik 1"
+      ],
+      "answer": "B",
+      "explanation": "Cassini orbited Saturn for 13 years. Curiosity is a Mars rover, while Sputnik 1 and RazakSAT were satellites of the Earth.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "f8aa360f-bbbc-4fec-9a8c-fc5f8a4006d5",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A space probe travels away from the Sun at 17 km per second. About how far does it travel in one day?",
+      "choices": [
+        "About 1 500 km",
+        "About 150 million km",
+        "About 61 000 km",
+        "About 1.5 million km"
+      ],
+      "answer": "D",
+      "explanation": "One day = 86 400 s. Distance = 17 × 86 400 = 1 468 800 km, or about 1.5 million km.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "5225af76-abdd-4ecf-b21e-b1aa9004947b",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Space probes that landed on Venus stopped working after an hour or two. What is the most likely reason?",
+      "choices": [
+        "The surface is covered by deep oceans of clean water",
+        "The surface is so far from the Sun that it is always dark",
+        "The surface is extremely cold and there is no atmosphere",
+        "The surface is extremely hot and the pressure is very high"
+      ],
+      "answer": "D",
+      "explanation": "The surface of Venus is about 460 °C and its thick atmosphere presses with a very high pressure.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "fa90a355-e725-47c1-98a9-b77fa3568b34",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Before a space probe is sent to land on Mars, its parts are carefully cleaned to kill microorganisms. Why?",
+      "choices": [
+        "To stop the probe from rusting on the Earth",
+        "To make the probe easier to see from the Earth",
+        "To make the probe lighter during the launch",
+        "To avoid carrying life from the Earth to Mars"
+      ],
+      "answer": "D",
+      "explanation": "Microorganisms from the Earth could make scientists think that they had found life on Mars.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "89faa89b-3211-468a-a5b1-f599e86e0df2",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A space probe is designed to fly very close to the Sun and collect data there. Which part is the most important for its safety?",
+      "choices": [
+        "A shield that protects it from strong heat",
+        "A cabin with seats and a supply of oxygen",
+        "A large parachute for a landing on the Sun",
+        "A set of wide wheels with deep patterns"
+      ],
+      "answer": "A",
+      "explanation": "The probe faces very strong heat near the Sun, so its instruments must be kept behind a heat shield.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "fa90a355-e725-47c1-98a9-b77fa3568b34",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A Mars rover is powered by solar panels. The electrical energy it produces each day is recorded.\n\nMonth 1: 900 units\nMonth 4: 700 units\nMonth 8: 450 units\n\nThe amount of sunlight stayed almost the same. What is the most likely cause of the drop?",
+      "choices": [
+        "Dust has collected on the solar panels",
+        "Rain has washed the solar panels clean",
+        "The rover has moved nearer to the Sun",
+        "The rover has used up all of its petrol"
+      ],
+      "answer": "A",
+      "explanation": "Dust storms are common on Mars. A layer of dust stops sunlight from reaching the solar cells.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "89faa89b-3211-468a-a5b1-f599e86e0df2",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Scientists want to test the soil at several places on the surface of Mars. Which is the most suitable to send?",
+      "choices": [
+        "A communication satellite",
+        "A larger telescope on a mountain",
+        "A weather satellite",
+        "A rover with instruments"
+      ],
+      "answer": "D",
+      "explanation": "A rover can move to different places, take samples and test them. The others can only observe from far away.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "fc045a7c-5629-4121-a81a-391105c70eef",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Which type of telescope uses a large convex lens to collect light from distant objects?",
+      "choices": [
+        "Radio telescope",
+        "Reflecting telescope",
+        "X-ray telescope",
+        "Refracting telescope"
+      ],
+      "answer": "D",
+      "explanation": "A refracting telescope refracts light with lenses. A reflecting telescope collects light with a curved mirror.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "fc045a7c-5629-4121-a81a-391105c70eef",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Why are radio telescopes usually built far away from towns?",
+      "choices": [
+        "To let the people in the towns sleep in the daytime",
+        "To avoid the heat that is given out by the buildings",
+        "To avoid radio signals from phones and other devices",
+        "To be nearer to the stars that give out radio waves"
+      ],
+      "answer": "C",
+      "explanation": "Radio waves from space are very weak, so signals from phones, radios and machines can easily hide them.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "fc045a7c-5629-4121-a81a-391105c70eef",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Telescope X has a mirror 2 m in diameter. Telescope Y has a mirror 4 m in diameter. How much more light can Y collect than X in the same time?",
+      "choices": [
+        "2 times as much",
+        "4 times as much",
+        "8 times as much",
+        "The same amount"
+      ],
+      "answer": "B",
+      "explanation": "The light collected depends on the area of the mirror. Doubling the diameter makes the area 2 × 2 = 4 times as large.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "fc045a7c-5629-4121-a81a-391105c70eef",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "What is one disadvantage of a space telescope compared with a telescope on the ground?",
+      "choices": [
+        "It is very difficult to repair",
+        "It is often covered by rain clouds",
+        "It can only be used in the daytime",
+        "Its images are blurred by the air"
+      ],
+      "answer": "A",
+      "explanation": "A space telescope gives clear images, but it is very costly and hard to reach if something breaks.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "fc045a7c-5629-4121-a81a-391105c70eef",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "In Galileo's time, people believed that the Moon was perfectly smooth. What did Galileo see through his telescope that showed this was wrong?",
+      "choices": [
+        "Rings of ice around the Moon",
+        "Rivers and forests on the Moon",
+        "Mountains and craters on the Moon",
+        "Clouds and rain above the Moon"
+      ],
+      "answer": "C",
+      "explanation": "The shadows he saw showed that the surface of the Moon has mountains and craters.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "fc045a7c-5629-4121-a81a-391105c70eef",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "The National Observatory in Langkawi is near the equator. What is an advantage of this position for astronomers?",
+      "choices": [
+        "Stars can be seen at noon because the sky is darker there",
+        "Stars are much nearer to the Earth above the equator",
+        "Stars of both the northern and southern skies can be seen",
+        "Stars can be seen clearly through clouds and heavy rain"
+      ],
+      "answer": "C",
+      "explanation": "From a place near the equator, almost all parts of the sky come into view during a year.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "fc045a7c-5629-4121-a81a-391105c70eef",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "A student counts the stars she can see with her naked eye on two clear, moonless nights.\n\nIn a city: 35 stars\nIn a village far from the city: 900 stars\n\nWhat is the best explanation?",
+      "choices": [
+        "The village is much nearer to the stars",
+        "The city has a stronger pull on starlight",
+        "Bright city lights hide the faint stars",
+        "The stars give out more light in villages"
+      ],
+      "answer": "C",
+      "explanation": "City lights brighten the sky, so faint stars cannot be seen. This is called light pollution.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "fc045a7c-5629-4121-a81a-391105c70eef",
+      "topic": "10.2 Development and Technology in Space Exploration",
+      "question": "Light from a star takes 100 years to reach the Earth. What does an astronomer see when she looks at this star through a telescope tonight?",
+      "choices": [
+        "The star as it is at this moment",
+        "The star as it was when it was formed",
+        "The star as it will be in 100 years",
+        "The star as it was 100 years ago"
+      ],
+      "answer": "D",
+      "explanation": "The light that enters the telescope tonight left the star 100 years ago.",
+      "diagram": false
     }
   ]
 }
