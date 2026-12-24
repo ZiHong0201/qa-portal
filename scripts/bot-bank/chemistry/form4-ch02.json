@@ -2191,6 +2191,816 @@
       "answer": "B",
       "explanation": "75.0% : 25.0% = 3 : 1.",
       "diagram": true
+    },
+    {
+      "id": "147",
+      "source": "429da147-b9cc-40ab-878b-53ece70ebc90",
+      "topic": "2.1 Basic Concepts of Matter",
+      "question": "Ice crystals form inside a freezer when water vapour in the air changes directly into a solid. What is this change of state called?",
+      "choices": [
+        "Freezing",
+        "Deposition",
+        "Condensation",
+        "Sublimation"
+      ],
+      "answer": "B",
+      "explanation": "Deposition is the change from gas directly to solid. Sublimation is the opposite change, from solid directly to gas.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "744c0e2c-8425-4cea-b5fa-38f5418587cb",
+      "topic": "2.1 Basic Concepts of Matter",
+      "question": "20 g of ice is sealed in a plastic bag and left until it has melted completely. What is the mass of the water in the bag?",
+      "choices": [
+        "Exactly 20 g",
+        "Slightly more than 20 g",
+        "Exactly 10 g",
+        "Slightly less than 20 g"
+      ],
+      "answer": "A",
+      "explanation": "Melting only changes how the particles are arranged and move. No particles are added or lost, so the mass stays at 20 g.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "96c704c5-7064-44c7-9635-1ec920402a3f",
+      "topic": "2.1 Basic Concepts of Matter",
+      "question": "The melting and boiling points of four substances are:\nW: −7 °C and 59 °C\nX: 17 °C and 118 °C\nY: −39 °C and 357 °C\nZ: 80 °C and 218 °C\nWhich substance is a liquid over the widest range of temperature?",
+      "choices": [
+        "W",
+        "X",
+        "Z",
+        "Y"
+      ],
+      "answer": "D",
+      "explanation": "A substance is a liquid between its melting and boiling points. The ranges are W 66 °C, X 101 °C, Y 396 °C and Z 138 °C, so Y has the widest.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "81a9df7f-7283-4b87-a212-86b4aafbb4f5",
+      "topic": "2.1 Basic Concepts of Matter",
+      "question": "Liquid naphthalene freezes at 80 °C. A student cools it without stirring. The temperature drops to 77 °C and then rises to 80 °C, where it stays constant for a few minutes. What caused the drop below 80 °C?",
+      "choices": [
+        "Diffusion",
+        "Evaporation",
+        "Sublimation",
+        "Supercooling"
+      ],
+      "answer": "D",
+      "explanation": "Supercooling happens when a liquid cools below its freezing point without turning solid. Stirring the liquid continuously prevents it.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "cd36c1df-0d72-4267-bdd4-2834dad58c4b",
+      "topic": "2.1 Basic Concepts of Matter",
+      "question": "Four samples contain water particles: ice at −5 °C, water at 25 °C, water at 80 °C and steam at 120 °C. In which sample do the particles have the lowest average kinetic energy?",
+      "choices": [
+        "Water at 80 °C",
+        "Steam at 120 °C",
+        "Water at 25 °C",
+        "Ice at −5 °C"
+      ],
+      "answer": "D",
+      "explanation": "The lower the temperature, the lower the average kinetic energy of the particles.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "752a11da-143b-4137-8587-f82e05f79e18",
+      "topic": "2.1 Basic Concepts of Matter",
+      "question": "Which element is made up of molecules?",
+      "choices": [
+        "Neon",
+        "Sodium",
+        "Nitrogen",
+        "Iron"
+      ],
+      "answer": "C",
+      "explanation": "Nitrogen exists as N₂ molecules. Sodium, iron and neon are made up of atoms.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "81a9df7f-7283-4b87-a212-86b4aafbb4f5",
+      "topic": "2.1 Basic Concepts of Matter",
+      "question": "A student heats solid naphthalene in a water bath and records its temperature every 30 seconds until it has melted. What is the responding variable in this experiment?",
+      "choices": [
+        "Time taken for the heating",
+        "Type of substance that is used",
+        "Temperature of the naphthalene",
+        "Size of the boiling tube used"
+      ],
+      "answer": "C",
+      "explanation": "The temperature is what is measured as time changes, so it is the responding variable. Time is the manipulated variable.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "429da147-b9cc-40ab-878b-53ece70ebc90",
+      "topic": "2.1 Basic Concepts of Matter",
+      "question": "The diagram shows naphthalene cooling in a boiling tube. Why is the bulb of the thermometer dipped in the naphthalene?",
+      "choices": [
+        "To heat the naphthalene evenly as it is cooling",
+        "To stop the naphthalene from changing into a gas",
+        "To measure the temperature of the naphthalene itself",
+        "To measure the temperature of the air in the flask"
+      ],
+      "answer": "C",
+      "explanation": "The bulb is the part that senses temperature, so it must be in the substance being studied.",
+      "diagram": true
+    },
+    {
+      "id": "155",
+      "source": "429da147-b9cc-40ab-878b-53ece70ebc90",
+      "topic": "2.1 Basic Concepts of Matter",
+      "question": "The diagram shows naphthalene cooling in a boiling tube. In which direction does heat flow while the liquid naphthalene freezes?",
+      "choices": [
+        "From the conical flask to the naphthalene",
+        "From the surrounding air to the naphthalene",
+        "From the naphthalene to the surrounding air",
+        "No heat flows because the temperature is constant"
+      ],
+      "answer": "C",
+      "explanation": "Heat is released to the surroundings during freezing. The temperature stays constant because this loss is balanced by the heat released as the particles attract one another to form a solid.",
+      "diagram": true
+    },
+    {
+      "id": "156",
+      "source": "744c0e2c-8425-4cea-b5fa-38f5418587cb",
+      "topic": "2.1 Basic Concepts of Matter",
+      "question": "Equal crystals of potassium manganate(VII) are placed in a beaker of cold water and a beaker of hot water. The purple colour spreads faster in the hot water. Why?",
+      "choices": [
+        "There are more dye particles in the hot water",
+        "The particles become larger in size in hot water",
+        "There are no spaces between particles in hot water",
+        "The particles have more kinetic energy in hot water"
+      ],
+      "answer": "D",
+      "explanation": "At a higher temperature the particles have more kinetic energy and move faster, so diffusion is faster.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "96c704c5-7064-44c7-9635-1ec920402a3f",
+      "topic": "2.1 Basic Concepts of Matter",
+      "question": "Wet clothes on a line dry at 32 °C, although water boils at 100 °C. Which statement explains this?",
+      "choices": [
+        "The water particles turn into a solid first and then change to a gas",
+        "Some particles at the water surface gain enough energy to escape as gas",
+        "All the water particles are boiling at a temperature lower than 100 °C",
+        "The water particles break down into hydrogen gas and oxygen gas"
+      ],
+      "answer": "B",
+      "explanation": "This is evaporation. It takes place at the surface of a liquid at any temperature below the boiling point.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "a6a9cd22-7aa6-4cce-bb70-db7263db4509",
+      "topic": "2.1 Basic Concepts of Matter",
+      "question": "A pure green solid is heated strongly. It breaks down into a black solid and a colourless gas. What can be concluded about the green solid?",
+      "choices": [
+        "It is a noble gas",
+        "It is a compound",
+        "It is an element",
+        "It is made up of one type of atom"
+      ],
+      "answer": "B",
+      "explanation": "An element cannot be broken down into simpler substances. The green solid breaks down into two different substances, so it is a compound.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "8566a6a7-9393-4efb-9a76-25d4022b5791",
+      "topic": "2.1 Basic Concepts of Matter",
+      "question": "A pure substance has a melting point of 45 °C and a boiling point of 150 °C. It is heated from 20 °C to 200 °C. How many horizontal parts does its heating curve have?",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "answer": "A",
+      "explanation": "The temperature stays constant once during melting (45 °C) and once during boiling (150 °C), giving two horizontal parts.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "bfa95544-6b6f-47fb-a3ba-29bb09764eaa",
+      "topic": "2.2 The Development of the Atomic Model",
+      "question": "Dalton stated that all atoms of the same element are identical. Which later discovery showed that this is not always true?",
+      "choices": [
+        "The existence of compounds",
+        "The existence of isotopes",
+        "The existence of molecules",
+        "The existence of ions"
+      ],
+      "answer": "B",
+      "explanation": "Isotopes are atoms of the same element with different numbers of neutrons, so their atoms are not all identical.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "ddd1db9f-36b9-4ef6-a3fd-f8e2e2ae0051",
+      "topic": "2.2 The Development of the Atomic Model",
+      "question": "In Rutherford's experiment, positively charged alpha particles were fired at a very thin sheet of gold. Most of them passed straight through. What does this show?",
+      "choices": [
+        "Most of an atom is solid matter",
+        "Most of an atom is empty space",
+        "Gold atoms have no electrons",
+        "All gold atoms carry a charge"
+      ],
+      "answer": "B",
+      "explanation": "If atoms were solid throughout, the particles would have been stopped. Passing straight through shows that most of the atom is empty space.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "ddd1db9f-36b9-4ef6-a3fd-f8e2e2ae0051",
+      "topic": "2.2 The Development of the Atomic Model",
+      "question": "When positively charged alpha particles were fired at thin gold foil, a very small number bounced back. What did Rutherford conclude from this?",
+      "choices": [
+        "An atom has a small nucleus with a positive charge",
+        "An atom has neutrons that repel the alpha particles",
+        "An atom has a large nucleus with a negative charge",
+        "An atom has electrons that move in fixed shells"
+      ],
+      "answer": "A",
+      "explanation": "Only a small, dense and positively charged part could repel a few alpha particles straight back. This part is the nucleus.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "ddd1db9f-36b9-4ef6-a3fd-f8e2e2ae0051",
+      "topic": "2.2 The Development of the Atomic Model",
+      "question": "Which feature is found in both the Rutherford model and the Bohr model of the atom?",
+      "choices": [
+        "A positively charged nucleus at the centre",
+        "Electrons that move in fixed electron shells",
+        "Electrons embedded in a positive sphere",
+        "Neutrons and protons inside the nucleus"
+      ],
+      "answer": "A",
+      "explanation": "Both models have a central nucleus with positive charge. Fixed shells were added by Bohr, and the neutron was discovered later by Chadwick.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "bfa95544-6b6f-47fb-a3ba-29bb09764eaa",
+      "topic": "2.2 The Development of the Atomic Model",
+      "question": "A student uses solid marbles to represent atoms. The marbles have no smaller parts inside them. Whose atomic model does this match best?",
+      "choices": [
+        "J. J. Thomson",
+        "Niels Bohr",
+        "John Dalton",
+        "Ernest Rutherford"
+      ],
+      "answer": "C",
+      "explanation": "Dalton pictured the atom as a tiny solid ball that cannot be divided.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "ddd1db9f-36b9-4ef6-a3fd-f8e2e2ae0051",
+      "topic": "2.2 The Development of the Atomic Model",
+      "question": "A helium nucleus has a charge of +2, but its relative mass is 4 and not 2. The discovery of which particle explained the extra mass?",
+      "choices": [
+        "Neutron",
+        "Proton",
+        "Molecule",
+        "Electron"
+      ],
+      "answer": "A",
+      "explanation": "Two protons give the charge of +2 and a relative mass of 2. The other mass comes from two neutrons, which have mass but no charge.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "8af1edba-e241-4f1d-949d-09487354dbf8",
+      "topic": "2.2 The Development of the Atomic Model",
+      "question": "Which two scientists proposed atomic models that did not have a nucleus?",
+      "choices": [
+        "Thomson and Rutherford",
+        "Dalton and Bohr",
+        "Dalton and Thomson",
+        "Rutherford and Bohr"
+      ],
+      "answer": "C",
+      "explanation": "Dalton's atom was a solid ball and Thomson's was a positive sphere with electrons in it. The nucleus first appeared in Rutherford's model.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "8af1edba-e241-4f1d-949d-09487354dbf8",
+      "topic": "2.2 The Development of the Atomic Model",
+      "question": "The diagram shows a model of an atom. The atom in this model is neutral. What is its overall charge after it loses one of its electrons?",
+      "choices": [
+        "+1",
+        "−1",
+        "0",
+        "+2"
+      ],
+      "answer": "A",
+      "explanation": "A neutral atom has equal positive and negative charge. Losing one electron leaves one extra positive charge, so the overall charge is +1.",
+      "diagram": true
+    },
+    {
+      "id": "168",
+      "source": "ddd1db9f-36b9-4ef6-a3fd-f8e2e2ae0051",
+      "topic": "2.2 The Development of the Atomic Model",
+      "question": "Which shows the subatomic particles in the order in which they were discovered, from the earliest to the latest?",
+      "choices": [
+        "Electron, neutron, proton",
+        "Neutron, electron, proton",
+        "Proton, neutron, electron",
+        "Electron, proton, neutron"
+      ],
+      "answer": "D",
+      "explanation": "Thomson discovered the electron first, then Rutherford the proton, and finally Chadwick the neutron.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "bfa95544-6b6f-47fb-a3ba-29bb09764eaa",
+      "topic": "2.2 The Development of the Atomic Model",
+      "question": "Why has the model of the atom been changed several times since Dalton's time?",
+      "choices": [
+        "Each scientist studied atoms that had no electrons",
+        "Atoms today are larger than those in Dalton's time",
+        "The structure of real atoms has changed over time",
+        "New experiments gave new evidence about the atom"
+      ],
+      "answer": "D",
+      "explanation": "Atoms themselves did not change. Models were improved when new evidence could not be explained by the old model.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "ec8751a2-b13b-4e94-85b2-5922995ae148",
+      "topic": "2.3 Atomic Structure",
+      "question": "A particle contains 16 protons, 16 neutrons and 18 electrons. Which symbol represents this particle?",
+      "choices": [
+        "³²₁₈Ar",
+        "³²₁₆S²⁻",
+        "³⁴₁₆S²⁻",
+        "³²₁₆S²⁺"
+      ],
+      "answer": "B",
+      "explanation": "Nucleon number = 16 + 16 = 32. There are two more electrons than protons, so the charge is −2.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "dfb7a8ac-3d9a-4e07-a9df-fee20fccbeab",
+      "topic": "2.3 Atomic Structure",
+      "question": "An atom has proton number x and nucleon number 2x + 1. It contains 12 neutrons. What is its electron arrangement?",
+      "choices": [
+        "2.8.2",
+        "2.2",
+        "2.8.3",
+        "2.8.1"
+      ],
+      "answer": "D",
+      "explanation": "Neutrons = (2x + 1) − x = x + 1 = 12, so x = 11. An atom with 11 electrons has the arrangement 2.8.1.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "5e8c9958-dd13-48e9-826d-4505d92c9703",
+      "topic": "2.3 Atomic Structure",
+      "question": "What is the total number of protons, neutrons and electrons in one sodium atom, ²³₁₁Na?",
+      "choices": [
+        "45",
+        "35",
+        "23",
+        "34"
+      ],
+      "answer": "D",
+      "explanation": "There are 11 protons, 12 neutrons and 11 electrons: 11 + 12 + 11 = 34.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "59e7722c-e5dd-4e8d-a7d8-0b122b7b11dc",
+      "topic": "2.3 Atomic Structure",
+      "question": "A student draws the atomic structure of lithium, ⁷₃Li. The nucleus is labelled 3p, 4n and all three electrons are drawn in the first shell. What is the mistake?",
+      "choices": [
+        "The first shell can hold only 2 electrons",
+        "The electrons should be drawn in the nucleus",
+        "The nucleus should contain 7 neutrons",
+        "There should be 4 electrons in the first shell"
+      ],
+      "answer": "A",
+      "explanation": "The first shell is full with 2 electrons, so the third electron goes into the second shell. The arrangement is 2.1.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "59e7722c-e5dd-4e8d-a7d8-0b122b7b11dc",
+      "topic": "2.3 Atomic Structure",
+      "question": "What does a diagram of the atomic structure of an element show that a diagram of only its electron arrangement does not?",
+      "choices": [
+        "The numbers of protons and neutrons in the nucleus",
+        "The total number of electrons in the atom",
+        "The number of shells that are filled with electrons",
+        "The number of electrons in the outermost shell"
+      ],
+      "answer": "A",
+      "explanation": "Both diagrams show the electrons in their shells. Only the atomic structure diagram also shows the contents of the nucleus.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "dddbf2b0-fba3-4368-b888-f478069f32f0",
+      "topic": "2.3 Atomic Structure",
+      "question": "Which electron arrangement is not possible for an atom?",
+      "choices": [
+        "2.8.8.2",
+        "2.7",
+        "2.9",
+        "2.8.1"
+      ],
+      "answer": "C",
+      "explanation": "The second shell can hold at most 8 electrons, so 2.9 is not possible. The extra electron must go into the third shell.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "dddbf2b0-fba3-4368-b888-f478069f32f0",
+      "topic": "2.3 Atomic Structure",
+      "question": "The proton numbers of two atoms are given in each choice. In which pair do both atoms have the same number of valence electrons?",
+      "choices": [
+        "4 and 13",
+        "9 and 16",
+        "3 and 11",
+        "8 and 17"
+      ],
+      "answer": "C",
+      "explanation": "Proton number 3 gives 2.1 and proton number 11 gives 2.8.1, so both have 1 valence electron. In the other pairs the numbers are 2 and 3, 6 and 7, and 7 and 6.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "dddbf2b0-fba3-4368-b888-f478069f32f0",
+      "topic": "2.3 Atomic Structure",
+      "question": "The proton numbers of four atoms are 8, 16, 18 and 20. Which atom has 8 valence electrons?",
+      "choices": [
+        "The atom with proton number 16",
+        "The atom with proton number 18",
+        "The atom with proton number 8",
+        "The atom with proton number 20"
+      ],
+      "answer": "B",
+      "explanation": "Proton number 18 gives the arrangement 2.8.8. The atom with proton number 8 has 8 electrons in total but only 6 valence electrons (2.6).",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "ec03bbd4-1e7e-4887-b0cb-4e3da1f9e990",
+      "topic": "2.3 Atomic Structure",
+      "question": "The proton number of magnesium is 12 and its nucleon number is 24. What is the charge of the nucleus of a magnesium atom?",
+      "choices": [
+        "+12",
+        "+24",
+        "0",
+        "+2"
+      ],
+      "answer": "A",
+      "explanation": "Only the 12 protons in the nucleus are charged, each +1. The 12 neutrons are neutral, so the nuclear charge is +12.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "ec8751a2-b13b-4e94-85b2-5922995ae148",
+      "topic": "2.3 Atomic Structure",
+      "question": "A sulphide ion, S²⁻, and an argon atom, Ar, have the same number of electrons. Which quantity is different for the two particles? [Proton numbers: S = 16, Ar = 18]",
+      "choices": [
+        "The number of protons in the nucleus",
+        "The total number of electrons present",
+        "The number of electrons in the third shell",
+        "The number of filled electron shells"
+      ],
+      "answer": "A",
+      "explanation": "Both have 18 electrons arranged 2.8.8, but the sulphide ion has 16 protons and the argon atom has 18.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "ffc52ace-89e5-4c87-8bf2-2bc434ff481e",
+      "topic": "2.3 Atomic Structure",
+      "question": "Which statements about the chloride ion, ³⁵₁₇Cl⁻, are correct?\nI It has 17 protons\nII It has 17 neutrons\nIII It has 18 electrons\nIV Its electron arrangement is 2.8.7",
+      "choices": [
+        "I and III only",
+        "I and II only",
+        "III and IV only",
+        "II and IV only"
+      ],
+      "answer": "A",
+      "explanation": "The ion has 17 protons, 35 − 17 = 18 neutrons and 17 + 1 = 18 electrons. Its electron arrangement is 2.8.8.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "dddbf2b0-fba3-4368-b888-f478069f32f0",
+      "topic": "2.3 Atomic Structure",
+      "question": "The electrons of an atom occupy three shells, and there are 6 electrons in the outermost shell. What is the proton number of the atom?",
+      "choices": [
+        "16",
+        "18",
+        "6",
+        "14"
+      ],
+      "answer": "A",
+      "explanation": "The electron arrangement is 2.8.6, a total of 16 electrons. A neutral atom has the same number of protons, so the proton number is 16.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "59e7722c-e5dd-4e8d-a7d8-0b122b7b11dc",
+      "topic": "2.3 Atomic Structure",
+      "question": "An atom has only two shells with electrons. The second shell has twice as many electrons as the first shell, which is full. Which element is it? [Proton numbers: Li = 3, Be = 4, C = 6, O = 8]",
+      "choices": [
+        "Carbon",
+        "Beryllium",
+        "Oxygen",
+        "Lithium"
+      ],
+      "answer": "A",
+      "explanation": "A full first shell has 2 electrons, so the second shell has 4. The total is 6 electrons, so the proton number is 6, which is carbon.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "21882f67-bb1b-484b-8e0e-b871c494bd63",
+      "topic": "2.3 Atomic Structure",
+      "question": "How are electrons placed into the shells of an atom with proton number 1 to 20?",
+      "choices": [
+        "The shell nearest to the nucleus is filled first",
+        "The second shell is filled before the first shell",
+        "The shell farthest from the nucleus is filled first",
+        "Every shell receives the same number of electrons"
+      ],
+      "answer": "A",
+      "explanation": "Electrons occupy the shell nearest to the nucleus first, then the next shell, and so on.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "21882f67-bb1b-484b-8e0e-b871c494bd63",
+      "topic": "2.3 Atomic Structure",
+      "question": "The diagram shows the structure of an atom. The proton numbers of four other atoms are 9, 12, 18 and 19. Which of them has the same number of valence electrons as the atom in the diagram?",
+      "choices": [
+        "The atom with proton number 12",
+        "The atom with proton number 9",
+        "The atom with proton number 18",
+        "The atom with proton number 19"
+      ],
+      "answer": "D",
+      "explanation": "The atom shown has one electron in its outermost shell (2.8.1). Proton number 19 gives 2.8.8.1, which also has 1 valence electron.",
+      "diagram": true
+    },
+    {
+      "id": "185",
+      "source": "ec8751a2-b13b-4e94-85b2-5922995ae148",
+      "topic": "2.3 Atomic Structure",
+      "question": "The numbers of protons and neutrons in four atoms are:\nE: 17 protons, 18 neutrons\nF: 18 protons, 22 neutrons\nG: 19 protons, 20 neutrons\nH: 20 protons, 20 neutrons\nWhich two atoms have the same nucleon number?",
+      "choices": [
+        "E and G",
+        "F and H",
+        "E and F",
+        "G and H"
+      ],
+      "answer": "B",
+      "explanation": "Nucleon number = protons + neutrons: E = 35, F = 40, G = 39, H = 40.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "dfb7a8ac-3d9a-4e07-a9df-fee20fccbeab",
+      "topic": "2.3 Atomic Structure",
+      "question": "The proton number of aluminium is 13 and its nucleon number is 27. A student writes the standard representation as ¹³₂₇Al. What is wrong with it?",
+      "choices": [
+        "The positions of the two numbers are swapped",
+        "The symbol of aluminium should be written as Am",
+        "The nucleon number should be written as 14",
+        "The proton number should not be shown at all"
+      ],
+      "answer": "A",
+      "explanation": "In the standard representation the nucleon number is written at the top left and the proton number at the bottom left: ²⁷₁₃Al.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "ec03bbd4-1e7e-4887-b0cb-4e3da1f9e990",
+      "topic": "2.3 Atomic Structure",
+      "question": "How many protons are there in one molecule of water, H₂O? [Proton numbers: H = 1, O = 8]",
+      "choices": [
+        "3",
+        "9",
+        "10",
+        "18"
+      ],
+      "answer": "C",
+      "explanation": "Two hydrogen atoms have 2 × 1 = 2 protons and one oxygen atom has 8 protons, giving a total of 10.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "ec03bbd4-1e7e-4887-b0cb-4e3da1f9e990",
+      "topic": "2.3 Atomic Structure",
+      "question": "In a nuclear reaction, the nucleus of an atom gains one proton while its number of neutrons does not change. What happens to the atom?",
+      "choices": [
+        "Its nucleon number falls by 1 and it stays the same element",
+        "Its nucleon number is unchanged and it becomes another element",
+        "Its nucleon number rises by 1 and it stays the same element",
+        "Its nucleon number rises by 1 and it becomes another element"
+      ],
+      "answer": "D",
+      "explanation": "One more proton raises both the proton number and the nucleon number by 1. The proton number decides the element, so it is now a different element.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "ffd2d270-3388-4f44-9215-67d2756f163d",
+      "topic": "2.4 Isotopes and Its Uses",
+      "question": "Imagine that one neutron is removed from the nucleus of a carbon-13 atom. What is formed?",
+      "choices": [
+        "An isotope of the same element",
+        "An ion with a charge of +1",
+        "An atom of a different element",
+        "An ion with a charge of −1"
+      ],
+      "answer": "A",
+      "explanation": "The proton number does not change, so it is still carbon. It is now carbon-12, another isotope of carbon. Neutrons have no charge, so no ion is formed.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "c3731709-66d2-4704-b388-b07cebfbf452",
+      "topic": "2.4 Isotopes and Its Uses",
+      "question": "A sample of gallium contains 60% gallium-69 and 40% gallium-71. What is the relative atomic mass of gallium in this sample?",
+      "choices": [
+        "69.8",
+        "70.0",
+        "70.2",
+        "69.4"
+      ],
+      "answer": "A",
+      "explanation": "Relative atomic mass = (60 × 69 + 40 × 71) ÷ 100 = (4140 + 2840) ÷ 100 = 69.8.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "c3731709-66d2-4704-b388-b07cebfbf452",
+      "topic": "2.4 Isotopes and Its Uses",
+      "question": "In a sample of 200 lithium atoms, 15 are lithium-6 and 185 are lithium-7. What is the relative atomic mass of lithium in this sample?",
+      "choices": [
+        "6.50",
+        "6.08",
+        "7.08",
+        "6.93"
+      ],
+      "answer": "D",
+      "explanation": "Relative atomic mass = (15 × 6 + 185 × 7) ÷ 200 = 1385 ÷ 200 = 6.93.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "71363673-0023-4e81-8cbc-7ff3fe221c6e",
+      "topic": "2.4 Isotopes and Its Uses",
+      "question": "Element X has only two isotopes. 75% of its atoms have nucleon number 24 and the other 25% have nucleon number y. The relative atomic mass of X is 24.5. What is the value of y?",
+      "choices": [
+        "28",
+        "27",
+        "25",
+        "26"
+      ],
+      "answer": "D",
+      "explanation": "(75 × 24 + 25y) ÷ 100 = 24.5, so 1800 + 25y = 2450 and y = 26.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "2d200075-3531-4510-ab99-bbb1a8c5f6e7",
+      "topic": "2.4 Isotopes and Its Uses",
+      "question": "The age of which old object can be estimated using the carbon-14 isotope?",
+      "choices": [
+        "A gold coin",
+        "A silver ring",
+        "A wooden comb",
+        "A copper bowl"
+      ],
+      "answer": "C",
+      "explanation": "Carbon-14 is found in things that were once living, such as wood. Gold, silver and copper objects do not come from living things.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "1747b0a5-3789-4e7c-9515-5add07f65a9c",
+      "topic": "2.4 Isotopes and Its Uses",
+      "question": "What is given out by cobalt-60 that kills microorganisms on surgical tools?",
+      "choices": [
+        "Visible light",
+        "Gamma rays",
+        "Sound waves",
+        "Radio waves"
+      ],
+      "answer": "B",
+      "explanation": "Cobalt-60 is radioactive and gives out gamma rays, which can kill microorganisms.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "1747b0a5-3789-4e7c-9515-5add07f65a9c",
+      "topic": "2.4 Isotopes and Its Uses",
+      "question": "Fresh strawberries are exposed to radiation from cobalt-60 before they are sold. What is the purpose of this?",
+      "choices": [
+        "To find out the exact age of the fruit when it is sold",
+        "To raise the temperature so that the fruit is cooked",
+        "To add minerals so that the fruit is more nutritious",
+        "To kill microorganisms so that the fruit lasts longer"
+      ],
+      "answer": "D",
+      "explanation": "The gamma rays from cobalt-60 kill microorganisms that spoil food, so the fruit stays fresh for longer.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "2d200075-3531-4510-ab99-bbb1a8c5f6e7",
+      "topic": "2.4 Isotopes and Its Uses",
+      "question": "Fertiliser containing phosphorus-32 is added to the soil around a chilli plant. Two days later, radiation is detected in the leaves. What can be concluded?",
+      "choices": [
+        "Phosphorus moved from the soil into the leaves",
+        "Phosphorus in the leaves moved into the soil",
+        "The plant did not absorb any of the fertiliser",
+        "The leaves made phosphorus by photosynthesis"
+      ],
+      "answer": "A",
+      "explanation": "Phosphorus-32 can be traced by its radiation. Finding it in the leaves shows that the roots absorbed it and it was carried up to the leaves.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "ffd2d270-3388-4f44-9215-67d2756f163d",
+      "topic": "2.4 Isotopes and Its Uses",
+      "question": "One container is filled with pure neon-20 gas and an identical container with pure neon-22 gas, with the same number of atoms in each. Which property of the two gases is different?",
+      "choices": [
+        "Chemical properties",
+        "Density",
+        "Electron arrangement",
+        "Proton number"
+      ],
+      "answer": "B",
+      "explanation": "Neon-22 atoms have more neutrons and are heavier, so the gas has a greater mass in the same volume. The proton number, electron arrangement and chemical properties are the same.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "ffd2d270-3388-4f44-9215-67d2756f163d",
+      "topic": "2.4 Isotopes and Its Uses",
+      "question": "The electron arrangement of a carbon-12 atom is 2.4. What is the electron arrangement of a carbon-14 atom?",
+      "choices": [
+        "2.8.4",
+        "2.4",
+        "2.6",
+        "4.2"
+      ],
+      "answer": "B",
+      "explanation": "Isotopes have the same number of protons and electrons. Carbon-14 has two more neutrons, not two more electrons.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "ffd2d270-3388-4f44-9215-67d2756f163d",
+      "topic": "2.4 Isotopes and Its Uses",
+      "question": "Which statement about the atoms ²³⁵₉₂U and ²³⁸₉₂U is not correct?",
+      "choices": [
+        "They have the same number of protons",
+        "They have the same chemical properties",
+        "They have the same number of electrons",
+        "They have the same number of neutrons"
+      ],
+      "answer": "D",
+      "explanation": "The numbers of neutrons are 235 − 92 = 143 and 238 − 92 = 146, so they are different.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "1747b0a5-3789-4e7c-9515-5add07f65a9c",
+      "topic": "2.4 Isotopes and Its Uses",
+      "question": "Cobalt-60 is used in radiotherapy. The proton number of cobalt is 27. How many neutrons are in a cobalt-60 atom?",
+      "choices": [
+        "60",
+        "33",
+        "87",
+        "27"
+      ],
+      "answer": "B",
+      "explanation": "Number of neutrons = nucleon number − proton number = 60 − 27 = 33.",
+      "diagram": false
     }
   ]
 }
