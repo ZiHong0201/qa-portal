@@ -331,6 +331,1506 @@
       "answer": "A",
       "explanation": "Reversing one of them reverses the force. Reversing both reverses it twice, so it points the same way as before.",
       "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "903f1e6d-43e9-413a-8e78-a8da79d1c725",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "In a catapult field, the field lines are crowded on one side of the wire and spread out on the other. In which direction is the wire pushed?",
+      "choices": [
+        "From the spread-out side towards the crowded side",
+        "Along the field lines towards the south pole",
+        "From the crowded side towards the spread-out side",
+        "Along the wire in the direction of the current"
+      ],
+      "answer": "C",
+      "explanation": "The resultant field is stronger where the lines are crowded. The wire is pushed from the stronger field to the weaker field.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "0133fb90-a60b-48a3-bd23-242762f6f947",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "A wire carries a current into the page. It lies between a north pole on its left and a south pole on its right. In which direction is the force on the wire?",
+      "choices": [
+        "Towards the south pole",
+        "Towards the north pole",
+        "Towards the bottom of the page",
+        "Towards the top of the page"
+      ],
+      "answer": "C",
+      "explanation": "The field goes from left to right and the current goes into the page. Fleming's left-hand rule gives a force towards the bottom of the page.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "4848934d-32c7-411c-b3de-e7185374b4f4",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "A horizontal wire carries a current towards the east. The magnetic field around it points towards the north. What is the direction of the force on the wire?",
+      "choices": [
+        "Towards the south",
+        "Towards the west",
+        "Vertically downwards",
+        "Vertically upwards"
+      ],
+      "answer": "D",
+      "explanation": "With the left hand, point the first finger north (field) and the second finger east (current). The thumb then points upwards.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "af1d415a-8da4-48f2-96a4-68aba0e561b2",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "A student wants to find out how the current affects the force on a wire between two magnets. Which choice of variables is correct?",
+      "choices": [
+        "Change the current; keep the magnets the same",
+        "Change the magnets; keep the current the same",
+        "Keep the current and the magnets the same",
+        "Change the current and the magnets together"
+      ],
+      "answer": "A",
+      "explanation": "The current is the manipulated variable. The strength of the magnetic field must be kept constant for a fair test.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "a089b741-16f0-42c2-89bb-ac49bd2641f9",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "A short copper rod rests on two bare rails between the poles of a magnet. When the current is 0.5 A, 1.0 A and 1.5 A, the rod rolls 2 cm, 4 cm and 6 cm. What does this show?",
+      "choices": [
+        "A bigger current gives a smaller force on the rod",
+        "A bigger current gives a bigger force on the rod",
+        "The force on the rod does not depend on the current",
+        "A bigger current makes the magnetic field of the magnet weaker"
+      ],
+      "answer": "B",
+      "explanation": "The rod rolls further each time the current is increased, so the force on it increases with the current.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "ad59610f-2347-467c-b45e-cdb2c50c6202",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "Why does a current-carrying coil turn when it is placed between the poles of a magnet?",
+      "choices": [
+        "The current heats the coil, and the hot coil is pushed out of the field",
+        "The two sides of the coil carry current in the same direction, so they feel forces in the same direction",
+        "The two sides of the coil carry current in opposite directions, so they feel forces in opposite directions",
+        "The coil is attracted to the north pole and then to the south pole in turn"
+      ],
+      "answer": "C",
+      "explanation": "The currents in the two sides are opposite, so one side is pushed up and the other down. This pair of forces turns the coil.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "09b6f57e-1095-4af8-b42d-8b97791f450a",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "A model d.c. motor is built with its coil joined straight to the battery by flexible wires, without a commutator. What happens when the switch is closed?",
+      "choices": [
+        "The coil turns to the vertical position and then stops",
+        "The coil turns faster and faster",
+        "The coil keeps turning in one direction",
+        "The coil does not move at all"
+      ],
+      "answer": "A",
+      "explanation": "Without a commutator the current in the coil is never reversed, so after half a turn the forces pull the coil back and it comes to rest in the vertical position.",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "3e6cb915-eb58-4fb2-817c-fabe45dd4c20",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "A brushless motor has no carbon brushes and no commutator. Which is an advantage of a brushless motor over a brushed motor?",
+      "choices": [
+        "It makes no sparks and less noise",
+        "It works without any magnets",
+        "It turns without any magnetic field",
+        "It needs no electric current"
+      ],
+      "answer": "A",
+      "explanation": "With no brushes rubbing on a commutator there is no sparking, less noise and less wear.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "a089b741-16f0-42c2-89bb-ac49bd2641f9",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "A wire is placed between the poles of magnets. Which arrangement gives the largest force on the wire?",
+      "choices": [
+        "Current 1 A, two pairs of magnets",
+        "Current 1 A, one pair of magnets",
+        "Current 3 A, two pairs of magnets",
+        "Current 3 A, one pair of magnets"
+      ],
+      "answer": "C",
+      "explanation": "The force is larger when the current is larger and when the magnetic field is stronger. Two pairs of magnets give a stronger field.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "b8d1c70e-7988-410a-b781-f3d64cc9f9c9",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "Which change makes a d.c. motor turn in the opposite direction?",
+      "choices": [
+        "Using stronger magnets",
+        "Adding more turns to the coil",
+        "Reversing the connections to the battery",
+        "Using a battery with a higher voltage"
+      ],
+      "answer": "C",
+      "explanation": "Reversing the current reverses the force on each side of the coil. The other changes only alter the speed.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "903f1e6d-43e9-413a-8e78-a8da79d1c725",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "A straight current-carrying wire is placed between the flat poles of two magnets. Which two field shapes combine to form the catapult field?",
+      "choices": [
+        "Circles around the wire and circles around each pole",
+        "Straight lines along the wire and straight lines between the poles",
+        "Circles around the wire and straight lines between the poles",
+        "Straight lines along the wire and circles around each pole"
+      ],
+      "answer": "C",
+      "explanation": "The wire has a field of concentric circles. The field between the flat poles is made of parallel straight lines.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "4183479a-53a8-40d2-8181-40da0412f3bb",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "A cordless drill turns more slowly when its battery is nearly flat. Why?",
+      "choices": [
+        "The current in the coil is smaller, so the force on the coil is smaller",
+        "The commutator stops reversing the current in the coil",
+        "The magnets in the motor lose their poles when the battery is flat",
+        "The current in the coil is larger, so the coil becomes too hot"
+      ],
+      "answer": "A",
+      "explanation": "A weak battery drives a smaller current through the coil. A smaller current gives a smaller force, so the motor turns more slowly.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "0133fb90-a60b-48a3-bd23-242762f6f947",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "A current-carrying wire between two magnets is pushed to the left. The two magnets are then swapped so that the field is reversed. The current is not changed. What happens to the wire?",
+      "choices": [
+        "It is pushed to the left with the same force",
+        "It is pushed to the right",
+        "It is pushed to the left with a bigger force",
+        "It is not pushed at all"
+      ],
+      "answer": "B",
+      "explanation": "Reversing only the field reverses the force. The size of the force stays the same.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "af1d415a-8da4-48f2-96a4-68aba0e561b2",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "A thin wire hangs loosely between the poles of a strong magnet. An alternating current of low frequency is passed through it. What is seen?",
+      "choices": [
+        "The wire moves along the field lines",
+        "The wire moves to and fro",
+        "The wire does not move",
+        "The wire is pushed to one side and stays there"
+      ],
+      "answer": "B",
+      "explanation": "The current keeps changing direction, so the force on the wire keeps changing direction and the wire vibrates.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "0133fb90-a60b-48a3-bd23-242762f6f947",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "Three statements are made about the force on a current-carrying conductor in a magnetic field.\n\nI. Its size depends on the size of the current\nII. Its size depends on the strength of the magnetic field\nIII. Its size depends on the direction of the current\n\nWhich statements are correct?",
+      "choices": [
+        "I and II only",
+        "II and III only",
+        "I and III only",
+        "I, II and III"
+      ],
+      "answer": "A",
+      "explanation": "The size of the force depends on the current and the field strength. The direction of the current changes only the direction of the force.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "785e3a2c-6fcd-40c9-a860-df52ab22f318",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "What is meant by electromagnetic induction?",
+      "choices": [
+        "A force acts on a conductor when it carries a current in a magnetic field",
+        "An e.m.f. is produced in a conductor when it cuts magnetic flux",
+        "Heat is produced in a conductor when it carries a current",
+        "A magnetic field is produced around a conductor when it carries a current"
+      ],
+      "answer": "B",
+      "explanation": "Electromagnetic induction is the production of an induced e.m.f. when there is relative motion between a conductor and a magnetic field.",
+      "diagram": false
+    },
+    {
+      "id": "39",
+      "source": "da848b54-ca66-4a0a-a7bb-47f5ebbc4a66",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "A copper rod is connected to a galvanometer and held between a north pole and a south pole. The rod is moved straight from the north pole towards the south pole. What does the galvanometer show?",
+      "choices": [
+        "A large deflection, because the rod moves along the field lines",
+        "A deflection to and fro, because the rod passes both poles",
+        "A steady deflection, because the rod stays inside the field",
+        "No deflection, because the rod does not cut the magnetic flux"
+      ],
+      "answer": "D",
+      "explanation": "The rod moves parallel to the field lines, so it does not cut them and no e.m.f. is induced.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "b7dbc681-fe88-47b1-812f-e7cdf455e8a3",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "A straight wire lies between a north pole on its left and a south pole on its right. The wire is at right angles to the page and is moved towards the bottom of the page. In which direction does the induced current flow in the wire?",
+      "choices": [
+        "Towards the right",
+        "Towards the left",
+        "Into the page",
+        "Out of the page"
+      ],
+      "answer": "D",
+      "explanation": "Fleming's right-hand rule: thumb down the page (motion), first finger to the right (field). The second finger then points out of the page.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "b1a9e748-3419-4969-a30f-f470eda130e9",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "In Fleming's right-hand rule, what do the thumb and the second finger represent?",
+      "choices": [
+        "Thumb: motion of the conductor; second finger: magnetic field",
+        "Thumb: magnetic field; second finger: induced current",
+        "Thumb: motion of the conductor; second finger: induced current",
+        "Thumb: induced current; second finger: motion of the conductor"
+      ],
+      "answer": "C",
+      "explanation": "Thumb = motion, first finger = magnetic field, second finger = induced current.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "b7dbc681-fe88-47b1-812f-e7cdf455e8a3",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "Which pair matches each device with the rule used for it?",
+      "choices": [
+        "Motor: Fleming's left-hand rule; generator: Fleming's right-hand rule",
+        "Motor: Fleming's left-hand rule; generator: Fleming's left-hand rule",
+        "Motor: Fleming's right-hand rule; generator: Fleming's left-hand rule",
+        "Motor: right-hand grip rule; generator: Fleming's left-hand rule"
+      ],
+      "answer": "A",
+      "explanation": "The left-hand rule gives the force on a current in a motor. The right-hand rule gives the induced current in a generator.",
+      "diagram": false
+    },
+    {
+      "id": "43",
+      "source": "96a5ac5a-3dc3-44b5-9f7f-c20ff722a36d",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "When a magnet is pushed into a solenoid, the solenoid repels it. What happens to the work done in pushing the magnet in?",
+      "choices": [
+        "It is lost, because no energy change takes place",
+        "It is changed into electrical energy in the circuit",
+        "It is changed into kinetic energy of the solenoid",
+        "It is stored as magnetic energy in the magnet"
+      ],
+      "answer": "B",
+      "explanation": "Work is done against the repulsion. This work becomes the electrical energy of the induced current, so energy is conserved.",
+      "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "96a5ac5a-3dc3-44b5-9f7f-c20ff722a36d",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The north pole of a bar magnet is inside one end of a solenoid. The magnet is pulled out. What pole is induced at that end of the solenoid, and why?",
+      "choices": [
+        "North pole, to repel the magnet that is leaving",
+        "South pole, to attract the magnet that is leaving",
+        "South pole, to repel the magnet that is leaving",
+        "North pole, to attract the magnet that is leaving"
+      ],
+      "answer": "B",
+      "explanation": "By Lenz's law the induced current opposes the change. A south pole attracts the north pole and opposes its removal.",
+      "diagram": false
+    },
+    {
+      "id": "45",
+      "source": "96a5ac5a-3dc3-44b5-9f7f-c20ff722a36d",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The south pole of a bar magnet is pushed towards one end of a solenoid in a closed circuit. What pole is induced at that end?",
+      "choices": [
+        "North pole, so that the magnet is repelled",
+        "North pole, so that the magnet is attracted",
+        "South pole, so that the magnet is repelled",
+        "South pole, so that the magnet is attracted"
+      ],
+      "answer": "C",
+      "explanation": "The induced pole opposes the approaching magnet. A south pole repels the incoming south pole.",
+      "diagram": false
+    },
+    {
+      "id": "46",
+      "source": "cmtvak2f101ajz0wknw777h04",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "A magnet is pushed into a solenoid at different speeds.\n\nSpeed 5 cm/s: galvanometer reading 2 divisions\nSpeed 10 cm/s: galvanometer reading 4 divisions\nSpeed 15 cm/s: galvanometer reading 6 divisions\n\nWhich conclusion is correct?",
+      "choices": [
+        "The induced current is larger when the flux is cut faster",
+        "The induced current changes direction when the magnet moves faster",
+        "The induced current does not depend on the speed of the magnet",
+        "The induced current is smaller when the flux is cut faster"
+      ],
+      "answer": "A",
+      "explanation": "The reading rises as the speed rises. A faster magnet cuts the magnetic flux at a higher rate, as Faraday's law states.",
+      "diagram": false
+    },
+    {
+      "id": "47",
+      "source": "cmtvak9u301bsz0wk8wm3sfeu",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "A student investigates how the number of turns of a solenoid affects the induced current when a magnet is pushed in. What must be kept the same?",
+      "choices": [
+        "The galvanometer reading and the number of turns",
+        "The number of turns and the speed of the magnet",
+        "The magnet used and the speed of the magnet",
+        "The magnet used and the number of turns"
+      ],
+      "answer": "C",
+      "explanation": "The number of turns is the manipulated variable. The strength and the speed of the magnet must be constant.",
+      "diagram": false
+    },
+    {
+      "id": "48",
+      "source": "cmtvajzxm01a4z0wkin4ig9dn",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "A short bar magnet is dropped so that it falls right through a coil connected to a centre-zero galvanometer. What does the pointer do?",
+      "choices": [
+        "It deflects one way, then the opposite way",
+        "It stays at zero all the time",
+        "It deflects one way and stays there",
+        "It deflects one way only, then returns to zero"
+      ],
+      "answer": "A",
+      "explanation": "A current is induced as the magnet enters, and a current in the opposite direction is induced as it leaves.",
+      "diagram": false
+    },
+    {
+      "id": "49",
+      "source": "cmtvak7s001bdz0wksji0jvtx",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "A bar magnet is fixed to a bench. A solenoid connected to a galvanometer is pushed quickly towards the magnet. What is observed?",
+      "choices": [
+        "The pointer deflects, because the magnet loses its magnetism",
+        "The pointer stays at zero, because the solenoid has no current at first",
+        "The pointer deflects, because the solenoid cuts the magnetic flux",
+        "The pointer stays at zero, because the magnet is not moving"
+      ],
+      "answer": "C",
+      "explanation": "Only relative motion between the magnet and the solenoid is needed. It does not matter which one moves.",
+      "diagram": false
+    },
+    {
+      "id": "50",
+      "source": "c46c26b8-2b60-4e35-b2f8-40be544e023a",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The coil of an alternating current generator turns at a steady speed. How does the current in the outside circuit change?",
+      "choices": [
+        "It keeps one direction but rises and falls",
+        "It keeps one direction and one steady size",
+        "It reverses its direction every full turn of the coil",
+        "It reverses its direction every half turn of the coil"
+      ],
+      "answer": "D",
+      "explanation": "Each side of the coil moves up through the field for half a turn and down for the next half turn, so the current reverses every half turn.",
+      "diagram": false
+    },
+    {
+      "id": "51",
+      "source": "5e91a5af-28b6-4d20-80f4-160dd39c7d84",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The coil of an alternating current generator is turned twice as fast. What happens to its output?",
+      "choices": [
+        "The maximum e.m.f. increases but the frequency decreases",
+        "The maximum e.m.f. and the frequency both stay the same",
+        "The maximum e.m.f. and the frequency both increase",
+        "The maximum e.m.f. stays the same but the frequency increases"
+      ],
+      "answer": "C",
+      "explanation": "The flux is cut at a higher rate, so the e.m.f. is larger. The coil makes more turns each second, so the frequency is higher.",
+      "diagram": false
+    },
+    {
+      "id": "52",
+      "source": "c46c26b8-2b60-4e35-b2f8-40be544e023a",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "Three changes are suggested for a generator.\n\nI. Use stronger magnets\nII. Use a coil with more turns\nIII. Turn the coil more slowly\n\nWhich changes increase the induced e.m.f.?",
+      "choices": [
+        "II and III only",
+        "I and III only",
+        "I, II and III",
+        "I and II only"
+      ],
+      "answer": "D",
+      "explanation": "Stronger magnets and more turns increase the rate at which flux is cut. Turning more slowly decreases it.",
+      "diagram": false
+    },
+    {
+      "id": "53",
+      "source": "cmtvak2f101ajz0wknw777h04",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "According to Faraday's law, the magnitude of the induced e.m.f. is directly proportional to the",
+      "choices": [
+        "resistance of the conductor",
+        "rate of cutting of magnetic flux",
+        "direction of the magnetic field",
+        "length of time the magnet is at rest"
+      ],
+      "answer": "B",
+      "explanation": "Faraday's law: the induced e.m.f. is directly proportional to the rate of cutting of magnetic flux.",
+      "diagram": false
+    },
+    {
+      "id": "54",
+      "source": "cmtvajv18019fz0wkzi3ijmp4",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "Which pot is suitable for cooking on an induction cooker?",
+      "choices": [
+        "An iron pot",
+        "A ceramic pot",
+        "A clay pot",
+        "A glass pot"
+      ],
+      "answer": "A",
+      "explanation": "Eddy currents can be induced only in a metal base such as iron or steel. The eddy currents heat the pot.",
+      "diagram": false
+    },
+    {
+      "id": "55",
+      "source": "7dca8d98-1ef6-4413-b0ec-08c329b01312",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "Coil S is connected to a battery and a switch. Coil T is next to it on the same soft iron core and is connected to a centre-zero galvanometer. The switch has been closed for some time and is now opened. What does the pointer do?",
+      "choices": [
+        "It swings to and fro without stopping",
+        "It stays at zero the whole time",
+        "It deflects and stays deflected",
+        "It deflects for a moment and returns to zero"
+      ],
+      "answer": "D",
+      "explanation": "Opening the switch makes the flux through coil T fall to zero. An e.m.f. is induced only while the flux is changing.",
+      "diagram": false
+    },
+    {
+      "id": "56",
+      "source": "3ce45679-6894-4536-8701-5db0554b57b3",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "A wire connected to a galvanometer is moved downwards between the poles of a magnet and the pointer deflects to the right. Which action makes the pointer deflect to the left?",
+      "choices": [
+        "Holding the wire still between the poles",
+        "Moving the wire downwards more quickly",
+        "Moving the wire downwards more slowly",
+        "Moving the wire upwards between the poles"
+      ],
+      "answer": "D",
+      "explanation": "Reversing the direction of motion reverses the induced current. Changing the speed changes only its size.",
+      "diagram": false
+    },
+    {
+      "id": "57",
+      "source": "e101c2fc-250c-4a6c-9ebb-8273e2022e68",
+      "topic": "4.3 Transformer",
+      "question": "Which sequence correctly explains how a transformer works?",
+      "choices": [
+        "Alternating current in primary coil → current flows through core → current in secondary coil",
+        "Alternating current in primary coil → steady flux in core → e.m.f. induced in secondary coil",
+        "Alternating current in primary coil → changing flux in core → e.m.f. induced in secondary coil",
+        "Direct current in primary coil → changing flux in core → e.m.f. induced in secondary coil"
+      ],
+      "answer": "C",
+      "explanation": "The alternating current produces a changing magnetic flux in the core. This changing flux links the secondary coil and induces an e.m.f. in it.",
+      "diagram": false
+    },
+    {
+      "id": "58",
+      "source": "779a2666-c67e-49c8-a29c-8e9faaf61c8f",
+      "topic": "4.3 Transformer",
+      "question": "What is the function of the soft iron core in a transformer?",
+      "choices": [
+        "To carry the magnetic flux from the primary coil to the secondary coil",
+        "To carry the electric current from the primary coil to the secondary coil",
+        "To stop the two coils from touching each other",
+        "To change the alternating current into direct current"
+      ],
+      "answer": "A",
+      "explanation": "The core links the changing magnetic flux of the primary coil with the secondary coil. No current flows from one coil to the other through the core.",
+      "diagram": false
+    },
+    {
+      "id": "59",
+      "source": "fa9a23b8-85b0-4042-80f3-496e41e2305e",
+      "topic": "4.3 Transformer",
+      "question": "Which is correct for an ideal step-up transformer?",
+      "choices": [
+        "Nₛ > Nₚ, Vₛ > Vₚ and Iₛ > Iₚ",
+        "Nₛ < Nₚ, Vₛ > Vₚ and Iₛ < Iₚ",
+        "Nₛ < Nₚ, Vₛ < Vₚ and Iₛ > Iₚ",
+        "Nₛ > Nₚ, Vₛ > Vₚ and Iₛ < Iₚ"
+      ],
+      "answer": "D",
+      "explanation": "A step-up transformer has more secondary turns and a higher secondary voltage. Since VₚIₚ = VₛIₛ, the secondary current is smaller.",
+      "diagram": false
+    },
+    {
+      "id": "60",
+      "source": "d466d783-8e8c-4737-868d-a44f20f1db87",
+      "topic": "4.3 Transformer",
+      "question": "A transformer has 500 turns on its primary coil and 2000 turns on its secondary coil. The primary coil is connected to a 60 V a.c. supply. What is the output voltage?",
+      "choices": [
+        "240 V",
+        "15 V",
+        "2000 V",
+        "120 V"
+      ],
+      "answer": "A",
+      "explanation": "Vₛ = Nₛ/Nₚ × Vₚ = 2000/500 × 60 = 240 V.",
+      "diagram": false
+    },
+    {
+      "id": "61",
+      "source": "d466d783-8e8c-4737-868d-a44f20f1db87",
+      "topic": "4.3 Transformer",
+      "question": "A 9 V radio is to be run from the 240 V mains through a transformer. The primary coil has 1600 turns. How many turns must the secondary coil have?",
+      "choices": [
+        "27",
+        "600",
+        "60",
+        "160"
+      ],
+      "answer": "C",
+      "explanation": "Nₛ = Nₚ × Vₛ/Vₚ = 1600 × 9/240 = 60 turns.",
+      "diagram": false
+    },
+    {
+      "id": "62",
+      "source": "e035fd88-1b86-4996-a677-8aa130c1651c",
+      "topic": "4.3 Transformer",
+      "question": "An ideal transformer is connected to a 240 V a.c. supply and takes a primary current of 0.5 A. The output voltage is 12 V. What is the secondary current?",
+      "choices": [
+        "6 A",
+        "20 A",
+        "0.025 A",
+        "10 A"
+      ],
+      "answer": "D",
+      "explanation": "VₚIₚ = VₛIₛ, so Iₛ = 240 × 0.5/12 = 10 A.",
+      "diagram": false
+    },
+    {
+      "id": "63",
+      "source": "efb2c6e0-d8db-4055-b776-ffc6e4653310",
+      "topic": "4.3 Transformer",
+      "question": "A transformer takes 0.2 A from a 240 V a.c. supply. Its output is 12 V and 3.2 A. What is the efficiency of the transformer?",
+      "choices": [
+        "75%",
+        "80%",
+        "64%",
+        "96%"
+      ],
+      "answer": "B",
+      "explanation": "Input power = 240 × 0.2 = 48 W. Output power = 12 × 3.2 = 38.4 W. Efficiency = 38.4/48 × 100% = 80%.",
+      "diagram": false
+    },
+    {
+      "id": "64",
+      "source": "efb2c6e0-d8db-4055-b776-ffc6e4653310",
+      "topic": "4.3 Transformer",
+      "question": "A transformer has an efficiency of 90%. Its input power is 200 W. How much power is lost in the transformer?",
+      "choices": [
+        "110 W",
+        "20 W",
+        "180 W",
+        "90 W"
+      ],
+      "answer": "B",
+      "explanation": "Output power = 0.90 × 200 = 180 W. Power lost = 200 − 180 = 20 W.",
+      "diagram": false
+    },
+    {
+      "id": "65",
+      "source": "d466d783-8e8c-4737-868d-a44f20f1db87",
+      "topic": "4.3 Transformer",
+      "question": "An ideal transformer has 1200 turns on its primary coil and 300 turns on its secondary coil. The primary coil is connected to a 240 V a.c. supply and the secondary coil to a 20 Ω resistor. What is the power used by the resistor?",
+      "choices": [
+        "180 W",
+        "720 W",
+        "3 W",
+        "60 W"
+      ],
+      "answer": "A",
+      "explanation": "Vₛ = 300/1200 × 240 = 60 V. I = 60/20 = 3 A. P = VI = 60 × 3 = 180 W.",
+      "diagram": false
+    },
+    {
+      "id": "66",
+      "source": "41689d10-d981-432b-865a-051974c17927",
+      "topic": "4.3 Transformer",
+      "question": "Which pair correctly matches a cause of energy loss in a transformer with the way to reduce it?",
+      "choices": [
+        "Resistance of the coils: use a laminated core",
+        "Eddy currents in the core: use a solid iron core",
+        "Resistance of the coils: use thick copper wire",
+        "Eddy currents in the core: use thick copper wire"
+      ],
+      "answer": "C",
+      "explanation": "Thick copper wire has low resistance, so less heat is produced in the coils. Eddy currents are reduced by a laminated core.",
+      "diagram": false
+    },
+    {
+      "id": "67",
+      "source": "7b1d0116-6135-4669-88eb-c0375677ad68",
+      "topic": "4.3 Transformer",
+      "question": "Why is soft iron, and not steel, used for the core of a transformer?",
+      "choices": [
+        "Soft iron has a higher resistance, so the coils stay cool",
+        "Soft iron keeps its magnetism for a long time after the current stops",
+        "Soft iron is easily magnetised and demagnetised, so hysteresis loss is small",
+        "Soft iron is a better conductor of electricity, so eddy currents are large"
+      ],
+      "answer": "C",
+      "explanation": "The core is magnetised and demagnetised many times each second. Soft iron needs little energy for this, so less energy is lost as heat.",
+      "diagram": false
+    },
+    {
+      "id": "68",
+      "source": "40799a1f-0ce8-4127-a5d4-6c4d300997eb",
+      "topic": "4.3 Transformer",
+      "question": "How are eddy currents produced in the iron core of a transformer?",
+      "choices": [
+        "The current from the primary coil leaks into the iron core",
+        "The secondary coil sends its current back through the iron core",
+        "The changing magnetic flux induces currents in the iron core",
+        "The iron core is heated until its electrons are set free"
+      ],
+      "answer": "C",
+      "explanation": "Iron is a conductor. The changing magnetic flux in the core induces currents in the core itself, and these heat it.",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "a811047d-d180-48d5-96f5-91b6eeb45600",
+      "topic": "4.3 Transformer",
+      "question": "What is meant by leakage of magnetic flux in a transformer?",
+      "choices": [
+        "Some of the flux from the primary coil does not pass through the secondary coil",
+        "Some of the flux in the core is changed into eddy currents",
+        "Some of the current from the primary coil flows into the secondary coil",
+        "Some of the turns of the secondary coil carry no current"
+      ],
+      "answer": "A",
+      "explanation": "If part of the flux produced by the primary coil does not link the secondary coil, a smaller e.m.f. is induced and the efficiency falls.",
+      "diagram": false
+    },
+    {
+      "id": "70",
+      "source": "cmtvakdd301chz0wk2f7q934f",
+      "topic": "4.3 Transformer",
+      "question": "A power station sends out 100 kW of power at 10 kV through cables of total resistance 5 Ω. What is the power lost as heat in the cables?",
+      "choices": [
+        "5000 W",
+        "50 000 W",
+        "500 W",
+        "50 W"
+      ],
+      "answer": "C",
+      "explanation": "I = P/V = 100 000/10 000 = 10 A. Power lost = I²R = 10² × 5 = 500 W.",
+      "diagram": false
+    },
+    {
+      "id": "71",
+      "source": "cmtvakdd301chz0wk2f7q934f",
+      "topic": "4.3 Transformer",
+      "question": "The same power is sent through the same cables, first at 10 kV and then at 100 kV. How does the power lost in the cables change?",
+      "choices": [
+        "It becomes 100 times smaller",
+        "It becomes 100 times larger",
+        "It becomes 10 times smaller",
+        "It becomes 10 times larger"
+      ],
+      "answer": "A",
+      "explanation": "Ten times the voltage means one tenth of the current. Power lost = I²R, so it falls to 1/100.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "eeac07eb-474a-4a20-beb1-a4df5c7d5335",
+      "topic": "4.3 Transformer",
+      "question": "Why is alternating current, and not direct current, used in the National Grid?",
+      "choices": [
+        "It travels faster through the cables than direct current",
+        "Its voltage can be stepped up and down easily with transformers",
+        "It can be stored easily in batteries at the power station",
+        "It produces no heat in the transmission cables"
+      ],
+      "answer": "B",
+      "explanation": "Transformers work only with alternating current. They are needed to raise the voltage for transmission and lower it for consumers.",
+      "diagram": false
+    },
+    {
+      "id": "73",
+      "source": "c5b09d31-269a-4995-b7f1-31704c042636",
+      "topic": "4.3 Transformer",
+      "question": "Which is the correct order for the transmission of electricity?",
+      "choices": [
+        "Power station → transmission cables → step-up transformer → step-down transformer → homes",
+        "Power station → step-up transformer → step-down transformer → transmission cables → homes",
+        "Power station → step-up transformer → transmission cables → step-down transformer → homes",
+        "Power station → step-down transformer → transmission cables → step-up transformer → homes"
+      ],
+      "answer": "C",
+      "explanation": "The voltage is stepped up before the long cables to cut the power loss, then stepped down near the consumers.",
+      "diagram": false
+    },
+    {
+      "id": "74",
+      "source": "c852fc0e-ba5f-484a-b8b2-fb0d652ae486",
+      "topic": "4.3 Transformer",
+      "question": "A doorbell needs 12 V and is run from the 240 V mains. Which transformer is needed?",
+      "choices": [
+        "Step-up, with Nₚ : Nₛ = 20 : 1",
+        "Step-down, with Nₚ : Nₛ = 20 : 1",
+        "Step-up, with Nₚ : Nₛ = 1 : 20",
+        "Step-down, with Nₚ : Nₛ = 1 : 20"
+      ],
+      "answer": "B",
+      "explanation": "The voltage is lowered, so it is a step-down transformer. Nₚ/Nₛ = Vₚ/Vₛ = 240/12 = 20.",
+      "diagram": false
+    },
+    {
+      "id": "75",
+      "source": "e035fd88-1b86-4996-a677-8aa130c1651c",
+      "topic": "4.3 Transformer",
+      "question": "A phone charger contains an ideal transformer connected to the 240 V mains. Its output is 5 V and 2 A. What is the current in the primary coil?",
+      "choices": [
+        "24 A",
+        "0.021 A",
+        "0.042 A",
+        "0.42 A"
+      ],
+      "answer": "C",
+      "explanation": "Output power = 5 × 2 = 10 W = input power. Iₚ = 10/240 = 0.042 A.",
+      "diagram": false
+    },
+    {
+      "id": "76",
+      "source": "efb2c6e0-d8db-4055-b776-ffc6e4653310",
+      "topic": "4.3 Transformer",
+      "question": "A transformer with an efficiency of 80% is connected to a 240 V a.c. supply. Its output is 12 V and 5 A. What is the current in the primary coil?",
+      "choices": [
+        "4.00 A",
+        "0.20 A",
+        "0.31 A",
+        "0.25 A"
+      ],
+      "answer": "C",
+      "explanation": "Output power = 12 × 5 = 60 W. Input power = 60/0.80 = 75 W. Iₚ = 75/240 = 0.31 A.",
+      "diagram": false
+    },
+    {
+      "id": "77",
+      "source": "c1144b2b-8087-49b3-b958-c0ef5bcb14b7",
+      "topic": "4.3 Transformer",
+      "question": "A transformer takes 0.5 A from a 240 V a.c. supply. Its efficiency is 75% and its output voltage is 30 V. What is the current in the secondary coil?",
+      "choices": [
+        "4 A",
+        "5.3 A",
+        "3 A",
+        "0.19 A"
+      ],
+      "answer": "C",
+      "explanation": "Input power = 240 × 0.5 = 120 W. Output power = 0.75 × 120 = 90 W. Iₛ = 90/30 = 3 A.",
+      "diagram": false
+    },
+    {
+      "id": "78",
+      "source": "0494f26e-b8f8-417a-9578-299cc950117f",
+      "topic": "4.3 Transformer",
+      "question": "The secondary coil of a transformer is rewound with different numbers of turns. The supply and the primary coil are not changed.\n\n20 turns: output 2 V\n40 turns: output 4 V\n60 turns: output 6 V\n\nWhat output is expected with 100 turns?",
+      "choices": [
+        "10 V",
+        "20 V",
+        "12 V",
+        "8 V"
+      ],
+      "answer": "A",
+      "explanation": "The output voltage is directly proportional to the number of secondary turns: 0.1 V per turn, so 100 turns give 10 V.",
+      "diagram": false
+    },
+    {
+      "id": "79",
+      "source": "c9a4cc9f-6a11-4cea-8107-0be52e4d3144",
+      "topic": "4.3 Transformer",
+      "question": "A transformer becomes warm after working for a few hours. Which change would make it waste more energy?",
+      "choices": [
+        "Winding the secondary coil on top of the primary coil",
+        "Replacing the copper coils with thinner copper wire",
+        "Replacing the solid core with a laminated core",
+        "Replacing the steel core with a soft iron core"
+      ],
+      "answer": "B",
+      "explanation": "Thinner wire has a higher resistance, so more heat is produced in the coils. The other changes reduce energy loss.",
+      "diagram": false
+    },
+    {
+      "id": "80",
+      "source": "ecefa9cf-59fa-4a52-bedd-8b5154364fa2",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "The diagram shows Fleming's left-hand rule. A student uses it to find the direction in which a wire moves.\n\nWhich arrow gives this direction, and what does arrow R stand for?",
+      "choices": [
+        "Arrow R; Q is the magnetic field",
+        "Arrow Q; R is the current",
+        "Arrow P; R is the current",
+        "Arrow P; R is the magnetic field"
+      ],
+      "answer": "C",
+      "explanation": "The thumb (P) gives the force or motion, the first finger (Q) the magnetic field and the second finger (R) the current.",
+      "diagram": true
+    },
+    {
+      "id": "81",
+      "source": "ecefa9cf-59fa-4a52-bedd-8b5154364fa2",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "The diagram shows Fleming's left-hand rule.\n\nFor which device is this rule used to work out the direction of movement?",
+      "choices": [
+        "Transformer",
+        "Bicycle dynamo",
+        "Electric motor",
+        "Induction cooker"
+      ],
+      "answer": "C",
+      "explanation": "Fleming's left-hand rule gives the direction of the force on a current-carrying conductor, as in a motor. A generator uses the right-hand rule.",
+      "diagram": true
+    },
+    {
+      "id": "82",
+      "source": "af554ff7-d352-4c5f-a359-099ea9a759d6",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "The diagram shows a direct current motor.\n\nWhich energy change takes place when the motor is working?",
+      "choices": [
+        "Chemical energy to heat energy",
+        "Electrical energy to kinetic energy",
+        "Kinetic energy to potential energy",
+        "Kinetic energy to electrical energy"
+      ],
+      "answer": "B",
+      "explanation": "A motor uses electrical energy from the cells to make the coil turn.",
+      "diagram": true
+    },
+    {
+      "id": "83",
+      "source": "af554ff7-d352-4c5f-a359-099ea9a759d6",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "The diagram shows a direct current motor. The cells are replaced by cells with a larger total e.m.f., connected the same way round.\n\nWhat happens to the coil?",
+      "choices": [
+        "It turns faster in the same direction",
+        "It turns at the same speed as before",
+        "It turns more slowly in the same direction",
+        "It turns faster in the opposite direction"
+      ],
+      "answer": "A",
+      "explanation": "A larger e.m.f. drives a larger current, so the force on the coil is larger. The direction of the current is unchanged, so the direction of rotation is the same.",
+      "diagram": true
+    },
+    {
+      "id": "84",
+      "source": "af554ff7-d352-4c5f-a359-099ea9a759d6",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "The diagram shows a direct current motor. The connections to the cells are reversed, and nothing else is changed.\n\nWhat happens to the coil?",
+      "choices": [
+        "It turns in the same direction",
+        "It turns in the opposite direction",
+        "It swings to and fro",
+        "It stops in the vertical position"
+      ],
+      "answer": "B",
+      "explanation": "Reversing the current reverses the force on each side of the coil, so the coil turns the other way.",
+      "diagram": true
+    },
+    {
+      "id": "85",
+      "source": "059ea231-f773-4662-bba0-4bd5344acb0b",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer connected to an 18 V, 27 W load that works normally.\n\nHow many turns are there in the primary coil, Nₚ?",
+      "choices": [
+        "720",
+        "1080",
+        "45",
+        "800"
+      ],
+      "answer": "D",
+      "explanation": "Nₚ = Nₛ × Vₚ/Vₛ = 60 × 240/18 = 800 turns.",
+      "diagram": true
+    },
+    {
+      "id": "86",
+      "source": "059ea231-f773-4662-bba0-4bd5344acb0b",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer connected to an 18 V, 27 W load that works normally.\n\nWhat is the secondary current, Iₛ?",
+      "choices": [
+        "1.5 A",
+        "0.11 A",
+        "9.0 A",
+        "0.67 A"
+      ],
+      "answer": "A",
+      "explanation": "Iₛ = P/V = 27/18 = 1.5 A.",
+      "diagram": true
+    },
+    {
+      "id": "87",
+      "source": "059ea231-f773-4662-bba0-4bd5344acb0b",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer connected to an 18 V, 27 W load that works normally. The primary current, Iₚ, is 0.15 A.\n\nWhat is the efficiency of the transformer?",
+      "choices": [
+        "90%",
+        "13.3%",
+        "67.5%",
+        "75%"
+      ],
+      "answer": "D",
+      "explanation": "Input power = 240 × 0.15 = 36 W. Efficiency = 27/36 × 100% = 75%.",
+      "diagram": true
+    },
+    {
+      "id": "88",
+      "source": "4ea16088-ab48-41a4-aada-1ea9daf80be1",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer used to light a bulb. The input power is 120 W.\n\nWhat is the current in the primary coil?",
+      "choices": [
+        "0.5 A",
+        "2.4 A",
+        "0.42 A",
+        "4.8 A"
+      ],
+      "answer": "B",
+      "explanation": "Iₚ = P/Vₚ = 120/50 = 2.4 A.",
+      "diagram": true
+    },
+    {
+      "id": "89",
+      "source": "4ea16088-ab48-41a4-aada-1ea9daf80be1",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer used to light a bulb. The input power is 120 W. Suppose the efficiency of the transformer is 80%.\n\nWhat is the current in the bulb?",
+      "choices": [
+        "0.4 A",
+        "1.92 A",
+        "0.63 A",
+        "0.50 A"
+      ],
+      "answer": "A",
+      "explanation": "Output power = 0.80 × 120 = 96 W. I = 96/240 = 0.4 A.",
+      "diagram": true
+    },
+    {
+      "id": "90",
+      "source": "4ea16088-ab48-41a4-aada-1ea9daf80be1",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer used to light a bulb.\n\nWhat is the ratio of the number of primary turns to the number of secondary turns, Nₚ : Nₛ?",
+      "choices": [
+        "24 : 5",
+        "1 : 2",
+        "5 : 12",
+        "5 : 24"
+      ],
+      "answer": "D",
+      "explanation": "Nₚ : Nₛ = Vₚ : Vₛ = 50 : 240 = 5 : 24.",
+      "diagram": true
+    },
+    {
+      "id": "91",
+      "source": "094b32db-fe0f-4968-97bd-d6a0daa4845a",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer that lights a 48 W bulb at normal brightness. Suppose the efficiency of the transformer is 75%.\n\nWhat is the current Iₚ?",
+      "choices": [
+        "0.27 A",
+        "0.20 A",
+        "3.75 A",
+        "0.15 A"
+      ],
+      "answer": "A",
+      "explanation": "Input power = 48/0.75 = 64 W. Iₚ = 64/240 = 0.27 A.",
+      "diagram": true
+    },
+    {
+      "id": "92",
+      "source": "094b32db-fe0f-4968-97bd-d6a0daa4845a",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows an ideal transformer that lights a 48 W bulb at normal brightness.\n\nHow much energy does the a.c. supply give to the transformer in 5 minutes?",
+      "choices": [
+        "14400 J",
+        "2880 J",
+        "72 000 J",
+        "240 J"
+      ],
+      "answer": "A",
+      "explanation": "Ideal transformer: input power = output power = 48 W. E = Pt = 48 × 300 = 14400 J.",
+      "diagram": true
+    },
+    {
+      "id": "93",
+      "source": "10f0d00c-3483-4645-b844-6d196cef174b",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The diagram shows a bar magnet being pushed towards end Y of a solenoid. The magnet is then pulled away from the solenoid.\n\nWhat are the poles at X and Y while the magnet is pulled away?",
+      "choices": [
+        "X: south, Y: south",
+        "X: north, Y: south",
+        "X: south, Y: north",
+        "X: north, Y: north"
+      ],
+      "answer": "B",
+      "explanation": "By Lenz's law, Y becomes a south pole to attract the north pole that is leaving. X is then a north pole.",
+      "diagram": true
+    },
+    {
+      "id": "94",
+      "source": "10f0d00c-3483-4645-b844-6d196cef174b",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The diagram shows a bar magnet being pushed towards end Y of a solenoid.\n\nWhy must work be done to push the magnet towards the solenoid?",
+      "choices": [
+        "The galvanometer pulls the magnet back",
+        "End Y becomes a north pole and repels the magnet",
+        "End X becomes a north pole and attracts the magnet",
+        "End Y becomes a south pole and repels the magnet"
+      ],
+      "answer": "B",
+      "explanation": "The induced current makes Y a north pole, which repels the approaching north pole. Work done against this force becomes electrical energy.",
+      "diagram": true
+    },
+    {
+      "id": "95",
+      "source": "10f0d00c-3483-4645-b844-6d196cef174b",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The diagram shows a bar magnet being pushed towards end Y of a solenoid. The magnet is turned round so that its S pole faces Y, and it is pushed in at the same speed.\n\nHow does the galvanometer deflection compare with before?",
+      "choices": [
+        "Same size, opposite direction",
+        "Same size, same direction",
+        "Zero deflection",
+        "Bigger size, opposite direction"
+      ],
+      "answer": "A",
+      "explanation": "Reversing the pole reverses the induced current. The speed is the same, so the size of the deflection is the same.",
+      "diagram": true
+    },
+    {
+      "id": "96",
+      "source": "c5b09d31-269a-4995-b7f1-31704c042636",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows an electricity transmission system.\n\nWhich statement about transformer Q is correct?",
+      "choices": [
+        "Its primary coil has about 54 times as many turns as its secondary coil",
+        "Its primary coil has about 31 times as many turns as its secondary coil",
+        "Its secondary coil has about 54 times as many turns as its primary coil",
+        "Its secondary coil has about 31 times as many turns as its primary coil"
+      ],
+      "answer": "B",
+      "explanation": "Q lowers 400 kV to 13 kV. Nₚ/Nₛ = 400/13 ≈ 31. A second step-down transformer near the homes lowers 13 kV to 240 V.",
+      "diagram": true
+    },
+    {
+      "id": "97",
+      "source": "c5b09d31-269a-4995-b7f1-31704c042636",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows an electricity transmission system.\n\nWhat is the ratio of secondary turns to primary turns, Nₛ : Nₚ, of transformer P?",
+      "choices": [
+        "3 : 100",
+        "5 : 3",
+        "100 : 13",
+        "100 : 3"
+      ],
+      "answer": "D",
+      "explanation": "P raises 12 kV to 400 kV. Nₛ : Nₚ = 400 : 12 = 100 : 3.",
+      "diagram": true
+    },
+    {
+      "id": "98",
+      "source": "c5b09d31-269a-4995-b7f1-31704c042636",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows an electricity transmission system. The power plant supplies 6 MW of power to transformer P, which is ideal.\n\nWhat is the current in the 400 kV cables?",
+      "choices": [
+        "15 A",
+        "500 A",
+        "67 A",
+        "2400 A"
+      ],
+      "answer": "A",
+      "explanation": "I = P/V = 6 000 000/400 000 = 15 A. At 12 kV the current would be 500 A.",
+      "diagram": true
+    },
+    {
+      "id": "99",
+      "source": "39741893-7165-44dd-9cbd-5467f0126c4f",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer that lights a bulb labelled 6 V, 12 W at normal brightness.\n\nWhat is the current in the bulb?",
+      "choices": [
+        "2 A",
+        "0.5 A",
+        "0.05 A",
+        "72 A"
+      ],
+      "answer": "A",
+      "explanation": "I = P/V = 12/6 = 2 A.",
+      "diagram": true
+    },
+    {
+      "id": "100",
+      "source": "39741893-7165-44dd-9cbd-5467f0126c4f",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows an ideal transformer that lights a bulb labelled 6 V, 12 W at normal brightness.\n\nWhat is the current in the primary coil?",
+      "choices": [
+        "0.5 A",
+        "20 A",
+        "0.05 A",
+        "2 A"
+      ],
+      "answer": "C",
+      "explanation": "Ideal transformer: input power = 12 W. Iₚ = 12/240 = 0.05 A.",
+      "diagram": true
+    },
+    {
+      "id": "101",
+      "source": "39741893-7165-44dd-9cbd-5467f0126c4f",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer that lights a bulb labelled 6 V, 12 W at normal brightness. The secondary coil has 30 turns.\n\nHow many turns does the primary coil have?",
+      "choices": [
+        "1200",
+        "7200",
+        "40",
+        "180"
+      ],
+      "answer": "A",
+      "explanation": "Nₚ = Nₛ × Vₚ/Vₛ = 30 × 240/6 = 1200 turns.",
+      "diagram": true
+    },
+    {
+      "id": "102",
+      "source": "f16c0e35-9af0-4311-a84e-1f70c3b6d6ed",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "The diagram shows a copper rod between a pair of magnets that sit on an electronic balance. The reading of the balance changes when the current is switched on.\n\nWhich change makes the reading change by a larger amount?",
+      "choices": [
+        "Using a longer retort stand",
+        "Increasing the current in the copper rod",
+        "Decreasing the current in the copper rod",
+        "Using longer connecting wires"
+      ],
+      "answer": "B",
+      "explanation": "A larger current gives a larger force between the rod and the magnets, so the balance reading changes more.",
+      "diagram": true
+    },
+    {
+      "id": "103",
+      "source": "f16c0e35-9af0-4311-a84e-1f70c3b6d6ed",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "The diagram shows a copper rod clamped between a pair of magnets that sit on an electronic balance.\n\nWhy does the reading of the balance change when a current flows in the rod?",
+      "choices": [
+        "The current makes the copper rod heavier than before",
+        "The steel yoke is attracted to the retort stand",
+        "The rod pushes on the magnets with a force equal and opposite to the force on the rod",
+        "The current removes the magnetism of the two magnets"
+      ],
+      "answer": "C",
+      "explanation": "The magnetic field exerts a force on the rod, and the rod exerts an equal and opposite force on the magnets, which changes the balance reading.",
+      "diagram": true
+    },
+    {
+      "id": "104",
+      "source": "1c5393f7-9a2a-4c52-b631-5703c43f1a2e",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer that lights an 80 W bulb at normal brightness. The primary current, Iₚ, is measured as 0.40 A.\n\nWhat is the efficiency of the transformer?",
+      "choices": [
+        "80.0%",
+        "33.3%",
+        "96.0%",
+        "83.3%"
+      ],
+      "answer": "D",
+      "explanation": "Input power = 240 × 0.40 = 96 W. Efficiency = 80/96 × 100% = 83.3%.",
+      "diagram": true
+    },
+    {
+      "id": "105",
+      "source": "f8c6eb15-2716-427f-ac89-d9f40915b5a0",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a bulb connected to a 24 V a.c. supply through an ideal transformer. Suppose the bulb is rated 6 V, 12 W and lights at normal brightness.\n\nWhat is the current in the primary coil?",
+      "choices": [
+        "4.0 A",
+        "0.5 A",
+        "2.0 A",
+        "0.25 A"
+      ],
+      "answer": "B",
+      "explanation": "Ideal transformer: input power = 12 W. Iₚ = 12/24 = 0.5 A.",
+      "diagram": true
+    },
+    {
+      "id": "106",
+      "source": "77bb343d-9043-415f-ada3-e5483a7bbfeb",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The diagram shows a bar magnet in front of end P of a solenoid. The magnet is moved to the left, away from the solenoid.\n\nWhat are the poles at P and Q while the magnet is moving?",
+      "choices": [
+        "P: north, Q: north",
+        "P: south, Q: south",
+        "P: south, Q: north",
+        "P: north, Q: south"
+      ],
+      "answer": "C",
+      "explanation": "The N pole is moving away, so P becomes a south pole to attract it (Lenz's law). Q is then a north pole.",
+      "diagram": true
+    },
+    {
+      "id": "107",
+      "source": "77bb343d-9043-415f-ada3-e5483a7bbfeb",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The diagram shows a bar magnet in front of a solenoid. The magnet is pushed quickly into the solenoid and then left at rest inside it.\n\nWhat does the galvanometer pointer do?",
+      "choices": [
+        "It deflects and stays deflected",
+        "It deflects, then returns to zero",
+        "It keeps swinging left and right",
+        "It stays at zero all the time"
+      ],
+      "answer": "B",
+      "explanation": "A current is induced only while the magnet is moving. When the magnet is at rest the flux is not changing, so the pointer returns to zero.",
+      "diagram": true
+    },
+    {
+      "id": "108",
+      "source": "eeac07eb-474a-4a20-beb1-a4df5c7d5335",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a system for the transmission of electricity.\n\nWhich statement about transformer P is correct?",
+      "choices": [
+        "It is a step-down transformer with more turns on its secondary coil",
+        "It is a step-up transformer with more turns on its secondary coil",
+        "It is a step-up transformer with more turns on its primary coil",
+        "It is a step-down transformer with more turns on its primary coil"
+      ],
+      "answer": "B",
+      "explanation": "P raises the voltage from the power station before transmission, so it is a step-up transformer with Nₛ > Nₚ.",
+      "diagram": true
+    },
+    {
+      "id": "109",
+      "source": "eeac07eb-474a-4a20-beb1-a4df5c7d5335",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a system for the transmission of electricity.\n\nWhat is the job of the transformers that come after the long transmission cables?",
+      "choices": [
+        "To raise the voltage in stages so that the lamps are brighter",
+        "To change the alternating current into direct current",
+        "To lower the voltage in stages to a value suitable for consumers",
+        "To increase the power that reaches the consumers"
+      ],
+      "answer": "C",
+      "explanation": "Step-down transformers at the substations reduce the high transmission voltage to lower voltages for industry and homes.",
+      "diagram": true
+    },
+    {
+      "id": "110",
+      "source": "5e91a5af-28b6-4d20-80f4-160dd39c7d84",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The diagram shows a bicycle dynamo that lights the bicycle lamp.\n\nWhich energy change takes place in the dynamo?",
+      "choices": [
+        "Kinetic energy to electrical energy",
+        "Electrical energy to light energy",
+        "Electrical energy to kinetic energy",
+        "Chemical energy to electrical energy"
+      ],
+      "answer": "A",
+      "explanation": "The turning wheel drives the dynamo, which changes kinetic energy into electrical energy by electromagnetic induction.",
+      "diagram": true
+    },
+    {
+      "id": "111",
+      "source": "5e91a5af-28b6-4d20-80f4-160dd39c7d84",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The diagram shows a bicycle dynamo that lights the bicycle lamp.\n\nWhy does the lamp go out when the bicycle stops?",
+      "choices": [
+        "The iron core stops conducting electricity",
+        "The solenoid no longer has any resistance",
+        "The permanent magnet loses its magnetism",
+        "The magnetic flux through the solenoid stops changing"
+      ],
+      "answer": "D",
+      "explanation": "When the wheel stops there is no relative motion between the magnet and the solenoid, so no e.m.f. is induced.",
+      "diagram": true
+    },
+    {
+      "id": "112",
+      "source": "5e91a5af-28b6-4d20-80f4-160dd39c7d84",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The diagram shows a bicycle dynamo that lights the bicycle lamp.\n\nWhich change to the dynamo would make the lamp brighter at the same cycling speed?",
+      "choices": [
+        "Using thinner wires to the lamp",
+        "Using a solenoid with more turns",
+        "Using a weaker permanent magnet",
+        "Using a solenoid with fewer turns"
+      ],
+      "answer": "B",
+      "explanation": "More turns cut the magnetic flux, so a larger e.m.f. is induced at the same speed.",
+      "diagram": true
+    },
+    {
+      "id": "113",
+      "source": "531426a6-7e3e-4ec3-8e62-cf074eabe636",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The diagram shows a direct current generator.\n\nWhat is the function of the carbon brushes?",
+      "choices": [
+        "To reverse the direction of the magnetic field every half turn",
+        "To increase the e.m.f. induced in the coil",
+        "To make the coil turn between the two magnets",
+        "To keep the turning commutator connected to the outside circuit"
+      ],
+      "answer": "D",
+      "explanation": "The brushes press on the commutator, so the induced current can flow from the turning coil to the outside circuit.",
+      "diagram": true
+    },
+    {
+      "id": "114",
+      "source": "531426a6-7e3e-4ec3-8e62-cf074eabe636",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The diagram shows a direct current generator. The coil is turned at a steady speed.\n\nHow does the current in the outside circuit behave?",
+      "choices": [
+        "It changes direction every full turn of the coil",
+        "It flows in one direction but its size rises and falls",
+        "It flows in one direction with a steady size",
+        "It changes direction every half turn of the coil"
+      ],
+      "answer": "B",
+      "explanation": "The commutator swaps the connections every half turn, so the output current keeps one direction, but its size varies as the coil turns.",
+      "diagram": true
+    },
+    {
+      "id": "115",
+      "source": "531426a6-7e3e-4ec3-8e62-cf074eabe636",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The diagram shows a direct current generator. The commutator is replaced by two slip rings.\n\nWhat is the output now?",
+      "choices": [
+        "A larger direct current",
+        "No current at all",
+        "An alternating current",
+        "A steady direct current"
+      ],
+      "answer": "C",
+      "explanation": "With slip rings each end of the coil stays joined to the same brush, so the current in the outside circuit reverses every half turn.",
+      "diagram": true
+    },
+    {
+      "id": "116",
+      "source": "fbd65237-4eb0-465d-9f24-877fc342d34d",
+      "topic": "4.2 Electromagnetic Induction",
+      "question": "The diagram shows the pickup under the steel strings of an electric guitar. The pickup contains magnets with a coil wound round them.\n\nWhich principle produces an electrical signal when a string vibrates?",
+      "choices": [
+        "Transmission of electricity",
+        "Heating effect of a current",
+        "Electromagnetic induction",
+        "Force on a current-carrying conductor"
+      ],
+      "answer": "C",
+      "explanation": "The vibrating magnetised string changes the magnetic flux through the coil, so an e.m.f. is induced in the coil.",
+      "diagram": true
+    },
+    {
+      "id": "117",
+      "source": "0494f26e-b8f8-417a-9578-299cc950117f",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows two transformers connected to the same kind of power supply and bulb. The bulb on the right is brighter.\n\nWhat is the manipulated variable in this experiment?",
+      "choices": [
+        "The number of turns of the secondary coil",
+        "The voltage of the power supply",
+        "The number of turns of the primary coil",
+        "The brightness of the bulb"
+      ],
+      "answer": "A",
+      "explanation": "Only the number of secondary turns is different. The brightness of the bulb is the responding variable.",
+      "diagram": true
+    },
+    {
+      "id": "118",
+      "source": "ac554196-58f6-4c8c-8151-28633023ed5b",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "The diagram shows two circuits with solenoids of different numbers of turns wound on soft iron rods. The rods attract press nails.\n\nWhat is the responding variable in this experiment?",
+      "choices": [
+        "The number of press nails attracted",
+        "The type of rod in the solenoid",
+        "The current shown by the ammeter",
+        "The number of turns of the solenoid"
+      ],
+      "answer": "A",
+      "explanation": "The number of turns is changed, and the number of press nails attracted shows the strength of the magnetic field.",
+      "diagram": true
+    },
+    {
+      "id": "119",
+      "source": "ac554196-58f6-4c8c-8151-28633023ed5b",
+      "topic": "4.1 Force on a Current-carrying Conductor in a Magnetic Field",
+      "question": "The diagram shows two circuits with solenoids of different numbers of turns wound on soft iron rods. The rods attract press nails.\n\nWhy does each circuit have an ammeter and a rheostat?",
+      "choices": [
+        "To change the number of turns of each solenoid",
+        "To keep the current the same in both circuits",
+        "To make the current different in the two circuits",
+        "To measure the number of press nails attracted"
+      ],
+      "answer": "B",
+      "explanation": "The current must be the same in both circuits so that only the number of turns affects the result.",
+      "diagram": true
+    },
+    {
+      "id": "120",
+      "source": "dcab2db6-8d7b-47f8-b544-2bceeceedd26",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer whose core is built from thin sheets of soft iron. Each sheet is coated with an insulating layer.\n\nWhy are the sheets insulated from one another?",
+      "choices": [
+        "To stop magnetic flux from passing through the core",
+        "To stop the core from being magnetised by the coils",
+        "To stop eddy currents from flowing from one sheet to the next",
+        "To stop the primary current from reaching the secondary coil"
+      ],
+      "answer": "C",
+      "explanation": "The insulation breaks up the paths of the eddy currents, so they stay small and less heat is produced in the core.",
+      "diagram": true
+    },
+    {
+      "id": "121",
+      "source": "6efc1cc9-266b-4335-bd88-37023f77a0ac",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer that lights a bulb. The secondary coil is rewound with 150 turns.\n\nWhat is the output voltage now?",
+      "choices": [
+        "12 V",
+        "48 V",
+        "24 V",
+        "120 V"
+      ],
+      "answer": "A",
+      "explanation": "Vₛ = Nₛ/Nₚ × Vₚ = 150/3000 × 240 = 12 V.",
+      "diagram": true
+    },
+    {
+      "id": "122",
+      "source": "6efc1cc9-266b-4335-bd88-37023f77a0ac",
+      "topic": "4.3 Transformer",
+      "question": "The diagram shows a transformer that lights a 24 V, 48 W bulb at normal brightness. The current in the primary coil is measured as 0.25 A.\n\nWhat is the efficiency of the transformer?",
+      "choices": [
+        "96%",
+        "60%",
+        "75%",
+        "80%"
+      ],
+      "answer": "D",
+      "explanation": "Input power = 240 × 0.25 = 60 W. Efficiency = 48/60 × 100% = 80%.",
+      "diagram": true
     }
   ]
 }
