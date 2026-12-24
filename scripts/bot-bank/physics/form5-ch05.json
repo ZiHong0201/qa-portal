@@ -301,6 +301,1506 @@
       "answer": "A",
       "explanation": "Air molecules would get in the way of the electrons and slow them down, so the tube is emptied of air.",
       "diagram": false
+    },
+    {
+      "id": "21",
+      "source": "d26652c0-f054-4aa9-97b5-404d18e88db5",
+      "topic": "5.1 Electron",
+      "question": "Which scientist is credited with discovering the electron through his study of cathode rays?",
+      "choices": [
+        "Ernest Rutherford",
+        "Niels Bohr",
+        "James Chadwick",
+        "J. J. Thomson"
+      ],
+      "answer": "D",
+      "explanation": "J. J. Thomson discovered the electron in 1897 while studying cathode rays.",
+      "diagram": false
+    },
+    {
+      "id": "22",
+      "source": "31dc78f7-e29b-40db-8f1b-0a116418432b",
+      "topic": "5.1 Electron",
+      "question": "Why can electrons escape from the surface of a metal that is heated to a high temperature?",
+      "choices": [
+        "The heat changes the neutrons into free electrons",
+        "The free electrons gain enough kinetic energy to escape",
+        "The metal atoms break apart and release their protons",
+        "The hot air around the metal pulls the electrons out"
+      ],
+      "answer": "B",
+      "explanation": "Heating gives the free electrons enough kinetic energy to overcome the attraction of the metal and leave its surface. This is thermionic emission.",
+      "diagram": false
+    },
+    {
+      "id": "23",
+      "source": "cmtvakhbx01dcz0wkkneq5rie",
+      "topic": "5.1 Electron",
+      "question": "The current through the heater of a cathode is raised from 0.2 A to 0.3 A, so the cathode becomes hotter. What is the effect on the thermionic emission?",
+      "choices": [
+        "Fewer electrons are emitted each second",
+        "The emitted electrons become positive",
+        "Each electron carries a larger charge",
+        "More electrons are emitted each second"
+      ],
+      "answer": "D",
+      "explanation": "A hotter cathode gives more electrons enough energy to escape, so the rate of thermionic emission increases. The charge of an electron never changes.",
+      "diagram": false
+    },
+    {
+      "id": "24",
+      "source": "84c7c72b-e876-4875-8d34-00701e1b5c1d",
+      "topic": "5.1 Electron",
+      "question": "In a cathode ray tube, the temperature of the cathode is increased while the anode voltage is kept the same. Which quantity increases?",
+      "choices": [
+        "The charge carried by each of the electrons",
+        "The number of electrons emitted per second",
+        "The maximum speed of the electrons at the anode",
+        "The mass of each electron in the cathode ray"
+      ],
+      "answer": "B",
+      "explanation": "A hotter cathode emits more electrons per second. Their speed at the anode depends on the voltage between the cathode and the anode, not on the temperature.",
+      "diagram": false
+    },
+    {
+      "id": "25",
+      "source": "dc78e266-87d8-424b-bb69-29b9bde12018",
+      "topic": "5.1 Electron",
+      "question": "The voltage between the cathode and the anode of a vacuum tube is doubled. What happens to the maximum kinetic energy of each electron reaching the anode?",
+      "choices": [
+        "It is halved",
+        "It stays the same",
+        "It is doubled",
+        "It becomes four times as large"
+      ],
+      "answer": "C",
+      "explanation": "The kinetic energy gained is eV, so it is directly proportional to the voltage. Doubling V doubles the kinetic energy.",
+      "diagram": false
+    },
+    {
+      "id": "26",
+      "source": "84c7c72b-e876-4875-8d34-00701e1b5c1d",
+      "topic": "5.1 Electron",
+      "question": "The E.H.T. voltage of a cathode ray tube is increased from 1 kV to 4 kV. What happens to the maximum speed of the electrons?",
+      "choices": [
+        "It becomes 4 times as large",
+        "It becomes 2 times as large",
+        "It does not change at all",
+        "It becomes 16 times as large"
+      ],
+      "answer": "B",
+      "explanation": "eV = ½mv², so v is proportional to √V. When V is 4 times as large, v is √4 = 2 times as large.",
+      "diagram": false
+    },
+    {
+      "id": "27",
+      "source": "cmtvakvuo01fuz0wku5h2osoo",
+      "topic": "5.1 Electron",
+      "question": "Electrons in a cathode ray tube are accelerated from rest by a potential difference of 2.0 kV. What is the maximum speed of an electron?\n[e = 1.6 × 10⁻¹⁹ C, mass of an electron = 9.11 × 10⁻³¹ kg]",
+      "choices": [
+        "7.0 × 10¹⁴ m s⁻¹",
+        "1.9 × 10⁷ m s⁻¹",
+        "2.7 × 10⁷ m s⁻¹",
+        "8.4 × 10⁵ m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "eV = ½mv², so v = √(2eV/m) = √(2 × 1.6 × 10⁻¹⁹ × 2000 ÷ 9.11 × 10⁻³¹) = 2.7 × 10⁷ m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "28",
+      "source": "dc78e266-87d8-424b-bb69-29b9bde12018",
+      "topic": "5.1 Electron",
+      "question": "An electron reaches the anode of a vacuum tube with a kinetic energy of 3.2 × 10⁻¹⁶ J. It started from rest at the cathode. What is the potential difference between the cathode and the anode?\n[e = 1.6 × 10⁻¹⁹ C]",
+      "choices": [
+        "2000 V",
+        "5000 V",
+        "200 V",
+        "500 V"
+      ],
+      "answer": "A",
+      "explanation": "eV = kinetic energy, so V = 3.2 × 10⁻¹⁶ ÷ 1.6 × 10⁻¹⁹ = 2000 V.",
+      "diagram": false
+    },
+    {
+      "id": "29",
+      "source": "5e59e9d8-ca9f-466a-8273-0294626fe6e0",
+      "topic": "5.1 Electron",
+      "question": "What energy change takes place as an electron moves from the cathode to the anode in a cathode ray tube?",
+      "choices": [
+        "Electrical potential energy to kinetic energy",
+        "Kinetic energy to light energy and heat",
+        "Heat energy to electrical potential energy",
+        "Kinetic energy to electrical potential energy"
+      ],
+      "answer": "A",
+      "explanation": "The electric field between the cathode and the anode does work on the electron, so its electrical potential energy becomes kinetic energy (eV = ½mv²).",
+      "diagram": false
+    },
+    {
+      "id": "30",
+      "source": "51c3d257-3493-46ba-affc-8ad4132cd385",
+      "topic": "5.1 Electron",
+      "question": "What happens when cathode rays strike a fluorescent screen?",
+      "choices": [
+        "The screen darkens as the electrons absorb light",
+        "The screen glows because it becomes radioactive",
+        "The screen cools as the electrons absorb its heat",
+        "The screen glows as kinetic energy changes to light"
+      ],
+      "answer": "D",
+      "explanation": "The fast electrons are stopped by the fluorescent coating and their kinetic energy is changed into light energy, so the screen glows.",
+      "diagram": false
+    },
+    {
+      "id": "31",
+      "source": "3c2b40b7-8571-426d-8ad0-1b1189bdbc94",
+      "topic": "5.1 Electron",
+      "question": "Why is a beam of cathode rays deflected when it passes through a magnetic field?",
+      "choices": [
+        "The magnetic field slows the electrons until they fall",
+        "The electrons are tiny magnets that are pulled to a north pole",
+        "The moving electrons act as a current, so a force acts on them",
+        "The magnetic field removes the charge from the electrons"
+      ],
+      "answer": "C",
+      "explanation": "Moving charges are an electric current. A current in a magnetic field experiences a force, whose direction is given by Fleming's left-hand rule.",
+      "diagram": false
+    },
+    {
+      "id": "32",
+      "source": "3c2b40b7-8571-426d-8ad0-1b1189bdbc94",
+      "topic": "5.1 Electron",
+      "question": "Fleming's left-hand rule is used to find the direction in which a cathode ray beam is deflected by a magnetic field. In which direction should the \"current\" finger point?",
+      "choices": [
+        "In the same direction as the electrons move",
+        "Opposite to the direction the electrons move",
+        "In the direction of the deflection",
+        "From the north pole to the south pole"
+      ],
+      "answer": "B",
+      "explanation": "Electrons are negative, so the conventional current is opposite to their motion. The second finger must point against the direction of the beam.",
+      "diagram": false
+    },
+    {
+      "id": "33",
+      "source": "58ce2783-19d8-43d2-8e2c-70d5112f8c8f",
+      "topic": "5.1 Electron",
+      "question": "A cathode ray beam passes between two parallel plates connected to a d.c. supply. The potential difference across the plates is increased. What happens to the beam?",
+      "choices": [
+        "It is deflected more towards the positive plate",
+        "It goes straight on without any deflection",
+        "It is deflected more towards the negative plate",
+        "It is deflected less than it was before"
+      ],
+      "answer": "A",
+      "explanation": "A larger potential difference gives a stronger electric field and a larger force on the electrons, so the beam bends more towards the positive plate.",
+      "diagram": false
+    },
+    {
+      "id": "34",
+      "source": "cmtvakrkn01f0z0wkt62892u8",
+      "topic": "5.1 Electron",
+      "question": "Which observation shows that cathode rays are negatively charged?",
+      "choices": [
+        "They cast a sharp shadow of a metal cross",
+        "They make a fluorescent screen glow",
+        "They can travel through a vacuum",
+        "They bend towards a positively charged plate"
+      ],
+      "answer": "D",
+      "explanation": "Unlike charges attract. Being pulled towards the positive plate shows that the particles carry a negative charge.",
+      "diagram": false
+    },
+    {
+      "id": "35",
+      "source": "c935f925-644d-4236-93fc-4b1d15ad5d39",
+      "topic": "5.1 Electron",
+      "question": "A Maltese cross tube is working and a shadow formed by the cathode rays is seen on the screen. A bar magnet is then brought close to the side of the tube. What happens to this shadow?",
+      "choices": [
+        "It changes into one small bright spot",
+        "It stays exactly where it was before",
+        "It shifts to a new position on the screen",
+        "It disappears from the screen completely"
+      ],
+      "answer": "C",
+      "explanation": "The magnetic field exerts a force on the moving electrons and deflects them, so the shadow they form moves.",
+      "diagram": false
+    },
+    {
+      "id": "36",
+      "source": "f5e10735-b2e8-4012-80f8-1dbe493846b7",
+      "topic": "5.1 Electron",
+      "question": "In a Maltese cross tube, only the 6 V heater supply is switched on. The E.H.T. supply is off. A faint shadow of the cross is still seen on the screen. What forms this shadow?",
+      "choices": [
+        "Light from the glowing filament",
+        "Cathode rays from the anode",
+        "The magnetic field of the heater",
+        "X-rays from the metal cross"
+      ],
+      "answer": "A",
+      "explanation": "The hot filament gives out light, and the cross blocks this light. Without the E.H.T. the electrons are not accelerated to the screen.",
+      "diagram": false
+    },
+    {
+      "id": "37",
+      "source": "8c0962c5-d944-410d-9eb9-dfca5627c5ed",
+      "topic": "5.1 Electron",
+      "question": "To which terminal of the E.H.T. supply is the anode of a cathode ray tube connected, and why?",
+      "choices": [
+        "Negative terminal, so that it repels the protons",
+        "Negative terminal, so that it emits the electrons",
+        "Positive terminal, so that it heats the cathode",
+        "Positive terminal, so that it attracts the electrons"
+      ],
+      "answer": "D",
+      "explanation": "Electrons are negative, so the anode is made positive to attract and accelerate them. The cathode is the electrode that emits electrons.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "cda49524-dca3-4483-a06e-ed6fffd589e6",
+      "topic": "5.1 Electron",
+      "question": "In a vacuum tube, the 6 V heater supply is switched on but the E.H.T. supply is left off. What happens?",
+      "choices": [
+        "Electrons are emitted but are not accelerated to the anode",
+        "Electrons are accelerated to the anode but none are emitted",
+        "Electrons flow at high speed from the anode to the cathode",
+        "No electrons at all are emitted from the heated cathode"
+      ],
+      "answer": "A",
+      "explanation": "The heater makes the cathode emit electrons by thermionic emission. Without the E.H.T. there is no high voltage to accelerate them towards the anode.",
+      "diagram": false
+    },
+    {
+      "id": "39",
+      "source": "cmtvaktmg01ffz0wk1dg7x7my",
+      "topic": "5.1 Electron",
+      "question": "Which statement about thermionic emission is NOT correct?",
+      "choices": [
+        "It releases free electrons from the metal",
+        "It releases protons from the nuclei of the metal atoms",
+        "Its rate increases when the metal becomes hotter",
+        "It takes place at the surface of a heated metal"
+      ],
+      "answer": "B",
+      "explanation": "Thermionic emission releases free electrons from the surface of a hot metal. Protons stay inside the nuclei.",
+      "diagram": false
+    },
+    {
+      "id": "40",
+      "source": "fb8c5ac2-1015-4445-8f37-ff3a28d6d2bb",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "Which terminal of a diode must be connected to the positive terminal of a cell for the diode to be forward biased?",
+      "choices": [
+        "The collector, which is the n-type side",
+        "The base, which is the middle layer",
+        "The cathode, which is the n-type side",
+        "The anode, which is the p-type side"
+      ],
+      "answer": "D",
+      "explanation": "In forward bias the p-type side (anode) is joined to the positive terminal and the n-type side (cathode) to the negative terminal. Base and collector belong to a transistor.",
+      "diagram": false
+    },
+    {
+      "id": "41",
+      "source": "13fb4e0a-6487-43a2-b386-f8dbc5c27ec2",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "A diode is forward biased. How do the holes in the p-type side and the electrons in the n-type side move?",
+      "choices": [
+        "Only the holes move, away from the junction",
+        "Both move away from the p-n junction",
+        "Both move towards the p-n junction",
+        "Neither of them moves in the diode"
+      ],
+      "answer": "C",
+      "explanation": "The positive terminal pushes holes and the negative terminal pushes electrons towards the junction, so the depletion layer becomes thin and current flows.",
+      "diagram": false
+    },
+    {
+      "id": "42",
+      "source": "cmtvakt1h01f5z0wksfl6xkkf",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "Why does almost no current flow through a reverse-biased diode?",
+      "choices": [
+        "Electrons and holes are pulled away from the junction",
+        "The voltage of the battery is cancelled by the bulb",
+        "Electrons and holes are pushed across the junction",
+        "The diode has used up all of its charge carriers"
+      ],
+      "answer": "A",
+      "explanation": "In reverse bias the charge carriers are pulled away from the p-n junction, so the depletion layer becomes thicker and its resistance is very high.",
+      "diagram": false
+    },
+    {
+      "id": "43",
+      "source": "cmtvakzbb01gjz0wk1ooio93j",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "A diode is forward biased and the supply voltage is raised slowly from zero. When does a large current start to flow?",
+      "choices": [
+        "As soon as the supply voltage is above zero",
+        "Only when the voltage equals the mains voltage",
+        "When the supply voltage exceeds the junction voltage",
+        "Only after the diode has been turned round"
+      ],
+      "answer": "C",
+      "explanation": "The applied voltage must overcome the junction voltage across the depletion layer before the diode conducts well.",
+      "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "cmtvaktx501fkz0wk055ywgxh",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "Pure silicon is doped to make an n-type semiconductor. What are its majority charge carriers?",
+      "choices": [
+        "Positive ions",
+        "Protons",
+        "Holes",
+        "Free electrons"
+      ],
+      "answer": "D",
+      "explanation": "An n-type semiconductor has extra free electrons, which are its majority charge carriers. Holes are the majority carriers in p-type.",
+      "diagram": false
+    },
+    {
+      "id": "45",
+      "source": "cmtvaktx501fkz0wk055ywgxh",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "Which statement describes a semiconductor such as silicon?",
+      "choices": [
+        "It conducts better than an insulator but worse than a metal",
+        "It cannot conduct electricity under any condition",
+        "It conducts only when it is melted into a liquid",
+        "It conducts better than any metal at room temperature"
+      ],
+      "answer": "A",
+      "explanation": "The electrical conductivity of a semiconductor lies between that of a conductor and an insulator.",
+      "diagram": false
+    },
+    {
+      "id": "46",
+      "source": "25b649e6-8da2-4390-b653-de9bd7c2335b",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "A diode is sometimes compared to a one-way valve in a water pipe. Why?",
+      "choices": [
+        "It lowers the voltage of the supply",
+        "It lets current flow in one direction only",
+        "It makes a small current much larger",
+        "It stores charge and releases it later"
+      ],
+      "answer": "B",
+      "explanation": "A diode has a low resistance in forward bias and a very high resistance in reverse bias, so current can pass in one direction only.",
+      "diagram": false
+    },
+    {
+      "id": "47",
+      "source": "c8316f75-5201-4154-9655-a4fad7d7862c",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "A cell, a bulb and a diode are connected in series and the bulb lights up. The diode is then turned round. What is observed?",
+      "choices": [
+        "The bulb flashes on and off",
+        "The bulb goes off",
+        "The bulb becomes brighter",
+        "The bulb stays equally bright"
+      ],
+      "answer": "B",
+      "explanation": "Turning the diode round makes it reverse biased. Its resistance becomes very high, so almost no current flows and the bulb goes off.",
+      "diagram": false
+    },
+    {
+      "id": "48",
+      "source": "8777f78f-11ab-4ce8-8783-0c2b29e8902d",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "Two diodes are connected in series with a bulb and a battery. The two diodes point in opposite directions. What happens to the bulb?",
+      "choices": [
+        "It does not light whichever way the battery is connected",
+        "It lights only when the battery is connected one way",
+        "It lights up whichever way the battery is connected",
+        "It lights dimly whichever way the battery is connected"
+      ],
+      "answer": "A",
+      "explanation": "One of the two diodes is always reverse biased, so no current can flow for either battery direction.",
+      "diagram": false
+    },
+    {
+      "id": "49",
+      "source": "49103fe5-b1b1-4ef9-9ce8-e31471bce9d9",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "A light-emitting diode (LED) with a protective resistor is connected to an a.c. supply of frequency 2 Hz. What is observed?",
+      "choices": [
+        "The LED stays lit all the time",
+        "The LED flashes 2 times every second",
+        "The LED does not light at all",
+        "The LED flashes 4 times every second"
+      ],
+      "answer": "B",
+      "explanation": "An LED conducts only during the half of each cycle when it is forward biased. There is one such half-cycle per cycle, so it flashes 2 times per second.",
+      "diagram": false
+    },
+    {
+      "id": "50",
+      "source": "8a042325-b92f-47fc-a502-78e1e43a5bdd",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "A single diode is used for half-wave rectification of a 50 Hz a.c. supply. How many pulses of current pass through the load resistor in one second?",
+      "choices": [
+        "200",
+        "25",
+        "50",
+        "100"
+      ],
+      "answer": "C",
+      "explanation": "In half-wave rectification only one half of each cycle passes. There are 50 cycles per second, so there are 50 pulses per second.",
+      "diagram": false
+    },
+    {
+      "id": "51",
+      "source": "377dd1b7-be50-4806-9c3f-753a8b87bc9c",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "How does full-wave rectification differ from half-wave rectification?",
+      "choices": [
+        "The current in the load is perfectly steady",
+        "Current flows in the load during both halves of each cycle",
+        "Current flows in the load during one half of each cycle",
+        "The current in the load keeps changing its direction"
+      ],
+      "answer": "B",
+      "explanation": "A full-wave rectifier sends current through the load in the same direction during both half-cycles. A half-wave rectifier blocks one half-cycle.",
+      "diagram": false
+    },
+    {
+      "id": "52",
+      "source": "242b7520-9ec4-459f-995e-00eae81fb812",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "In a bridge rectifier made of four diodes, how many diodes conduct during each half-cycle of the a.c. input?",
+      "choices": [
+        "Four",
+        "Two",
+        "One",
+        "Three"
+      ],
+      "answer": "B",
+      "explanation": "In each half-cycle one pair of diodes is forward biased and conducts, while the other pair is reverse biased.",
+      "diagram": false
+    },
+    {
+      "id": "53",
+      "source": "77ff06e1-28d8-49f0-9bc4-94ffb648e6f4",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "A bridge rectifier is connected to a 50 Hz a.c. supply. A CRO shows the output across the load resistor, without a capacitor. What is the time between two neighbouring peaks of the trace?",
+      "choices": [
+        "0.04 s",
+        "0.005 s",
+        "0.02 s",
+        "0.01 s"
+      ],
+      "answer": "D",
+      "explanation": "The period of the supply is 1 ÷ 50 = 0.02 s. A full-wave rectifier gives a peak every half period: 0.02 ÷ 2 = 0.01 s.",
+      "diagram": false
+    },
+    {
+      "id": "54",
+      "source": "94d7252e-27b7-49c8-b3ee-ddb77c47b288",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "How does a capacitor smooth the output of a rectifier?",
+      "choices": [
+        "It turns the negative half-cycles into positive ones",
+        "It charges as the voltage rises and discharges as it falls",
+        "It lowers the frequency of the alternating supply",
+        "It blocks the current that flows in the reverse direction"
+      ],
+      "answer": "B",
+      "explanation": "The capacitor stores energy when the output voltage rises and releases it to the load when the voltage falls, so the voltage across the load changes less.",
+      "diagram": false
+    },
+    {
+      "id": "55",
+      "source": "8b3e5f62-5e19-4531-a5ff-fd0cb4ad4c42",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "The smoothing capacitor is removed from a working half-wave rectifier circuit. What is the output across the load resistor now?",
+      "choices": [
+        "An alternating current like the input",
+        "A perfectly steady direct current",
+        "A pulsating direct current with gaps",
+        "No current at all in the load"
+      ],
+      "answer": "C",
+      "explanation": "Without the capacitor the load receives only the unsmoothed half-wave pulses: current in one direction with gaps between the pulses.",
+      "diagram": false
+    },
+    {
+      "id": "56",
+      "source": "f84adc00-0e1b-4375-86a4-0be06e3a2c0c",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "Where should a smoothing capacitor be connected in a rectifier circuit?",
+      "choices": [
+        "In parallel with the load resistor",
+        "In series with the load resistor",
+        "In series with the a.c. supply",
+        "In parallel with the diode"
+      ],
+      "answer": "A",
+      "explanation": "The capacitor is connected across (in parallel with) the load, so that it can discharge through the load when the rectified voltage falls.",
+      "diagram": false
+    },
+    {
+      "id": "57",
+      "source": "49103fe5-b1b1-4ef9-9ce8-e31471bce9d9",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "A CRO shows the output of a half-wave rectifier as a row of positive pulses. The diode is then turned round. What does the CRO show now?",
+      "choices": [
+        "A flat line along the zero line of the screen",
+        "Pulses on the opposite side of the zero line",
+        "A complete alternating wave on both sides",
+        "The same positive pulses as it showed before"
+      ],
+      "answer": "B",
+      "explanation": "The reversed diode now conducts during the other half-cycles, so the current in the resistor, and the trace, is in the opposite direction.",
+      "diagram": false
+    },
+    {
+      "id": "58",
+      "source": "990c71a0-4421-4b3f-9811-ee5efcfb66c7",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "A student connects a cell, an ammeter and a diode in series. The ammeter reads 0.25 A. When the cell is reversed, the ammeter reads 0.00 A. What do the results show?",
+      "choices": [
+        "The diode is damaged in both directions",
+        "The diode conducts in one direction only",
+        "The diode stores charge from the cell",
+        "The diode conducts equally both ways"
+      ],
+      "answer": "B",
+      "explanation": "Current flows when the diode is forward biased (0.25 A) and not when it is reverse biased (0.00 A).",
+      "diagram": false
+    },
+    {
+      "id": "59",
+      "source": "13fb4e0a-6487-43a2-b386-f8dbc5c27ec2",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "Which row correctly gives the resistance of a diode?\n\nForward bias | Reverse bias",
+      "choices": [
+        "Very low | Very low",
+        "Very high | Very low",
+        "Very low | Very high",
+        "Very high | Very high"
+      ],
+      "answer": "C",
+      "explanation": "In forward bias the depletion layer is thin and the resistance is very low. In reverse bias the layer is thick and the resistance is very high.",
+      "diagram": false
+    },
+    {
+      "id": "60",
+      "source": "cmtvaki4701dhz0wk5ub2xfa2",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "How is a semiconductor diode made?",
+      "choices": [
+        "By joining a metal plate and an insulator",
+        "By joining two pieces of p-type semiconductor",
+        "By joining a p-type and an n-type semiconductor",
+        "By joining two n-type layers to a p-type layer"
+      ],
+      "answer": "C",
+      "explanation": "A diode is a p-n junction: one p-type and one n-type semiconductor joined together. Three layers make a transistor.",
+      "diagram": false
+    },
+    {
+      "id": "61",
+      "source": "cmtvaktx501fkz0wk055ywgxh",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "What is a \"hole\" in a semiconductor?",
+      "choices": [
+        "A proton that has left the nucleus of a silicon atom",
+        "A missing electron that acts as a positive charge carrier",
+        "A free electron that has gained extra energy",
+        "A gap in the wire where the current cannot pass"
+      ],
+      "answer": "B",
+      "explanation": "A hole is a vacancy left where an electron is missing. It behaves like a moving positive charge.",
+      "diagram": false
+    },
+    {
+      "id": "62",
+      "source": "48c93fce-b0b1-4b7a-8e5e-9c0a900cd8ca",
+      "topic": "5.3 Transistor",
+      "question": "How many terminals does a transistor have, and what are they called?",
+      "choices": [
+        "Three: emitter, base and collector",
+        "Two: anode and cathode",
+        "Three: anode, cathode and base",
+        "Two: emitter and collector"
+      ],
+      "answer": "A",
+      "explanation": "A transistor has three terminals: the emitter (E), the base (B) and the collector (C). A diode has two: anode and cathode.",
+      "diagram": false
+    },
+    {
+      "id": "63",
+      "source": "5681d9ee-f064-4df7-84ce-733f8e8cf390",
+      "topic": "5.3 Transistor",
+      "question": "In the circuit symbol of an npn transistor, which way does the arrow on the emitter point?",
+      "choices": [
+        "Towards the base, into the transistor",
+        "Away from the base, out of the transistor",
+        "Along the base, towards the collector",
+        "From the collector straight to the emitter"
+      ],
+      "answer": "B",
+      "explanation": "The arrow shows the direction of conventional current. In an npn transistor it points out from the base to the emitter; in a pnp transistor it points in.",
+      "diagram": false
+    },
+    {
+      "id": "64",
+      "source": "ac32f2e8-c9f3-4df5-b34c-d9d2930416bd",
+      "topic": "5.3 Transistor",
+      "question": "An npn transistor is switched on. How does the conventional current flow?",
+      "choices": [
+        "Into the base, out of the collector and the emitter",
+        "Into the emitter, out of the base and the collector",
+        "Into the base and the collector, out of the emitter",
+        "Into the collector, out of the base and the emitter"
+      ],
+      "answer": "C",
+      "explanation": "In an npn transistor the base current and the collector current flow in and combine to leave at the emitter: I_E = I_B + I_C.",
+      "diagram": false
+    },
+    {
+      "id": "65",
+      "source": "ff1f5e1d-096a-4542-811a-a4088c7eb58a",
+      "topic": "5.3 Transistor",
+      "question": "In a transistor circuit, the emitter current is 5.05 mA and the collector current is 5.00 mA. What is the base current?",
+      "choices": [
+        "50 µA",
+        "500 µA",
+        "5 µA",
+        "10.05 mA"
+      ],
+      "answer": "A",
+      "explanation": "I_B = I_E − I_C = 5.05 − 5.00 = 0.05 mA = 50 µA.",
+      "diagram": false
+    },
+    {
+      "id": "66",
+      "source": "91bdfd16-f9ac-4584-afcc-d35e08de85b9",
+      "topic": "5.3 Transistor",
+      "question": "The base current of a transistor is 40 µA and the collector current is 6.0 mA. What is the amplification factor, β?",
+      "choices": [
+        "15",
+        "0.15",
+        "150",
+        "240"
+      ],
+      "answer": "C",
+      "explanation": "β = I_C ÷ I_B = 6.0 × 10⁻³ ÷ 40 × 10⁻⁶ = 150.",
+      "diagram": false
+    },
+    {
+      "id": "67",
+      "source": "a4a2a495-ad2d-4f4a-871c-6f78a26b41ee",
+      "topic": "5.3 Transistor",
+      "question": "A transistor has an amplification factor, β, of 120. What is the collector current when the base current is 25 µA?",
+      "choices": [
+        "0.3 mA",
+        "4.8 mA",
+        "30 mA",
+        "3.0 mA"
+      ],
+      "answer": "D",
+      "explanation": "I_C = β × I_B = 120 × 25 µA = 3000 µA = 3.0 mA.",
+      "diagram": false
+    },
+    {
+      "id": "68",
+      "source": "91bdfd16-f9ac-4584-afcc-d35e08de85b9",
+      "topic": "5.3 Transistor",
+      "question": "A transistor with an amplification factor, β, of 200 must give a collector current of 10 mA. What base current is needed?",
+      "choices": [
+        "500 µA",
+        "20 µA",
+        "2 mA",
+        "50 µA"
+      ],
+      "answer": "D",
+      "explanation": "I_B = I_C ÷ β = 10 mA ÷ 200 = 0.05 mA = 50 µA.",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "a4a2a495-ad2d-4f4a-871c-6f78a26b41ee",
+      "topic": "5.3 Transistor",
+      "question": "A student measures the currents in a transistor circuit.\n\nI_B (µA): 10, 20, 30\nI_C (mA): 1.5, 3.0, 4.5\n\nWhat do the results show?",
+      "choices": [
+        "The value of I_C does not depend on the value of I_B",
+        "The value of I_C falls when the value of I_B rises",
+        "A large change in I_B causes a small change in I_C",
+        "A small change in I_B causes a large change in I_C"
+      ],
+      "answer": "D",
+      "explanation": "Each rise of 10 µA in I_B raises I_C by 1.5 mA, which is 150 times as much. This is how a transistor amplifies current.",
+      "diagram": false
+    },
+    {
+      "id": "70",
+      "source": "eccf0eef-bbfa-463a-81da-12ef5fc3d8af",
+      "topic": "5.3 Transistor",
+      "question": "The base of an npn transistor is connected directly to its emitter, so the base current is zero. What is the collector current?",
+      "choices": [
+        "Zero, because the transistor is switched off",
+        "Large, because the collector is still connected",
+        "Equal in size to the emitter current",
+        "Small, because only the base is switched off"
+      ],
+      "answer": "A",
+      "explanation": "With no base current the transistor is off, so no collector current flows.",
+      "diagram": false
+    },
+    {
+      "id": "71",
+      "source": "ac0fd5c3-a9de-4468-aae5-12daef4381db",
+      "topic": "5.3 Transistor",
+      "question": "A microphone produces a very small changing current. A transistor is used to produce a much larger changing current for a loudspeaker. Where is the microphone signal fed in?",
+      "choices": [
+        "Directly across the loudspeaker",
+        "Directly across the battery",
+        "To the collector circuit of the transistor",
+        "To the base circuit of the transistor"
+      ],
+      "answer": "D",
+      "explanation": "A small change in base current produces a large change in collector current, so the weak signal goes to the base and the loudspeaker is in the collector circuit.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "94075ab1-684b-4133-aed7-0685962aabea",
+      "topic": "5.3 Transistor",
+      "question": "When does an npn transistor switch on?",
+      "choices": [
+        "When the base-emitter voltage reaches a minimum value",
+        "When the emitter current becomes smaller than I_B",
+        "When the base-emitter voltage falls to zero",
+        "When the collector is disconnected from the supply"
+      ],
+      "answer": "A",
+      "explanation": "A transistor switches on only when the voltage between base and emitter, V_BE, reaches a certain minimum value, so that a base current flows.",
+      "diagram": false
+    },
+    {
+      "id": "73",
+      "source": "82511ad5-f5dd-4906-97d1-85d814b51242",
+      "topic": "5.3 Transistor",
+      "question": "A 2 kΩ resistor and a 4 kΩ resistor are connected in series across a 12 V supply. What is the potential difference across the 4 kΩ resistor?",
+      "choices": [
+        "8 V",
+        "4 V",
+        "6 V",
+        "12 V"
+      ],
+      "answer": "A",
+      "explanation": "V = 4 ÷ (2 + 4) × 12 = 8 V. In a potential divider the larger resistance takes the larger share of the voltage.",
+      "diagram": false
+    },
+    {
+      "id": "74",
+      "source": "044c6a0b-d67e-4a38-8686-b8ced55b09fa",
+      "topic": "5.3 Transistor",
+      "question": "A light-dependent resistor (LDR) has a resistance of 400 Ω in sunlight and 1 MΩ in darkness. It is in series with a fixed resistor across a battery. When is the potential difference across the LDR largest?",
+      "choices": [
+        "It is always the same",
+        "In dim room light",
+        "In complete darkness",
+        "In bright sunlight"
+      ],
+      "answer": "C",
+      "explanation": "In darkness the LDR has its highest resistance, so it takes the largest share of the battery voltage.",
+      "diagram": false
+    },
+    {
+      "id": "75",
+      "source": "692cf429-58d6-4839-b819-8ec2363cf4f9",
+      "topic": "5.3 Transistor",
+      "question": "An npn transistor circuit must light an LED when the surroundings become dark. Where should the LDR be placed in the potential divider?",
+      "choices": [
+        "In series with the LED at the collector",
+        "Between the base and the positive line",
+        "Between the base and the 0 V line",
+        "In series with the battery itself"
+      ],
+      "answer": "C",
+      "explanation": "In the dark the LDR resistance is high. Placed between the base and the 0 V line, it then takes a large voltage, which switches the transistor on.",
+      "diagram": false
+    },
+    {
+      "id": "76",
+      "source": "3208ceba-e722-4e1b-b1e8-dc81e36ddf69",
+      "topic": "5.3 Transistor",
+      "question": "In a transistor switch circuit, the sensor (an LDR or a thermistor) is connected in series with a fixed resistor to form a potential divider. Why?",
+      "choices": [
+        "To change alternating current into direct current",
+        "To store charge for use in the collector circuit",
+        "To raise the total voltage supplied by the battery",
+        "To turn a change in resistance into a change in base voltage"
+      ],
+      "answer": "D",
+      "explanation": "When the resistance of the sensor changes, its share of the supply voltage changes. This changes the base voltage, which switches the transistor on or off.",
+      "diagram": false
+    },
+    {
+      "id": "77",
+      "source": "94075ab1-684b-4133-aed7-0685962aabea",
+      "topic": "5.3 Transistor",
+      "question": "In a transistor switch circuit, where is the output device, such as a bulb or a buzzer, connected?",
+      "choices": [
+        "In parallel with the sensor of the potential divider",
+        "In the collector circuit, where the current is large",
+        "In the base circuit, where the current is small",
+        "In parallel with the resistor that protects the base"
+      ],
+      "answer": "B",
+      "explanation": "The small base current only controls the transistor. The output device is placed in the collector circuit, which carries the large current needed to work it.",
+      "diagram": false
+    },
+    {
+      "id": "78",
+      "source": "cmtvaknk901ebz0wkall57csq",
+      "topic": "5.3 Transistor",
+      "question": "A thermistor and a 5 kΩ resistor are connected in series across a 9 V supply. A transistor switches on when the potential difference across the 5 kΩ resistor is at least 3 V. What is the largest thermistor resistance for which the transistor is on?",
+      "choices": [
+        "2.5 kΩ",
+        "10 kΩ",
+        "15 kΩ",
+        "7.5 kΩ"
+      ],
+      "answer": "B",
+      "explanation": "Current = 3 V ÷ 5 kΩ = 0.6 mA. The thermistor has 9 − 3 = 6 V across it, so R = 6 V ÷ 0.6 mA = 10 kΩ.",
+      "diagram": false
+    },
+    {
+      "id": "79",
+      "source": "82511ad5-f5dd-4906-97d1-85d814b51242",
+      "topic": "5.3 Transistor",
+      "question": "A 9 kΩ resistor is connected between the positive line and the base of a transistor, and an LDR between the base and the 0 V line. The supply is 12 V. What is the base voltage when the LDR has a resistance of 3 kΩ?",
+      "choices": [
+        "9 V",
+        "1 V",
+        "3 V",
+        "4 V"
+      ],
+      "answer": "C",
+      "explanation": "Base voltage = voltage across the LDR = 3 ÷ (9 + 3) × 12 = 3 V.",
+      "diagram": false
+    },
+    {
+      "id": "80",
+      "source": "bd160bc5-9885-459c-ab96-92d3c27d6c4c",
+      "topic": "5.3 Transistor",
+      "question": "In a light-controlled switch, the fixed resistor of the potential divider is replaced by a variable resistor. What is the purpose of this?",
+      "choices": [
+        "To increase the amplification of the transistor",
+        "To raise the voltage supplied by the battery",
+        "To set the light level at which the lamp switches on",
+        "To make the LDR respond to temperature"
+      ],
+      "answer": "C",
+      "explanation": "Changing the variable resistor changes the share of the voltage across the LDR, so the base voltage reaches the switch-on value at a different brightness.",
+      "diagram": false
+    },
+    {
+      "id": "81",
+      "source": "cmtvaktc101faz0wk1w5sn52w",
+      "topic": "5.3 Transistor",
+      "question": "Which row correctly gives a use of a diode and a use of a transistor?",
+      "choices": [
+        "Diode: rectifier | Transistor: current amplifier",
+        "Diode: current amplifier | Transistor: smoother",
+        "Diode: current amplifier | Transistor: rectifier",
+        "Diode: automatic switch | Transistor: rectifier"
+      ],
+      "answer": "A",
+      "explanation": "A diode is used as a rectifier. A transistor is used as a current amplifier and as an automatic switch.",
+      "diagram": false
+    },
+    {
+      "id": "82",
+      "source": "4404e322-fe38-4038-942a-4e74444380ad",
+      "topic": "5.3 Transistor",
+      "question": "Which statement about a working npn transistor is NOT correct?",
+      "choices": [
+        "No collector current flows when there is no base current",
+        "The base current is larger than the collector current",
+        "The emitter current is the largest of the three currents",
+        "A small base current controls the collector current"
+      ],
+      "answer": "B",
+      "explanation": "The base current is much smaller than the collector current. I_E = I_B + I_C, so I_E > I_C > I_B.",
+      "diagram": false
+    },
+    {
+      "id": "83",
+      "source": "e94a6be1-b5e8-481e-9355-b082a26ad6e2",
+      "topic": "5.3 Transistor",
+      "question": "A farmer wants a fan to start automatically when a chicken coop becomes too hot. Which component should be used as the sensor in the transistor circuit?",
+      "choices": [
+        "A light-dependent resistor",
+        "A light-emitting diode",
+        "A capacitor",
+        "A thermistor"
+      ],
+      "answer": "D",
+      "explanation": "A thermistor responds to temperature: its resistance falls when it gets hot. An LDR responds to light.",
+      "diagram": false
+    },
+    {
+      "id": "84",
+      "source": "cceaa03b-3b79-4ce7-a25d-145acf968446",
+      "topic": "5.3 Transistor",
+      "question": "How is an npn transistor built?",
+      "choices": [
+        "A thin n-type layer between two p-type layers",
+        "A thin p-type layer between two n-type layers",
+        "Three n-type layers joined in a row",
+        "One p-type layer joined to one n-type layer"
+      ],
+      "answer": "B",
+      "explanation": "An npn transistor has a thin p-type base between an n-type emitter and an n-type collector. A pnp transistor is the other way round.",
+      "diagram": false
+    },
+    {
+      "id": "85",
+      "source": "ff1f5e1d-096a-4542-811a-a4088c7eb58a",
+      "topic": "5.3 Transistor",
+      "question": "A transistor has an amplification factor, β, of 100 and a base current of 30 µA. What is the emitter current?",
+      "choices": [
+        "2.97 mA",
+        "3.30 mA",
+        "3.03 mA",
+        "3.00 mA"
+      ],
+      "answer": "C",
+      "explanation": "I_C = 100 × 30 µA = 3.00 mA. I_E = I_B + I_C = 0.03 + 3.00 = 3.03 mA.",
+      "diagram": false
+    },
+    {
+      "id": "86",
+      "source": "7454762e-db9a-45b4-b854-5b7664ce1cfb",
+      "topic": "5.1 Electron",
+      "question": "The diagram shows an electron leaving a metal surface that is heated by a heating filament in a vacuum tube.\n\nIn a cathode ray tube, what is this metal called and to which terminal of the E.H.T. supply is it connected?",
+      "choices": [
+        "Anode, negative terminal",
+        "Anode, positive terminal",
+        "Cathode, negative terminal",
+        "Cathode, positive terminal"
+      ],
+      "answer": "C",
+      "explanation": "The heated metal that emits electrons is the cathode. It is joined to the negative terminal of the E.H.T., and the anode to the positive terminal.",
+      "diagram": true
+    },
+    {
+      "id": "87",
+      "source": "7454762e-db9a-45b4-b854-5b7664ce1cfb",
+      "topic": "5.1 Electron",
+      "question": "The diagram shows an electron leaving a metal surface that is heated by a heating filament in a vacuum tube.\n\nThe heating filament is switched off and the metal cools down. What happens?",
+      "choices": [
+        "Electrons are emitted from the metal at a faster rate",
+        "Electrons flow from the metal into the filament",
+        "Electrons are no longer emitted from the metal",
+        "Protons are emitted from the metal instead"
+      ],
+      "answer": "C",
+      "explanation": "Thermionic emission needs a hot metal. When the metal cools, the electrons no longer have enough energy to escape.",
+      "diagram": true
+    },
+    {
+      "id": "88",
+      "source": "3f473b1c-5c44-43e6-ac84-6f2527de5c9a",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a circuit with a 2 kΩ resistor between R and S and a light-dependent resistor (LDR) between S and T, on a 15 V supply.\n\nWhat is the potential difference across RS when the resistance of the LDR is 3 kΩ?",
+      "choices": [
+        "9 V",
+        "5 V",
+        "6 V",
+        "10 V"
+      ],
+      "answer": "C",
+      "explanation": "V_RS = 2 ÷ (2 + 3) × 15 = 6 V.",
+      "diagram": true
+    },
+    {
+      "id": "89",
+      "source": "3f473b1c-5c44-43e6-ac84-6f2527de5c9a",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a circuit with a 2 kΩ resistor between R and S and a light-dependent resistor (LDR) between S and T, on a 15 V supply.\n\nWhat is the resistance of the LDR when the potential difference across ST is 12 V?",
+      "choices": [
+        "10 kΩ",
+        "0.5 kΩ",
+        "6 kΩ",
+        "8 kΩ"
+      ],
+      "answer": "D",
+      "explanation": "V_RS = 15 − 12 = 3 V, so the current is 3 V ÷ 2 kΩ = 1.5 mA. R_LDR = 12 V ÷ 1.5 mA = 8 kΩ.",
+      "diagram": true
+    },
+    {
+      "id": "90",
+      "source": "3f473b1c-5c44-43e6-ac84-6f2527de5c9a",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a transistor circuit that controls an electric bell through a relay switch.\n\nWhat is the function of the relay switch?",
+      "choices": [
+        "It lets the transistor circuit switch on the separate bell circuit",
+        "It changes the alternating current of the bell circuit to direct current",
+        "It detects the change of brightness in the surroundings",
+        "It amplifies the base current that flows into the transistor"
+      ],
+      "answer": "A",
+      "explanation": "The current through the relay coil closes the contacts of the second circuit, so the small transistor circuit can switch on the bell, which has its own a.c. supply.",
+      "diagram": true
+    },
+    {
+      "id": "91",
+      "source": "98deaafe-6116-4f20-9759-500a8794f40f",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a temperature-controlled circuit with a thermistor, R_T, and a 20 kΩ resistor, R, on a 6 V supply.\n\nWhat is the potential difference across XY when the resistance of the thermistor is 10 kΩ?",
+      "choices": [
+        "6.0 V",
+        "4.0 V",
+        "2.0 V",
+        "3.0 V"
+      ],
+      "answer": "B",
+      "explanation": "V_XY = 20 ÷ (10 + 20) × 6 = 4.0 V.",
+      "diagram": true
+    },
+    {
+      "id": "92",
+      "source": "98deaafe-6116-4f20-9759-500a8794f40f",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a temperature-controlled circuit with a thermistor, R_T, and a 20 kΩ resistor, R.\n\nWhat happens when the temperature of the thermistor rises?",
+      "choices": [
+        "R_T decreases, the voltage across XY decreases, the bulb lights up",
+        "R_T increases, the voltage across XY decreases, the bulb lights up",
+        "R_T decreases, the voltage across XY increases, the bulb lights up",
+        "R_T increases, the voltage across XY increases, the bulb goes off"
+      ],
+      "answer": "C",
+      "explanation": "A hot thermistor has a low resistance, so R takes a larger share of the 6 V. The base voltage (V_XY) rises and the transistor switches the bulb on.",
+      "diagram": true
+    },
+    {
+      "id": "93",
+      "source": "98deaafe-6116-4f20-9759-500a8794f40f",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a temperature-controlled circuit with a thermistor, R_T, and a 20 kΩ resistor, R.\n\nWhat is the function of the 1 kΩ resistor?",
+      "choices": [
+        "To limit the current flowing through the bulb",
+        "To increase the voltage of the 6 V battery",
+        "To limit the current flowing into the base",
+        "To detect the temperature of the surroundings"
+      ],
+      "answer": "C",
+      "explanation": "The 1 kΩ resistor is in series with the base. It limits the base current so that the transistor is not damaged.",
+      "diagram": true
+    },
+    {
+      "id": "94",
+      "source": "98deaafe-6116-4f20-9759-500a8794f40f",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a temperature-controlled circuit with a thermistor, R_T, and a 20 kΩ resistor, R.\n\nThe positions of R_T and R are interchanged. When does the bulb light up now?",
+      "choices": [
+        "When the surroundings are dark",
+        "When the surroundings are bright",
+        "When the surroundings are cold",
+        "When the surroundings are hot"
+      ],
+      "answer": "C",
+      "explanation": "The thermistor is now between the base and the 0 V line. When cold, its resistance is high, so the base voltage is high and the transistor switches on.",
+      "diagram": true
+    },
+    {
+      "id": "95",
+      "source": "67ffeeaf-4dbc-4bdf-b61e-f76ad67ad8be",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a transistor circuit with bulb P in the base circuit and bulb Q in the collector circuit. Both bulbs are lit when switch S is closed.\n\nSwitch S is then opened. What happens?",
+      "choices": [
+        "Bulb P goes off but bulb Q stays lit",
+        "Both bulb P and bulb Q go off",
+        "Both bulb P and bulb Q stay lit",
+        "Bulb P stays lit but bulb Q goes off"
+      ],
+      "answer": "B",
+      "explanation": "Opening S stops the base current, so P goes off. With no base current there is no collector current, so Q goes off too.",
+      "diagram": true
+    },
+    {
+      "id": "96",
+      "source": "67ffeeaf-4dbc-4bdf-b61e-f76ad67ad8be",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a transistor circuit with bulb P in the base circuit and bulb Q in the collector circuit.\n\nThe resistor is replaced by one of higher resistance. What happens when switch S is closed?",
+      "choices": [
+        "I_B increases and bulb Q becomes brighter",
+        "I_B decreases and bulb Q becomes dimmer",
+        "I_B increases and bulb Q becomes dimmer",
+        "I_B decreases and bulb Q becomes brighter"
+      ],
+      "answer": "B",
+      "explanation": "A larger resistance gives a smaller base current. The collector current, which depends on I_B, also falls, so Q is dimmer.",
+      "diagram": true
+    },
+    {
+      "id": "97",
+      "source": "67ffeeaf-4dbc-4bdf-b61e-f76ad67ad8be",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a transistor circuit with bulb P in the base circuit and bulb Q in the collector circuit.\n\nThe current in bulb P is 0.1 mA and the current in bulb Q is 15 mA. What is the emitter current, I_E?",
+      "choices": [
+        "150 mA",
+        "14.9 mA",
+        "1.5 mA",
+        "15.1 mA"
+      ],
+      "answer": "D",
+      "explanation": "I_E = I_B + I_C = 0.1 + 15 = 15.1 mA.",
+      "diagram": true
+    },
+    {
+      "id": "98",
+      "source": "8224a6cc-2d15-46a3-b6b8-e4081e0cc391",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "The diagram shows four diodes, D₁, D₂, D₃ and D₄, connected to a cell and a resistor.\n\nThrough which diodes does the current flow?",
+      "choices": [
+        "D₁ and D₂",
+        "D₁ and D₄",
+        "D₂ and D₃",
+        "D₃ and D₄"
+      ],
+      "answer": "C",
+      "explanation": "Current leaves the positive terminal, passes D₂ (forward biased), the resistor and then D₃ (forward biased) back to the cell. D₁ and D₄ are reverse biased.",
+      "diagram": true
+    },
+    {
+      "id": "99",
+      "source": "8224a6cc-2d15-46a3-b6b8-e4081e0cc391",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "The diagram shows four diodes, D₁, D₂, D₃ and D₄, connected to a cell and a resistor.\n\nThe terminals of the cell are reversed. What happens?",
+      "choices": [
+        "D₁ and D₄ conduct; the current in the resistor keeps its direction",
+        "D₂ and D₃ conduct; the current in the resistor keeps its direction",
+        "D₁ and D₄ conduct; the current in the resistor is reversed",
+        "D₂ and D₃ conduct; the current in the resistor is reversed"
+      ],
+      "answer": "A",
+      "explanation": "With the cell reversed, D₄ and D₁ become forward biased and the current still passes through the resistor the same way. This is how a bridge gives full-wave rectification.",
+      "diagram": true
+    },
+    {
+      "id": "100",
+      "source": "8237e1e7-8471-4a50-8f09-f84961678a8a",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows the symbol of a transistor with terminals X, Y and Z.\n\nWhat type of transistor is it, and how can you tell?",
+      "choices": [
+        "pnp, because the arrow points towards the base",
+        "npn, because the arrow points away from the base",
+        "npn, because the arrow points towards the base",
+        "pnp, because the arrow points away from the base"
+      ],
+      "answer": "A",
+      "explanation": "The arrow on the emitter of a pnp transistor points in towards the base. In an npn transistor it points out.",
+      "diagram": true
+    },
+    {
+      "id": "101",
+      "source": "8237e1e7-8471-4a50-8f09-f84961678a8a",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows the symbol of a transistor with terminals X, Y and Z.\n\nWhich terminal carries the largest current when the transistor is switched on?",
+      "choices": [
+        "Y, because it is the base",
+        "Z, because it is the emitter",
+        "X, because it is the collector",
+        "Y, because it is the emitter"
+      ],
+      "answer": "B",
+      "explanation": "The terminal with the arrow, Z, is the emitter. I_E = I_B + I_C, so the emitter current is the largest.",
+      "diagram": true
+    },
+    {
+      "id": "102",
+      "source": "4d3ed1eb-f890-43d4-a2cc-0b64000987a8",
+      "topic": "5.1 Electron",
+      "question": "The diagram shows a Maltese cross tube. A sharp shadow of the cross is formed on the screen by the cathode rays.\n\nWhat does the sharp shadow show about cathode rays?",
+      "choices": [
+        "They are deflected by magnets",
+        "They are a type of light wave",
+        "They travel in straight lines",
+        "They are negatively charged"
+      ],
+      "answer": "C",
+      "explanation": "The cross blocks the rays and a sharp shadow of the same shape is formed, so the rays must travel in straight lines.",
+      "diagram": true
+    },
+    {
+      "id": "103",
+      "source": "4d3ed1eb-f890-43d4-a2cc-0b64000987a8",
+      "topic": "5.1 Electron",
+      "question": "The diagram shows a Maltese cross tube connected to a 6 V power supply and an E.H.T. supply.\n\nWhat is the function of the 6 V power supply?",
+      "choices": [
+        "To make screen Z glow when electrons hit it",
+        "To heat filament X so that electrons are emitted",
+        "To deflect the electrons towards the cross",
+        "To accelerate the electrons towards part Y"
+      ],
+      "answer": "B",
+      "explanation": "The 6 V supply sends a current through filament X, which heats the cathode so that it emits electrons. The E.H.T. accelerates them.",
+      "diagram": true
+    },
+    {
+      "id": "104",
+      "source": "4d3ed1eb-f890-43d4-a2cc-0b64000987a8",
+      "topic": "5.1 Electron",
+      "question": "The diagram shows a Maltese cross tube that is switched on. The screen, Z, glows around the shadow of the cross.\n\nThe E.H.T. voltage is increased. What is observed on the screen?",
+      "choices": [
+        "The glow becomes dimmer",
+        "The shadow disappears at once",
+        "The shadow turns upside down",
+        "The glow becomes brighter"
+      ],
+      "answer": "D",
+      "explanation": "A higher voltage gives the electrons more kinetic energy, so more energy is changed to light at the screen.",
+      "diagram": true
+    },
+    {
+      "id": "105",
+      "source": "9906f238-bd50-49f6-bfea-b0bbaa119f6b",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "The diagram shows a CRO connected across the resistor of a rectifier circuit (the diode and the capacitor are not drawn) and the trace obtained with a smoothing capacitor.\n\nThe capacitor is replaced by one of larger capacitance. How does the trace change?",
+      "choices": [
+        "The fall in voltage during X becomes larger",
+        "The fall in voltage during X becomes smaller",
+        "The trace becomes a complete a.c. wave",
+        "The peaks of the trace become twice as high"
+      ],
+      "answer": "B",
+      "explanation": "A larger capacitor stores more charge, so its voltage falls less while it discharges through the resistor. The output is smoother.",
+      "diagram": true
+    },
+    {
+      "id": "106",
+      "source": "9906f238-bd50-49f6-bfea-b0bbaa119f6b",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "The diagram shows a CRO connected across the resistor of a rectifier circuit (the diode and the capacitor are not drawn) and the trace obtained with a smoothing capacitor.\n\nWhat supplies the current in the resistor during time X?",
+      "choices": [
+        "The CRO, through its two leads",
+        "The capacitor, which is charging",
+        "The a.c. supply, through the diode",
+        "The capacitor, which is discharging"
+      ],
+      "answer": "D",
+      "explanation": "During X the rectified voltage has fallen, so the capacitor discharges through the resistor and the voltage drops only slowly.",
+      "diagram": true
+    },
+    {
+      "id": "107",
+      "source": "9b148230-6f00-4530-82ab-806e33e97fe1",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "The diagram shows two diodes connected in parallel in a circuit with three bulbs, P, Q and R.\n\nThe terminals of the cell are reversed and the switch is closed. Which bulbs light up?",
+      "choices": [
+        "Q and R",
+        "P and Q",
+        "P and R",
+        "P, Q and R"
+      ],
+      "answer": "A",
+      "explanation": "With the cell reversed, the diode in series with Q is forward biased and the diode in series with P is reverse biased. The current passes through Q and R.",
+      "diagram": true
+    },
+    {
+      "id": "108",
+      "source": "9b148230-6f00-4530-82ab-806e33e97fe1",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "The diagram shows two diodes connected in parallel in a circuit with three bulbs, P, Q and R.\n\nBulb P is removed from its holder and the switch is closed. Which bulbs light up?",
+      "choices": [
+        "Bulb Q only",
+        "Bulb R only",
+        "No bulb lights up",
+        "Bulbs Q and R"
+      ],
+      "answer": "C",
+      "explanation": "The branch with P is now open, and the diode in the branch with Q is reverse biased. No current can flow, so R does not light either.",
+      "diagram": true
+    },
+    {
+      "id": "109",
+      "source": "9b148230-6f00-4530-82ab-806e33e97fe1",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "The diagram shows two diodes connected in parallel in a circuit with three bulbs, P, Q and R.\n\nThe diode in series with bulb Q is turned round and the switch is closed. Which bulbs light up?",
+      "choices": [
+        "P, Q and R",
+        "Q and R only",
+        "P and R only",
+        "P and Q only"
+      ],
+      "answer": "A",
+      "explanation": "Both diodes are now forward biased, so current flows through P and through Q, and all of it passes through R.",
+      "diagram": true
+    },
+    {
+      "id": "110",
+      "source": "71bb771d-aa53-403c-987d-1ec6d82a3e5d",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a transistor circuit with a resistor, S, and a light-dependent resistor, P, on a 12 V supply. S is 10 kΩ and, in the dark, P is 30 kΩ.\n\nWhat is the potential difference across P in the dark?",
+      "choices": [
+        "4 V",
+        "3 V",
+        "9 V",
+        "8 V"
+      ],
+      "answer": "C",
+      "explanation": "V_P = 30 ÷ (10 + 30) × 12 = 9 V.",
+      "diagram": true
+    },
+    {
+      "id": "111",
+      "source": "71bb771d-aa53-403c-987d-1ec6d82a3e5d",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a transistor circuit with a resistor, S, and a light-dependent resistor, P.\n\nWhen does the bulb light up, and why?",
+      "choices": [
+        "In the dark, because the resistance of P is high",
+        "In bright light, because the resistance of P is high",
+        "In bright light, because the resistance of P is low",
+        "In the dark, because the resistance of P is low"
+      ],
+      "answer": "A",
+      "explanation": "In the dark the LDR has a high resistance and takes a large share of the 12 V. The base voltage is high, so transistor T switches on.",
+      "diagram": true
+    },
+    {
+      "id": "112",
+      "source": "71bb771d-aa53-403c-987d-1ec6d82a3e5d",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a transistor circuit with a resistor, S, and a light-dependent resistor, P. The bulb lights up when the surroundings are dark enough.\n\nS is replaced by a resistor of higher resistance. What is the effect?",
+      "choices": [
+        "The bulb lights only when it is darker than before",
+        "The bulb lights when it is brighter than before",
+        "The bulb stays lit both in the day and at night",
+        "The bulb lights at the same brightness as before"
+      ],
+      "answer": "A",
+      "explanation": "A larger S takes a bigger share of the voltage, so P needs an even higher resistance (darker surroundings) before the base voltage is high enough.",
+      "diagram": true
+    },
+    {
+      "id": "113",
+      "source": "a4a2a495-ad2d-4f4a-871c-6f78a26b41ee",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a current amplifier circuit with a microammeter and a milliammeter.\n\nBoth switches are closed. The microammeter reads 50 µA and the milliammeter reads 6.0 mA. What is the amplification factor, β?",
+      "choices": [
+        "12",
+        "120",
+        "300",
+        "0.12"
+      ],
+      "answer": "B",
+      "explanation": "β = I_C ÷ I_B = 6.0 × 10⁻³ ÷ 50 × 10⁻⁶ = 120.",
+      "diagram": true
+    },
+    {
+      "id": "114",
+      "source": "a4a2a495-ad2d-4f4a-871c-6f78a26b41ee",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a current amplifier circuit with a microammeter and a milliammeter.\n\nWhat is the function of the variable resistor next to the microammeter?",
+      "choices": [
+        "To change the size of the base current",
+        "To change the voltage of the batteries",
+        "To measure the collector current",
+        "To protect the milliammeter from heat"
+      ],
+      "answer": "A",
+      "explanation": "The variable resistor is in the base circuit. Changing its resistance changes the base current, so the effect on the collector current can be studied.",
+      "diagram": true
+    },
+    {
+      "id": "115",
+      "source": "a4a2a495-ad2d-4f4a-871c-6f78a26b41ee",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a current amplifier circuit. Pairs of readings of the microammeter (I_B) and the milliammeter (I_C) are taken and a graph of I_C against I_B is plotted.\n\nWhat is the shape of the graph?",
+      "choices": [
+        "A straight line that slopes down",
+        "A horizontal straight line",
+        "A straight line through the origin",
+        "A curve that falls towards zero"
+      ],
+      "answer": "C",
+      "explanation": "I_C is directly proportional to I_B, so the graph is a straight line through the origin. Its gradient is the amplification factor, β.",
+      "diagram": true
+    },
+    {
+      "id": "116",
+      "source": "0d7843b5-33a5-4e18-a13e-859eebc85a30",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows the symbols of two types of resistor, M and N.\n\nWhat are M and N?",
+      "choices": [
+        "M: thermistor | N: light-dependent resistor",
+        "M: light-dependent resistor | N: fuse",
+        "M: light-emitting diode | N: thermistor",
+        "M: light-dependent resistor | N: thermistor"
+      ],
+      "answer": "D",
+      "explanation": "The arrows pointing at M show light falling on it: an LDR. N, with the bent line through it, is a thermistor.",
+      "diagram": true
+    },
+    {
+      "id": "117",
+      "source": "0d7843b5-33a5-4e18-a13e-859eebc85a30",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows the symbols of two types of resistor, M and N.\n\nWhich row gives a suitable use for each of them in a transistor circuit?",
+      "choices": [
+        "M: fire alarm | N: automatic street light",
+        "M: fire alarm | N: phone charger",
+        "M: phone charger | N: automatic street light",
+        "M: automatic street light | N: fire alarm"
+      ],
+      "answer": "D",
+      "explanation": "M is an LDR, which senses light, so it suits a street light. N is a thermistor, which senses temperature, so it suits a fire alarm.",
+      "diagram": true
+    },
+    {
+      "id": "118",
+      "source": "8d92c059-fb8d-4c7e-a793-df7e152dfa2a",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "The diagram shows a p-n junction of a diode connected to a battery and a switch.\n\nWhich side of the diode is the n-type semiconductor, and why?",
+      "choices": [
+        "The left side, because its majority carriers are holes",
+        "The right side, because its majority carriers are electrons",
+        "The right side, because its majority carriers are holes",
+        "The left side, because its majority carriers are electrons"
+      ],
+      "answer": "D",
+      "explanation": "The left side is shown full of electrons, the majority charge carriers of an n-type semiconductor. The right side, with holes, is p-type.",
+      "diagram": true
+    },
+    {
+      "id": "119",
+      "source": "8d92c059-fb8d-4c7e-a793-df7e152dfa2a",
+      "topic": "5.2 Semiconductor Diode",
+      "question": "The diagram shows a p-n junction of a diode. When the switch is closed, the depletion layer becomes thinner.\n\nWhat is the state of the diode when the switch is closed?",
+      "choices": [
+        "Reverse biased, and a current flows",
+        "Forward biased, and a current flows",
+        "Reverse biased, and no current flows",
+        "Forward biased, and no current flows"
+      ],
+      "answer": "B",
+      "explanation": "A thinner depletion layer means the diode is forward biased. Its resistance is low, so a current flows.",
+      "diagram": true
+    },
+    {
+      "id": "120",
+      "source": "c616c3ce-f536-470c-99a1-66667d944627",
+      "topic": "5.3 Transistor",
+      "question": "The diagram shows a light-controlled switch circuit with a 10 kΩ resistor and a light-dependent resistor (LDR) on a 6 V supply.\n\nDuring the day the resistance of the LDR is 2 kΩ. What is the potential difference across the LDR?",
+      "choices": [
+        "1.0 V",
+        "3.0 V",
+        "1.2 V",
+        "5.0 V"
+      ],
+      "answer": "A",
+      "explanation": "V_LDR = 2 ÷ (10 + 2) × 6 = 1.0 V. This is too low to switch the transistor on.",
+      "diagram": true
     }
   ]
 }
