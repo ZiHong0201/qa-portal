@@ -2176,6 +2176,831 @@
       "answer": "C",
       "explanation": "Copper is a transition element, and transition elements form coloured ions and compounds. Sodium, a Group 1 metal, forms colourless ions.",
       "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "f328dfed-8843-4f24-9b53-3c6153e6deae",
+      "topic": "4.1 The Development of the Periodic Table of Elements",
+      "question": "Lothar Meyer compared the atomic volumes of the elements. The atomic volume is the volume of one mole of atoms of an element. One mole of aluminium has a mass of 27 g and its density is 2.7 g cm⁻³. What is the atomic volume of aluminium?",
+      "choices": [
+        "0.1 cm³",
+        "72.9 cm³",
+        "10.0 cm³",
+        "24.3 cm³"
+      ],
+      "answer": "C",
+      "explanation": "Volume = mass ÷ density = 27 ÷ 2.7 = 10.0 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "1259771f-0c5b-4927-9309-122b895f1a5f",
+      "topic": "4.1 The Development of the Periodic Table of Elements",
+      "question": "The relative atomic masses of the elements in four sets are listed. The elements in each set are in order of increasing atomic mass. Which set follows Dobereiner's rule for a triad?",
+      "choices": [
+        "7, 23 and 39",
+        "19, 35.5 and 80",
+        "16, 32 and 56",
+        "23, 39 and 85"
+      ],
+      "answer": "A",
+      "explanation": "In a triad, the middle mass is about the average of the other two. (7 + 39) ÷ 2 = 23. The averages for the other sets are 54, 36 and 49.5, which do not match the middle values.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "4c729045-9c00-4267-aa54-2c83555b8241",
+      "topic": "4.1 The Development of the Periodic Table of Elements",
+      "question": "The relative atomic mass of argon is 39.9 and that of potassium is 39.1. What problem would arise if these two elements were arranged in order of increasing atomic mass?",
+      "choices": [
+        "Potassium would be placed in Group 2",
+        "Potassium would be placed among the noble gases",
+        "Argon and potassium would share one place",
+        "Argon would be placed among the halogens"
+      ],
+      "answer": "B",
+      "explanation": "Potassium would come before argon and fall in Group 18, although it is a reactive metal. Arranging by proton number (Ar = 18, K = 19) puts both in the correct groups.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "f328dfed-8843-4f24-9b53-3c6153e6deae",
+      "topic": "4.1 The Development of the Periodic Table of Elements",
+      "question": "Consider these statements about the development of the Periodic Table of Elements:\nI: Meyer showed that the properties of elements repeat in a pattern when plotted against atomic mass\nII: Moseley arranged the elements in order of increasing nucleon number\nIII: Mendeleev left gaps in his table for undiscovered elements\nIV: Dobereiner arranged the elements in rows of eight\nWhich statements are correct?",
+      "choices": [
+        "III and IV",
+        "II and IV",
+        "I and III",
+        "I and II"
+      ],
+      "answer": "C",
+      "explanation": "Moseley used the proton number, not the nucleon number. Dobereiner grouped elements in threes; the pattern of eights was Newlands' idea.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "feb3e674-6a76-4215-b165-fac3818dbdd2",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "The diagram shows the positions of elements P and Q in the Periodic Table of Elements. Element R is directly below P in the same group. What is the electron arrangement of an atom of R?",
+      "choices": [
+        "2.8.8.4",
+        "2.8.4",
+        "2.4",
+        "2.8.5"
+      ],
+      "answer": "B",
+      "explanation": "P is in Group 14, Period 2 (2.4). R is in the same group but in Period 3, so it has 4 valence electrons in its third shell: 2.8.4.",
+      "diagram": true
+    },
+    {
+      "id": "151",
+      "source": "77a07374-c7f0-43f2-8c91-3fbf50a4e4fb",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "The diagram shows the positions of elements P and Q in the Periodic Table of Elements. Element R is directly above P, and element S is directly above Q. What are elements R and S?",
+      "choices": [
+        "R = magnesium, S = fluorine",
+        "R = beryllium, S = fluorine",
+        "R = sodium, S = oxygen",
+        "R = magnesium, S = bromine"
+      ],
+      "answer": "A",
+      "explanation": "P is calcium (Group 2, Period 4) and Q is chlorine (Group 17, Period 3). Directly above them are magnesium (Period 3) and fluorine (Period 2).",
+      "diagram": true
+    },
+    {
+      "id": "152",
+      "source": "4814507b-6fd9-4b0b-8851-d99bfc94a1a3",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "An atom has the electron arrangement 2.8.18.7. Where is the element in the Periodic Table of Elements?",
+      "choices": [
+        "Group 17, Period 4",
+        "Group 17, Period 3",
+        "Group 7, Period 4",
+        "Group 14, Period 7"
+      ],
+      "answer": "A",
+      "explanation": "There are 4 shells filled with electrons, so it is in Period 4. With 7 valence electrons, its group is 7 + 10 = 17.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "4814507b-6fd9-4b0b-8851-d99bfc94a1a3",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "Element Y is in Group 1 and Period 4 of the Periodic Table of Elements. The nucleus of an atom of Y contains 20 neutrons. What is the nucleon number of Y?",
+      "choices": [
+        "38",
+        "39",
+        "40",
+        "19"
+      ],
+      "answer": "B",
+      "explanation": "Group 1, Period 4 means the electron arrangement 2.8.8.1, so Y has 19 protons. Nucleon number = 19 + 20 = 39.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "3a4dde68-71a6-425d-b0dd-825774645967",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "Which element is in the same period as argon and in the same group as oxygen?",
+      "choices": [
+        "Selenium",
+        "Sulphur",
+        "Neon",
+        "Phosphorus"
+      ],
+      "answer": "B",
+      "explanation": "Argon is in Period 3 and oxygen is in Group 16. The element in Group 16 and Period 3 is sulphur (2.8.6).",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "160606f1-b791-49b3-bf62-51e0b11e0373",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "How many elements are there altogether in the first three periods of the Periodic Table of Elements?",
+      "choices": [
+        "24",
+        "26",
+        "16",
+        "18"
+      ],
+      "answer": "D",
+      "explanation": "Period 1 has 2 elements, and Periods 2 and 3 have 8 elements each: 2 + 8 + 8 = 18.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "31edbe01-75c3-40da-bae5-987f2499a6c5",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "Which statement about the modern Periodic Table of Elements is NOT correct?",
+      "choices": [
+        "The elements are arranged by proton number",
+        "Elements in one group have similar chemical properties",
+        "The vertical columns of elements are called periods",
+        "Groups 3 to 12 contain the transition elements"
+      ],
+      "answer": "C",
+      "explanation": "The vertical columns are called groups. The horizontal rows are called periods.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "4c729045-9c00-4267-aa54-2c83555b8241",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "Carbon-12 and carbon-14 have different nucleon numbers. Why do they share the same place in the Periodic Table of Elements?",
+      "choices": [
+        "Their atoms have the same density",
+        "Their atoms have the same relative mass",
+        "Their atoms have the same number of neutrons",
+        "Their atoms have the same number of protons"
+      ],
+      "answer": "D",
+      "explanation": "The position of an element depends on its proton number. Isotopes of carbon all have 6 protons.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "160606f1-b791-49b3-bf62-51e0b11e0373",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "An atom of element G has the electron arrangement 2.8.8.1. Element H comes just before G in order of proton number. Which description fits element H?",
+      "choices": [
+        "An unreactive gas in Period 4",
+        "A reactive non-metal in Period 3",
+        "A reactive metal in Period 4",
+        "An unreactive gas in Period 3"
+      ],
+      "answer": "D",
+      "explanation": "G has 19 electrons, so H has the proton number 18 and the electron arrangement 2.8.8. It is argon, a noble gas in Period 3.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "c28cb353-4e0d-41ef-86d1-966f0bb8811d",
+      "topic": "4.2 The Arrangement in the Periodic Table of Elements",
+      "question": "The proton numbers of elements J, K, L and M are 7, 9, 13 and 15. Which pair of elements has the same number of valence electrons?",
+      "choices": [
+        "L and M",
+        "J and M",
+        "K and L",
+        "J and K"
+      ],
+      "answer": "B",
+      "explanation": "J is 2.5 and M is 2.8.5, so both have 5 valence electrons. K (2.7) has 7 and L (2.8.3) has 3.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "c6497acd-c024-4a54-9721-5061de6d71b6",
+      "topic": "4.3 Elements in Group 18",
+      "question": "The boiling points of four noble gases are: neon −246 °C, argon −186 °C, krypton −153 °C and xenon −108 °C. A mixture of these elements is kept at −170 °C. Which of them are gases at this temperature?",
+      "choices": [
+        "Krypton and xenon",
+        "Neon and argon",
+        "Argon and krypton",
+        "Neon only"
+      ],
+      "answer": "B",
+      "explanation": "A substance is a gas above its boiling point. −170 °C is above −246 °C and −186 °C, but below −153 °C and −108 °C.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "c6497acd-c024-4a54-9721-5061de6d71b6",
+      "topic": "4.3 Elements in Group 18",
+      "question": "The densities of four noble gases at room conditions are: helium 0.17, neon 0.84, argon 1.66 and krypton 3.49 g dm⁻³. The density of air is 1.2 g dm⁻³. Four identical, very light balloons are each filled with one of the gases. Which balloons can rise in air?",
+      "choices": [
+        "Those filled with argon and krypton",
+        "Those filled with neon and argon",
+        "Those filled with helium and neon",
+        "Those filled with helium and krypton"
+      ],
+      "answer": "C",
+      "explanation": "A balloon rises only if its gas is less dense than air. Helium and neon have densities below 1.2 g dm⁻³.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "725f3195-97ef-455b-b8a1-de00c890f486",
+      "topic": "4.3 Elements in Group 18",
+      "question": "The gas in a diver's tank is a mixture of oxygen and helium. Which property of helium makes it safe to breathe?",
+      "choices": [
+        "It reacts with oxygen to release more energy",
+        "It dissolves in blood to form an alkali",
+        "It does not react with substances in the body",
+        "It has a very high boiling point"
+      ],
+      "answer": "C",
+      "explanation": "Helium is chemically inert because its atom has a stable duplet electron arrangement, so it does not take part in reactions in the body.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "43847719-93d7-4f90-a017-56afbcce64d5",
+      "topic": "4.3 Elements in Group 18",
+      "question": "How many atoms are there in 0.5 mol of argon gas? [Avogadro constant = 6.02 × 10²³ mol⁻¹]",
+      "choices": [
+        "6.02 × 10²³",
+        "1.51 × 10²³",
+        "3.01 × 10²³",
+        "1.20 × 10²⁴"
+      ],
+      "answer": "C",
+      "explanation": "Argon is monoatomic, so each particle is one atom: 0.5 × 6.02 × 10²³ = 3.01 × 10²³. A diatomic gas would have twice as many atoms.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "725f3195-97ef-455b-b8a1-de00c890f486",
+      "topic": "4.3 Elements in Group 18",
+      "question": "A small weather balloon is filled with 2 g of helium. What is the volume of the helium at room conditions? [Relative atomic mass: He = 4; molar volume of gas = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "12 dm³",
+        "6 dm³",
+        "24 dm³",
+        "48 dm³"
+      ],
+      "answer": "A",
+      "explanation": "Helium is monoatomic, so its molar mass is 4 g mol⁻¹. Moles = 2 ÷ 4 = 0.5 mol, and volume = 0.5 × 24 = 12 dm³.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "43847719-93d7-4f90-a017-56afbcce64d5",
+      "topic": "4.3 Elements in Group 18",
+      "question": "Two test tubes contain colourless gases. One is argon and the other is hydrogen. A lighted wooden splinter is placed at the mouth of each test tube. What is observed?",
+      "choices": [
+        "Both gases make the lighted splinter burn more brightly",
+        "Both gases give a 'pop' sound when they are tested",
+        "Hydrogen gives a 'pop' sound; argon puts out the flame",
+        "Argon gives a 'pop' sound; hydrogen puts out the flame"
+      ],
+      "answer": "C",
+      "explanation": "Hydrogen burns with a 'pop' sound. Argon is inert: it does not burn and does not help the splinter to burn.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "c6497acd-c024-4a54-9721-5061de6d71b6",
+      "topic": "4.3 Elements in Group 18",
+      "question": "Which statement is NOT correct about the elements of Group 18 from neon to xenon?",
+      "choices": [
+        "The density of the gas becomes higher",
+        "The size of the atoms increases",
+        "The number of valence electrons increases",
+        "The boiling point becomes higher"
+      ],
+      "answer": "C",
+      "explanation": "From neon to xenon, every atom has eight valence electrons. The atomic size, boiling point and density all increase.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "f4509657-64ed-47f8-a103-ee8d0b9ae63d",
+      "topic": "4.4 Elements in Group 1",
+      "question": "Small pieces of three Group 1 metals are put into water one at a time. The observations are:\nP: moves very fast, with a lilac flame\nQ: moves slowly, with no flame\nR: moves fast, with a 'hiss' sound and a yellow flame\nWhat is the order of the metals from the smallest atom to the largest atom?",
+      "choices": [
+        "P, R, Q",
+        "Q, P, R",
+        "Q, R, P",
+        "R, Q, P"
+      ],
+      "answer": "C",
+      "explanation": "Reactivity increases as the atoms get bigger down Group 1. Q is the least reactive (lithium), followed by R (sodium) and P (potassium).",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "956d2dcf-9019-4434-923b-2478bfffb6f7",
+      "topic": "4.4 Elements in Group 1",
+      "question": "Potassium reacts with water as follows: 2K + 2H₂O → 2KOH + H₂. What mass of potassium hydroxide is formed when 3.9 g of potassium reacts completely? [Relative atomic mass: H = 1, O = 16, K = 39]",
+      "choices": [
+        "3.9 g",
+        "5.6 g",
+        "11.2 g",
+        "2.8 g"
+      ],
+      "answer": "B",
+      "explanation": "Moles of K = 3.9 ÷ 39 = 0.1 mol. This gives 0.1 mol of KOH. Mass = 0.1 × 56 = 5.6 g.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "956d2dcf-9019-4434-923b-2478bfffb6f7",
+      "topic": "4.4 Elements in Group 1",
+      "question": "Lithium burns in oxygen as follows: 4Li + O₂ → 2Li₂O. What volume of oxygen gas at room conditions is needed to burn 2.8 g of lithium completely? [Relative atomic mass: Li = 7; molar volume of gas = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "4.8 dm³",
+        "1.2 dm³",
+        "9.6 dm³",
+        "2.4 dm³"
+      ],
+      "answer": "D",
+      "explanation": "Moles of Li = 2.8 ÷ 7 = 0.4 mol. Moles of O₂ = 0.4 ÷ 4 = 0.1 mol. Volume = 0.1 × 24 = 2.4 dm³.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "956d2dcf-9019-4434-923b-2478bfffb6f7",
+      "topic": "4.4 Elements in Group 1",
+      "question": "Which equation represents the reaction between hot potassium and bromine gas?",
+      "choices": [
+        "2K + Br₂ → 2KBr",
+        "K + Br → KBr",
+        "2K + Br₂ → K₂Br₂",
+        "K + Br₂ → KBr₂"
+      ],
+      "answer": "A",
+      "explanation": "Bromine exists as Br₂ molecules, and potassium bromide has the formula KBr because K⁺ and Br⁻ combine in the ratio 1 : 1.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "f4509657-64ed-47f8-a103-ee8d0b9ae63d",
+      "topic": "4.4 Elements in Group 1",
+      "question": "A student compares how vigorously lithium, sodium and potassium react with water. Which quantity should be kept the same for each metal?",
+      "choices": [
+        "The size of the piece of metal",
+        "The volume of gas given off",
+        "The colour of the flame seen",
+        "The speed of the moving metal"
+      ],
+      "answer": "A",
+      "explanation": "The size of the metal piece must be controlled for a fair test. The type of metal is changed, and the other quantities are observations.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "d043f07b-2c8c-43d4-b911-debe8d0faaf6",
+      "topic": "4.4 Elements in Group 1",
+      "question": "A teacher puts only a tiny piece of potassium into a large basin of water. Why must the piece be tiny?",
+      "choices": [
+        "The solution formed would become acidic and harmful",
+        "The reaction is very vigorous and releases much heat",
+        "A large piece of potassium would not react with water",
+        "A large piece of potassium would sink to the bottom"
+      ],
+      "answer": "B",
+      "explanation": "Potassium is very reactive. A large piece could react explosively with water, so only a small piece is used.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "d043f07b-2c8c-43d4-b911-debe8d0faaf6",
+      "topic": "4.4 Elements in Group 1",
+      "question": "The melting point of the elements decreases when going down Group 1. What is the reason?",
+      "choices": [
+        "The metallic bonds between the atoms become stronger",
+        "The metallic bonds between the atoms become weaker",
+        "The number of shells filled with electrons decreases",
+        "The number of valence electrons in the atoms decreases"
+      ],
+      "answer": "B",
+      "explanation": "As the atoms get bigger, the attraction that holds the metal atoms together becomes weaker, so less heat is needed to melt the metal.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "d043f07b-2c8c-43d4-b911-debe8d0faaf6",
+      "topic": "4.4 Elements in Group 1",
+      "question": "The densities of four Group 1 metals are: lithium 0.53, sodium 0.97, potassium 0.86 and rubidium 1.53 g cm⁻³. The density of water is 1.00 g cm⁻³. Which metal is NOT expected to float on water?",
+      "choices": [
+        "Sodium",
+        "Rubidium",
+        "Potassium",
+        "Lithium"
+      ],
+      "answer": "B",
+      "explanation": "A solid floats if it is less dense than water. Only rubidium has a density greater than 1.00 g cm⁻³.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "956d2dcf-9019-4434-923b-2478bfffb6f7",
+      "topic": "4.4 Elements in Group 1",
+      "question": "The white solid formed when sodium burns in oxygen is dissolved in water. Which equation represents the reaction with water?",
+      "choices": [
+        "Na₂O + H₂O → Na₂O₂ + H₂",
+        "Na₂O + H₂O → 2NaOH",
+        "2Na + 2H₂O → 2NaOH + H₂",
+        "Na₂O + H₂O → 2Na + H₂O₂"
+      ],
+      "answer": "B",
+      "explanation": "The white solid is sodium oxide, Na₂O. It reacts with water to form sodium hydroxide, an alkali. No hydrogen gas is released in this step.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "956d2dcf-9019-4434-923b-2478bfffb6f7",
+      "topic": "4.4 Elements in Group 1",
+      "question": "Which reaction is wrongly matched with its product or products?",
+      "choices": [
+        "Lithium and oxygen: lithium oxide",
+        "Potassium and chlorine: potassium chloride",
+        "Sodium and water: sodium oxide and hydrogen",
+        "Lithium and water: lithium hydroxide and hydrogen"
+      ],
+      "answer": "C",
+      "explanation": "Sodium reacts with water to form sodium hydroxide and hydrogen gas. Sodium oxide forms when sodium burns in oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "d043f07b-2c8c-43d4-b911-debe8d0faaf6",
+      "topic": "4.4 Elements in Group 1",
+      "question": "Caesium, Cs, is below rubidium in Group 1. What are the formulae of the compounds formed when caesium reacts with oxygen and with chlorine?",
+      "choices": [
+        "CsO and CsCl",
+        "Cs₂O and CsCl",
+        "Cs₂O and Cs₂Cl",
+        "CsO and CsCl₂"
+      ],
+      "answer": "B",
+      "explanation": "Like the other Group 1 elements, caesium forms an ion with a charge of 1+. It forms Cs₂O like Na₂O, and CsCl like NaCl.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "6424b0a0-75da-4989-a45f-0fda1336a682",
+      "topic": "4.5 Elements in Group 17",
+      "question": "The colours of four halogens are: fluorine pale yellow, chlorine greenish-yellow, bromine reddish-brown and iodine purplish-black. What trend is shown when going down Group 17?",
+      "choices": [
+        "The colour becomes paler",
+        "The colour disappears",
+        "The colour stays the same",
+        "The colour becomes darker"
+      ],
+      "answer": "D",
+      "explanation": "The colour of the halogens becomes darker from fluorine to iodine.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "45c0942a-4f49-43f2-8f38-16320c9278c2",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Which equation represents the reaction when bromine gas is passed over hot iron wool?",
+      "choices": [
+        "2Fe + 3Br₂ → 2FeBr₃",
+        "2Fe + Br₂ → 2FeBr",
+        "Fe + Br₂ → FeBr₂",
+        "Fe + 3Br₂ → FeBr₆"
+      ],
+      "answer": "A",
+      "explanation": "Bromine reacts with iron to form iron(III) bromide, FeBr₃, in the same way as chlorine forms iron(III) chloride.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "45c0942a-4f49-43f2-8f38-16320c9278c2",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Iron burns in excess chlorine as follows: 2Fe + 3Cl₂ → 2FeCl₃. What mass of iron(III) chloride is formed from 11.2 g of iron? [Relative atomic mass: Cl = 35.5, Fe = 56]",
+      "choices": [
+        "25.4 g",
+        "32.5 g",
+        "65.0 g",
+        "16.25 g"
+      ],
+      "answer": "B",
+      "explanation": "Moles of Fe = 11.2 ÷ 56 = 0.2 mol, which gives 0.2 mol of FeCl₃. Molar mass = 56 + 3(35.5) = 162.5 g mol⁻¹. Mass = 0.2 × 162.5 = 32.5 g.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "45c0942a-4f49-43f2-8f38-16320c9278c2",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Bromine reacts with water in the same way as chlorine. Which two acids are formed?",
+      "choices": [
+        "HBr and HOBr",
+        "HCl and HOCl",
+        "HOBr and H₂SO₄",
+        "HBr and HCl"
+      ],
+      "answer": "A",
+      "explanation": "Br₂ + H₂O ⇌ HBr + HOBr. The products are hydrobromic acid and hypobromous acid, similar to HCl and HOCl from chlorine.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "45c0942a-4f49-43f2-8f38-16320c9278c2",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Chlorine, bromine and iodine are passed in turn over hot iron wool to compare how brightly the iron glows. What is the manipulated variable in this experiment?",
+      "choices": [
+        "The mass of the iron wool",
+        "The type of halogen used",
+        "The brightness of the glow",
+        "The temperature of the iron"
+      ],
+      "answer": "B",
+      "explanation": "The halogen is what the student changes. The brightness of the glow is the responding variable, and the mass and temperature of the iron wool are kept constant.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "6424b0a0-75da-4989-a45f-0fda1336a682",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Halogens exist as diatomic molecules such as Cl₂. Why do two chlorine atoms combine?",
+      "choices": [
+        "Losing one electron gives each atom an octet",
+        "Sharing a pair of electrons gives each atom an octet",
+        "Sharing a pair of electrons gives each atom a duplet",
+        "Gaining one proton gives each atom an octet"
+      ],
+      "answer": "B",
+      "explanation": "Each chlorine atom (2.8.7) needs one more electron. By sharing one pair, both atoms achieve a stable octet electron arrangement.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "6424b0a0-75da-4989-a45f-0fda1336a682",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Which half-equation shows what happens to the chlorine molecules when chlorine reacts with sodium metal?",
+      "choices": [
+        "2Cl⁻ → Cl₂ + 2e⁻",
+        "Cl₂ + e⁻ → Cl₂⁻",
+        "Cl₂ + 2e⁻ → 2Cl⁻",
+        "Cl₂ → 2Cl⁻ + 2e⁻"
+      ],
+      "answer": "C",
+      "explanation": "Each chlorine atom accepts one electron, so a Cl₂ molecule accepts two electrons and forms two chloride ions.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "6424b0a0-75da-4989-a45f-0fda1336a682",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Which change takes place when going down Group 1 and also when going down Group 17?",
+      "choices": [
+        "The melting point becomes higher",
+        "The elements become more reactive",
+        "The atoms become larger",
+        "The elements become less reactive"
+      ],
+      "answer": "C",
+      "explanation": "Each element has one more filled shell than the one above it, so atoms get larger in both groups. Reactivity and melting point change in opposite directions in the two groups.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "45c0942a-4f49-43f2-8f38-16320c9278c2",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Blue litmus paper is dipped into solutions of three halogens in water. The observations are:\nX: turns red, then the colour is bleached quickly\nY: turns red and is not bleached\nZ: turns red, then the colour is bleached slowly\nWhat are X, Y and Z?",
+      "choices": [
+        "X = chlorine, Y = iodine, Z = bromine",
+        "X = chlorine, Y = bromine, Z = iodine",
+        "X = iodine, Y = chlorine, Z = bromine",
+        "X = bromine, Y = iodine, Z = chlorine"
+      ],
+      "answer": "A",
+      "explanation": "The bleaching action becomes weaker down the group: chlorine bleaches quickly, bromine slowly, and iodine does not bleach the litmus paper.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "d043f07b-2c8c-43d4-b911-debe8d0faaf6",
+      "topic": "4.5 Elements in Group 17",
+      "question": "Which pair of elements is expected to react the most vigorously?",
+      "choices": [
+        "Lithium and iodine",
+        "Potassium and fluorine",
+        "Potassium and iodine",
+        "Lithium and fluorine"
+      ],
+      "answer": "B",
+      "explanation": "Reactivity increases down Group 1 but decreases down Group 17. Of the elements listed, potassium is the more reactive metal and fluorine is the more reactive halogen.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "86cd5817-78d2-4230-96a7-79d5428e2473",
+      "topic": "4.6 Elements in Period 3",
+      "question": "Which quantity increases by one from each element to the next, from sodium to argon in Period 3?",
+      "choices": [
+        "The number of filled electron shells",
+        "The charge of the ion that is formed",
+        "The number of valence electrons",
+        "The number of neutrons in the atom"
+      ],
+      "answer": "C",
+      "explanation": "The proton number increases by one each time, so one electron is added to the third shell. The valence electrons go from 1 in sodium to 8 in argon.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "391ec76a-dfe3-4070-adf5-be70d03a98de",
+      "topic": "4.6 Elements in Period 3",
+      "question": "Magnesium oxide reacts with nitric acid as follows: MgO + 2HNO₃ → Mg(NO₃)₂ + H₂O. How many moles of nitric acid react completely with 4.0 g of magnesium oxide? [Relative atomic mass: O = 16, Mg = 24]",
+      "choices": [
+        "0.2 mol",
+        "0.1 mol",
+        "0.05 mol",
+        "0.4 mol"
+      ],
+      "answer": "A",
+      "explanation": "Moles of MgO = 4.0 ÷ 40 = 0.1 mol. Each mole of MgO needs 2 mol of HNO₃, so 0.2 mol is needed.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "391ec76a-dfe3-4070-adf5-be70d03a98de",
+      "topic": "4.6 Elements in Period 3",
+      "question": "The equations for two reactions of aluminium oxide are:\nAl₂O₃ + 6HNO₃ → 2Al(NO₃)₃ + 3H₂O\nAl₂O₃ + 2NaOH → 2NaAlO₂ + H₂O\nWhat do they show about aluminium oxide?",
+      "choices": [
+        "It acts as an acid in both of the reactions shown",
+        "It acts as an acid in the first and as a base in the second",
+        "It acts as a base in both of the reactions shown",
+        "It acts as a base in the first and as an acid in the second"
+      ],
+      "answer": "D",
+      "explanation": "It reacts with an acid, as a base does, and with an alkali, as an acid does. An oxide with both properties is amphoteric.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "ea3314b0-508e-4958-8efe-11183d1d63ad",
+      "topic": "4.6 Elements in Period 3",
+      "question": "The electronegativity values of some Period 3 elements are: silicon 1.8, phosphorus 2.1 and chlorine 3.0. What is the most likely value for sulphur?",
+      "choices": [
+        "3.2",
+        "1.5",
+        "1.9",
+        "2.5"
+      ],
+      "answer": "D",
+      "explanation": "Electronegativity increases across Period 3. Sulphur lies between phosphorus (2.1) and chlorine (3.0), so its value must be between these two.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "391ec76a-dfe3-4070-adf5-be70d03a98de",
+      "topic": "4.6 Elements in Period 3",
+      "question": "Sulphur dioxide in the waste gas of a factory causes acid rain. Which oxide can be used to remove the sulphur dioxide by neutralisation?",
+      "choices": [
+        "Phosphorus pentoxide",
+        "Chlorine(VII) oxide",
+        "Silicon dioxide",
+        "Magnesium oxide"
+      ],
+      "answer": "D",
+      "explanation": "Sulphur dioxide is an acidic oxide, so a basic oxide such as magnesium oxide is needed. The other three are also acidic oxides.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "86cd5817-78d2-4230-96a7-79d5428e2473",
+      "topic": "4.6 Elements in Period 3",
+      "question": "The melting points of six elements in Period 3 are: sodium 98 °C, magnesium 650 °C, aluminium 660 °C, silicon 1414 °C, phosphorus 44 °C and sulphur 115 °C. Which conclusion is supported by the data?",
+      "choices": [
+        "The melting point rises to silicon, then falls sharply",
+        "The melting point rises steadily from sodium to sulphur",
+        "The melting point falls steadily from sodium to sulphur",
+        "The melting points of the non-metals are the highest"
+      ],
+      "answer": "A",
+      "explanation": "The values increase from sodium to silicon and then drop to 44 °C for phosphorus. Silicon, a semi-metal, has the highest value.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "86cd5817-78d2-4230-96a7-79d5428e2473",
+      "topic": "4.6 Elements in Period 3",
+      "question": "Sodium, magnesium and aluminium conduct electricity well, silicon conducts weakly, and phosphorus and sulphur do not conduct. Which change across Period 3 do these results show?",
+      "choices": [
+        "From metals to a semi-metal and then to non-metals",
+        "From basic oxides to acidic oxides and then to salts",
+        "From non-metals to a semi-metal and then to metals",
+        "From solids to liquids and then to gases"
+      ],
+      "answer": "A",
+      "explanation": "Metals are good conductors, semi-metals are weak conductors and most non-metals do not conduct. The elements change from metals to non-metals across the period.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "baacd0b3-2f54-4e6f-9da3-5dd4b718627a",
+      "topic": "4.6 Elements in Period 3",
+      "question": "Magnesium oxide, aluminium oxide and silicon dioxide powders are each stirred with hot dilute nitric acid in separate beakers. In which beakers does the powder dissolve?",
+      "choices": [
+        "The one with silicon dioxide only",
+        "Those with magnesium oxide and aluminium oxide",
+        "Those with aluminium oxide and silicon dioxide",
+        "The one with magnesium oxide only"
+      ],
+      "answer": "B",
+      "explanation": "Magnesium oxide is basic and aluminium oxide is amphoteric, so both react with acid. Silicon dioxide is acidic and does not react with nitric acid.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "204e717d-0945-4777-bcb6-d984b30b3841",
+      "topic": "4.7 Transition Elements",
+      "question": "What are the oxidation numbers of iron in FeSO₄ and in Fe₂(SO₄)₃?",
+      "choices": [
+        "+2 and +3",
+        "+2 and +6",
+        "+1 and +2",
+        "+3 and +2"
+      ],
+      "answer": "A",
+      "explanation": "The sulphate ion has a charge of 2−. In FeSO₄ iron is +2. In Fe₂(SO₄)₃, three sulphate ions give 6−, so each of the two iron ions is +3.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "204e717d-0945-4777-bcb6-d984b30b3841",
+      "topic": "4.7 Transition Elements",
+      "question": "Which compound forms an orange solution when it dissolves in water?",
+      "choices": [
+        "Iron(II) sulphate",
+        "Potassium dichromate(VI)",
+        "Chromium(III) chloride",
+        "Copper(II) sulphate"
+      ],
+      "answer": "B",
+      "explanation": "The dichromate(VI) ion, Cr₂O₇²⁻, is orange. Chromium(III) chloride is green, copper(II) sulphate is blue and iron(II) sulphate is pale green.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "204e717d-0945-4777-bcb6-d984b30b3841",
+      "topic": "4.7 Transition Elements",
+      "question": "The iron used in the Haber process can work for a long time before it is replaced. Why?",
+      "choices": [
+        "Iron changes into ammonia only at a very low rate",
+        "Iron is a reactant that is present in a large excess",
+        "Iron does not touch the gases during the reaction",
+        "Iron is not used up in the reaction as it is a catalyst"
+      ],
+      "answer": "D",
+      "explanation": "A catalyst speeds up a reaction but is chemically unchanged at the end, so the same iron can be used again and again.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "e822ba7a-1c1c-4e41-a2f1-b374073ffc10",
+      "topic": "4.7 Transition Elements",
+      "question": "Zinc is placed in Group 12, but it does not show the special characteristics of transition elements. Which observation supports this?",
+      "choices": [
+        "Zinc forms Zn²⁺ and Zn³⁺ ions and its solutions are blue",
+        "Zinc is a solid that conducts electricity at room temperature",
+        "Zinc is a shiny metal that reacts with dilute acids",
+        "Zinc forms only Zn²⁺ ions and its solutions are colourless"
+      ],
+      "answer": "D",
+      "explanation": "Transition elements have more than one oxidation number and form coloured compounds. Zinc has only the oxidation number +2, and its ions are colourless.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "204e717d-0945-4777-bcb6-d984b30b3841",
+      "topic": "4.7 Transition Elements",
+      "question": "A glass maker wants to produce coloured glass. Which oxide should be added to the molten glass?",
+      "choices": [
+        "Calcium oxide",
+        "Magnesium oxide",
+        "Sodium oxide",
+        "Copper(II) oxide"
+      ],
+      "answer": "D",
+      "explanation": "Copper is a transition element, and its ions are coloured. Compounds of Group 1 and Group 2 metals are usually white or colourless.",
+      "diagram": false
     }
   ]
 }
