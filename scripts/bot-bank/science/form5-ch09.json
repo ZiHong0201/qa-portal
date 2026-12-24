@@ -1518,6 +1518,21 @@
       "diagram": false
     },
     {
+      "id": "102",
+      "source": "2046f504-596a-4e3e-ad81-cda1de700873",
+      "topic": "9.1 Satellite",
+      "question": "What was the first artificial satellite to be sent into orbit around the Earth?",
+      "choices": [
+        "Apollo 11",
+        "Sputnik 1",
+        "Voyager 1",
+        "TiungSAT-1"
+      ],
+      "answer": "B",
+      "explanation": "Sputnik 1 was launched by the Soviet Union in 1957 and was the first artificial satellite.",
+      "diagram": false
+    },
+    {
       "id": "103",
       "source": "1d8f5cc6-87a5-46b2-82c4-d8110589e5c9",
       "topic": "9.1 Satellite",
@@ -1938,6 +1953,21 @@
       "diagram": false
     },
     {
+      "id": "131",
+      "source": "efca1c51-dce3-4330-b5f5-ec637a55b877",
+      "topic": "9.1 Satellite",
+      "question": "Scientists warn that space junk could increase in a chain reaction.\n\nWhich explains this chain reaction?",
+      "choices": [
+        "Junk is pulled out of orbit by the Sun's gravity",
+        "Junk multiplies when it is heated by sunlight",
+        "Collisions make fragments, which cause more collisions",
+        "Junk pieces join together to form bigger pieces"
+      ],
+      "answer": "C",
+      "explanation": "Each collision makes many fragments. More fragments mean more collisions, which make even more fragments.",
+      "diagram": false
+    },
+    {
       "id": "132",
       "source": "efca1c51-dce3-4330-b5f5-ec637a55b877",
       "topic": "9.1 Satellite",
@@ -1968,6 +1998,66 @@
       "diagram": false
     },
     {
+      "id": "134",
+      "source": "2046f504-596a-4e3e-ad81-cda1de700873",
+      "topic": "9.1 Satellite",
+      "question": "Trackers warn that a piece of space junk will pass very close to the International Space Station.\n\nWhat does the station usually do?",
+      "choices": [
+        "Fires its thrusters to shift its orbit slightly",
+        "Switches off its lights so the junk misses it",
+        "Shoots the junk down with a laser beam",
+        "Lands on the Earth until the junk has passed"
+      ],
+      "answer": "A",
+      "explanation": "The station makes a small change to its orbit so that the junk passes at a safe distance.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "39511401-2d3a-4246-afb0-876440211761",
+      "topic": "9.1 Satellite",
+      "question": "A geostationary satellite is almost out of fuel at the end of its life.\n\nWhat is usually done with it?",
+      "choices": [
+        "It is sent down at once to burn up in the atmosphere",
+        "It is brought back to the Earth and used again",
+        "It is moved up to a slightly higher, unused orbit",
+        "It is left where it is and a new one is joined to it"
+      ],
+      "answer": "C",
+      "explanation": "A geostationary satellite is too high to be brought down cheaply. It is pushed up into a \"graveyard orbit\" so that its place can be used by a new satellite.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "efca1c51-dce3-4330-b5f5-ec637a55b877",
+      "topic": "9.1 Satellite",
+      "question": "How do space agencies know where pieces of space junk are?",
+      "choices": [
+        "By checking weather forecasts for each orbit",
+        "By tracking them with radar and telescopes on the ground",
+        "By reading signals that every piece of junk sends out",
+        "By sending astronauts out to count them each year"
+      ],
+      "answer": "B",
+      "explanation": "Space junk does not send signals. It is tracked from the ground with radar and telescopes.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "efca1c51-dce3-4330-b5f5-ec637a55b877",
+      "topic": "9.1 Satellite",
+      "question": "Some new rockets have first stages that fly back and land to be used again.\n\nHow does this help with the problem of space junk?",
+      "choices": [
+        "Old junk is collected by the returning stage",
+        "Satellites are launched to lower orbits",
+        "Fewer used rocket parts are left in orbit",
+        "Junk is pushed away by the landing engines"
+      ],
+      "answer": "C",
+      "explanation": "Used rocket stages are a major kind of space junk. A stage that returns to Earth is not left behind in orbit.",
+      "diagram": false
+    },
+    {
       "id": "138",
       "source": "2046f504-596a-4e3e-ad81-cda1de700873",
       "topic": "9.1 Satellite",
@@ -1995,6 +2085,81 @@
       ],
       "answer": "B",
       "explanation": "The large solar panels of the station change light energy from the Sun into electrical energy.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "2046f504-596a-4e3e-ad81-cda1de700873",
+      "topic": "9.1 Satellite",
+      "question": "The International Space Station can sometimes be seen from the ground as a bright point moving across the night sky.\n\nWhy does it look bright?",
+      "choices": [
+        "It reflects light from the Sun",
+        "It reflects light from city lamps",
+        "It burns as it moves through the air",
+        "It gives out its own light like a star"
+      ],
+      "answer": "A",
+      "explanation": "The station does not give out its own light. Its large surfaces and solar panels reflect sunlight to the observer.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "2046f504-596a-4e3e-ad81-cda1de700873",
+      "topic": "9.1 Satellite",
+      "question": "Astronauts on the International Space Station exercise for about two hours every day.\n\nWhy?",
+      "choices": [
+        "The body grows too heavy in microgravity",
+        "Exercise produces oxygen for the station",
+        "Exercise keeps the station in its orbit",
+        "Muscles and bones weaken in microgravity"
+      ],
+      "answer": "D",
+      "explanation": "In microgravity the muscles and bones do very little work against weight, so they weaken unless the astronauts exercise.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "2046f504-596a-4e3e-ad81-cda1de700873",
+      "topic": "9.1 Satellite",
+      "question": "Who was the first Malaysian astronaut to go to the International Space Station?",
+      "choices": [
+        "Mazlan Othman",
+        "Neil Armstrong",
+        "Faiz Khaleed",
+        "Sheikh Muszaphar Shukor"
+      ],
+      "answer": "D",
+      "explanation": "Datuk Dr Sheikh Muszaphar Shukor went to the International Space Station in 2007. Faiz Khaleed was the backup astronaut.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "39511401-2d3a-4246-afb0-876440211761",
+      "topic": "9.1 Satellite",
+      "question": "Which Malaysian satellite was built to take images of the Earth's surface?",
+      "choices": [
+        "MEASAT-3",
+        "Sputnik 1",
+        "MEASAT-1",
+        "RazakSAT"
+      ],
+      "answer": "D",
+      "explanation": "RazakSAT is a Malaysian Earth observation satellite. The MEASAT satellites are communication satellites.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "2046f504-596a-4e3e-ad81-cda1de700873",
+      "topic": "9.1 Satellite",
+      "question": "The Hubble Space Telescope observes stars and galaxies from an orbit around the Earth.\n\nWhy does it see more clearly than a similar telescope on the ground?",
+      "choices": [
+        "There is no atmosphere to blur or block the light",
+        "Its mirror becomes larger when it is in space",
+        "It is very much closer to the distant stars",
+        "It is always in the dark shadow of the Earth"
+      ],
+      "answer": "A",
+      "explanation": "The atmosphere blurs and absorbs light. A telescope above the atmosphere gets a sharper view.",
       "diagram": false
     },
     {
@@ -2163,6 +2328,36 @@
       "diagram": false
     },
     {
+      "id": "156",
+      "source": "1ead93f2-1044-47c9-bb8e-f915aa89635d",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "BeiDou is a satellite navigation system like the GPS.\n\nWhich country operates BeiDou?",
+      "choices": [
+        "China",
+        "Russia",
+        "Japan",
+        "India"
+      ],
+      "answer": "A",
+      "explanation": "BeiDou is China's satellite navigation system. Russia's system is GLONASS.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "82da4087-34fe-4a47-9e06-bd2cbfdb4068",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The GPS satellites are spread out over six different orbital planes around the Earth.\n\nWhat is the reason for this arrangement?",
+      "choices": [
+        "The satellites can share one set of solar panels",
+        "At least four satellites are in view from any place",
+        "Only one satellite needs to be working at a time",
+        "All the satellites stay above the same country"
+      ],
+      "answer": "B",
+      "explanation": "Spreading the satellites around the Earth makes sure a receiver anywhere can get signals from at least four satellites at any time.",
+      "diagram": false
+    },
+    {
       "id": "158",
       "source": "1ee654f9-3df7-44f4-8d51-dccbac309828",
       "topic": "9.2 Global Positioning System (GPS)",
@@ -2178,6 +2373,21 @@
       "diagram": false
     },
     {
+      "id": "159",
+      "source": "1ee654f9-3df7-44f4-8d51-dccbac309828",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "A GPS receiver has found that it is 20 000 km from satellite A, but it has no signal from any other satellite.\n\nWhat does the receiver know about its position?",
+      "choices": [
+        "It is exactly at one known point below satellite A",
+        "It is at the same latitude and longitude as satellite A",
+        "It is 20 000 km above the surface of the Earth",
+        "It is somewhere on a sphere of radius 20 000 km around A"
+      ],
+      "answer": "D",
+      "explanation": "One distance only tells the receiver that it is somewhere 20 000 km from A. Distances from more satellites are needed to narrow this down to one point.",
+      "diagram": false
+    },
+    {
       "id": "160",
       "source": "1ee654f9-3df7-44f4-8d51-dccbac309828",
       "topic": "9.2 Global Positioning System (GPS)",
@@ -2190,6 +2400,21 @@
       ],
       "answer": "A",
       "explanation": "Time = distance ÷ speed = 24 000 ÷ 300 000 = 0.08 s.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "1ee654f9-3df7-44f4-8d51-dccbac309828",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The clock in a GPS receiver is wrong by 0.001 s. GPS signals travel at 300 000 km s⁻¹.\n\nHow large is the error in the distance it calculates to a satellite?",
+      "choices": [
+        "300 km",
+        "30 km",
+        "3 000 km",
+        "3 km"
+      ],
+      "answer": "A",
+      "explanation": "Error in distance = speed × error in time = 300 000 × 0.001 = 300 km. This is why very accurate timing is needed.",
       "diagram": false
     },
     {
@@ -2250,6 +2475,21 @@
       ],
       "answer": "A",
       "explanation": "A receiver is most accurate when it has a clear view of the sky and receives signals from many satellites. Buildings, rock and thick trees block or reflect the signals.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "2080df7d-38a6-4aa5-ba2a-10bf5663d188",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "The Greenwich Meridian is at longitude 0°.\n\nWhich line is found on the opposite side of the Earth, at about longitude 180°?",
+      "choices": [
+        "The Equator",
+        "The Arctic Circle",
+        "The Tropic of Cancer",
+        "The International Date Line"
+      ],
+      "answer": "D",
+      "explanation": "Longitude 180° is on the opposite side of the Earth from the Greenwich Meridian. The International Date Line follows it closely.",
       "diagram": false
     },
     {
@@ -2640,6 +2880,21 @@
       ],
       "answer": "D",
       "explanation": "The watch records the runner's position every few seconds and adds up the small distances between one position and the next.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "51d0511e-cc49-4d15-aa4e-579dd76a3f0d",
+      "topic": "9.2 Global Positioning System (GPS)",
+      "question": "Scientists fix very accurate GPS receivers to the ground on both sides of a fault line and record their positions for years.\n\nWhat are they studying?",
+      "choices": [
+        "The daily change in air temperature",
+        "The slow movement of the Earth's plates",
+        "The number of people living nearby",
+        "The amount of rain that falls each year"
+      ],
+      "answer": "B",
+      "explanation": "If the positions change by a few millimetres or centimetres each year, this shows how the plates on each side of the fault are moving.",
       "diagram": false
     },
     {
