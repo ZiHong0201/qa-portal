@@ -1301,6 +1301,1476 @@
       "answer": "C",
       "explanation": "With 2 cm for 10 N, 48 N needs 9.6 cm, which fills the axis. 5 N and 3 N need more than 10 cm, and 40 N squeezes all the points into 2.4 cm.",
       "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "cmxtaqf5f005308lbps9p6762",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which symbol is used for the base quantity thermodynamic temperature?",
+      "choices": [
+        "T",
+        "l",
+        "t",
+        "I"
+      ],
+      "answer": "A",
+      "explanation": "T stands for thermodynamic temperature. t is time, I is electric current and l is length.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "cmxtat42i009n07lbe0u8mt7x",
+      "topic": "1.1 Physical Quantities",
+      "question": "What is the SI unit of the base quantity luminous intensity?",
+      "choices": [
+        "Candela",
+        "Ampere",
+        "Kelvin",
+        "Mole"
+      ],
+      "answer": "A",
+      "explanation": "Luminous intensity is measured in candela (cd). Kelvin, mole and ampere are the units of temperature, amount of substance and electric current.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "cmxtat7eg00ap08jxumbrxpym",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which unit symbol is written correctly?",
+      "choices": [
+        "sec for second",
+        "Kg for kilogram",
+        "Amp for ampere",
+        "K for kelvin"
+      ],
+      "answer": "D",
+      "explanation": "The correct symbols are K, kg, s and A. The symbol for kilogram uses a small k.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "cmxtaiqfz000008jpcie5x8l1",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which derived quantity is derived from only one base quantity?",
+      "choices": [
+        "Area",
+        "Force",
+        "Speed",
+        "Density"
+      ],
+      "answer": "A",
+      "explanation": "Area = length × length, so it uses the base quantity length only. Density, speed and force each need two or three base quantities.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "ca9e8136-57cc-4f87-be8a-c0f337ab09b8",
+      "topic": "1.1 Physical Quantities",
+      "question": "Impulse is force × time. The unit of force is kg m s⁻².\n\nWhat is the unit of impulse in terms of base units?",
+      "choices": [
+        "kg m s⁻²",
+        "kg m s⁻¹",
+        "kg m s⁻³",
+        "kg m² s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Impulse = force × time = kg m s⁻² × s = kg m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "cmxtaqmao008d07lbficjpeaa",
+      "topic": "1.1 Physical Quantities",
+      "question": "Frequency, f, is given by f = 1/T, where T is the period of oscillation in seconds.\n\nWhat is the unit of frequency in terms of base units?",
+      "choices": [
+        "m s⁻¹",
+        "s⁻¹",
+        "s⁻²",
+        "s"
+      ],
+      "answer": "B",
+      "explanation": "f = 1/T, so its unit is 1/s = s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "cmxtajya2005c07iikjskfmpd",
+      "topic": "1.1 Physical Quantities",
+      "question": "Potential difference, V, is given by V = E/Q. The unit of energy, E, is kg m² s⁻² and the unit of charge, Q, is A s.\n\nWhat is the unit of V in terms of base units?",
+      "choices": [
+        "kg m² s⁻³ A",
+        "kg m² s⁻¹ A⁻¹",
+        "kg m² s⁻² A⁻¹",
+        "kg m² s⁻³ A⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "V = E/Q = kg m² s⁻² ÷ (A s) = kg m² s⁻³ A⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "cmxtaied6001x07lb2mp4du67",
+      "topic": "1.1 Physical Quantities",
+      "question": "Gravitational field strength is weight ÷ mass, so its unit is N kg⁻¹.\n\nWhat is N kg⁻¹ in terms of base units?",
+      "choices": [
+        "kg s⁻²",
+        "kg m s⁻²",
+        "m s⁻²",
+        "m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "N = kg m s⁻², so N kg⁻¹ = kg m s⁻² ÷ kg = m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "cmxtasz5z007h08lblvi2r8eu",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which pair of quantities has the same unit when written in base units?",
+      "choices": [
+        "Pressure and force",
+        "Work and kinetic energy",
+        "Force and momentum",
+        "Power and energy"
+      ],
+      "answer": "B",
+      "explanation": "Work and kinetic energy are both measured in joules, kg m² s⁻². The other pairs have different units.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "cmxtaqtcr00am07iidjqdhk4h",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which derived quantity involves the base quantity electric current?",
+      "choices": [
+        "Density",
+        "Momentum",
+        "Electric charge",
+        "Pressure"
+      ],
+      "answer": "C",
+      "explanation": "Electric charge = electric current × time (unit A s). The others are made from mass, length and time only.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "cmxtas75900a708jxubmmdwdz",
+      "topic": "1.1 Physical Quantities",
+      "question": "A quantity X is written in terms of base quantities as\n\nX = mass ÷ (length × time × time)\n\nWhich quantity is X?",
+      "choices": [
+        "Force",
+        "Pressure",
+        "Density",
+        "Power"
+      ],
+      "answer": "B",
+      "explanation": "The unit of X is kg m⁻¹ s⁻², which is the unit of pressure (N m⁻² = kg m s⁻² ÷ m²).",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "cmxtajtdd000o08jp2pld7vjg",
+      "topic": "1.1 Physical Quantities",
+      "question": "The rate of flow of water in a pipe is the volume of water that passes per unit time.\n\nWhat is its unit in terms of base units?",
+      "choices": [
+        "m³ s",
+        "m² s⁻¹",
+        "m³ s⁻¹",
+        "m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "Volume ÷ time = m³ ÷ s = m³ s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "cmxtap700009107iibgzdv9ho",
+      "topic": "1.1 Physical Quantities",
+      "question": "Density is a derived quantity. From which base quantities is it derived?",
+      "choices": [
+        "Mass, length and time",
+        "Mass and time",
+        "Length and time",
+        "Mass and length"
+      ],
+      "answer": "D",
+      "explanation": "Density = mass ÷ volume = mass ÷ (length)³, so it uses mass and length only.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "cmxtal3pq001i08jpavccice9",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which derived quantity does NOT involve the base quantity length?",
+      "choices": [
+        "Acceleration",
+        "Density",
+        "Frequency",
+        "Pressure"
+      ],
+      "answer": "C",
+      "explanation": "Frequency has the unit s⁻¹, which involves time only. Density (kg m⁻³), pressure (kg m⁻¹ s⁻²) and acceleration (m s⁻²) all involve length.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "cmxtaqy46005r08lbvpppysrs",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which instrument measures a base quantity?",
+      "choices": [
+        "Ammeter",
+        "Voltmeter",
+        "Pressure gauge",
+        "Spring balance"
+      ],
+      "answer": "A",
+      "explanation": "An ammeter measures electric current, a base quantity. Potential difference, force and pressure are derived quantities.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "cmxtapkiv009q07iivrnlq5cu",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which physical quantity is paired with the WRONG SI unit?",
+      "choices": [
+        "Work – joule",
+        "Pressure – pascal",
+        "Power – watt",
+        "Weight – kilogram"
+      ],
+      "answer": "D",
+      "explanation": "Weight is a force, so its SI unit is the newton. The kilogram is the unit of mass.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "cmxtamiqs004r07lb0mnpvc79",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which base quantity is given with its correct symbol and SI unit?",
+      "choices": [
+        "Electric current: symbol I, unit A",
+        "Mass: symbol m, unit g",
+        "Length: symbol l, unit cm",
+        "Time: symbol T, unit s"
+      ],
+      "answer": "A",
+      "explanation": "Electric current has the symbol I and the SI unit ampere, A. The SI unit of mass is kg, the symbol of time is t and the SI unit of length is m.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "cmxtal1b0003a07lbmfltx0l3",
+      "topic": "1.1 Physical Quantities",
+      "question": "The wavelength of the light from a red laser pointer is 6.5 × 10⁻⁷ m. What is this wavelength in nanometres?",
+      "choices": [
+        "6500 nm",
+        "650 nm",
+        "65 nm",
+        "6.5 nm"
+      ],
+      "answer": "B",
+      "explanation": "1 nm = 10⁻⁹ m, so 6.5 × 10⁻⁷ m = 650 × 10⁻⁹ m = 650 nm.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "cmxtak3dz001008jpqms82z9k",
+      "topic": "1.1 Physical Quantities",
+      "question": "A radio station broadcasts at a frequency of 96.3 MHz. What is this frequency in Hz?",
+      "choices": [
+        "9.63 × 10⁷ Hz",
+        "9.63 × 10⁶ Hz",
+        "9.63 × 10⁸ Hz",
+        "9.63 × 10⁵ Hz"
+      ],
+      "answer": "A",
+      "explanation": "96.3 MHz = 96.3 × 10⁶ Hz = 9.63 × 10⁷ Hz.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "cmxtao9x3007207lbndsp7m23",
+      "topic": "1.1 Physical Quantities",
+      "question": "The distance from the Earth to the Moon is about 384 000 km. What is this distance in megametres, Mm?",
+      "choices": [
+        "3840 Mm",
+        "38.4 Mm",
+        "384 Mm",
+        "3.84 Mm"
+      ],
+      "answer": "C",
+      "explanation": "384 000 km = 3.84 × 10⁸ m = 384 × 10⁶ m = 384 Mm.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "cmxtau8yv00ab07lb9l5atfvo",
+      "topic": "1.1 Physical Quantities",
+      "question": "The mass of a mosquito is 2.5 mg. What is this mass in kg?",
+      "choices": [
+        "2.5 × 10⁻⁵ kg",
+        "2.5 × 10⁻⁹ kg",
+        "2.5 × 10⁻³ kg",
+        "2.5 × 10⁻⁶ kg"
+      ],
+      "answer": "D",
+      "explanation": "2.5 mg = 2.5 × 10⁻³ g = 2.5 × 10⁻⁶ kg.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "cmxtapecn009d07iir9u7673a",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which prefix represents the value 10⁻¹²?",
+      "choices": [
+        "Micro",
+        "Pico",
+        "Tera",
+        "Nano"
+      ],
+      "answer": "B",
+      "explanation": "Pico (p) is 10⁻¹². Nano is 10⁻⁹, micro is 10⁻⁶ and tera is 10¹².",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "cmxtak13r006p08jxb24j7b1i",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which list shows the prefixes in descending order of value?",
+      "choices": [
+        "Giga, kilo, mega, deci",
+        "Giga, mega, kilo, deci",
+        "Mega, giga, kilo, deci",
+        "Giga, mega, deci, kilo"
+      ],
+      "answer": "B",
+      "explanation": "Giga (10⁹) > mega (10⁶) > kilo (10³) > deci (10⁻¹).",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "cmxtaua6v00bd08jxiw1krvi4",
+      "topic": "1.1 Physical Quantities",
+      "question": "A student writes the output of a power station as 5 mW instead of 5 MW.\n\nHow many times smaller is the value the student wrote?",
+      "choices": [
+        "10¹² times",
+        "10³ times",
+        "10⁶ times",
+        "10⁹ times"
+      ],
+      "answer": "D",
+      "explanation": "5 MW = 5 × 10⁶ W and 5 mW = 5 × 10⁻³ W. 10⁶ ÷ 10⁻³ = 10⁹.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "cmxtas2nc007008lb9m6u7ppl",
+      "topic": "1.1 Physical Quantities",
+      "question": "The thickness of a soap film is 0.000 56 m. Which is this value written in standard form?",
+      "choices": [
+        "5.6 × 10⁻³ m",
+        "0.56 × 10⁻³ m",
+        "56 × 10⁻⁵ m",
+        "5.6 × 10⁻⁴ m"
+      ],
+      "answer": "D",
+      "explanation": "Standard form is A × 10ⁿ with 1 ≤ A < 10. 0.000 56 m = 5.6 × 10⁻⁴ m.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "cmxtanxnk006d07lb54gfm3tf",
+      "topic": "1.1 Physical Quantities",
+      "question": "A water tank has a volume of 4 m³. What is this volume in cm³?",
+      "choices": [
+        "4 × 10⁴ cm³",
+        "4 × 10² cm³",
+        "4 × 10³ cm³",
+        "4 × 10⁶ cm³"
+      ],
+      "answer": "D",
+      "explanation": "1 m = 100 cm, so 1 m³ = 100³ cm³ = 10⁶ cm³. 4 m³ = 4 × 10⁶ cm³.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "cmxtaml3a004308lb0sqeezc9",
+      "topic": "1.1 Physical Quantities",
+      "question": "A motorcycle moves at 54 km h⁻¹. What is its speed in m s⁻¹?",
+      "choices": [
+        "194 m s⁻¹",
+        "5.4 m s⁻¹",
+        "15 m s⁻¹",
+        "150 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "54 km h⁻¹ = 54 000 m ÷ 3600 s = 15 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "cmxtaioy3002907lbgsy81wyt",
+      "topic": "1.1 Physical Quantities",
+      "question": "Lightning strikes 1.65 km away from an observer. The speed of sound in air is 330 m s⁻¹.\n\nHow long does the thunder take to reach the observer?",
+      "choices": [
+        "5.0 s",
+        "545 s",
+        "0.005 s",
+        "200 s"
+      ],
+      "answer": "A",
+      "explanation": "Change km to m first: 1.65 km = 1650 m. Time = 1650 m ÷ 330 m s⁻¹ = 5.0 s.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "cmxtaqk0m005f08lba5qmnfj6",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which speed is the highest?",
+      "choices": [
+        "2100 cm s⁻¹",
+        "72 km h⁻¹",
+        "18 m s⁻¹",
+        "1500 m min⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "In m s⁻¹: 1500 m min⁻¹ = 25, 72 km h⁻¹ = 20, 18 m s⁻¹ = 18 and 2100 cm s⁻¹ = 21. The highest is 1500 m min⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "cmxtap83z007f07lbs78ps8qn",
+      "topic": "1.1 Physical Quantities",
+      "question": "Three rods of lengths 1.2 m, 35 cm and 480 mm are joined end to end. What is the total length?",
+      "choices": [
+        "1.60 m",
+        "5.18 m",
+        "2.48 m",
+        "2.03 m"
+      ],
+      "answer": "D",
+      "explanation": "Change all to metres: 1.2 m + 0.35 m + 0.48 m = 2.03 m.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "cmxtaubab00ai07lbeqa3hytv",
+      "topic": "1.1 Physical Quantities",
+      "question": "A pack of 500 sheets of paper is 5.0 cm thick. What is the thickness of one sheet?",
+      "choices": [
+        "100 μm",
+        "10 μm",
+        "1 μm",
+        "1000 μm"
+      ],
+      "answer": "A",
+      "explanation": "5.0 cm ÷ 500 = 0.01 cm = 1 × 10⁻⁴ m = 100 × 10⁻⁶ m = 100 μm.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "cmxtapd83009707iid87ijtpt",
+      "topic": "1.1 Physical Quantities",
+      "question": "A computer chip takes 2.5 μs to carry out one operation. How many operations can it carry out in 1 s?",
+      "choices": [
+        "4 × 10⁵",
+        "4 × 10⁶",
+        "4 × 10³",
+        "2.5 × 10⁶"
+      ],
+      "answer": "A",
+      "explanation": "2.5 μs = 2.5 × 10⁻⁶ s. Number of operations = 1 ÷ (2.5 × 10⁻⁶) = 4 × 10⁵.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "cmxtaejhw001d08lb3tmbdlec",
+      "topic": "1.1 Physical Quantities",
+      "question": "Why do scientists all over the world use SI units?",
+      "choices": [
+        "So that all readings can be taken without any mistakes",
+        "So that scientists everywhere can compare their data easily",
+        "So that measuring instruments never need to be checked",
+        "So that every measured quantity becomes a base quantity"
+      ],
+      "answer": "B",
+      "explanation": "A common system of units lets measurements be shared and compared without confusion.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "cmxtamdgn004l07lbzsdlwn5o",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which conversion is correct?",
+      "choices": [
+        "3.2 kΩ = 3200 Ω",
+        "2 MJ = 2 × 10³ J",
+        "6 μC = 6 × 10⁻³ C",
+        "45 mA = 0.45 A"
+      ],
+      "answer": "A",
+      "explanation": "3.2 kΩ = 3.2 × 10³ Ω = 3200 Ω. The others should be 0.045 A, 6 × 10⁻⁶ C and 2 × 10⁶ J.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "fc1c2b97-ab84-484d-897b-cd32b22e5f47",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which instrument measures a vector quantity?",
+      "choices": [
+        "Stopwatch",
+        "Spring balance",
+        "Metre rule",
+        "Thermometer"
+      ],
+      "answer": "B",
+      "explanation": "A spring balance measures force (weight), which has magnitude and direction. Time, temperature and length are scalar quantities.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "cmxtansn5006107lb81xby0a5",
+      "topic": "1.1 Physical Quantities",
+      "question": "Why is weight a vector quantity?",
+      "choices": [
+        "It has magnitude and acts towards the centre of the Earth",
+        "It has magnitude and is measured in the unit newton",
+        "It has magnitude and depends on the mass of the object",
+        "It has magnitude and changes from one place to another"
+      ],
+      "answer": "A",
+      "explanation": "A vector quantity has both magnitude and direction. Weight always acts in a fixed direction, towards the centre of the Earth.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "cmxtaen17004608jx2zpc3xs5",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which quantity is both a derived quantity and a scalar quantity?",
+      "choices": [
+        "Displacement",
+        "Force",
+        "Mass",
+        "Work"
+      ],
+      "answer": "D",
+      "explanation": "Work (kg m² s⁻²) is derived and has no direction. Force and displacement are vectors, and mass is a base quantity.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "cmxtajicc000c08jpt2qcqsxp",
+      "topic": "1.1 Physical Quantities",
+      "question": "A car goes round a roundabout at a steady 40 km h⁻¹. Which statement is correct?",
+      "choices": [
+        "Its speed is constant but its velocity changes",
+        "Its speed and its velocity are both changing",
+        "Its speed and its velocity are both constant",
+        "Its speed changes but its velocity is constant"
+      ],
+      "answer": "A",
+      "explanation": "Speed is a scalar and stays at 40 km h⁻¹. Velocity is a vector, so it changes whenever the direction of motion changes.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "c9da64ff-83d6-4cdf-a5bd-a37850d8feeb",
+      "topic": "1.1 Physical Quantities",
+      "question": "A boy walks 8 m to the east and then 3 m back to the west. Which of the following is correct?",
+      "choices": [
+        "Distance: 5 m | Displacement: 11 m to the east",
+        "Distance: 11 m | Displacement: 11 m to the east",
+        "Distance: 11 m | Displacement: 5 m to the west",
+        "Distance: 11 m | Displacement: 5 m to the east"
+      ],
+      "answer": "D",
+      "explanation": "Distance = 8 m + 3 m = 11 m. Displacement = 8 m − 3 m = 5 m to the east of the starting point.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "cmxtal07c003407lbi95cr8s7",
+      "topic": "1.1 Physical Quantities",
+      "question": "How are mass and weight classified?",
+      "choices": [
+        "Mass: vector | Weight: scalar",
+        "Mass: vector | Weight: vector",
+        "Mass: scalar | Weight: scalar",
+        "Mass: scalar | Weight: vector"
+      ],
+      "answer": "D",
+      "explanation": "Mass has magnitude only. Weight is a force that acts downwards, so it has magnitude and direction.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "cmxtajwzc002r07lbeac8cqag",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which statement describes a vector quantity completely?",
+      "choices": [
+        "A room is at a temperature of 20 °C",
+        "A race on the track lasts for 20 s",
+        "A bag on a scale has a mass of 20 kg",
+        "A force of 20 N pulls a cart to the left"
+      ],
+      "answer": "D",
+      "explanation": "A vector needs a magnitude and a direction: 20 N, to the left. Mass, time and temperature are scalars.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "cmxtaqus1009708jxe9u4yt0n",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which group consists of vector quantities only?",
+      "choices": [
+        "Speed, weight, displacement",
+        "Distance, force, velocity",
+        "Momentum, energy, acceleration",
+        "Momentum, weight, acceleration"
+      ],
+      "answer": "D",
+      "explanation": "Momentum, weight and acceleration all have direction. Energy, speed and distance are scalar quantities.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "cmxtauckx00bi08jx5sn2t8l3",
+      "topic": "1.1 Physical Quantities",
+      "question": "Adding masses of 5 kg and 3 kg always gives 8 kg. Adding forces of 5 N and 3 N can give 2 N.\n\nWhy?",
+      "choices": [
+        "Force is a scalar, so its magnitudes are always subtracted",
+        "Force has a bigger unit, so the total always becomes smaller",
+        "Force is a vector, so its direction must be taken into account",
+        "Force is a derived quantity, so it cannot be added like mass"
+      ],
+      "answer": "C",
+      "explanation": "Two forces in opposite directions partly cancel: 5 N − 3 N = 2 N. Mass has no direction, so masses simply add.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "cmxtag2eo003h07ii2b76kwp4",
+      "topic": "1.1 Physical Quantities",
+      "question": "Which item in a weather report is a vector quantity?",
+      "choices": [
+        "Wind velocity of 15 km h⁻¹ towards the east",
+        "Air pressure of 101 kPa at sea level",
+        "Air temperature of 31 °C in the afternoon",
+        "Time of sunrise at 7.05 in the morning"
+      ],
+      "answer": "A",
+      "explanation": "The wind velocity has a magnitude and a direction. Temperature, pressure and time have magnitude only.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "973b9faf-9da9-4ea7-aa77-aea322816e17",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student records these results:\n\nx: 1, 2, 4, 8\ny: 24, 12, 6, 3\n\nWhat is the relationship between y and x?",
+      "choices": [
+        "y is inversely proportional to x",
+        "y is directly proportional to x",
+        "y decreases linearly with x",
+        "y does not depend on x"
+      ],
+      "answer": "A",
+      "explanation": "The product xy is always 24, so y = 24/x: y is inversely proportional to x. The fall is not by equal steps, so it is not linear.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "cmxtax46700bt07lbid48lmno",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student records these results:\n\nx: 0, 1, 2, 3\ny: 3, 5, 7, 9\n\nWhat is the relationship between y and x?",
+      "choices": [
+        "y is proportional to x²",
+        "y is directly proportional to x",
+        "y increases linearly with x",
+        "y is inversely proportional to x"
+      ],
+      "answer": "C",
+      "explanation": "y rises by 2 for every 1 of x, so the graph is a straight line. But y = 3 when x = 0, so the line misses the origin and y is not directly proportional to x.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "650a67cf-38ee-4580-a0d9-270a18564377",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A straight-line graph of y against x passes through the points (2, 7) and (6, 19). What is its gradient?",
+      "choices": [
+        "4.0",
+        "0.33",
+        "12.0",
+        "3.0"
+      ],
+      "answer": "D",
+      "explanation": "Gradient = (19 − 7) ÷ (6 − 2) = 12 ÷ 4 = 3.0.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "cmxtaytrh00e508jxaungvfnu",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A graph of mass (in g) against volume (in cm³) for pieces of the same plastic is a straight line through the origin.\n\nWhat does its gradient represent?",
+      "choices": [
+        "Density of the plastic",
+        "Weight of the plastic",
+        "Mass of the plastic",
+        "Volume of the plastic"
+      ],
+      "answer": "A",
+      "explanation": "Gradient = mass ÷ volume, which is the density (in g cm⁻³).",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "cmxtaw7pg00cu07ii3nju4ult",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student uses a graph to find a value that lies between two of the plotted points.\n\nWhat is this method called?",
+      "choices": [
+        "Tabulation",
+        "Hypothesis",
+        "Extrapolation",
+        "Interpolation"
+      ],
+      "answer": "D",
+      "explanation": "Interpolation is reading a value within the range of the plotted data. Extrapolation is extending the line beyond the data.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "cmxtb0cl500fc08jxzw8yvy4i",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student plots a graph of extension against load for loads from 1 N to 5 N.\n\nWhich use of her graph is an extrapolation?",
+      "choices": [
+        "Finding the gradient from 1 N to 5 N",
+        "Finding the extension for a load of 7 N",
+        "Reading the extension for a load of 4 N",
+        "Finding the extension for a load of 2.5 N"
+      ],
+      "answer": "B",
+      "explanation": "7 N lies outside the range of the data, so the line must be extended. This is extrapolation.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "cmxtayxh000ec08jx499sb5k0",
+      "topic": "1.2 Scientific Investigation",
+      "question": "What does the area under a speed-time graph represent?",
+      "choices": [
+        "Time taken",
+        "Acceleration",
+        "Average speed",
+        "Distance travelled"
+      ],
+      "answer": "D",
+      "explanation": "Area = speed × time, which gives the distance travelled. The gradient of the graph gives the acceleration.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "cmxtb0fnc00ea07iikoi8rhr9",
+      "topic": "1.2 Scientific Investigation",
+      "question": "Which is a purpose of plotting a graph in a scientific investigation?",
+      "choices": [
+        "To change the value of the manipulated variable",
+        "To remove the need to control other variables",
+        "To make every reading in the table exact",
+        "To find the relationship between two variables"
+      ],
+      "answer": "D",
+      "explanation": "A graph shows how the responding variable changes with the manipulated variable, so the relationship can be seen clearly.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "cmxtayoh500bc08lbw8197sqe",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The energy stored in a spring is E = ½kx², where k is a constant and x is the extension.\n\nWhich graph is a straight line through the origin?",
+      "choices": [
+        "E² against x",
+        "E against x²",
+        "E against 1/x",
+        "E against x"
+      ],
+      "answer": "B",
+      "explanation": "E = (½k) × x² has the form y = mx with y = E and x-axis = x². So E against x² is a straight line through the origin with gradient ½k.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "cmxtayq1400dz08jxxdzkgzav",
+      "topic": "1.2 Scientific Investigation",
+      "question": "For a spring, E = ½kx². A graph of E against x² is a straight line through the origin with a gradient of 50 J m⁻².\n\nWhat is the value of k?",
+      "choices": [
+        "200 N m⁻¹",
+        "50 N m⁻¹",
+        "100 N m⁻¹",
+        "25 N m⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "Gradient = ½k, so k = 2 × 50 = 100 N m⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "cmxtayhqp00dt08jx2fy5vpgr",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A graph of the length, L, of a spring against the load, F, is a straight line that cuts the L-axis at 12 cm.\n\nWhat does the value 12 cm represent?",
+      "choices": [
+        "The extension for each 1 N of load",
+        "The original length of the spring",
+        "The length when the spring breaks",
+        "The largest extension of the spring"
+      ],
+      "answer": "B",
+      "explanation": "On the L-axis the load F is zero, so 12 cm is the length of the spring with no load.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "cmxtb0pc300e107lb84dvtdno",
+      "topic": "1.2 Scientific Investigation",
+      "question": "Four steps of a scientific investigation are listed.\n\nP: Form a hypothesis\nQ: Draw a conclusion\nR: Carry out the experiment and collect data\nS: Analyse and interpret the data\n\nWhich order is correct?",
+      "choices": [
+        "R, P, S, Q",
+        "P, R, S, Q",
+        "P, R, Q, S",
+        "P, S, R, Q"
+      ],
+      "answer": "B",
+      "explanation": "A hypothesis is formed first, then the experiment is done, the data are analysed and lastly a conclusion is made.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "cmxtavzev009u08lbs8erxd24",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student sees that a long pendulum swings more slowly than a short one.\n\nWhich statement is an inference?",
+      "choices": [
+        "The length is changed from 20 cm to 80 cm",
+        "The period of a pendulum depends on its length",
+        "To study how the length affects the period",
+        "The longer the pendulum, the longer its period"
+      ],
+      "answer": "B",
+      "explanation": "An inference says what factor the observation depends on. \"The longer…, the longer…\" is a hypothesis, and \"To study…\" is an aim.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "cmxtaw1i400a008lbkhwlp9rg",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A hypothesis states: \"The higher the ramp, the greater the speed of the trolley at the bottom.\"\n\nWhich is a suitable aim for the experiment?",
+      "choices": [
+        "To show that a trolley always moves down a ramp when released",
+        "To study how the mass of a trolley affects the height of a ramp",
+        "To measure the length of a ramp by using a metre rule",
+        "To study how the height of a ramp affects the final speed of a trolley"
+      ],
+      "answer": "D",
+      "explanation": "The aim links the manipulated variable (height of the ramp) with the responding variable (final speed of the trolley).",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "cmxtax0sw00cn08jxc97ege02",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A pendulum takes 28.0 s to make 20 complete oscillations. What is its period?",
+      "choices": [
+        "14.0 s",
+        "2.80 s",
+        "1.40 s",
+        "0.71 s"
+      ],
+      "answer": "C",
+      "explanation": "Period = time for one oscillation = 28.0 s ÷ 20 = 1.40 s.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "cmxtb09gy00dj07lb0503yeig",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student repeats each measurement three times and calculates the average.\n\nWhy is this done?",
+      "choices": [
+        "To avoid having to draw a line of best fit",
+        "To change the manipulated variable more quickly",
+        "To reduce the effect of random errors in the readings",
+        "To make the constant variable easier to control"
+      ],
+      "answer": "C",
+      "explanation": "Random errors make single readings a little too big or too small. Averaging repeated readings gives a more accurate value.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "2f57e611-9ca1-4ca9-8b56-65f67dc18776",
+      "topic": "1.2 Scientific Investigation",
+      "question": "Which practice is WRONG when drawing a graph of experimental results?",
+      "choices": [
+        "Labelling each axis with the quantity and its unit",
+        "Joining the points one by one with zig-zag lines",
+        "Choosing a scale so the graph fills most of the paper",
+        "Marking each point clearly with a small cross"
+      ],
+      "answer": "B",
+      "explanation": "The points should not be joined dot to dot. A line of best fit (a straight line or smooth curve) is drawn through them.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "cmxtays0p00ds07iieks1raxj",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student investigates how the height of a ramp affects the time a trolley takes to roll down it.\n\nWhich quantity must be kept constant?",
+      "choices": [
+        "Speed of the trolley at the bottom",
+        "Height of the ramp",
+        "Distance travelled by the trolley",
+        "Time taken by the trolley"
+      ],
+      "answer": "C",
+      "explanation": "The height is the manipulated variable and the time is the responding variable. The distance travelled must stay the same for a fair test.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "cmxtaz36f00eh08jx4xk1u8lr",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student times a pendulum with a 20 cm string and a 50 g bob. He then times one with a 40 cm string and a 100 g bob. He concludes that a longer string gives a longer period.\n\nWhy is his conclusion not reliable?",
+      "choices": [
+        "Only the responding variable was recorded",
+        "The period was measured with a stopwatch",
+        "Two variables were changed at the same time",
+        "The two strings used were both too short"
+      ],
+      "answer": "C",
+      "explanation": "Both the length and the mass were changed, so he cannot tell which one caused the change. Only one variable should be changed at a time.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "cmxtaz1dk00bt08lbxuhau0jx",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student uses the same heater to heat different masses of water and records the time taken for each to boil.\n\nWhat is the responding variable?",
+      "choices": [
+        "Time taken to boil",
+        "Initial temperature",
+        "Power of the heater",
+        "Mass of the water"
+      ],
+      "answer": "A",
+      "explanation": "The mass is changed (manipulated) and the time taken to boil is what is measured as a result.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "cmxtayjqg00b608lb5w19424m",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student investigates how the heating time affects the rise in temperature of water.\n\nWhich instrument measures the responding variable?",
+      "choices": [
+        "Measuring cylinder",
+        "Electronic balance",
+        "Stopwatch",
+        "Thermometer"
+      ],
+      "answer": "D",
+      "explanation": "The responding variable is the rise in temperature, measured with a thermometer. The stopwatch measures the manipulated variable.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "cmxtb0s5c00e707lbsuroqhen",
+      "topic": "1.2 Scientific Investigation",
+      "question": "Hypothesis: \"The longer the wire, the greater its resistance.\"\n\nResults: lengths of 20 cm, 40 cm and 60 cm give resistances of 1.0 Ω, 2.0 Ω and 3.0 Ω.\n\nWhich conclusion is correct?",
+      "choices": [
+        "The hypothesis is accepted: resistance increases with length",
+        "The hypothesis is rejected: resistance decreases with length",
+        "The hypothesis is accepted: resistance stays the same",
+        "The hypothesis is rejected: resistance stays the same"
+      ],
+      "answer": "A",
+      "explanation": "The resistance rises from 1.0 Ω to 3.0 Ω as the length increases, which agrees with the hypothesis.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "cmxtavto300bb07lbbb473thq",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student records these results for a pendulum:\n\nl (cm): 20, 40, 60, 80\nT² (s²): 0.8, 1.6, 2.4, 3.2\n\nWhat is the gradient of a graph of T² against l?",
+      "choices": [
+        "0.04 s² cm⁻¹",
+        "0.4 s² cm⁻¹",
+        "25 s² cm⁻¹",
+        "4.0 s² cm⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Gradient = (3.2 − 0.8) s² ÷ (80 − 20) cm = 2.4 ÷ 60 = 0.04 s² cm⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "cmxtavn8g00az07lbcti1g0r8",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A straight-line graph of y against x passes through (0, 2) and (4, 10). The line is extended.\n\nWhat is the value of y when x = 6?",
+      "choices": [
+        "12",
+        "15",
+        "14",
+        "16"
+      ],
+      "answer": "C",
+      "explanation": "Gradient = (10 − 2) ÷ 4 = 2, so y = 2x + 2. When x = 6, y = 12 + 2 = 14.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "cmxtauu0x009008lbaake3ubo",
+      "topic": "1.2 Scientific Investigation",
+      "question": "y is directly proportional to x. When x = 3, y = 12.\n\nWhat is the value of y when x = 5?",
+      "choices": [
+        "7.2",
+        "20",
+        "60",
+        "14"
+      ],
+      "answer": "B",
+      "explanation": "y/x is constant: 12 ÷ 3 = 4. So y = 4 × 5 = 20.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "cmxtavost00cb08jx7yoqp3qr",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A graph of y against x is a curve that rises less and less steeply as x increases.\n\nWhich statement describes its gradient?",
+      "choices": [
+        "Negative and constant",
+        "Positive and increasing",
+        "Zero all the way",
+        "Positive and decreasing"
+      ],
+      "answer": "D",
+      "explanation": "The curve still rises, so the gradient is positive. It becomes less steep, so the gradient is decreasing.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "cmxtax9fo00bz07lbjvd1yc23",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A graph of pressure (in Pa) against depth (in m) is a straight line.\n\nWhat is the unit of the gradient?",
+      "choices": [
+        "Pa",
+        "m Pa⁻¹",
+        "Pa m",
+        "Pa m⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Gradient = change in pressure ÷ change in depth, so its unit is Pa ÷ m = Pa m⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "cmxtauoil008v08lby54v90fn",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student is asked to plot a graph of extension against load.\n\nWhich quantity goes on the vertical axis?",
+      "choices": [
+        "Load",
+        "Gradient",
+        "Extension",
+        "Time"
+      ],
+      "answer": "C",
+      "explanation": "\"A graph of y against x\" means the first quantity named (extension) is on the vertical axis and the second (load) is on the horizontal axis.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "cmxtavvfc00co07iik7hchzyy",
+      "topic": "1.2 Scientific Investigation",
+      "question": "y is directly proportional to x. Which statement about a graph of y against x is correct?",
+      "choices": [
+        "It is a straight line that cuts the y-axis above zero",
+        "It is a smooth curve that never touches the axes",
+        "It is a horizontal line at a fixed value of y",
+        "It is a straight line that passes through the origin"
+      ],
+      "answer": "D",
+      "explanation": "Directly proportional means y = kx: a straight line that must pass through the origin.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "cmxtaxb3r00cz08jxuf9cpi9q",
+      "topic": "1.2 Scientific Investigation",
+      "question": "Which statement is an observation?",
+      "choices": [
+        "To study how the number of cells affects brightness",
+        "The more cells used, the brighter the bulb",
+        "The bulb is brighter when two cells are used",
+        "The brightness depends on the number of cells"
+      ],
+      "answer": "C",
+      "explanation": "An observation is what is actually seen. The others are an inference, a hypothesis and an aim.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "cmxtb0m5200fi08jxn25qcku0",
+      "topic": "1.2 Scientific Investigation",
+      "question": "Which statement best describes a manipulated variable?",
+      "choices": [
+        "A quantity that is kept the same during the experiment",
+        "A quantity that is measured as the result of a change",
+        "A quantity that the experimenter changes on purpose",
+        "A quantity that is worked out from the gradient"
+      ],
+      "answer": "C",
+      "explanation": "The manipulated variable is the one whose values are chosen and changed by the experimenter.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "cmxtaw33v00a608lb38ikhsyc",
+      "topic": "1.2 Scientific Investigation",
+      "question": "A student notices that wet clothes dry faster on a windy day.\n\nWhich is a suitable hypothesis?",
+      "choices": [
+        "The higher the wind speed, the shorter the drying time",
+        "The wind speed depends on the drying time of clothes",
+        "Wet clothes dry because of the wind and the Sun",
+        "To study how the wind affects the drying of clothes"
+      ],
+      "answer": "A",
+      "explanation": "A hypothesis states how the responding variable (drying time) is expected to change with the manipulated variable (wind speed).",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "cmxtamrpz005f07lbzihxshpz",
+      "topic": "1.1 Physical Quantities",
+      "question": "The diagram shows the volumes of three liquids, K, L and M.\n\nWhat is the volume of liquid M in cm³?",
+      "choices": [
+        "5000 cm³",
+        "5 cm³",
+        "500 cm³",
+        "50 cm³"
+      ],
+      "answer": "C",
+      "explanation": "1 m³ = 10⁶ cm³, so 5 × 10⁻⁴ m³ = 5 × 10⁻⁴ × 10⁶ cm³ = 500 cm³.",
+      "diagram": true
+    },
+    {
+      "id": "180",
+      "source": "cmxtamrpz005f07lbzihxshpz",
+      "topic": "1.1 Physical Quantities",
+      "question": "The diagram shows the volumes of three liquids, K, L and M.\n\nHow many times larger is the volume of K than the volume of L?",
+      "choices": [
+        "10 times",
+        "5 times",
+        "100 times",
+        "1000 times"
+      ],
+      "answer": "A",
+      "explanation": "L = 5000 mm³ = 5 cm³ (1 cm³ = 1000 mm³). K = 50 cm³, so K is 50 ÷ 5 = 10 times larger.",
+      "diagram": true
+    },
+    {
+      "id": "181",
+      "source": "cmxtawc8y00d607iia0xnj9wd",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of v against t.\n\nWhat is the value of v when t = 2?",
+      "choices": [
+        "2",
+        "3",
+        "2.5",
+        "7"
+      ],
+      "answer": "B",
+      "explanation": "The line falls from v = 5 at t = 0 to v = 0 at t = 5, so v = 5 − t. When t = 2, v = 3.",
+      "diagram": true
+    },
+    {
+      "id": "182",
+      "source": "cmxtawc8y00d607iia0xnj9wd",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of v against t.\n\nAt what value of t is v = 1.5?",
+      "choices": [
+        "3.5",
+        "2.5",
+        "1.5",
+        "6.5"
+      ],
+      "answer": "A",
+      "explanation": "v = 5 − t, so t = 5 − 1.5 = 3.5.",
+      "diagram": true
+    },
+    {
+      "id": "183",
+      "source": "cmxtaxogc00db08jxf3asge37",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of v against t.\n\nWhat is the gradient of the graph?",
+      "choices": [
+        "3",
+        "1",
+        "−1",
+        "−3"
+      ],
+      "answer": "C",
+      "explanation": "Gradient = (0 − 3) ÷ (3 − 0) = −1. The line slopes downwards, so the gradient is negative.",
+      "diagram": true
+    },
+    {
+      "id": "184",
+      "source": "cmxtb038d00f008jxj7ru9p4t",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of P against Q.\n\nFor every point on the line, what is the value of P + Q?",
+      "choices": [
+        "10",
+        "100",
+        "0",
+        "20"
+      ],
+      "answer": "A",
+      "explanation": "The line joins (0, 10) and (10, 0), so P = 10 − Q. Therefore P + Q = 10 at every point.",
+      "diagram": true
+    },
+    {
+      "id": "185",
+      "source": "cmxtaxj8n00au08lbcfrs5kxg",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of p against q.\n\nWhat is the value of p when q = 3?",
+      "choices": [
+        "16",
+        "13",
+        "11",
+        "6"
+      ],
+      "answer": "A",
+      "explanation": "Gradient = (10 − 0) ÷ (0 − (−5)) = 2 and the p-intercept is 10, so p = 2q + 10. When q = 3, p = 16.",
+      "diagram": true
+    },
+    {
+      "id": "186",
+      "source": "cmxtaxj8n00au08lbcfrs5kxg",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of p against q.\n\nWhat does the value 10 marked on the p-axis represent?",
+      "choices": [
+        "The value of p when q is 0",
+        "The value of q when p is 0",
+        "The gradient of the graph",
+        "The area under the graph"
+      ],
+      "answer": "A",
+      "explanation": "A point on the p-axis has q = 0, so 10 is the value of p when q = 0 (the p-intercept).",
+      "diagram": true
+    },
+    {
+      "id": "187",
+      "source": "cmxtaxkw800dm07iiuwfbfcmk",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows the number of goals scored by four players in three matches.\n\nWhich player scored the highest total number of goals?",
+      "choices": [
+        "S",
+        "Q",
+        "R",
+        "P"
+      ],
+      "answer": "D",
+      "explanation": "Totals: P = 1 + 3 + 2 = 6, Q = 3 + 0 + 2 = 5, R = 2 + 1 + 2 = 5, S = 0 + 1 + 2 = 3.",
+      "diagram": true
+    },
+    {
+      "id": "188",
+      "source": "cmxtaxkw800dm07iiuwfbfcmk",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows the number of goals scored by four players in three matches.\n\nWhat is the average number of goals per match scored by player S?",
+      "choices": [
+        "1.0",
+        "1.5",
+        "3.0",
+        "2.0"
+      ],
+      "answer": "A",
+      "explanation": "Average = (0 + 1 + 2) ÷ 3 = 1.0 goal per match.",
+      "diagram": true
+    },
+    {
+      "id": "189",
+      "source": "cmxtaylee00cl07lbd72ccirn",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows the time for 10 complete oscillations for different loads.\n\nWhat is the period of oscillation when the load is 3.0 N?",
+      "choices": [
+        "9.34 s",
+        "0.311 s",
+        "93.4 s",
+        "0.934 s"
+      ],
+      "answer": "D",
+      "explanation": "Period = time for 10 oscillations ÷ 10 = 9.34 s ÷ 10 = 0.934 s.",
+      "diagram": true
+    },
+    {
+      "id": "190",
+      "source": "cmxtaylee00cl07lbd72ccirn",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows the time for 10 complete oscillations for different loads.\n\nBy how much does the time for 10 oscillations increase when the load is raised from 1.0 N to 5.0 N?",
+      "choices": [
+        "4.77 s",
+        "4.87 s",
+        "19.27 s",
+        "5.77 s"
+      ],
+      "answer": "A",
+      "explanation": "12.02 s − 7.25 s = 4.77 s.",
+      "diagram": true
+    },
+    {
+      "id": "191",
+      "source": "cmxtax0sw00cn08jxc97ege02",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of T² against l for a pendulum.\n\nWhich equation fits the graph, where k is a constant?",
+      "choices": [
+        "T = kl",
+        "T² = k/l",
+        "T² = kl",
+        "T² = kl + 5"
+      ],
+      "answer": "C",
+      "explanation": "A straight line through the origin means the quantity on the y-axis (T²) is directly proportional to the quantity on the x-axis (l): T² = kl.",
+      "diagram": true
+    },
+    {
+      "id": "192",
+      "source": "cmxtaxcmk00d508jxltclxp9w",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of extension against weight for a spring.\n\nWhat is the unit of the gradient of the graph?",
+      "choices": [
+        "cm N⁻¹",
+        "N cm⁻¹",
+        "cm N",
+        "N"
+      ],
+      "answer": "A",
+      "explanation": "Gradient = extension ÷ weight, so its unit is cm ÷ N = cm N⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "193",
+      "source": "cmxtaxcmk00d508jxltclxp9w",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph from an experiment in which slotted weights are hung on a spring.\n\nWhich is the manipulated variable?",
+      "choices": [
+        "Weight of the slotted weights",
+        "Extension of the spring",
+        "Stiffness of the spring",
+        "Original length of the spring"
+      ],
+      "answer": "A",
+      "explanation": "The manipulated variable is plotted on the x-axis: the weight. The extension is the responding variable.",
+      "diagram": true
+    },
+    {
+      "id": "194",
+      "source": "cmxtaxhnp00c507lb117qg5cf",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of P against 1/V for a gas.\n\nWhat would a graph of P against V look like?",
+      "choices": [
+        "A curve that falls as V increases",
+        "A straight line through the origin",
+        "A straight line that slopes down",
+        "A horizontal straight line"
+      ],
+      "answer": "A",
+      "explanation": "P is directly proportional to 1/V, so P is inversely proportional to V. A graph of P against V is a falling curve.",
+      "diagram": true
+    },
+    {
+      "id": "195",
+      "source": "cmxtavx6v009o08lbobulr6bc",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of force, F, against mass, m, for objects given the same acceleration, a. F = ma.\n\nWhat does the gradient of the graph represent?",
+      "choices": [
+        "1/a",
+        "Acceleration, a",
+        "Force, F",
+        "Mass, m"
+      ],
+      "answer": "B",
+      "explanation": "Gradient = F ÷ m = a, the acceleration.",
+      "diagram": true
+    },
+    {
+      "id": "196",
+      "source": "cmxtaw4q900bh07lba8im5xhw",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows a graph of T² against m for an inertia balance.\n\nWhat happens to T² when m is doubled?",
+      "choices": [
+        "T² is four times larger",
+        "T² does not change",
+        "T² is halved",
+        "T² is doubled"
+      ],
+      "answer": "D",
+      "explanation": "The graph is a straight line through the origin, so T² is directly proportional to m. Doubling m doubles T².",
+      "diagram": true
+    },
+    {
+      "id": "197",
+      "source": "cmxtad4kr003007iirn9nsd0c",
+      "topic": "1.1 Physical Quantities",
+      "question": "The diagram shows a pressure gauge.\n\nWhich correctly describes the physical quantity that it measures?",
+      "choices": [
+        "A derived quantity and a scalar quantity",
+        "A base quantity and a vector quantity",
+        "A derived quantity and a vector quantity",
+        "A base quantity and a scalar quantity"
+      ],
+      "answer": "A",
+      "explanation": "Pressure = force ÷ area, so it is a derived quantity. It has magnitude only, so it is a scalar quantity.",
+      "diagram": true
+    },
+    {
+      "id": "198",
+      "source": "cmxtad5xv000s07lbpe05s3el",
+      "topic": "1.1 Physical Quantities",
+      "question": "The diagram shows the power of a slow cooker.\n\nWhat is this power in kilowatts?",
+      "choices": [
+        "1.6 kW",
+        "0.16 kW",
+        "0.016 kW",
+        "16 kW"
+      ],
+      "answer": "B",
+      "explanation": "160 W = 160 ÷ 1000 kW = 0.16 kW.",
+      "diagram": true
+    },
+    {
+      "id": "199",
+      "source": "cmxtavlh700c508jxrs6ytqd5",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows two children on swings with strings of different lengths. A student wants to find out whether the length of the string affects how long one swing takes.\n\nWhat is the responding variable?",
+      "choices": [
+        "Mass of the child",
+        "Height of the frame",
+        "Length of the string",
+        "Period of oscillation"
+      ],
+      "answer": "D",
+      "explanation": "The length of the string is changed (manipulated). The period of oscillation is what is measured as a result.",
+      "diagram": true
+    },
+    {
+      "id": "200",
+      "source": "cmxtaxq8d00dh08jx99cal9nv",
+      "topic": "1.2 Scientific Investigation",
+      "question": "The diagram shows two babies of different masses hanging from identical springs.\n\nWhich is a suitable hypothesis?",
+      "choices": [
+        "The longer the spring, the greater the mass of the baby",
+        "The mass of the baby depends on the type of spring",
+        "The thicker the spring, the greater the mass of the baby",
+        "The greater the mass of the baby, the longer the spring"
+      ],
+      "answer": "D",
+      "explanation": "The mass is the manipulated variable and the length of the spring is the responding variable: a bigger mass stretches the spring more.",
+      "diagram": true
     }
   ]
 }
