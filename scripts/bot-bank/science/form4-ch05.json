@@ -2101,6 +2101,906 @@
       "answer": "A",
       "explanation": "Height and body mass are measured and have a range of values. Blood group and type of earlobe have distinct groups.",
       "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "d41e1898-1d35-47c5-b260-68d4eafa483c",
+      "topic": "5.1 Cell Division",
+      "question": "A cell is treated with a chemical that stops spindle fibres from forming. What is the most likely effect on mitosis?",
+      "choices": [
+        "The DNA cannot be replicated before the division",
+        "The chromosomes cannot shorten and thicken",
+        "The sister chromatids cannot move to the poles",
+        "The nuclear membrane cannot disintegrate"
+      ],
+      "answer": "C",
+      "explanation": "Spindle fibres attach to the centromeres and pull the chromatids to opposite poles. Without them, the chromatids stay where they are.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "4da59315-d083-42c1-8407-eaa152da9716",
+      "topic": "5.1 Cell Division",
+      "question": "A pupil counts the cells in a root tip under a microscope.\n\nInterphase 160, prophase 24, metaphase 8, anaphase 4, telophase 4\n\nWhat percentage of the cells are undergoing mitosis?",
+      "choices": [
+        "20%",
+        "25%",
+        "80%",
+        "12%"
+      ],
+      "answer": "A",
+      "explanation": "Interphase is before mitosis. The dividing cells are 24 + 8 + 4 + 4 = 40 out of 200, which is 20%.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "c3318672-5549-45f6-85a5-7e79a1759bae",
+      "topic": "5.1 Cell Division",
+      "question": "Which statement about the first and second divisions of meiosis is correct?",
+      "choices": [
+        "Homologous chromosomes pair up in meiosis II and separate at the end of meiosis II",
+        "Sister chromatids separate in meiosis I and homologous chromosomes in meiosis II",
+        "Homologous chromosomes separate in meiosis I and sister chromatids in meiosis II",
+        "Sister chromatids separate in both divisions and homologous chromosomes never do"
+      ],
+      "answer": "C",
+      "explanation": "In anaphase I the homologous chromosomes move apart. In anaphase II the centromeres split and the sister chromatids move apart.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "c3318672-5549-45f6-85a5-7e79a1759bae",
+      "topic": "5.1 Cell Division",
+      "question": "A body cell of a horse has 64 chromosomes. How many chromosomes are there in one cell at the end of meiosis I, and in one cell at the end of meiosis II?",
+      "choices": [
+        "64 and 32",
+        "32 and 32",
+        "32 and 16",
+        "64 and 64"
+      ],
+      "answer": "B",
+      "explanation": "The number is halved in meiosis I when homologous chromosomes separate. In meiosis II only chromatids separate, so each cell still has 32 chromosomes.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "e8ab08c8-626d-49db-97fa-28611f177f68",
+      "topic": "5.1 Cell Division",
+      "question": "Skin cells and nerve cells of the same person contain the same set of chromosomes. Which process during growth from the zygote explains this?",
+      "choices": [
+        "Repeated mitosis",
+        "Repeated meiosis",
+        "Repeated fertilisation",
+        "Repeated crossing over"
+      ],
+      "answer": "A",
+      "explanation": "All body cells come from the zygote by mitosis, which gives daughter cells with the same chromosomes and genetic content as the parent cell.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "e8ab08c8-626d-49db-97fa-28611f177f68",
+      "topic": "5.1 Cell Division",
+      "question": "A bead model of DNA is built. Each nucleotide needs 1 sugar bead, 1 base bead and 1 phosphate bead. The finished model has two chains with 12 nucleotides each.\n\nHow many beads are used altogether?",
+      "choices": [
+        "24",
+        "36",
+        "72",
+        "48"
+      ],
+      "answer": "C",
+      "explanation": "There are 2 × 12 = 24 nucleotides. Each uses 3 beads, so 24 × 3 = 72 beads.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "c3318672-5549-45f6-85a5-7e79a1759bae",
+      "topic": "5.1 Cell Division",
+      "question": "Which event happens in prophase I of meiosis but NOT in prophase of mitosis?",
+      "choices": [
+        "Chromosomes become short and thick",
+        "Chromosomes become visible",
+        "Spindle fibres begin to form",
+        "Homologous chromosomes pair together"
+      ],
+      "answer": "D",
+      "explanation": "Pairing of homologous chromosomes, followed by crossing over, occurs only in meiosis. The other events occur in both types of division.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "d41e1898-1d35-47c5-b260-68d4eafa483c",
+      "topic": "5.1 Cell Division",
+      "question": "A lizard loses its tail when it escapes from a cat. A new tail grows after some weeks. Which statement about the cells of the new tail is correct?",
+      "choices": [
+        "They are genetically different from one another",
+        "They are genetically identical to the other body cells",
+        "They are formed when a sperm fertilises an ovum",
+        "They have half the number of chromosomes of body cells"
+      ],
+      "answer": "B",
+      "explanation": "The new tail grows by mitosis, so its cells have the same number of chromosomes and genetic content as the parent cells.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "081fce6d-0dbc-4268-8755-1d43cec0cc11",
+      "topic": "5.1 Cell Division",
+      "question": "A plant cell with 12 chromosomes is in anaphase of mitosis. The centromeres have just split. How many chromatids move towards EACH pole?",
+      "choices": [
+        "12",
+        "48",
+        "6",
+        "24"
+      ],
+      "answer": "A",
+      "explanation": "Each of the 12 chromosomes has two sister chromatids. One from each chromosome goes to each pole, so 12 move to each pole.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "c3318672-5549-45f6-85a5-7e79a1759bae",
+      "topic": "5.1 Cell Division",
+      "question": "Two brothers have the same parents but do not look the same. Which event in their parents' reproductive organs helps to cause this?",
+      "choices": [
+        "DNA replication before mitosis",
+        "Cytoplasm division in mitosis",
+        "Repair of damaged somatic cells",
+        "Crossing over during meiosis"
+      ],
+      "answer": "D",
+      "explanation": "Crossing over exchanges genetic material between homologous chromosomes, so the gametes, and the children, are genetically different.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "a32abb6e-0a12-4580-a5a8-2b6cc52c3ed0",
+      "topic": "5.2 Inheritance",
+      "question": "In pea plants, T (tall) is dominant over t (dwarf). A cross gives 91 tall plants and 29 dwarf plants. What are the genotypes of the parents?",
+      "choices": [
+        "TT × Tt",
+        "Tt × Tt",
+        "Tt × tt",
+        "TT × tt"
+      ],
+      "answer": "B",
+      "explanation": "91 : 29 is about 3 : 1. Only Tt × Tt gives three tall to one dwarf.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "a32abb6e-0a12-4580-a5a8-2b6cc52c3ed0",
+      "topic": "5.2 Inheritance",
+      "question": "A farmer has a tall pea plant and does not know whether it is TT or Tt. He crosses it with a dwarf plant (tt), and 4 of the 10 offspring are dwarf.\n\nWhat can he conclude?",
+      "choices": [
+        "The tall plant is TT, because most of its offspring are tall plants",
+        "The tall plant is Tt, because all its offspring received a T allele",
+        "The tall plant is Tt, because it passed a t allele to some offspring",
+        "The tall plant is TT, because dwarf offspring only need one t allele"
+      ],
+      "answer": "C",
+      "explanation": "A dwarf plant is tt, so it receives one t from each parent. The tall plant must therefore carry t, so it is Tt.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "31540d67-c17e-4abf-a826-1096bdda122e",
+      "topic": "5.2 Inheritance",
+      "question": "B is the dominant allele for black fur and b is the recessive allele for brown fur in guinea pigs. A black male and a brown female have 8 offspring, and all of them are black.\n\nWhat is the most likely genotype of the male?",
+      "choices": [
+        "BB",
+        "bb",
+        "Bb",
+        "B only"
+      ],
+      "answer": "A",
+      "explanation": "BB × bb gives only Bb (black). If the male were Bb, about half of the 8 offspring would be expected to be brown.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "44a13990-dd69-44a4-a312-9ecd94b0b938",
+      "topic": "5.2 Inheritance",
+      "question": "F is the dominant allele for free earlobes and f is the recessive allele for attached earlobes. Both grandparents on the father's side are FF. The mother is ff.\n\nWhat are the genotypes of the father and his children?",
+      "choices": [
+        "Father FF, children Ff",
+        "Father Ff, children FF",
+        "Father FF, children ff",
+        "Father Ff, children ff"
+      ],
+      "answer": "A",
+      "explanation": "FF × FF gives only FF, so the father is FF. FF × ff gives only Ff children.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "7d8fd25d-303e-42d0-80bd-e11e8df293ea",
+      "topic": "5.2 Inheritance",
+      "question": "H is the dominant allele for black hair and h is the recessive allele for blonde hair. A man with genotype Hh marries a woman with genotype HH.\n\nWhat is the probability that their child has blonde hair?",
+      "choices": [
+        "25%",
+        "0%",
+        "75%",
+        "50%"
+      ],
+      "answer": "B",
+      "explanation": "Hh × HH gives HH, HH, Hh and Hh. Every child gets at least one H from the mother, so none has blonde hair.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "7d8fd25d-303e-42d0-80bd-e11e8df293ea",
+      "topic": "5.2 Inheritance",
+      "question": "A couple are both heterozygous (Hh) for hair colour, where black (H) is dominant over blonde (h). Their first three children have black hair.\n\nWhat is the probability that their fourth child has blonde hair?",
+      "choices": [
+        "100%",
+        "75%",
+        "25%",
+        "50%"
+      ],
+      "answer": "C",
+      "explanation": "Each birth is a separate event. Hh × Hh gives 1 hh in 4, so the probability is 25% for every child.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "44a13990-dd69-44a4-a312-9ecd94b0b938",
+      "topic": "5.2 Inheritance",
+      "question": "Free earlobes are dominant over attached earlobes. A man and his wife both have attached earlobes. Can they have a child with free earlobes?",
+      "choices": [
+        "No, because the dominant allele is hidden in both parents",
+        "Yes, because two recessive alleles form a dominant allele",
+        "No, because neither parent has a dominant allele to pass on",
+        "Yes, because each parent carries one hidden dominant allele"
+      ],
+      "answer": "C",
+      "explanation": "Attached earlobes appear only when both alleles are recessive. The parents can pass on only recessive alleles, so all their children have attached earlobes.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "a32abb6e-0a12-4580-a5a8-2b6cc52c3ed0",
+      "topic": "5.2 Inheritance",
+      "question": "Pure-breeding tall pea plants are crossed with pure-breeding dwarf pea plants to give F1 plants. An F1 plant is then crossed with a pure-breeding tall plant (TT).\n\nWhat are the genotypes of the offspring of the second cross?",
+      "choices": [
+        "Tt and tt in the ratio 1 : 1",
+        "TT and Tt in the ratio 1 : 1",
+        "TT and Tt in the ratio 3 : 1",
+        "TT and tt in the ratio 1 : 1"
+      ],
+      "answer": "B",
+      "explanation": "The F1 plant is Tt. Tt × TT gives TT, TT, Tt and Tt, which is a ratio of 1 : 1.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "a32abb6e-0a12-4580-a5a8-2b6cc52c3ed0",
+      "topic": "5.2 Inheritance",
+      "question": "Why was it important for Mendel to start his experiment with pure-breeding pea plants?",
+      "choices": [
+        "Each parent plant would have both types of allele",
+        "The offspring would always be the same as both parents",
+        "The parent plants would not carry out any meiosis",
+        "Each parent plant would pass on only one type of allele"
+      ],
+      "answer": "D",
+      "explanation": "A pure-breeding plant has two identical alleles (TT or tt), so all its gametes are the same and the results are easy to explain.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "44a13990-dd69-44a4-a312-9ecd94b0b938",
+      "topic": "5.2 Inheritance",
+      "question": "Which statement about genotype and phenotype is correct?",
+      "choices": [
+        "A plant with a recessive phenotype can have a dominant allele",
+        "Two plants with the same phenotype always have the same genotype",
+        "Two plants with the same phenotype may have different genotypes",
+        "The genotype is what can be seen, and the phenotype is the genes"
+      ],
+      "answer": "C",
+      "explanation": "A TT plant and a Tt plant are both tall. They have the same phenotype but different genotypes.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "baed7b31-830f-498a-8448-faa372e63aca",
+      "topic": "5.2 Inheritance",
+      "question": "A hospital records 1 200 births in a year. Based on the inheritance of sex chromosomes, about how many of the babies are expected to be girls?",
+      "choices": [
+        "600",
+        "400",
+        "900",
+        "300"
+      ],
+      "answer": "A",
+      "explanation": "Half of the sperms carry X and half carry Y, so the chance of a girl is 50%. 50% × 1 200 = 600.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "baed7b31-830f-498a-8448-faa372e63aca",
+      "topic": "5.2 Inheritance",
+      "question": "From whom does a man get his X chromosome, and to which of his children does he pass it?",
+      "choices": [
+        "From his father, to his daughters",
+        "From his mother, to his daughters",
+        "From his mother, to his sons",
+        "From his father, to his sons"
+      ],
+      "answer": "B",
+      "explanation": "A man gets Y from his father and X from his mother. Children who receive his X chromosome are daughters (XX).",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "a32abb6e-0a12-4580-a5a8-2b6cc52c3ed0",
+      "topic": "5.2 Inheritance",
+      "question": "A gardener has only heterozygous tall pea plants (Tt). He wants to start a group of pure-breeding dwarf plants. What should he do?",
+      "choices": [
+        "Give the Tt plants less water so that the T allele becomes t",
+        "Cross two of the Tt plants and keep only the dwarf offspring",
+        "Cross two of the Tt plants and keep only the tallest offspring",
+        "Cut the stems of the Tt plants short so that their seeds are dwarf"
+      ],
+      "answer": "B",
+      "explanation": "Tt × Tt gives about one quarter dwarf (tt) plants. A dwarf plant has two recessive alleles, so it is pure-breeding. Cutting or lack of water does not change the alleles.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "44a13990-dd69-44a4-a312-9ecd94b0b938",
+      "topic": "5.2 Inheritance",
+      "question": "D is the dominant allele for dimples and d is the recessive allele. A man without dimples marries a woman with the genotype DD. Their daughter then marries a man without dimples.\n\nWhat is the probability that the daughter's child has dimples?",
+      "choices": [
+        "25%",
+        "75%",
+        "50%",
+        "100%"
+      ],
+      "answer": "C",
+      "explanation": "dd × DD gives a daughter who is Dd. Dd × dd gives Dd, Dd, dd and dd, so half of the children have dimples.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "a32abb6e-0a12-4580-a5a8-2b6cc52c3ed0",
+      "topic": "5.2 Inheritance",
+      "question": "Mendel crossed pure-breeding tall and pure-breeding dwarf pea plants. There were no dwarf plants in F1, but some appeared in F2. Why did the dwarf trait appear again?",
+      "choices": [
+        "The dominant allele became weaker in each new generation of plants",
+        "The recessive allele was lost in F1 and formed again in the F2 seeds",
+        "The recessive allele was present in F1 but its effect was covered",
+        "The F2 plants received their alleles from only one of the F1 parents"
+      ],
+      "answer": "C",
+      "explanation": "All the F1 plants are Tt. The dominant allele T covers the effect of t. In F2, some plants receive t from both parents and are dwarf.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "7d8fd25d-303e-42d0-80bd-e11e8df293ea",
+      "topic": "5.2 Inheritance",
+      "question": "A gene for hair colour is found at a certain position on one chromosome. Where is the other allele for hair colour found in the same cell?",
+      "choices": [
+        "At a different position on the same chromosome",
+        "At the same position on its homologous chromosome",
+        "At any position on any other chromosome in the cell",
+        "At the same position on one of the sex chromosomes"
+      ],
+      "answer": "B",
+      "explanation": "A pair of alleles is located at the same locus on a pair of homologous chromosomes.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "16fd9673-d70f-45f4-97db-8b227b392267",
+      "topic": "5.3 Mutation",
+      "question": "Which is the correct difference between gene mutation and chromosome mutation?",
+      "choices": [
+        "Gene mutation is a chemical change in a gene, but chromosome mutation changes the number or structure of chromosomes",
+        "Gene mutation changes the number of chromosomes, but chromosome mutation is a chemical change in one gene only",
+        "Gene mutation is always caused by X-rays, but chromosome mutation is always caused by the food eaten by the mother",
+        "Gene mutation happens only in males, but chromosome mutation happens only in females who are more than 35 years old"
+      ],
+      "answer": "A",
+      "explanation": "Down, Turner and Klinefelter syndromes are chromosome mutations. Albinism, haemophilia and colour blindness are gene mutations.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "18956f7e-4a49-44b8-b093-2cff7802c207",
+      "topic": "5.3 Mutation",
+      "question": "During meiosis in a woman, the two X chromosomes fail to separate, so one ovum has no X chromosome (22 + O). This ovum is fertilised by a 22 + X sperm.\n\nWhat is the condition of the child?",
+      "choices": [
+        "Klinefelter syndrome",
+        "Colour blindness",
+        "Down syndrome",
+        "Turner syndrome"
+      ],
+      "answer": "D",
+      "explanation": "22 + O joins 22 + X to give 44 + XO, a female with 45 chromosomes. This is Turner syndrome.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "d1241c62-9c8b-4643-919a-6ca859ebdf39",
+      "topic": "5.3 Mutation",
+      "question": "An ovum with 22 + XX is fertilised by a sperm with 22 + Y. What is the total number of chromosomes and the gender of the child?",
+      "choices": [
+        "45, female",
+        "47, female",
+        "47, male",
+        "46, male"
+      ],
+      "answer": "C",
+      "explanation": "The zygote is 44 + XXY, which is 47 chromosomes. The Y chromosome makes the child male. This is Klinefelter syndrome.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "baed7b31-830f-498a-8448-faa372e63aca",
+      "topic": "5.3 Mutation",
+      "question": "A karyotype shows 45 autosomes and the sex chromosomes XY. There are three copies of chromosome 21.\n\nWhich conclusion is correct?",
+      "choices": [
+        "The person is a male with Down syndrome",
+        "The person is a normal male without any disorder",
+        "The person is a female with Down syndrome",
+        "The person is a male with Klinefelter syndrome"
+      ],
+      "answer": "A",
+      "explanation": "An extra chromosome 21 causes Down syndrome, and XY shows that the person is male.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "0d1ede6f-d672-4e1a-a0c7-60b409fd4b40",
+      "topic": "5.3 Mutation",
+      "question": "T is the normal allele and t is the recessive allele for thalassemia on an autosome. A carrier (Tt) marries a person who is not a carrier (TT).\n\nWhat is expected for their children?",
+      "choices": [
+        "None has thalassemia and none can be a carrier",
+        "A quarter have thalassemia and half are carriers",
+        "Half have thalassemia and the others are carriers",
+        "None has thalassemia, but half may be carriers"
+      ],
+      "answer": "D",
+      "explanation": "Tt × TT gives TT, TT, Tt and Tt. No child is tt, but there is a 50% chance that a child is a carrier.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "39abfeaf-eceb-4598-bf68-1a3dae51cd02",
+      "topic": "5.3 Mutation",
+      "question": "Xᴴ is the normal allele and Xʰ is the allele for haemophilia. A man with haemophilia (XʰY) marries a woman who is a carrier (XᴴXʰ).\n\nWhat is the probability that a DAUGHTER of this couple has haemophilia?",
+      "choices": [
+        "50%",
+        "0%",
+        "25%",
+        "100%"
+      ],
+      "answer": "A",
+      "explanation": "Daughters get Xʰ from the father and either Xᴴ or Xʰ from the mother. The daughters are XᴴXʰ or XʰXʰ, so 50% have haemophilia.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "3544b0b0-1ed9-45a5-a45c-30bd6b825284",
+      "topic": "5.3 Mutation",
+      "question": "Xᴮ is the normal allele and Xᵇ is the allele for colour blindness. A woman with normal vision has a colour blind father. She marries a man with normal vision.\n\nWhich of their children can be colour blind?",
+      "choices": [
+        "None of the children",
+        "Both sons and daughters",
+        "Only the sons",
+        "Only the daughters"
+      ],
+      "answer": "C",
+      "explanation": "The woman gets Xᵇ from her father, so she is XᴮXᵇ. Her husband is XᴮY. Daughters always receive Xᴮ from him, but a son may be XᵇY.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "3544b0b0-1ed9-45a5-a45c-30bd6b825284",
+      "topic": "5.3 Mutation",
+      "question": "A pupil cannot see the number made of red dots on a background of green dots in a vision test. His eyesight is good. What is the most likely cause?",
+      "choices": [
+        "A lack of melanin in his skin, hair and both eyes",
+        "An extra chromosome 21 in all of his body cells",
+        "A mutant recessive gene on his X chromosome",
+        "A mutant dominant gene on his Y chromosome"
+      ],
+      "answer": "C",
+      "explanation": "A colour blind person cannot differentiate between red and green. The gene is recessive and is carried on the X chromosome.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "0d1ede6f-d672-4e1a-a0c7-60b409fd4b40",
+      "topic": "5.3 Mutation",
+      "question": "A blood test result for a pupil shows that the red blood cells are small and are destroyed sooner than normal. What problem will this cause in the body?",
+      "choices": [
+        "Extra chromosomes, so the cells become larger",
+        "Severe lack of blood, so less oxygen is carried",
+        "Blood clots too fast, so wounds close too early",
+        "Too much melanin, so the skin becomes darker"
+      ],
+      "answer": "B",
+      "explanation": "These are signs of thalassemia. With small red blood cells that have a short lifespan, the person has severe blood deficiency.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "8c1ac750-c4d7-4f6e-bb70-6a9dcf4fce04",
+      "topic": "5.3 Mutation",
+      "question": "Mould is grown in four dishes and exposed to ultraviolet rays for different times. The number of mutant colonies is then counted.\n\n0 min: 1\n2 min: 6\n4 min: 13\n6 min: 21\n\nWhat does the colony at 0 min show?",
+      "choices": [
+        "Mutation can also happen spontaneously",
+        "Mutation happens only after 2 minutes",
+        "Mould cells do not have any genes",
+        "Ultraviolet rays prevent all mutations"
+      ],
+      "answer": "A",
+      "explanation": "One mutant colony was found without any exposure. Mutation may occur naturally during cell division, and a mutagen increases the rate.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "16fd9673-d70f-45f4-97db-8b227b392267",
+      "topic": "5.3 Mutation",
+      "question": "Which disorder CANNOT be detected by counting the chromosomes in a karyotype?",
+      "choices": [
+        "Down syndrome",
+        "Turner syndrome",
+        "Klinefelter syndrome",
+        "Albinism"
+      ],
+      "answer": "D",
+      "explanation": "Albinism is caused by a gene mutation, so the number of chromosomes is still 46. The other three change the number of chromosomes.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "b459cf75-3ac4-41a7-b4ef-755d44ab2f9f",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "The steps to make human insulin using bacteria are listed below.\n\nP  Recombinant DNA is put into a bacterial cell\nQ  Human DNA and plasmid DNA are cut\nR  Insulin is extracted and purified\nS  Bacteria multiply in a fermentation tank\n\nWhich is the correct order?",
+      "choices": [
+        "S, Q, P, R",
+        "Q, P, S, R",
+        "Q, S, P, R",
+        "P, Q, S, R"
+      ],
+      "answer": "B",
+      "explanation": "The DNA is cut and joined first, then put into the bacterium. The bacteria multiply and produce insulin, which is extracted and purified.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "9c63dfbf-06c0-42ee-9442-eb0d8cd53232",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "In insulin production, the human DNA and the plasmid must both be cut. What would happen if only the human DNA was cut?",
+      "choices": [
+        "The insulin gene would turn into a restriction enzyme",
+        "The plasmid would make insulin without a human gene",
+        "The insulin gene could not be joined into the plasmid",
+        "The bacteria would change into human pancreatic cells"
+      ],
+      "answer": "C",
+      "explanation": "The plasmid must be opened so that the insulin gene can be inserted to form recombinant DNA.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "b459cf75-3ac4-41a7-b4ef-755d44ab2f9f",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "In the production of human insulin by bacteria, from which human cell is the insulin gene usually taken?",
+      "choices": [
+        "Sperm",
+        "Red blood cell",
+        "Pancreatic cell",
+        "Skin cell"
+      ],
+      "answer": "C",
+      "explanation": "Insulin is made in the pancreas, so the insulin gene is usually obtained from the DNA of a human pancreatic cell.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "57f23c84-c0d5-4e84-8f7a-c67af080485c",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "A tomato is changed so that its fruits stay firm for longer after picking. How does this help to solve the problem of food shortage?",
+      "choices": [
+        "More fruits are eaten by pests in the farms",
+        "Fewer tomato plants are grown by the farmers",
+        "Fewer fruits rot before they reach consumers",
+        "More pesticide is sprayed on fruits in shops"
+      ],
+      "answer": "C",
+      "explanation": "Fruits that keep longer can be stored and transported with less spoilage, so more food is available.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "57f23c84-c0d5-4e84-8f7a-c67af080485c",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "A shop sells soya bean milk made from genetically modified soya beans. What information on the label helps consumers the most in making their own choice?",
+      "choices": [
+        "A list of shops that sell the same product",
+        "A picture of a farmer in a soya bean field",
+        "A statement that the product is delicious",
+        "A statement that the product contains GMO"
+      ],
+      "answer": "D",
+      "explanation": "Some consumers may be allergic to GMO products or may avoid them for ethical or religious reasons, so they need to be told.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "57f23c84-c0d5-4e84-8f7a-c67af080485c",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "A gene that gives resistance to weedkiller passes from a GM crop to wild grass near the farm. What problem may the farmer face?",
+      "choices": [
+        "The grass stops carrying out photosynthesis",
+        "The grass becomes difficult to control",
+        "The grass produces insulin in its leaves",
+        "The grass becomes shorter each time it rains"
+      ],
+      "answer": "B",
+      "explanation": "If the wild grass has high resistance, the weedkiller no longer kills it. This is a disadvantage of genetic engineering.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "57f23c84-c0d5-4e84-8f7a-c67af080485c",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "Two scientists discuss genetic engineering.\n\nScientist X: \"Traditional crossing can put a bacterial gene into maize.\"\nScientist Y: \"Genetic engineering can combine genes from two different species.\"\n\nWho is correct?",
+      "choices": [
+        "Neither of them",
+        "Scientist Y only",
+        "Both scientists",
+        "Scientist X only"
+      ],
+      "answer": "B",
+      "explanation": "Maize and bacteria are different species and cannot be crossed in the traditional way. Genetic engineering can combine their genes.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "9c63dfbf-06c0-42ee-9442-eb0d8cd53232",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "The steps in gene therapy include:\n\n1  Normal genes are inserted into a virus\n2  Modified cells are injected into the patient\n3  Stem cells are taken from the patient\n4  The virus is added to the stem cells\n\nWhat is the correct order?",
+      "choices": [
+        "3, 2, 1, 4",
+        "4, 1, 3, 2",
+        "3, 1, 4, 2",
+        "1, 2, 3, 4"
+      ],
+      "answer": "C",
+      "explanation": "Stem cells are taken out first. The virus carrying the normal genes is added to them, and the modified cells are then injected back into the patient.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "8c5d58a0-10eb-4f0c-8894-62c0ad366e57",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "A laboratory plans to modify the genes of bacteria to make a disease spread faster among humans. What is the best description of this work?",
+      "choices": [
+        "Ethical, because it produces a new type of bacteria",
+        "Unethical, because it can become a biological weapon",
+        "Unethical, because bacteria do not contain any DNA",
+        "Ethical, because bacteria are not plants or animals"
+      ],
+      "answer": "B",
+      "explanation": "Genetic modification must not be used to harm humans. Laws and ethics are needed to prevent such misuse.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "57f23c84-c0d5-4e84-8f7a-c67af080485c",
+      "topic": "5.4 Genetic Engineering Technology",
+      "question": "A farmer plants pest-resistant GM maize in field J and ordinary maize in field K. He wants to compare the damage caused by insects.\n\nWhich action makes the comparison UNFAIR?",
+      "choices": [
+        "Giving the same volume of water to both fields",
+        "Counting the damaged leaves on the same day",
+        "Planting the same number of seeds in both fields",
+        "Spraying pesticide only on the maize in field K"
+      ],
+      "answer": "D",
+      "explanation": "The pesticide would reduce insect damage in field K only, so the effect of the GM gene could not be seen clearly.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "e5c2d70e-e173-4240-accf-2188f6817cae",
+      "topic": "5.5 Variation",
+      "question": "Which statement correctly compares height with blood group?",
+      "choices": [
+        "Height is not inherited, but blood group is caused by nutrition",
+        "Height can be measured, but blood group is only sorted into types",
+        "Height is sorted into types, but blood group can be measured",
+        "Height has no values in between, but blood group has many"
+      ],
+      "answer": "B",
+      "explanation": "Height is quantitative and continuous. Blood group is qualitative and discontinuous.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "d12c5633-20e8-42cd-9365-32a54beecec1",
+      "topic": "5.5 Variation",
+      "question": "The table shows the body mass of 50 pupils.\n\n35 – 44 kg: 9\n45 – 54 kg: 24\n55 – 64 kg: 13\n65 – 74 kg: 4\n\nWhat type of graph should be drawn, and which range is the most common?",
+      "choices": [
+        "Histogram, 65 – 74 kg",
+        "Histogram, 45 – 54 kg",
+        "Bar chart with separate bars, 45 – 54 kg",
+        "Bar chart with separate bars, 55 – 64 kg"
+      ],
+      "answer": "B",
+      "explanation": "Body mass is a continuous variation, so a histogram is used. The highest number of pupils (24) is in the 45 – 54 kg range.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "b73e8ed4-5de6-4271-b712-611348649296",
+      "topic": "5.5 Variation",
+      "question": "In a class of 32 pupils, 24 can roll the tongue. What percentage of the class CANNOT roll the tongue?",
+      "choices": [
+        "8%",
+        "75%",
+        "25%",
+        "33%"
+      ],
+      "answer": "C",
+      "explanation": "32 - 24 = 8 pupils cannot. 8 ÷ 32 × 100% = 25%.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "7401a9eb-300d-4949-a876-ed3f45e168d4",
+      "topic": "5.5 Variation",
+      "question": "A girl works on a farm during the school holidays, and her skin becomes darker. Will her future children inherit this darker skin colour caused by the Sun?",
+      "choices": [
+        "Yes, because all the changes in the body are inherited",
+        "No, because the change was caused by the environment",
+        "No, because skin colour is never controlled by genes",
+        "Yes, because sunlight adds a new gene to every body cell"
+      ],
+      "answer": "B",
+      "explanation": "Sunlight changed her skin, not the genes in her gametes. Only characteristics carried by genes are passed to children.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "7401a9eb-300d-4949-a876-ed3f45e168d4",
+      "topic": "5.5 Variation",
+      "question": "A rubber estate plants thousands of trees that are genetically identical. A new disease kills one tree. Why is the whole estate in danger?",
+      "choices": [
+        "All the trees have different resistance genes",
+        "All the trees have the same lack of resistance",
+        "The disease can only attack trees that are different",
+        "The trees can change their genes to stop the disease"
+      ],
+      "answer": "B",
+      "explanation": "Without variation, no tree has a different trait that helps it to survive the disease, so all of them may die.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "7401a9eb-300d-4949-a876-ed3f45e168d4",
+      "topic": "5.5 Variation",
+      "question": "A pair of moths has 150 offspring that differ in many ways. Which genetic factor acts when a sperm and an ovum join by chance?",
+      "choices": [
+        "Crossing over",
+        "Gene mutation",
+        "Independent assortment",
+        "Random fertilisation"
+      ],
+      "answer": "D",
+      "explanation": "Any sperm can fertilise any ovum, so zygotes with different combinations of genotypes are produced.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "7401a9eb-300d-4949-a876-ed3f45e168d4",
+      "topic": "5.5 Variation",
+      "question": "A pupil plants 20 seeds from the same pod. Ten are put near a sunny window and ten in a dim cupboard. All get the same water and soil.\n\nWhich variable does she change, and which factor of variation does she study?",
+      "choices": [
+        "Type of soil, genetic factor",
+        "Amount of light, genetic factor",
+        "Type of seed, environmental factor",
+        "Amount of light, environmental factor"
+      ],
+      "answer": "D",
+      "explanation": "Only the light is different. Sunlight is one of the environmental factors that cause variation.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "e5c2d70e-e173-4240-accf-2188f6817cae",
+      "topic": "5.5 Variation",
+      "question": "A pupil wants to find an example of discontinuous variation in a fish pond. Which observation is the most suitable?",
+      "choices": [
+        "Fish of one species have either a red tail or a white tail",
+        "Fish of two different species live together in the pond",
+        "Fish of one species have different masses at each feeding",
+        "Fish of one species have lengths between 9 cm and 15 cm"
+      ],
+      "answer": "A",
+      "explanation": "Discontinuous variation shows distinct differences within one species. Length and mass are continuous.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "b73e8ed4-5de6-4271-b712-611348649296",
+      "topic": "5.5 Variation",
+      "question": "A dog, a cat and a rabbit live in the same house and look different from one another. Why is this NOT an example of variation?",
+      "choices": [
+        "They belong to different species",
+        "They have the same number of genes",
+        "They are not related to their owner",
+        "They live in the same environment"
+      ],
+      "answer": "A",
+      "explanation": "Variation is the differences among individuals of the SAME species.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "d12c5633-20e8-42cd-9365-32a54beecec1",
+      "topic": "5.5 Variation",
+      "question": "The heights of a large group of adults are measured and a graph is drawn. The curve is highest in the middle and low at both ends. What does this show?",
+      "choices": [
+        "Most of the adults are either very tall or very short",
+        "The adults can be placed into two clear height groups",
+        "Most of the adults have a height near the average",
+        "Every height is found in the same number of adults"
+      ],
+      "answer": "C",
+      "explanation": "The peak of a normal distribution curve is near the average value. Only a few adults have very low or very high values.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "7401a9eb-300d-4949-a876-ed3f45e168d4",
+      "topic": "5.5 Variation",
+      "question": "Which event produces a new allele that did not exist in a population before?",
+      "choices": [
+        "Random fertilisation",
+        "Asexual reproduction by mitosis",
+        "Independent assortment of chromosomes",
+        "Gene mutation"
+      ],
+      "answer": "D",
+      "explanation": "Mutation changes the genetic information itself. Fertilisation and independent assortment only give new combinations of alleles that already exist.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "a940578e-ed41-422d-bc7c-66f1594194f5",
+      "topic": "5.5 Variation",
+      "question": "Two rows of the same type of mustard are planted from the same packet of seeds. Row X gets fertiliser and row Y does not. After four weeks the mean heights are 22 cm and 14 cm.\n\nWhich conclusion is the best?",
+      "choices": [
+        "Nutrition affects the height of the plants",
+        "Fertiliser changes mustard into another species",
+        "Height is an example of discontinuous variation",
+        "Height is a characteristic with no genetic control"
+      ],
+      "answer": "A",
+      "explanation": "The rows differ only in fertiliser, so nutrition, an environmental factor, caused the difference in mean height.",
+      "diagram": false
+    },
+    {
+      "id": "201",
+      "source": "b73e8ed4-5de6-4271-b712-611348649296",
+      "topic": "5.5 Variation",
+      "question": "Two people in a family have the same blood group but their fingerprints are of different types. Neither trait changes as they grow old.\n\nWhat does this tell us about both traits?",
+      "choices": [
+        "They are controlled by genes and not by the environment",
+        "They are caused by the climate where the family lives",
+        "They are continuous variations with a range of values",
+        "They are controlled by food and not by the genes"
+      ],
+      "answer": "A",
+      "explanation": "Blood group and type of fingerprint are discontinuous variations, which are determined by genetic factors only.",
+      "diagram": false
     }
   ]
 }
