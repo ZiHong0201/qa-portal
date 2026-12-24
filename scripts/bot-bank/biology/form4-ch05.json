@@ -2161,6 +2161,846 @@
       "answer": "D",
       "explanation": "Cellulose is a main component of plant cell walls. Breaking it down releases more juice from the cells.",
       "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.1 Metabolism",
+      "question": "In one day, the body of a teenager builds 310 g of protein and breaks down 295 g of protein. What is the net change in his body protein?",
+      "choices": [
+        "A gain of 605 g",
+        "A loss of 605 g",
+        "A gain of 15 g",
+        "A loss of 15 g"
+      ],
+      "answer": "C",
+      "explanation": "Net change = protein built (anabolism) − protein broken down (catabolism) = 310 − 295 = 15 g gained.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.1 Metabolism",
+      "question": "The body becomes warm during hard exercise. Which statement explains this?",
+      "choices": [
+        "Muscle cells absorb more heat to make glucose",
+        "Faster cellular respiration releases more heat",
+        "Faster protein synthesis releases more heat",
+        "Muscle cells store more heat inside glycogen"
+      ],
+      "answer": "B",
+      "explanation": "Cellular respiration is catabolism. When it speeds up, more energy is released and part of it is heat.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.1 Metabolism",
+      "question": "A single polypeptide chain is made up of 40 amino acids. How many water molecules are used to hydrolyse it completely into amino acids?",
+      "choices": [
+        "39",
+        "20",
+        "40",
+        "41"
+      ],
+      "answer": "A",
+      "explanation": "A chain of 40 amino acids has 39 peptide bonds, and one water molecule is used to break each bond.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.1 Metabolism",
+      "question": "In a germinating seed, stored protein is first changed into amino acids. The amino acids are then used to make new protein in the young root. Which types of reaction take place, in order?",
+      "choices": [
+        "Anabolism, then catabolism",
+        "Catabolism, then catabolism",
+        "Anabolism, then anabolism",
+        "Catabolism, then anabolism"
+      ],
+      "answer": "D",
+      "explanation": "Breaking stored protein into amino acids is catabolism. Joining the amino acids into new protein is anabolism.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.1 Metabolism",
+      "question": "In a model of metabolism, one catabolic reaction releases 60 units of energy and one anabolic reaction needs 15 units. If no energy is lost, how many anabolic reactions can be supported by one catabolic reaction?",
+      "choices": [
+        "45",
+        "15",
+        "4",
+        "75"
+      ],
+      "answer": "C",
+      "explanation": "60 ÷ 15 = 4. Energy released by catabolism is used for anabolism.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.1 Metabolism",
+      "question": "A cell makes substance D in three steps:\n\nA → B → C → D\n\nEnzyme 1 changes A to B, enzyme 2 changes B to C and enzyme 3 changes C to D. The cell cannot make enzyme 2. Which substance builds up in the cell?",
+      "choices": [
+        "Substance C",
+        "Substance A",
+        "Substance D",
+        "Substance B"
+      ],
+      "answer": "D",
+      "explanation": "Enzyme 1 still changes A to B, but B cannot be changed to C, so B collects in the cell.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.1 Metabolism",
+      "question": "A cell makes substance S in three steps:\n\nP → Q → R → S\n\nEach step needs its own enzyme. The enzyme that changes Q to R is missing. Which substance should be supplied so that the cell can still make S?",
+      "choices": [
+        "Substance Q",
+        "Substance P",
+        "More of the enzyme for P to Q",
+        "Substance R"
+      ],
+      "answer": "D",
+      "explanation": "R comes after the blocked step. The enzyme that changes R to S is still present, so S can be made.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.1 Metabolism",
+      "question": "The breakdown of glucose in a cell takes place in many small steps. Why does each step need a different enzyme?",
+      "choices": [
+        "Each enzyme can be used only once",
+        "Each step has a different substrate",
+        "Each step takes place in a different cell",
+        "Each enzyme is destroyed by its product"
+      ],
+      "answer": "B",
+      "explanation": "Enzymes are specific. The substance formed in one step is the substrate of the next step, so a different active site is needed.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "01160a7e-0dec-49d8-af1c-92f3d21abecd",
+      "topic": "5.1 Metabolism",
+      "question": "Before a cell divides, nucleotides are joined to form new DNA. Which process is the same type of metabolic reaction?",
+      "choices": [
+        "Protein is changed to amino acids",
+        "Glucose is changed to carbon dioxide",
+        "Glucose is joined to form glycogen",
+        "Lipids are changed to fatty acids"
+      ],
+      "answer": "C",
+      "explanation": "Both build a large molecule from small units, so both are anabolism. The others are breakdown reactions.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "Most enzymes are proteins. Which molecules are obtained when such an enzyme is completely hydrolysed?",
+      "choices": [
+        "Monosaccharides",
+        "Nucleotides",
+        "Amino acids",
+        "Fatty acids"
+      ],
+      "answer": "C",
+      "explanation": "Proteins are made up of amino acids, so complete hydrolysis of a protein enzyme gives amino acids.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "A change in a gene causes an enzyme to be made with a different order of amino acids. The enzyme cannot catalyse its reaction. What is the best explanation?",
+      "choices": [
+        "The activation energy has become zero",
+        "The enzyme has been used up in the reaction",
+        "The enzyme has changed into its substrate",
+        "The shape of its active site is different"
+      ],
+      "answer": "D",
+      "explanation": "The order of amino acids affects how the protein folds. If the active site has a different shape, the substrate cannot fit.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "Enzyme T is added separately to three sugar solutions at a suitable temperature and pH. The results are:\n\nMaltose: no change\nSucrose: no change\nLactose: simple sugars formed\n\nWhat is enzyme T?",
+      "choices": [
+        "Lactase",
+        "Sucrase",
+        "Lipase",
+        "Maltase"
+      ],
+      "answer": "A",
+      "explanation": "Enzyme T acts only on lactose, so it is lactase. Enzymes are specific to their substrates.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "47e41928-c273-4dd6-a62b-436d38bf8109",
+      "topic": "5.2 Enzymes",
+      "question": "Molecule K has almost the same shape as a substrate. It fits into the active site of the enzyme but is not changed into product. What is the effect of adding K to the enzyme and substrate?",
+      "choices": [
+        "The reaction stays the same as K is not changed",
+        "The reaction gives more product as K is a substrate",
+        "The reaction slows as K blocks some active sites",
+        "The reaction speeds up as K acts as a cofactor"
+      ],
+      "answer": "C",
+      "explanation": "While K is in an active site, the real substrate cannot enter. K acts as an inhibitor.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "The enzymes below work in the human body:\n\nI. Amylase in saliva\nII. Enzymes for DNA replication in the nucleus\nIII. Respiratory enzymes in mitochondria\nIV. Lipase in the duodenum\n\nWhich are extracellular enzymes?",
+      "choices": [
+        "I and II only",
+        "II and III only",
+        "I and IV only",
+        "III and IV only"
+      ],
+      "answer": "C",
+      "explanation": "Salivary amylase and lipase are secreted and work outside the cells that make them. II and III work inside cells.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "A chemical stops secretory vesicles from moving in the cells of a salivary gland. What is the immediate effect on amylase?",
+      "choices": [
+        "It is made but stays inside the cells",
+        "It is no longer made by the ribosomes",
+        "It is secreted faster into the mouth",
+        "It leaves the cells through the nucleus"
+      ],
+      "answer": "A",
+      "explanation": "Ribosomes can still make amylase, but without moving vesicles it cannot be carried to the plasma membrane and released.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "What is the role of the nucleus in the production of an extracellular enzyme?",
+      "choices": [
+        "It holds the DNA with the information to make it",
+        "It joins the amino acids to form the enzyme molecule",
+        "It packs the finished enzyme into secretory vesicles",
+        "It releases the energy needed to secrete the enzyme"
+      ],
+      "answer": "A",
+      "explanation": "The DNA in the nucleus carries the instructions for the enzyme. Ribosomes join the amino acids and the Golgi apparatus does the packing.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "During the production of an extracellular enzyme, what do the transport vesicles do?",
+      "choices": [
+        "Carry DNA from the nucleus to the plasma membrane",
+        "Carry protein from the rough ER to the Golgi apparatus",
+        "Carry enzymes from the Golgi apparatus to the nucleus",
+        "Carry amino acids from the nucleus to the ribosomes"
+      ],
+      "answer": "B",
+      "explanation": "Transport vesicles bud off from the rough endoplasmic reticulum and fuse with the Golgi apparatus, where the protein is modified.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "Cells of the pancreas that secrete enzymes contain many mitochondria. What is the reason?",
+      "choices": [
+        "Mitochondria store the enzymes made",
+        "Mitochondria carry enzymes to the duodenum",
+        "Enzymes are modified inside mitochondria",
+        "Making and secreting enzymes needs energy"
+      ],
+      "answer": "D",
+      "explanation": "Mitochondria release energy by cellular respiration. This energy is used to synthesise and secrete the enzymes.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "98f92897-0012-4226-a35a-7365bba21929",
+      "topic": "5.2 Enzymes",
+      "question": "In a reaction, the reactants have 40 kJ of energy. With an enzyme, the highest energy level reached during the reaction is 70 kJ. Without the enzyme, it is 120 kJ. What is the activation energy with the enzyme?",
+      "choices": [
+        "70 kJ",
+        "80 kJ",
+        "50 kJ",
+        "30 kJ"
+      ],
+      "answer": "D",
+      "explanation": "Activation energy = highest level − energy of reactants = 70 − 40 = 30 kJ. Without the enzyme it is 120 − 40 = 80 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "47e41928-c273-4dd6-a62b-436d38bf8109",
+      "topic": "5.2 Enzymes",
+      "question": "The rate of an enzyme reaction is 40 units. When a heavy metal salt is added, the rate becomes 10 units. By what percentage is the rate reduced?",
+      "choices": [
+        "75%",
+        "30%",
+        "40%",
+        "25%"
+      ],
+      "answer": "A",
+      "explanation": "Reduction = 40 − 10 = 30 units. Percentage = 30 ÷ 40 × 100 = 75%.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "47e41928-c273-4dd6-a62b-436d38bf8109",
+      "topic": "5.2 Enzymes",
+      "question": "A student wants to find out whether 1 cm³ of solution W inhibits amylase. She mixes W with amylase and starch. Which tube is the best control?",
+      "choices": [
+        "Amylase, starch and 2 cm³ of solution W",
+        "Starch and 1 cm³ of solution W without amylase",
+        "Boiled amylase, starch and 1 cm³ of solution W",
+        "Amylase, starch and 1 cm³ of distilled water"
+      ],
+      "answer": "D",
+      "explanation": "The control must differ only in the absence of W. Water replaces W so that the total volume stays the same.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "A lizard is slow-moving in the cool early morning. It becomes active after lying in the sun. Which explanation involves enzymes?",
+      "choices": [
+        "Sunlight supplies new enzymes to its muscle cells",
+        "Sunlight changes the substrates of its enzymes",
+        "Its body warms up, so its enzymes work faster",
+        "Its body warms up, so its enzymes are denatured"
+      ],
+      "answer": "C",
+      "explanation": "A lizard's body temperature follows its surroundings. As it rises towards the optimum, reactions such as respiration become faster.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "An enzyme is tested at 20 °C, 30 °C, 40 °C and 50 °C. The rate is highest at 40 °C. What should be done to find the optimum temperature more accurately?",
+      "choices": [
+        "Test at 10 °C intervals between 60 °C and 90 °C",
+        "Repeat the test at 40 °C with more substrate",
+        "Repeat the test at 20 °C with a new enzyme",
+        "Test at 2 °C intervals between 30 °C and 50 °C"
+      ],
+      "answer": "D",
+      "explanation": "The true optimum may lie a little below or above 40 °C, so smaller temperature steps are needed on both sides of 40 °C.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "A student tests a starch and amylase mixture with iodine every 5 minutes at 35 °C, 37 °C and 40 °C. At all three temperatures, starch is absent at the first test. How can she compare the rates better?",
+      "choices": [
+        "Test the mixtures every 30 seconds",
+        "Test the mixtures every 10 minutes",
+        "Use a larger volume of iodine solution",
+        "Use a higher concentration of amylase"
+      ],
+      "answer": "A",
+      "explanation": "All the reactions ended before the first test. Shorter intervals show the different end times. More amylase would make them end even sooner.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "Drops of a starch and amylase mixture are added to iodine solution on a white tile at regular times. Which observation shows that all the starch has been broken down?",
+      "choices": [
+        "The iodine solution stays yellowish-brown",
+        "The iodine solution turns brick-red",
+        "The iodine solution becomes milky white",
+        "The iodine solution turns blue-black"
+      ],
+      "answer": "A",
+      "explanation": "Iodine turns blue-black only when starch is present. If it keeps its own colour, no starch is left.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "Amylase acts on starch for 30 minutes at 37 °C. Which test shows that a reducing sugar has been formed?",
+      "choices": [
+        "Add Millon's reagent and heat; a red precipitate forms",
+        "Shake with ethanol and water; a white emulsion forms",
+        "Add iodine solution; the mixture becomes blue-black",
+        "Heat with Benedict's solution; brick-red precipitate forms"
+      ],
+      "answer": "D",
+      "explanation": "Amylase breaks starch down into maltose, a reducing sugar, which gives a brick-red precipitate with Benedict's solution.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "In an enzyme experiment, the boiling tube is placed in a water bath and is not heated directly with a Bunsen burner. Why?",
+      "choices": [
+        "To supply water as a substrate for the enzyme",
+        "To keep the mixture at a steady temperature",
+        "To stop the substrate from entering the enzyme",
+        "To keep the pH of the mixture at 7"
+      ],
+      "answer": "B",
+      "explanation": "A water bath heats evenly and holds the temperature constant. Direct heating could quickly denature the enzyme.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "An enzyme has its optimum temperature at 40 °C. Its rate is 10 units at both 25 °C and 52 °C. Why is the rate low at each temperature?",
+      "choices": [
+        "25 °C: few collisions; 52 °C: substrate molecules stop moving",
+        "25 °C: few collisions; 52 °C: some enzyme denatured",
+        "25 °C: enzyme used up; 52 °C: some enzyme denatured",
+        "25 °C: some enzyme denatured; 52 °C: few collisions"
+      ],
+      "answer": "B",
+      "explanation": "At 25 °C molecules move slowly and collide less often. At 52 °C molecules move fast, but part of the enzyme has lost its active site shape.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "The product formed by an enzyme is measured at two temperatures:\n\nAt 37 °C: 6 mg after 1 minute, 60 mg after 10 minutes\nAt 60 °C: 9 mg after 1 minute, 11 mg after 10 minutes\n\nWhich explanation fits the results at 60 °C?",
+      "choices": [
+        "The enzyme works steadily through all 10 minutes",
+        "The enzyme is inactive at first, then becomes active",
+        "The enzyme works quickly at first, then is denatured",
+        "The enzyme is denatured before any product forms"
+      ],
+      "answer": "C",
+      "explanation": "The high temperature gives a fast start (9 mg in 1 minute), but almost no product forms later because the enzyme is soon denatured.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "A cut apple turns brown because of an enzyme in its cells. The browning is much slower when lemon juice is spread on the cut surface. Why?",
+      "choices": [
+        "The juice supplies extra substrate to the enzyme",
+        "The juice acts as a coenzyme for the enzyme",
+        "The acid lowers the pH away from the optimum",
+        "The acid raises the temperature of the enzyme"
+      ],
+      "answer": "C",
+      "explanation": "Lemon juice is acidic. A pH far from the optimum changes the active site, so the enzyme works poorly.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "A person takes far too much antacid, and the pH in his stomach rises from 2 to 6. Which process in the stomach is affected directly?",
+      "choices": [
+        "Digestion of lipid by pepsin becomes slower",
+        "Digestion of protein by pepsin becomes slower",
+        "Digestion of protein by pepsin becomes faster",
+        "Digestion of starch by pepsin becomes faster"
+      ],
+      "answer": "B",
+      "explanation": "Pepsin digests protein and works best at about pH 2. At pH 6 it is almost inactive.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "In an experiment on how temperature affects an enzyme, the same buffer solution is added to every tube. What is the purpose of the buffer?",
+      "choices": [
+        "To increase the amount of enzyme",
+        "To stop the reaction at the end",
+        "To keep the temperature constant",
+        "To keep the pH constant"
+      ],
+      "answer": "D",
+      "explanation": "A buffer solution resists changes in pH, so pH does not affect the results of the temperature experiment.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "136eaf47-be4b-4650-ba00-ff739c320095",
+      "topic": "5.2 Enzymes",
+      "question": "An enzyme is moved from its optimum pH to a slightly lower pH, and its rate falls. When it is returned to the optimum pH, its rate recovers. What does this show?",
+      "choices": [
+        "New enzyme molecules were made in the solution",
+        "The change in charges at its active site was reversed",
+        "The enzyme was denatured permanently by the acid",
+        "The enzyme does not depend on the pH around it"
+      ],
+      "answer": "B",
+      "explanation": "A small pH change alters the charges at the active site. When the optimum pH is restored, the charges and the enzyme activity return.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "At one moment, a solution contains 200 enzyme molecules and 150 substrate molecules. Each enzyme molecule has one active site. What is the greatest number of enzyme-substrate complexes possible at that moment?",
+      "choices": [
+        "50",
+        "200",
+        "150",
+        "350"
+      ],
+      "answer": "C",
+      "explanation": "Each complex needs one enzyme and one substrate molecule. There are only 150 substrate molecules, so at most 150 complexes form.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "The total volume of oxygen given off when catalase acts on hydrogen peroxide is:\n\n1 minute: 10 cm³\n2 minutes: 18 cm³\n3 minutes: 22 cm³\n4 minutes: 24 cm³\n5 minutes: 24 cm³\n\nDuring which minute is the reaction fastest?",
+      "choices": [
+        "The second minute",
+        "The fourth minute",
+        "The first minute",
+        "The fifth minute"
+      ],
+      "answer": "C",
+      "explanation": "Oxygen given off in each minute is 10, 8, 4, 2 and 0 cm³. The first minute is fastest because the substrate concentration is highest then.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "A student times the action of amylase three times at the same temperature. The times are 118 s, 122 s and 120 s. She uses the average, 120 s. Why does she repeat the experiment?",
+      "choices": [
+        "To increase the rate of reaction",
+        "To raise the optimum temperature",
+        "To make the result more reliable",
+        "To change the manipulated variable"
+      ],
+      "answer": "C",
+      "explanation": "Repeating and taking an average reduces the effect of random errors, so the result is more reliable.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "An experiment studies the effect of hydrogen peroxide concentration on the activity of catalase. Which measurement is suitable for the responding variable?",
+      "choices": [
+        "Mass of liver placed in each tube",
+        "Temperature of the water bath used",
+        "Concentration of hydrogen peroxide used",
+        "Volume of gas collected in one minute"
+      ],
+      "answer": "D",
+      "explanation": "The responding variable shows the enzyme activity. Catalase releases oxygen, so the volume of gas per minute measures the rate.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "Which method is most suitable for measuring the volume of oxygen released when catalase breaks down hydrogen peroxide?",
+      "choices": [
+        "Filter the mixture and weigh the residue on the filter paper",
+        "Collect the gas over water in an inverted measuring cylinder",
+        "Pass the gas through limewater and time the colour change",
+        "Put a glowing splint in the tube and count the bubbles"
+      ],
+      "answer": "B",
+      "explanation": "Oxygen is only slightly soluble in water, so it pushes water out of the measuring cylinder and the volume can be read.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "74885963-925a-45ed-b763-f350e6da1858",
+      "topic": "5.2 Enzymes",
+      "question": "Liver is added to hydrogen peroxide solution. When the bubbles stop, the liquid is divided into two tubes, each with some of the liver. Fresh liver is added to tube 1 and fresh hydrogen peroxide to tube 2. What is expected?",
+      "choices": [
+        "Bubbles form only in tube 2",
+        "No bubbles form in either tube",
+        "Bubbles form in both tubes",
+        "Bubbles form only in tube 1"
+      ],
+      "answer": "A",
+      "explanation": "The bubbles stopped because the substrate was used up. The catalase is still there, so only fresh hydrogen peroxide starts the reaction again.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "A factory pumps milk into one end of a column of immobilised enzyme all day and collects the product at the other end. Which advantage of immobilised enzymes does this show?",
+      "choices": [
+        "They allow production to go on without stopping",
+        "They work well at any temperature and pH",
+        "They need no substrate to make a product",
+        "They can act on every type of substrate"
+      ],
+      "answer": "A",
+      "explanation": "The enzyme stays fixed in the column, so substrate can flow through continuously. There is no need to stop and add new enzyme for each batch.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "Equal masses of the same enzyme are trapped in alginate beads. One column has small beads and another has large beads with the same total volume. Which column is likely to form product faster?",
+      "choices": [
+        "Small beads, as the enzyme in them is a new type",
+        "Small beads, as their total surface area is larger",
+        "Large beads, as their total surface area is larger",
+        "Large beads, as the substrate flows past them slowly"
+      ],
+      "answer": "B",
+      "explanation": "Small beads have a larger total surface area for the same volume, so the substrate reaches the enzyme more easily.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "00286d4e-033c-43c8-a5da-80e3feef5f5c",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "In a fish canning factory, an enzyme is used to remove the skin from the fish. Which enzyme is suitable?",
+      "choices": [
+        "Amylase",
+        "Pectinase",
+        "Protease",
+        "Lactase"
+      ],
+      "answer": "C",
+      "explanation": "Fish skin contains a lot of protein, which is broken down by protease.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "00286d4e-033c-43c8-a5da-80e3feef5f5c",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "The label on a detergent that contains protease says \"Do not use on silk or wool\". Why?",
+      "choices": [
+        "Silk and wool are lipids that protease breaks down",
+        "Silk and wool are proteins that protease breaks down",
+        "Silk and wool stop water from entering the detergent",
+        "Silk and wool change protease into another enzyme"
+      ],
+      "answer": "B",
+      "explanation": "Silk and wool fibres are made of protein. Protease would hydrolyse the fibres and damage the cloth.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "00286d4e-033c-43c8-a5da-80e3feef5f5c",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "Why can the use of an enzyme detergent lower the electricity bill of a laundry?",
+      "choices": [
+        "It releases heat that warms the water",
+        "It cleans well without very hot water",
+        "It produces energy from the stains",
+        "It needs very hot water for a short time"
+      ],
+      "answer": "B",
+      "explanation": "The enzymes work well at moderate temperatures, so less energy is needed to heat the water.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "00286d4e-033c-43c8-a5da-80e3feef5f5c",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "The optimum conditions of four enzymes are:\n\nEnzyme P: pH 2, 40 °C\nEnzyme Q: pH 9, 42 °C\nEnzyme R: pH 9, 15 °C\nEnzyme S: pH 5, 75 °C\n\nA detergent makes the washing water alkaline and is used at 40 °C. Which enzyme is the most suitable for it?",
+      "choices": [
+        "Enzyme R",
+        "Enzyme S",
+        "Enzyme P",
+        "Enzyme Q"
+      ],
+      "answer": "D",
+      "explanation": "The enzyme must work well in alkaline water at about 40 °C. Only Q has an optimum close to both conditions.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "00286d4e-033c-43c8-a5da-80e3feef5f5c",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "A company claims that detergent X removes egg stains better than detergent Y. Which test compares them fairly?",
+      "choices": [
+        "Same stain and cloth, X at 40 °C and Y at 20 °C",
+        "Same stain and cloth, same temperature and time",
+        "Same stain and cloth, X for 1 hour and Y for 10 minutes",
+        "Egg stain for X, oil stain for Y, same temperature"
+      ],
+      "answer": "B",
+      "explanation": "Only the type of detergent should differ. The stain, cloth, temperature and washing time must be the same.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "00286d4e-033c-43c8-a5da-80e3feef5f5c",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "Contact lenses slowly become coated with a thin layer of protein from tears. Which enzyme can be added to the cleaning solution to remove this layer?",
+      "choices": [
+        "Lipase",
+        "Protease",
+        "Cellulase",
+        "Amylase"
+      ],
+      "answer": "B",
+      "explanation": "Protease hydrolyses the protein layer into small soluble molecules that can be rinsed away.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "A test strip for blood glucose contains an enzyme. The strip gives a reading for glucose although blood also contains amino acids, lipids and salts. Which property of enzymes makes this possible?",
+      "choices": [
+        "Enzymes can be reused",
+        "Enzymes are reversible",
+        "Enzymes are specific",
+        "Enzymes need cofactors"
+      ],
+      "answer": "C",
+      "explanation": "The enzyme in the strip acts only on glucose, so the other substances in blood do not give a reading.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "The activity of an immobilised enzyme column is checked after different numbers of batches:\n\nAfter 10 batches: 95%\nAfter 20 batches: 80%\nAfter 30 batches: 65%\nAfter 40 batches: 45%\n\nThe factory changes the column when its activity is below 60%. When is the column first found to need changing?",
+      "choices": [
+        "At the check after 20 batches",
+        "At the check after 40 batches",
+        "At the check after 30 batches",
+        "At the check after 10 batches"
+      ],
+      "answer": "B",
+      "explanation": "The activity is still 65% after 30 batches. The first check below 60% is the one after 40 batches (45%).",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "Pectinase is mixed with equal masses of mango pulp for different times. The volume of juice obtained is:\n\n10 minutes: 30 cm³\n20 minutes: 42 cm³\n30 minutes: 48 cm³\n40 minutes: 48 cm³\n\nWhich treatment time is best for the factory?",
+      "choices": [
+        "40 minutes",
+        "10 minutes",
+        "30 minutes",
+        "20 minutes"
+      ],
+      "answer": "C",
+      "explanation": "30 minutes gives the maximum volume of juice in the shortest time. Another 10 minutes gives no extra juice.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "00286d4e-033c-43c8-a5da-80e3feef5f5c",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "A cook leaves thin slices of meat in fresh papaya juice for a whole day instead of 30 minutes. The meat becomes soft and mushy. Why?",
+      "choices": [
+        "Amylase in the juice changes the meat into starch",
+        "Protease joins amino acids to form more protein",
+        "Protease is used up after the first 30 minutes",
+        "Protease continues to break down the meat protein"
+      ],
+      "answer": "D",
+      "explanation": "The enzyme is not used up, so it goes on hydrolysing the meat protein until too much of it is broken down.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "00286d4e-033c-43c8-a5da-80e3feef5f5c",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "Meat is treated with a protease powder and then cooked in boiling soup. What happens to the protease during cooking?",
+      "choices": [
+        "It works at its fastest until the soup is cold",
+        "It is changed into the substrate of the reaction",
+        "It becomes inactive but works again on cooling",
+        "It is denatured and stops acting on the meat"
+      ],
+      "answer": "D",
+      "explanation": "Boiling destroys the shape of the active site permanently, so the protease stops working and does not recover on cooling.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "A baker leaves bread dough in a warm place for an hour before baking. Why is a warm place chosen?",
+      "choices": [
+        "The yeast enzymes stop, so the dough stays flat",
+        "The flour becomes an enzyme, so the dough rises",
+        "The yeast enzymes are denatured, so the dough sets",
+        "The yeast enzymes work faster, so more gas forms"
+      ],
+      "answer": "D",
+      "explanation": "Warmth brings the yeast enzymes closer to their optimum temperature. Zymase then produces carbon dioxide faster and the dough rises.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "Capsules of trypsin for patients have a coating that does not dissolve in acid but dissolves in alkaline conditions. What is the purpose of the coating?",
+      "choices": [
+        "To protect trypsin until it reaches the duodenum",
+        "To change trypsin into pepsin inside the stomach",
+        "To help trypsin digest starch inside the mouth",
+        "To let trypsin act on protein inside the stomach"
+      ],
+      "answer": "A",
+      "explanation": "Trypsin does not work in the strongly acidic stomach. The coating keeps it safe until the alkaline duodenum, where it can act.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "2bbb1074-127b-4f40-9060-1fb928c9caaa",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "The protein in a baby food is treated with trypsin in the factory before it is sold. How does this help babies?",
+      "choices": [
+        "The protein is changed into vitamins",
+        "The protein is already partly digested",
+        "The food no longer contains amino acids",
+        "The food contains larger protein molecules"
+      ],
+      "answer": "B",
+      "explanation": "Trypsin hydrolyses protein into smaller molecules, so the food is easier for a baby to digest.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "00286d4e-033c-43c8-a5da-80e3feef5f5c",
+      "topic": "5.3 Application of Enzymes in Daily Life",
+      "question": "The kitchen pipe of a restaurant is blocked by oil and rice. Which mixture of enzymes would help most to clear the pipe?",
+      "choices": [
+        "Lipase and amylase",
+        "Lactase and protease",
+        "Amylase and pectinase",
+        "Protease and lipase"
+      ],
+      "answer": "A",
+      "explanation": "Lipase breaks down the oil and amylase breaks down the starch in the rice.",
+      "diagram": false
     }
   ]
 }
