@@ -486,7 +486,7 @@
       "id": "33",
       "source": "543e4901-5c09-4d96-8bb5-225e798f62f1",
       "topic": "1.2 Classification of Organisms",
-      "question": "The diagram shows four invertebrates. They are sorted with this key:\n\n1 (a) Has legs … go to 2\n1 (b) Has no legs … go to 3\n2 (a) Has wings … W\n2 (b) Has no wings … X\n3 (a) Has a shell … Y\n3 (b) Has no shell … Z\n\nWhich animal is X?",
+      "question": "The diagram shows four invertebrates. They are sorted with this key:\n\n1 (a) Has legs … go to 2\n1 (b) Has no legs … go to 3\n2 (a) Has wings … W\n2 (b) Has no wings … X\n3 (a) Has a shell … Y\n3 (b) Has no shell … Z\n\nWhich animal is X?\n\n(Choose by the name of the animal. The letters in the picture do not match the choices below.)",
       "choices": [
         "Dragonfly",
         "Centipede",
@@ -501,7 +501,7 @@
       "id": "34",
       "source": "543e4901-5c09-4d96-8bb5-225e798f62f1",
       "topic": "1.2 Classification of Organisms",
-      "question": "The diagram shows four invertebrates.\n\nWhich animal shown has more than three pairs of legs?",
+      "question": "The diagram shows four invertebrates.\n\nWhich animal shown has more than three pairs of legs?\n\n(Choose by the name of the animal. The letters in the picture do not match the choices below.)",
       "choices": [
         "Centipede",
         "Dragonfly",
@@ -705,6 +705,1506 @@
       ],
       "answer": "D",
       "explanation": "The earthworm takes in oxygen through its thin, moist skin. Whales and lizards use lungs; grasshoppers use spiracles.",
+      "diagram": false
+    },
+    {
+      "id": "48",
+      "source": "757975d6-d600-49f0-b0f6-15bdad278ac3",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Which list shows only living things that are counted as part of the biodiversity of a lake?",
+      "choices": [
+        "Fish, water plants and bacteria",
+        "Water, stones and water plants",
+        "Fish, water plants and mud",
+        "Sunlight, snails and bacteria"
+      ],
+      "answer": "A",
+      "explanation": "Biodiversity covers plants, animals and microorganisms. Mud, sunlight, water and stones are non-living.",
+      "diagram": false
+    },
+    {
+      "id": "49",
+      "source": "3ed156ac-8808-4585-9490-d22d10740240",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Four gardens of the same size were surveyed.\n\nGarden J: 50 plants of 2 species\nGarden K: 30 plants of 12 species\nGarden L: 80 plants of 1 species\nGarden M: 60 plants of 5 species\n\nWhich garden has the highest plant diversity?",
+      "choices": [
+        "Garden M",
+        "Garden L",
+        "Garden J",
+        "Garden K"
+      ],
+      "answer": "D",
+      "explanation": "Diversity depends on the number of different species, not the total number of plants. Garden K has the most species, 12.",
+      "diagram": false
+    },
+    {
+      "id": "50",
+      "source": "3ed156ac-8808-4585-9490-d22d10740240",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "An oil palm estate and a rainforest have the same area. Why does the rainforest have a higher biodiversity?",
+      "choices": [
+        "It has a larger number of oil palm trees",
+        "It has soil that is cleared every season",
+        "It has trees that are all of the same age",
+        "It has many species of plants and animals"
+      ],
+      "answer": "D",
+      "explanation": "An estate is planted mainly with one species. A rainforest has many plant species, which give food and shelter to many animal species.",
+      "diagram": false
+    },
+    {
+      "id": "51",
+      "source": "6bd289fb-5b59-4e50-940f-ba8336f37d24",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Which conditions allow a great variety of plants to grow in the Malaysian rainforest?",
+      "choices": [
+        "High temperature and very low rainfall all year",
+        "Low temperature and high rainfall all year",
+        "Low temperature and very low rainfall all year",
+        "High temperature and high rainfall all year"
+      ],
+      "answer": "D",
+      "explanation": "A hot, humid climate with rain and sunlight throughout the year suits the growth of many plant species.",
+      "diagram": false
+    },
+    {
+      "id": "52",
+      "source": "6bd289fb-5b59-4e50-940f-ba8336f37d24",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "A desert has fewer plant species than a tropical rainforest. What is the main reason?",
+      "choices": [
+        "The desert receives very little sunlight",
+        "The desert has too many animals",
+        "The desert receives very little rain",
+        "The desert has too many tall trees"
+      ],
+      "answer": "C",
+      "explanation": "Few plant species can survive where water is very scarce, so the diversity of plants is low.",
+      "diagram": false
+    },
+    {
+      "id": "53",
+      "source": "27c892ab-5add-4138-8b5c-0d6582535d63",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Which pair of features best explains why Malaysia has a high biodiversity?",
+      "choices": [
+        "Tropical climate and many types of habitats",
+        "Four seasons and many types of deserts",
+        "Large cities and many types of factories",
+        "Dry climate and many types of farms"
+      ],
+      "answer": "A",
+      "explanation": "A tropical climate and habitats such as rainforests, mangrove swamps and coral reefs support many species.",
+      "diagram": false
+    },
+    {
+      "id": "54",
+      "source": "0142846a-8db9-4fb5-9c5d-471d60481bdf",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "An animal is found among roots that stick out of the mud. The area is flooded by seawater at high tide. In which habitat does it live?",
+      "choices": [
+        "Paddy field",
+        "Mangrove swamp",
+        "Freshwater pond",
+        "Mountain forest"
+      ],
+      "answer": "B",
+      "explanation": "Mangrove swamps lie along the coast, so their muddy soil is flooded by seawater at high tide.",
+      "diagram": false
+    },
+    {
+      "id": "55",
+      "source": "a43b5785-9ff9-4238-bf1a-48f1ea20b715",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "A village has built many houses where a mangrove swamp used to be. Fishermen now catch fewer prawns and fish. Why?",
+      "choices": [
+        "The prawns and fish now have too much food to eat",
+        "The seawater has turned into fresh water",
+        "The breeding grounds of the prawns and fish are lost",
+        "The mangrove trees have eaten the prawns and fish"
+      ],
+      "answer": "C",
+      "explanation": "Mangrove roots shelter young fish and prawns. Without this breeding ground, fewer of them grow to adults.",
+      "diagram": false
+    },
+    {
+      "id": "56",
+      "source": "8949a94d-2629-4c7e-b2e2-e6892e9c195e",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Which activity uses biodiversity for recreation and tourism?",
+      "choices": [
+        "Watching birds in a forest park",
+        "Growing vegetables for the market",
+        "Extracting medicine from a plant",
+        "Making furniture from forest timber"
+      ],
+      "answer": "A",
+      "explanation": "Visitors enjoy the plants and animals in natural places such as forest parks. This is eco-tourism.",
+      "diagram": false
+    },
+    {
+      "id": "57",
+      "source": "be1b4ae2-d4b2-4a63-8c7c-12cc42898fe6",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "People in a village eat fish from the river, wild fruits and mushrooms from the forest. Which importance of biodiversity is shown?",
+      "choices": [
+        "Place for research",
+        "Attraction for tourists",
+        "Source of food",
+        "Source of medicine"
+      ],
+      "answer": "C",
+      "explanation": "Plants, animals and fungi are eaten by the villagers, so biodiversity is a source of food.",
+      "diagram": false
+    },
+    {
+      "id": "58",
+      "source": "8949a94d-2629-4c7e-b2e2-e6892e9c195e",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Timber, rattan and cotton are obtained from plants. Which importance of biodiversity is shown?",
+      "choices": [
+        "Source of oxygen for all living things",
+        "Source of new medicines for diseases",
+        "Source of food for wild animals",
+        "Source of raw materials for industry"
+      ],
+      "answer": "D",
+      "explanation": "Timber, rattan and cotton are used by industries to make goods such as furniture and cloth.",
+      "diagram": false
+    },
+    {
+      "id": "59",
+      "source": "27c892ab-5add-4138-8b5c-0d6582535d63",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "University students enter a forest reserve to study how its animals live. In which field is the forest important to them?",
+      "choices": [
+        "Food production",
+        "Education and research",
+        "Building industry",
+        "Medical treatment"
+      ],
+      "answer": "B",
+      "explanation": "Biodiversity gives students and scientists a natural place to study living things.",
+      "diagram": false
+    },
+    {
+      "id": "60",
+      "source": "bab35ce7-40db-4a68-967a-4cd480bc6f3b",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "How do the green plants in a forest help to keep the balance of nature?",
+      "choices": [
+        "They stop rain from falling on the forest",
+        "They stop decomposers from working in the soil",
+        "They take in all the oxygen and release smoke in the day",
+        "They take in carbon dioxide and release oxygen in the day"
+      ],
+      "answer": "D",
+      "explanation": "During photosynthesis, green plants use carbon dioxide and release oxygen, which helps to balance the gases in the air.",
+      "diagram": false
+    },
+    {
+      "id": "61",
+      "source": "bab35ce7-40db-4a68-967a-4cd480bc6f3b",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Snakes in a paddy field are killed by farmers. After some time, the paddy harvest drops. Which is the best explanation?",
+      "choices": [
+        "The number of rats decreases and they eat less paddy",
+        "The snakes used to give water to the paddy plants",
+        "The snakes used to eat the paddy plants",
+        "The number of rats increases and they eat more paddy"
+      ],
+      "answer": "D",
+      "explanation": "Snakes eat rats. With fewer snakes, the number of rats rises and more paddy is damaged. The balance of nature is upset.",
+      "diagram": false
+    },
+    {
+      "id": "62",
+      "source": "bab35ce7-40db-4a68-967a-4cd480bc6f3b",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "In a grassland, grass is eaten by grasshoppers and grasshoppers are eaten by frogs. All the grasshoppers are killed by insecticide. What happens first?",
+      "choices": [
+        "The grass has no sunlight",
+        "The frogs have less food",
+        "The frogs increase in number",
+        "The grass is eaten faster"
+      ],
+      "answer": "B",
+      "explanation": "Frogs feed on grasshoppers, so they lose a food source. The grass is eaten less, not more.",
+      "diagram": false
+    },
+    {
+      "id": "63",
+      "source": "be1b4ae2-d4b2-4a63-8c7c-12cc42898fe6",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Which pairs of uses and examples are correct?\n\nI. Food: paddy\nII. Medicine: periwinkle\nIII. Raw material for tyres: rubber tree\nIV. Raw material for furniture: mushroom",
+      "choices": [
+        "I, III and IV only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I, II and IV only"
+      ],
+      "answer": "C",
+      "explanation": "Paddy is food, periwinkle is used to make cancer medicine and rubber trees give latex for tyres. Furniture is made from timber, not mushrooms.",
+      "diagram": false
+    },
+    {
+      "id": "64",
+      "source": "61d77e5f-992e-44d5-be5c-57202e04cfcf",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "A hibiscus garden is covered with a fine net so that insects cannot enter. Which process is affected the most?",
+      "choices": [
+        "Growth of the stem",
+        "Release of oxygen by the leaves",
+        "Absorption of water by the roots",
+        "Pollination of the flowers"
+      ],
+      "answer": "D",
+      "explanation": "Insects carry pollen from flower to flower. Keeping insects out reduces pollination.",
+      "diagram": false
+    },
+    {
+      "id": "65",
+      "source": "0cf61b25-53dc-4ea2-a1f8-ac2e2d9bcb91",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "How does logging that is not controlled reduce the biodiversity of a forest?",
+      "choices": [
+        "It allows endangered animals to breed safely",
+        "It adds new species to the forest",
+        "It destroys the habitats of plants and animals",
+        "It increases the food supply of the animals"
+      ],
+      "answer": "C",
+      "explanation": "Animals lose food, shelter and breeding places when the trees are cut down, so many species die or leave.",
+      "diagram": false
+    },
+    {
+      "id": "66",
+      "source": "95af480b-b952-4b2e-899c-fbe87a87d587",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "A factory releases toxic waste into a river. What is the most likely effect on biodiversity in the river?",
+      "choices": [
+        "The number of species rises",
+        "The species stay unchanged",
+        "The number of species falls",
+        "The species all grow larger"
+      ],
+      "answer": "C",
+      "explanation": "Toxic waste kills many aquatic organisms, so fewer species are left in the river.",
+      "diagram": false
+    },
+    {
+      "id": "67",
+      "source": "0cf61b25-53dc-4ea2-a1f8-ac2e2d9bcb91",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Some fishermen use explosives to catch fish near a coral reef. Why is this harmful to biodiversity?",
+      "choices": [
+        "It kills many organisms and breaks the coral",
+        "It brings new fish species to the reef",
+        "It keeps the young fish safe from predators",
+        "It makes the coral grow too quickly"
+      ],
+      "answer": "A",
+      "explanation": "The explosion kills all kinds of marine life nearby and destroys the coral that many species live in.",
+      "diagram": false
+    },
+    {
+      "id": "68",
+      "source": "95af480b-b952-4b2e-899c-fbe87a87d587",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "A plant from another country spreads quickly in a pond and covers the whole surface. Why do the water plants below it die?",
+      "choices": [
+        "They are eaten by the new plant",
+        "They do not get enough sunlight",
+        "They receive too much sunlight",
+        "They are pollinated too often"
+      ],
+      "answer": "B",
+      "explanation": "The foreign plant blocks the light, so the local water plants cannot carry out photosynthesis.",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "0cf61b25-53dc-4ea2-a1f8-ac2e2d9bcb91",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Which cause is matched with its correct effect on biodiversity?",
+      "choices": [
+        "Open burning: small animals lose their habitat",
+        "Reforestation: birds lose their nesting places",
+        "Illegal hunting: wild animals increase in number",
+        "Water pollution: more fish species enter a river"
+      ],
+      "answer": "A",
+      "explanation": "Fire destroys the plants and shelter of small animals. Reforestation creates nesting places, while hunting and pollution reduce species.",
+      "diagram": false
+    },
+    {
+      "id": "70",
+      "source": "302fef97-ad52-47f6-8199-1ca7043e4fce",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "The last living member of an animal species has died. The species is now described as",
+      "choices": [
+        "protected",
+        "endemic",
+        "extinct",
+        "endangered"
+      ],
+      "answer": "C",
+      "explanation": "A species is extinct when none of its members are left. An endangered species still has a few living members.",
+      "diagram": false
+    },
+    {
+      "id": "71",
+      "source": "302fef97-ad52-47f6-8199-1ca7043e4fce",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Why is a species that lives on only one small island at high risk if the forest there is destroyed?",
+      "choices": [
+        "It is found in every other country as well",
+        "It is able to live without any food",
+        "It always has a very large population",
+        "It is not found anywhere else in the world"
+      ],
+      "answer": "D",
+      "explanation": "An endemic species lives in only one area. If that habitat is lost, there are no members elsewhere to continue the species.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "61df3db4-191d-49e3-a9e6-f2e3a422d22a",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "The estimated numbers of a wild animal in a country were as follows.\n\n1960: 3 000\n1980: 1 500\n2000: 600\n2020: 150\n\nWhich statement describes the animal in 2020?",
+      "choices": [
+        "It is an extinct species",
+        "Its numbers have not changed",
+        "Its numbers are increasing",
+        "It is an endangered species"
+      ],
+      "answer": "D",
+      "explanation": "The number has dropped from 3 000 to only 150, so the species may soon disappear. It is not extinct because some are still alive.",
+      "diagram": false
+    },
+    {
+      "id": "73",
+      "source": "61df3db4-191d-49e3-a9e6-f2e3a422d22a",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "The number of a rare turtle in an area fell from 800 to 200 in ten years. By what percentage did the number fall?",
+      "choices": [
+        "60%",
+        "25%",
+        "75%",
+        "400%"
+      ],
+      "answer": "C",
+      "explanation": "Decrease = 800 − 200 = 600. Percentage = 600 ÷ 800 × 100% = 75%.",
+      "diagram": false
+    },
+    {
+      "id": "74",
+      "source": "446a7269-0b06-4335-b22f-eba988473908",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "The diagram shows the number of animal species recorded in Forest K from 2000 to 2020.\n\nWhich statement describes the number of species between 2000 and 2010?",
+      "choices": [
+        "It rose steadily from about 45 to 120",
+        "It stayed almost the same at about 120",
+        "It fell steadily from about 120 to 45",
+        "It rose quickly and then fell to zero"
+      ],
+      "answer": "B",
+      "explanation": "The points from 2000 to 2010 all lie close to 120, so there was very little change. The sharp fall came after 2010.",
+      "diagram": true
+    },
+    {
+      "id": "75",
+      "source": "463d888e-1e10-43e5-87e7-751fc2744b48",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "What is the main purpose of a national park?",
+      "choices": [
+        "To protect plants and animals in their natural habitat",
+        "To provide land for building new towns",
+        "To keep farm animals for the supply of meat",
+        "To supply timber to furniture factories"
+      ],
+      "answer": "A",
+      "explanation": "In a national park, logging and hunting are not allowed, so living things are protected in their own habitat.",
+      "diagram": false
+    },
+    {
+      "id": "76",
+      "source": "463d888e-1e10-43e5-87e7-751fc2744b48",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Turtle eggs are collected from a beach and hatched in a guarded place. The young turtles are then released into the sea. How does this help the turtles?",
+      "choices": [
+        "More young turtles survive to reach the sea",
+        "The turtles learn to live only on land",
+        "The turtles stop laying eggs on the beach",
+        "More turtle eggs can be sold in the market"
+      ],
+      "answer": "A",
+      "explanation": "Guarding the eggs prevents them from being stolen or eaten, so more young turtles hatch and are released.",
+      "diagram": false
+    },
+    {
+      "id": "77",
+      "source": "4b14453e-3bc2-4491-a654-0f709d9ae8f8",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "In selective logging, which trees are cut down?",
+      "choices": [
+        "All the trees near rivers and streams",
+        "Only young trees that have just been planted",
+        "All the trees in the forest at one time",
+        "Only trees that have reached a certain size"
+      ],
+      "answer": "D",
+      "explanation": "Only mature trees of a set size are cut. Smaller trees are left to grow, so the forest habitat is kept.",
+      "diagram": false
+    },
+    {
+      "id": "78",
+      "source": "4b14453e-3bc2-4491-a654-0f709d9ae8f8",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "A logging company plants five young trees for every tree it cuts down. How many young trees must it plant if it cuts down 240 trees?",
+      "choices": [
+        "48",
+        "1 200",
+        "1 000",
+        "245"
+      ],
+      "answer": "B",
+      "explanation": "240 × 5 = 1 200 young trees. Replanting replaces the lost trees and restores the habitat.",
+      "diagram": false
+    },
+    {
+      "id": "79",
+      "source": "4b14453e-3bc2-4491-a654-0f709d9ae8f8",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Two companies log forests of the same size. Company P cuts down every tree. Company Q cuts only mature trees and replants. Which forest will have more species after 20 years, and why?",
+      "choices": [
+        "Forest of P, because animals prefer open land",
+        "Forest of Q, because most of the habitats are kept",
+        "Forest of Q, because it receives much more rain",
+        "Forest of P, because no roots remain in the soil"
+      ],
+      "answer": "B",
+      "explanation": "Selective logging and replanting keep food and shelter for the animals. Clearing all the trees destroys the habitats.",
+      "diagram": false
+    },
+    {
+      "id": "80",
+      "source": "da8e4398-b816-42db-81ed-432a6c095e03",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "How does recycling paper help to protect biodiversity?",
+      "choices": [
+        "More trees need to be cut down",
+        "More rubbish is burnt in the open",
+        "Fewer trees need to be cut down",
+        "Fewer trees are planted in forests"
+      ],
+      "answer": "C",
+      "explanation": "Recycled paper replaces some new paper made from wood, so fewer trees are cut and forest habitats are saved.",
+      "diagram": false
+    },
+    {
+      "id": "81",
+      "source": "da8e4398-b816-42db-81ed-432a6c095e03",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Which action can a student take at home to help protect biodiversity?",
+      "choices": [
+        "Collecting orchids from a forest reserve",
+        "Burning garden waste in the open every week",
+        "Releasing foreign pet fish into a nearby river",
+        "Not buying products made from wild animals"
+      ],
+      "answer": "D",
+      "explanation": "If people do not buy such products, there is less reason to hunt wild animals. The other actions harm habitats or local species.",
+      "diagram": false
+    },
+    {
+      "id": "82",
+      "source": "95af480b-b952-4b2e-899c-fbe87a87d587",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "A family no longer wants its foreign pet fish. Which action is best for local biodiversity?",
+      "choices": [
+        "Give the fish to another owner",
+        "Release the fish into a river",
+        "Put the fish in a paddy field",
+        "Release the fish into a lake"
+      ],
+      "answer": "A",
+      "explanation": "A foreign species may eat or compete with local species, so it must not be released into the wild.",
+      "diagram": false
+    },
+    {
+      "id": "83",
+      "source": "463d888e-1e10-43e5-87e7-751fc2744b48",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "A zoo breeds a pair of endangered animals. Three of the young are later released into a protected forest. What is the aim of this programme?",
+      "choices": [
+        "To allow the species to be hunted for sport",
+        "To change the species into a farm animal",
+        "To increase the number of the species in the wild",
+        "To reduce the number of the species in the wild"
+      ],
+      "answer": "C",
+      "explanation": "Breeding programmes raise the number of an endangered species and return some animals to a safe natural habitat.",
+      "diagram": false
+    },
+    {
+      "id": "84",
+      "source": "463d888e-1e10-43e5-87e7-751fc2744b48",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "A forest reserve is set up, but animals are still being trapped there at night. Which step would be the most effective?",
+      "choices": [
+        "Build a new road into the reserve",
+        "Allow trapping only in the daytime",
+        "Remove the signboards at the reserve",
+        "Increase patrols and punish offenders"
+      ],
+      "answer": "D",
+      "explanation": "Protected areas need laws that are enforced. Patrols and punishment discourage illegal trapping.",
+      "diagram": false
+    },
+    {
+      "id": "85",
+      "source": "61df3db4-191d-49e3-a9e6-f2e3a422d22a",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Why is a seed bank useful if a plant species dies out in the wild?",
+      "choices": [
+        "Its stored seeds can be grown into new plants",
+        "Its stored seeds turn into other species",
+        "Its stored seeds can be eaten by wild animals",
+        "Its stored seeds stop all plant diseases"
+      ],
+      "answer": "A",
+      "explanation": "Seeds kept in good condition can be planted later, so the species can be brought back.",
+      "diagram": false
+    },
+    {
+      "id": "86",
+      "source": "da8e4398-b816-42db-81ed-432a6c095e03",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "Campaigns, posters and talks about wildlife are held in schools. How do these activities help to conserve biodiversity?",
+      "choices": [
+        "They teach people how to trap wild animals",
+        "They encourage people to clear forests",
+        "They give people a licence to trade in wildlife",
+        "They make people aware that wildlife must be protected"
+      ],
+      "answer": "D",
+      "explanation": "Education raises awareness, so people are more willing to care for habitats and obey wildlife laws.",
+      "diagram": false
+    },
+    {
+      "id": "87",
+      "source": "95af480b-b952-4b2e-899c-fbe87a87d587",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "A pupil studies whether a polluted river has fewer types of small animals than a clean river. What must he keep the same in both rivers?",
+      "choices": [
+        "The names of the animals recorded",
+        "The number of types of animals found",
+        "The area of river that is sampled",
+        "The amount of pollution in the water"
+      ],
+      "answer": "C",
+      "explanation": "For a fair comparison, the sampled area is kept the same. Pollution is what he changes and the number of types is what he measures.",
+      "diagram": false
+    },
+    {
+      "id": "88",
+      "source": "0cf61b25-53dc-4ea2-a1f8-ac2e2d9bcb91",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "The number of bird species was recorded at four distances from a large new road.\n\n0.5 km: 6 species\n1 km: 11 species\n2 km: 19 species\n4 km: 30 species\n\nWhich conclusion can be made?",
+      "choices": [
+        "The road has no effect on the bird species",
+        "There are more bird species nearer to the road",
+        "There are more bird species farther from the road",
+        "The number of bird species is the same everywhere"
+      ],
+      "answer": "C",
+      "explanation": "The number of species rises from 6 to 30 as the distance from the road increases.",
+      "diagram": false
+    },
+    {
+      "id": "89",
+      "source": "4b14453e-3bc2-4491-a654-0f709d9ae8f8",
+      "topic": "1.1 Diversity of Organisms",
+      "question": "The number of tree species in a logged area was 40. After replanting, it rose to 65. How many species were added, and what does this show?",
+      "choices": [
+        "105 species; biodiversity increased",
+        "25 species; biodiversity decreased",
+        "25 species; biodiversity increased",
+        "105 species; biodiversity decreased"
+      ],
+      "answer": "C",
+      "explanation": "65 − 40 = 25 species. More species means a higher biodiversity.",
+      "diagram": false
+    },
+    {
+      "id": "90",
+      "source": "abdbb290-535b-4f4f-a676-6f9a8f197e9b",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which tool uses pairs of opposite characteristics to identify organisms step by step?",
+      "choices": [
+        "Seed bank",
+        "Periodic table",
+        "Food chain",
+        "Dichotomous key"
+      ],
+      "answer": "D",
+      "explanation": "At each step of a dichotomous key, one of two contrasting characteristics is chosen until the organism is identified.",
+      "diagram": false
+    },
+    {
+      "id": "91",
+      "source": "abdbb290-535b-4f4f-a676-6f9a8f197e9b",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which pair of statements is suitable for one step of a dichotomous key?",
+      "choices": [
+        "Has wings; has no wings",
+        "Has feathers; lays eggs",
+        "Has wings; has legs",
+        "Is large; is heavy"
+      ],
+      "answer": "A",
+      "explanation": "The two statements in a step must be opposite, so that each organism fits only one of them.",
+      "diagram": false
+    },
+    {
+      "id": "92",
+      "source": "abdbb290-535b-4f4f-a676-6f9a8f197e9b",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Why is \"is beautiful\" NOT a suitable characteristic to use in a dichotomous key?",
+      "choices": [
+        "It is a characteristic of animals only",
+        "All organisms have the same body size",
+        "Different people may give different answers",
+        "It can be observed only with a microscope"
+      ],
+      "answer": "C",
+      "explanation": "A key needs characteristics that can be observed clearly. Beauty is an opinion, so the result may differ from person to person.",
+      "diagram": false
+    },
+    {
+      "id": "93",
+      "source": "8388b090-5c45-44f8-b727-b1f27d26fab1",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Use this key to identify an animal.\n\n1 (a) Has fins … go to 2\n1 (b) Has no fins … go to 3\n2 (a) Breathes with gills … J\n2 (b) Breathes with lungs … K\n3 (a) Has feathers … L\n3 (b) Has no feathers … M\n\nWhich letter is a dolphin?",
+      "choices": [
+        "K",
+        "L",
+        "M",
+        "J"
+      ],
+      "answer": "A",
+      "explanation": "A dolphin has fins (go to 2) and breathes with lungs because it is a mammal, so it is K.",
+      "diagram": false
+    },
+    {
+      "id": "94",
+      "source": "8388b090-5c45-44f8-b727-b1f27d26fab1",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Use this key to identify a plant.\n\n1 (a) Produces flowers … go to 2\n1 (b) Does not produce flowers … go to 3\n2 (a) Leaves with parallel veins … W\n2 (b) Leaves with netted veins … X\n3 (a) Produces cones … Y\n3 (b) Produces spores … Z\n\nWhich letter is a paddy plant?",
+      "choices": [
+        "Z",
+        "X",
+        "Y",
+        "W"
+      ],
+      "answer": "D",
+      "explanation": "Paddy is a flowering plant (go to 2) and a monocotyledon with parallel leaf veins, so it is W.",
+      "diagram": false
+    },
+    {
+      "id": "95",
+      "source": "8388b090-5c45-44f8-b727-b1f27d26fab1",
+      "topic": "1.2 Classification of Organisms",
+      "question": "A pupil wants to separate a pigeon, a cat and a lizard with a key. The first step is \"Has feathers\" or \"Has no feathers\". Which second step separates the remaining two animals?",
+      "choices": [
+        "Has a backbone; has no backbone",
+        "Has fur; has no fur",
+        "Has lungs; has no lungs",
+        "Has legs; has no legs"
+      ],
+      "answer": "B",
+      "explanation": "The cat has fur and the lizard does not. Both have a backbone, lungs and legs, so the other steps cannot separate them.",
+      "diagram": false
+    },
+    {
+      "id": "96",
+      "source": "abdbb290-535b-4f4f-a676-6f9a8f197e9b",
+      "topic": "1.2 Classification of Organisms",
+      "question": "What is the least number of steps (pairs of statements) needed in a dichotomous key that separates four different animals one from another?",
+      "choices": [
+        "3",
+        "5",
+        "1",
+        "8"
+      ],
+      "answer": "A",
+      "explanation": "Each step splits one group into two. Going from one group to four separate animals needs 3 splits.",
+      "diagram": false
+    },
+    {
+      "id": "97",
+      "source": "8388b090-5c45-44f8-b727-b1f27d26fab1",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows a dichotomous key for four animals, P, Q, R and S.\n\nWhich animal is most likely to have a body temperature that changes with its surroundings, and moist skin used for breathing?",
+      "choices": [
+        "Q",
+        "P",
+        "R",
+        "S"
+      ],
+      "answer": "C",
+      "explanation": "R has moist skin without scales, so it is an amphibian. P (bird) and Q (mammal) are warm-blooded.",
+      "diagram": true
+    },
+    {
+      "id": "98",
+      "source": "3d030753-fbb0-4e4e-a9b4-80bd07ef9fbe",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows a dichotomous key for four animals, P, Q, R and S.\n\nWhich two animals are vertebrates?",
+      "choices": [
+        "Q and S",
+        "R and S",
+        "P and R",
+        "P and Q"
+      ],
+      "answer": "D",
+      "explanation": "P and Q are in the branch \"Has a backbone\", so they are vertebrates. R and S have no backbone.",
+      "diagram": true
+    },
+    {
+      "id": "99",
+      "source": "3d030753-fbb0-4e4e-a9b4-80bd07ef9fbe",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows a dichotomous key for four animals, P, Q, R and S.\n\nWhat is the difference between R and S?",
+      "choices": [
+        "S has feathers but R does not",
+        "R has a backbone but S does not",
+        "R has legs but S does not",
+        "S has legs but R does not"
+      ],
+      "answer": "C",
+      "explanation": "Both R and S have no backbone. They are separated by the presence of legs: R has legs and S has none.",
+      "diagram": true
+    },
+    {
+      "id": "100",
+      "source": "fc7cb5e6-1af5-4448-9f7b-e09be5299416",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which list contains only vertebrates?",
+      "choices": [
+        "Jellyfish, snake and bat",
+        "Prawn, toad and snake",
+        "Eel, squid and penguin",
+        "Eel, toad and penguin"
+      ],
+      "answer": "D",
+      "explanation": "Eels are fish, toads are amphibians and penguins are birds. Squids, prawns and jellyfish have no backbone.",
+      "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "8a533ccd-e1a2-4f31-80bc-908f4fcec56d",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which list contains only invertebrates?",
+      "choices": [
+        "Jellyfish, frog and leech",
+        "Crab, sea horse and snail",
+        "Snail, snake and mosquito",
+        "Crab, jellyfish and snail"
+      ],
+      "answer": "D",
+      "explanation": "Crabs, jellyfish and snails have no backbone. A sea horse (fish), a frog and a snake are vertebrates.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "fc7cb5e6-1af5-4448-9f7b-e09be5299416",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Into how many main groups are vertebrates classified?",
+      "choices": [
+        "Three",
+        "Five",
+        "Eight",
+        "Two"
+      ],
+      "answer": "B",
+      "explanation": "The five groups are fish, amphibians, reptiles, birds and mammals.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "4e9cbd1d-5c72-43cd-a8f0-d8f325c85545",
+      "topic": "1.2 Classification of Organisms",
+      "question": "What is meant by a poikilothermic animal?",
+      "choices": [
+        "Its body temperature stays the same all the time",
+        "Its body temperature is always above 40 °C",
+        "Its body temperature changes with its surroundings",
+        "Its body temperature is always below 0 °C"
+      ],
+      "answer": "C",
+      "explanation": "Poikilothermic (cold-blooded) animals, such as fish and reptiles, have a body temperature that follows the surroundings.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "c1493ba2-9efb-4c4e-9318-ae5ff0947b89",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The body temperatures of two animals were measured.\n\nSurroundings 15 °C: animal J 15 °C, animal K 38 °C\nSurroundings 25 °C: animal J 25 °C, animal K 38 °C\nSurroundings 35 °C: animal J 34 °C, animal K 38 °C\n\nWhich animals could J and K be?",
+      "choices": [
+        "J: lizard, K: cat",
+        "J: duck, K: frog",
+        "J: cat, K: duck",
+        "J: cat, K: lizard"
+      ],
+      "answer": "A",
+      "explanation": "The temperature of J follows the surroundings, so it is cold-blooded. The temperature of K is constant, so it is warm-blooded.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "4e9cbd1d-5c72-43cd-a8f0-d8f325c85545",
+      "topic": "1.2 Classification of Organisms",
+      "question": "A lizard often lies in the sun in the early morning. What is the best reason for this?",
+      "choices": [
+        "It needs to dry its wet scales",
+        "It needs outside heat to warm its body",
+        "It needs to cool its warm blood",
+        "It needs sunlight to make its own food"
+      ],
+      "answer": "B",
+      "explanation": "A lizard is a cold-blooded animal. Its body temperature depends on the heat from its surroundings.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "9570e756-0a5b-403d-abd4-33a19e84cd8f",
+      "topic": "1.2 Classification of Organisms",
+      "question": "A pupil says that a snake is an invertebrate because it has no legs and can bend its body easily. Why is the pupil wrong?",
+      "choices": [
+        "A snake breathes with lungs",
+        "A snake has dry scales",
+        "A snake has a backbone",
+        "A snake lays eggs on land"
+      ],
+      "answer": "C",
+      "explanation": "Vertebrates are animals with a backbone. A snake has a long, flexible backbone made of many bones.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "23ee0a8c-30db-47d3-a0dc-07dc92062be3",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which sentence describes external fertilisation?",
+      "choices": [
+        "The sperm meets the egg inside the body of the female",
+        "The egg hatches without meeting a sperm",
+        "The young develops inside the body of the female",
+        "The sperm meets the egg outside the body of the female"
+      ],
+      "answer": "D",
+      "explanation": "In most fish and amphibians, eggs and sperms are released into water, where fertilisation happens.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "23ee0a8c-30db-47d3-a0dc-07dc92062be3",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which two groups of vertebrates usually carry out external fertilisation?",
+      "choices": [
+        "Birds and mammals",
+        "Birds and amphibians",
+        "Fish and amphibians",
+        "Fish and reptiles"
+      ],
+      "answer": "C",
+      "explanation": "Most fish and amphibians release eggs and sperms into water. Reptiles, birds and mammals have internal fertilisation.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "4effab18-f0ba-418a-bd1c-341e429562d9",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which characteristic of a crocodile shows that it is a reptile and not an amphibian?",
+      "choices": [
+        "Dry skin with hard scales",
+        "Presence of a backbone",
+        "Ability to swim in water",
+        "Presence of four legs"
+      ],
+      "answer": "A",
+      "explanation": "Reptiles have dry, scaly skin. Amphibians can also swim and have a backbone and four legs.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "9570e756-0a5b-403d-abd4-33a19e84cd8f",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The eggs of a tortoise are laid on land and do not dry out easily. Which feature makes this possible?",
+      "choices": [
+        "The eggs have a layer of fur",
+        "The eggs are fertilised in water",
+        "The eggs are kept in water",
+        "The eggs have a shell"
+      ],
+      "answer": "D",
+      "explanation": "Reptile eggs have a shell that protects the young and reduces water loss. Frog eggs have no shell and are laid in water.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "f155c427-110a-4cdc-8635-9f488bd8ca6e",
+      "topic": "1.2 Classification of Organisms",
+      "question": "A salamander looks like a lizard. Which observation shows that it is an amphibian?",
+      "choices": [
+        "Its body has a long tail",
+        "Its body has four short legs",
+        "Its skin is moist and has no scales",
+        "Its eyes are on its head"
+      ],
+      "answer": "C",
+      "explanation": "Amphibians have moist skin without scales. Lizards are reptiles with dry, scaly skin, but they also have a tail and four legs.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "f155c427-110a-4cdc-8635-9f488bd8ca6e",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Why do frogs usually live in damp places?",
+      "choices": [
+        "Their gills must stay wet for breathing",
+        "Their scales must stay soft for growing",
+        "Their skin must stay moist for breathing",
+        "Their feathers must stay wet for flying"
+      ],
+      "answer": "C",
+      "explanation": "Adult frogs breathe through moist skin as well as lungs. If the skin dries, gases cannot pass through it well.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "6ef16a9f-3a25-4c21-a7cb-396bc4d07210",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows the life cycle of a frog.\n\nWhich change takes place as stage X develops into stage Y?",
+      "choices": [
+        "Legs grow and the tail is lost",
+        "Fur grows and the tail gets longer",
+        "Fins grow and the lungs are lost",
+        "Scales grow and the legs are lost"
+      ],
+      "answer": "A",
+      "explanation": "Stage X is a tadpole with a tail and no legs. Stage Y is an adult frog with four legs and no tail.",
+      "diagram": true
+    },
+    {
+      "id": "114",
+      "source": "1ecd546e-602c-4c3f-b36e-ce96f6e853a1",
+      "topic": "1.2 Classification of Organisms",
+      "question": "A dolphin must come to the surface of the sea regularly, but a shark does not. Why?",
+      "choices": [
+        "A dolphin is a fish, but a shark is a mammal",
+        "A dolphin has fur, but a shark has feathers",
+        "A dolphin breathes with gills, a shark with lungs",
+        "A dolphin breathes with lungs, a shark with gills"
+      ],
+      "answer": "D",
+      "explanation": "A dolphin is a mammal and must breathe air into its lungs. A shark is a fish and takes in dissolved oxygen through its gills.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "1ecd546e-602c-4c3f-b36e-ce96f6e853a1",
+      "topic": "1.2 Classification of Organisms",
+      "question": "An animal has a sleek body, slippery scales and fins, and lives in water all its life. Its group is",
+      "choices": [
+        "amphibian",
+        "reptile",
+        "fish",
+        "mammal"
+      ],
+      "answer": "C",
+      "explanation": "Slippery scales, fins and a life spent wholly in water are characteristics of fish.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "6716fca1-40d9-48df-a7a4-f9d26ae4b877",
+      "topic": "1.2 Classification of Organisms",
+      "question": "A penguin cannot fly, but it is classified as a bird. Which characteristic supports this?",
+      "choices": [
+        "Its body is covered with feathers",
+        "It swims and catches fish in the sea",
+        "It gives birth to its young",
+        "Its body is covered with scales only"
+      ],
+      "answer": "A",
+      "explanation": "Birds have feathers, a beak and wings and lay eggs. Being able to fly is not needed to be a bird.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "cfb75ae9-168b-4827-a313-3375fa80c5f5",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which characteristic is found in all birds but not in bats?",
+      "choices": [
+        "Constant body temperature",
+        "Presence of a backbone",
+        "Breathing with lungs",
+        "Body covered with feathers"
+      ],
+      "answer": "D",
+      "explanation": "A bat is a mammal with fur. Both birds and bats are warm-blooded, breathe with lungs and have a backbone.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "8eb56afd-6a4c-4972-b311-08d74f947986",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which match of vertebrate group and body covering is correct?",
+      "choices": [
+        "Mammal: dry scales",
+        "Reptile: fur",
+        "Bird: feathers",
+        "Amphibian: slippery scales"
+      ],
+      "answer": "C",
+      "explanation": "Birds have feathers, mammals have fur or hair, reptiles have dry scales and amphibians have moist skin.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "8b7c710f-b8ba-44cd-ad7e-5bf69ef526c9",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Two warm-blooded animals, J and K, are compared. J lays eggs with hard shells. K feeds its young with milk. Which groups do they belong to?",
+      "choices": [
+        "J: mammal, K: bird",
+        "J: bird, K: amphibian",
+        "J: reptile, K: mammal",
+        "J: bird, K: mammal"
+      ],
+      "answer": "D",
+      "explanation": "Birds are warm-blooded and lay hard-shelled eggs. Mammals are warm-blooded and feed their young with milk.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "8b7c710f-b8ba-44cd-ad7e-5bf69ef526c9",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which characteristics are shared by birds and mammals?\n\nI. Breathe with lungs\nII. Are warm-blooded\nIII. Have internal fertilisation\nIV. Feed the young with milk",
+      "choices": [
+        "II, III and IV only",
+        "I, III and IV only",
+        "I, II and IV only",
+        "I, II and III only"
+      ],
+      "answer": "D",
+      "explanation": "Birds and mammals both have lungs, a constant body temperature and internal fertilisation. Only mammals feed their young with milk.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "ebcceddc-56c4-49cf-921a-2a8757e0f80d",
+      "topic": "1.2 Classification of Organisms",
+      "question": "A female fish releases hundreds of eggs at a time, but a cow usually gives birth to one calf. Why do fish need to release so many eggs?",
+      "choices": [
+        "Many eggs are not fertilised or are eaten",
+        "Each egg grows into many young fish",
+        "All the eggs are kept safe inside the body",
+        "Each egg needs milk from the female"
+      ],
+      "answer": "A",
+      "explanation": "Fertilisation happens in open water, where many eggs miss the sperms or are eaten. Releasing many eggs raises the chance that some survive.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "26731c6a-6eb4-46bc-a50e-58dae56ea6e8",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which match of adult animal and breathing organ is correct?",
+      "choices": [
+        "Snake: moist skin",
+        "Sea horse: lungs",
+        "Whale: gills",
+        "Turtle: lungs"
+      ],
+      "answer": "D",
+      "explanation": "A turtle is a reptile and breathes with lungs. A whale also has lungs, a sea horse has gills and a snake has lungs.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "cd94344d-cf35-42c1-b2cf-73e8f83e23ce",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Four animals are a cow, a bat, a whale and an owl. Which one does not belong to the same group as the others?",
+      "choices": [
+        "Owl",
+        "Cow",
+        "Whale",
+        "Bat"
+      ],
+      "answer": "A",
+      "explanation": "The owl is a bird with feathers. The cow, bat and whale are mammals that feed their young with milk.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "8fdef435-5721-4334-a05a-6ae0cfe81232",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows two animals, an ant and a butterfly.\n\nInto which parts is the body of each animal divided?",
+      "choices": [
+        "Head and abdomen only",
+        "Many similar segments only",
+        "Head, shell and foot",
+        "Head, thorax and abdomen"
+      ],
+      "answer": "D",
+      "explanation": "An ant and a butterfly are insects. The body of an insect has three parts: head, thorax and abdomen.",
+      "diagram": true
+    },
+    {
+      "id": "125",
+      "source": "8fdef435-5721-4334-a05a-6ae0cfe81232",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows two animals, an ant and a butterfly.\n\nWhich characteristic can be used to separate the butterfly from the ant shown?",
+      "choices": [
+        "Presence of a backbone",
+        "Presence of three pairs of legs",
+        "Presence of wings",
+        "Presence of antennae"
+      ],
+      "answer": "C",
+      "explanation": "The butterfly shown has wings and the ant shown has none. Both have three pairs of legs and antennae, and neither has a backbone.",
+      "diagram": true
+    },
+    {
+      "id": "126",
+      "source": "a47cf402-61cc-4e84-bc65-6fac598048a2",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which animal has more than four pairs of jointed legs?",
+      "choices": [
+        "Housefly",
+        "Mosquito",
+        "Spider",
+        "Millipede"
+      ],
+      "answer": "D",
+      "explanation": "A millipede has many pairs of legs. A spider has four pairs, while a housefly and a mosquito have three pairs.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "a47cf402-61cc-4e84-bc65-6fac598048a2",
+      "topic": "1.2 Classification of Organisms",
+      "question": "How does a spider differ from an insect such as a bee?",
+      "choices": [
+        "It has three pairs of legs and a shell",
+        "It has three pairs of legs and no wings",
+        "It has four pairs of legs and no wings",
+        "It has four pairs of legs and a backbone"
+      ],
+      "answer": "C",
+      "explanation": "A spider has four pairs of legs and never has wings. A bee has three pairs of legs. Neither animal has a backbone.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "9c78a110-530a-43e5-ba41-32d3c2d011c0",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which animal is an invertebrate with a segmented body but without legs?",
+      "choices": [
+        "Snail",
+        "Snake",
+        "Centipede",
+        "Leech"
+      ],
+      "answer": "D",
+      "explanation": "A leech has a soft, segmented body without legs. A centipede has legs, a snail has no segments and a snake is a vertebrate.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "de5eb275-3f92-4c56-a780-552df1a32ec0",
+      "topic": "1.2 Classification of Organisms",
+      "question": "A clam and a snail are placed in the same group. Which characteristic do they share?",
+      "choices": [
+        "Segmented body with many legs",
+        "Backbone covered by a shell",
+        "Soft body protected by a shell",
+        "Three pairs of jointed legs"
+      ],
+      "answer": "C",
+      "explanation": "Both have a soft body without a backbone, and the body is protected by a shell.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "a47cf402-61cc-4e84-bc65-6fac598048a2",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The numbers of legs of four invertebrates are given below.\n\nJ: 0\nK: 6\nL: 8\nM: 30\n\nWhich letter could be a beetle?",
+      "choices": [
+        "M",
+        "L",
+        "K",
+        "J"
+      ],
+      "answer": "C",
+      "explanation": "A beetle is an insect, so it has three pairs of legs, which is 6 legs.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "da99727b-8ead-4fc7-8398-74b5343648ff",
+      "topic": "1.2 Classification of Organisms",
+      "question": "What does the word \"monocotyledon\" tell us about the seed of a plant?",
+      "choices": [
+        "It has no cotyledon",
+        "It has one cotyledon",
+        "It has many cotyledons",
+        "It has two cotyledons"
+      ],
+      "answer": "B",
+      "explanation": "\"Mono\" means one. The seed of a monocotyledon, such as maize, has one cotyledon.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "25745bac-ab87-4e20-bf04-f43cb827fd55",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows leaves from two flowering plants, P and Q.\n\nWhich type of leaf veins does each leaf have?",
+      "choices": [
+        "P: parallel, Q: netted",
+        "P: netted, Q: parallel",
+        "P: netted, Q: netted",
+        "P: parallel, Q: parallel"
+      ],
+      "answer": "A",
+      "explanation": "The veins of P run side by side. The veins of Q branch and join to form a network.",
+      "diagram": true
+    },
+    {
+      "id": "133",
+      "source": "25745bac-ab87-4e20-bf04-f43cb827fd55",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows leaves from two flowering plants, P and Q.\n\nHow many cotyledons do the seeds of plants P and Q have?",
+      "choices": [
+        "P: two, Q: two",
+        "P: one, Q: two",
+        "P: two, Q: one",
+        "P: one, Q: one"
+      ],
+      "answer": "B",
+      "explanation": "P has parallel veins, so it is a monocotyledon with one cotyledon. Q has netted veins, so it is a dicotyledon with two.",
+      "diagram": true
+    },
+    {
+      "id": "134",
+      "source": "db1f9f29-54c7-4d72-b087-71234dfad27c",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows the leaf and the root of plant X.\n\nWhich description of the root of plant X is correct?",
+      "choices": [
+        "A thick root without any side roots",
+        "One main root with smaller side roots",
+        "No true root, only fine hairs",
+        "Many thin roots of the same size"
+      ],
+      "answer": "B",
+      "explanation": "The root shown is a tap root. It has a large main root with smaller roots growing from its sides.",
+      "diagram": true
+    },
+    {
+      "id": "135",
+      "source": "db1f9f29-54c7-4d72-b087-71234dfad27c",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows the leaf and the root of plant X.\n\nHow are the vascular bundles most likely arranged in the stem of plant X?",
+      "choices": [
+        "Scattered",
+        "In a ring",
+        "In one straight row",
+        "No vascular bundles"
+      ],
+      "answer": "B",
+      "explanation": "Netted veins and a tap root show that X is a dicotyledon. Its vascular bundles are arranged in a ring.",
+      "diagram": true
+    },
+    {
+      "id": "136",
+      "source": "3afe7921-d8d8-4c30-968f-27ed6cc73f42",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows a lily plant (left) and a field of grass (right).\n\nWhich type of root system do both plants have?",
+      "choices": [
+        "No true roots",
+        "Fibrous root system",
+        "Tap root system",
+        "Roots without vascular tissue"
+      ],
+      "answer": "B",
+      "explanation": "Lilies and grasses are monocotyledons, which have fibrous roots.",
+      "diagram": true
+    },
+    {
+      "id": "137",
+      "source": "51ee3cbf-c3ce-4aa4-af8b-d951ac7ef12e",
+      "topic": "1.2 Classification of Organisms",
+      "question": "A farmer pulls out a weed and sees many thin roots of about the same size. What will its leaves most likely look like?",
+      "choices": [
+        "Needle-shaped, without veins",
+        "Long, with parallel veins",
+        "Broad, with netted veins",
+        "Tiny, without true veins"
+      ],
+      "answer": "B",
+      "explanation": "Fibrous roots are a characteristic of monocotyledons, which have leaves with parallel veins.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "f57cb555-68d2-4b3e-9374-1fc820890ac2",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Which plants belong to the same group as sugarcane?",
+      "choices": [
+        "Pine and coconut",
+        "Paddy and coconut",
+        "Paddy and hibiscus",
+        "Mango and rubber"
+      ],
+      "answer": "B",
+      "explanation": "Sugarcane, paddy and coconut are monocotyledons. Hibiscus, mango and rubber are dicotyledons, and pine is a conifer.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "db11b7c8-1865-4dee-be18-fc2ee1dd12d0",
+      "topic": "1.2 Classification of Organisms",
+      "question": "A mango seed splits easily into two halves after its coat is removed. What does this show about the mango tree?",
+      "choices": [
+        "It is a dicotyledon",
+        "It is a non-flowering plant",
+        "It is a monocotyledon",
+        "It is a conifer"
+      ],
+      "answer": "A",
+      "explanation": "The two halves are the two cotyledons, so the mango tree is a dicotyledon.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "2978291b-d0f7-4f17-bb19-0920938e943c",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows four plants, I, II, III and IV. Plant II is a fern and plant III is a moss.\n\nHow do plants II and III reproduce?",
+      "choices": [
+        "By seeds",
+        "By cones",
+        "By spores",
+        "By flowers"
+      ],
+      "answer": "C",
+      "explanation": "Ferns and mosses are non-flowering plants that reproduce by spores. They do not produce seeds, cones or flowers.",
+      "diagram": true
+    },
+    {
+      "id": "141",
+      "source": "2978291b-d0f7-4f17-bb19-0920938e943c",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows four plants, I, II, III and IV. Plant II is a fern and plant III is a moss.\n\nWhich plant has no vascular tissue?",
+      "choices": [
+        "I",
+        "III",
+        "II",
+        "IV"
+      ],
+      "answer": "B",
+      "explanation": "Mosses are non-vascular plants. The papaya tree (I), fern (II) and cactus (IV) have vascular tissue.",
+      "diagram": true
+    },
+    {
+      "id": "142",
+      "source": "db292772-b7ae-4484-a243-05cdbb2bf597",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Why do mosses grow only to a small height, while ferns can grow taller?",
+      "choices": [
+        "Mosses have no vascular tissue to transport water",
+        "Mosses have too many flowers to support",
+        "Mosses have no chlorophyll to make food",
+        "Mosses have roots that are too large"
+      ],
+      "answer": "A",
+      "explanation": "Without vascular tissue, water cannot be carried far up a moss. Ferns have vascular tissue in their roots, stems and leaves.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "07252ce1-3910-4556-9185-f493415471f3",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows moss growing on a damp surface.\n\nWhat helps the moss to hold on to the surface?",
+      "choices": [
+        "A woody underground stem",
+        "A long tap root",
+        "Fibrous roots with vascular tissue",
+        "Fine structures called rhizoids"
+      ],
+      "answer": "D",
+      "explanation": "A moss has no true roots. It is held to the surface by fine, root-like structures called rhizoids.",
+      "diagram": true
+    },
+    {
+      "id": "144",
+      "source": "07252ce1-3910-4556-9185-f493415471f3",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows moss growing on a damp surface.\n\nWhich statement about the moss is correct?",
+      "choices": [
+        "It produces small flowers and seeds",
+        "It has woody stems and true leaves",
+        "It has chlorophyll and makes its own food",
+        "It feeds on dead animals and plants"
+      ],
+      "answer": "C",
+      "explanation": "Moss is a green plant, so it carries out photosynthesis. It has no flowers, seeds or true stems and leaves.",
+      "diagram": true
+    },
+    {
+      "id": "145",
+      "source": "6eceada2-3c52-4b2a-90c4-1939cd19bd1e",
+      "topic": "1.2 Classification of Organisms",
+      "question": "A tall tree has needle-like leaves and bears cones, but no flowers are ever seen on it. Which group does it belong to?",
+      "choices": [
+        "Conifers",
+        "Monocotyledons",
+        "Mosses",
+        "Ferns"
+      ],
+      "answer": "A",
+      "explanation": "Conifers such as pine trees are non-flowering plants with needle-like leaves. Their seeds are found in cones.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "03bfcb12-6213-456d-94d3-bbb6127497be",
+      "topic": "1.2 Classification of Organisms",
+      "question": "The diagram shows a fern (left) and a bread mould (right).\n\nWhich characteristic is found in both organisms?",
+      "choices": [
+        "They reproduce by spores",
+        "They have chlorophyll",
+        "They have true leaves",
+        "They have vascular tissue"
+      ],
+      "answer": "A",
+      "explanation": "Ferns and moulds both reproduce by spores. The mould is a fungus, not a plant, so it has no leaves, chlorophyll or vascular tissue.",
+      "diagram": true
+    },
+    {
+      "id": "147",
+      "source": "bc034dc4-eb2e-4804-993d-72f2f349f43c",
+      "topic": "1.2 Classification of Organisms",
+      "question": "Why are mushrooms not classified as plants?",
+      "choices": [
+        "They need water and grow in damp places",
+        "They have no chlorophyll and cannot make food",
+        "They have many cells and reproduce",
+        "They live on land and cannot move about"
+      ],
+      "answer": "B",
+      "explanation": "Plants have chlorophyll and make their own food. Mushrooms are fungi and absorb nutrients from organic matter.",
       "diagram": false
     }
   ]
