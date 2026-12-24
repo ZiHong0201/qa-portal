@@ -706,6 +706,1506 @@
       "answer": "A",
       "explanation": "v = √(GM/r), so v ∝ 1/√r. The speed of X is √4 = 2 times the speed of Y.",
       "diagram": false
+    },
+    {
+      "id": "48",
+      "source": "5e3f3a07-3c70-4eeb-9514-45a119610d7d",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "A student calculates the gravitational force, F, between two bodies for several distances, r, between their centres. The masses are kept the same.\n\nWhich pair of quantities is directly proportional?",
+      "choices": [
+        "F and 1/r",
+        "F and r",
+        "F and r²",
+        "F and 1/r²"
+      ],
+      "answer": "D",
+      "explanation": "F = Gm₁m₂/r², so F is inversely proportional to r². This means F is directly proportional to 1/r².",
+      "diagram": false
+    },
+    {
+      "id": "49",
+      "source": "2372c9d6-7c41-4752-8d25-4c878b17bb83",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "A weather satellite of mass 1200 kg orbits at a distance of 7.00 × 10⁶ m from the centre of the Earth.\n\nWhat is the gravitational force of the Earth on the satellite?\n[G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg]",
+      "choices": [
+        "8.13 × 10² N",
+        "9.75 × 10³ N",
+        "6.83 × 10¹⁰ N",
+        "1.18 × 10⁴ N"
+      ],
+      "answer": "B",
+      "explanation": "F = GMm/r² = (6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 1200)/(7.00 × 10⁶)² = 9.75 × 10³ N. The distance must be squared.",
+      "diagram": false
+    },
+    {
+      "id": "50",
+      "source": "cmtvaewag0090z0wkcf6h2889",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "Two metal spheres of mass 50 kg and 80 kg attract each other with a gravitational force of 6.67 × 10⁻⁸ N.\n\nWhat is the distance between their centres?\n[G = 6.67 × 10⁻¹¹ N m² kg⁻²]",
+      "choices": [
+        "1.4 m",
+        "4.0 m",
+        "2.0 m",
+        "0.5 m"
+      ],
+      "answer": "C",
+      "explanation": "r² = Gm₁m₂/F = (6.67 × 10⁻¹¹ × 50 × 80)/(6.67 × 10⁻⁸) = 4.0 m², so r = 2.0 m. Remember to take the square root.",
+      "diagram": false
+    },
+    {
+      "id": "51",
+      "source": "9eee71f0-3593-40c8-b28f-ec0d5fb480ed",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "Which statement about gravitational force is not correct?",
+      "choices": [
+        "It is always a force of attraction between bodies",
+        "It becomes weaker when the bodies move apart",
+        "It acts between any two bodies in the universe",
+        "It acts only between bodies that are touching"
+      ],
+      "answer": "D",
+      "explanation": "Gravitational force acts at a distance: the Sun pulls the Earth across empty space. The other three statements are true.",
+      "diagram": false
+    },
+    {
+      "id": "52",
+      "source": "cd760117-9bff-4431-ac3e-27b67aaa9a40",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The gravitational force of a planet on a space probe is 900 N. The probe then moves to a point three times as far from the centre of the planet.\n\nWhat is the gravitational force on the probe at this point?",
+      "choices": [
+        "300 N",
+        "8100 N",
+        "100 N",
+        "2700 N"
+      ],
+      "answer": "C",
+      "explanation": "F ∝ 1/r². When r becomes 3 times larger, F becomes 1/3² = 1/9 as large: 900 ÷ 9 = 100 N.",
+      "diagram": false
+    },
+    {
+      "id": "53",
+      "source": "3d7ba9bc-33d3-4137-bdef-acf3bae0596a",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "Two bodies are a distance r apart, measured between their centres. The mass of one body is doubled.\n\nWhat must the distance between their centres become so that the gravitational force stays the same?",
+      "choices": [
+        "2r",
+        "1.41r",
+        "4r",
+        "0.5r"
+      ],
+      "answer": "B",
+      "explanation": "F ∝ m₁m₂/r². Doubling a mass doubles the force, so r² must also double: new distance = √2 × r = 1.41r.",
+      "diagram": false
+    },
+    {
+      "id": "54",
+      "source": "cmtvaewag0090z0wkcf6h2889",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "Two students sit side by side in a classroom. Why do they not feel the gravitational force between them?",
+      "choices": [
+        "The force is cancelled by the air pressure in the room",
+        "Gravitational force acts only on planets and stars",
+        "They are too close together for the force to act",
+        "Their masses are too small to give a large force"
+      ],
+      "answer": "D",
+      "explanation": "F = Gm₁m₂/r² and G is very small (6.67 × 10⁻¹¹ N m² kg⁻²). Unless at least one mass is huge, like the Earth's, the force is far too small to feel.",
+      "diagram": false
+    },
+    {
+      "id": "55",
+      "source": "a31d0196-e1a4-49e5-bf3a-192aba308bdb",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "A rock of mass 5.0 kg on the surface of Mars experiences a gravitational force of 18.5 N.\n\nWhat is the gravitational field strength at the surface of Mars?",
+      "choices": [
+        "3.7 N kg⁻¹",
+        "9.81 N kg⁻¹",
+        "0.27 N kg⁻¹",
+        "92.5 N kg⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Gravitational field strength is the gravitational force per unit mass: g = F/m = 18.5 ÷ 5.0 = 3.7 N kg⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "56",
+      "source": "87a672cb-f21f-4ad1-9d42-41760b53afc1",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "Which two expressions for the force on a mass m are equated to derive g = GM/r²?",
+      "choices": [
+        "F = mg and F = mv²/r",
+        "F = ma and F = mv²/r",
+        "F = mv²/r and F = GMm/r²",
+        "F = mg and F = GMm/r²"
+      ],
+      "answer": "D",
+      "explanation": "The weight of the mass, mg, is the gravitational force on it, GMm/r². So mg = GMm/r² and g = GM/r².",
+      "diagram": false
+    },
+    {
+      "id": "57",
+      "source": "5963adc4-bdd3-4626-83fc-3d3bb77d7b77",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The gravitational acceleration at the Earth's surface is 9.81 m s⁻². The radius of the Earth is R.\n\nWhat is the gravitational acceleration at a height R above the Earth's surface?",
+      "choices": [
+        "1.09 m s⁻²",
+        "4.91 m s⁻²",
+        "2.45 m s⁻²",
+        "9.81 m s⁻²"
+      ],
+      "answer": "C",
+      "explanation": "At a height R, the distance from the Earth's centre is 2R. g ∝ 1/r², so g = 9.81 ÷ 2² = 2.45 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "58",
+      "source": "3d1dc593-90b5-4085-b89e-671f2a4b0dea",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "Planet Z has twice the mass of the Earth and twice the radius of the Earth.\n\nWhat is the gravitational acceleration at the surface of planet Z?\n[Gravitational acceleration at the Earth's surface = 9.81 m s⁻²]",
+      "choices": [
+        "9.81 m s⁻²",
+        "2.45 m s⁻²",
+        "19.6 m s⁻²",
+        "4.91 m s⁻²"
+      ],
+      "answer": "D",
+      "explanation": "g = GM/R². Twice the mass doubles g, and twice the radius divides g by 4: g = 9.81 × 2 ÷ 4 = 4.91 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "59",
+      "source": "3d1dc593-90b5-4085-b89e-671f2a4b0dea",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The Moon has a mass of 7.35 × 10²² kg and a radius of 1.74 × 10⁶ m.\n\nWhat is the gravitational acceleration at the surface of the Moon?\n[G = 6.67 × 10⁻¹¹ N m² kg⁻²]",
+      "choices": [
+        "1.62 m s⁻²",
+        "2.82 × 10⁶ m s⁻²",
+        "3.24 m s⁻²",
+        "9.81 m s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "g = GM/R² = (6.67 × 10⁻¹¹ × 7.35 × 10²²)/(1.74 × 10⁶)² = 1.62 m s⁻², about one-sixth of the value on the Earth.",
+      "diagram": false
+    },
+    {
+      "id": "60",
+      "source": "cmtvafbdn00chz0wkqbunk0y7",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "An astronaut has a mass of 70 kg on the Earth. She travels to the Moon, where the gravitational acceleration is 1.62 m s⁻².\n\nWhat are her mass and weight on the Moon?",
+      "choices": [
+        "Mass 70 kg, weight 113 N",
+        "Mass 70 kg, weight 687 N",
+        "Mass 11.6 kg, weight 687 N",
+        "Mass 11.6 kg, weight 113 N"
+      ],
+      "answer": "A",
+      "explanation": "Mass does not change with place. Weight = mg = 70 × 1.62 = 113 N on the Moon (687 N is her weight on the Earth).",
+      "diagram": false
+    },
+    {
+      "id": "61",
+      "source": "cmtvaf5tk00b8z0wklo9yce3l",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "Which statement about the weight of an object is correct?",
+      "choices": [
+        "It is a base quantity and is measured with a beam balance",
+        "It is the same at every place and is measured in kilograms",
+        "It is the gravitational force on the object and is a vector",
+        "It is the amount of matter in the object and is a scalar"
+      ],
+      "answer": "C",
+      "explanation": "Weight is the gravitational force acting on an object, W = mg. It has a direction (towards the centre of the Earth), is measured in newtons and changes with g.",
+      "diagram": false
+    },
+    {
+      "id": "62",
+      "source": "fb0fe46b-59df-47bf-8947-8d6b909dd511",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "An object moves in a circle at a constant speed. Which statement about the centripetal force on it is correct?",
+      "choices": [
+        "It is always perpendicular to the velocity of the object",
+        "It points away from the centre of the circular path",
+        "It makes the speed of the object increase steadily",
+        "It is always in the same direction as the velocity"
+      ],
+      "answer": "A",
+      "explanation": "Centripetal force points towards the centre, at a right angle to the velocity along the tangent. It changes the direction of motion, not the speed.",
+      "diagram": false
+    },
+    {
+      "id": "63",
+      "source": "fb0fe46b-59df-47bf-8947-8d6b909dd511",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "A car of mass 1200 kg goes round a bend of radius 50 m at a constant speed of 15 m s⁻¹.\n\nWhat is the centripetal force needed?",
+      "choices": [
+        "4.5 N",
+        "18 000 N",
+        "5400 N",
+        "360 N"
+      ],
+      "answer": "C",
+      "explanation": "F = mv²/r = (1200 × 15²)/50 = 5400 N. Using v instead of v² gives 360 N.",
+      "diagram": false
+    },
+    {
+      "id": "64",
+      "source": "274fe834-e66d-4da9-b733-60eae7d38e82",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "A toy car moves round a circular track at a constant speed. It is then moved to a track with half the radius and runs at the same speed.\n\nWhat happens to the centripetal force on the car?",
+      "choices": [
+        "It halves",
+        "It doubles",
+        "It becomes four times larger",
+        "It stays the same"
+      ],
+      "answer": "B",
+      "explanation": "F = mv²/r. With m and v unchanged, F is inversely proportional to r, so half the radius needs twice the force.",
+      "diagram": false
+    },
+    {
+      "id": "65",
+      "source": "96692d51-efe6-483c-bab8-8ce2c716b5d9",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "An object moves in a circle of fixed radius. Its linear speed, v, is changed and its centripetal acceleration, a, is found each time.\n\nWhich quantity is a directly proportional to?",
+      "choices": [
+        "1/v",
+        "v",
+        "v²",
+        "1/v²"
+      ],
+      "answer": "C",
+      "explanation": "a = v²/r. With r fixed, a is directly proportional to v²: doubling the speed makes the acceleration four times larger.",
+      "diagram": false
+    },
+    {
+      "id": "66",
+      "source": "a530143d-b809-46d1-8b16-d43f7e92564a",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The mass of the Earth can be calculated from the motion of the Moon using M = 4π²r³/GT².\n\nWhich two measurements of the Moon are needed?",
+      "choices": [
+        "Its own mass and its orbital period",
+        "Its diameter and its surface gravity",
+        "Its orbital radius and its orbital period",
+        "Its own mass and its orbital radius"
+      ],
+      "answer": "C",
+      "explanation": "In M = 4π²r³/GT², r is the radius of the Moon's orbit and T is its orbital period. The mass of the Moon is not needed.",
+      "diagram": false
+    },
+    {
+      "id": "67",
+      "source": "bf3c1da4-d1af-4cdc-b9dd-e6dff2068d89",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "A satellite moves in a circular orbit at a height where the gravitational acceleration is 8.5 m s⁻².\n\nWhat is the centripetal acceleration of the satellite?",
+      "choices": [
+        "9.81 m s⁻²",
+        "0 m s⁻²",
+        "1.3 m s⁻²",
+        "8.5 m s⁻²"
+      ],
+      "answer": "D",
+      "explanation": "Gravity is the only force on the satellite and acts as the centripetal force, so its centripetal acceleration equals the gravitational acceleration there, 8.5 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "68",
+      "source": "0587c79b-f9ec-4416-9826-5eb404239b8a",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The gravitational acceleration, g, at different distances from the centre of the Earth is listed below. R is the radius of the Earth.\n\nAt R: 9.81 m s⁻²\nAt 2R: 2.45 m s⁻²\nAt 3R: 1.09 m s⁻²\nAt 4R: X\n\nWhat is the value of X?",
+      "choices": [
+        "0.82 m s⁻²",
+        "0.55 m s⁻²",
+        "0.61 m s⁻²",
+        "0.27 m s⁻²"
+      ],
+      "answer": "C",
+      "explanation": "Outside the Earth, g ∝ 1/r². At 4R, g = 9.81 ÷ 4² = 0.61 m s⁻².",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "cmtvaevzo008vz0wkd7zojxdl",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "Gravitational field strength is measured in N kg⁻¹. Which unit is equivalent to N kg⁻¹?",
+      "choices": [
+        "m s⁻²",
+        "kg m s⁻²",
+        "m s⁻¹",
+        "N m² kg⁻²"
+      ],
+      "answer": "A",
+      "explanation": "1 N = 1 kg m s⁻², so N kg⁻¹ = kg m s⁻² ÷ kg = m s⁻². Gravitational field strength and gravitational acceleration have the same value.",
+      "diagram": false
+    },
+    {
+      "id": "70",
+      "source": "6378fe5e-ff2f-4359-912b-6bc8f28fd8a1",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "Which comparison of the gravitational constant, G, and the gravitational acceleration, g, is correct?",
+      "choices": [
+        "Both G and g have the same value at every place",
+        "G is the same everywhere, but g changes with place",
+        "Both G and g depend on the mass of the planet",
+        "G changes with place, but g is the same everywhere"
+      ],
+      "answer": "B",
+      "explanation": "G is a universal constant, 6.67 × 10⁻¹¹ N m² kg⁻². g = GM/r² depends on the mass of the planet and the distance from its centre.",
+      "diagram": false
+    },
+    {
+      "id": "71",
+      "source": "d8f99748-9fee-4e29-afa9-01c035b1e752",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The Earth moves around the Sun in an orbit of radius 1.50 × 10¹¹ m. It completes one orbit in 3.15 × 10⁷ s.\n\nWhat is the linear speed of the Earth in its orbit?",
+      "choices": [
+        "1.50 × 10⁴ m s⁻¹",
+        "5.98 × 10⁴ m s⁻¹",
+        "2.99 × 10⁴ m s⁻¹",
+        "4.76 × 10³ m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "v = 2πr/T = (2π × 1.50 × 10¹¹)/(3.15 × 10⁷) = 2.99 × 10⁴ m s⁻¹. The distance for one orbit is the circumference, 2πr.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "03bd5216-3100-42c3-9da1-94f94e7fb257",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows riders on a carousel swing moving in horizontal circles at a constant speed. Q is the pull of the chain on a rider.\n\nIn which direction does the centripetal force on the rider act?",
+      "choices": [
+        "Along the tangent, in the direction of the motion",
+        "Vertically downwards, towards the ground",
+        "Horizontally, away from the centre of the circle",
+        "Horizontally, towards the centre of the rider's circle"
+      ],
+      "answer": "D",
+      "explanation": "Centripetal force always points to the centre of the circular path. Here the rider's circle is horizontal, so the force is horizontal and inwards.",
+      "diagram": true
+    },
+    {
+      "id": "73",
+      "source": "3e95f7a3-2efd-4250-8a03-9796f4ce2287",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows a rubber stopper being whirled in a circular path at a constant speed.\n\nWhat provides the centripetal force on the rubber stopper?",
+      "choices": [
+        "The tension in the nylon thread",
+        "The push of the glass tube",
+        "The air resistance on the stopper",
+        "The weight of the rubber stopper"
+      ],
+      "answer": "A",
+      "explanation": "The thread pulls the stopper towards the centre of the circle. This tension, which is kept up by the weight of the load, is the centripetal force.",
+      "diagram": true
+    },
+    {
+      "id": "74",
+      "source": "3e95f7a3-2efd-4250-8a03-9796f4ce2287",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows a rubber stopper being whirled in a circular path. The load is replaced by a heavier one and the radius of the circle is kept the same.\n\nHow must the stopper now be whirled to keep the load at the same level?",
+      "choices": [
+        "At a higher speed",
+        "At the same speed",
+        "At a lower speed",
+        "With a longer period"
+      ],
+      "answer": "A",
+      "explanation": "A heavier load gives a larger tension, so a larger centripetal force. With m and r fixed, F = mv²/r is larger only if v is higher.",
+      "diagram": true
+    },
+    {
+      "id": "75",
+      "source": "3e95f7a3-2efd-4250-8a03-9796f4ce2287",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows the apparatus a student uses to study how the centripetal force depends on the speed of the rubber stopper.\n\nWhich quantities must be kept constant in this experiment?",
+      "choices": [
+        "The weight of the load and the speed of the stopper",
+        "The speed of the stopper and the radius of the circle",
+        "The mass of the stopper and the radius of the circle",
+        "The weight of the load and the mass of the stopper"
+      ],
+      "answer": "C",
+      "explanation": "F = mv²/r. To see the effect of v on F, the mass m of the stopper and the radius r must not change. The load (force) and the speed are the variables.",
+      "diagram": true
+    },
+    {
+      "id": "76",
+      "source": "80a8cadf-0f1e-4235-9ce6-9102269f22f5",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows a piece of playground equipment rotating at a constant speed.\n\nHow long does a point on its edge take to make one complete revolution?",
+      "choices": [
+        "3.93 s",
+        "7.85 s",
+        "1.25 s",
+        "31.4 s"
+      ],
+      "answer": "B",
+      "explanation": "Distance for one revolution = 2πr = 2π × 5 = 31.4 m. Time = 31.4 ÷ 4 = 7.85 s.",
+      "diagram": true
+    },
+    {
+      "id": "77",
+      "source": "80a8cadf-0f1e-4235-9ce6-9102269f22f5",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows a piece of playground equipment rotating at a constant speed. It is then pushed so that the speed at its edge is doubled.\n\nWhat is the centripetal acceleration at the edge at the new speed?",
+      "choices": [
+        "3.2 m s⁻²",
+        "6.4 m s⁻²",
+        "12.8 m s⁻²",
+        "1.6 m s⁻²"
+      ],
+      "answer": "C",
+      "explanation": "New speed = 2 × 4 = 8 m s⁻¹. a = v²/r = 8²/5 = 12.8 m s⁻², four times the original 3.2 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "78",
+      "source": "4c8994e8-b2d4-4b0f-b7fe-01f08fa58510",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows a stone tied to a thread and whirled in a horizontal circle. The stone has a mass of 0.20 kg, the radius of the circle is 0.80 m and the speed of the stone is 4.0 m s⁻¹.\n\nWhat is the centripetal force on the stone?",
+      "choices": [
+        "4.0 N",
+        "20 N",
+        "2.6 N",
+        "1.0 N"
+      ],
+      "answer": "A",
+      "explanation": "F = mv²/r = (0.20 × 4.0²)/0.80 = 4.0 N. (20 m s⁻² is the centripetal acceleration, not the force.)",
+      "diagram": true
+    },
+    {
+      "id": "79",
+      "source": "4c8994e8-b2d4-4b0f-b7fe-01f08fa58510",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows a stone tied to a thread and whirled in a horizontal circle. The thread is shortened and the stone is whirled at the same linear speed as before.\n\nWhat happens to the tension in the thread?",
+      "choices": [
+        "It increases, because the radius is smaller",
+        "It becomes zero, because the mass is the same",
+        "It stays the same, because the speed is the same",
+        "It decreases, because the radius is smaller"
+      ],
+      "answer": "A",
+      "explanation": "The tension provides the centripetal force, F = mv²/r. With the same m and v, a smaller r needs a larger force.",
+      "diagram": true
+    },
+    {
+      "id": "80",
+      "source": "11dda406-4cb6-40be-9aa8-185f1e071f3a",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows two bodies, P and Q. The value of r is 0.50 m.\n\nWhat is the gravitational force between P and Q?\n[G = 6.67 × 10⁻¹¹ N m² kg⁻²]",
+      "choices": [
+        "1.07 × 10⁻⁷ N",
+        "2.67 × 10⁻⁸ N",
+        "1.33 × 10⁻⁸ N",
+        "6.67 × 10⁻⁹ N"
+      ],
+      "answer": "B",
+      "explanation": "The centres are 2r = 1.0 m apart. F = Gm₁m₂/(2r)² = (6.67 × 10⁻¹¹ × 10 × 40)/1.0² = 2.67 × 10⁻⁸ N. Using 0.50 m as the distance gives 1.07 × 10⁻⁷ N.",
+      "diagram": true
+    },
+    {
+      "id": "81",
+      "source": "11dda406-4cb6-40be-9aa8-185f1e071f3a",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows two bodies, P and Q, far out in space. Only the gravitational force between them acts, and both are free to move.\n\nWhich statement is correct?",
+      "choices": [
+        "The force on P is larger, and both have the same acceleration",
+        "The forces on P and Q are equal, and P has the larger acceleration",
+        "The force on Q is larger, and both have the same acceleration",
+        "The forces on P and Q are equal, and Q has the larger acceleration"
+      ],
+      "answer": "B",
+      "explanation": "The two bodies pull each other with equal forces in opposite directions. As a = F/m, the body with the smaller mass, P (10 kg), has the larger acceleration.",
+      "diagram": true
+    },
+    {
+      "id": "82",
+      "source": "11dda406-4cb6-40be-9aa8-185f1e071f3a",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows two bodies, P and Q. The gravitational force between them is F. Q is replaced by a body of mass 80 kg, and the distance between the centres is increased to 4r.\n\nWhat is the gravitational force between the two bodies now?",
+      "choices": [
+        "2F",
+        "F",
+        "¼F",
+        "½F"
+      ],
+      "answer": "D",
+      "explanation": "Doubling the mass of Q doubles the force. Doubling the distance from 2r to 4r divides the force by 4. New force = F × 2 ÷ 4 = ½F.",
+      "diagram": true
+    },
+    {
+      "id": "83",
+      "source": "66bafdc1-0a20-4a01-aae0-a6228212b868",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows the gravitational acceleration at the North Pole and at the Equator.\n\nWhy is g greater at the North Pole than at the Equator?",
+      "choices": [
+        "The mass of the Earth is larger at the North Pole",
+        "The North Pole is colder, so the air there is denser",
+        "The North Pole is nearer to the centre of the Earth",
+        "The North Pole is nearer to the orbit of the Moon"
+      ],
+      "answer": "C",
+      "explanation": "The Earth is slightly flattened, so the polar radius is smaller than the equatorial radius. As g = GM/r², a smaller distance from the centre gives a larger g.",
+      "diagram": true
+    },
+    {
+      "id": "84",
+      "source": "e8ac1542-dc17-4d52-a080-840895740045",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows the polar diameter of the Earth and its diameter at the Equator.\n\nUsing g = GM/R², what is the gravitational acceleration at the Equator?\n[G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg]",
+      "choices": [
+        "9.72 m s⁻²",
+        "9.79 m s⁻²",
+        "2.45 m s⁻²",
+        "9.85 m s⁻²"
+      ],
+      "answer": "B",
+      "explanation": "Radius at the Equator = 12 756 ÷ 2 = 6378 km = 6.378 × 10⁶ m. g = (6.67 × 10⁻¹¹ × 5.97 × 10²⁴)/(6.378 × 10⁶)² = 9.79 m s⁻². Using the diameter gives 2.45 m s⁻².",
+      "diagram": true
+    },
+    {
+      "id": "85",
+      "source": "b657ad16-f091-43fb-addb-df39c9dabbe5",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows three identical satellites, R, S and T, at different heights above the Earth's surface. Each satellite has a mass of 800 kg.\n\nWhat is the gravitational force of the Earth on satellite R?\n[G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg; radius of the Earth = 6.37 × 10⁶ m]",
+      "choices": [
+        "3.11 × 10⁶ N",
+        "7.85 × 10³ N",
+        "4.76 × 10¹⁰ N",
+        "7.12 × 10³ N"
+      ],
+      "answer": "D",
+      "explanation": "R is 320 km up, so r = 6.37 × 10⁶ + 0.32 × 10⁶ = 6.69 × 10⁶ m. F = GMm/r² = (6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 800)/(6.69 × 10⁶)² = 7.12 × 10³ N.",
+      "diagram": true
+    },
+    {
+      "id": "86",
+      "source": "a9baced2-bd92-4cca-8583-c878e20d4141",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows a satellite moving around the Earth in a circular orbit at a constant speed.\n\nWhich statement about the acceleration of the satellite is correct?",
+      "choices": [
+        "It is directed away from the centre of the Earth",
+        "It is directed along the path of the satellite",
+        "It is directed towards the centre of the Earth",
+        "It is zero because the speed does not change"
+      ],
+      "answer": "C",
+      "explanation": "The direction of the velocity keeps changing, so the satellite accelerates. The centripetal acceleration points to the centre of the orbit, which is the centre of the Earth.",
+      "diagram": true
+    },
+    {
+      "id": "87",
+      "source": "a530143d-b809-46d1-8b16-d43f7e92564a",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows the Moon orbiting the Earth.\n\nHow would the Moon move if the gravitational force of the Earth on it suddenly disappeared?",
+      "choices": [
+        "In the same circular orbit at a lower speed",
+        "In a straight line along the tangent to its orbit",
+        "In a spiral path that slowly moves outwards",
+        "In a straight line towards the centre of the Earth"
+      ],
+      "answer": "B",
+      "explanation": "With no gravitational force there is no centripetal force. The Moon would carry on in the direction of its velocity at that instant, along the tangent.",
+      "diagram": true
+    },
+    {
+      "id": "88",
+      "source": "a530143d-b809-46d1-8b16-d43f7e92564a",
+      "topic": "3.1 Newton's Universal Law of Gravitation",
+      "question": "The diagram shows the Moon orbiting the Earth. The radius of the Moon's orbit is 3.83 × 10⁸ m.\n\nWhat is the linear speed of the Moon?\n[G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg]",
+      "choices": [
+        "1.04 × 10⁶ m s⁻¹",
+        "1.02 × 10³ m s⁻¹",
+        "7.91 × 10³ m s⁻¹",
+        "1.44 × 10³ m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "v = √(GM/r) = √((6.67 × 10⁻¹¹ × 5.97 × 10²⁴)/(3.83 × 10⁸)) = 1.02 × 10³ m s⁻¹. Do not forget the square root.",
+      "diagram": true
+    },
+    {
+      "id": "89",
+      "source": "0d2d600a-33a5-42da-9e90-42e66634649d",
+      "topic": "3.2 Kepler's Laws",
+      "question": "Kepler's three laws are also called the law of orbits, the law of areas and the law of periods.\n\nWhich statement is the law of periods?",
+      "choices": [
+        "A line joining a planet to the Sun sweeps out equal areas in equal intervals of time",
+        "The orbital period of a planet is directly proportional to the mass of that planet",
+        "All planets move in elliptical orbits with the Sun at one of the two foci of the ellipse",
+        "The square of the orbital period is directly proportional to the cube of the orbital radius"
+      ],
+      "answer": "D",
+      "explanation": "Kepler's Third Law (law of periods): T² ∝ r³. The first law is the law of orbits and the second is the law of areas.",
+      "diagram": false
+    },
+    {
+      "id": "90",
+      "source": "d3384d88-c420-40f8-a431-6dbfcbb7ae82",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The orbit of a planet is an ellipse. What is the longest diameter of an ellipse called?",
+      "choices": [
+        "Minor axis",
+        "Orbital period",
+        "Major axis",
+        "Focus"
+      ],
+      "answer": "C",
+      "explanation": "The major axis is the longest diameter of an ellipse and passes through both foci. The minor axis is the shortest diameter.",
+      "diagram": false
+    },
+    {
+      "id": "91",
+      "source": "99a268b6-4182-4eef-8b84-dd1864adf77f",
+      "topic": "3.2 Kepler's Laws",
+      "question": "A comet moves around the Sun in a long, narrow elliptical orbit. Where is the linear speed of the comet lowest?",
+      "choices": [
+        "At the point nearest to the Sun",
+        "Nowhere, as its speed is constant",
+        "At the point farthest from the Sun",
+        "At the ends of the minor axis"
+      ],
+      "answer": "C",
+      "explanation": "By Kepler's Second Law, the line from the Sun sweeps equal areas in equal times. Far from the Sun the line is long, so the comet covers only a short distance and moves slowest.",
+      "diagram": false
+    },
+    {
+      "id": "92",
+      "source": "75f5faa1-3e05-4916-825e-57d94db236ef",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The Earth orbits the Sun with an orbital radius of 1.50 × 10¹¹ m and a period of 1.00 year. Jupiter has an orbital radius of 7.78 × 10¹¹ m.\n\nWhat is the orbital period of Jupiter?",
+      "choices": [
+        "26.9 years",
+        "11.8 years",
+        "5.19 years",
+        "3.00 years"
+      ],
+      "answer": "B",
+      "explanation": "T₂²/T₁² = r₂³/r₁³, so T₂ = 1.00 × (7.78 ÷ 1.50)^(3/2) = 11.8 years.",
+      "diagram": false
+    },
+    {
+      "id": "93",
+      "source": "cdafbf19-369c-46be-992b-e8a41ca35192",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The Earth orbits the Sun with an orbital radius of 1.50 × 10¹¹ m and a period of 1.00 year. Saturn has an orbital period of 29.5 years.\n\nWhat is the orbital radius of Saturn?",
+      "choices": [
+        "4.42 × 10¹² m",
+        "8.15 × 10¹¹ m",
+        "1.43 × 10¹² m",
+        "2.40 × 10¹³ m"
+      ],
+      "answer": "C",
+      "explanation": "r₂³/r₁³ = T₂²/T₁², so r₂ = 1.50 × 10¹¹ × 29.5^(2/3) = 1.43 × 10¹² m.",
+      "diagram": false
+    },
+    {
+      "id": "94",
+      "source": "1265a9df-606c-4c2f-8aa4-09f5499afc69",
+      "topic": "3.2 Kepler's Laws",
+      "question": "Satellite X orbits a planet with orbital radius R and period T. Satellite Y orbits the same planet with period 27T.\n\nWhat is the orbital radius of satellite Y?",
+      "choices": [
+        "9R",
+        "5.2R",
+        "3R",
+        "27R"
+      ],
+      "answer": "A",
+      "explanation": "r³ ∝ T². T² is 27² = 729 times larger, so r³ is 729 times larger and r is ∛729 = 9 times larger.",
+      "diagram": false
+    },
+    {
+      "id": "95",
+      "source": "67d46547-a0e2-428c-919c-e6cb10261e97",
+      "topic": "3.2 Kepler's Laws",
+      "question": "For the planets orbiting the Sun, T² = 4π²r³/GM, where M is the mass of the Sun. A student plots T² against r³ and gets a straight line through the origin.\n\nWhat is the gradient of the line?",
+      "choices": [
+        "4π²GM",
+        "GM/4π²",
+        "2π/GM",
+        "4π²/GM"
+      ],
+      "answer": "D",
+      "explanation": "T² = (4π²/GM) × r³ has the form y = mx, so the gradient of T² against r³ is 4π²/GM.",
+      "diagram": false
+    },
+    {
+      "id": "96",
+      "source": "ec68e8c8-3d61-462a-a21b-0b785a77a0c9",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The orbital period of a planet around the Sun is given by T² = 4π²r³/GM.\n\nWhich quantity is not needed to calculate T?",
+      "choices": [
+        "The mass of the planet",
+        "The radius of the orbit",
+        "The mass of the Sun",
+        "The gravitational constant"
+      ],
+      "answer": "A",
+      "explanation": "In the formula, M is the mass of the Sun, the body at the centre of the orbit. The mass of the planet cancels out when the formula is derived.",
+      "diagram": false
+    },
+    {
+      "id": "97",
+      "source": "cmtvaewvv009az0wklpzo46pq",
+      "topic": "3.2 Kepler's Laws",
+      "question": "Three statements about the motion of planets are given.\n\nI. The planets move in elliptical orbits with the Sun at one focus.\nII. A line joining a planet to the Sun sweeps out equal areas in equal times.\nIII. The orbital period of a planet is directly proportional to its orbital radius.\n\nWhich statements are Kepler's laws?",
+      "choices": [
+        "II and III only",
+        "I and III only",
+        "I, II and III",
+        "I and II only"
+      ],
+      "answer": "D",
+      "explanation": "I is Kepler's First Law and II is his Second Law. III is wrong: the Third Law says T² is directly proportional to r³.",
+      "diagram": false
+    },
+    {
+      "id": "98",
+      "source": "cmtvaf64e00bdz0wk0v2ub2eb",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The Earth takes 365 days to orbit the Sun. How long would one year be if the Earth orbited the Sun at half its present distance?",
+      "choices": [
+        "183 days",
+        "129 days",
+        "230 days",
+        "91 days"
+      ],
+      "answer": "B",
+      "explanation": "T² ∝ r³, so T = 365 × (½)^(3/2) = 129 days. Halving the distance does not simply halve the period.",
+      "diagram": false
+    },
+    {
+      "id": "99",
+      "source": "1ccc85cd-cdf4-49da-a5e6-6dc19ed74954",
+      "topic": "3.2 Kepler's Laws",
+      "question": "Kepler's Third Law can be used to compare the periods of two bodies only if they orbit the same central body.\n\nWhich pair of bodies can be compared in this way?",
+      "choices": [
+        "A GPS satellite and the planet Venus",
+        "The Moon and a weather satellite of the Earth",
+        "The Earth and a moon of the planet Jupiter",
+        "The Moon and the planet Mars"
+      ],
+      "answer": "B",
+      "explanation": "The Moon and a weather satellite both orbit the Earth, so they share the same value of T²/r³. In the other pairs the two bodies orbit different central bodies.",
+      "diagram": false
+    },
+    {
+      "id": "100",
+      "source": "94bd36a8-c9d0-4553-98fe-21db919c14b2",
+      "topic": "3.2 Kepler's Laws",
+      "question": "Kepler's Third Law is derived for a planet moving in a circular orbit of radius r with period T.\n\nWhich expression is used for the linear speed of the planet?",
+      "choices": [
+        "2πT/r",
+        "πr²/T",
+        "2πr/T",
+        "r/T"
+      ],
+      "answer": "C",
+      "explanation": "In one period the planet travels once round the circumference, 2πr. So v = distance/time = 2πr/T.",
+      "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "b63d058f-2b88-46f4-bceb-03c3e1a258ef",
+      "topic": "3.2 Kepler's Laws",
+      "question": "With r measured in units of the Earth's orbital radius and T in years, the value of T²/r³ for the Earth is 1.0. In these units, Mars has r = 1.52 and T = 1.88.\n\nWhat is the value of T²/r³ for Mars?",
+      "choices": [
+        "0.8",
+        "1.5",
+        "1.2",
+        "1.0"
+      ],
+      "answer": "D",
+      "explanation": "T²/r³ = 1.88²/1.52³ = 3.53 ÷ 3.51 = 1.0. By Kepler's Third Law, T²/r³ is the same for all planets orbiting the Sun.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "57b0ac58-a426-436b-9e5c-99e054de2afe",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The orbital radii of four planets around the same star are listed below.\n\nPlanet W: 0.58 × 10¹¹ m\nPlanet X: 1.08 × 10¹¹ m\nPlanet Y: 2.28 × 10¹¹ m\nPlanet Z: 7.78 × 10¹¹ m\n\nWhich planet has the shortest year?",
+      "choices": [
+        "Planet Z",
+        "Planet W",
+        "Planet Y",
+        "Planet X"
+      ],
+      "answer": "B",
+      "explanation": "T² ∝ r³: the smaller the orbital radius, the shorter the orbital period. Planet W is nearest to the star, so its year is the shortest.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "3109f50c-e5d2-4cc9-b112-9c21a8f99a89",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The diagram shows planet X orbiting the Sun at T. The shaded areas PTQ and RTS are equal.\n\nWhere is the linear speed of planet X highest?",
+      "choices": [
+        "It is the same everywhere",
+        "Between Q and R",
+        "Between R and S",
+        "Between P and Q"
+      ],
+      "answer": "D",
+      "explanation": "A planet moves fastest when it is nearest to the Sun. The part of the orbit between P and Q is the nearest to the Sun.",
+      "diagram": true
+    },
+    {
+      "id": "104",
+      "source": "3109f50c-e5d2-4cc9-b112-9c21a8f99a89",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The diagram shows planet X orbiting the Sun at T. The shaded areas PTQ and RTS are equal.\n\nWhich comparison of the motion from P to Q with the motion from R to S is correct?",
+      "choices": [
+        "The same time is taken, and RS is the longer distance",
+        "The same time is taken, and PQ is the longer distance",
+        "The same distance is covered, and RS takes a longer time",
+        "The same distance is covered, and PQ takes a longer time"
+      ],
+      "answer": "B",
+      "explanation": "Equal areas are swept out in equal times (Kepler's Second Law). Near the Sun the planet moves faster, so in the same time it covers the longer arc PQ.",
+      "diagram": true
+    },
+    {
+      "id": "105",
+      "source": "3109f50c-e5d2-4cc9-b112-9c21a8f99a89",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The diagram shows planet X orbiting the Sun at T. The shaded areas PTQ and RTS are equal. Planet X takes 25 days to move from P to Q, and its orbital period is 300 days.\n\nWhat fraction of the total area inside the orbit is the area RTS?",
+      "choices": [
+        "1/6",
+        "1/24",
+        "1/25",
+        "1/12"
+      ],
+      "answer": "D",
+      "explanation": "Equal areas are swept in equal times, so area RTS is swept in 25 days. The whole area is swept in 300 days: fraction = 25/300 = 1/12.",
+      "diagram": true
+    },
+    {
+      "id": "106",
+      "source": "767ea6cd-60ba-4e86-b66a-5136ba890ece",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The diagram shows the Earth and Neptune orbiting the Sun.\n\nWhich expression gives the orbital period of Neptune, T₂?",
+      "choices": [
+        "T₂ = T₁ × √(r₁³/r₂³)",
+        "T₂ = T₁ × √(r₂³/r₁³)",
+        "T₂ = T₁ × (r₂²/r₁²)",
+        "T₂ = T₁ × (r₂/r₁)"
+      ],
+      "answer": "B",
+      "explanation": "By Kepler's Third Law, T₂²/T₁² = r₂³/r₁³. Taking the square root: T₂ = T₁ × √(r₂³/r₁³).",
+      "diagram": true
+    },
+    {
+      "id": "107",
+      "source": "edd29942-43d5-4586-9cf9-7519732e34b3",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The diagram shows a satellite and the Moon orbiting the Earth.\n\nHow does the orbital period of the satellite compare with that of the Moon?",
+      "choices": [
+        "Shorter, because its orbital radius is smaller",
+        "The same, because both orbit the Earth",
+        "Longer, because it is nearer to the Earth",
+        "Shorter, because its mass is smaller"
+      ],
+      "answer": "A",
+      "explanation": "T² ∝ r³ for bodies orbiting the Earth. The satellite has the smaller orbital radius, so its period is shorter. The mass of the orbiting body does not matter.",
+      "diagram": true
+    },
+    {
+      "id": "108",
+      "source": "edd29942-43d5-4586-9cf9-7519732e34b3",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows a satellite and the Moon orbiting the Earth.\n\nWhich comparison of their linear speeds is correct?",
+      "choices": [
+        "The Moon is faster, because its mass is larger",
+        "They are equal, because both orbit the Earth",
+        "The Moon is faster, because its orbit is larger",
+        "The satellite is faster, because its orbit is smaller"
+      ],
+      "answer": "D",
+      "explanation": "v = √(GM/r), where M is the mass of the Earth. The smaller the orbital radius, the higher the linear speed, so the satellite is faster.",
+      "diagram": true
+    },
+    {
+      "id": "109",
+      "source": "edd29942-43d5-4586-9cf9-7519732e34b3",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The diagram shows a satellite and the Moon orbiting the Earth. T is the orbital period and r is the orbital radius.\n\nWhich quantity has the same value for the satellite and the Moon?",
+      "choices": [
+        "T²/r³",
+        "T³/r²",
+        "T/r",
+        "T²/r²"
+      ],
+      "answer": "A",
+      "explanation": "Both bodies orbit the Earth, so by Kepler's Third Law T²/r³ (= 4π²/GM) is the same for both.",
+      "diagram": true
+    },
+    {
+      "id": "110",
+      "source": "edd29942-43d5-4586-9cf9-7519732e34b3",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The diagram shows a satellite and the Moon orbiting the Earth. The Moon has an orbital radius of 3.83 × 10⁸ m and an orbital period of 27.3 days. The satellite has an orbital radius of 4.22 × 10⁷ m.\n\nWhat is the orbital period of the satellite?",
+      "choices": [
+        "0.33 days",
+        "1.00 days",
+        "3.01 days",
+        "6.27 days"
+      ],
+      "answer": "B",
+      "explanation": "T = 27.3 × ((4.22 × 10⁷)/(3.83 × 10⁸))^(3/2) = 1.00 days. A satellite at this radius takes one day to orbit the Earth.",
+      "diagram": true
+    },
+    {
+      "id": "111",
+      "source": "8d994425-9549-4244-94fc-469fb1446322",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows a satellite and the Moon orbiting the Earth. The radius of the Earth is R.\n\nWhich relationship is correct?",
+      "choices": [
+        "r₂ = r₁ + h₂",
+        "r₁ = h₁ − R",
+        "r₂ = h₂",
+        "r₁ = R + h₁"
+      ],
+      "answer": "D",
+      "explanation": "An orbital radius is measured from the centre of the Earth. It is the radius of the Earth plus the height above the surface: r₁ = R + h₁.",
+      "diagram": true
+    },
+    {
+      "id": "112",
+      "source": "8d994425-9549-4244-94fc-469fb1446322",
+      "topic": "3.2 Kepler's Laws",
+      "question": "The diagram shows a satellite and the Moon orbiting the Earth. The orbital periods of the satellite and the Moon are T₁ and T₂.\n\nWhich relationship is correct?",
+      "choices": [
+        "T₁/T₂ = r₁/r₂",
+        "T₁²/T₂² = h₁³/h₂³",
+        "T₁²/T₂² = r₂³/r₁³",
+        "T₁²/T₂² = r₁³/r₂³"
+      ],
+      "answer": "D",
+      "explanation": "Kepler's Third Law uses the orbital radius measured from the centre of the Earth, not the height above the surface: T₁²/T₂² = r₁³/r₂³.",
+      "diagram": true
+    },
+    {
+      "id": "113",
+      "source": "7d46ea9e-a2b8-47b4-a539-60cea445c94a",
+      "topic": "3.3 Man-made Satellites",
+      "question": "A satellite is moved from a low circular orbit to a higher circular orbit around the Earth.\n\nWhat happens to its linear speed and its orbital period?",
+      "choices": [
+        "The speed decreases and the period increases",
+        "The speed decreases and the period decreases",
+        "The speed increases and the period increases",
+        "The speed increases and the period decreases"
+      ],
+      "answer": "A",
+      "explanation": "v = √(GM/r), so a larger r gives a lower speed. T² ∝ r³, so a larger r gives a longer period.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "2051e9f6-c4dc-4091-9434-c517e36f114b",
+      "topic": "3.3 Man-made Satellites",
+      "question": "A satellite orbits the Earth at a height of 1000 km above the surface.\n\nWhat is the linear speed of the satellite?\n[G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg; radius of the Earth = 6.37 × 10⁶ m]",
+      "choices": [
+        "5.40 × 10⁷ m s⁻¹",
+        "7.35 × 10³ m s⁻¹",
+        "7.91 × 10³ m s⁻¹",
+        "2.00 × 10⁴ m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "r = 6.37 × 10⁶ + 1.00 × 10⁶ = 7.37 × 10⁶ m. v = √(GM/r) = 7.35 × 10³ m s⁻¹. Using the height alone as r gives 2.00 × 10⁴ m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "513e2aa9-a6d2-41c5-a930-2211604f56c9",
+      "topic": "3.3 Man-made Satellites",
+      "question": "Three statements about a geostationary satellite are given.\n\nI. Its orbital period is 24 hours.\nII. Its orbit is above the Equator.\nIII. It moves in the opposite direction to the rotation of the Earth.\n\nWhich statements are correct?",
+      "choices": [
+        "I, II and III",
+        "I and III only",
+        "I and II only",
+        "II and III only"
+      ],
+      "answer": "C",
+      "explanation": "A geostationary satellite orbits above the Equator once every 24 hours in the same direction as the Earth's rotation, so III is wrong.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "cmtvaf4j400aoz0wkt47i68xr",
+      "topic": "3.3 Man-made Satellites",
+      "question": "Which of these satellites is a geostationary satellite?",
+      "choices": [
+        "MEASAT",
+        "RazakSAT",
+        "TiungSAT",
+        "International Space Station"
+      ],
+      "answer": "A",
+      "explanation": "MEASAT is a communication satellite in the Geostationary Earth Orbit. RazakSAT, TiungSAT and the International Space Station are non-geostationary satellites in lower orbits.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "c904c61c-b639-45c6-8578-3078698e06b4",
+      "topic": "3.3 Man-made Satellites",
+      "question": "What are the satellites of the Global Positioning System (GPS) mainly used for?",
+      "choices": [
+        "Sending television channels to homes",
+        "Carrying astronauts to a space station",
+        "Taking close-up pictures of other planets",
+        "Finding the position of a place on the Earth"
+      ],
+      "answer": "D",
+      "explanation": "GPS satellites are non-geostationary satellites that send signals used to work out positions on the Earth, for example in a car's navigation system.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "f32153d1-95ea-4bef-8056-0c46366a8b33",
+      "topic": "3.3 Man-made Satellites",
+      "question": "A satellite takes 100 minutes to go once around the Earth. Which description of the satellite is correct?",
+      "choices": [
+        "Non-geostationary, in an orbit lower than a geostationary orbit",
+        "Geostationary, in an orbit that passes over the poles",
+        "Geostationary, in an orbit directly above the Equator",
+        "Non-geostationary, in an orbit higher than a geostationary orbit"
+      ],
+      "answer": "A",
+      "explanation": "A geostationary satellite has a period of 24 hours. A period of only 100 minutes means a much smaller orbital radius (T² ∝ r³), so it is a low, non-geostationary orbit.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "31136680-43b3-4917-aefc-0306d51668a8",
+      "topic": "3.3 Man-made Satellites",
+      "question": "What is meant by the escape velocity from a planet?",
+      "choices": [
+        "The minimum velocity needed to overcome gravity and escape to outer space",
+        "The maximum velocity an object reaches when it falls freely to the surface",
+        "The constant velocity needed to stay in a circular orbit near the surface",
+        "The average velocity of a rocket from its launch until it reaches orbit"
+      ],
+      "answer": "A",
+      "explanation": "Escape velocity is the minimum velocity an object on the surface needs to overcome the gravitational force and escape into outer space.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "cmtvaewld0095z0wky3wmozpq",
+      "topic": "3.3 Man-made Satellites",
+      "question": "An object is launched from the surface of the Earth at exactly the escape velocity. Which statement about its energy is correct?",
+      "choices": [
+        "Its gravitational potential energy is zero at the surface of the Earth",
+        "Its kinetic energy stays constant all the way to outer space",
+        "Its kinetic energy is half the size of its gravitational potential energy",
+        "Its kinetic energy is just enough to overcome its gravitational potential energy"
+      ],
+      "answer": "D",
+      "explanation": "Escape velocity is reached when the minimum kinetic energy supplied, ½mv², can overcome the gravitational potential energy: ½mv² = GMm/r, so v = √(2GM/r).",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "cmtvaf29l00a9z0wkp73x7adb",
+      "topic": "3.3 Man-made Satellites",
+      "question": "Mars has a mass of 6.42 × 10²³ kg and a radius of 3.39 × 10⁶ m.\n\nWhat is the escape velocity from the surface of Mars?\n[G = 6.67 × 10⁻¹¹ N m² kg⁻²]",
+      "choices": [
+        "5.03 × 10³ m s⁻¹",
+        "1.12 × 10⁴ m s⁻¹",
+        "2.53 × 10⁷ m s⁻¹",
+        "3.55 × 10³ m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "v = √(2GM/R) = √((2 × 6.67 × 10⁻¹¹ × 6.42 × 10²³)/(3.39 × 10⁶)) = 5.03 × 10³ m s⁻¹. Leaving out the 2 gives 3.55 × 10³ m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "cmtvaf29l00a9z0wkp73x7adb",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The escape velocity from the surface of the Earth is 11.2 km s⁻¹. The radius of the Earth is R.\n\nWhat is the escape velocity at a height R above the Earth's surface?",
+      "choices": [
+        "7.92 km s⁻¹",
+        "11.2 km s⁻¹",
+        "15.8 km s⁻¹",
+        "5.60 km s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "v = √(2GM/r). At a height R, r = 2R, so v = 11.2 ÷ √2 = 7.92 km s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "31136680-43b3-4917-aefc-0306d51668a8",
+      "topic": "3.3 Man-made Satellites",
+      "question": "Planets X and Y have the same radius. The mass of planet Y is four times the mass of planet X.\n\nHow does the escape velocity from planet Y compare with that from planet X?",
+      "choices": [
+        "It is four times as high",
+        "It is half as high",
+        "It is the same",
+        "It is twice as high"
+      ],
+      "answer": "D",
+      "explanation": "v = √(2GM/R). With R the same, v ∝ √M. Four times the mass gives √4 = 2 times the escape velocity.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "7b0a252c-cdbf-4b01-89cf-1c34705b2143",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The molecules of air near the Earth's surface move at an average speed of about 500 m s⁻¹. The escape velocity from the Earth is 11 200 m s⁻¹.\n\nWhat do these two values explain?",
+      "choices": [
+        "Why air pressure is highest at sea level",
+        "Why satellites stay in orbit without using fuel",
+        "Why the Earth can keep its atmosphere",
+        "Why the Earth takes one year to orbit the Sun"
+      ],
+      "answer": "C",
+      "explanation": "The air molecules move far more slowly than the escape velocity, so they cannot escape into outer space. The Earth therefore keeps its atmosphere.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "7762bdda-3b92-4b38-8020-e16326d9f520",
+      "topic": "3.3 Man-made Satellites",
+      "question": "A commercial aeroplane flies at about 250 m s⁻¹. Why can it not leave the Earth and travel into outer space?",
+      "choices": [
+        "Its speed is far below the Earth's escape velocity",
+        "The Earth's gravity is stronger high above the ground",
+        "The escape velocity is higher for objects with wings",
+        "Its mass is too large for it to reach escape velocity"
+      ],
+      "answer": "A",
+      "explanation": "The escape velocity from the Earth is about 11 200 m s⁻¹, far above the speed of an aeroplane. Escape velocity does not depend on the mass of the object.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "cc0e5c7c-f02d-424d-aeb3-e033de383cc2",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The heights and linear speeds of four satellites in circular orbits around the Earth are listed below.\n\n400 km: 7.67 km s⁻¹\n1000 km: 7.35 km s⁻¹\n20 200 km: 3.87 km s⁻¹\n35 800 km: 3.07 km s⁻¹\n\nWhich conclusion can be made from the data?",
+      "choices": [
+        "The higher the orbit, the lower the linear speed",
+        "Linear speed is directly proportional to the height",
+        "The higher the orbit, the higher the linear speed",
+        "Linear speed does not depend on the height"
+      ],
+      "answer": "A",
+      "explanation": "The speed falls as the height rises, because v = √(GM/r). It is not a direct proportion: the speed decreases, and not in step with the height.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "cmtvaf4j400aoz0wkt47i68xr",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The International Space Station orbits the Earth at an orbital radius of 6.77 × 10⁶ m.\n\nWhat is its orbital period?\n[T = 2π√(r³/GM); G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg]",
+      "choices": [
+        "15 minutes",
+        "84 minutes",
+        "92 minutes",
+        "1440 minutes"
+      ],
+      "answer": "C",
+      "explanation": "T = 2π√((6.77 × 10⁶)³/(6.67 × 10⁻¹¹ × 5.97 × 10²⁴)) = 5.55 × 10³ s = 92 minutes. Leaving out 2π gives 15 minutes.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "4e92a11b-fa0f-4754-82e5-b8e89ec7e265",
+      "topic": "3.3 Man-made Satellites",
+      "question": "An Earth imaging satellite has an orbital period of 96 minutes. How many complete orbits does it make in 24 hours?",
+      "choices": [
+        "24",
+        "15",
+        "4",
+        "96"
+      ],
+      "answer": "B",
+      "explanation": "24 hours = 24 × 60 = 1440 minutes. Number of orbits = 1440 ÷ 96 = 15. A low, non-geostationary satellite passes over many different places each day.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "5d49b94d-758a-46ba-a37b-306ebb797cdb",
+      "topic": "3.3 Man-made Satellites",
+      "question": "Why must all geostationary satellites orbit at the same height above the Earth?",
+      "choices": [
+        "Their orbits must lie just above the Earth's atmosphere",
+        "Their masses must be equal for them to stay in orbit",
+        "Their signals can only travel one fixed distance",
+        "Their period must be 24 hours, which fixes the orbital radius"
+      ],
+      "answer": "D",
+      "explanation": "T² = 4π²r³/GM. A period of exactly 24 hours is possible at only one orbital radius, about 4.22 × 10⁷ m from the centre of the Earth.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "eeef135c-4d5a-4f04-8eeb-11a7d92830b9",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows Saturn and its rings. The rings are made up of small particles that orbit the planet. Saturn has a mass of 5.68 × 10²⁶ kg.\n\nWhat is the linear speed of a particle that orbits at 1.20 × 10⁸ m from the centre of Saturn?\n[G = 6.67 × 10⁻¹¹ N m² kg⁻²]",
+      "choices": [
+        "8.88 × 10³ m s⁻¹",
+        "3.16 × 10⁸ m s⁻¹",
+        "2.51 × 10⁴ m s⁻¹",
+        "1.78 × 10⁴ m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "v = √(GM/r) = √((6.67 × 10⁻¹¹ × 5.68 × 10²⁶)/(1.20 × 10⁸)) = 1.78 × 10⁴ m s⁻¹. Using 2GM gives the escape velocity at that distance instead.",
+      "diagram": true
+    },
+    {
+      "id": "131",
+      "source": "eeef135c-4d5a-4f04-8eeb-11a7d92830b9",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows Saturn and its rings. The rings are made up of small particles of different masses that orbit the planet in circles.\n\nWhich statement about the particles is correct?",
+      "choices": [
+        "All the particles take the same time for one orbit",
+        "A particle with a larger mass has a higher linear speed",
+        "A particle farther from Saturn has a shorter period",
+        "A particle nearer to Saturn has a higher linear speed"
+      ],
+      "answer": "D",
+      "explanation": "v = √(GM/r), where M is the mass of Saturn. The speed depends only on the orbital radius: the smaller the radius, the higher the speed and the shorter the period.",
+      "diagram": true
+    },
+    {
+      "id": "132",
+      "source": "e857ad48-1a19-4697-ac40-ae7cab22c653",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows three identical satellites, P, Q and R, at different heights above the Earth's surface.\n\nWhich satellite has the highest linear speed?",
+      "choices": [
+        "Q, because it is nearest to the Earth",
+        "R, because it is farthest from the Earth",
+        "None, because the satellites are identical",
+        "P, because its height is in between"
+      ],
+      "answer": "A",
+      "explanation": "v = √(GM/r). The satellite with the smallest orbital radius moves fastest. Q is only 150 km above the surface.",
+      "diagram": true
+    },
+    {
+      "id": "133",
+      "source": "e857ad48-1a19-4697-ac40-ae7cab22c653",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows three identical satellites, P, Q and R, at different heights above the Earth's surface.\n\nWhat is the orbital period of satellite P?\n[T = 2π√(r³/GM); G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg; radius of the Earth = 6.37 × 10⁶ m]",
+      "choices": [
+        "5.06 × 10³ s",
+        "6.52 × 10¹ s",
+        "5.49 × 10³ s",
+        "8.73 × 10² s"
+      ],
+      "answer": "C",
+      "explanation": "P is 350 km up, so r = 6.37 × 10⁶ + 0.35 × 10⁶ = 6.72 × 10⁶ m. T = 2π√(r³/GM) = 5.49 × 10³ s, about 91 minutes.",
+      "diagram": true
+    },
+    {
+      "id": "134",
+      "source": "e857ad48-1a19-4697-ac40-ae7cab22c653",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows three identical satellites, P, Q and R, at different heights above the Earth's surface.\n\nWhich shows the centripetal accelerations of the satellites in order, from the largest to the smallest?",
+      "choices": [
+        "Q, P, R",
+        "R, P, Q",
+        "P, Q, R",
+        "Q, R, P"
+      ],
+      "answer": "A",
+      "explanation": "The centripetal acceleration of a satellite equals g at its position, GM/r². It is largest for the lowest satellite: Q (150 km), then P (350 km), then R (600 km).",
+      "diagram": true
+    },
+    {
+      "id": "135",
+      "source": "b657ad16-f091-43fb-addb-df39c9dabbe5",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows three identical satellites, R, S and T, at different heights above the Earth's surface.\n\nWhich satellite takes the longest time to complete one orbit?",
+      "choices": [
+        "None, because the satellites are identical",
+        "S, because its orbital radius is the smallest",
+        "T, because its orbital radius is the largest",
+        "R, because it is between the other two"
+      ],
+      "answer": "C",
+      "explanation": "T² ∝ r³. The satellite with the largest orbital radius, T at 600 km, has the longest orbital period.",
+      "diagram": true
+    },
+    {
+      "id": "136",
+      "source": "d8f99748-9fee-4e29-afa9-01c035b1e752",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows a satellite orbiting the Earth. The radius of the Earth is 6.37 × 10⁶ m.\n\nWhat value of r must be used in v = √(GM/r) to find the linear speed of the satellite?",
+      "choices": [
+        "5.665 × 10⁶ m",
+        "7.050 × 10⁵ m",
+        "6.370 × 10⁶ m",
+        "7.075 × 10⁶ m"
+      ],
+      "answer": "D",
+      "explanation": "r is measured from the centre of the Earth: r = R + h = 6.37 × 10⁶ + 0.705 × 10⁶ = 7.075 × 10⁶ m. Remember to change 705 km to metres.",
+      "diagram": true
+    },
+    {
+      "id": "137",
+      "source": "d8f99748-9fee-4e29-afa9-01c035b1e752",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows a satellite orbiting the Earth. The radius of the Earth is 6.37 × 10⁶ m and the linear speed of the satellite is 7.50 × 10³ m s⁻¹.\n\nHow long does the satellite take to complete one orbit?",
+      "choices": [
+        "88.9 minutes",
+        "15.7 minutes",
+        "9.8 minutes",
+        "98.8 minutes"
+      ],
+      "answer": "D",
+      "explanation": "r = 6.37 × 10⁶ + 0.705 × 10⁶ = 7.075 × 10⁶ m. T = 2πr/v = (2π × 7.075 × 10⁶)/(7.50 × 10³) = 5.93 × 10³ s = 98.8 minutes.",
+      "diagram": true
+    },
+    {
+      "id": "138",
+      "source": "cmtvaf8ln00bxz0wki78yhztf",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows an Earth imaging satellite orbiting at a fixed height with a linear speed v.\n\nWhy can the satellite keep moving at this speed without using its engine?",
+      "choices": [
+        "Its solar panels push it forward all the time",
+        "There is almost no air resistance to slow it down",
+        "Its weight is balanced by an outward force",
+        "The Earth's gravity does not reach that height"
+      ],
+      "answer": "B",
+      "explanation": "High above the atmosphere there is almost no air resistance. Gravity acts at a right angle to the motion, so it changes only the direction of the satellite, not its speed.",
+      "diagram": true
+    },
+    {
+      "id": "139",
+      "source": "6707fdde-3f24-441c-a0d1-a63cd06c4d08",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows object X launched horizontally from a high mountain. On trajectory D it circles the Earth close to the surface.\n\nWhat linear speed does X need to follow trajectory D? Take the radius of trajectory D as the radius of the Earth.\n[G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg; radius of the Earth = 6.37 × 10⁶ m]",
+      "choices": [
+        "5.59 × 10³ m s⁻¹",
+        "7.91 × 10³ m s⁻¹",
+        "1.12 × 10⁴ m s⁻¹",
+        "6.25 × 10⁷ m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "v = √(GM/r) = √((6.67 × 10⁻¹¹ × 5.97 × 10²⁴)/(6.37 × 10⁶)) = 7.91 × 10³ m s⁻¹. The value 1.12 × 10⁴ m s⁻¹ is the escape velocity.",
+      "diagram": true
+    },
+    {
+      "id": "140",
+      "source": "6707fdde-3f24-441c-a0d1-a63cd06c4d08",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows object X launched horizontally from a high mountain. On trajectory D it circles the Earth.\n\nWhat acts as the centripetal force on X along trajectory D?",
+      "choices": [
+        "The gravitational force of X on the Earth",
+        "The gravitational force of the Earth on X",
+        "The force that launched X from the mountain",
+        "The air resistance acting on X"
+      ],
+      "answer": "B",
+      "explanation": "Once launched, the only force on X is the Earth's gravitational pull, which points to the centre of the Earth and acts as the centripetal force.",
+      "diagram": true
+    },
+    {
+      "id": "141",
+      "source": "6707fdde-3f24-441c-a0d1-a63cd06c4d08",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows object X launched horizontally from a high mountain. X is now launched at a speed greater than the Earth's escape velocity.\n\nHow does X move?",
+      "choices": [
+        "It follows trajectory D at a higher speed",
+        "It rises, stops, then falls back to the mountain",
+        "It follows trajectory E and lands sooner",
+        "It moves away from the Earth and does not return"
+      ],
+      "answer": "D",
+      "explanation": "At or above the escape velocity, X has enough kinetic energy to overcome the Earth's gravity, so it escapes into outer space.",
+      "diagram": true
+    },
+    {
+      "id": "142",
+      "source": "2614cfab-9a03-4bf0-86a2-5fe6bc3aa246",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows the same rocket taking off from the Earth and from the Moon.\n\nWhat is the escape velocity from the surface of the Earth?\n[G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg; radius of the Earth = 6.37 × 10⁶ m]",
+      "choices": [
+        "7.91 × 10³ m s⁻¹",
+        "5.59 × 10³ m s⁻¹",
+        "1.25 × 10⁸ m s⁻¹",
+        "1.12 × 10⁴ m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "v = √(2GM/R) = √((2 × 6.67 × 10⁻¹¹ × 5.97 × 10²⁴)/(6.37 × 10⁶)) = 1.12 × 10⁴ m s⁻¹. Leaving out the 2 gives 7.91 × 10³ m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "143",
+      "source": "2614cfab-9a03-4bf0-86a2-5fe6bc3aa246",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows the same rocket taking off from the Earth and from the Moon.\n\nWhy is the escape velocity from the Moon lower than that from the Earth?",
+      "choices": [
+        "The Moon has a much smaller mass than the Earth",
+        "The Moon is farther away from the Sun",
+        "The Moon has no atmosphere to slow the rocket",
+        "The rocket has a smaller mass on the Moon"
+      ],
+      "answer": "A",
+      "explanation": "v = √(2GM/R). The mass of the Moon is about 1/81 of the Earth's, so M/R is much smaller for the Moon even though its radius is also smaller.",
+      "diagram": true
+    },
+    {
+      "id": "144",
+      "source": "2614cfab-9a03-4bf0-86a2-5fe6bc3aa246",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows a rocket taking off from the Earth and from the Moon. A second rocket with twice the mass takes off from the Earth.\n\nHow does the escape velocity of the second rocket from the Earth compare with that of the first?",
+      "choices": [
+        "It is half as high",
+        "It is 1.41 times as high",
+        "It is the same",
+        "It is twice as high"
+      ],
+      "answer": "C",
+      "explanation": "v = √(2GM/R), where M and R are the mass and radius of the Earth. The mass of the rocket does not appear, so the escape velocity is the same.",
+      "diagram": true
+    },
+    {
+      "id": "145",
+      "source": "852edf44-eeae-4022-b268-f1e9c8a4c618",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows satellite P orbiting the Earth. P is 7.00 × 10⁶ m from the centre of the Earth.\n\nWhat is the orbital period of P?\n[T = 2π√(r³/GM); G = 6.67 × 10⁻¹¹ N m² kg⁻²; mass of the Earth = 5.97 × 10²⁴ kg]",
+      "choices": [
+        "9.28 × 10² s",
+        "7.54 × 10³ s",
+        "8.64 × 10⁴ s",
+        "5.83 × 10³ s"
+      ],
+      "answer": "D",
+      "explanation": "T = 2π√((7.00 × 10⁶)³/(6.67 × 10⁻¹¹ × 5.97 × 10²⁴)) = 5.83 × 10³ s, about 97 minutes.",
+      "diagram": true
+    },
+    {
+      "id": "146",
+      "source": "060f87b5-a776-40b2-9c66-2dd56365400d",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows a geostationary communication satellite orbiting the Earth. Its orbital radius is 4.22 × 10⁷ m and its period is 8.64 × 10⁴ s.\n\nWhat is the linear speed of the satellite?",
+      "choices": [
+        "7.91 × 10³ m s⁻¹",
+        "4.88 × 10² m s⁻¹",
+        "3.07 × 10³ m s⁻¹",
+        "1.53 × 10³ m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "v = 2πr/T = (2π × 4.22 × 10⁷)/(8.64 × 10⁴) = 3.07 × 10³ m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "147",
+      "source": "060f87b5-a776-40b2-9c66-2dd56365400d",
+      "topic": "3.3 Man-made Satellites",
+      "question": "The diagram shows a geostationary communication satellite orbiting the Earth.\n\nAbove which part of the Earth must its orbit lie?",
+      "choices": [
+        "The South Pole",
+        "The North Pole",
+        "The Tropic of Cancer",
+        "The Equator"
+      ],
+      "answer": "D",
+      "explanation": "A geostationary satellite stays above one place only if it orbits in the plane of the Equator, turning with the Earth once every 24 hours.",
+      "diagram": true
     }
   ]
 }
