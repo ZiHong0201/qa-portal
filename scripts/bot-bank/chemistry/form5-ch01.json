@@ -2371,6 +2371,636 @@
       "answer": "C",
       "explanation": "Aluminium reacts quickly with oxygen to form a thin, hard, non-porous layer of aluminium oxide that seals the surface. Rust is porous and flakes off, so iron keeps corroding.",
       "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "1d538edb-4f76-4e6c-9b34-158734c8d51e",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "What is the oxidation number of chlorine in potassium chlorate(V), KClO₃?",
+      "choices": [
+        "−1",
+        "+5",
+        "+1",
+        "+7"
+      ],
+      "answer": "B",
+      "explanation": "K is +1 and three O atoms give −6. So +1 + Cl − 6 = 0, and Cl = +5.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "1d538edb-4f76-4e6c-9b34-158734c8d51e",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "In which compound does copper have an oxidation number of +1?",
+      "choices": [
+        "CuSO₄",
+        "CuCl₂",
+        "Cu₂O",
+        "CuO"
+      ],
+      "answer": "C",
+      "explanation": "In Cu₂O, oxygen is −2, so the two copper atoms share +2, which is +1 each. In the other compounds copper is +2.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "4060a87f-1006-4c75-8e8b-55b843480b92",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Manganese(IV) oxide reacts with concentrated hydrochloric acid.\nMnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O\nHow does the oxidation number of manganese change?",
+      "choices": [
+        "+4 to +2",
+        "+2 to +4",
+        "+2 to 0",
+        "+4 to 0"
+      ],
+      "answer": "A",
+      "explanation": "In MnO₂ manganese is +4, and in MnCl₂ it is +2. The oxidation number decreases, so MnO₂ is reduced and acts as the oxidising agent.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "5d430745-7c2b-43a5-b8d6-73d6f95112b5",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Hydrogen sulphide gas reacts with sulphur dioxide gas.\n2H₂S + SO₂ → 3S + 2H₂O\nWhich substance is the oxidising agent?",
+      "choices": [
+        "Sulphur",
+        "Water",
+        "Sulphur dioxide",
+        "Hydrogen sulphide"
+      ],
+      "answer": "C",
+      "explanation": "SO₂ loses oxygen and is reduced (sulphur +4 to 0), so it is the oxidising agent. H₂S loses hydrogen and is oxidised.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "ec2a8fc5-c97e-46ad-aaf3-80fa4abe774d",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Sulphur dioxide gas is bubbled through purple acidified potassium manganate(VII) solution. The solution turns colourless and sulphate ions are formed. What happens to the sulphur?",
+      "choices": [
+        "It is reduced from +6 to +4",
+        "It is oxidised from +2 to +4",
+        "It is reduced from +4 to −2",
+        "It is oxidised from +4 to +6"
+      ],
+      "answer": "D",
+      "explanation": "Sulphur is +4 in SO₂ and +6 in SO₄²⁻. Its oxidation number increases, so SO₂ is oxidised and acts as the reducing agent.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "ec2a8fc5-c97e-46ad-aaf3-80fa4abe774d",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The half-equations for the reaction between acidified potassium manganate(VII) solution and potassium iodide solution are:\nMnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O\n2I⁻ → I₂ + 2e⁻\nWhich is the overall ionic equation?",
+      "choices": [
+        "2MnO₄⁻ + 8H⁺ + 5I⁻ → 2Mn²⁺ + 4H₂O + 5I₂",
+        "5MnO₄⁻ + 40H⁺ + 4I⁻ → 5Mn²⁺ + 20H₂O + 2I₂",
+        "MnO₄⁻ + 8H⁺ + 2I⁻ → Mn²⁺ + 4H₂O + I₂",
+        "2MnO₄⁻ + 16H⁺ + 10I⁻ → 2Mn²⁺ + 8H₂O + 5I₂"
+      ],
+      "answer": "D",
+      "explanation": "The electrons must cancel: the first half-equation is multiplied by 2 and the second by 5, giving 10 electrons in each.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "c9b30490-45b3-49aa-8442-6357a328ff07",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Acidified potassium dichromate(VI) solution oxidises iron(II) ions.\nCr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O\nFe²⁺ → Fe³⁺ + e⁻\nHow many moles of Fe²⁺ ions are oxidised by 0.01 mol of Cr₂O₇²⁻ ions?",
+      "choices": [
+        "0.02 mol",
+        "0.01 mol",
+        "0.14 mol",
+        "0.06 mol"
+      ],
+      "answer": "D",
+      "explanation": "1 mol of Cr₂O₇²⁻ gains 6 mol of electrons, and each Fe²⁺ gives one. So 0.01 mol oxidises 0.06 mol of Fe²⁺.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "0d542b74-de5c-46a6-b555-0307df62e7fa",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "A student is told to use freshly prepared iron(II) sulphate solution in a redox experiment. Why should an old solution not be used?",
+      "choices": [
+        "The sulphate ions slowly turn into sulphur dioxide gas",
+        "The Fe²⁺ ions evaporate slowly together with the water",
+        "Oxygen in the air reduces some Fe²⁺ ions to iron atoms",
+        "Oxygen in the air oxidises some Fe²⁺ ions to Fe³⁺ ions"
+      ],
+      "answer": "D",
+      "explanation": "Iron(II) ions are easily oxidised by oxygen in the air, so an old solution contains some iron(III) ions.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "3cb03844-9724-4460-a189-b95bfa7d6a5e",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Bromine water is shaken with each substance below. Which one decolourises the bromine water?",
+      "choices": [
+        "Chlorine water",
+        "Iron(III) chloride solution",
+        "Acidified potassium manganate(VII) solution",
+        "Magnesium powder"
+      ],
+      "answer": "D",
+      "explanation": "Magnesium is a reducing agent. It gives electrons to brown bromine, Br₂, forming colourless bromide ions, Br⁻. The other three are oxidising agents.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "3cb03844-9724-4460-a189-b95bfa7d6a5e",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "X₂, Y₂ and Z₂ are three halogens.\n• X₂ is added to a solution of Y⁻ ions: Y₂ is formed.\n• Z₂ is added to a solution of Y⁻ ions: no reaction.\nWhich is the order of the halogens from the strongest to the weakest oxidising agent?",
+      "choices": [
+        "X₂, Z₂, Y₂",
+        "Z₂, Y₂, X₂",
+        "X₂, Y₂, Z₂",
+        "Y₂, X₂, Z₂"
+      ],
+      "answer": "C",
+      "explanation": "X₂ oxidises Y⁻, so X₂ is stronger than Y₂. Z₂ cannot oxidise Y⁻, so Z₂ is weaker than Y₂.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "d7c74f79-3f42-4abd-8c74-43a133b2a72f",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The diagram shows a copper strip in magnesium sulphate solution. The copper strip is replaced in turn with a strip of zinc, iron and lead.\n\nWhat is observed?",
+      "choices": [
+        "No change with any of the three metals",
+        "A grey solid forms on all three metals",
+        "The solution turns blue with lead only",
+        "A grey solid forms on the zinc strip only"
+      ],
+      "answer": "A",
+      "explanation": "Zinc, iron and lead are all less electropositive than magnesium, so none of them can displace magnesium from its solution.",
+      "diagram": true
+    },
+    {
+      "id": "170",
+      "source": "be5b801f-e7cb-46d7-a068-fe20cc973689",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "6.5 g of zinc powder reacts completely with excess copper(II) sulphate solution.\nZn + Cu²⁺ → Zn²⁺ + Cu\nWhat mass of copper is formed? [Relative atomic mass: Zn = 65, Cu = 64]",
+      "choices": [
+        "3.2 g",
+        "12.8 g",
+        "6.5 g",
+        "6.4 g"
+      ],
+      "answer": "D",
+      "explanation": "Moles of Zn = 6.5 ÷ 65 = 0.1 mol. This gives 0.1 mol of Cu, with a mass of 0.1 × 64 = 6.4 g.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "13d6dc6d-4788-45d1-981a-e7cc0aa1a543",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Methane burns completely in air.\nCH₄ + 2O₂ → CO₂ + 2H₂O\nHow does the oxidation number of carbon change?",
+      "choices": [
+        "0 to +4",
+        "−4 to 0",
+        "−4 to +4",
+        "+4 to −4"
+      ],
+      "answer": "C",
+      "explanation": "In CH₄ hydrogen is +1, so carbon is −4. In CO₂ oxygen is −2, so carbon is +4. Carbon is oxidised.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "4060a87f-1006-4c75-8e8b-55b843480b92",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "Chlorine reacts with cold sodium hydroxide solution.\nCl₂ + 2NaOH → NaCl + NaClO + H₂O\nWhich statement about chlorine is correct?",
+      "choices": [
+        "It is both oxidised and reduced",
+        "It is neither oxidised nor reduced",
+        "It is oxidised but not reduced",
+        "It is reduced but not oxidised"
+      ],
+      "answer": "A",
+      "explanation": "Chlorine changes from 0 to −1 in NaCl (reduced) and from 0 to +1 in NaClO (oxidised).",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "535db709-a864-4798-ae47-4e7d61eda2d0",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The diagram shows the apparatus set-up to study the transfer of electrons at a distance. The galvanometer needle is deflected towards electrode Y.\n\nWhich change makes the needle deflect to the opposite side?",
+      "choices": [
+        "Using more solution P and solution Q",
+        "Using larger carbon electrodes",
+        "Using platinum electrodes instead of carbon",
+        "Exchanging solution P with solution Q"
+      ],
+      "answer": "D",
+      "explanation": "When the solutions are exchanged, the oxidation and reduction change sides, so electrons flow the other way through the wire.",
+      "diagram": true
+    },
+    {
+      "id": "174",
+      "source": "535db709-a864-4798-ae47-4e7d61eda2d0",
+      "topic": "1.1 Oxidation and Reduction",
+      "question": "The diagram shows the apparatus set-up to study the transfer of electrons at a distance. The experiment is repeated with potassium iodide as solution P and potassium bromide as solution Q.\n\nWhat happens to the galvanometer needle, and why?",
+      "choices": [
+        "It deflects to X, as iodide ions accept electrons",
+        "It stays at zero, as neither solution contains any ions",
+        "It stays at zero, as there is no oxidising agent to accept electrons",
+        "It deflects to Y, as bromide ions accept electrons"
+      ],
+      "answer": "C",
+      "explanation": "Iodide and bromide ions can only give away electrons. With no substance to accept electrons, no current flows.",
+      "diagram": true
+    },
+    {
+      "id": "175",
+      "source": "17424413-488f-47e8-b0ae-96e8af766830",
+      "topic": "1.2 Standard Electrode Potential",
+      "question": "The standard electrode potential, E°, of the hydrogen half-cell is 0.00 V. What is the reason for this value?",
+      "choices": [
+        "It is chosen as the reference for all other half-cells",
+        "Hydrogen ions cannot gain electrons at 25 °C",
+        "Hydrogen gas does not take part in any redox reaction",
+        "Platinum prevents all reactions in the half-cell"
+      ],
+      "answer": "A",
+      "explanation": "The potential of a single half-cell cannot be measured by itself. The standard hydrogen electrode is given the value 0.00 V and others are compared with it.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "2e9e41b4-7aaa-4377-aa4f-9fa029a0dcdc",
+      "topic": "1.2 Standard Electrode Potential",
+      "question": "Standard electrode potentials, E°:\nZn²⁺/Zn = −0.76 V; Cu²⁺/Cu = +0.34 V; Fe³⁺/Fe²⁺ = +0.77 V; Ag⁺/Ag = +0.80 V\nA copper strip is placed in iron(III) chloride solution. What happens?",
+      "choices": [
+        "Copper reduces Fe³⁺ ions to Fe²⁺ ions",
+        "Copper oxidises Fe³⁺ ions to iron atoms",
+        "Copper(II) ions are reduced to copper atoms",
+        "No reaction happens, as copper is a weak metal"
+      ],
+      "answer": "A",
+      "explanation": "E° of Fe³⁺/Fe²⁺ is more positive than that of Cu²⁺/Cu, so Fe³⁺ gains electrons from copper: 2Fe³⁺ + Cu → 2Fe²⁺ + Cu²⁺.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "d3216efd-edbb-490f-9eae-9c47f8adbc7d",
+      "topic": "1.2 Standard Electrode Potential",
+      "question": "Metal M displaces iron from iron(II) sulphate solution but cannot displace zinc from zinc sulphate solution.\n[E° Zn²⁺/Zn = −0.76 V; E° Fe²⁺/Fe = −0.44 V]\nWhich could be the E° value of M²⁺/M?",
+      "choices": [
+        "−0.60 V",
+        "+0.60 V",
+        "−0.90 V",
+        "−0.30 V"
+      ],
+      "answer": "A",
+      "explanation": "M is a stronger reducing agent than iron but weaker than zinc, so its E° value lies between −0.76 V and −0.44 V.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "04d9bd8e-b286-413c-9604-b8c370e01fb5",
+      "topic": "1.2 Standard Electrode Potential",
+      "question": "Four metals are placed in dilute hydrochloric acid.\n[E° Zn²⁺/Zn = −0.76 V; E° Fe²⁺/Fe = −0.44 V; E° Sn²⁺/Sn = −0.14 V; E° Cu²⁺/Cu = +0.34 V; E° H⁺/H₂ = 0.00 V]\nWhich metal does NOT produce hydrogen gas?",
+      "choices": [
+        "Zinc",
+        "Tin",
+        "Iron",
+        "Copper"
+      ],
+      "answer": "D",
+      "explanation": "Only metals with E° more negative than 0.00 V can give electrons to H⁺ ions. E° of copper is positive, so it does not react.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "490926f5-ccbf-4905-8092-ff59e0a42d85",
+      "topic": "1.3 Voltaic Cell",
+      "question": "The cell notation of a voltaic cell is Al(s) | Al³⁺(aq) || Cu²⁺(aq) | Cu(s).\n[E° Al³⁺/Al = −1.66 V; E° Cu²⁺/Cu = +0.34 V]\nWhat is E°cell?",
+      "choices": [
+        "−1.32 V",
+        "+1.32 V",
+        "+4.34 V",
+        "+2.00 V"
+      ],
+      "answer": "D",
+      "explanation": "E°cell = E°cathode − E°anode = (+0.34) − (−1.66) = +2.00 V. The E° values are not multiplied by the number of moles.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "b260d7df-81ca-4357-9ce0-5f05525de29d",
+      "topic": "1.3 Voltaic Cell",
+      "question": "In a Daniell cell, zinc is the negative terminal: Zn → Zn²⁺ + 2e⁻. While the cell is used, 0.02 mol of electrons flow through the wire. What is the decrease in mass of the zinc electrode? [Relative atomic mass: Zn = 65]",
+      "choices": [
+        "1.30 g",
+        "0.33 g",
+        "2.60 g",
+        "0.65 g"
+      ],
+      "answer": "D",
+      "explanation": "2 mol of electrons come from 1 mol of zinc, so 0.01 mol of zinc dissolves. Mass = 0.01 × 65 = 0.65 g.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "03d208fa-9908-458c-aabf-c42c62839697",
+      "topic": "1.3 Voltaic Cell",
+      "question": "A voltaic cell made of two half-cells joined by a salt bridge gives a reading of 1.10 V. The salt bridge is then taken out. What happens to the voltmeter reading?",
+      "choices": [
+        "It stays at 1.10 V, as the wire is still joined",
+        "It falls to 0 V, as the circuit is broken",
+        "It becomes −1.10 V, as the electrons turn back",
+        "It rises, as the resistance becomes smaller"
+      ],
+      "answer": "B",
+      "explanation": "The salt bridge lets ions move between the two solutions. Without it the circuit is not complete.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "9358db59-bb70-43a6-a037-ea96104bbaa9",
+      "topic": "1.3 Voltaic Cell",
+      "question": "The diagram shows a chemical cell. Metal L is magnesium (the negative terminal) and metal P is copper (the positive terminal).\n\nWhat is observed at metal P?",
+      "choices": [
+        "Bubbles of a colourless gas are released",
+        "The metal dissolves and becomes thinner",
+        "A brown layer of copper is deposited",
+        "The solution around the metal turns blue"
+      ],
+      "answer": "A",
+      "explanation": "Electrons flow from magnesium to copper. At the copper surface, hydrogen ions from water gain these electrons: 2H⁺ + 2e⁻ → H₂. There are no Cu²⁺ ions in the solution.",
+      "diagram": true
+    },
+    {
+      "id": "183",
+      "source": "b279bd8c-49fc-4220-a90e-03e976f6cea7",
+      "topic": "1.3 Voltaic Cell",
+      "question": "A voltaic cell is made from a Zn²⁺/Zn half-cell and a Br₂/Br⁻ half-cell with a platinum electrode.\n[E° Zn²⁺/Zn = −0.76 V; E° Br₂/Br⁻ = +1.07 V]\nWhich is correct?",
+      "choices": [
+        "Zinc is the positive terminal; E°cell = +0.31 V",
+        "Zinc is the negative terminal; E°cell = +1.83 V",
+        "Zinc is the positive terminal; E°cell = +1.83 V",
+        "Zinc is the negative terminal; E°cell = +0.31 V"
+      ],
+      "answer": "B",
+      "explanation": "The half-cell with the more negative E° is the negative terminal. E°cell = (+1.07) − (−0.76) = +1.83 V.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "d3216efd-edbb-490f-9eae-9c47f8adbc7d",
+      "topic": "1.3 Voltaic Cell",
+      "question": "Standard electrode potentials, E°:\nZn²⁺/Zn = −0.76 V; Fe²⁺/Fe = −0.44 V; Ni²⁺/Ni = −0.25 V; Pb²⁺/Pb = −0.13 V; Cu²⁺/Cu = +0.34 V\nWhich pair of half-cells gives a cell voltage of 0.47 V?",
+      "choices": [
+        "Lead and copper",
+        "Nickel and copper",
+        "Iron and nickel",
+        "Zinc and lead"
+      ],
+      "answer": "A",
+      "explanation": "Lead and copper: (+0.34) − (−0.13) = 0.47 V. The others give 0.63 V, 0.19 V and 0.59 V.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "9edce82e-e291-4075-94c8-92ff80128631",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "Concentrated potassium iodide solution is electrolysed using carbon electrodes. What is seen in the solution around the anode (the electrode joined to the positive terminal)?",
+      "choices": [
+        "A shiny grey solid is deposited",
+        "The colourless solution turns blue",
+        "A greenish-yellow gas is released",
+        "The colourless solution turns brown"
+      ],
+      "answer": "D",
+      "explanation": "Iodide ions are discharged because of their high concentration: 2I⁻ → I₂ + 2e⁻. Iodine gives the solution a brown colour.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "9edce82e-e291-4075-94c8-92ff80128631",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "Hydrochloric acid is electrolysed using carbon electrodes. A 0.0001 mol dm⁻³ solution gives oxygen at the anode, but a 2.0 mol dm⁻³ solution gives chlorine. Which factor causes this difference?",
+      "choices": [
+        "The number of batteries joined to the cell",
+        "The concentration of the ions in the electrolyte",
+        "The type of electrode used in the cell",
+        "The E° values of the ions in the electrolyte"
+      ],
+      "answer": "B",
+      "explanation": "When the chloride ions are much more concentrated, they are discharged instead of the hydroxide ions. The electrodes and the E° values have not changed.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "1a1ec00c-06d2-4b43-ba4e-7c8142f57d05",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "The diagram shows two electrolysis set-ups. In Set II, the silver plate is joined to the positive terminal, the iron key to the negative terminal, and solution Y is silver nitrate solution. After some time, the mass of the silver plate has decreased by 1.08 g.\n\nWhat is the increase in mass of the iron key?",
+      "choices": [
+        "0.28 g",
+        "1.08 g",
+        "0.54 g",
+        "2.16 g"
+      ],
+      "answer": "B",
+      "explanation": "At the anode Ag → Ag⁺ + e⁻ and at the cathode Ag⁺ + e⁻ → Ag. The same number of electrons is used, so the mass gained equals the mass lost.",
+      "diagram": true
+    },
+    {
+      "id": "188",
+      "source": "1a1ec00c-06d2-4b43-ba4e-7c8142f57d05",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "The diagram shows two electrolysis set-ups. In Set I, the copper plate is joined to the positive terminal and solution X is copper(II) sulphate solution. The connections to the battery are then reversed, so the copper plate is joined to the negative terminal.\n\nWhich half-equation represents the reaction at the copper plate now?",
+      "choices": [
+        "Cu²⁺ + 2e⁻ → Cu",
+        "2H⁺ + 2e⁻ → H₂",
+        "Cu → Cu²⁺ + 2e⁻",
+        "4OH⁻ → O₂ + 2H₂O + 4e⁻"
+      ],
+      "answer": "A",
+      "explanation": "After reversing, the copper plate is joined to the negative terminal and becomes the cathode, so Cu²⁺ ions are discharged there.",
+      "diagram": true
+    },
+    {
+      "id": "189",
+      "source": "9edce82e-e291-4075-94c8-92ff80128631",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "A student wants to obtain sodium metal by electrolysis, but only hydrogen gas forms at the cathode when sodium chloride solution is used. What should the student use as the electrolyte?",
+      "choices": [
+        "Solid sodium chloride",
+        "Saturated sodium chloride solution",
+        "Sodium hydroxide solution",
+        "Molten sodium chloride"
+      ],
+      "answer": "D",
+      "explanation": "Molten sodium chloride has no water, so Na⁺ is the only positive ion present: Na⁺ + e⁻ → Na. The solid has no freely moving ions.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "0c428510-be31-4aa9-a7d3-49cb0030975a",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "Molten lead(II) bromide is electrolysed using carbon electrodes. Which particles carry the electric charge through the connecting wires and through the molten compound?",
+      "choices": [
+        "Wires: electrons; molten compound: ions",
+        "Wires: electrons; molten compound: electrons",
+        "Wires: ions; molten compound: electrons",
+        "Wires: ions; molten compound: ions"
+      ],
+      "answer": "A",
+      "explanation": "Metals conduct by free-moving electrons. An electrolyte conducts by free-moving ions, here Pb²⁺ and Br⁻.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "17167d47-c49d-4c94-8380-49a54c54f53e",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "The same quantity of electrons, 0.06 mol, passes through silver nitrate solution and copper(II) sulphate solution.\nAg⁺ + e⁻ → Ag\nCu²⁺ + 2e⁻ → Cu\nWhat is the ratio of moles of silver to moles of copper deposited?",
+      "choices": [
+        "2 : 1",
+        "3 : 1",
+        "1 : 2",
+        "1 : 1"
+      ],
+      "answer": "A",
+      "explanation": "0.06 mol of electrons deposits 0.06 mol of silver, but only 0.03 mol of copper, so the ratio is 2 : 1.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "84e61c7d-e1d6-4a3e-826e-82eb1f11991a",
+      "topic": "1.4 Electrolytic Cell",
+      "question": "Impure copper is purified by electrolysis with the impure copper as the anode. After some time, the anode has lost 10.0 g and the cathode has gained 9.6 g of pure copper. What explains the difference of 0.4 g?",
+      "choices": [
+        "Sulphate ions have been deposited on the cathode",
+        "Copper(II) ions were discharged at the anode",
+        "Impurities have fallen from the anode",
+        "Copper atoms have changed into gas"
+      ],
+      "answer": "C",
+      "explanation": "Only copper is deposited at the cathode. The insoluble impurities fall from the anode and collect below it.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "b4d71630-5bc8-4923-b7b9-d02a49324d58",
+      "topic": "1.5 Extraction of Metal from Its Ore",
+      "question": "Why can gold be obtained without using a chemical reduction process?",
+      "choices": [
+        "Its melting point is low, so it flows out of its ore",
+        "Its oxide is reduced by oxygen in the air",
+        "It is very unreactive and is found as the free metal",
+        "It is very reactive and breaks down in sunlight"
+      ],
+      "answer": "C",
+      "explanation": "Very unreactive metals such as gold do not easily form compounds, so they are found in the ground as elements.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "b4d71630-5bc8-4923-b7b9-d02a49324d58",
+      "topic": "1.5 Extraction of Metal from Its Ore",
+      "question": "Tin is extracted by heating its oxide with carbon.\nSnO₂ + C → Sn + CO₂\nHow do the oxidation numbers of tin and carbon change?",
+      "choices": [
+        "Tin: +4 to 0; carbon: 0 to −4",
+        "Tin: 0 to +4; carbon: +4 to 0",
+        "Tin: +2 to 0; carbon: 0 to +2",
+        "Tin: +4 to 0; carbon: 0 to +4"
+      ],
+      "answer": "D",
+      "explanation": "Tin(IV) oxide is reduced to tin (+4 to 0). Carbon is oxidised to carbon dioxide (0 to +4), so carbon is the reducing agent.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "597e3509-93bf-4e53-9854-abb98765013b",
+      "topic": "1.5 Extraction of Metal from Its Ore",
+      "question": "In the extraction of aluminium, aluminium ions are discharged at the cathode.\nAl³⁺ + 3e⁻ → Al\nHow many moles of electrons are needed to produce 2.7 g of aluminium? [Relative atomic mass: Al = 27]",
+      "choices": [
+        "0.90 mol",
+        "0.10 mol",
+        "0.30 mol",
+        "0.033 mol"
+      ],
+      "answer": "C",
+      "explanation": "Moles of Al = 2.7 ÷ 27 = 0.10 mol. Each mole needs 3 mol of electrons, so 0.30 mol is needed.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "b4d71630-5bc8-4923-b7b9-d02a49324d58",
+      "topic": "1.5 Extraction of Metal from Its Ore",
+      "question": "Hot air is blown into the lower part of a blast furnace. What is the main purpose of the hot air?",
+      "choices": [
+        "To oxidise the molten iron into iron ore",
+        "To turn limestone into calcium metal",
+        "To burn coke, giving heat and carbon dioxide",
+        "To cool the molten slag so that it hardens"
+      ],
+      "answer": "C",
+      "explanation": "Oxygen in the hot air reacts with coke: C + O₂ → CO₂. This gives out a lot of heat, and the carbon dioxide then forms carbon monoxide.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "b4d71630-5bc8-4923-b7b9-d02a49324d58",
+      "topic": "1.5 Extraction of Metal from Its Ore",
+      "question": "Carbon powder is heated with the oxides of three metals.\n• Oxide of P: burns brightly\n• Oxide of Q: glows faintly\n• Oxide of R: no change\nWhich metal must be extracted by electrolysis?",
+      "choices": [
+        "P",
+        "R",
+        "P and Q",
+        "Q"
+      ],
+      "answer": "B",
+      "explanation": "Carbon cannot remove oxygen from the oxide of R, so R is more reactive than carbon. It must be extracted by electrolysis.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "085b37c2-505e-4f8f-923b-196638d83f8a",
+      "topic": "1.6 Rusting",
+      "question": "Iron rusts in stages: Fe → Fe(OH)₂ → Fe₂O₃·xH₂O. How does the oxidation number of iron change?",
+      "choices": [
+        "0 → +2 → +3",
+        "+2 → +3 → 0",
+        "0 → +1 → +3",
+        "0 → +3 → +2"
+      ],
+      "answer": "A",
+      "explanation": "Iron is 0 as the element, +2 in iron(II) hydroxide and +3 in hydrated iron(III) oxide. Iron is oxidised in each stage.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "f37f825d-0c41-4a02-908b-dd74d261ad94",
+      "topic": "1.6 Rusting",
+      "question": "The diagram shows an iron nail coiled with metal Q in a hot agar mixture. A student uses this set-up to study how different metals affect the rusting of iron.\n\nWhich test tube should be added as a control?",
+      "choices": [
+        "An iron nail coiled with iron wire in dry air",
+        "An iron nail without a metal coil in the same mixture",
+        "An iron nail coiled with metal Q in plain water",
+        "A coil of metal Q without a nail in the same mixture"
+      ],
+      "answer": "B",
+      "explanation": "The control must be the same in every way except for the metal in contact with the nail, so that its effect on rusting can be compared.",
+      "diagram": true
+    },
+    {
+      "id": "200",
+      "source": "085b37c2-505e-4f8f-923b-196638d83f8a",
+      "topic": "1.6 Rusting",
+      "question": "Blocks of zinc are fixed to the hull of a steel ship to stop the hull from rusting. Why must the blocks be replaced from time to time?",
+      "choices": [
+        "Zinc is oxidised to Zn²⁺ ions and is used up",
+        "Zinc turns into rust that covers the hull",
+        "Zinc absorbs salt and becomes too heavy",
+        "Zinc is reduced and becomes a layer of iron"
+      ],
+      "answer": "A",
+      "explanation": "Zinc gives up electrons more easily than iron: Zn → Zn²⁺ + 2e⁻. It corrodes in place of the iron until none is left.",
+      "diagram": false
     }
   ]
 }
