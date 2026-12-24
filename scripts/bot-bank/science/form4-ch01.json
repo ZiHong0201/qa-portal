@@ -471,7 +471,7 @@
       "id": "32",
       "source": "6319eacd-3d51-426e-9991-8d7bfc0a841d",
       "topic": "1.3 Fire Extinguishers",
-      "question": "The diagram shows a burning wooden chair.\n\nWhich type of fire is this?",
+      "question": "The diagram shows a burning wooden chair.\n\nWhich type of fire is this?\n\n(Use the letter printed in the diagram. It may not match the letter of the choice.)",
       "choices": [
         "Class B",
         "Class D",
@@ -555,6 +555,1491 @@
       ],
       "answer": "A",
       "explanation": "An ABC extinguisher can be used on most fires but not on fires involving metals. Burning metals need a dry powder extinguisher.",
+      "diagram": false
+    },
+    {
+      "id": "38",
+      "source": "324d27b2-f3a0-412f-8fa2-59def3f3eeb5",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a student who has spilled a chemical down the front of his body.\n\nThe liquid could also splash upwards. Which personal protective equipment that he is not wearing would protect his eyes?",
+      "choices": [
+        "Closed shoes",
+        "Gloves",
+        "Goggles",
+        "Face mask"
+      ],
+      "answer": "C",
+      "explanation": "The student's eyes are uncovered. Goggles protect the eyes from splashes of hazardous chemicals.",
+      "diagram": true
+    },
+    {
+      "id": "39",
+      "source": "324d27b2-f3a0-412f-8fa2-59def3f3eeb5",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a student who has spilled a chemical down the front of his body.\n\nWhat is the function of the personal protective equipment that he is wearing?",
+      "choices": [
+        "To protect his clothes from damage",
+        "To protect his feet from spills",
+        "To protect his eyes from splashes",
+        "To stop him from inhaling vapour"
+      ],
+      "answer": "A",
+      "explanation": "He is wearing a lab coat, which protects the clothes from damage by chemicals.",
+      "diagram": true
+    },
+    {
+      "id": "40",
+      "source": "24402c00-d3af-423a-b513-045da95b52f6",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a student heating a mixture.\n\nWhich two items should she put on to protect her eyes and her hands?",
+      "choices": [
+        "Face mask and lab coat",
+        "Goggles and gloves",
+        "Lab coat and gloves",
+        "Goggles and closed shoes"
+      ],
+      "answer": "B",
+      "explanation": "Her eyes and hands are not covered. Goggles protect the eyes and rubber gloves protect the hands.",
+      "diagram": true
+    },
+    {
+      "id": "41",
+      "source": "24402c00-d3af-423a-b513-045da95b52f6",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a student heating a mixture that gives off vapour.\n\nWhy is the position of her face dangerous?",
+      "choices": [
+        "She blocks the light that reaches the flask",
+        "She stops the burner from getting oxygen",
+        "She cools the mixture with her breath",
+        "She can easily inhale the vapour from the flask"
+      ],
+      "answer": "D",
+      "explanation": "Her face is just above the mouth of the flask, so harmful vapour can enter her nose and mouth.",
+      "diagram": true
+    },
+    {
+      "id": "42",
+      "source": "24402c00-d3af-423a-b513-045da95b52f6",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a student heating a mixture. She is wearing her ordinary clothes.\n\nWhich personal protective equipment would keep her clothes from being damaged by splashes?",
+      "choices": [
+        "Goggles",
+        "Face mask",
+        "Lab coat",
+        "Closed shoes"
+      ],
+      "answer": "C",
+      "explanation": "A lab coat is worn over the clothes to protect them from chemical splashes, and it is easily removed in an emergency.",
+      "diagram": true
+    },
+    {
+      "id": "43",
+      "source": "93d53959-c173-4111-9e06-f9a38ac2d192",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a piece of equipment in the science laboratory.\n\nWhich activity does NOT need to be carried out in this equipment?",
+      "choices": [
+        "Pouring liquid bromine into a flask",
+        "Using concentrated ammonia solution",
+        "Dissolving table salt in distilled water",
+        "Heating iodine crystals to form vapour"
+      ],
+      "answer": "C",
+      "explanation": "This is a fume chamber. Salt and water give off no harmful vapour, but bromine, iodine vapour and ammonia are harmful when inhaled.",
+      "diagram": true
+    },
+    {
+      "id": "44",
+      "source": "93d53959-c173-4111-9e06-f9a38ac2d192",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a piece of equipment in the science laboratory.\n\nHow does its purpose differ from that of a laminar flow cabinet?",
+      "choices": [
+        "It rinses chemicals off the body, while the cabinet rinses chemicals out of the eyes",
+        "It protects the user from harmful vapour, while the cabinet protects cultures from contamination",
+        "It protects cultures from contamination, while the cabinet protects the user from harmful vapour",
+        "It stores biological waste, while the cabinet destroys the microorganisms in the waste"
+      ],
+      "answer": "B",
+      "explanation": "This is a fume chamber, used for volatile, poisonous or pungent substances. A laminar flow cabinet avoids contamination in microbiological work.",
+      "diagram": true
+    },
+    {
+      "id": "45",
+      "source": "899acbb0-ac8e-4e24-84c8-3b48257dc8d5",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a piece of equipment in the science laboratory.\n\nThe following are four substances.\nI Liquid bromine\nII Distilled water\nIII Concentrated ammonia solution\nIV Sodium chloride solution\n\nWhich of them should be handled in this equipment?",
+      "choices": [
+        "I and III only",
+        "III and IV only",
+        "I and II only",
+        "II and IV only"
+      ],
+      "answer": "A",
+      "explanation": "Bromine and concentrated ammonia are volatile and give off harmful, pungent vapour, so they are used in a fume chamber. Water and salt solution are harmless.",
+      "diagram": true
+    },
+    {
+      "id": "46",
+      "source": "899acbb0-ac8e-4e24-84c8-3b48257dc8d5",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a piece of equipment in the science laboratory.\n\nA student wants to transfer a bacterial culture in it. Why is it not the most suitable equipment?",
+      "choices": [
+        "It is too cold for the bacteria in the culture to stay alive",
+        "It sprays water that will wash the culture away",
+        "It is not designed to keep the culture free from contamination",
+        "It heats the culture until all the bacteria are killed"
+      ],
+      "answer": "C",
+      "explanation": "This is a fume chamber, which removes harmful vapour. Microbiological work is done in a laminar flow cabinet to avoid contamination.",
+      "diagram": true
+    },
+    {
+      "id": "47",
+      "source": "18fd5325-d74f-4144-a11c-5a3aa49fe320",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The diagram shows a fire that broke out in a laboratory.\n\nWhich personal protective equipment has been left on the bench instead of being worn?",
+      "choices": [
+        "Gloves",
+        "Lab coat",
+        "Goggles",
+        "Face mask"
+      ],
+      "answer": "C",
+      "explanation": "A pair of goggles is lying on the bench. Goggles only protect the eyes when they are worn.",
+      "diagram": true
+    },
+    {
+      "id": "48",
+      "source": "24402c00-d3af-423a-b513-045da95b52f6",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "For which activity is a face mask most necessary?",
+      "choices": [
+        "Reading the volume of distilled water",
+        "Measuring the length of a metal rod",
+        "Grinding a dry solid into fine dust",
+        "Weighing a block of wood on a balance"
+      ],
+      "answer": "C",
+      "explanation": "Grinding produces fine dust. A face mask protects the nose and mouth from dust and from pungent, volatile chemicals.",
+      "diagram": false
+    },
+    {
+      "id": "49",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "Which personal protective equipment is correctly matched with what it protects?",
+      "choices": [
+        "Closed shoes – hands and arms",
+        "Goggles – nose and mouth",
+        "Face mask – nose and mouth",
+        "Lab coat – eyes and face"
+      ],
+      "answer": "C",
+      "explanation": "A face mask protects the nose and mouth. Goggles protect the eyes, a lab coat protects the clothes and closed shoes protect the feet.",
+      "diagram": false
+    },
+    {
+      "id": "50",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "Which statement about personal protective equipment is WRONG?",
+      "choices": [
+        "Rubber gloves protect the hands from hazardous chemicals",
+        "Goggles prevent the wearer from inhaling volatile chemicals",
+        "Closed shoes protect the feet from glass splinters",
+        "A lab coat can be removed easily in an emergency"
+      ],
+      "answer": "B",
+      "explanation": "Goggles protect the eyes. A face mask is what protects the wearer from inhaling volatile chemicals.",
+      "diagram": false
+    },
+    {
+      "id": "51",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The following are steps for washing hands after an experiment.\nI Rinse the hands with enough water\nII Wet the hands with water\nIII Dry the hands with a paper towel\nIV Rub soap on the fingers, under the nails and up to the wrists\n\nWhat is the correct order?",
+      "choices": [
+        "I, III, IV, II",
+        "II, I, IV, III",
+        "II, IV, I, III",
+        "IV, III, II, I"
+      ],
+      "answer": "C",
+      "explanation": "Wet the hands, rub on soap, rinse the soap off and then dry the hands.",
+      "diagram": false
+    },
+    {
+      "id": "52",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "After washing and drying her hands, a student uses the paper towel to turn off the tap. Why?",
+      "choices": [
+        "To make the water stop flowing more quickly",
+        "To clean the tap so that it does not become rusty",
+        "To keep the paper towel wet for the next student",
+        "To avoid touching the dirty tap with her clean hands"
+      ],
+      "answer": "D",
+      "explanation": "The tap was touched with dirty hands. Using the paper towel keeps her clean hands from being contaminated again.",
+      "diagram": false
+    },
+    {
+      "id": "53",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "A student who wears contact lenses gets a chemical in her eye. Why should she remove the contact lens while using the eyewash station?",
+      "choices": [
+        "So that she can see where the water comes from",
+        "So that the lens can be used again after the accident",
+        "So that the lens does not block the drain of the station",
+        "So that water can rinse the whole surface of the eye"
+      ],
+      "answer": "D",
+      "explanation": "A contact lens can trap the chemical against the eye. Removing it lets clean water reach the whole eye.",
+      "diagram": false
+    },
+    {
+      "id": "54",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "While using an eyewash station, a student opens his eyes wide and moves his eyeballs left, right, up and down. What is the purpose of this action?",
+      "choices": [
+        "To warm the water before it enters the eyes",
+        "To let the water wash every part of the eyes",
+        "To stop tears from flowing out of the eyes",
+        "To test whether his eyesight is still normal"
+      ],
+      "answer": "B",
+      "explanation": "Moving the eyeballs lets clean water reach all parts of the eyes, so that the chemical is completely rinsed out.",
+      "diagram": false
+    },
+    {
+      "id": "55",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "A chemical splashes into a student's eye. About how long should the eye be rinsed at the eyewash station if necessary?",
+      "choices": [
+        "15 minutes",
+        "1 minute",
+        "15 seconds",
+        "5 hours"
+      ],
+      "answer": "A",
+      "explanation": "The eye is rinsed with clean flowing water for about 15 minutes so that all the chemical is removed.",
+      "diagram": false
+    },
+    {
+      "id": "56",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The water in an eyewash station should be between 15 °C and 37 °C. The table shows the water temperature at four stations.\nStation P: 6 °C\nStation Q: 26 °C\nStation R: 45 °C\nStation S: 60 °C\n\nWhich station is safe to use?",
+      "choices": [
+        "Station Q",
+        "Station S",
+        "Station P",
+        "Station R"
+      ],
+      "answer": "A",
+      "explanation": "Only 26 °C lies between 15 °C and 37 °C. Water that is too cold or too hot can hurt the eyes.",
+      "diagram": false
+    },
+    {
+      "id": "57",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "A student has rinsed his eye at the eyewash station after an acid splash. What should he do next?",
+      "choices": [
+        "See a doctor for further treatment",
+        "Rub the eye until it feels normal",
+        "Put his contact lenses back on at once",
+        "Return to the bench and finish the experiment"
+      ],
+      "answer": "A",
+      "explanation": "The eye may still be injured, so he should be treated by a doctor. Rubbing can cause more damage.",
+      "diagram": false
+    },
+    {
+      "id": "58",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The following are steps for using a safety shower.\nI Put on a clean, dry lab coat and shoes\nII Go to the safety shower immediately\nIII Rinse the affected parts with plenty of water\nIV Pull the lever downwards\n\nWhat is the correct order?",
+      "choices": [
+        "III, II, IV, I",
+        "II, IV, III, I",
+        "IV, II, I, III",
+        "II, I, IV, III"
+      ],
+      "answer": "B",
+      "explanation": "Go to the shower, pull the lever so that water flows, rinse with plenty of water and then change into clean, dry clothing.",
+      "diagram": false
+    },
+    {
+      "id": "59",
+      "source": "324d27b2-f3a0-412f-8fa2-59def3f3eeb5",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "A student gets a small cut on her finger from a broken test tube. She decides not to tell anyone because the cut is small. Why is her decision wrong?",
+      "choices": [
+        "A small cut must first be treated in the fume chamber",
+        "Only the student who broke the test tube can treat the cut",
+        "Small cuts must be reported only if the student is absent",
+        "Every injury in the laboratory must be reported to the teacher"
+      ],
+      "answer": "D",
+      "explanation": "Every accident or injury in the laboratory, however small, must be reported to the teacher immediately.",
+      "diagram": false
+    },
+    {
+      "id": "60",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "Which list contains only personal protective equipment that is worn by a student?",
+      "choices": [
+        "Goggles, gloves and lab coat",
+        "Goggles, safety shower and gloves",
+        "Eyewash station, closed shoes and gloves",
+        "Fume chamber, face mask and lab coat"
+      ],
+      "answer": "A",
+      "explanation": "Goggles, gloves and lab coats are worn. Safety showers, fume chambers and eyewash stations are equipment provided in the laboratory.",
+      "diagram": false
+    },
+    {
+      "id": "61",
+      "source": "26db9fa8-a464-4a73-b314-18e0b242618a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The following are four activities.\nP Growing bacteria on nutrient agar\nQ Heating iodine crystals\nR Transferring fungi to a new Petri dish\nS Preparing chlorine gas\n\nWhich activities should be carried out in a laminar flow cabinet?",
+      "choices": [
+        "R and S",
+        "Q and S",
+        "P and Q",
+        "P and R"
+      ],
+      "answer": "D",
+      "explanation": "P and R are microbiological activities, which must be free from contamination. Q and S give off harmful gas or vapour and need a fume chamber.",
+      "diagram": false
+    },
+    {
+      "id": "62",
+      "source": "6837bd8d-b0d2-421d-a9fe-9e4e74f4b26e",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "Why are iodine crystals heated in a fume chamber and not on an open bench?",
+      "choices": [
+        "So that iodine crystals are not contaminated by microorganisms",
+        "So that iodine vapour becomes a neutral substance",
+        "So that iodine vapour does not pollute the air in the laboratory",
+        "So that iodine crystals do not turn into iodine vapour"
+      ],
+      "answer": "C",
+      "explanation": "Iodine vapour is harmful when inhaled. The fume chamber draws the vapour away from the laboratory air.",
+      "diagram": false
+    },
+    {
+      "id": "63",
+      "source": "24402c00-d3af-423a-b513-045da95b52f6",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "Haziq heats salt water to find its boiling point. Why is a face mask NOT essential for this experiment?",
+      "choices": [
+        "The heated salt water cannot splash out of the beaker",
+        "The heated salt water kills the germs in the air",
+        "The heated salt water gives off no harmful vapour",
+        "The heated salt water is colder than his body"
+      ],
+      "answer": "C",
+      "explanation": "Only water vapour is given off, which is not poisonous or pungent. He still needs goggles because hot liquid can splash.",
+      "diagram": false
+    },
+    {
+      "id": "64",
+      "source": "324d27b2-f3a0-412f-8fa2-59def3f3eeb5",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "A student places pieces of rubber, cotton, wool and paper over dry tissue. She puts the same volume of coloured water on each piece and records how long it takes to wet the tissue.\n\nWhat is the manipulated variable?",
+      "choices": [
+        "Volume of coloured water",
+        "Type of material",
+        "Colour of the water",
+        "Time taken to wet the tissue"
+      ],
+      "answer": "B",
+      "explanation": "She changes the type of material. The volume of water is kept the same and the time taken is the responding variable.",
+      "diagram": false
+    },
+    {
+      "id": "65",
+      "source": "324d27b2-f3a0-412f-8fa2-59def3f3eeb5",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The table shows the time taken for a liquid to pass through four materials.\nMaterial W: 4 s\nMaterial X: 12 s\nMaterial Y: 30 s\nMaterial Z: the liquid did not pass through after 1 hour\n\nWhich material is best for making laboratory gloves?",
+      "choices": [
+        "Material X",
+        "Material W",
+        "Material Z",
+        "Material Y"
+      ],
+      "answer": "C",
+      "explanation": "Gloves must keep chemicals away from the skin. The liquid did not pass through material Z, so it gives the best protection.",
+      "diagram": false
+    },
+    {
+      "id": "66",
+      "source": "324d27b2-f3a0-412f-8fa2-59def3f3eeb5",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "During an experiment with acid, a student pushes his goggles up onto his forehead because they feel uncomfortable. What is the danger?",
+      "choices": [
+        "His nose is more likely to inhale acid vapour",
+        "His eyes are no longer protected from splashes",
+        "His goggles will be corroded by the air",
+        "His hair can no longer be protected from fire"
+      ],
+      "answer": "B",
+      "explanation": "Goggles protect the eyes only when they cover the eyes, so they must stay on throughout the experiment.",
+      "diagram": false
+    },
+    {
+      "id": "67",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "The table shows the injuries recorded in a school laboratory in one year.\nEyes: 3 cases\nHands: 12 cases\nFeet: 1 case\nBreathing in vapour: 4 cases\n\nWhich personal protective equipment would prevent the largest number of these injuries?",
+      "choices": [
+        "Gloves",
+        "Face mask",
+        "Closed shoes",
+        "Goggles"
+      ],
+      "answer": "A",
+      "explanation": "Hand injuries are the most common (12 cases), and gloves protect the hands.",
+      "diagram": false
+    },
+    {
+      "id": "68",
+      "source": "61fff278-eac3-4fdb-8b4e-76ffb403ae5a",
+      "topic": "1.1 Personal Protective Equipment",
+      "question": "A teacher checks 40 students at the laboratory door. 34 of them are wearing closed shoes and the rest are wearing slippers. What percentage of the students must not be allowed to enter?",
+      "choices": [
+        "15%",
+        "85%",
+        "34%",
+        "6%"
+      ],
+      "answer": "A",
+      "explanation": "40 − 34 = 6 students are wearing slippers. 6 ÷ 40 × 100% = 15%.",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "b2f35a94-a8a9-4ff7-ba29-0b0a73726293",
+      "topic": "1.2 Disposal of Waste",
+      "question": "The diagram shows a dead rat used in an experiment.\n\nIt is wrapped in tissue paper before it is put into a biohazard plastic bag. Why is tissue paper used?",
+      "choices": [
+        "To keep the body warm until it is disposed of",
+        "To absorb liquid that comes out of the body",
+        "To change the body into non-sharp solid waste",
+        "To kill all the bacteria inside the body"
+      ],
+      "answer": "B",
+      "explanation": "Tissue paper is an absorbent material. It soaks up blood and body fluids so that they do not leak out.",
+      "diagram": true
+    },
+    {
+      "id": "70",
+      "source": "b2f35a94-a8a9-4ff7-ba29-0b0a73726293",
+      "topic": "1.2 Disposal of Waste",
+      "question": "The diagram shows a dead rat used in an experiment.\n\nWhich other waste belongs to the same category of biological waste?",
+      "choices": [
+        "A used scalpel blade",
+        "A used culture medium",
+        "A tube of blood serum",
+        "A dissected frog's heart"
+      ],
+      "answer": "D",
+      "explanation": "A dead rat is in Category C, carcasses and organs. A frog's heart is an organ, so it belongs to the same category.",
+      "diagram": true
+    },
+    {
+      "id": "71",
+      "source": "acaf3a70-8e2a-4acb-8244-816f71c79e39",
+      "topic": "1.2 Disposal of Waste",
+      "question": "The following are steps for disposing of a rabbit carcass.\nI Freeze it\nII Wrap it in tissue paper\nIII Send it for disposal\nIV Pack it in a biohazard plastic bag\n\nWhat is the correct order?",
+      "choices": [
+        "I, II, III, IV",
+        "II, IV, I, III",
+        "IV, II, III, I",
+        "II, I, III, IV"
+      ],
+      "answer": "B",
+      "explanation": "The carcass is wrapped in absorbent material, packed in a biohazard plastic bag and frozen before it is sent for disposal.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "acaf3a70-8e2a-4acb-8244-816f71c79e39",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Why are used needles put into a special hard container and not into a plastic bag?",
+      "choices": [
+        "Needles can melt the bag when they are warm",
+        "Needles can pierce the bag and injure someone",
+        "Needles can make the bag too heavy to lift",
+        "Needles can react with the plastic of the bag"
+      ],
+      "answer": "B",
+      "explanation": "Sharp waste can cut through plastic and injure the people who handle it, so it goes into a sharps container.",
+      "diagram": false
+    },
+    {
+      "id": "74",
+      "source": "2eaf9bd2-9113-4e4c-a09b-43ce9acfdbff",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Which two categories of biological waste are autoclaved under the Standard Operating Procedure?",
+      "choices": [
+        "Sharp equipment and carcasses",
+        "Non-sharp solids and carcasses",
+        "Sharp equipment and liquids",
+        "Non-sharp solids and liquids"
+      ],
+      "answer": "D",
+      "explanation": "Non-sharp solids (Category B) and liquids (Category D) are autoclaved. Sharp equipment is not autoclaved and carcasses are frozen.",
+      "diagram": false
+    },
+    {
+      "id": "75",
+      "source": "acaf3a70-8e2a-4acb-8244-816f71c79e39",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Which of the following does NOT belong with the other three when biological waste is separated into categories?",
+      "choices": [
+        "Culture medium",
+        "Used gloves",
+        "Used tissue",
+        "Blood serum"
+      ],
+      "answer": "D",
+      "explanation": "Serum is liquid waste (Category D). Tissue, culture medium and gloves are listed as non-sharp solids (Category B).",
+      "diagram": false
+    },
+    {
+      "id": "76",
+      "source": "2eaf9bd2-9113-4e4c-a09b-43ce9acfdbff",
+      "topic": "1.2 Disposal of Waste",
+      "question": "After studying a blood sample, a student pours the blood straight into the sink. What mistake did the student make?",
+      "choices": [
+        "The blood was not frozen in a biohazard bag first",
+        "The blood was not put into a sharps container first",
+        "The blood was not decontaminated in an autoclave first",
+        "The blood was not wrapped in tissue paper first"
+      ],
+      "answer": "C",
+      "explanation": "Blood may contain harmful microorganisms. It must be autoclaved before it goes into the sink or toilet.",
+      "diagram": false
+    },
+    {
+      "id": "77",
+      "source": "acaf3a70-8e2a-4acb-8244-816f71c79e39",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Used culture media are placed in a leak-proof bag before they are autoclaved. Why must the bag be leak-proof?",
+      "choices": [
+        "To make the culture medium grow faster",
+        "To make the bag easier to recycle later",
+        "To prevent microorganisms from escaping",
+        "To prevent the steam from cooling down"
+      ],
+      "answer": "C",
+      "explanation": "Culture media contain living microorganisms. A leak-proof bag stops them from escaping and spreading.",
+      "diagram": false
+    },
+    {
+      "id": "78",
+      "source": "acaf3a70-8e2a-4acb-8244-816f71c79e39",
+      "topic": "1.2 Disposal of Waste",
+      "question": "A laboratory assistant autoclaves used gloves at 121 °C and 15 psi, but stops the autoclave after 5 minutes. What is wrong?",
+      "choices": [
+        "The temperature is too low",
+        "The gloves should be frozen",
+        "The pressure is too high",
+        "The time is too short"
+      ],
+      "answer": "D",
+      "explanation": "The autoclave must run for 20 minutes at 121 °C and 15 psi. After only 5 minutes some microorganisms may still be alive.",
+      "diagram": false
+    },
+    {
+      "id": "79",
+      "source": "acaf3a70-8e2a-4acb-8244-816f71c79e39",
+      "topic": "1.2 Disposal of Waste",
+      "question": "What should be done first when managing several kinds of biological waste after an activity?",
+      "choices": [
+        "Mix the waste together in one large bag",
+        "Freeze all the waste in the same container",
+        "Separate the waste according to its category",
+        "Pour all the waste into the laboratory sink"
+      ],
+      "answer": "C",
+      "explanation": "Waste must be separated correctly at the source because each category is managed in a different way.",
+      "diagram": false
+    },
+    {
+      "id": "80",
+      "source": "acaf3a70-8e2a-4acb-8244-816f71c79e39",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Biohazard bins are kept in a cool place while waiting for centralised disposal. What is the benefit of the low temperature?",
+      "choices": [
+        "It speeds up the growth of bacteria",
+        "It turns the waste into a harmless gas",
+        "It makes the waste neutral in pH",
+        "It slows down the decay of the waste"
+      ],
+      "answer": "D",
+      "explanation": "Microorganisms grow slowly at low temperatures, so the waste decays more slowly.",
+      "diagram": false
+    },
+    {
+      "id": "81",
+      "source": "077d567e-6d50-4198-bfab-53eb0a6d937a",
+      "topic": "1.2 Disposal of Waste",
+      "question": "The table shows the pH of four non-toxic waste solutions of low concentration.\nP: pH 3\nQ: pH 6\nR: pH 8\nS: pH 12\n\nWhich solutions can be poured into the sink?",
+      "choices": [
+        "P and S",
+        "Q and R",
+        "P and Q",
+        "R and S"
+      ],
+      "answer": "B",
+      "explanation": "The pH must not be lower than 5 or higher than 9. Only Q (pH 6) and R (pH 8) are in the safe range.",
+      "diagram": false
+    },
+    {
+      "id": "82",
+      "source": "24cad8af-d8cf-460e-8c53-6263f45ce11e",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Asri wants to pour hydrochloric acid of pH 3 into the sink, but Selvi stops him. Why is Selvi correct?",
+      "choices": [
+        "The acid is a type of organic solvent",
+        "The pH of the acid is lower than 5",
+        "The acid is a type of biological waste",
+        "The pH of the acid is higher than 9"
+      ],
+      "answer": "B",
+      "explanation": "Substances with a pH lower than 5 must not go into the sink because they are corrosive and harm the environment.",
+      "diagram": false
+    },
+    {
+      "id": "83",
+      "source": "24cad8af-d8cf-460e-8c53-6263f45ce11e",
+      "topic": "1.2 Disposal of Waste",
+      "question": "A student dips pH paper into a harmless salt solution before throwing the solution away. What is the purpose of this step?",
+      "choices": [
+        "To change the solution into a neutral one",
+        "To measure the volume of the solution left",
+        "To check whether the solution can go into the sink",
+        "To kill the microorganisms in the solution"
+      ],
+      "answer": "C",
+      "explanation": "pH paper shows the pH of the waste. If the pH is between 5 and 9 and the waste is not hazardous, it can go into the sink.",
+      "diagram": false
+    },
+    {
+      "id": "84",
+      "source": "d525d93e-40d3-47d2-9833-9e2fc0cdbe0e",
+      "topic": "1.2 Disposal of Waste",
+      "question": "A waste solution has a pH of 7 but contains a mercury compound. Can it be poured into the sink?",
+      "choices": [
+        "Yes, because mercury dissolves in tap water",
+        "No, because its pH is too high for the sink",
+        "Yes, because its pH is exactly neutral",
+        "No, because it contains a toxic heavy metal"
+      ],
+      "answer": "D",
+      "explanation": "A neutral pH alone is not enough. Heavy metals such as mercury are toxic, so the solution must not go into the sink.",
+      "diagram": false
+    },
+    {
+      "id": "85",
+      "source": "77d08e14-55a6-4c29-8b04-2358a4ada7bb",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Which waste is correctly matched with the reason why it cannot be poured into the sink?",
+      "choices": [
+        "Distilled water – it blocks the drainage pipes",
+        "Radioactive waste – it gives out harmful radiation",
+        "Grease – it has a pH value that is lower than 5",
+        "Solid waste – it evaporates and forms a poisonous gas"
+      ],
+      "answer": "B",
+      "explanation": "Radioactive waste gives out radiation that harms living things. Solid waste blocks pipes, grease does not dissolve in water, and distilled water can go into the sink.",
+      "diagram": false
+    },
+    {
+      "id": "86",
+      "source": "52c2dde4-bf12-4af9-9fbd-a1453f24cd5b",
+      "topic": "1.2 Disposal of Waste",
+      "question": "The sink in a school laboratory is often blocked. Which waste is the most likely cause?",
+      "choices": [
+        "Dilute sugar solution",
+        "Used filter paper and sand",
+        "Dilute salt solution",
+        "Distilled water"
+      ],
+      "answer": "B",
+      "explanation": "Solid waste does not dissolve in water, so it collects in the pipe and blocks it. The solutions flow away easily.",
+      "diagram": false
+    },
+    {
+      "id": "87",
+      "source": "077d567e-6d50-4198-bfab-53eb0a6d937a",
+      "topic": "1.2 Disposal of Waste",
+      "question": "A factory lets its waste flow into a river. The pH of the river water is 6.9 before the factory and 3.4 just after the factory.\n\nWhat can be concluded?",
+      "choices": [
+        "The waste is neutral",
+        "The waste is acidic",
+        "The waste is pure water",
+        "The waste is alkaline"
+      ],
+      "answer": "B",
+      "explanation": "The pH fell from 6.9 to 3.4. A lower pH means the water has become more acidic, so the waste is acidic.",
+      "diagram": false
+    },
+    {
+      "id": "88",
+      "source": "d525d93e-40d3-47d2-9833-9e2fc0cdbe0e",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Which parts of the body can be attacked by mercury poisoning?",
+      "choices": [
+        "The hair and the teeth only",
+        "The bones and the fingernails only",
+        "The outer layer of the skin only",
+        "The nervous system and the kidneys"
+      ],
+      "answer": "D",
+      "explanation": "Mercury can attack the nervous system, digestive tract, reproductive system and kidneys.",
+      "diagram": false
+    },
+    {
+      "id": "89",
+      "source": "d525d93e-40d3-47d2-9833-9e2fc0cdbe0e",
+      "topic": "1.2 Disposal of Waste",
+      "question": "A student wants to pick up drops of spilled mercury with his bare fingers. Why is this dangerous?",
+      "choices": [
+        "Mercury can freeze the skin at once",
+        "Mercury can give an electric shock",
+        "Mercury can be absorbed through the skin",
+        "Mercury can set fire to the skin"
+      ],
+      "answer": "C",
+      "explanation": "Mercury poisoning can happen when mercury is touched and absorbed through the skin.",
+      "diagram": false
+    },
+    {
+      "id": "90",
+      "source": "d525d93e-40d3-47d2-9833-9e2fc0cdbe0e",
+      "topic": "1.2 Disposal of Waste",
+      "question": "A thermometer breaks and mercury spills. The teacher has been told, the area is restricted and sulphur powder has been sprinkled on the mercury. What should be done next?",
+      "choices": [
+        "Let the students return to the area",
+        "Pour hot water over the mercury",
+        "Sweep the mercury into the sink",
+        "Call the Fire and Rescue Department"
+      ],
+      "answer": "D",
+      "explanation": "After sulphur powder is sprinkled on the mercury, the Fire and Rescue Department is called to deal with the spill.",
+      "diagram": false
+    },
+    {
+      "id": "91",
+      "source": "d525d93e-40d3-47d2-9833-9e2fc0cdbe0e",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Why is sulphur powder suitable for treating a mercury spill?",
+      "choices": [
+        "It turns mercury back into part of the thermometer",
+        "It cools mercury until it becomes a harmless gas",
+        "It reacts with mercury to form a less harmful compound",
+        "It dissolves mercury to form a safe drinking solution"
+      ],
+      "answer": "C",
+      "explanation": "Sulphur combines with mercury to form a more stable, less toxic compound that is easier to collect.",
+      "diagram": false
+    },
+    {
+      "id": "92",
+      "source": "77d08e14-55a6-4c29-8b04-2358a4ada7bb",
+      "topic": "1.2 Disposal of Waste",
+      "question": "The following are steps for managing a chemical spill.\nI Stop the spill from spreading by using sand\nII Inform the teacher\nIII Scoop up the spill and dispose of it safely\nIV Make the area a restricted zone\n\nWhat is the correct order?",
+      "choices": [
+        "II, III, IV, I",
+        "IV, III, I, II",
+        "II, IV, I, III",
+        "I, III, II, IV"
+      ],
+      "answer": "C",
+      "explanation": "Inform the teacher, restrict the area, stop the spill from spreading with sand, then scoop it up and dispose of it safely.",
+      "diagram": false
+    },
+    {
+      "id": "93",
+      "source": "77d08e14-55a6-4c29-8b04-2358a4ada7bb",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Why is the area around a chemical spill made a restricted zone?",
+      "choices": [
+        "To allow the chemical to spread out evenly",
+        "To give the chemical more time to evaporate",
+        "To let the student finish the experiment alone",
+        "To keep other people from touching the chemical"
+      ],
+      "answer": "D",
+      "explanation": "Closing off the area keeps other people away from the hazardous chemical until it has been cleaned up.",
+      "diagram": false
+    },
+    {
+      "id": "94",
+      "source": "77d08e14-55a6-4c29-8b04-2358a4ada7bb",
+      "topic": "1.2 Disposal of Waste",
+      "question": "A chemical spills on the bench. Mira wipes it up at once with her bare hands. What should she have done first?",
+      "choices": [
+        "Poured more of the chemical on the bench",
+        "Opened a new bottle of the same chemical",
+        "Washed the bench with a strong acid",
+        "Informed the teacher or laboratory assistant"
+      ],
+      "answer": "D",
+      "explanation": "The teacher or laboratory assistant must be told immediately. A spill must never be touched with bare hands.",
+      "diagram": false
+    },
+    {
+      "id": "95",
+      "source": "77d08e14-55a6-4c29-8b04-2358a4ada7bb",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Two students chase each other in the laboratory and knock over a bottle of alkali. What is the main cause of this accident?",
+      "choices": [
+        "Carelessness of the students",
+        "Shortage of water in the laboratory",
+        "Low concentration of the alkali",
+        "Faulty wiring in the laboratory"
+      ],
+      "answer": "A",
+      "explanation": "Playing in the laboratory is careless behaviour. Accidents also happen because of negligence or a lack of skill or knowledge.",
+      "diagram": false
+    },
+    {
+      "id": "96",
+      "source": "77d08e14-55a6-4c29-8b04-2358a4ada7bb",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Sand has been used to surround a spill of a toxic chemical and is now soaked with it. How should the sand be managed?",
+      "choices": [
+        "Washed into the laboratory sink with tap water",
+        "Scooped up and disposed of as hazardous waste",
+        "Dried with a fan and returned to its bucket",
+        "Spread over the soil in the school garden"
+      ],
+      "answer": "B",
+      "explanation": "The sand now contains the toxic chemical. Washing it away or reusing it would spread the chemical to the environment.",
+      "diagram": false
+    },
+    {
+      "id": "97",
+      "source": "077d567e-6d50-4198-bfab-53eb0a6d937a",
+      "topic": "1.2 Disposal of Waste",
+      "question": "The table shows the wastes from an experiment.\nSodium chloride solution: 200 cm³\nConcentrated sulphuric acid: 50 cm³\nDistilled water: 150 cm³\nUsed oil: 80 cm³\n\nWhat total volume of waste can be poured into the sink?",
+      "choices": [
+        "430 cm³",
+        "350 cm³",
+        "480 cm³",
+        "200 cm³"
+      ],
+      "answer": "B",
+      "explanation": "Only the sodium chloride solution and distilled water can go into the sink: 200 + 150 = 350 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "98",
+      "source": "acaf3a70-8e2a-4acb-8244-816f71c79e39",
+      "topic": "1.2 Disposal of Waste",
+      "question": "A student throws a Petri dish with living bacteria into an ordinary dustbin. What is the main danger?",
+      "choices": [
+        "The bacteria can explode when they are warm",
+        "The bacteria can make the dustbin radioactive",
+        "The bacteria can spread and cause disease",
+        "The bacteria can change into heavy metals"
+      ],
+      "answer": "C",
+      "explanation": "The waste has not been decontaminated, so harmful bacteria can spread to people and the environment.",
+      "diagram": false
+    },
+    {
+      "id": "99",
+      "source": "077d567e-6d50-4198-bfab-53eb0a6d937a",
+      "topic": "1.2 Disposal of Waste",
+      "question": "What can happen if a volatile, flammable liquid is poured into the laboratory sink?",
+      "choices": [
+        "Its vapour can be inhaled or catch fire",
+        "It can change into a harmless solid",
+        "It can make the water in the sink sterile",
+        "Its vapour can make the pipes freeze"
+      ],
+      "answer": "A",
+      "explanation": "A volatile liquid evaporates easily. The vapour coming from the drain can be inhaled and can catch fire.",
+      "diagram": false
+    },
+    {
+      "id": "100",
+      "source": "d525d93e-40d3-47d2-9833-9e2fc0cdbe0e",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Why must leftover pieces of sodium metal not be thrown into a wet sink?",
+      "choices": [
+        "Sodium makes the water radioactive",
+        "Sodium floats and blocks the tap",
+        "Sodium reacts vigorously with water",
+        "Sodium turns into biological waste"
+      ],
+      "answer": "C",
+      "explanation": "Sodium is a reactive metal. It reacts vigorously with water and can cause a fire or an explosion.",
+      "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "acaf3a70-8e2a-4acb-8244-816f71c79e39",
+      "topic": "1.2 Disposal of Waste",
+      "question": "A glass beaker breaks on the floor. What is the safest way to collect the glass splinters?",
+      "choices": [
+        "Pick them up quickly with bare fingers",
+        "Push them under the bench with a shoe",
+        "Wash them into the sink with tap water",
+        "Sweep them up with a brush and dustpan"
+      ],
+      "answer": "D",
+      "explanation": "Glass splinters cut the skin easily, so they are swept up and not touched. Solid waste must not go into the sink.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "077d567e-6d50-4198-bfab-53eb0a6d937a",
+      "topic": "1.2 Disposal of Waste",
+      "question": "Four trays, each with 20 seedlings, are watered with solutions of different pH for one week. The number of living seedlings is shown.\npH 2: 0\npH 6: 19\npH 7: 20\npH 12: 1\n\nWhat do the results show?",
+      "choices": [
+        "Only very high pH values harm living things",
+        "Seedlings grow best in strongly acidic solutions",
+        "Very low and very high pH values harm living things",
+        "The pH of a solution has no effect on seedlings"
+      ],
+      "answer": "C",
+      "explanation": "Nearly all the seedlings died at pH 2 and pH 12 but lived at pH 6 and pH 7. This is why strongly acidic or alkaline waste must not go into the sink.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "5b09b180-acfb-4893-9429-ec38cc3b0543",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a fire extinguisher.\n\nWhich classes of fire is it suitable for?",
+      "choices": [
+        "Class D and Class E",
+        "Class A and Class B",
+        "Class A and Class E",
+        "Class C and Class D"
+      ],
+      "answer": "B",
+      "explanation": "This is a foam extinguisher. It is used on flammable solids (Class A) and flammable liquids (Class B).",
+      "diagram": true
+    },
+    {
+      "id": "104",
+      "source": "5b09b180-acfb-4893-9429-ec38cc3b0543",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a fire extinguisher.\n\nWhere would it be most useful?",
+      "choices": [
+        "In a room full of computers",
+        "In a room with electrical switches",
+        "In a store for paint and varnish",
+        "In a store for sodium and magnesium"
+      ],
+      "answer": "C",
+      "explanation": "Paint and varnish are flammable liquids (Class B), which foam can put out. Foam is not used on electrical or metal fires.",
+      "diagram": true
+    },
+    {
+      "id": "105",
+      "source": "a9c4d334-4b2c-40ab-bd35-3cc590148b42",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a fire extinguisher.\n\nWhy must it not be used on burning cooking oil?",
+      "choices": [
+        "It makes the oil conduct electricity",
+        "It turns the oil into a metal",
+        "It makes the burning oil spread",
+        "It gives the oil more oxygen gas"
+      ],
+      "answer": "C",
+      "explanation": "This is a water extinguisher. Oil floats on water, so water spreads the burning oil and the fire becomes bigger.",
+      "diagram": true
+    },
+    {
+      "id": "106",
+      "source": "a9c4d334-4b2c-40ab-bd35-3cc590148b42",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a fire extinguisher.\n\nWhich class of fire can it put out?",
+      "choices": [
+        "Class A and Class D",
+        "Class C and Class E",
+        "Class A only",
+        "Class B only"
+      ],
+      "answer": "C",
+      "explanation": "A water extinguisher is suitable only for Class A fires, which involve solids such as wood, paper and cloth.",
+      "diagram": true
+    },
+    {
+      "id": "107",
+      "source": "6319eacd-3d51-426e-9991-8d7bfc0a841d",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a burning wooden chair.\n\nWhich fire extinguisher is NOT listed as suitable for this class of fire?",
+      "choices": [
+        "Water",
+        "Dry powder",
+        "Foam",
+        "Carbon dioxide"
+      ],
+      "answer": "D",
+      "explanation": "This is a Class A fire. Water, foam and dry powder extinguishers are suitable. Carbon dioxide is used for Classes B, C, E and F.",
+      "diagram": true
+    },
+    {
+      "id": "108",
+      "source": "6319eacd-3d51-426e-9991-8d7bfc0a841d",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a burning wooden chair.\n\nFire needs fuel, oxygen and heat. What is the fuel in this fire?",
+      "choices": [
+        "The light from the flames",
+        "The wood of the chair",
+        "The air around the chair",
+        "The smoke above the chair"
+      ],
+      "answer": "B",
+      "explanation": "The fuel is the substance that burns, which is the wood. The air supplies the oxygen.",
+      "diagram": true
+    },
+    {
+      "id": "109",
+      "source": "18fd5325-d74f-4144-a11c-5a3aa49fe320",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a fire that broke out in a laboratory.\n\nIf the substance in the labelled flask starts to burn, which class of fire is it?\n\n(Use the letter printed in the diagram. It may not match the letter of the choice.)",
+      "choices": [
+        "Class C",
+        "Class B",
+        "Class A",
+        "Class D"
+      ],
+      "answer": "D",
+      "explanation": "The flask contains reactive metal. Fires that involve metals are Class D fires.",
+      "diagram": true
+    },
+    {
+      "id": "110",
+      "source": "18fd5325-d74f-4144-a11c-5a3aa49fe320",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The diagram shows a fire that broke out in a laboratory.\n\nWhich precaution would have made this situation less dangerous?",
+      "choices": [
+        "Adding water to the flask of metal before the work",
+        "Removing the safety poster from the wall",
+        "Placing more flasks of metal near the test tubes",
+        "Storing the flask of metal far from sources of fire"
+      ],
+      "answer": "D",
+      "explanation": "Reactive metal burns easily, so it should be kept far from sources of fire. Water must not be added because it reacts with the metal.",
+      "diagram": true
+    },
+    {
+      "id": "111",
+      "source": "89698e62-71d3-49fb-a9fe-da7cdb716dc1",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "What are the label colours of water, foam, carbon dioxide and dry powder fire extinguishers, in this order?",
+      "choices": [
+        "Cream, red, blue, black",
+        "Red, black, cream, blue",
+        "Red, cream, black, blue",
+        "Blue, cream, red, black"
+      ],
+      "answer": "C",
+      "explanation": "Water is red, foam is cream, carbon dioxide is black and dry powder is blue.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "cc720d7c-9957-4e02-8c0d-7ef1b2ab4928",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "Which type of fire extinguisher is listed as suitable for every class of fire from A to F?",
+      "choices": [
+        "Foam",
+        "Dry powder",
+        "Carbon dioxide",
+        "Water"
+      ],
+      "answer": "B",
+      "explanation": "Dry powder can be used on all types of fires. The other three are suitable only for certain classes.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "A gas cylinder in a kitchen leaks and the LPG catches fire. Which class of fire is this?",
+      "choices": [
+        "Class A",
+        "Class C",
+        "Class F",
+        "Class D"
+      ],
+      "answer": "B",
+      "explanation": "Class C fires involve gases such as LPG and LNG.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "Oil in a frying pan becomes too hot and catches fire. In the classification that has Classes A to F, which class is a fire involving fats and oils?",
+      "choices": [
+        "Class C",
+        "Class E",
+        "Class F",
+        "Class D"
+      ],
+      "answer": "C",
+      "explanation": "Fires that involve fats and oils are Class F fires. Dry powder or carbon dioxide is used, never water.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "Sparks from a faulty socket set an electric fan on fire. Which two types of fire extinguisher are suitable?",
+      "choices": [
+        "Foam and water",
+        "Dry powder and foam",
+        "Carbon dioxide and dry powder",
+        "Carbon dioxide and water"
+      ],
+      "answer": "C",
+      "explanation": "This is a Class E (electrical) fire. Carbon dioxide and dry powder are suitable. Water conducts electricity and can cause an electric shock.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "18fd5325-d74f-4144-a11c-5a3aa49fe320",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "A laboratory store keeps magnesium, sodium and potassium. What label colour should the fire extinguisher for this store have?",
+      "choices": [
+        "Cream",
+        "Red",
+        "Black",
+        "Blue"
+      ],
+      "answer": "D",
+      "explanation": "Metal fires (Class D) can be put out only with dry powder, which has a blue label.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "5b09b180-acfb-4893-9429-ec38cc3b0543",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The table shows whether fire extinguisher X is suitable for different fires.\nBurning wood: suitable\nBurning kerosene: suitable\nBurning sodium: not suitable\nBurning television: not suitable\n\nWhat is X?",
+      "choices": [
+        "Dry powder",
+        "Foam",
+        "Carbon dioxide",
+        "Water"
+      ],
+      "answer": "B",
+      "explanation": "Foam is suitable for Class A and Class B fires only. Water is not suitable for kerosene, and dry powder is suitable for all four.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "Fire extinguisher Y is suitable for Class B, C, E and F fires but not for Class A and D fires. What is Y?",
+      "choices": [
+        "Carbon dioxide",
+        "Foam",
+        "Dry powder",
+        "Water"
+      ],
+      "answer": "A",
+      "explanation": "Carbon dioxide is used on fires that involve liquids, gases, electrical appliances, and fats and oils.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "18fd5325-d74f-4144-a11c-5a3aa49fe320",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "A bottle of ethanol falls near a Bunsen burner and the liquid catches fire. Which class of fire is this?",
+      "choices": [
+        "Class A",
+        "Class E",
+        "Class B",
+        "Class C"
+      ],
+      "answer": "C",
+      "explanation": "Ethanol is a flammable liquid, so this is a Class B fire.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "d11e8be3-ea26-45a3-8a74-622ac5e937ee",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "For which fire is a fire blanket NOT suitable?",
+      "choices": [
+        "A small fire on a student's shirt",
+        "A small fire on a laboratory bench",
+        "A small fire in a waste paper basket",
+        "A large fire that has spread through a hall"
+      ],
+      "answer": "D",
+      "explanation": "A fire blanket can put out only small or moderate fires. For a large fire, people should leave and call the fire service.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "Which of the following is NOT an advantage of an ABC fire extinguisher?",
+      "choices": [
+        "It does not harm humans and animals",
+        "It is easy to maintain",
+        "It can put out fires caused by burning metals",
+        "It does not pollute the soil"
+      ],
+      "answer": "C",
+      "explanation": "An ABC fire extinguisher cannot be used on metal fires. The other three statements are its advantages.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "An ABC fire extinguisher must be maintained at least once a year. It was last maintained on 5 March 2026. When is the latest date for the next maintenance?",
+      "choices": [
+        "5 March 2027",
+        "5 March 2031",
+        "5 June 2026",
+        "5 September 2026"
+      ],
+      "answer": "A",
+      "explanation": "At least once a year means the next maintenance must be done within one year, by 5 March 2027.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "6319eacd-3d51-426e-9991-8d7bfc0a841d",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "A small fire has just started on the ground, and a student covers it with sand. How does the sand put out the fire?",
+      "choices": [
+        "It cuts off the supply of oxygen",
+        "It raises the temperature of the fire",
+        "It produces carbon dioxide gas",
+        "It adds more fuel to the fire"
+      ],
+      "answer": "A",
+      "explanation": "Sand covers the burning material so that oxygen cannot reach it. Sand is used on fires at an early stage.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "a9c4d334-4b2c-40ab-bd35-3cc590148b42",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The following are steps for using a fire extinguisher.\nI Squeeze the handle\nII Remove the safety pin\nIII Sweep the nozzle from side to side\nIV Aim the nozzle at the base of the fire\n\nWhat is the correct order?",
+      "choices": [
+        "I, II, IV, III",
+        "II, IV, I, III",
+        "IV, II, III, I",
+        "II, I, III, IV"
+      ],
+      "answer": "B",
+      "explanation": "Remove the pin, aim at the base of the fire, squeeze the handle and sweep the nozzle from side to side.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "a9c4d334-4b2c-40ab-bd35-3cc590148b42",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "Four students practise using a fire extinguisher. Their distances from the fire are shown.\nAina: 0.5 m\nBala: 2.2 m\nChong: 5.0 m\nDevi: 8.0 m\n\nWho is standing at the recommended distance?",
+      "choices": [
+        "Chong",
+        "Bala",
+        "Devi",
+        "Aina"
+      ],
+      "answer": "B",
+      "explanation": "The user should stand about 2.0 m to 2.5 m from the fire. Too close is dangerous, and too far means the contents may not reach the fire.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "5b09b180-acfb-4893-9429-ec38cc3b0543",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "Why is the nozzle of a fire extinguisher moved from side to side while spraying?",
+      "choices": [
+        "To stop the extinguisher from becoming empty",
+        "To cover the whole source of the fire evenly",
+        "To make the safety pin come out more easily",
+        "To push more air towards the burning material"
+      ],
+      "answer": "B",
+      "explanation": "Sweeping from side to side sprays the contents evenly over the entire source of the fire.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "5b09b180-acfb-4893-9429-ec38cc3b0543",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "A student aims a fire extinguisher at the top of the flames and the fire keeps burning. What is the reason?",
+      "choices": [
+        "The contents do not reach the material that is burning",
+        "The handle cannot be squeezed when aiming upwards",
+        "The contents become flammable above the flames",
+        "The flames at the top contain too much carbon dioxide"
+      ],
+      "answer": "A",
+      "explanation": "The nozzle must be aimed at the base of the fire, where the fuel is burning. Spraying the top of the flames does not cover the fuel.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "a9c4d334-4b2c-40ab-bd35-3cc590148b42",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "During a fire drill, a student squeezes the handle of a full fire extinguisher but nothing comes out. What did he most likely forget to do?",
+      "choices": [
+        "Read the expiry date",
+        "Check the label colour",
+        "Sweep the nozzle",
+        "Remove the safety pin"
+      ],
+      "answer": "D",
+      "explanation": "The safety pin locks the handle. It must be removed before the handle can be squeezed to release the contents.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "Which information does NOT need to be recorded in an audit of the fire extinguishers at a school?",
+      "choices": [
+        "The expiry date of each fire extinguisher",
+        "The location of each fire extinguisher",
+        "The names of the students in each class",
+        "The pressure reading of each fire extinguisher"
+      ],
+      "answer": "C",
+      "explanation": "An audit records the types, number, expiry dates, pressure readings and locations of the fire extinguishers.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "An audit is carried out on 10 March 2026. The records of four fire extinguishers are shown.\nP: pressure normal, expires 2 January 2026\nQ: pressure low, expires 5 August 2026\nR: pressure normal, expires 9 September 2026\nS: pressure low, expires 1 February 2026\n\nWhich fire extinguisher is ready to be used?",
+      "choices": [
+        "Q",
+        "P",
+        "R",
+        "S"
+      ],
+      "answer": "C",
+      "explanation": "R has normal pressure and has not expired. P and S have expired, and Q and S have low pressure.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "An audit finds 25 fire extinguishers in a school: 13 ABC, 5 foam, 3 water and 4 carbon dioxide. What percentage of them are foam fire extinguishers?",
+      "choices": [
+        "20%",
+        "5%",
+        "25%",
+        "52%"
+      ],
+      "answer": "A",
+      "explanation": "5 ÷ 25 × 100% = 20%. The ABC type makes up 52%.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "The pressure gauge of a fire extinguisher shows that the pressure is too low. What problem can this cause during a fire?",
+      "choices": [
+        "The safety pin will become impossible to find",
+        "The contents will change into another type",
+        "The label colour will no longer be correct",
+        "The contents cannot be sprayed out properly"
+      ],
+      "answer": "D",
+      "explanation": "Pressure pushes the contents out of the nozzle. If it is too low, the contents may not reach the fire.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "6319eacd-3d51-426e-9991-8d7bfc0a841d",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "An electric heater must be kept at least 1 metre away from flammable items. In which room is the heater placed safely?",
+      "choices": [
+        "0.5 m from the sofa",
+        "0.2 m from the curtain",
+        "0.8 m from the bed",
+        "1.5 m from the curtain"
+      ],
+      "answer": "D",
+      "explanation": "Only 1.5 m is more than the minimum distance of 1 metre from items that can catch fire.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "Many appliances are plugged into one socket through several extension plugs. Why is this a fire risk?",
+      "choices": [
+        "The appliances use less electricity",
+        "The plugs absorb oxygen from the air",
+        "The socket supplies too little current",
+        "The overloaded circuit can overheat"
+      ],
+      "answer": "D",
+      "explanation": "Overloading makes too much current flow, so the wires become hot and can start a fire.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "5b09b180-acfb-4893-9429-ec38cc3b0543",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "Where should a container of kerosene be stored at home?",
+      "choices": [
+        "Next to an electric heater to keep it warm",
+        "Far from fire sources and out of children's reach",
+        "On an open shelf in a young child's bedroom",
+        "Beside the gas stove so that it is easy to use"
+      ],
+      "answer": "B",
+      "explanation": "Kerosene is a flammable liquid. It must be kept far from sources of fire and away from children.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "A student makes a simple fire extinguisher by mixing vinegar with baking soda in a bottle. The gas produced puts out a candle flame. How does the gas do this?",
+      "choices": [
+        "It is oxygen, which makes the candle burn out more quickly",
+        "It is carbon dioxide, which keeps oxygen away from the flame",
+        "It is water vapour, which dissolves the wick of the candle",
+        "It is hydrogen, which cools the wax until it becomes solid"
+      ],
+      "answer": "B",
+      "explanation": "Vinegar reacts with baking soda to produce carbon dioxide. This gas does not support burning and keeps oxygen away from the flame.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "8bf82142-5115-46cf-886a-36ee589f3f14",
+      "topic": "1.3 Fire Extinguishers",
+      "question": "A student uses different masses of baking soda with the same volume of vinegar in a simple fire extinguisher. She measures the time taken to put out a candle flame.\n\nWhat is the responding variable?",
+      "choices": [
+        "Mass of baking soda in the bottle",
+        "Type of candle that is burning",
+        "Time taken to put out the flame",
+        "Volume of vinegar in the bottle"
+      ],
+      "answer": "C",
+      "explanation": "The responding variable is what is measured. The mass of baking soda is manipulated, and the volume of vinegar and type of candle are kept constant.",
       "diagram": false
     }
   ]
