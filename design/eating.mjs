@@ -6,6 +6,7 @@
 //   eating.gif, eating-rare.gif          all five pets, moving
 import fs from "node:fs";
 import sharp from "sharp";
+import { PETS } from "./pets.mjs";
 const D = "design/pixellab/", W = 64, raw = (width, height = width) => ({ raw: { width, height, channels: 4 } });
 export const foods = ["cookie", "watermelon", "croissant", "satay", "ais-kacang", "nasi-lemak"];
 const elements = ["earth", "water", "fire", "electricity", "gravity"];
@@ -103,11 +104,14 @@ const frames = {};
 fs.rmSync(`${D}eating`, { recursive: true, force: true });
 fs.mkdirSync(`${D}eating`);
 const strip = (all, name) => sharp({ create: { width: W * all.length, height: W, channels: 4, background: "#0000" } }).composite(all.map((input, i) => ({ input, left: i * W, top: 0 }))).png().toFile(`${D}eating/${name}.png`);
-for (const r of ["", "-rare"]) await Promise.all(elements.map(async (e) => {
+for (const r of ["", "-rare"]) await Promise.all(PETS.map(async ({ name: e, evolved }) => {
   const pet = await sharp(`${D}kids/${e}${r}.png`).ensureAlpha().raw().toBuffer();
   const eat = (file) => Promise.all(steps.map(([face]) => sharp(file).composite([{ input: `${D}faces/${e}${r}-${face}.png` }]).png().toBuffer()));
-  const [body, hat] = await Promise.all([eat(`${D}kids/${e}${r}.png`), eat(`${D}kids/${e}${r}-hat.png`)]);
-  await Promise.all([strip(body, e + r), strip(hat, e + r + "-hat")]);
+  const body = await eat(`${D}kids/${e}${r}.png`);
+  await strip(body, e + r);
+  // Evolved, it wears a hat as it is, and its paws are the ones it had when young.
+  if (evolved) return;
+  await strip(await eat(`${D}kids/${e}${r}-hat.png`), e + r + "-hat");
   for (const f of foods) {
     const food = await Promise.all(steps.map((_, i) => sharp({ create: { width: W, height: W, channels: 4, background: "#0000" } }).composite([
       { input: layers[f][i].layer, ...raw(W) },

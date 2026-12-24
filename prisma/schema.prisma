@@ -179,6 +179,7 @@ model User {
   createdPopupAds      PopupAd[]      @relation("PopupAdCreator")
 
   studyPet            StudyPet?            @relation("StudentStudyPet")
+  collectedPets       CollectedPet[]       @relation("StudentCollectedPets")
   recordingPurchases  RecordingPurchase[]  @relation("StudentRecordingPurchases")
   petPurchases        PetPurchase[]        @relation("StudentPetPurchases")
   // Staff only - keys for sending recordings in, and what they sent.
@@ -808,7 +809,35 @@ model StudyPet {
   // The last day it was given a snack: it is happy for the rest of that day.
   treatDay String?
 
+  // The animal in the egg, a key of SPECIES in src/lib/study-pet.ts. Null
+  // means the element's first, as for every pet from before there were more.
+  species   String?
+  // Set when it evolves, which spends the growth that took: from then on
+  // growth is what the next egg starts with. Picking that egg moves this pet
+  // to CollectedPet and starts the row again, days and streak kept.
+  evolvedAt DateTime?
+  // The CollectedPet shown around the portal. Null shows this one.
+  shownId   String?
+
   createdAt DateTime @default(now())
+}
+
+// A pet that has evolved and made way for another egg. The one still growing is
+// the student's StudyPet.
+model CollectedPet {
+  id String @id @default(cuid())
+
+  owner   User   @relation("StudentCollectedPets", fields: [ownerId], references: [id], onDelete: Cascade)
+  ownerId String
+
+  species   String
+  name      String
+  rare      Boolean   @default(false)
+  hatchedAt DateTime?
+  evolvedAt DateTime
+  createdAt DateTime  @default(now())
+
+  @@index([ownerId])
 }
 
 // A student spending points on their pet: a snack, or clothes or furniture for

@@ -1,6 +1,6 @@
 import { Prisma } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
-import { PET_COLLECTION_KEY } from "@/lib/pet-collection";
+import { PET_COLLECTION_KEY, parsePetCollection, type PetCollection } from "@/lib/pet-collection";
 import { dayKey } from "@/lib/check-in";
 import { getStudentBalance } from "@/lib/points";
 import {
@@ -21,10 +21,19 @@ export async function getPetPricing(): Promise<PetPricing> {
   return parsePetPricing(row?.value);
 }
 
-/** Whether students are shown evolving and collecting: see pet-collection.ts. */
-export async function getPetCollectionOn(): Promise<boolean> {
+/** Whether students can evolve and collect pets, and the growth that takes. */
+export async function getPetCollection(): Promise<PetCollection> {
   const row = await prisma.portalSetting.findUnique({ where: { key: PET_COLLECTION_KEY } });
-  return row?.value === "true";
+  return parsePetCollection(row?.value);
+}
+
+export async function savePetCollection(collection: PetCollection): Promise<void> {
+  const value = JSON.stringify(collection);
+  await prisma.portalSetting.upsert({
+    where: { key: PET_COLLECTION_KEY },
+    create: { key: PET_COLLECTION_KEY, value },
+    update: { value },
+  });
 }
 
 export async function savePetPricing(pricing: PetPricing): Promise<void> {
@@ -92,8 +101,13 @@ export async function buyForPet(
 
   try {
     await prisma.$transaction(async (tx) => {
-      const pet = await tx.studyPet.findUnique({ where: { ownerId: studentId }, select: { name: true } });
-      if (!pet?.name) throw new PetRefused("noPet");
+      const row = await tx.studyPet.findUnique({ where: { ownerId: studentId }, select: { name: true, shownId: true } });
+      // The one in the room, which is what gets fed, dressed and renamed.
+      const shown = row?.shownId
+        ? await tx.collectedPet.findFirst({ where: { id: row.shownId, ownerId: studentId }, select: { id: true, name: true } })
+        : null;
+      const name = shown?.name ?? row?.name;
+      if (!name) throw new PetRefused("noPet");
 
       await tx.petPurchase.create({
         data: { studentId, item, cost, day: today, keptItem: kept ? item : null, inUse: kept },
@@ -103,8 +117,9 @@ export async function buyForPet(
         if (eaten > SNACKS_A_DAY) throw new PetRefused("full");
         await tx.studyPet.update({ where: { ownerId: studentId }, data: { treatDay: today } });
       } else if (item === "rename") {
-        if (newName === pet.name) throw new PetRefused("sameName");
-        await tx.studyPet.update({ where: { ownerId: studentId }, data: { name: newName } });
+        if (newName === name) throw new PetRefused("sameName");
+        if (shown) await tx.collectedPet.update({ where: { id: shown.id }, data: { name: newName! } });
+        else await tx.studyPet.update({ where: { ownerId: studentId }, data: { name: newName } });
       } else {
         await takeOff(tx, studentId, item);
       }

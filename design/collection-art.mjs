@@ -55,8 +55,8 @@ if (process.argv.includes("--list")) {
   console.log(rows.map((j) => j.to).join("\n"));
 } else {
   const today = new Date().toDateString();
-  // Every pet picture written today counts, not only the ones listed here.
-  const made = ["kids", "evolved"].flatMap((d) => fs.readdirSync(D + d).map((f) => `${D}${d}/${f}`)).filter((f) => fs.statSync(f).mtime.toDateString() === today).length;
+  // The pictures PixelLab made today, not the free variations drawn from them.
+  const made = [...JOBS.filter((j) => j.to.startsWith("kids/") && has(j.to)).map((j) => path(j.to)), ...fs.readdirSync(D + "evolved").map((f) => `${D}evolved/${f}`)].filter((f) => fs.statSync(f).mtime.toDateString() === today).length;
   const next = JOBS.filter((j) => !has(j.to)).slice(0, Math.max(0, A_DAY - made));
   if (next.length === 0) console.log("Nothing to make today.");
   for (const j of next) {

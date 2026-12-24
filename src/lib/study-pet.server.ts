@@ -54,6 +54,9 @@ export async function recordCorrectAnswer(studentId: string, now: Date = new Dat
 
 export const PET_ROW_SELECT = {
   element: true,
+  species: true,
+  evolvedAt: true,
+  shownId: true,
   name: true,
   rare: true,
   growth: true,
@@ -65,9 +68,17 @@ export const PET_ROW_SELECT = {
   treatDay: true,
 } as const;
 
-/** The student's pet row, or null if they have never had one. */
-export async function getPetRow(studentId: string): Promise<(PetRow & { hatchedAt: Date | null }) | null> {
-  const [row, inUse] = await Promise.all([
+type StoredPet = PetRow & {
+  evolvedAt: Date | null;
+  hatchedAt: Date | null;
+  shownId: string | null;
+  /** The evolved pets that came before it, oldest first. */
+  collected: { id: string; species: string; name: string; rare: boolean }[];
+};
+
+/** The student's pet row and their collection, or null if they have never had one. */
+export async function getPetRow(studentId: string): Promise<StoredPet | null> {
+  const [row, inUse, collected] = await Promise.all([
     prisma.studyPet.findUnique({
       where: { ownerId: studentId },
       select: { ...PET_ROW_SELECT, hatchedAt: true },
@@ -76,8 +87,13 @@ export async function getPetRow(studentId: string): Promise<(PetRow & { hatchedA
       where: { studentId, keptItem: { not: null }, inUse: true },
       select: { item: true },
     }),
+    prisma.collectedPet.findMany({
+      where: { ownerId: studentId },
+      orderBy: { createdAt: "asc" },
+      select: { id: true, species: true, name: true, rare: true },
+    }),
   ]);
-  return row && { ...row, inUse: inUse.map((p) => p.item) };
+  return row && { ...row, inUse: inUse.map((p) => p.item), collected };
 }
 
 /** A fresh egg's rarity, rolled once when the row is first created. */

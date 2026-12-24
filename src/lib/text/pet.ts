@@ -3,9 +3,9 @@
 // secondary students, so its voice is a little dry rather than babyish.
 
 import { SNACKS_A_DAY, type ClothesKind, type PetItem } from "@/lib/pet-house";
-import { EVOLVE_GROWTH, PETS_IN_ALL, PETS_PER_ELEMENT } from "@/lib/pet-collection";
+import { PETS_IN_ALL, PETS_PER_ELEMENT, type PetNews } from "@/lib/pet-collection";
 import type { PetRefusal } from "@/lib/pet-house.server";
-import { DAILY_GROWTH_CAP, HATCH_GROWTH, type Element, type Mood, type Status } from "@/lib/study-pet";
+import { DAILY_GROWTH_CAP, HATCH_GROWTH, type Element, type Mood, type Species, type Status } from "@/lib/study-pet";
 
 export const petText = {
   title: "Pet",
@@ -19,12 +19,37 @@ export const petText = {
     gravity: { name: "Gravity" },
   } satisfies Record<Element, { name: string }>,
 
+  species: {
+    bear: "Bear",
+    mousedeer: "Mousedeer",
+    koala: "Koala",
+    otter: "Otter",
+    seal: "Seal",
+    axolotl: "Axolotl",
+    "red-panda": "Red panda",
+    tiger: "Malayan tiger",
+    dragon: "Dragon",
+    fox: "Fox",
+    squirrel: "Squirrel",
+    hedgehog: "Hedgehog",
+    bunny: "Bunny",
+    cat: "Cat",
+    bat: "Bat",
+  } satisfies Record<Species, string>,
+
   // Picking an egg.
   pickTitle: "Pick your egg",
   pickIntro:
     "Your pet grows every time you get a question right. Choose its element - this is for keeps.",
   pickConfirm: (element: string) => `Choose the ${element} egg`,
   pickWarning: "You can't change this later.",
+  nextTitle: "Pick your next egg",
+  nextIntro: (saved: number) =>
+    saved > 0
+      ? `The ${saved} right answer${saved === 1 ? "" : "s"} you've saved ${saved === 1 ? "goes" : "go"} straight into it.`
+      : "Each element hides three pets. You find out which one when it hatches.",
+  foundOf: (n: number, all: number) => `${n} of ${all} found`,
+  back: "Back to your pets",
   picking: "Choosing…",
   pickPrompt: "Pick an egg to start",
 
@@ -59,6 +84,35 @@ export const petText = {
     asleep: (name: string) => `${name} fell asleep. One correct answer should wake it up.`,
     back: (name: string) => `Oh. You're back. ${name} wasn't waiting or anything.`,
   } satisfies Record<Mood, (name: string) => string>,
+
+  // Growing, evolving and starting again.
+  growingUp: (name: string) => `${name} is growing`,
+  toEvolve: (n: number) => `${n} more right answer${n === 1 ? "" : "s"} to evolve.`,
+  readyToEvolve: "Something is happening. It's ready to evolve.",
+  evolveSoon: "Ready to evolve. Its new form arrives soon - keep going, extra answers still count.",
+  evolve: "Evolve",
+  evolving: "Evolving…",
+  cannotEvolve: "It isn't ready to evolve yet.",
+  hasEvolved: (name: string) => `${name} has evolved!`,
+  savedForNext: (n: number) =>
+    n === 0 ? "Time to raise another one." : `${n} right answer${n === 1 ? "" : "s"} saved for your next egg.`,
+  pickNext: "Pick your next egg",
+  pets: "My Pets",
+  petsFound: (n: number, all: number) =>
+    `${n} of ${all} found. Whichever you show keeps you company around the portal.`,
+  notFound: "Not found yet",
+  comingSoon: "Coming soon",
+  show: "Show",
+  showPet: (name: string) => `Show ${name}`,
+  showing: "Showing",
+
+  // The reminder on the home page.
+  news: {
+    pick: { title: "An egg is waiting for you", action: "Pick your egg" },
+    hatch: { title: "Your egg is ready!", action: "Hatch it" },
+    evolve: { title: "Your pet is ready to evolve!", action: "See it" },
+    next: { title: "Your pet has evolved", action: "Pick your next egg" },
+  } satisfies Record<PetNews, { title: string; action: string }>,
 
   // The Pet House: playing, and spending points.
   points: (n: number) => `${n.toLocaleString("en")} point${n === 1 ? "" : "s"}`,
@@ -154,17 +208,17 @@ export const petText = {
   rules: {
     open: "How pets evolve",
     title: "How pets evolve",
-    steps: [
+    steps: (evolveAt: number) => [
       { title: "Hatch", body: `Get ${HATCH_GROWTH} questions right and your egg hatches.`, picture: "/pet/eggs/fire.png" },
       { title: "Grow", body: `Every right answer is 1 growth, up to ${DAILY_GROWTH_CAP} a day.`, picture: "/pet/pets/fire-content.png" },
-      { title: "Evolve", body: `At ${EVOLVE_GROWTH} growth, your pet evolves.`, picture: "/pet/scroll/evolved.png" },
+      { title: "Evolve", body: `At ${evolveAt} growth, your pet evolves.`, picture: "/pet/pets/fire-evolved-content.png" },
       { title: "Catch a new one", body: "Then pick another egg. Extra answers carry over to it.", picture: "/pet/eggs/water.png" },
       { title: "Collect them all", body: `${PETS_PER_ELEMENT} pets in each element, ${PETS_IN_ALL} in all. No repeats until you have all ${PETS_PER_ELEMENT}.`, picture: "/pet/pets/gravity-content.png" },
       { title: "Get lucky", body: "About 1 egg in 20 hatches in rare, shiny colours.", picture: "/pet/pets/earth-rare-happy.png" },
     ],
     note: "Points can't buy growth. Only right answers count.",
-    progress: (name: string, growth: number) =>
-      growth >= EVOLVE_GROWTH ? `${name} is ready to evolve!` : `${name}: ${growth} of ${EVOLVE_GROWTH} growth`,
+    progress: (name: string, growth: number, evolveAt: number) =>
+      growth >= evolveAt ? `${name} is ready to evolve!` : `${name}: ${growth} of ${evolveAt} growth`,
     close: "Got it",
   },
 

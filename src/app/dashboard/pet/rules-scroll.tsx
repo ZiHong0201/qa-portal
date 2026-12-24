@@ -10,7 +10,7 @@ const t = petText.rules;
  * The "?" on the pet page, and the scroll it opens: how a pet hatches, evolves
  * and is joined by others. The pictures are drawn by design/scroll.mjs.
  */
-export function RulesScroll({ progress, className = "" }: { progress?: string; className?: string }) {
+export function RulesScroll({ evolveAt, progress, className = "" }: { evolveAt: number; progress?: string; className?: string }) {
   const [open, setOpen] = useState(false);
   const button = useRef<HTMLButtonElement>(null);
   return (
@@ -30,6 +30,7 @@ export function RulesScroll({ progress, className = "" }: { progress?: string; c
       {open &&
         createPortal(
           <Scroll
+            evolveAt={evolveAt}
             progress={progress}
             onClose={() => {
               setOpen(false);
@@ -42,7 +43,7 @@ export function RulesScroll({ progress, className = "" }: { progress?: string; c
   );
 }
 
-function Scroll({ progress, onClose }: { progress?: string; onClose: () => void }) {
+function Scroll({ evolveAt, progress, onClose }: { evolveAt: number; progress?: string; onClose: () => void }) {
   const close = useRef<HTMLButtonElement>(null);
 
   // Escape closes, and the page behind stays still, as with the pop-up ads.
@@ -87,7 +88,7 @@ function Scroll({ progress, onClose }: { progress?: string; onClose: () => void 
                   {t.title}
                 </h2>
                 <ol className="mt-4 flex flex-col gap-3">
-                  {t.steps.map(({ title, body, picture }) => (
+                  {t.steps(evolveAt).map(({ title, body, picture }) => (
                     <li key={title} className="flex items-center gap-3">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img src={picture} alt="" className="h-12 w-12 shrink-0 object-contain" />

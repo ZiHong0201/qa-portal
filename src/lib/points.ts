@@ -5,7 +5,8 @@ import { FEEDBACK_ENABLED_KEY } from "@/lib/feedback";
 import { RECORDINGS_ENABLED_KEY, recordingsSwitchedOn } from "@/lib/recordings";
 import { MINIGAME_ENABLED_KEY, minigameSwitchedOn } from "@/lib/minigame";
 import { dayKey, previousDayKey } from "@/lib/check-in";
-import { lookOf, type PetLook } from "@/lib/study-pet";
+import { HATCH_GROWTH, lookOf, shownLookOf, speciesOfRow, type PetLook, type PetRow } from "@/lib/study-pet";
+import { PET_COLLECTION_KEY, canEvolveInto, parsePetCollection, type PetNews } from "@/lib/pet-collection";
 
 export type StudentBalance = {
   earned: number;
@@ -53,6 +54,12 @@ type BalanceRow = {
   petSpent?: number | bigint;
   // The study pet, from a LEFT JOIN - all null when the student has no row.
   petElement?: string | null;
+  petSpecies?: string | null;
+  petEvolvedAt?: string | null;
+  // The collected pet they show instead, if any.
+  shownSpecies?: string | null;
+  shownRare?: number | bigint | null;
+  petCollectionSetting?: string | null;
   petName?: string | null;
   petRare?: number | bigint | null;
   petGrowth?: number | bigint | null;
@@ -107,6 +114,7 @@ async function balanceRow(
         WHERE studentId = ${studentId}) AS petSpent,
       (SELECT group_concat(keptItem) FROM PetPurchase
         WHERE studentId = ${studentId} AND inUse = 1) AS petInUse,
+      (SELECT value FROM PortalSetting WHERE key = ${PET_COLLECTION_KEY}) AS petCollectionSetting,
       (SELECT suspensionReason FROM User WHERE id = ${studentId}) AS suspensionReason,
       (SELECT suspendedAt FROM User WHERE id = ${studentId}) AS suspendedAt,
       (SELECT centreId FROM User WHERE id = ${studentId}) AS centreId,
@@ -129,6 +137,10 @@ async function balanceRow(
       (SELECT COUNT(*) FROM Feedback
         WHERE studentId = ${studentId} AND replyUnseen = 1) AS newReplies,
       p.element AS petElement,
+      p.species AS petSpecies,
+      p.evolvedAt AS petEvolvedAt,
+      c.species AS shownSpecies,
+      c.rare AS shownRare,
       p.name AS petName,
       p.rare AS petRare,
       p.growth AS petGrowth,
@@ -139,6 +151,7 @@ async function balanceRow(
       p.streak AS petStreak,
       p.treatDay AS petTreatDay
     FROM (SELECT 1) LEFT JOIN StudyPet p ON p.ownerId = ${studentId}
+      LEFT JOIN CollectedPet c ON c.id = p.shownId AND c.ownerId = p.ownerId
   `;
   return rows[0] ?? { earned: 0, checkInBonus: 0, adjustments: 0, redeemed: 0 };
 }
@@ -184,25 +197,37 @@ function liveStreak(lastCheckIn: string | null | undefined): number {
   return day === today || day === previousDayKey(today) ? Number(streak) || 0 : 0;
 }
 
-/** The drawing for the pet columns of a nav row, or null without an egg. */
-function petLookOf(r: BalanceRow): PetLook | null {
-  if (!r.petElement) return null;
-  return lookOf(
-    {
-      element: r.petElement,
-      name: r.petName ?? null,
-      rare: !!n(r.petRare),
-      growth: n(r.petGrowth),
-      studyDay: r.petStudyDay ?? null,
-      todayCount: n(r.petTodayCount),
-      prevStudyDay: r.petPrevStudyDay ?? null,
-      goalDay: r.petGoalDay ?? null,
-      streak: n(r.petStreak),
-      treatDay: r.petTreatDay ?? null,
-      inUse: r.petInUse?.split(",") ?? [],
-    },
-    dayKey()
-  );
+/** What to remind them of, and the egg or pet it is about. */
+export type PetReminder = { kind: PetNews; look: PetLook | null };
+
+/** The drawing for the pet columns of a nav row, or null without an egg; and its news. */
+function petOf(r: BalanceRow): { look: PetLook | null; news: PetReminder | null } {
+  const growth = n(r.petGrowth);
+  if (!r.petElement) return { look: null, news: growth >= HATCH_GROWTH ? { kind: "pick", look: null } : null };
+  const pet: PetRow = {
+    element: r.petElement,
+    species: r.petSpecies ?? null,
+    evolvedAt: r.petEvolvedAt ?? null,
+    name: r.petName ?? null,
+    rare: !!n(r.petRare),
+    growth,
+    studyDay: r.petStudyDay ?? null,
+    todayCount: n(r.petTodayCount),
+    prevStudyDay: r.petPrevStudyDay ?? null,
+    goalDay: r.petGoalDay ?? null,
+    streak: n(r.petStreak),
+    treatDay: r.petTreatDay ?? null,
+    inUse: r.petInUse?.split(",") ?? [],
+  };
+  const { on, evolveAt } = parsePetCollection(r.petCollectionSetting);
+  const species = speciesOfRow(pet);
+  let kind: PetNews | null = null;
+  if (!pet.name) kind = growth >= HATCH_GROWTH ? "hatch" : null;
+  else if (on && pet.evolvedAt) kind = "next";
+  else if (on && growth >= evolveAt && species && canEvolveInto(species)) kind = "evolve";
+  const shown = r.shownSpecies ? { species: r.shownSpecies, rare: !!n(r.shownRare) } : null;
+  const today = dayKey();
+  return { look: shownLookOf(pet, shown, today), news: kind && { kind, look: lookOf(pet, today) } };
 }
 
 /**
@@ -223,6 +248,8 @@ export const getStudentNav = cache(
     balance: StudentBalance;
     /** How to draw the student's pet; null until they have picked an egg. */
     pet: PetLook | null;
+    /** Something for them to do on the pet page; null most of the time. */
+    petNews: PetReminder | null;
     feedbackEnabled: boolean;
     /** Whether the student's centre has class recordings, switched on, to show. */
     recordingsEnabled: boolean;
@@ -241,6 +268,7 @@ export const getStudentNav = cache(
     newReplies: number;
   }> => {
     const row = await balanceRow(studentId);
+    const pet = petOf(row);
     return {
       balance: toBalance(row),
       centreId: row.centreId ?? null,
@@ -248,7 +276,8 @@ export const getStudentNav = cache(
       checkInStreak: liveStreak(row.lastCheckIn),
       newMarks: n(row.newMarks),
       newReplies: n(row.newReplies),
-      pet: petLookOf(row),
+      pet: pet.look,
+      petNews: pet.news,
       // Open unless an admin closed it, as isFeedbackEnabled reads it.
       feedbackEnabled: row.feedbackSetting !== "false",
       recordingsEnabled: !!n(row.hasRecordings) && recordingsSwitchedOn(row.recordingsSetting),

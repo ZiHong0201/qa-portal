@@ -14,11 +14,11 @@ const FACE: Record<PetExpression, "content" | "happy" | "sad" | "tired"> = {
   sad: "sad",
 };
 
-type Dressed = Pick<PetLook, "element" | "rare" | "wearing">;
+type Dressed = Pick<PetLook, "element" | "art" | "rare" | "evolved" | "wearing">;
 
-/** Under a hat, the pet's flame, leaf or moon sits higher so it still shows. */
-const petFile = ({ element, rare, wearing }: Dressed) =>
-  `${element}${rare ? "-rare" : ""}${wearsHat(wearing) ? "-hat" : ""}`;
+/** Under a hat, a young pet's flame, leaf or moon sits higher so it still shows. */
+const petFile = ({ art, rare, evolved, wearing }: Dressed) =>
+  `${art}${evolved ? "-evolved" : ""}${rare ? "-rare" : ""}${wearsHat(wearing) && !evolved ? "-hat" : ""}`;
 
 /**
  * The clothes, each a see-through picture the size of the whole pet, so every
@@ -111,7 +111,7 @@ export function EatingPet({ look, food, className = "" }: { look: Dressed; food:
       <img src={`/pet/eating/${petFile(look)}.png`} alt="" className={strip} />
       <Clothes look={look} className="inset-0 h-full w-full" />
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={`/pet/eating/${look.element}${look.rare ? "-rare" : ""}-${food}.png`} alt="" className={strip} />
+      <img src={`/pet/eating/${look.art}${look.rare ? "-rare" : ""}-${food}.png`} alt="" className={strip} />
     </span>
   );
 }

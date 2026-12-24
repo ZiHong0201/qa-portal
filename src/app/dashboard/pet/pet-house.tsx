@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, useTransition, type CSSProperties, type ReactNode } from "react";
 import { EatingPet, PetArt } from "@/components/pet-art";
-import { buyPetItem, renamePet, setPetItemInUse, type PetHouseResult } from "@/lib/actions/study-pet";
+import { buyPetItem, renamePet, setPetItemInUse, showPet, type PetHouseResult } from "@/lib/actions/study-pet";
 import {
   CLOTHES,
   FOODS,
@@ -18,6 +18,8 @@ import {
 } from "@/lib/pet-house";
 import { PET_NAME_MAX_LENGTH, STATUSES, STATUS_FULL, type PetLook, type Status } from "@/lib/study-pet";
 import { petText as t } from "@/lib/text/pet";
+import type { OwnedPet } from "@/lib/pet-collection";
+import { MyPets } from "./my-pets";
 import { RulesScroll } from "./rules-scroll";
 
 type Doing = { what: "hug" | "ball" } | { what: "eat"; food: Food };
@@ -25,7 +27,7 @@ type Doing = { what: "hug" | "ball" } | { what: "eat"; food: Food };
 // How long each one plays, matching the animations in globals.css.
 const LASTS = { hug: 2800, ball: 4300, eat: 6800 };
 
-const TABS = ["play", "clothes", "furniture"] as const;
+const TABS = ["play", "clothes", "furniture", "pets"] as const;
 
 /** A spot in the room, as percentages so the room can be any size. */
 const at = ({ x, y, w, h }: { x: number; y: number; w: number; h: number }): CSSProperties => ({
@@ -53,7 +55,10 @@ export function PetHouse({
   snacksLeft,
   status,
   justHatched,
+  evolveAt,
   rules,
+  justEvolved,
+  pets,
   children,
 }: {
   look: PetLook;
@@ -65,8 +70,13 @@ export function PetHouse({
   snacksLeft: number;
   status: Record<Status, number>;
   justHatched: boolean;
-  /** How far it is from evolving, for the rules scroll. Null hides the scroll. */
-  rules: string | null;
+  /** Growth it takes to evolve; null while collecting is switched off, which hides everything about it. */
+  evolveAt: number | null;
+  /** How far the growing pet has got, for the rules scroll. */
+  rules?: string;
+  justEvolved: boolean;
+  /** Every pet they have hatched, for My Pets. */
+  pets: OwnedPet[];
   /** Goes under the pet, or after the shop on a phone. */
   children: ReactNode;
 }) {
@@ -157,7 +167,7 @@ export function PetHouse({
             {FURNITURE.filter((f) => owned[f]?.inUse).map((f) => (
               <Piece key={f} name={f} style={at(PLACES[f])} />
             ))}
-            <div className={`absolute ${justHatched ? "animate-pet-hatch" : ""}`} style={at(PET_PLACE)}>
+            <div className={`absolute ${justHatched || justEvolved ? "animate-pet-hatch" : ""}`} style={at(PET_PLACE)}>
               {doing?.what === "eat" ? (
                 <EatingPet look={look} food={doing.food} className="h-full w-full" />
               ) : (
@@ -192,7 +202,7 @@ export function PetHouse({
             )}
           </div>
           <div className="relative p-5">
-            {rules && <RulesScroll progress={rules} className="absolute top-3 right-3" />}
+            {evolveAt !== null && <RulesScroll evolveAt={evolveAt} progress={rules} className="absolute top-3 right-3" />}
             <h1 className="text-2xl font-bold text-sky-950">
               {name}
               {look.rare && (
@@ -216,7 +226,7 @@ export function PetHouse({
       <section className="rounded-2xl border border-sky-100 bg-white p-5 shadow-sm">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex gap-1 rounded-xl bg-sky-50 p-1" role="tablist">
-            {TABS.map((id) => (
+            {TABS.filter((id) => id !== "pets" || evolveAt !== null).map((id) => (
               <button
                 key={id}
                 type="button"
@@ -227,7 +237,7 @@ export function PetHouse({
                   setAsking(null);
                   setError(null);
                 }}
-                className={`rounded-lg px-3 py-1.5 text-sm font-semibold ${
+                className={`rounded-lg px-2 py-1.5 text-sm font-semibold whitespace-nowrap sm:px-3 ${
                   tab === id ? "bg-white text-sky-950 shadow-sm" : "text-gray-500 hover:text-sky-900"
                 }`}
               >
@@ -277,6 +287,21 @@ export function PetHouse({
               ))}
             </Shelf>
           </>
+        )}
+
+        {tab === "pets" && (
+          <MyPets
+            pets={pets}
+            disabled={pending || !!doing}
+            onShow={(id) => {
+              setError(null);
+              startTransition(async () => {
+                const result = await showPet(id);
+                if (!result.ok) return setError(result.error);
+                room.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+              });
+            }}
+          />
         )}
 
         {tab === "clothes" && (

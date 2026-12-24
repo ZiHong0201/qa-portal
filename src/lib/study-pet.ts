@@ -12,6 +12,47 @@ export function isElement(value: unknown): value is Element {
   return typeof value === "string" && (ELEMENTS as readonly string[]).includes(value);
 }
 
+/**
+ * The animals: three to an element, the first being the one everyone hatched
+ * before there were more. `art` is the name of its pictures.
+ */
+export const SPECIES = {
+  bear: { element: "earth", art: "earth" },
+  mousedeer: { element: "earth", art: "mousedeer" },
+  koala: { element: "earth", art: "koala" },
+  otter: { element: "water", art: "water" },
+  seal: { element: "water", art: "seal" },
+  axolotl: { element: "water", art: "axolotl" },
+  "red-panda": { element: "fire", art: "fire" },
+  tiger: { element: "fire", art: "tiger" },
+  dragon: { element: "fire", art: "dragon" },
+  fox: { element: "electricity", art: "electricity" },
+  squirrel: { element: "electricity", art: "squirrel" },
+  hedgehog: { element: "electricity", art: "hedgehog" },
+  bunny: { element: "gravity", art: "gravity" },
+  cat: { element: "gravity", art: "cat" },
+  bat: { element: "gravity", art: "bat" },
+} as const satisfies Record<string, { element: Element; art: string }>;
+export type Species = keyof typeof SPECIES;
+
+export function isSpecies(value: unknown): value is Species {
+  return typeof value === "string" && Object.hasOwn(SPECIES, value);
+}
+
+const FIRST_SPECIES: Record<Element, Species> = {
+  earth: "bear",
+  water: "otter",
+  fire: "red-panda",
+  electricity: "fox",
+  gravity: "bunny",
+};
+
+/** The animal a stored pet is, or null before an egg is picked. */
+export function speciesOfRow(pet: { element: string | null; species: string | null }): Species | null {
+  if (isSpecies(pet.species)) return pet.species;
+  return isElement(pet.element) ? FIRST_SPECIES[pet.element] : null;
+}
+
 // One growth point per correct answer, but no more than this many a day.
 // The cap is what makes steady practice beat one huge cram: a student who
 // answers 300 questions on a Sunday grows no faster than one who does 30.
@@ -20,8 +61,8 @@ export const DAILY_GROWTH_CAP = 30;
 // Correct answers that count as "fed today", and that keep the streak going.
 export const DAILY_GOAL = 5;
 
-// An egg, then the pet that hatches from it. There are no older forms: what a
-// pet has to show for itself after hatching is what it wears.
+// An egg, then the pet that hatches from it. Evolving changes how it is drawn,
+// not its stage.
 export type Stage = "egg" | "pet";
 
 // Correct answers before an egg is ready to hatch - about one sitting.
@@ -116,8 +157,11 @@ export function statusOf(pet: PetDays, today: string, snacksToday: number): Reco
  */
 export type PetLook = {
   element: Element;
+  /** Which animal: the name of its pictures. */
+  art: string;
   stage: Stage;
   rare: boolean;
+  evolved: boolean;
   mood: Mood;
   /** What it has on, in the order it is drawn. */
   wearing: Clothing[];
@@ -130,8 +174,10 @@ export type PetLook = {
  */
 export const DEFAULT_LOOK: PetLook = {
   element: "earth",
+  art: "earth",
   stage: "pet",
   rare: false,
+  evolved: false,
   mood: "content",
   wearing: [],
 };
@@ -139,9 +185,11 @@ export const DEFAULT_LOOK: PetLook = {
 /** The raw row fields the look is built from. */
 export type PetRow = PetDays & {
   element: string | null;
+  species: string | null;
   name: string | null;
   rare: boolean;
   growth: number;
+  evolvedAt: Date | string | null;
   /** Everything of theirs in use: clothes, and furniture too. */
   inUse: string[];
 };
@@ -151,14 +199,41 @@ export type PetRow = PetDays & {
  * and a name - the naming is the hatching moment, on the pet page.
  */
 export function lookOf(pet: PetRow, today: string): PetLook | null {
-  if (!isElement(pet.element)) return null;
+  const species = speciesOfRow(pet);
+  if (!species) return null;
   const stage: Stage = pet.name ? "pet" : "egg";
   return {
-    element: pet.element,
+    element: SPECIES[species].element,
+    art: SPECIES[species].art,
     stage,
     // Hidden until hatching, so the egg gives nothing away.
     rare: stage !== "egg" && pet.rare,
+    evolved: !!pet.evolvedAt,
     mood: moodOf(pet, today),
     wearing: stage === "egg" ? [] : CLOTHES.filter((c) => pet.inUse.includes(c)),
   };
+}
+
+/**
+ * The drawing for the pet the student has chosen to show: one from their
+ * collection, or else the one growing. A collected pet shares the days and the
+ * clothes, so it is as happy and as well dressed as any.
+ */
+export function shownLookOf(
+  growing: PetRow,
+  collected: { species: string; rare: boolean } | null,
+  today: string
+): PetLook | null {
+  if (!collected || !isSpecies(collected.species)) return lookOf(growing, today);
+  return lookOf(
+    {
+      ...growing,
+      species: collected.species,
+      rare: collected.rare,
+      // Only that it has a name and has evolved matters here.
+      name: "shown",
+      evolvedAt: "shown",
+    },
+    today
+  );
 }

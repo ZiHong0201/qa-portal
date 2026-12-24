@@ -4,7 +4,7 @@ import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { getCheckInState } from "@/lib/check-in.server";
 import { getRankedStudents } from "@/lib/leaderboard";
-import { getStudentNav } from "@/lib/points";
+import { getStudentNav, type PetReminder } from "@/lib/points";
 import { CheckInCard, PhoneGreeting } from "@/components/check-in-card";
 import { ClassQuestCard } from "@/components/class-quest-card";
 import { getStudentQuests } from "@/lib/class-quests.server";
@@ -24,6 +24,9 @@ import type { UiLang } from "@/lib/i18n";
 import { markedText } from "@/lib/text/marked";
 import { feedbackTextFor } from "@/lib/text/feedback";
 import { brandForCentreId } from "@/lib/brand.server";
+import { PetArt } from "@/components/pet-art";
+import { petText } from "@/lib/text/pet";
+import { DEFAULT_LOOK } from "@/lib/study-pet";
 
 type SubjectSummary = {
   subject: string;
@@ -75,12 +78,14 @@ export default async function DashboardPage() {
   // Above everything, the wallet included: the one thing on this page that
   // is about work the student already handed in.
   const marked = nav.newMarks > 0 && <MarkedBanner count={nav.newMarks} base={base} lang={lang} />;
+  const petNews = nav.petNews && <PetBanner news={nav.petNews} base={base} />;
   const subjectNames = (student?.subjects.map((s) => s.subject) ?? []).sort();
 
   if (!student?.grade || subjectNames.length === 0) {
     return (
       <div className="flex flex-col gap-6">
         {marked}
+        {petNews}
         {launcher}
         {banner}
         <div className="rounded-2xl border border-sky-100 bg-white p-8 text-center">
@@ -179,6 +184,7 @@ export default async function DashboardPage() {
       <PhoneGreeting state={checkIn} greeting={t.welcomeBack(firstName)} />
 
       {marked}
+      {petNews}
       {launcher}
 
       {/* On a computer: learning down the main column, and a rail beside it
@@ -340,6 +346,30 @@ function FeedbackBanner({ text, base, action, count = 0 }: { text: string; base:
         {action && <span className="block text-sm text-violet-700">{action}</span>}
       </span>
       <span className="shrink-0 text-violet-700" aria-hidden="true">
+        →
+      </span>
+    </Link>
+  );
+}
+
+/** An egg ready to hatch, or a pet ready to evolve: gone once they have seen to it. */
+function PetBanner({ news: { kind, look }, base }: { news: PetReminder; base: string }) {
+  const { title, action } = petText.news[kind];
+  return (
+    <Link
+      href={`${base}/dashboard/pet`}
+      className="flex items-center gap-3 rounded-2xl border-2 border-amber-300 bg-amber-50 px-4 py-3 shadow-sm transition-colors hover:bg-amber-100"
+    >
+      <PetArt
+        look={look ?? { ...DEFAULT_LOOK, stage: "egg" }}
+        warmth={1}
+        className="h-12 w-12 shrink-0"
+      />
+      <span className="min-w-0 flex-1">
+        <span className="block font-semibold text-amber-900">{title}</span>
+        <span className="block text-sm text-amber-800">{action}</span>
+      </span>
+      <span className="shrink-0 text-amber-800" aria-hidden="true">
         →
       </span>
     </Link>

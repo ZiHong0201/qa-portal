@@ -1,8 +1,9 @@
 // Paints happy, sad, tired, biting and chewing faces for every kid, normal and rare. Each is a
 // see-through layer that goes over the pet and under its clothes. Free.
 import sharp from "sharp";
+import { PETS } from "./pets.mjs";
 const D = "design/pixellab/", W = 64, raw = { raw: { width: W, height: W, channels: 4 } };
-for (const e of ["earth", "water", "fire", "electricity", "gravity"]) for (const v of ["", "-rare"]) {
+for (const { name: e } of PETS) for (const v of ["", "-rare"]) {
   const d = await sharp(`${D}kids/${e}${v}.png`).ensureAlpha().raw().toBuffer();
   const px = (x, y) => [...d.subarray((y * W + x) * 4, (y * W + x) * 4 + 3)];
   const dark = px(24, 29), lip = px(29, 37), mix = (a, b, t) => a.map((n, i) => Math.round(n + (b[i] - n) * t));
@@ -59,6 +60,6 @@ for (const e of ["earth", "water", "fire", "electricity", "gravity"]) for (const
       z(57, 8, 6); z(53, 17, 4);
     }
     await sharp(o, raw).png().toFile(`${D}faces/${e}${v}-${mood}.png`);
-    await sharp(`${D}kids/${e}${v}.png`).composite([{ input: o, ...raw }]).png().toFile(`${process.argv[2]}/f-${e}${v}-${mood}.png`);
+    if (process.argv[2]) await sharp(`${D}kids/${e}${v}.png`).composite([{ input: o, ...raw }]).png().toFile(`${process.argv[2]}/f-${e}${v}-${mood}.png`);
   }
 }

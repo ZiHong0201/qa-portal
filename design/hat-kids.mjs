@@ -1,9 +1,12 @@
 // Writes kids/<element>-hat.png: the same pet with its head mark raised so it shows above a hat.
 import sharp from "sharp";
+import { PETS } from "./pets.mjs";
 const dir = "design/pixellab/kids/", W = 64, raw = { raw: { width: W, height: W, channels: 4 } };
 const lift = { earth: 2, water: 4, fire: 4, electricity: 3, gravity: 5 };
-await Promise.all(Object.entries(lift).map(async ([e, up]) => {
-  const d = await sharp(`${dir}${e}.png`).ensureAlpha().raw().toBuffer();
+// Evolved pets have too much on their heads to raise: the hat just goes on.
+await Promise.all(PETS.filter((p) => !p.evolved).map(async ({ name, element: e }) => {
+  const up = lift[e];
+  const d = await sharp(`${dir}${name}.png`).ensureAlpha().raw().toBuffer();
   const mark = new Set();
   if (e === "earth") {
     // Leaves and stem down to where the stem meets the head.
@@ -13,7 +16,7 @@ await Promise.all(Object.entries(lift).map(async ([e, up]) => {
   } else {
     // A floating mark: everything not joined to the body.
     // The bunny's moon outline touches its ears, so look at it before the outline was added.
-    const plain = e === "gravity" ? await sharp(`${dir}gravity-original.png`).ensureAlpha().raw().toBuffer() : d;
+    const plain = name === "gravity" ? await sharp(`${dir}gravity-original.png`).ensureAlpha().raw().toBuffer() : d;
     const body = new Set(), todo = [45 * W + 32];
     while (todo.length) {
       const i = todo.pop();
@@ -26,6 +29,6 @@ await Promise.all(Object.entries(lift).map(async ([e, up]) => {
   const out = Buffer.from(d);
   for (const i of mark) out.fill(0, i * 4, i * 4 + 4);
   for (const i of mark) if (i >= up * W) d.copy(out, (i - up * W) * 4, i * 4, i * 4 + 4);
-  console.log(e, "mark pixels", mark.size, "lost off the top", [...mark].filter((i) => i < up * W).length);
-  await sharp(out, raw).png().toFile(`${dir}${e}-hat.png`);
+  console.log(name, "mark pixels", mark.size, "lost off the top", [...mark].filter((i) => i < up * W).length);
+  await sharp(out, raw).png().toFile(`${dir}${name}-hat.png`);
 }));

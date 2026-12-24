@@ -1,5 +1,6 @@
 // Free recolours: blank egg -> five element eggs, and each kid -> its shiny rare version.
 import sharp from "sharp";
+import { PETS } from "./pets.mjs";
 const D = "design/pixellab/", W = 64, raw = { raw: { width: W, height: W, channels: 4 } };
 const read = (f) => sharp(D + f).ensureAlpha().raw().toBuffer();
 const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
@@ -48,8 +49,8 @@ const rare = {
 };
 const sparkles = [[56, 27, 3], [8, 13, 2], [7, 47, 2]];
 
-for (const e of Object.keys(rare)) for (const v of ["", "-hat"]) {
-  const d = await read(`kids/${e}${v}.png`), o = Buffer.from(d);
+for (const { name, element: e, evolved } of PETS) for (const v of evolved ? [""] : ["", "-hat"]) {
+  const d = await read(`kids/${name}${v}.png`), o = Buffer.from(d);
   const at = (x, y) => (x < 0 || y < 0 || x >= W || y >= W ? 0 : d[(y * W + x) * 4 + 3]);
   for (let i = 0; i < W * W; i++) {
     const p = i * 4, x = i % W, y = i >> 6;
@@ -71,5 +72,5 @@ for (const e of Object.keys(rare)) for (const v of ["", "-hat"]) {
     o.set([...hex(c), 255], (y * W + x + k) * 4);
     o.set([...hex(c), 255], ((y + k) * W + x) * 4);
   }
-  await sharp(o, raw).png().toFile(`${D}kids/${e}-rare${v}.png`);
+  await sharp(o, raw).png().toFile(`${D}kids/${name}-rare${v}.png`);
 }
