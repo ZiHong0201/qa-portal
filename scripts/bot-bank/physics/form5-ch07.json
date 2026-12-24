@@ -2131,6 +2131,876 @@
       "answer": "A",
       "explanation": "P has the shorter wavelength, so its photons have more energy. With the same work function, Kmax = hc/λ − W is larger for P.",
       "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "34b6fbb0-c907-4ee1-8f59-02788bd30331",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "The diagram shows light entering the ear cavity, which acts like a black body.\n\nWhat would happen if the opening of the cavity was made much wider?",
+      "choices": [
+        "It would be less like a black body, as more light escapes",
+        "It would be more like a black body, as more light enters",
+        "It would emit light of only one wavelength",
+        "It would stay a perfect black body at any width"
+      ],
+      "answer": "A",
+      "explanation": "With a wide opening, light can be reflected back out before it is absorbed, so the cavity no longer absorbs nearly all the light.",
+      "diagram": true
+    },
+    {
+      "id": "144",
+      "source": "34b6fbb0-c907-4ee1-8f59-02788bd30331",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "The diagram shows the ear cavity, which acts like a black body. An ear thermometer is placed at the opening to measure body temperature.\n\nWhat does the thermometer detect?",
+      "choices": [
+        "Sound waves reflected by the eardrum",
+        "Ultraviolet radiation emitted by the eardrum",
+        "Infrared radiation emitted from the ear cavity",
+        "Visible light reflected by the ear cavity"
+      ],
+      "answer": "C",
+      "explanation": "A black body emits thermal radiation that depends on its temperature. At body temperature this radiation is mostly infrared.",
+      "diagram": true
+    },
+    {
+      "id": "145",
+      "source": "ea661a66-fb44-4c03-8091-08677a78be17",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "An iron bar is heated strongly. It first glows dull red, then orange, then yellowish-white. What causes the change of colour?",
+      "choices": [
+        "It starts to reflect more light from its surroundings",
+        "The peak of its radiation moves to shorter wavelengths",
+        "The speed of the light it emits becomes greater",
+        "The peak of its radiation moves to longer wavelengths"
+      ],
+      "answer": "B",
+      "explanation": "As the temperature rises, the peak of the radiation spectrum shifts to shorter wavelengths, so more yellow and blue light is emitted.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "00bcb38d-e7e0-4573-9db6-cf3ceedaca5c",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "The radiation from four stars is most intense at these wavelengths:\nP: 290 nm\nQ: 480 nm\nR: 700 nm\nS: 970 nm\nWhich star has the lowest surface temperature?",
+      "choices": [
+        "R",
+        "Q",
+        "P",
+        "S"
+      ],
+      "answer": "D",
+      "explanation": "The cooler the body, the longer the wavelength at which its radiation peaks. Star S has the longest peak wavelength.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "cmtvalnkh01m5z0wk369ekunu",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "A black body is kept at a constant temperature. Which describes the radiation it emits?",
+      "choices": [
+        "A single wavelength fixed by its temperature",
+        "A few separate wavelengths with dark gaps between them",
+        "A continuous range of wavelengths with one peak intensity",
+        "All wavelengths with exactly the same intensity"
+      ],
+      "answer": "C",
+      "explanation": "The spectrum of a black body is continuous. The intensity is highest at one wavelength, which depends on the temperature.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "b059ecf1-9140-4993-91d2-9daaab875df7",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "How does the line spectrum of a gas discharge lamp differ from the spectrum of sunlight through a prism?",
+      "choices": [
+        "It has all the colours joined without gaps",
+        "It has every colour at the same brightness",
+        "It has separate coloured lines with dark gaps",
+        "It has only infrared and ultraviolet radiation"
+      ],
+      "answer": "C",
+      "explanation": "A line spectrum has only certain wavelengths, seen as separate lines. A continuous spectrum has no gaps between its colours.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "4446773e-a855-4e53-82a0-f19fc9a4cee0",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "Which scientist is correctly matched with his work on light?",
+      "choices": [
+        "Isaac Newton: idea that energy is quantised",
+        "Thomas Young: double-slit experiment showing light is a wave",
+        "Max Planck: double-slit experiment showing interference",
+        "Louis de Broglie: idea that light travels as particles only"
+      ],
+      "answer": "B",
+      "explanation": "Young showed the interference of light with a double slit in 1801. The idea of quanta came from Planck, and de Broglie proposed the wave nature of particles.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "0268b1a8-f6db-45ae-b48a-04a16da84b7d",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "Which scientist used the idea of quantised energy to explain the line spectrum of the hydrogen atom?",
+      "choices": [
+        "John Dalton",
+        "Isaac Newton",
+        "Thomas Young",
+        "Niels Bohr"
+      ],
+      "answer": "D",
+      "explanation": "Niels Bohr explained that the hydrogen atom gives out light only when its electron moves between certain energy levels.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "5153d97e-b997-4df1-ae08-1b9c2bdac846",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "Which statement belongs to classical theory and NOT to quantum theory?",
+      "choices": [
+        "Light energy is given out in discrete packets",
+        "The energy of a photon depends on its frequency",
+        "Light energy is given out continuously, in any amount",
+        "One photon gives its energy to one electron"
+      ],
+      "answer": "C",
+      "explanation": "In classical theory light is a continuous wave that can carry any amount of energy. The other three statements are ideas of quantum theory.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "49ee4fc2-9088-4d7f-8972-be9f6853ccec",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "The following are three observations and what they show.\nI. Diffraction of electrons shows a wave property\nII. The photoelectric effect shows a particle property of light\nIII. Interference of light shows a particle property of light\nWhich are correct?",
+      "choices": [
+        "I and III only",
+        "II and III only",
+        "I, II and III",
+        "I and II only"
+      ],
+      "answer": "D",
+      "explanation": "Interference is a wave property, so III is wrong. Diffraction is a wave property and the photoelectric effect needs photons.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "f75581fe-4e81-4945-ab9d-2cf99da28319",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "Photon energy, E, is plotted against wavelength, λ, on linear axes. Which describes the line obtained?",
+      "choices": [
+        "A straight line through the origin that rises as λ increases",
+        "A horizontal line, as the photon energy is constant",
+        "A straight line that falls and then cuts the λ-axis",
+        "A curve that falls as λ increases, without touching the axes"
+      ],
+      "answer": "D",
+      "explanation": "E = hc/λ, so E is inversely proportional to λ. The graph is a falling curve that never reaches zero.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "6c16c1a6-ba04-4e9b-9738-50cde2fe3792",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "Photon energies for light of two frequencies are:\n4.0 × 10¹⁴ Hz: 2.65 × 10⁻¹⁹ J\n6.0 × 10¹⁴ Hz: 3.98 × 10⁻¹⁹ J\nWhat is the photon energy for light of frequency 7.5 × 10¹⁴ Hz?",
+      "choices": [
+        "4.97 × 10⁻¹⁹ J",
+        "4.64 × 10⁻¹⁹ J",
+        "5.30 × 10⁻¹⁹ J",
+        "6.63 × 10⁻¹⁹ J"
+      ],
+      "answer": "A",
+      "explanation": "Photon energy is directly proportional to frequency: E = (7.5/6.0) × 3.98 × 10⁻¹⁹ = 4.97 × 10⁻¹⁹ J.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "33b79454-5901-4a8c-a347-bbabe7988676",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "A microwave oven uses waves of frequency 2.45 × 10⁹ Hz. What is the energy of one microwave photon? [h = 6.63 × 10⁻³⁴ J s]",
+      "choices": [
+        "3.70 × 10⁴² J",
+        "2.71 × 10⁻⁴³ J",
+        "4.87 × 10⁻¹⁶ J",
+        "1.62 × 10⁻²⁴ J"
+      ],
+      "answer": "D",
+      "explanation": "E = hf = 6.63 × 10⁻³⁴ × 2.45 × 10⁹ = 1.62 × 10⁻²⁴ J.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "e6957039-7691-4a4e-b059-00806e4bd641",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "A radio station broadcasts at 1.0 × 10⁸ Hz. A lamp gives light of frequency 5.0 × 10¹⁴ Hz. How many photons from the radio station have the same total energy as one photon from the lamp?",
+      "choices": [
+        "2.0 × 10⁻⁷",
+        "5.0 × 10⁶",
+        "5.0 × 10²²",
+        "1.5 × 10¹⁴"
+      ],
+      "answer": "B",
+      "explanation": "E = hf, so the number is the ratio of the frequencies: 5.0 × 10¹⁴ ÷ 1.0 × 10⁸ = 5.0 × 10⁶.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "cmtvalhm001kwz0wkn49bxthf",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "A 40 W bulb changes 10% of its electrical energy into light of wavelength 600 nm. How many photons does it emit per second? [h = 6.63 × 10⁻³⁴ J s, c = 3.0 × 10⁸ m s⁻¹]",
+      "choices": [
+        "1.21 × 10²⁰",
+        "1.21 × 10¹⁹",
+        "1.09 × 10²⁰",
+        "3.32 × 10¹⁹"
+      ],
+      "answer": "B",
+      "explanation": "Light power = 0.10 × 40 = 4.0 W. Energy of one photon = hc/λ = 3.315 × 10⁻¹⁹ J. Number per second = 4.0 ÷ 3.315 × 10⁻¹⁹ = 1.21 × 10¹⁹.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "192c5a82-46aa-41e5-89f1-90f22e4a83cd",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "A 3.0 W laser emits 9.0 × 10¹⁸ photons per second. What is the wavelength of its light? [h = 6.63 × 10⁻³⁴ J s, c = 3.0 × 10⁸ m s⁻¹]",
+      "choices": [
+        "5.97 × 10⁻⁷ m",
+        "1.99 × 10⁻⁷ m",
+        "5.03 × 10⁻⁷ m",
+        "6.63 × 10⁻⁷ m"
+      ],
+      "answer": "A",
+      "explanation": "Energy of one photon = 3.0 ÷ 9.0 × 10¹⁸ = 3.33 × 10⁻¹⁹ J. λ = hc/E = 5.97 × 10⁻⁷ m.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "cmtvalhwg01l1z0wk5c2kcjxf",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "Laser X emits light of wavelength 700 nm and laser Y emits radiation of wavelength 350 nm. Both emit the same number of photons per second. What is the ratio power of X : power of Y?",
+      "choices": [
+        "1 : 2",
+        "2 : 1",
+        "1 : 1",
+        "1 : 4"
+      ],
+      "answer": "A",
+      "explanation": "Power = number per second × hc/λ. Y has half the wavelength, so each of its photons has twice the energy.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "cmtvalqgo01muz0wkx0l2mpr7",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "A human eye can just detect a flash of light with a total energy of 1.0 × 10⁻¹⁷ J at a wavelength of 510 nm. About how many photons are in this flash? [h = 6.63 × 10⁻³⁴ J s, c = 3.0 × 10⁸ m s⁻¹]",
+      "choices": [
+        "26",
+        "51",
+        "390",
+        "3"
+      ],
+      "answer": "A",
+      "explanation": "Energy of one photon = hc/λ = 3.9 × 10⁻¹⁹ J. Number = 1.0 × 10⁻¹⁷ ÷ 3.9 × 10⁻¹⁹ ≈ 26.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "42092992-718b-43c9-9f65-07e8a1f9d14b",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "A laser pulse of energy 2.0 × 10⁻³ J contains 5.0 × 10¹⁵ photons. What is the energy of each photon in eV? [1 eV = 1.60 × 10⁻¹⁹ J]",
+      "choices": [
+        "2.5 eV",
+        "1.6 eV",
+        "4.0 eV",
+        "0.4 eV"
+      ],
+      "answer": "A",
+      "explanation": "Energy of one photon = 2.0 × 10⁻³ ÷ 5.0 × 10¹⁵ = 4.0 × 10⁻¹⁹ J. In eV: 4.0 × 10⁻¹⁹ ÷ 1.60 × 10⁻¹⁹ = 2.5 eV.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "90a0175c-c0bf-43ac-8804-20a6467a4870",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "A student works out the energy of a photon of wavelength 400 nm like this:\nE = 6.63 × 10⁻³⁴ × 400 × 10⁻⁹\nWhat is the mistake?",
+      "choices": [
+        "The answer was not multiplied by the mass",
+        "The wavelength was used in place of the frequency",
+        "The value of Planck's constant is wrong",
+        "The wavelength was not left in nanometres"
+      ],
+      "answer": "B",
+      "explanation": "E = hf, not hλ. The student should first find f = c/λ, or use E = hc/λ.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "e1555352-0356-43d9-9631-5274ceebd2ce",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "X-rays used in a hospital have a wavelength of 1.0 × 10⁻¹⁰ m. What is the energy of one X-ray photon in eV? [h = 6.63 × 10⁻³⁴ J s, c = 3.0 × 10⁸ m s⁻¹, 1 eV = 1.60 × 10⁻¹⁹ J]",
+      "choices": [
+        "1.99 × 10⁻¹⁵ eV",
+        "1.24 × 10⁴ eV",
+        "3.18 × 10⁻³⁴ eV",
+        "8.04 × 10⁻⁵ eV"
+      ],
+      "answer": "B",
+      "explanation": "E = hc/λ = 1.989 × 10⁻¹⁵ J. Dividing by 1.60 × 10⁻¹⁹ gives 1.24 × 10⁴ eV.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "6c16c1a6-ba04-4e9b-9738-50cde2fe3792",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "What does an energy of one electronvolt (1 eV) mean?",
+      "choices": [
+        "The voltage needed to light up any LED",
+        "The energy of any photon of visible light",
+        "The charge carried by one electron at 1 V",
+        "The kinetic energy an electron gains across 1 V"
+      ],
+      "answer": "D",
+      "explanation": "1 eV is the energy gained by an electron moving through a potential difference of 1 V. It equals 1.60 × 10⁻¹⁹ J, and is a unit of energy, not charge or voltage.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "b5a33690-c1c8-43a6-9ae8-31944ff90fde",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "The diagram shows de Broglie's equation.\n\nLight of wavelength 500 nm consists of photons. What is the momentum of one photon? [h = 6.63 × 10⁻³⁴ J s]",
+      "choices": [
+        "3.32 × 10⁻⁴⁰ kg m s⁻¹",
+        "1.33 × 10⁻²⁷ kg m s⁻¹",
+        "3.98 × 10⁻¹⁹ kg m s⁻¹",
+        "7.54 × 10²⁶ kg m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "p = h/λ = 6.63 × 10⁻³⁴ ÷ 500 × 10⁻⁹ = 1.33 × 10⁻²⁷ kg m s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "166",
+      "source": "a68bf1f0-4ffa-4ae4-b28e-667eca1a881c",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "A photon has the same momentum as an electron moving at 3.0 × 10⁶ m s⁻¹. What is the wavelength of the photon? [h = 6.63 × 10⁻³⁴ J s, mass of electron = 9.11 × 10⁻³¹ kg]",
+      "choices": [
+        "7.28 × 10⁻¹⁰ m",
+        "2.21 × 10⁻³⁴ m",
+        "4.12 × 10⁹ m",
+        "2.43 × 10⁻¹⁰ m"
+      ],
+      "answer": "D",
+      "explanation": "p = mv = 2.73 × 10⁻²⁴ kg m s⁻¹. λ = h/p = 2.43 × 10⁻¹⁰ m. Equal momentum means equal wavelength.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "cmtvall0401lqz0wkxt1ss2g9",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "An electron at rest is accelerated through a potential difference of 100 V. What is its de Broglie wavelength? [h = 6.63 × 10⁻³⁴ J s, e = 1.60 × 10⁻¹⁹ C, mass of electron = 9.11 × 10⁻³¹ kg]",
+      "choices": [
+        "1.23 × 10⁻¹⁰ m",
+        "1.23 × 10⁻⁹ m",
+        "1.74 × 10⁻¹⁰ m",
+        "2.28 × 10⁻¹³ m"
+      ],
+      "answer": "A",
+      "explanation": "Kinetic energy K = eV = 1.60 × 10⁻¹⁷ J. p = √(2mK) = 5.40 × 10⁻²⁴ kg m s⁻¹. λ = h/p = 1.23 × 10⁻¹⁰ m.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "aab9017e-1db7-4518-b8a8-683c836d0e26",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "The kinetic energy of an electron becomes four times larger. What happens to its de Broglie wavelength?",
+      "choices": [
+        "It becomes four times as long",
+        "It becomes a quarter as long",
+        "It becomes half as long",
+        "It becomes twice as long"
+      ],
+      "answer": "C",
+      "explanation": "Four times the kinetic energy means twice the speed and twice the momentum. As λ = h/p, the wavelength is halved.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "1e9fea6f-02c8-416b-b2ce-1a501c71dfcc",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "An electron and a proton have the same kinetic energy. Which has the longer de Broglie wavelength, and why?",
+      "choices": [
+        "The proton, because its speed is lower",
+        "The electron, because its momentum is smaller",
+        "Neither, because equal energy means equal wavelength",
+        "The proton, because its momentum is larger"
+      ],
+      "answer": "B",
+      "explanation": "p = √(2mK). The electron has much less mass, so it has a smaller momentum and a longer wavelength, λ = h/p.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "c034a998-e0ec-40eb-85fb-ccb63dda8070",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "Four particles have these masses and speeds:\nP: mass 2m, speed v\nQ: mass m, speed 4v\nR: mass 3m, speed ½v\nS: mass m, speed 3v\nWhich has the longest de Broglie wavelength?",
+      "choices": [
+        "Q",
+        "S",
+        "P",
+        "R"
+      ],
+      "answer": "D",
+      "explanation": "The momenta are P 2mv, Q 4mv, R 1.5mv and S 3mv. The particle with the smallest momentum, R, has the longest wavelength.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "cmtvalcw201jxz0wkqazllzro",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "A beam of electrons is passed through a thin layer of graphite. Why can the layer of atoms diffract the electrons?",
+      "choices": [
+        "The atomic spacing is close to the electron wavelength",
+        "The graphite changes the electrons into photons",
+        "The atomic spacing is far larger than visible wavelengths",
+        "The electrons lose all their charge in the graphite"
+      ],
+      "answer": "A",
+      "explanation": "Waves are diffracted clearly when the gap is about the same size as the wavelength. The gaps between atoms are about as small as the wavelength of fast electrons.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "b5a33690-c1c8-43a6-9ae8-31944ff90fde",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "The diagram shows de Broglie's equation.\n\nIn an electron microscope, the electrons have a wavelength of 5.0 × 10⁻¹² m. Visible light has a wavelength of 5.0 × 10⁻⁷ m. How does the momentum of an electron compare with that of a photon of the light?",
+      "choices": [
+        "100 000 times larger",
+        "Exactly the same",
+        "25 times larger",
+        "100 000 times smaller"
+      ],
+      "answer": "A",
+      "explanation": "p = h/λ. The electron's wavelength is 10⁵ times shorter, so its momentum is 10⁵ times larger.",
+      "diagram": true
+    },
+    {
+      "id": "173",
+      "source": "d0b95a66-b1ec-4c8a-a93b-c27eafb1c0b6",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "The diagram shows current-voltage graphs for two LEDs, K and L.\n\nWhich LED emits light of longer wavelength, and why?",
+      "choices": [
+        "K, because its photons have more energy",
+        "L, because its photons have more energy",
+        "K, because its photons have less energy",
+        "L, because its photons have less energy"
+      ],
+      "answer": "C",
+      "explanation": "K has the lower activation voltage. From eVₐ = hc/λ, a lower Vₐ means less photon energy and a longer wavelength.",
+      "diagram": true
+    },
+    {
+      "id": "174",
+      "source": "d0b95a66-b1ec-4c8a-a93b-c27eafb1c0b6",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "The diagram shows current-voltage graphs for two LEDs, K and L.\n\nEach LED is connected in turn to a 1.7 V supply. What happens?",
+      "choices": [
+        "Neither LED lights up",
+        "Only K lights up",
+        "Only L lights up",
+        "Both LEDs light up"
+      ],
+      "answer": "B",
+      "explanation": "1.7 V is above the activation voltage of K (about 1.5 V) but below that of L (about 1.9 V).",
+      "diagram": true
+    },
+    {
+      "id": "175",
+      "source": "1730bbb5-2d9c-4016-b567-22ecd72b8719",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "The diagram shows the current-voltage graph of an LED. The value of Vₐ is 2.50 V.\n\nWhat is the frequency of the light emitted by the LED? [h = 6.63 × 10⁻³⁴ J s, e = 1.60 × 10⁻¹⁹ C]",
+      "choices": [
+        "1.66 × 10¹⁵ Hz",
+        "6.03 × 10¹⁴ Hz",
+        "2.41 × 10¹⁴ Hz",
+        "3.77 × 10¹⁵ Hz"
+      ],
+      "answer": "B",
+      "explanation": "eVₐ = hf, so f = (1.60 × 10⁻¹⁹ × 2.50) ÷ 6.63 × 10⁻³⁴ = 6.03 × 10¹⁴ Hz.",
+      "diagram": true
+    },
+    {
+      "id": "176",
+      "source": "fb2943e2-cce1-4008-80d8-2d9b773de5d9",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "In an experiment to find Planck's constant, a student measures the activation voltage of red, orange, green and blue LEDs. What is the manipulated variable?",
+      "choices": [
+        "The wavelength of the light emitted",
+        "The current at which each LED burns out",
+        "The activation voltage of the LED",
+        "The value of Planck's constant"
+      ],
+      "answer": "A",
+      "explanation": "The student changes the LED colour, which changes the wavelength. The activation voltage is the responding variable.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "308e7d38-1013-44a9-87e4-7ecad90db3df",
+      "topic": "7.1 Quantum Theory of Light",
+      "question": "Two LEDs give these results:\n1/λ = 1.60 × 10⁶ m⁻¹, activation voltage = 1.98 V\n1/λ = 2.10 × 10⁶ m⁻¹, activation voltage = 2.60 V\nWhat value of Planck's constant do these results give, using Vₐ = hc/eλ and the change in Vₐ with 1/λ? [c = 3.0 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C]",
+      "choices": [
+        "3.31 × 10⁻³⁴ J s",
+        "6.61 × 10⁻²⁸ J s",
+        "1.24 × 10⁻³³ J s",
+        "6.61 × 10⁻³⁴ J s"
+      ],
+      "answer": "D",
+      "explanation": "Gradient = 0.62 ÷ 0.50 × 10⁶ = 1.24 × 10⁻⁶ V m = hc/e. h = 1.24 × 10⁻⁶ × 1.60 × 10⁻¹⁹ ÷ 3.0 × 10⁸ = 6.61 × 10⁻³⁴ J s.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "c8e696dd-6b37-462f-b8bd-8175d2e9470e",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "The diagram shows light shining on the cathode of a vacuum tube.\n\nWhy does the galvanometer show a reading although there is a gap between the electrodes?",
+      "choices": [
+        "Air in the tube conducts a current between the electrodes",
+        "Photoelectrons cross the gap from the cathode to the anode",
+        "The light beam makes the cathode hot enough to melt",
+        "Photons carry electric charge from the cathode to the anode"
+      ],
+      "answer": "B",
+      "explanation": "The light frees electrons from the cathode. They travel to the anode and complete the circuit. Photons have no charge, and the tube has no air.",
+      "diagram": true
+    },
+    {
+      "id": "179",
+      "source": "c8e696dd-6b37-462f-b8bd-8175d2e9470e",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "The diagram shows light shining on the cathode of a vacuum tube. The cathode is replaced with a metal whose threshold frequency is higher than the frequency of the light.\n\nWhat happens to the galvanometer reading?",
+      "choices": [
+        "It drops to zero",
+        "It stays the same",
+        "It becomes larger",
+        "It falls slowly to half"
+      ],
+      "answer": "A",
+      "explanation": "The light is now below the threshold frequency, so no photoelectrons are emitted and there is no photoelectric current.",
+      "diagram": true
+    },
+    {
+      "id": "180",
+      "source": "7d180a9f-2ef5-46b1-a65d-753cdf9eeab6",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "The diagram shows a light beam falling on a metal in a circuit with a milliammeter. A sheet of black card is put in the path of the light.\n\nWhat happens to the milliammeter reading?",
+      "choices": [
+        "It stays the same because of the battery",
+        "It rises because the metal cools",
+        "It falls to zero at once",
+        "It falls to zero after a few minutes"
+      ],
+      "answer": "C",
+      "explanation": "Emission stops as soon as no photons reach the metal, so the photoelectric current stops at once.",
+      "diagram": true
+    },
+    {
+      "id": "181",
+      "source": "79d2d150-c535-427d-9d5b-ca38cec8a9c7",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "The diagram shows light P and light Q shining on a metal. Light R has a shorter wavelength than light P.\n\nWhat happens when light R shines on the same metal?",
+      "choices": [
+        "Electrons are emitted with more maximum kinetic energy than with P",
+        "Electrons are emitted with less maximum kinetic energy than with P",
+        "No electrons are emitted, just as with light Q",
+        "Electrons are emitted with the same maximum kinetic energy as with P"
+      ],
+      "answer": "A",
+      "explanation": "A shorter wavelength means a higher frequency and more photon energy, so the electrons leave with more kinetic energy.",
+      "diagram": true
+    },
+    {
+      "id": "182",
+      "source": "79d2d150-c535-427d-9d5b-ca38cec8a9c7",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "The diagram shows light P and light Q shining on a metal. The metal is changed, and now light Q also releases electrons.\n\nWhat can be said about the new metal?",
+      "choices": [
+        "It has a shorter threshold wavelength",
+        "It has a lower threshold frequency",
+        "It reflects more of light Q",
+        "It has a larger work function"
+      ],
+      "answer": "B",
+      "explanation": "Light Q has not changed, so the new metal must need less energy to release electrons: a smaller work function and a lower threshold frequency.",
+      "diagram": true
+    },
+    {
+      "id": "183",
+      "source": "e1a6dc98-df7d-48df-a0e4-67998f8b2230",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "The diagram shows the light used by two students on the same metal, which has threshold frequency f₀.\n\nWhat should student B do so that the photoelectrons have kinetic energy?",
+      "choices": [
+        "Use light of a longer wavelength",
+        "Use brighter light of the same frequency",
+        "Use light of a shorter wavelength",
+        "Shine the same light for a longer time"
+      ],
+      "answer": "C",
+      "explanation": "At f₀, all the photon energy is used to free the electron. A shorter wavelength gives a higher frequency and extra energy.",
+      "diagram": true
+    },
+    {
+      "id": "184",
+      "source": "cd168bee-3a80-40df-847e-d4a307f57693",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "A student wants to show that the threshold frequency depends on the type of metal. What should the student do?",
+      "choices": [
+        "Heat several metals until each of them releases electrons",
+        "Find the threshold frequency of several different metals",
+        "Shine light of one frequency at different brightness on a single metal",
+        "Measure how the current changes with brightness for one metal"
+      ],
+      "answer": "B",
+      "explanation": "The metal is the variable that must be changed, and the threshold frequency is what must be measured for each metal.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "40919df4-6767-4445-be8d-2009877ee161",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "Light of different wavelengths shines on a metal, with these results:\n650 nm: no electrons\n580 nm: no electrons\n520 nm: electrons emitted\n450 nm: electrons emitted\nWhat can be said about the threshold wavelength of the metal?",
+      "choices": [
+        "It is longer than 650 nm",
+        "It is between 520 nm and 580 nm",
+        "It is between 450 nm and 520 nm",
+        "It is between 580 nm and 650 nm"
+      ],
+      "answer": "B",
+      "explanation": "Electrons are emitted only at wavelengths up to the threshold wavelength. This limit lies between 520 nm (emission) and 580 nm (no emission).",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "6972a6ac-bb36-484c-8721-061e40cc4797",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "Light of one frequency shines on a photocell. When the light intensity is 1, 2 and 3 units, the photoelectric current is 4, 8 and 12 µA. What is the current when the intensity is 5 units?",
+      "choices": [
+        "20 µA",
+        "12 µA",
+        "24 µA",
+        "16 µA"
+      ],
+      "answer": "A",
+      "explanation": "The current is directly proportional to the intensity: 4 µA for each unit, so 5 × 4 = 20 µA.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "902dacd4-ac04-4806-b559-2616d27ab761",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "Each second, 2.0 × 10¹⁴ photons strike the cathode of a photocell. Only 5% of them release an electron, and all these electrons reach the anode. What is the photoelectric current? [charge of an electron = 1.60 × 10⁻¹⁹ C]",
+      "choices": [
+        "1.6 × 10⁻⁶ A",
+        "8.0 × 10⁻⁶ A",
+        "3.2 × 10⁻⁵ A",
+        "1.6 × 10⁻⁴ A"
+      ],
+      "answer": "A",
+      "explanation": "Electrons per second = 0.05 × 2.0 × 10¹⁴ = 1.0 × 10¹³. Current = 1.0 × 10¹³ × 1.60 × 10⁻¹⁹ = 1.6 × 10⁻⁶ A.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "403ae7db-be9e-4858-8a88-68bd6528625f",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "Two light beams have the same power, and both have frequencies above the threshold frequency of a metal. Beam Y has a higher frequency than beam X. How do the photons of beam Y compare with those of beam X?",
+      "choices": [
+        "More arrive per second, each with less energy",
+        "More arrive per second, each with more energy",
+        "Fewer arrive per second, each with more energy",
+        "Fewer arrive per second, each with less energy"
+      ],
+      "answer": "C",
+      "explanation": "Power = number of photons per second × hf. For the same power, photons with more energy must be fewer in number.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "8032311a-211b-4411-adf5-935bc5f754d8",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "A clean metal absorbs 10 photons, each with more energy than the work function. What is the largest number of photoelectrons that can be released by these photons?",
+      "choices": [
+        "5",
+        "10",
+        "1",
+        "20"
+      ],
+      "answer": "B",
+      "explanation": "One photon gives all its energy to one electron, so 10 photons can release at most 10 electrons.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "04f48379-1fde-459e-b6dd-fcdc8bec9884",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "Light above the threshold frequency shines on a metal. Which change increases both the number of photoelectrons emitted per second and their maximum speed?",
+      "choices": [
+        "More photons per second, each with a higher frequency",
+        "The same number of photons per second, each with a higher frequency",
+        "More photons per second, each with the same frequency",
+        "More photons per second, each with a longer wavelength"
+      ],
+      "answer": "A",
+      "explanation": "More photons per second release more electrons per second. A higher frequency gives each electron more kinetic energy.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "bb870a2d-5dcd-4500-9e41-2653708a029e",
+      "topic": "7.2 Photoelectric Effect",
+      "question": "A lamp giving both visible light and ultraviolet radiation makes a zinc plate emit electrons. A glass sheet that blocks ultraviolet but lets visible light through is placed in front of the plate. The emission stops. What does this show?",
+      "choices": [
+        "Zinc needs a high light intensity to emit electrons",
+        "Visible light is above the threshold frequency of zinc",
+        "The glass makes the visible light move more slowly",
+        "Visible light is below the threshold frequency of zinc"
+      ],
+      "answer": "D",
+      "explanation": "With only visible light reaching the zinc there is no emission, so the visible photons do not have enough energy to free electrons.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "e1a6dc98-df7d-48df-a0e4-67998f8b2230",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "The diagram shows the light used by two students on the same metal, which has threshold frequency f₀ and work function W. The value of f_A is 3f₀.\n\nWhat is the maximum kinetic energy of student A's photoelectrons?",
+      "choices": [
+        "2W",
+        "W",
+        "3W",
+        "4W"
+      ],
+      "answer": "A",
+      "explanation": "W = hf₀. The photon energy is h(3f₀) = 3W, so the maximum kinetic energy = 3W − W = 2W.",
+      "diagram": true
+    },
+    {
+      "id": "193",
+      "source": "bec3a80d-8490-4959-ac08-103bbcaf2de5",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "The diagram shows a graph of the maximum kinetic energy of photoelectrons, Kmax, against 1/λ. The value of 1/λ₀ is 2.0 × 10⁶ m⁻¹.\n\nWhat is the work function of the metal? [h = 6.63 × 10⁻³⁴ J s, c = 3.0 × 10⁸ m s⁻¹]",
+      "choices": [
+        "6.63 × 10⁻¹⁹ J",
+        "1.33 × 10⁻²⁷ J",
+        "9.95 × 10⁻³² J",
+        "3.98 × 10⁻¹⁹ J"
+      ],
+      "answer": "D",
+      "explanation": "At Kmax = 0, W = hc/λ₀ = 6.63 × 10⁻³⁴ × 3.0 × 10⁸ × 2.0 × 10⁶ = 3.98 × 10⁻¹⁹ J.",
+      "diagram": true
+    },
+    {
+      "id": "194",
+      "source": "bec3a80d-8490-4959-ac08-103bbcaf2de5",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "The diagram shows a graph of the maximum kinetic energy of photoelectrons, Kmax, against 1/λ, obtained with a photocell. The experiment is repeated with light of twice the intensity.\n\nHow does the graph change?",
+      "choices": [
+        "The graph does not change",
+        "The line starts at a smaller value of 1/λ",
+        "The gradient becomes twice as large",
+        "The line moves to the right, parallel to itself"
+      ],
+      "answer": "A",
+      "explanation": "Kmax depends only on the photon energy and the work function. The intensity changes the number of electrons, not their maximum energy.",
+      "diagram": true
+    },
+    {
+      "id": "195",
+      "source": "a91967a3-9d8c-438c-86b0-4ffa42d45273",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "The diagram shows an automatic door that uses a light transmitter and a photocell. The transmitter is replaced by one whose light is below the threshold frequency of the photocell's cathode.\n\nWhat happens in the photocell when nobody is at the door?",
+      "choices": [
+        "No photoelectric current flows",
+        "The photoelectric current is unchanged",
+        "The current flows only after a long delay",
+        "A larger photoelectric current flows"
+      ],
+      "answer": "A",
+      "explanation": "Photons below the threshold frequency cannot release electrons, so the photocell gives no current even though the light reaches it.",
+      "diagram": true
+    },
+    {
+      "id": "196",
+      "source": "8b9cdc47-3668-43a3-acf9-012d49847a7f",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "Photons of energy 4.0 eV and then 6.0 eV fall on a metal with a work function of 2.0 eV. What is the ratio of the maximum speed of the photoelectrons in the second case to that in the first case?",
+      "choices": [
+        "1.22",
+        "1.50",
+        "2.00",
+        "1.41"
+      ],
+      "answer": "D",
+      "explanation": "The maximum kinetic energies are 4.0 eV and 2.0 eV, a ratio of 2. As K = ½mv², the speed ratio is √2 = 1.41.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "ec68e040-abe2-4a39-8106-b14344162095",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "The maximum kinetic energy of photoelectrons from a metal changes with the light frequency as follows:\n6.0 × 10¹⁴ Hz: 0.66 × 10⁻¹⁹ J\n7.0 × 10¹⁴ Hz: 1.32 × 10⁻¹⁹ J\n8.0 × 10¹⁴ Hz: 1.98 × 10⁻¹⁹ J\nWhat is the threshold frequency of the metal?",
+      "choices": [
+        "5.0 × 10¹⁴ Hz",
+        "5.5 × 10¹⁴ Hz",
+        "4.0 × 10¹⁴ Hz",
+        "6.0 × 10¹⁴ Hz"
+      ],
+      "answer": "A",
+      "explanation": "The kinetic energy falls by 0.66 × 10⁻¹⁹ J for every 1.0 × 10¹⁴ Hz, so it reaches zero at 5.0 × 10¹⁴ Hz.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "c87f77d4-a613-439e-a13c-31d1452cb95b",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "Photons of energy 5.0 × 10⁻¹⁹ J release photoelectrons with a maximum speed of 8.0 × 10⁵ m s⁻¹ from a metal. What is the work function of the metal? [mass of electron = 9.11 × 10⁻³¹ kg]",
+      "choices": [
+        "4.17 × 10⁻¹⁹ J",
+        "7.92 × 10⁻¹⁹ J",
+        "2.92 × 10⁻¹⁹ J",
+        "2.08 × 10⁻¹⁹ J"
+      ],
+      "answer": "D",
+      "explanation": "Maximum kinetic energy = ½ × 9.11 × 10⁻³¹ × (8.0 × 10⁵)² = 2.92 × 10⁻¹⁹ J. W = 5.0 × 10⁻¹⁹ − 2.92 × 10⁻¹⁹ = 2.08 × 10⁻¹⁹ J.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "b1ae7c44-014c-4d85-aefb-65a0538ea928",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "Light of frequency f gives photoelectrons with a maximum kinetic energy of 1.0 eV from a metal. Light of frequency 2f gives a maximum kinetic energy of 4.0 eV. What is the work function of the metal?",
+      "choices": [
+        "3.0 eV",
+        "5.0 eV",
+        "1.0 eV",
+        "2.0 eV"
+      ],
+      "answer": "D",
+      "explanation": "hf − W = 1.0 and 2hf − W = 4.0. Subtracting gives hf = 3.0 eV, so W = 3.0 − 1.0 = 2.0 eV.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "cmtvalgnt01kmz0wkbn3t2gkg",
+      "topic": "7.3 Einstein's Photoelectric Theory",
+      "question": "Two solar panels of the same type are placed in the same sunlight. Panel Y has twice the area of panel X. Why can panel Y supply a larger current?",
+      "choices": [
+        "Its solar cells have half the work function",
+        "Each photon that strikes it has twice as much energy",
+        "Light travels faster through a larger panel",
+        "More photons strike it each second, releasing more electrons"
+      ],
+      "answer": "D",
+      "explanation": "The sunlight and the type of cell are the same, so the photon energy and work function are the same. The larger area simply collects more photons per second.",
+      "diagram": false
     }
   ]
 }
