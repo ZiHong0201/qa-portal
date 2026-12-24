@@ -443,7 +443,7 @@
       "topic": "2.3 Health of the Human Respiratory System",
       "question": "Which action reduces the amount of sulphur dioxide released into the air?",
       "choices": [
-        "Fitting filters to factory chimneys",
+        "Fitting scrubbers that remove sulphur dioxide to factory chimneys",
         "Building more coal-burning factories",
         "Burning rubbish in the open",
         "Using more private cars"
@@ -570,6 +570,1506 @@
       ],
       "answer": "A",
       "explanation": "Asthma attacks narrow the bronchioles, causing wheezing and shortness of breath. They can be triggered by dust, pollen or smoke.",
+      "diagram": false
+    },
+    {
+      "id": "39",
+      "source": "224b50dd-4369-4b64-877b-5ac79e5af0e5",
+      "topic": "2.1 Respiratory System",
+      "question": "The diagram shows part of the human respiratory system.\n\nWhich two parts of the body are separated by structure Y?",
+      "choices": [
+        "The left lung and the right lung",
+        "The trachea and the oesophagus",
+        "The thoracic cavity and the abdomen",
+        "The nasal cavity and the pharynx"
+      ],
+      "answer": "C",
+      "explanation": "Y is the diaphragm, a sheet of muscle below the lungs. It separates the thoracic cavity from the abdomen.",
+      "diagram": true
+    },
+    {
+      "id": "40",
+      "source": "bdd3ddc7-52ed-4cbc-9c35-1c746ddbf85c",
+      "topic": "2.1 Respiratory System",
+      "question": "The diagram shows part of the human respiratory system.\n\nWhat is the relationship between structures P and Q?",
+      "choices": [
+        "P carries only oxygen and Q carries only carbon dioxide",
+        "P and Q are two different names for the same tube",
+        "Q divides into two branches, and each branch is a P",
+        "P divides into two branches, and each branch is a Q"
+      ],
+      "answer": "D",
+      "explanation": "P is the trachea. It divides into the left bronchus and the right bronchus (Q), one for each lung.",
+      "diagram": true
+    },
+    {
+      "id": "41",
+      "source": "bdd3ddc7-52ed-4cbc-9c35-1c746ddbf85c",
+      "topic": "2.1 Respiratory System",
+      "question": "The diagram shows part of the human respiratory system.\n\nDuring exhalation, in which order does air pass through P, Q and R?",
+      "choices": [
+        "R → Q → P",
+        "R → P → Q",
+        "P → Q → R",
+        "Q → R → P"
+      ],
+      "answer": "A",
+      "explanation": "During exhalation air leaves the alveoli and passes through the bronchioles (R), the bronchi (Q) and then the trachea (P).",
+      "diagram": true
+    },
+    {
+      "id": "42",
+      "source": "4281ba97-b330-49bb-ba79-d47e92eca42c",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "The diagram shows a grasshopper.\n\nWhich structure in the human respiratory system has a function most similar to that of X?",
+      "choices": [
+        "Nostril",
+        "Bronchiole",
+        "Diaphragm",
+        "Alveolus"
+      ],
+      "answer": "A",
+      "explanation": "X is a spiracle, the opening through which air enters and leaves the body. In humans, air enters and leaves through the nostrils.",
+      "diagram": true
+    },
+    {
+      "id": "43",
+      "source": "4281ba97-b330-49bb-ba79-d47e92eca42c",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "The diagram shows a grasshopper. All the openings like X are covered with oil.\n\nWhy does the grasshopper die after some time?",
+      "choices": [
+        "Its blood cannot flow to its lungs",
+        "Air cannot enter its tracheal system",
+        "Its skin becomes too moist to breathe",
+        "Its gills can no longer absorb oxygen"
+      ],
+      "answer": "B",
+      "explanation": "X is a spiracle. If the spiracles are blocked, air cannot enter the tracheae, so the cells do not get oxygen.",
+      "diagram": true
+    },
+    {
+      "id": "44",
+      "source": "c13b6ce0-f77d-474a-a5d5-e7595df0f47c",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "The diagram shows structure P in the human lungs.\n\nHow does the large number of P in the lungs help the body?",
+      "choices": [
+        "It keeps the air passages from collapsing during breathing",
+        "It gives a large total surface area for gaseous exchange",
+        "It gives a long distance for the gases to diffuse across",
+        "It stops dust and germs from entering the air passages"
+      ],
+      "answer": "B",
+      "explanation": "P is an alveolus. Millions of alveoli give a very large total surface area, so more gas can be exchanged at one time.",
+      "diagram": true
+    },
+    {
+      "id": "45",
+      "source": "2d3e7e50-a737-4a15-affc-d1c7b342812a",
+      "topic": "2.1 Respiratory System",
+      "question": "The diagram shows the pathway of air in the breathing mechanism.\n\nIn which part shown in the diagram does oxygen enter the blood?",
+      "choices": [
+        "Trachea",
+        "Alveolus",
+        "Nasal cavity",
+        "Nostril"
+      ],
+      "answer": "B",
+      "explanation": "Gaseous exchange with the blood takes place in the alveoli. The other parts only carry the air to and from the alveoli.",
+      "diagram": true
+    },
+    {
+      "id": "46",
+      "source": "2d3e7e50-a737-4a15-affc-d1c7b342812a",
+      "topic": "2.1 Respiratory System",
+      "question": "The diagram shows the pathway of air in the breathing mechanism.\n\nWhich part, V, W, X or Y, contains the vocal cords?",
+      "choices": [
+        "Y",
+        "V",
+        "W",
+        "X"
+      ],
+      "answer": "C",
+      "explanation": "W is the larynx, or voice box, which contains the vocal cords. V is the pharynx, X is the bronchus and Y is the bronchiole.",
+      "diagram": true
+    },
+    {
+      "id": "47",
+      "source": "de120af3-6a8a-43ca-bcd7-fa2dda746a6c",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "The diagram shows a process in the breathing mechanism.\n\nHow does the air pressure in the thoracic cavity compare with the atmospheric pressure during this process?",
+      "choices": [
+        "It is lower than the atmospheric pressure",
+        "It is higher than the atmospheric pressure",
+        "It is always equal to the atmospheric pressure",
+        "It falls until there is no pressure left inside"
+      ],
+      "answer": "B",
+      "explanation": "The diagram shows exhalation. The thoracic cavity becomes smaller, so its air pressure becomes higher than the atmospheric pressure and air is pushed out.",
+      "diagram": true
+    },
+    {
+      "id": "48",
+      "source": "2e7e33ef-91ab-415f-89fc-aa08caffb059",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "The diagram shows gaseous exchange between an alveolus and a blood capillary.\n\nHow does the blood leaving the alveolus differ from the blood arriving at it?",
+      "choices": [
+        "It has less oxygen and more carbon dioxide",
+        "It has more oxygen and less carbon dioxide",
+        "It has more oxygen and more carbon dioxide",
+        "It has less oxygen and less carbon dioxide"
+      ],
+      "answer": "B",
+      "explanation": "Oxygen diffuses into the blood and carbon dioxide diffuses out, so blood leaving the alveolus is richer in oxygen and poorer in carbon dioxide.",
+      "diagram": true
+    },
+    {
+      "id": "49",
+      "source": "2e7e33ef-91ab-415f-89fc-aa08caffb059",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "The diagram shows gaseous exchange between an alveolus and a blood capillary.\n\nThrough which walls must an oxygen molecule pass to reach the blood?",
+      "choices": [
+        "The capillary wall, then the alveolus wall",
+        "The alveolus wall, then the capillary wall",
+        "The alveolus wall, then the trachea wall",
+        "The bronchus wall, then the capillary wall"
+      ],
+      "answer": "B",
+      "explanation": "Oxygen starts in the air space of the alveolus. It crosses the alveolus wall first and then the wall of the blood capillary.",
+      "diagram": true
+    },
+    {
+      "id": "50",
+      "source": "63032b19-a690-4057-b5ad-ca72e9b993d2",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "The diagram shows a healthy bronchus and a bronchus in which mucus has built up.\n\nHow does the mucus affect the flow of air?",
+      "choices": [
+        "Less air passes through because the airway is longer",
+        "More air passes through because the airway is wider",
+        "Less air passes through because the airway is narrower",
+        "More air passes through because the airway is smoother"
+      ],
+      "answer": "C",
+      "explanation": "The mucus takes up space in the bronchus, so the passage for air is narrower and less air can flow to the alveoli.",
+      "diagram": true
+    },
+    {
+      "id": "51",
+      "source": "63032b19-a690-4057-b5ad-ca72e9b993d2",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "The diagram shows a healthy bronchus and a bronchus in which mucus has built up.\n\nWhich habit is most likely to cause the condition of the second bronchus?",
+      "choices": [
+        "Drinking plenty of water every day",
+        "Eating fruit and vegetables daily",
+        "Jogging in a park every morning",
+        "Smoking cigarettes for many years"
+      ],
+      "answer": "D",
+      "explanation": "Tar and other irritants in cigarette smoke inflame the bronchi and increase mucus production, which leads to bronchitis.",
+      "diagram": true
+    },
+    {
+      "id": "52",
+      "source": "63032b19-a690-4057-b5ad-ca72e9b993d2",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "The diagram shows a healthy bronchus and a bronchus in which mucus has built up.\n\nWhy does a person with this condition cough very often?",
+      "choices": [
+        "To add more moisture to the inhaled air",
+        "To make the alveoli produce more oxygen",
+        "To clear the mucus from the air passage",
+        "To help the blood carry carbon dioxide"
+      ],
+      "answer": "C",
+      "explanation": "Coughing pushes air out forcefully to remove the mucus that is blocking the bronchus.",
+      "diagram": true
+    },
+    {
+      "id": "53",
+      "source": "efc306c2-a68d-4afd-8bc1-ec29fcfd65f9",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "The diagram shows an insect.\n\nWhich statement about gaseous exchange in this animal is correct?",
+      "choices": [
+        "Oxygen reaches its cells without being carried by blood",
+        "Oxygen enters its body mainly through its moist skin",
+        "Oxygen is absorbed from water through its gill filaments",
+        "Oxygen combines with haemoglobin inside its alveoli"
+      ],
+      "answer": "A",
+      "explanation": "The tracheoles of an insect branch to the body cells, so oxygen diffuses directly into the cells and is not carried by blood.",
+      "diagram": true
+    },
+    {
+      "id": "54",
+      "source": "efc306c2-a68d-4afd-8bc1-ec29fcfd65f9",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "The diagram shows an insect.\n\nWhy does the insect have a large number of tracheoles?",
+      "choices": [
+        "To give its body a strong and hard outer covering",
+        "To trap the dust that enters through its spiracles",
+        "To give a large surface area for gaseous exchange",
+        "To store the blood that carries oxygen to its cells"
+      ],
+      "answer": "C",
+      "explanation": "Many fine tracheoles give a large total surface area, so gases are exchanged quickly with the cells.",
+      "diagram": true
+    },
+    {
+      "id": "55",
+      "source": "6dc1b819-5745-4a0d-9cbf-e9ffce9bbca6",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "The diagram shows an animal.\n\nWhere does this animal get the oxygen it needs for respiration?",
+      "choices": [
+        "From air that is stored in its lungs",
+        "From oxygen dissolved in the water",
+        "From air that enters its spiracles",
+        "From oxygen made by its body cells"
+      ],
+      "answer": "B",
+      "explanation": "The animal is a fish. Water flows over its gills, and oxygen dissolved in the water diffuses into the blood in the gills.",
+      "diagram": true
+    },
+    {
+      "id": "56",
+      "source": "6dc1b819-5745-4a0d-9cbf-e9ffce9bbca6",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "The diagram shows an animal. It is taken out of water and left on dry land.\n\nWhy can it no longer obtain enough oxygen?",
+      "choices": [
+        "Its spiracles close and stop the air from entering its tracheae",
+        "Its lungs fill with air and push against its thoracic cavity",
+        "Its gill filaments stick together and their surface area falls",
+        "Its skin becomes moist and stops oxygen from passing through"
+      ],
+      "answer": "C",
+      "explanation": "Without water to support them, the gill filaments of a fish stick together and dry out. The surface area for gaseous exchange becomes very small.",
+      "diagram": true
+    },
+    {
+      "id": "57",
+      "source": "46f9f223-0b30-4edd-855a-415189132142",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "The diagram shows a human habit.\n\nWhich substance produced by this habit turns the lungs dark and sticks to the air passages?",
+      "choices": [
+        "Tar",
+        "Water vapour",
+        "Nicotine",
+        "Oxygen"
+      ],
+      "answer": "A",
+      "explanation": "Cigarette smoke contains tar, a dark, sticky substance that settles in the air passages and lungs.",
+      "diagram": true
+    },
+    {
+      "id": "58",
+      "source": "46f9f223-0b30-4edd-855a-415189132142",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "The diagram shows a human habit.\n\nWhy are the people near this person also in danger?",
+      "choices": [
+        "Their nasal cavities no longer produce any mucus",
+        "Their diaphragms are unable to contract any more",
+        "They breathe in the harmful substances in the smoke",
+        "They breathe in much more oxygen than they need"
+      ],
+      "answer": "C",
+      "explanation": "People who breathe in smoke from other people's cigarettes are passive smokers. They take in the same harmful substances.",
+      "diagram": true
+    },
+    {
+      "id": "59",
+      "source": "46f9f223-0b30-4edd-855a-415189132142",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "The diagram shows a human habit.\n\nWhich group of diseases can be caused by this habit?",
+      "choices": [
+        "Emphysema, rickets and food poisoning",
+        "Bronchitis, dengue fever and anaemia",
+        "Lung cancer, night blindness and scurvy",
+        "Lung cancer, emphysema and bronchitis"
+      ],
+      "answer": "D",
+      "explanation": "Smoking damages the bronchi and alveoli and brings carcinogens into the lungs, so it can cause bronchitis, emphysema and lung cancer.",
+      "diagram": true
+    },
+    {
+      "id": "60",
+      "source": "c7e06c72-ca40-402e-b481-2d28271a6286",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "The diagram shows the structure of the alveoli and blood capillaries.\n\nWhy is it useful for the alveoli to be covered by many blood capillaries?",
+      "choices": [
+        "The gases have to diffuse over a longer distance",
+        "The alveoli are prevented from filling with air",
+        "More gases can be carried to and from the alveoli",
+        "Less blood is needed to transport the oxygen"
+      ],
+      "answer": "C",
+      "explanation": "A dense network of capillaries brings a large amount of blood close to the alveoli, so gases are carried to and from them quickly.",
+      "diagram": true
+    },
+    {
+      "id": "61",
+      "source": "c7e06c72-ca40-402e-b481-2d28271a6286",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "The diagram shows the structure of the alveoli and blood capillaries.\n\nWhat would happen if the walls between many of these alveoli broke down?",
+      "choices": [
+        "The blood would receive more oxygen with each breath",
+        "The number of capillaries around them would increase",
+        "The surface area for gaseous exchange would become smaller",
+        "The surface area for gaseous exchange would become larger"
+      ],
+      "answer": "C",
+      "explanation": "Broken walls join small air sacs into fewer, larger spaces with less total surface area, as in emphysema, so less oxygen enters the blood.",
+      "diagram": true
+    },
+    {
+      "id": "62",
+      "source": "c7e06c72-ca40-402e-b481-2d28271a6286",
+      "topic": "2.1 Respiratory System",
+      "question": "The diagram shows the structure of the alveoli and blood capillaries.\n\nTo which part of the respiratory system are the alveoli directly connected?",
+      "choices": [
+        "Trachea",
+        "Larynx",
+        "Pharynx",
+        "Bronchioles"
+      ],
+      "answer": "D",
+      "explanation": "The bronchioles are the finest air tubes, and each one ends in a cluster of alveoli.",
+      "diagram": true
+    },
+    {
+      "id": "63",
+      "source": "cf8d2c1e-71ac-430a-8cf3-42bbdec58a4f",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "The diagram shows the production of pollutants in the air.\n\nWhich group of pollutants is released by this source?",
+      "choices": [
+        "Nicotine, cigarette tar and carbon monoxide",
+        "Nicotine, pollen grains and nitrogen dioxide",
+        "Oxygen, water vapour and pollen grains",
+        "Carbon monoxide, nitrogen dioxide and smoke"
+      ],
+      "answer": "D",
+      "explanation": "Vehicle exhaust contains harmful gases such as carbon monoxide and nitrogen dioxide, as well as smoke. Nicotine comes from cigarettes.",
+      "diagram": true
+    },
+    {
+      "id": "64",
+      "source": "cf8d2c1e-71ac-430a-8cf3-42bbdec58a4f",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "The diagram shows the production of pollutants in the air.\n\nWhich action by city residents would best reduce this type of pollution?",
+      "choices": [
+        "Delaying the servicing of their car engines",
+        "Using trains and buses instead of private cars",
+        "Leaving car engines running at the roadside",
+        "Driving alone to work instead of sharing cars"
+      ],
+      "answer": "B",
+      "explanation": "Public transport carries many people at once, so fewer vehicles are on the road and less exhaust gas is released.",
+      "diagram": true
+    },
+    {
+      "id": "65",
+      "source": "cf8d2c1e-71ac-430a-8cf3-42bbdec58a4f",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "The diagram shows the production of pollutants in the air.\n\nWhich group of people is most likely to suffer an attack after breathing in these pollutants?",
+      "choices": [
+        "Diabetes patients",
+        "Asthma patients",
+        "People with short sight",
+        "People with a broken arm"
+      ],
+      "answer": "B",
+      "explanation": "Smoke and gases from vehicles irritate the air passages and can trigger an asthma attack.",
+      "diagram": true
+    },
+    {
+      "id": "66",
+      "source": "2ca47aa3-722d-44ae-9753-b2486f60b7f8",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "The diagram shows a person whose diaphragm was broken in an accident.\n\nWhich structures can still help to change the volume of the person's thoracic cavity?",
+      "choices": [
+        "Cartilage rings",
+        "Intercostal muscles",
+        "Alveoli",
+        "Bronchioles"
+      ],
+      "answer": "B",
+      "explanation": "Both the diaphragm and the intercostal muscles change the volume of the thoracic cavity. The intercostal muscles can still move the rib cage.",
+      "diagram": true
+    },
+    {
+      "id": "67",
+      "source": "92c046a0-9100-4441-bd58-8ef6f18f4f46",
+      "topic": "2.1 Respiratory System",
+      "question": "Which list contains only structures of the human respiratory system?",
+      "choices": [
+        "Larynx, trachea and bronchus",
+        "Larynx, oesophagus and lung",
+        "Bronchus, kidney and pharynx",
+        "Trachea, stomach and alveolus"
+      ],
+      "answer": "A",
+      "explanation": "The larynx, trachea and bronchi all carry air. The oesophagus and stomach belong to the digestive system, and the kidney to the excretory system.",
+      "diagram": false
+    },
+    {
+      "id": "68",
+      "source": "92c046a0-9100-4441-bd58-8ef6f18f4f46",
+      "topic": "2.1 Respiratory System",
+      "question": "Why is breathing through the nose healthier than breathing through the mouth?",
+      "choices": [
+        "The nose adds extra oxygen to the inhaled air",
+        "The nose removes all nitrogen from the inhaled air",
+        "Air from the nose does not have to pass the trachea",
+        "Hairs and mucus in the nose trap dust and germs"
+      ],
+      "answer": "D",
+      "explanation": "The nasal cavity has hairs and mucus that filter the air. Air taken in through the mouth is not filtered in this way.",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "2d3e7e50-a737-4a15-affc-d1c7b342812a",
+      "topic": "2.1 Respiratory System",
+      "question": "What is the function of the epiglottis?",
+      "choices": [
+        "It pulls the rib cage upwards and outwards",
+        "It closes the trachea when food is swallowed",
+        "It exchanges gases between air and the blood",
+        "It produces sound when air passes through it"
+      ],
+      "answer": "B",
+      "explanation": "The epiglottis is a flap that covers the opening to the trachea during swallowing, so that food does not enter the air passage.",
+      "diagram": false
+    },
+    {
+      "id": "70",
+      "source": "2d3e7e50-a737-4a15-affc-d1c7b342812a",
+      "topic": "2.1 Respiratory System",
+      "question": "A boy talks and laughs while eating. He suddenly chokes and coughs. What is the most likely cause?",
+      "choices": [
+        "Food entered his oesophagus because it was fully open",
+        "His alveoli were filled with too much carbon dioxide",
+        "His diaphragm stopped separating his lungs and stomach",
+        "Food entered his trachea because it was not fully covered"
+      ],
+      "answer": "D",
+      "explanation": "When a person talks while eating, the epiglottis may not cover the opening to the trachea in time. Food enters the trachea and coughing pushes it out.",
+      "diagram": false
+    },
+    {
+      "id": "71",
+      "source": "bdd3ddc7-52ed-4cbc-9c35-1c746ddbf85c",
+      "topic": "2.1 Respiratory System",
+      "question": "What would most likely happen to the trachea if it had no rings of cartilage?",
+      "choices": [
+        "It would push food into the lungs during swallowing",
+        "It would collapse when the air pressure inside it falls",
+        "It would absorb oxygen directly into the bloodstream",
+        "It would divide into many more bronchi in each lung"
+      ],
+      "answer": "B",
+      "explanation": "The cartilage rings support the trachea and keep it open at all times, even when the air pressure inside it is low.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "92c046a0-9100-4441-bd58-8ef6f18f4f46",
+      "topic": "2.1 Respiratory System",
+      "question": "Where are the intercostal muscles found?",
+      "choices": [
+        "Below the lungs",
+        "Around the larynx",
+        "Inside the alveoli",
+        "Between the ribs"
+      ],
+      "answer": "D",
+      "explanation": "The intercostal muscles lie between the ribs. They contract and relax to move the rib cage. The muscle below the lungs is the diaphragm.",
+      "diagram": false
+    },
+    {
+      "id": "73",
+      "source": "bdd3ddc7-52ed-4cbc-9c35-1c746ddbf85c",
+      "topic": "2.1 Respiratory System",
+      "question": "Which arrangement shows the air passages from the widest to the narrowest?",
+      "choices": [
+        "Bronchiole → bronchus → trachea",
+        "Trachea → bronchiole → bronchus",
+        "Bronchus → trachea → bronchiole",
+        "Trachea → bronchus → bronchiole"
+      ],
+      "answer": "D",
+      "explanation": "The trachea divides into two narrower bronchi, and each bronchus branches into many bronchioles, which are narrower still.",
+      "diagram": false
+    },
+    {
+      "id": "74",
+      "source": "92c046a0-9100-4441-bd58-8ef6f18f4f46",
+      "topic": "2.1 Respiratory System",
+      "question": "Which statement about the human lungs is wrong?",
+      "choices": [
+        "They are found inside the thoracic cavity",
+        "They contain a very large number of alveoli",
+        "They are protected by the bones of the rib cage",
+        "They contain muscles that pump air in and out"
+      ],
+      "answer": "D",
+      "explanation": "The lungs have no muscles of their own to pump air. Air moves because the diaphragm and intercostal muscles change the volume of the thoracic cavity.",
+      "diagram": false
+    },
+    {
+      "id": "75",
+      "source": "92c046a0-9100-4441-bd58-8ef6f18f4f46",
+      "topic": "2.1 Respiratory System",
+      "question": "What is the main function of the respiratory system?",
+      "choices": [
+        "To digest food and absorb the nutrients",
+        "To take in oxygen and remove carbon dioxide",
+        "To pump blood to all parts of the body",
+        "To take in nitrogen and remove body heat"
+      ],
+      "answer": "B",
+      "explanation": "The respiratory system supplies oxygen for cellular respiration and removes the carbon dioxide produced by the cells.",
+      "diagram": false
+    },
+    {
+      "id": "76",
+      "source": "2d3e7e50-a737-4a15-affc-d1c7b342812a",
+      "topic": "2.1 Respiratory System",
+      "question": "A singer has a swollen larynx and loses her voice. Why does this happen?",
+      "choices": [
+        "The larynx filters dust from the air that is inhaled",
+        "The larynx contains the vocal cords that make sound",
+        "The larynx controls the movement of the diaphragm",
+        "The larynx is where oxygen diffuses into the blood"
+      ],
+      "answer": "B",
+      "explanation": "The vocal cords are in the larynx and vibrate to produce sound. When the larynx is swollen they cannot vibrate normally.",
+      "diagram": false
+    },
+    {
+      "id": "77",
+      "source": "9aaf6a45-235f-4911-9929-52c2ca52c8f3",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "In a model of the breathing mechanism, two balloons are fixed to a Y-shaped glass tube inside a bell jar. A thin rubber sheet covers the bottom of the bell jar.\n\nWhich part of the respiratory system does the rubber sheet represent?",
+      "choices": [
+        "Trachea",
+        "Diaphragm",
+        "Lungs",
+        "Rib cage"
+      ],
+      "answer": "B",
+      "explanation": "The rubber sheet at the bottom moves up and down like the diaphragm. The balloons represent the lungs and the bell jar represents the rib cage.",
+      "diagram": false
+    },
+    {
+      "id": "78",
+      "source": "9aaf6a45-235f-4911-9929-52c2ca52c8f3",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "In a model of the breathing mechanism, two balloons are fixed to a Y-shaped glass tube inside a bell jar. A thin rubber sheet covers the bottom of the bell jar.\n\nWhat happens when the rubber sheet is pulled down?",
+      "choices": [
+        "The glass tube becomes blocked",
+        "The balloons do not change",
+        "The balloons inflate",
+        "The balloons deflate"
+      ],
+      "answer": "C",
+      "explanation": "Pulling the sheet down increases the volume in the bell jar and lowers the air pressure, so outside air enters and inflates the balloons.",
+      "diagram": false
+    },
+    {
+      "id": "79",
+      "source": "74a3b58f-12c4-4d1a-af5b-c6974730746f",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "In a model of the breathing mechanism, two balloons are fixed to a Y-shaped glass tube inside a bell jar. A thin rubber sheet covers the bottom of the bell jar.\n\nThe rubber sheet is pushed upwards. Which changes take place inside the bell jar?",
+      "choices": [
+        "Volume: Increases | Air pressure: Increases",
+        "Volume: Decreases | Air pressure: Increases",
+        "Volume: Decreases | Air pressure: Decreases",
+        "Volume: Increases | Air pressure: Decreases"
+      ],
+      "answer": "B",
+      "explanation": "Pushing the sheet up makes the space smaller, so the air pressure rises and air is forced out of the balloons, as in exhalation.",
+      "diagram": false
+    },
+    {
+      "id": "80",
+      "source": "74a3b58f-12c4-4d1a-af5b-c6974730746f",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "In a model of the breathing mechanism, two balloons are fixed to a Y-shaped glass tube inside a bell jar. A thin rubber sheet covers the bottom of the bell jar.\n\nIn which way is this model different from the human breathing mechanism?",
+      "choices": [
+        "The balloons cannot fill with air like the lungs do",
+        "The glass tube cannot carry air like the trachea does",
+        "The rubber sheet cannot move like the diaphragm does",
+        "The wall of the bell jar cannot move like the rib cage"
+      ],
+      "answer": "D",
+      "explanation": "The rib cage moves up and out during inhalation, but the wall of a bell jar is rigid. The other parts do work like the real structures.",
+      "diagram": false
+    },
+    {
+      "id": "81",
+      "source": "9aaf6a45-235f-4911-9929-52c2ca52c8f3",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "Which sequence of events during inhalation is correct?",
+      "choices": [
+        "Muscles contract → volume decreases → pressure falls → air enters",
+        "Muscles relax → volume increases → pressure rises → air enters",
+        "Muscles relax → volume decreases → pressure rises → air enters",
+        "Muscles contract → volume increases → pressure falls → air enters"
+      ],
+      "answer": "D",
+      "explanation": "The diaphragm and intercostal muscles contract, which makes the thoracic cavity bigger. Its air pressure falls below the atmospheric pressure, so air enters.",
+      "diagram": false
+    },
+    {
+      "id": "82",
+      "source": "74a3b58f-12c4-4d1a-af5b-c6974730746f",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "A girl places her hands on her ribs and takes a deep breath in. What does she feel?",
+      "choices": [
+        "Her ribs move downwards and outwards",
+        "Her ribs move downwards and inwards",
+        "Her ribs do not move in any direction",
+        "Her ribs move upwards and outwards"
+      ],
+      "answer": "D",
+      "explanation": "During inhalation the intercostal muscles contract and pull the rib cage upwards and outwards.",
+      "diagram": false
+    },
+    {
+      "id": "83",
+      "source": "74a3b58f-12c4-4d1a-af5b-c6974730746f",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "The air pressure in a student's lungs is measured at four moments. The atmospheric pressure is 101.0 kPa.\n\nAt which pressure is the student breathing out?",
+      "choices": [
+        "100.8 kPa",
+        "101.4 kPa",
+        "101.0 kPa",
+        "100.5 kPa"
+      ],
+      "answer": "B",
+      "explanation": "Air leaves the lungs only when the pressure inside is higher than the atmospheric pressure, so the pressure must be more than 101.0 kPa.",
+      "diagram": false
+    },
+    {
+      "id": "84",
+      "source": "74a3b58f-12c4-4d1a-af5b-c6974730746f",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "The volume of a man's lungs is 2.4 litres after he breathes out and 2.9 litres after he breathes in. What volume of air enters his lungs in one breath?",
+      "choices": [
+        "2.4 litres",
+        "5.3 litres",
+        "2.9 litres",
+        "0.5 litres"
+      ],
+      "answer": "D",
+      "explanation": "Volume of air that enters = 2.9 − 2.4 = 0.5 litres.",
+      "diagram": false
+    },
+    {
+      "id": "85",
+      "source": "6cc73071-d0e2-43d7-b7b7-4c0b62aeb6af",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "Air from the lungs is blown through limewater. What is observed, and which gas causes it?",
+      "choices": [
+        "Limewater turns blue because of carbon dioxide",
+        "Limewater turns cloudy because of carbon dioxide",
+        "Limewater turns red because of water vapour",
+        "Limewater turns cloudy because of oxygen"
+      ],
+      "answer": "B",
+      "explanation": "Carbon dioxide turns limewater cloudy. Exhaled air has much more carbon dioxide than the surrounding air.",
+      "diagram": false
+    },
+    {
+      "id": "86",
+      "source": "6cc73071-d0e2-43d7-b7b7-4c0b62aeb6af",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "Inhaled air is drawn through limewater in flask P, and exhaled air is blown through limewater in flask Q for the same time. Which result is expected?",
+      "choices": [
+        "The limewater in Q becomes cloudier than in P",
+        "The limewater in P and Q turns equally cloudy",
+        "The limewater in P and Q stays equally clear",
+        "The limewater in P becomes cloudier than in Q"
+      ],
+      "answer": "A",
+      "explanation": "Exhaled air has about 4% carbon dioxide while inhaled air has only about 0.03%, so the limewater in Q becomes much cloudier.",
+      "diagram": false
+    },
+    {
+      "id": "87",
+      "source": "cc74dc0b-d60a-4bcf-a840-236eab4cd5ad",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "A burning candle is covered with a gas jar of atmospheric air, and an identical candle is covered with a gas jar of exhaled air. Which observation is correct?",
+      "choices": [
+        "The candle in exhaled air goes out first",
+        "Both candles continue burning without stopping",
+        "Both candles go out at exactly the same time",
+        "The candle in atmospheric air goes out first"
+      ],
+      "answer": "A",
+      "explanation": "Burning needs oxygen. Exhaled air has less oxygen (about 16%) than atmospheric air (about 21%), so its candle goes out sooner.",
+      "diagram": false
+    },
+    {
+      "id": "88",
+      "source": "cc74dc0b-d60a-4bcf-a840-236eab4cd5ad",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "A student compares how long a candle burns in jars of inhaled air and exhaled air. Which variable must be kept the same?",
+      "choices": [
+        "The volume of the gas jars",
+        "The time the candle burns",
+        "The percentage of oxygen in the jars",
+        "The type of air in the jars"
+      ],
+      "answer": "A",
+      "explanation": "The size of the jar affects how much air there is, so it must be fixed. The type of air is changed, and the burning time is measured.",
+      "diagram": false
+    },
+    {
+      "id": "89",
+      "source": "cc74dc0b-d60a-4bcf-a840-236eab4cd5ad",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "Inhaled air contains 21% oxygen and exhaled air contains 16% oxygen. How much less oxygen is there in 500 cm³ of exhaled air than in 500 cm³ of inhaled air?",
+      "choices": [
+        "105 cm³",
+        "80 cm³",
+        "25 cm³",
+        "5 cm³"
+      ],
+      "answer": "C",
+      "explanation": "The difference is 21% − 16% = 5%. 5% of 500 cm³ = 25 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "90",
+      "source": "cc74dc0b-d60a-4bcf-a840-236eab4cd5ad",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "Exhaled air contains about 4% carbon dioxide. What volume of carbon dioxide is in 600 cm³ of exhaled air?",
+      "choices": [
+        "24 cm³",
+        "96 cm³",
+        "150 cm³",
+        "4 cm³"
+      ],
+      "answer": "A",
+      "explanation": "Volume of carbon dioxide = 4 ÷ 100 × 600 = 24 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "91",
+      "source": "6cc73071-d0e2-43d7-b7b7-4c0b62aeb6af",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "Two samples of air were tested.\n\nSample R: 21% oxygen, 0.03% carbon dioxide\nSample S: 16% oxygen, 4% carbon dioxide\n\nWhich conclusion is correct?",
+      "choices": [
+        "R is exhaled air because oxygen has been made by the cells",
+        "S is exhaled air because oxygen has been used by the cells",
+        "R is exhaled air because it has less carbon dioxide than S",
+        "S is inhaled air because it has more carbon dioxide than R"
+      ],
+      "answer": "B",
+      "explanation": "Body cells use oxygen and produce carbon dioxide in respiration, so exhaled air has less oxygen and more carbon dioxide than inhaled air.",
+      "diagram": false
+    },
+    {
+      "id": "92",
+      "source": "6cc73071-d0e2-43d7-b7b7-4c0b62aeb6af",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "A boy breathes out onto a cold mirror and a thin layer of water droplets forms. What does this show about exhaled air?",
+      "choices": [
+        "It contains more oxygen",
+        "It contains no nitrogen",
+        "It contains water vapour",
+        "It is colder than the mirror"
+      ],
+      "answer": "C",
+      "explanation": "Water vapour in the warm exhaled air cools and condenses into droplets on the cold mirror.",
+      "diagram": false
+    },
+    {
+      "id": "93",
+      "source": "b7d5eceb-a8a3-4b7b-bb6e-c6963c6a70d6",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "What is meant by diffusion of gases in the lungs?",
+      "choices": [
+        "Movement of gas from a region of higher to lower concentration",
+        "Movement of water from the blood into the air in the alveoli",
+        "Movement of air caused by the contraction of the diaphragm",
+        "Movement of gas from a region of lower to higher concentration"
+      ],
+      "answer": "A",
+      "explanation": "In diffusion, gas particles move from a region of higher concentration to a region of lower concentration.",
+      "diagram": false
+    },
+    {
+      "id": "94",
+      "source": "507fd3d7-c912-49b1-ab15-4a17cfcee9a7",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "Which word equation represents the reaction that takes place in the blood capillaries of the lungs?",
+      "choices": [
+        "Oxyhaemoglobin → haemoglobin + oxygen",
+        "Glucose + water → oxygen + haemoglobin",
+        "Haemoglobin + glucose → oxyhaemoglobin",
+        "Haemoglobin + oxygen → oxyhaemoglobin"
+      ],
+      "answer": "D",
+      "explanation": "The oxygen concentration in the lungs is high, so haemoglobin in the red blood cells combines with oxygen to form oxyhaemoglobin.",
+      "diagram": false
+    },
+    {
+      "id": "95",
+      "source": "507fd3d7-c912-49b1-ab15-4a17cfcee9a7",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "Where in the body does oxyhaemoglobin release most of its oxygen?",
+      "choices": [
+        "Near body cells with a low oxygen concentration",
+        "In the trachea when the air is being exhaled",
+        "In the nasal cavity when the air is being inhaled",
+        "Near alveoli with a high oxygen concentration"
+      ],
+      "answer": "A",
+      "explanation": "Body cells use up oxygen, so the oxygen concentration around them is low. Oxyhaemoglobin breaks down there and releases oxygen.",
+      "diagram": false
+    },
+    {
+      "id": "96",
+      "source": "507fd3d7-c912-49b1-ab15-4a17cfcee9a7",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "What is the oxygen that reaches the body cells used for?",
+      "choices": [
+        "To oxidise glucose and release energy",
+        "To break down carbon dioxide into water",
+        "To digest proteins into amino acids",
+        "To make glucose from carbon dioxide"
+      ],
+      "answer": "A",
+      "explanation": "In cellular respiration, oxygen reacts with glucose to release energy, carbon dioxide and water.",
+      "diagram": false
+    },
+    {
+      "id": "97",
+      "source": "507fd3d7-c912-49b1-ab15-4a17cfcee9a7",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "In cellular respiration, which substances are produced together with energy?",
+      "choices": [
+        "Carbon dioxide and glucose",
+        "Oxygen and glucose",
+        "Oxygen and water",
+        "Carbon dioxide and water"
+      ],
+      "answer": "D",
+      "explanation": "Glucose + oxygen → carbon dioxide + water + energy.",
+      "diagram": false
+    },
+    {
+      "id": "98",
+      "source": "3e97bba6-47c5-4490-af6e-e59a994ca065",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "Mountain climbers often feel breathless near the top of a very high mountain. What is the reason?",
+      "choices": [
+        "More oxygen diffuses into the blood in the lungs",
+        "The alveoli increase in number at high altitudes",
+        "Less oxygen diffuses into the blood in the lungs",
+        "The body cells stop needing oxygen at high altitudes"
+      ],
+      "answer": "C",
+      "explanation": "The oxygen concentration of the air falls at high altitudes. The concentration difference between the alveoli and the blood is smaller, so less oxygen diffuses into the blood.",
+      "diagram": false
+    },
+    {
+      "id": "99",
+      "source": "3e97bba6-47c5-4490-af6e-e59a994ca065",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "Why does a runner breathe faster and deeper during a race than at rest?",
+      "choices": [
+        "The haemoglobin in the blood is used up during the race",
+        "The muscle cells need less oxygen and make less carbon dioxide",
+        "The muscle cells need more oxygen and make more carbon dioxide",
+        "The diaphragm stops moving, so only the lungs pump the air"
+      ],
+      "answer": "C",
+      "explanation": "Muscle cells respire faster during a race. Faster, deeper breathing supplies more oxygen and removes more carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "100",
+      "source": "74a3b58f-12c4-4d1a-af5b-c6974730746f",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "A student counts his breaths. At rest he breathes 16 times in one minute. After running he breathes 20 times in 30 seconds.\n\nBy how many breaths per minute has his breathing rate increased?",
+      "choices": [
+        "20",
+        "4",
+        "24",
+        "40"
+      ],
+      "answer": "C",
+      "explanation": "After running: 20 breaths in 30 seconds = 40 breaths per minute. Increase = 40 − 16 = 24 breaths per minute.",
+      "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "b7d5eceb-a8a3-4b7b-bb6e-c6963c6a70d6",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "Which feature of the alveolus allows oxygen to dissolve before it diffuses into the blood?",
+      "choices": [
+        "Its very small size",
+        "Its moist inner wall",
+        "Its connection to a bronchiole",
+        "Its round, hollow shape"
+      ],
+      "answer": "B",
+      "explanation": "The wall of the alveolus is covered by a thin layer of moisture. Oxygen dissolves in this moisture and then diffuses across the wall.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "b7d5eceb-a8a3-4b7b-bb6e-c6963c6a70d6",
+      "topic": "2.2 Movement and Exchange of Gases in the Human Body",
+      "question": "How does breathing differ from cellular respiration?",
+      "choices": [
+        "Breathing happens only at night; respiration happens only by day",
+        "Breathing uses up glucose; respiration uses only the rib muscles",
+        "Breathing moves air in and out; respiration releases energy in cells",
+        "Breathing releases energy in cells; respiration moves air in and out"
+      ],
+      "answer": "C",
+      "explanation": "Breathing is the movement of air into and out of the lungs. Cellular respiration is the breakdown of glucose in cells to release energy.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "915b70d7-506a-41f3-b71f-c34958e68f1f",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "Which of the following can trigger an asthma attack?\n\nI. Pollen\nII. Animal fur\nIII. Dust\nIV. Clean, filtered air",
+      "choices": [
+        "I, II and III only",
+        "I, II and IV only",
+        "I, III and IV only",
+        "II, III and IV only"
+      ],
+      "answer": "A",
+      "explanation": "Pollen, animal fur and dust irritate sensitive air passages and can trigger an attack. Clean, filtered air does not.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "915b70d7-506a-41f3-b71f-c34958e68f1f",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "Which advice is most suitable for a student who has asthma?",
+      "choices": [
+        "Jog outdoors when the haze is thick",
+        "Keep the bedroom free of dust",
+        "Let a furry pet sleep on the bed",
+        "Stay in rooms where people smoke"
+      ],
+      "answer": "B",
+      "explanation": "Dust can trigger asthma, so a dust-free bedroom lowers the chance of an attack. Fur, haze and cigarette smoke are all triggers.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "5c10e7d0-ad17-4725-90ea-c3f1f20a9281",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "Which match of a respiratory disease and the part mainly affected is correct?",
+      "choices": [
+        "Bronchitis: the diaphragm",
+        "Emphysema: the larynx",
+        "Emphysema: the alveoli",
+        "Bronchitis: the alveoli"
+      ],
+      "answer": "C",
+      "explanation": "In emphysema the walls of the alveoli are damaged. In bronchitis the bronchi are inflamed.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "5c10e7d0-ad17-4725-90ea-c3f1f20a9281",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "Which substances in cigarette smoke can cause the cells of the lungs to grow without control?",
+      "choices": [
+        "Enzymes",
+        "Vitamins",
+        "Carcinogens",
+        "Antibodies"
+      ],
+      "answer": "C",
+      "explanation": "Carcinogens are substances that cause cancer, which is the uncontrolled growth of cells.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "46f9f223-0b30-4edd-855a-415189132142",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "In an experiment, cigarette smoke is drawn through clean white cotton wool. What happens to the cotton wool, and why?",
+      "choices": [
+        "It turns blue because of nicotine",
+        "It turns brown because of oxygen",
+        "It turns brown because of tar",
+        "It stays white as smoke is only gas"
+      ],
+      "answer": "C",
+      "explanation": "Tar in the smoke is trapped by the cotton wool and turns it brown or yellowish-brown. The same thing happens in a smoker's lungs.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "46f9f223-0b30-4edd-855a-415189132142",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "Cigarette smoke is bubbled through blue litmus solution, which then turns red. What does this show about cigarette smoke?",
+      "choices": [
+        "It contains alkaline substances",
+        "It contains neutral substances only",
+        "It contains acidic substances",
+        "It contains a large amount of oxygen"
+      ],
+      "answer": "C",
+      "explanation": "Acids turn blue litmus red. The acidic substances in cigarette smoke irritate and damage the tissues of the lungs.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "46f9f223-0b30-4edd-855a-415189132142",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "In an experiment on the effect of cigarette smoke on the lungs, the apparatus is first run with air and no cigarette. What is the purpose of this step?",
+      "choices": [
+        "To make the cotton wool in the apparatus turn brown",
+        "To remove all the oxygen from inside the apparatus",
+        "To compare the results with those from cigarette smoke",
+        "To increase the amount of tar that will be collected"
+      ],
+      "answer": "C",
+      "explanation": "The run without a cigarette is a control. It shows that any change seen later is caused by the smoke and not by ordinary air.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "46f9f223-0b30-4edd-855a-415189132142",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "The mass of tar trapped in cotton wool was measured after different numbers of cigarettes were burnt.\n\n1 cigarette: 12 mg\n2 cigarettes: 24 mg\n3 cigarettes: 36 mg\n\nWhat mass of tar is expected from 5 cigarettes?",
+      "choices": [
+        "72 mg",
+        "41 mg",
+        "48 mg",
+        "60 mg"
+      ],
+      "answer": "D",
+      "explanation": "Each cigarette adds 12 mg of tar, so 5 cigarettes give 5 × 12 = 60 mg.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "cf8d2c1e-71ac-430a-8cf3-42bbdec58a4f",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "A person sits in a closed garage with a car engine running and becomes unconscious. What is the best explanation?",
+      "choices": [
+        "Carbon monoxide took the place of oxygen in his blood",
+        "Carbon monoxide made his haemoglobin carry more oxygen",
+        "Water vapour from the car filled all of his alveoli",
+        "Nitrogen in the air changed into oxyhaemoglobin"
+      ],
+      "answer": "A",
+      "explanation": "Carbon monoxide combines easily with haemoglobin to form carboxyhaemoglobin, so his blood carried too little oxygen to his brain.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "36354275-525f-4564-af1f-b3857af5dc55",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "During a period of thick haze, more people visit clinics with coughs and breathing difficulty. What is the main reason?",
+      "choices": [
+        "Haze stops the diaphragm from separating the organs",
+        "Fine particles in the air irritate their air passages",
+        "Haze removes all the mucus from the nasal cavity",
+        "The air contains more oxygen than the lungs can use"
+      ],
+      "answer": "B",
+      "explanation": "Haze contains smoke and fine dust. When these are inhaled they irritate the air passages and cause coughing and breathing problems.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "36354275-525f-4564-af1f-b3857af5dc55",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "Air pollutant index (API) readings were taken in a town for four days.\n\nMonday: 48\nTuesday: 95\nWednesday: 162\nThursday: 210\n\nOn which day would it be best to hold an outdoor sports event?",
+      "choices": [
+        "Wednesday",
+        "Tuesday",
+        "Thursday",
+        "Monday"
+      ],
+      "answer": "D",
+      "explanation": "A lower API means cleaner air. Monday has the lowest reading, so it is the best day for outdoor activity.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "800d0899-30ca-443f-a3ee-f0f8cc2534d3",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "Which person is a passive smoker?",
+      "choices": [
+        "A child sitting beside his father who is smoking",
+        "A woman who stopped smoking five years ago",
+        "A teenager who has just started smoking at school",
+        "A man who smokes only one cigarette each week"
+      ],
+      "answer": "A",
+      "explanation": "A passive smoker does not smoke but breathes in the smoke from other people's cigarettes.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "800d0899-30ca-443f-a3ee-f0f8cc2534d3",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "A worker cuts cement blocks and produces a lot of dust every day. Which item best protects his respiratory system?",
+      "choices": [
+        "A safety helmet",
+        "A pair of gloves",
+        "A pair of earplugs",
+        "A face mask"
+      ],
+      "answer": "D",
+      "explanation": "A face mask filters out much of the dust before it enters the nose and mouth.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "5c10e7d0-ad17-4725-90ea-c3f1f20a9281",
+      "topic": "2.3 Health of the Human Respiratory System",
+      "question": "In a survey, the number of lung cancer cases per 100 000 people was recorded.\n\nNon-smokers: 10\nSmokers of 10 cigarettes a day: 80\nSmokers of 20 cigarettes a day: 160\n\nWhich conclusion can be made?",
+      "choices": [
+        "People who do not smoke can never get lung cancer",
+        "The more cigarettes smoked, the lower the risk of lung cancer",
+        "The more cigarettes smoked, the higher the risk of lung cancer",
+        "The number of cigarettes smoked does not affect the risk"
+      ],
+      "answer": "C",
+      "explanation": "The number of cases rises as the number of cigarettes rises. Non-smokers still had 10 cases, so they are not free of the disease.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "1611cac3-cea7-4c67-95d1-cc14725ee6d1",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "Which match of an animal and its respiratory structure is correct?",
+      "choices": [
+        "Cockroach: moist outer skin",
+        "Cockroach: tracheal system",
+        "Tilapia: lungs with alveoli",
+        "Tilapia: tracheal system"
+      ],
+      "answer": "B",
+      "explanation": "A cockroach is an insect and uses a tracheal system. A tilapia is a fish and uses gills.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "1611cac3-cea7-4c67-95d1-cc14725ee6d1",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "A frog can stay under water for a long time without coming up to breathe. How does it get oxygen?",
+      "choices": [
+        "Oxygen in the water passes through its gill cover",
+        "Oxygen in the water diffuses through its moist skin",
+        "Oxygen is made by the cells under its moist skin",
+        "Oxygen in the water enters through its spiracles"
+      ],
+      "answer": "B",
+      "explanation": "The skin of a frog is thin, moist and rich in blood capillaries, so oxygen dissolved in the water diffuses through it into the blood.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "1611cac3-cea7-4c67-95d1-cc14725ee6d1",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "Which two respiratory structures does an adult frog use for gaseous exchange?",
+      "choices": [
+        "Lungs and tracheae",
+        "Lungs and moist skin",
+        "Gills and spiracles",
+        "Gills and tracheae"
+      ],
+      "answer": "B",
+      "explanation": "An adult frog exchanges gases through both its lungs and its moist skin.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "1611cac3-cea7-4c67-95d1-cc14725ee6d1",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "Why will a frog die if its skin becomes completely dry?",
+      "choices": [
+        "Water can no longer flow over its gills and filaments",
+        "Its skin grows more capillaries and loses all its blood",
+        "Air can no longer enter the openings of its tracheae",
+        "Gases can no longer dissolve and diffuse through its skin"
+      ],
+      "answer": "D",
+      "explanation": "Gases must dissolve in the moisture on the skin before they can diffuse into the blood. A dry skin stops this exchange.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "1611cac3-cea7-4c67-95d1-cc14725ee6d1",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "Which features are shared by the respiratory surfaces of humans, frogs, fish and insects?\n\nI. Thin\nII. Moist\nIII. Covered with cartilage\nIV. Large surface area",
+      "choices": [
+        "II, III and IV only",
+        "I, II and IV only",
+        "I, III and IV only",
+        "I, II and III only"
+      ],
+      "answer": "B",
+      "explanation": "All efficient respiratory surfaces are thin, moist and large in surface area. Cartilage supports the trachea; it does not cover respiratory surfaces.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "6dc1b819-5745-4a0d-9cbf-e9ffce9bbca6",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "Why does a fish open and close its mouth again and again in water?",
+      "choices": [
+        "To push water into its tracheal system",
+        "To take in air bubbles for its two lungs",
+        "To make fresh water flow over its gills",
+        "To keep the inside of its body warm"
+      ],
+      "answer": "C",
+      "explanation": "Water enters the mouth and flows over the gills, bringing a steady supply of dissolved oxygen for gaseous exchange.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "69cbb363-6672-463c-a1a8-b1fae4b26069",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "Which statement describes gaseous exchange in an insect at the ends of its tracheoles?",
+      "choices": [
+        "Carbon dioxide diffuses into the cells and oxygen diffuses out",
+        "Oxygen diffuses into the cells and carbon dioxide diffuses out",
+        "Oxygen and carbon dioxide both diffuse out of the body cells",
+        "Oxygen combines with haemoglobin and flows to the lungs"
+      ],
+      "answer": "B",
+      "explanation": "The cells use oxygen and make carbon dioxide, so oxygen diffuses from the tracheoles into the cells and carbon dioxide diffuses the other way.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "69cbb363-6672-463c-a1a8-b1fae4b26069",
+      "topic": "2.4 Adaptations in Respiratory Systems",
+      "question": "A grasshopper contracts and relaxes the muscles of its abdomen. How does this help its breathing?",
+      "choices": [
+        "It moves blood into the alveoli of its lungs",
+        "It moves water across its gill filaments",
+        "It moves mucus out through its mouth",
+        "It moves air into and out of the tracheae"
+      ],
+      "answer": "D",
+      "explanation": "The movement of the abdomen pumps air into and out of the tracheal system through the spiracles.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "c8484495-2827-4687-b072-14db7b731fce",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "Through which structures on a woody stem does gaseous exchange take place?",
+      "choices": [
+        "Stomata",
+        "Spiracles",
+        "Lenticels",
+        "Root hairs"
+      ],
+      "answer": "C",
+      "explanation": "Lenticels are small pores on woody stems that let gases diffuse in and out. Stomata are found mainly on leaves.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "c8484495-2827-4687-b072-14db7b731fce",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "Why do mangrove trees need roots that grow upwards into the air?",
+      "choices": [
+        "The leaves of the trees do not have any stomata",
+        "The waterlogged mud contains very little oxygen",
+        "The roots need sunlight to take in water from mud",
+        "The waterlogged mud contains too much oxygen"
+      ],
+      "answer": "B",
+      "explanation": "Mangrove trees grow in muddy, waterlogged soil that has little oxygen, so their aerial roots take in oxygen from the air.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "0757dca9-c5ce-462a-8dcd-fe50e14ec4f6",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "What is a stoma?",
+      "choices": [
+        "A tube that carries food in a leaf",
+        "A pore between two guard cells",
+        "A layer that covers a woody stem",
+        "A cell that transports water"
+      ],
+      "answer": "B",
+      "explanation": "A stoma is a tiny pore, found mostly on the lower surface of a leaf, with a pair of guard cells controlling its size.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "0757dca9-c5ce-462a-8dcd-fe50e14ec4f6",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "Guard cells can carry out photosynthesis. How does this help the stoma to open in the daytime?",
+      "choices": [
+        "Oxygen builds up, so the guard cells become flaccid",
+        "Glucose builds up, so water enters the guard cells",
+        "Glucose is used up, so water leaves the guard cells",
+        "Water is used up, so the guard cells become smaller"
+      ],
+      "answer": "B",
+      "explanation": "Glucose made in the guard cells lowers their water concentration. Water enters by osmosis, the guard cells become turgid and the stoma opens.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "b5bf9a9e-9ac7-4714-abe1-2ec79a611b76",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "Which comparison between osmosis and diffusion is correct?",
+      "choices": [
+        "Osmosis: happens in animals only | Diffusion: happens in plants only",
+        "Osmosis: water only | Diffusion: gases can move",
+        "Osmosis: gases only | Diffusion: water cannot move",
+        "Osmosis: needs no membrane | Diffusion: needs a membrane"
+      ],
+      "answer": "B",
+      "explanation": "Osmosis is the movement of water molecules through a semi-permeable membrane. Gases such as oxygen and carbon dioxide move by diffusion.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "606a400c-4e4c-4b54-aae3-8a9c433fa33c",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "How does closing its stomata during a hot, dry afternoon help a plant, and what is the disadvantage?",
+      "choices": [
+        "It loses less water, but takes in less carbon dioxide",
+        "It loses more water, but takes in less carbon dioxide",
+        "It loses less water, but takes in more carbon dioxide",
+        "It loses more water, but takes in more carbon dioxide"
+      ],
+      "answer": "A",
+      "explanation": "Closed stomata reduce water loss, but carbon dioxide cannot diffuse in easily, so the rate of photosynthesis falls.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "ddb371d6-4266-42e9-868d-c72d7662214b",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "Which statement about gas processes in a green plant is correct?",
+      "choices": [
+        "Photosynthesis takes place only during the night",
+        "Photosynthesis takes place all day and all night",
+        "Respiration takes place only during the night",
+        "Respiration takes place all day and all night"
+      ],
+      "answer": "D",
+      "explanation": "Living cells respire all the time. Photosynthesis takes place only when there is light.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "ddb371d6-4266-42e9-868d-c72d7662214b",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "In bright light, a plant gives out oxygen even though its cells are also respiring. Why?",
+      "choices": [
+        "Photosynthesis makes oxygen faster than respiration uses it",
+        "Respiration makes oxygen faster than photosynthesis uses it",
+        "Photosynthesis and respiration both produce oxygen gas",
+        "Respiration stops completely when the light becomes bright"
+      ],
+      "answer": "A",
+      "explanation": "In bright light the rate of photosynthesis is higher than the rate of respiration, so the extra oxygen diffuses out through the stomata.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "606a400c-4e4c-4b54-aae3-8a9c433fa33c",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "The average width of the stomata of a plant was measured.\n\n6 a.m.: 2 units\n10 a.m.: 9 units\n2 p.m.: 7 units\n10 p.m.: 0 units\n\nAt which time does the plant exchange gases with the air most slowly?",
+      "choices": [
+        "10 a.m.",
+        "6 a.m.",
+        "10 p.m.",
+        "2 p.m."
+      ],
+      "answer": "C",
+      "explanation": "At 10 p.m. the width is 0 units, so the stomata are closed and gases can hardly pass through them.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "41564843-7fea-4708-9a2f-c80980e60bfd",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "Leaves of plant K are wiped clean every day, while leaves of plant L beside a dusty road are never cleaned. After several weeks, K grows better than L. What is the best explanation?",
+      "choices": [
+        "L has more stomata and receives more light",
+        "K has blocked stomata and receives less light",
+        "L has blocked stomata and receives less light",
+        "K has no need for carbon dioxide or light"
+      ],
+      "answer": "C",
+      "explanation": "Dust blocks the stomata and covers the leaf surface of L, so less carbon dioxide and light reach its cells and it makes less food.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "41564843-7fea-4708-9a2f-c80980e60bfd",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "Which action helps plants in a town to carry out gaseous exchange well?",
+      "choices": [
+        "Allowing open burning near the parks",
+        "Reducing smoke and dust from factories",
+        "Covering the leaves with a layer of oil",
+        "Building more roads beside the parks"
+      ],
+      "answer": "B",
+      "explanation": "Less smoke and dust means fewer blocked stomata, so gases can diffuse in and out of the leaves freely.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "0757dca9-c5ce-462a-8dcd-fe50e14ec4f6",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "In an experiment, the lower surface of leaf P is coated with petroleum jelly. Leaf Q is left uncoated. Both leaves stay on the same plant in sunlight. Most of the stomata are on the lower surface.\n\nWhich result is expected after a few hours?",
+      "choices": [
+        "P makes more starch because more carbon dioxide enters it",
+        "Q makes less starch because less carbon dioxide enters it",
+        "P makes less starch because less carbon dioxide enters it",
+        "P and Q make equal starch because both receive sunlight"
+      ],
+      "answer": "C",
+      "explanation": "The petroleum jelly blocks the stomata of P, so little carbon dioxide can diffuse in. P photosynthesises less and makes less starch.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "606a400c-4e4c-4b54-aae3-8a9c433fa33c",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "Which row describes the guard cells correctly?",
+      "choices": [
+        "Stoma open: turgid | Stoma closed: flaccid",
+        "Stoma open: flaccid | Stoma closed: turgid",
+        "Stoma open: turgid | Stoma closed: turgid",
+        "Stoma open: flaccid | Stoma closed: flaccid"
+      ],
+      "answer": "A",
+      "explanation": "Turgid guard cells curve outwards and open the pore. When they lose water and become flaccid, the pore closes.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "978af123-d107-4278-8a6d-523c4a5037da",
+      "topic": "2.5 Gaseous Exchange in Plants",
+      "question": "What is the correct path of carbon dioxide from the air to a photosynthesising cell in a leaf?",
+      "choices": [
+        "Stoma → air spaces between cells → leaf cell",
+        "Leaf cell → stoma → air spaces between cells",
+        "Lenticel → root hair → stoma → leaf cell",
+        "Air spaces between cells → stoma → leaf cell"
+      ],
+      "answer": "A",
+      "explanation": "Carbon dioxide diffuses in through a stoma, spreads through the air spaces between the cells, and then diffuses into the leaf cells.",
       "diagram": false
     }
   ]
