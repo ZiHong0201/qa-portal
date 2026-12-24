@@ -1,0 +1,1506 @@
+{
+  "bot": "science",
+  "chapter": "Form 2|8",
+  "questions": [
+    {
+      "id": "001",
+      "source": "e65f8009-4b6a-4bdc-8045-af650241dbe0",
+      "topic": "8.1 Force",
+      "question": "Which of the following best describes a force?",
+      "choices": [
+        "The energy stored in a moving object",
+        "The space taken up by an object",
+        "A push or a pull acting on an object",
+        "The amount of matter in an object"
+      ],
+      "answer": "C",
+      "explanation": "A force is a push or a pull. The amount of matter is mass and the space taken up is volume.",
+      "diagram": false
+    },
+    {
+      "id": "002",
+      "source": "6937d7e6-5604-4646-b179-8ce53495c3ae",
+      "topic": "8.1 Force",
+      "question": "A spring balance is used to measure the weight of a fish. What is the S.I. unit of weight?",
+      "choices": [
+        "Pascal",
+        "Kilogram",
+        "Newton",
+        "Joule"
+      ],
+      "answer": "C",
+      "explanation": "Weight is a force, and the S.I. unit of force is the newton (N). The kilogram is the unit of mass.",
+      "diagram": false
+    },
+    {
+      "id": "003",
+      "source": "1b432ad9-57be-4892-bee8-d9b49d5d1ee2",
+      "topic": "8.1 Force",
+      "question": "A watermelon has a mass of 5 kg. What is its weight on Earth?\n[1 kg = 10 N]",
+      "choices": [
+        "50 N",
+        "500 N",
+        "0.5 N",
+        "5 N"
+      ],
+      "answer": "A",
+      "explanation": "Weight = 5 kg × 10 N/kg = 50 N.",
+      "diagram": false
+    },
+    {
+      "id": "004",
+      "source": "1b432ad9-57be-4892-bee8-d9b49d5d1ee2",
+      "topic": "8.1 Force",
+      "question": "An astronaut travels from the Earth to the Moon, where the gravitational pull is weaker. What happens to his mass and his weight?",
+      "choices": [
+        "Mass and weight both stay the same",
+        "Mass decreases; weight stays the same",
+        "Mass stays the same; weight decreases",
+        "Mass and weight both decrease"
+      ],
+      "answer": "C",
+      "explanation": "Mass is the amount of matter and does not change. Weight is the gravitational force on the object, so it is smaller where gravity is weaker.",
+      "diagram": false
+    },
+    {
+      "id": "005",
+      "source": "9a6d02d7-ea26-466c-93ee-f5dba5dcd629",
+      "topic": "8.1 Force",
+      "question": "A student draws an arrow to represent a force acting on a box. What do the length of the arrow and the arrowhead show?",
+      "choices": [
+        "Length: magnitude; arrowhead: direction",
+        "Length: point of application; arrowhead: magnitude",
+        "Length: magnitude; arrowhead: point of application",
+        "Length: direction; arrowhead: magnitude"
+      ],
+      "answer": "A",
+      "explanation": "A force has magnitude, direction and a point of application. The length of the arrow shows the magnitude and the arrowhead shows the direction.",
+      "diagram": false
+    },
+    {
+      "id": "006",
+      "source": "e65f8009-4b6a-4bdc-8045-af650241dbe0",
+      "topic": "8.1 Force",
+      "question": "A rubber duck floats in a bathtub. Which force pushes the duck upwards?",
+      "choices": [
+        "Buoyant force",
+        "Frictional force",
+        "Normal force",
+        "Elastic force"
+      ],
+      "answer": "A",
+      "explanation": "A buoyant force (upthrust) acts upwards on any object placed in a fluid such as water.",
+      "diagram": false
+    },
+    {
+      "id": "007",
+      "source": "2250265e-4c23-419f-b6ab-780c76a25316",
+      "topic": "8.1 Force",
+      "question": "A boy pulls back the rubber band of a catapult and lets go. The stone flies off. Which force launches the stone?",
+      "choices": [
+        "Buoyant force",
+        "Normal force",
+        "Elastic force",
+        "Gravitational force"
+      ],
+      "answer": "C",
+      "explanation": "A stretched rubber band exerts an elastic force as it returns to its original shape.",
+      "diagram": false
+    },
+    {
+      "id": "008",
+      "source": "66c180a5-9e3f-4314-a4f3-4c1863865f69",
+      "topic": "8.1 Force",
+      "question": "A box slides to the right across a rough floor. In which direction does the frictional force act on the box?",
+      "choices": [
+        "Upwards",
+        "To the left",
+        "To the right",
+        "Downwards"
+      ],
+      "answer": "B",
+      "explanation": "Frictional force always acts opposite to the direction of motion, so it acts to the left.",
+      "diagram": false
+    },
+    {
+      "id": "009",
+      "source": "e65f8009-4b6a-4bdc-8045-af650241dbe0",
+      "topic": "8.1 Force",
+      "question": "A swimmer pushes the water backwards with her hands and moves forwards. Which statement explains this?",
+      "choices": [
+        "The water exerts a buoyant force forwards on her",
+        "Her weight becomes smaller in the water",
+        "The friction of the water pushes her forwards",
+        "The water exerts a reaction force forwards on her"
+      ],
+      "answer": "D",
+      "explanation": "Her push on the water is the action. The water pushes back on her with an equal reaction force in the opposite direction, which is forwards.",
+      "diagram": false
+    },
+    {
+      "id": "010",
+      "source": "9a6d02d7-ea26-466c-93ee-f5dba5dcd629",
+      "topic": "8.1 Force",
+      "question": "A vase presses down on a table with a force of 20 N. This is the action force. What is the reaction force of the table on the vase?",
+      "choices": [
+        "20 N downwards",
+        "10 N upwards",
+        "40 N upwards",
+        "20 N upwards"
+      ],
+      "answer": "D",
+      "explanation": "Action and reaction forces are equal in magnitude and opposite in direction, so the table pushes up with 20 N.",
+      "diagram": false
+    },
+    {
+      "id": "011",
+      "source": "66c180a5-9e3f-4314-a4f3-4c1863865f69",
+      "topic": "8.1 Force",
+      "question": "In which of the following situations is friction useful?\n\nI. Striking a match\nII. Braking a bicycle\nIII. Pistons moving in an engine\nIV. Skating on ice",
+      "choices": [
+        "I and III",
+        "II and IV",
+        "I and II",
+        "III and IV"
+      ],
+      "answer": "C",
+      "explanation": "Friction is needed to light a match and to stop a bicycle. In an engine and in ice skating, friction should be as small as possible.",
+      "diagram": false
+    },
+    {
+      "id": "012",
+      "source": "66c180a5-9e3f-4314-a4f3-4c1863865f69",
+      "topic": "8.1 Force",
+      "question": "A door hinge squeaks and is hard to turn. What should be done, and why?",
+      "choices": [
+        "Tighten the screws to reduce the weight",
+        "Apply oil to increase the friction",
+        "Apply oil to reduce the friction",
+        "Rub it with sandpaper to reduce the friction"
+      ],
+      "answer": "C",
+      "explanation": "Oil is a lubricant. It reduces the friction between the moving surfaces of the hinge.",
+      "diagram": false
+    },
+    {
+      "id": "013",
+      "source": "66c180a5-9e3f-4314-a4f3-4c1863865f69",
+      "topic": "8.1 Force",
+      "question": "A student pulls the same wooden block across three surfaces with a spring balance. The readings needed to move the block are:\n\nGlass: 0.8 N\nWood: 1.5 N\nSandpaper: 2.6 N\n\nWhat can be concluded?",
+      "choices": [
+        "Friction is the same on all the surfaces",
+        "The heavier the block, the greater the friction",
+        "The rougher the surface, the greater the friction",
+        "The rougher the surface, the smaller the friction"
+      ],
+      "answer": "C",
+      "explanation": "Sandpaper is the roughest and needs the largest pull, so friction is greater on rougher surfaces. The block is the same, so its weight did not change.",
+      "diagram": false
+    },
+    {
+      "id": "014",
+      "source": "1b432ad9-57be-4892-bee8-d9b49d5d1ee2",
+      "topic": "8.1 Force",
+      "question": "A packet of sugar of mass 250 g is hung on a spring balance. What is the reading?\n[1 kg = 10 N]",
+      "choices": [
+        "0.25 N",
+        "25 N",
+        "2.5 N",
+        "250 N"
+      ],
+      "answer": "C",
+      "explanation": "250 g = 0.25 kg. Weight = 0.25 × 10 = 2.5 N.",
+      "diagram": false
+    },
+    {
+      "id": "015",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "The diagram shows forces acting on two objects: (a) a book on a table and (b) a block being pulled.\n\nWhat is force Q?",
+      "choices": [
+        "Buoyant force",
+        "Normal force",
+        "Weight",
+        "Frictional force"
+      ],
+      "answer": "B",
+      "explanation": "Q acts upwards from the table surface on the book. It is the normal force, which acts at right angles to the surface.",
+      "diagram": true
+    },
+    {
+      "id": "016",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "The diagram shows forces acting on two objects: (a) a book on a table and (b) a block being pulled.\n\nThe book in (a) is at rest. Which statement about forces P and Q is correct?",
+      "choices": [
+        "They are equal in size and in the same direction",
+        "Q is larger than P and opposite in direction",
+        "P is larger than Q and opposite in direction",
+        "They are equal in size and opposite in direction"
+      ],
+      "answer": "D",
+      "explanation": "The book does not move, so its weight P is balanced by the normal force Q: same size, opposite directions.",
+      "diagram": true
+    },
+    {
+      "id": "017",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "The diagram shows forces acting on two objects: (a) a book on a table and (b) a block being pulled.\n\nThe rough surface in (b) is replaced with a smooth glass surface. What happens to force S?",
+      "choices": [
+        "It stays the same",
+        "It acts to the right",
+        "It becomes larger",
+        "It becomes smaller"
+      ],
+      "answer": "D",
+      "explanation": "S is the frictional force. A smoother surface produces less friction, and friction still opposes the motion.",
+      "diagram": true
+    },
+    {
+      "id": "018",
+      "source": "909543f1-5135-4ff8-bfc2-199c2a037dc3",
+      "topic": "8.1 Force",
+      "question": "The diagram shows forces acting on two objects: (a) a book on a table and (b) a block being pulled.\n\nWhich force is shown by the reading of the spring balance in (b)?",
+      "choices": [
+        "P",
+        "S",
+        "R",
+        "Q"
+      ],
+      "answer": "C",
+      "explanation": "The spring balance is pulling the block to the right, so its reading is the pulling force R.",
+      "diagram": true
+    },
+    {
+      "id": "019",
+      "source": "9a6d02d7-ea26-466c-93ee-f5dba5dcd629",
+      "topic": "8.1 Force",
+      "question": "The diagram shows two forces acting on a wooden block that is at rest on a smooth table.\n\nIn which direction will the block start to move?",
+      "choices": [
+        "It does not move",
+        "Upwards",
+        "To the left",
+        "To the right"
+      ],
+      "answer": "C",
+      "explanation": "The 6 N force to the left is larger than the 2 N force to the right, so the block moves to the left.",
+      "diagram": true
+    },
+    {
+      "id": "020",
+      "source": "9a6d02d7-ea26-466c-93ee-f5dba5dcd629",
+      "topic": "8.1 Force",
+      "question": "The diagram shows two forces acting on a wooden block that is at rest on a smooth table.\n\nWhat extra force must be applied so that the block stays at rest?",
+      "choices": [
+        "4 N to the left",
+        "2 N to the left",
+        "8 N to the right",
+        "4 N to the right"
+      ],
+      "answer": "D",
+      "explanation": "The resultant force is 6 − 2 = 4 N to the left. An extra 4 N to the right balances it.",
+      "diagram": true
+    },
+    {
+      "id": "021",
+      "source": "9a6d02d7-ea26-466c-93ee-f5dba5dcd629",
+      "topic": "8.1 Force",
+      "question": "The diagram shows two forces acting on a wooden block that is at rest on a smooth table.\n\nThe 2 N force is increased to 6 N. What happens to the block?",
+      "choices": [
+        "It moves to the right at a steady speed",
+        "It moves to the left with increasing speed",
+        "It moves to the right with increasing speed",
+        "It stays at rest as the forces are balanced"
+      ],
+      "answer": "D",
+      "explanation": "Two equal forces in opposite directions balance each other. The resultant force is zero, so the block stays at rest.",
+      "diagram": true
+    },
+    {
+      "id": "022",
+      "source": "b76d977a-cafa-4f05-b2dc-0511e01b29ca",
+      "topic": "8.2 Effects of Force",
+      "question": "A goalkeeper catches a fast-moving ball. Which effect of force does this show?",
+      "choices": [
+        "A force can change the mass of an object",
+        "A force can stop a moving object",
+        "A force can increase the speed of an object",
+        "A force can move a stationary object"
+      ],
+      "answer": "B",
+      "explanation": "The ball was moving and the force from the goalkeeper's hands brings it to rest.",
+      "diagram": false
+    },
+    {
+      "id": "023",
+      "source": "b76d977a-cafa-4f05-b2dc-0511e01b29ca",
+      "topic": "8.2 Effects of Force",
+      "question": "A badminton player hits a shuttlecock that is coming towards him back over the net. Which effect of force is shown most clearly?",
+      "choices": [
+        "The size of the object is changed",
+        "The moving object is stopped",
+        "A stationary object is moved",
+        "The direction of motion is changed"
+      ],
+      "answer": "D",
+      "explanation": "The shuttlecock was moving towards the player and now moves away from him, so the force changed its direction of motion.",
+      "diagram": false
+    },
+    {
+      "id": "024",
+      "source": "b76d977a-cafa-4f05-b2dc-0511e01b29ca",
+      "topic": "8.2 Effects of Force",
+      "question": "Which of the following is NOT an effect of a force on an object?",
+      "choices": [
+        "Changing the shape of the object",
+        "Changing the mass of the object",
+        "Changing the speed of the object",
+        "Changing the direction of the object"
+      ],
+      "answer": "B",
+      "explanation": "A force can change the shape, size, speed and direction of motion of an object, but not its mass.",
+      "diagram": false
+    },
+    {
+      "id": "025",
+      "source": "861ec6f8-ef7a-4689-9d29-1bd5fcb80b01",
+      "topic": "8.2 Effects of Force",
+      "question": "A stone weighs 12 N in air. When it is fully immersed in water, the spring balance reads 9 N. What is the buoyant force on the stone?",
+      "choices": [
+        "9 N",
+        "3 N",
+        "21 N",
+        "12 N"
+      ],
+      "answer": "B",
+      "explanation": "Buoyant force = actual weight − apparent weight = 12 − 9 = 3 N.",
+      "diagram": false
+    },
+    {
+      "id": "026",
+      "source": "861ec6f8-ef7a-4689-9d29-1bd5fcb80b01",
+      "topic": "8.2 Effects of Force",
+      "question": "A metal block has a weight of 8 N. A buoyant force of 2.5 N acts on it when it is fully immersed in water. What is its apparent weight in the water?",
+      "choices": [
+        "8 N",
+        "2.5 N",
+        "5.5 N",
+        "10.5 N"
+      ],
+      "answer": "C",
+      "explanation": "Apparent weight = actual weight − buoyant force = 8 − 2.5 = 5.5 N.",
+      "diagram": false
+    },
+    {
+      "id": "027",
+      "source": "fe7801ca-7827-4dca-b7da-6cf629f99049",
+      "topic": "8.2 Effects of Force",
+      "question": "A solid ball sinks in cooking oil but floats in water. Which inference is correct?",
+      "choices": [
+        "It is less dense than the oil but denser than the water",
+        "It is less dense than both the oil and the water",
+        "It is denser than both the oil and the water",
+        "It is denser than the oil but less dense than the water"
+      ],
+      "answer": "D",
+      "explanation": "An object sinks in a liquid that is less dense than itself and floats in a liquid that is denser than itself.",
+      "diagram": false
+    },
+    {
+      "id": "028",
+      "source": "192a780f-7049-400f-96c9-0886a7e8be38",
+      "topic": "8.2 Effects of Force",
+      "question": "The densities of four solids are:\n\nP: 0.60 g/cm³\nQ: 0.95 g/cm³\nR: 1.20 g/cm³\nS: 2.70 g/cm³\n\nThe density of cooking oil is 0.90 g/cm³ and the density of water is 1.00 g/cm³. Which solid floats in water but sinks in cooking oil?",
+      "choices": [
+        "S",
+        "Q",
+        "R",
+        "P"
+      ],
+      "answer": "B",
+      "explanation": "Q (0.95) is less dense than water (1.00) so it floats in water, but denser than oil (0.90) so it sinks in oil. P floats in both; R and S sink in both.",
+      "diagram": false
+    },
+    {
+      "id": "029",
+      "source": "192a780f-7049-400f-96c9-0886a7e8be38",
+      "topic": "8.2 Effects of Force",
+      "question": "Three liquids that do not mix are poured into a measuring cylinder. Their densities are:\n\nX: 0.8 g/cm³\nY: 1.0 g/cm³\nZ: 13.6 g/cm³\n\nWhat is the order of the layers from top to bottom?",
+      "choices": [
+        "Y, X, Z",
+        "X, Z, Y",
+        "X, Y, Z",
+        "Z, Y, X"
+      ],
+      "answer": "C",
+      "explanation": "The least dense liquid floats on top and the densest liquid settles at the bottom.",
+      "diagram": false
+    },
+    {
+      "id": "030",
+      "source": "4991c8a3-6a78-469c-8043-990023a5457e",
+      "topic": "8.2 Effects of Force",
+      "question": "What is the purpose of the Plimsoll line marked on the hull of a ship?",
+      "choices": [
+        "To show the amount of fuel left in the ship",
+        "To show the safe loading level in different waters",
+        "To show the depth of the sea below the ship",
+        "To show the speed limit of the ship in different seas"
+      ],
+      "answer": "B",
+      "explanation": "The Plimsoll line shows how deep a ship may safely sit in waters of different densities, so that it is not overloaded.",
+      "diagram": false
+    },
+    {
+      "id": "031",
+      "source": "fe7801ca-7827-4dca-b7da-6cf629f99049",
+      "topic": "8.2 Effects of Force",
+      "question": "A solid steel ball sinks in water, but a steel ship floats. Why?",
+      "choices": [
+        "The ship is hollow, so its overall density is lower than water",
+        "The steel in the ship is less dense than the steel in the ball",
+        "The ship is heavier, so the buoyant force acts only on it",
+        "The sea pushes upwards only on objects with a flat bottom"
+      ],
+      "answer": "A",
+      "explanation": "The ship contains a large volume of air, so its overall density is less than the density of water and it floats.",
+      "diagram": false
+    },
+    {
+      "id": "032",
+      "source": "192a780f-7049-400f-96c9-0886a7e8be38",
+      "topic": "8.2 Effects of Force",
+      "question": "A solid block has a mass of 240 g and a volume of 300 cm³. What is its density, and does it float or sink in water (density 1.0 g/cm³)?",
+      "choices": [
+        "0.8 g/cm³; it sinks",
+        "1.25 g/cm³; it sinks",
+        "0.8 g/cm³; it floats",
+        "1.25 g/cm³; it floats"
+      ],
+      "answer": "C",
+      "explanation": "Density = mass ÷ volume = 240 ÷ 300 = 0.8 g/cm³. This is less than 1.0 g/cm³, so the block floats.",
+      "diagram": false
+    },
+    {
+      "id": "033",
+      "source": "861ec6f8-ef7a-4689-9d29-1bd5fcb80b01",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows the readings of a spring balance when an object is hung in air and when the same object is fully immersed in water.\n\nWhat is the apparent weight of the object in water?",
+      "choices": [
+        "8.5 N",
+        "5.0 N",
+        "3.5 N",
+        "1.5 N"
+      ],
+      "answer": "C",
+      "explanation": "The apparent weight is the spring balance reading when the object is immersed, which is 3.5 N.",
+      "diagram": true
+    },
+    {
+      "id": "034",
+      "source": "861ec6f8-ef7a-4689-9d29-1bd5fcb80b01",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows the readings of a spring balance when an object is hung in air and when the same object is fully immersed in water.\n\nWhy is the reading smaller when the object is in water?",
+      "choices": [
+        "Water exerts a downward normal force on the object",
+        "Water increases the gravitational pull on the object",
+        "Water exerts an upward buoyant force on the object",
+        "Water reduces the mass of the object"
+      ],
+      "answer": "C",
+      "explanation": "The buoyant force pushes the object upwards, so the spring balance supports less of its weight. The mass does not change.",
+      "diagram": true
+    },
+    {
+      "id": "035",
+      "source": "861ec6f8-ef7a-4689-9d29-1bd5fcb80b01",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows the readings of a spring balance when an object is hung in air and when the same object is fully immersed in water.\n\nThe water is replaced with a salt solution, which is denser than water. What is the most likely reading when the object is fully immersed?",
+      "choices": [
+        "Less than 3.5 N",
+        "Exactly 3.5 N",
+        "More than 5.0 N",
+        "Between 3.5 N and 5.0 N"
+      ],
+      "answer": "A",
+      "explanation": "A denser liquid gives a larger buoyant force, so the apparent weight becomes smaller than 3.5 N.",
+      "diagram": true
+    },
+    {
+      "id": "036",
+      "source": "861ec6f8-ef7a-4689-9d29-1bd5fcb80b01",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows the readings of a spring balance when an object is hung in air and when the same object is fully immersed in water.\n\nThe string is cut while the object is in the water. What happens to the object?",
+      "choices": [
+        "It floats, as the buoyant force is greater than its weight",
+        "It stays still, as its weight equals the buoyant force",
+        "It rises, as its apparent weight is less than its weight",
+        "It sinks, as its weight is greater than the buoyant force"
+      ],
+      "answer": "D",
+      "explanation": "The weight is 5.0 N but the buoyant force is only 5.0 − 3.5 = 1.5 N, so the object sinks.",
+      "diagram": true
+    },
+    {
+      "id": "037",
+      "source": "4991c8a3-6a78-469c-8043-990023a5457e",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows two identical ships carrying the same load, P and Q, floating in two types of water.\n\nWhich comparison of the buoyant forces acting on the two ships is correct?",
+      "choices": [
+        "Greater on P, as P floats higher in the water",
+        "Greater on Q, as Q sits deeper in the water",
+        "The same on both, as the ships have equal weight",
+        "Greater on Q, as the water in Q is denser"
+      ],
+      "answer": "C",
+      "explanation": "A floating object has a buoyant force equal to its weight. The ships have the same weight, so the buoyant forces are the same.",
+      "diagram": true
+    },
+    {
+      "id": "038",
+      "source": "4991c8a3-6a78-469c-8043-990023a5457e",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows two identical ships carrying the same load, P and Q, floating in two types of water.\n\nOne ship is in sea water and the other is in river water. Which statement is correct?",
+      "choices": [
+        "Q is in sea water, which is denser than river water",
+        "Q is in sea water, which is less dense than river water",
+        "P is in sea water, which is denser than river water",
+        "P is in river water, which is denser than sea water"
+      ],
+      "answer": "C",
+      "explanation": "Sea water is denser than river water, so a ship floats higher in it. P floats higher, so P is in sea water.",
+      "diagram": true
+    },
+    {
+      "id": "039",
+      "source": "4991c8a3-6a78-469c-8043-990023a5457e",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows two identical ships carrying the same load, P and Q, floating in two types of water.\n\nMore containers are loaded onto ship P. What happens to the ship?",
+      "choices": [
+        "Its weight becomes smaller",
+        "It stays at the same level",
+        "It floats higher in the water",
+        "It floats lower in the water"
+      ],
+      "answer": "D",
+      "explanation": "A heavier ship needs a larger buoyant force, so it sinks deeper into the water until the forces balance again.",
+      "diagram": true
+    },
+    {
+      "id": "040",
+      "source": "fe7801ca-7827-4dca-b7da-6cf629f99049",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a wooden block floating in water.\n\nWhich statement about the forces acting on the block is correct?",
+      "choices": [
+        "There is no buoyant force acting on a floating block",
+        "The buoyant force is equal to the weight of the block",
+        "The buoyant force is smaller than the weight of the block",
+        "The buoyant force is greater than the weight of the block"
+      ],
+      "answer": "B",
+      "explanation": "The block floats at rest, so the upward buoyant force balances its weight.",
+      "diagram": true
+    },
+    {
+      "id": "041",
+      "source": "fe7801ca-7827-4dca-b7da-6cf629f99049",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a wooden block floating in water.\n\nA lot of salt is dissolved in the water. What happens to the block?",
+      "choices": [
+        "It sinks to the bottom",
+        "It stays at the same level",
+        "It floats lower",
+        "It floats higher"
+      ],
+      "answer": "D",
+      "explanation": "Salt makes the water denser. An object floats higher in a denser liquid.",
+      "diagram": true
+    },
+    {
+      "id": "042",
+      "source": "fe7801ca-7827-4dca-b7da-6cf629f99049",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a wooden block floating in water.\n\nThe wooden block is replaced with an iron block of the same size. What happens, and why?",
+      "choices": [
+        "It sinks, because iron is less dense than water",
+        "It sinks, because iron is denser than water",
+        "It floats lower, because iron is less dense than wood",
+        "It floats, because it is the same size as the wood"
+      ],
+      "answer": "B",
+      "explanation": "Floating depends on density, not size. Iron is denser than water, so the iron block sinks.",
+      "diagram": true
+    },
+    {
+      "id": "043",
+      "source": "4968ce7e-a72a-4d20-8f6a-49ea70456316",
+      "topic": "8.2 Effects of Force",
+      "question": "A worker lifts a rock with a crowbar that rests on a small stone. The small stone is between the rock and the worker's hands. What is the fulcrum, and which class of lever is this?",
+      "choices": [
+        "The worker's hands; third class lever",
+        "The small stone; first class lever",
+        "The rock; first class lever",
+        "The small stone; second class lever"
+      ],
+      "answer": "B",
+      "explanation": "The crowbar turns about the small stone, so the stone is the fulcrum. The fulcrum is between the load and the effort, which makes it a first class lever.",
+      "diagram": false
+    },
+    {
+      "id": "044",
+      "source": "53cc2c6d-c271-4e95-a353-543b19b582f2",
+      "topic": "8.2 Effects of Force",
+      "question": "Which tool belongs to the same class of lever as a bottle opener?",
+      "choices": [
+        "Ice tongs",
+        "Fishing rod",
+        "Scissors",
+        "Wheelbarrow"
+      ],
+      "answer": "D",
+      "explanation": "A bottle opener and a wheelbarrow are second class levers: the load is between the fulcrum and the effort. Scissors are first class; a fishing rod and ice tongs are third class.",
+      "diagram": false
+    },
+    {
+      "id": "045",
+      "source": "4968ce7e-a72a-4d20-8f6a-49ea70456316",
+      "topic": "8.2 Effects of Force",
+      "question": "Which of the following are first class levers?\n\nI. Scissors\nII. See-saw\nIII. Tweezers\nIV. Bottle opener",
+      "choices": [
+        "II and IV",
+        "I and II",
+        "I and III",
+        "III and IV"
+      ],
+      "answer": "B",
+      "explanation": "In scissors and a see-saw the fulcrum is between the load and the effort. Tweezers are third class and a bottle opener is second class.",
+      "diagram": false
+    },
+    {
+      "id": "046",
+      "source": "2b3b450f-5b68-412d-9b4f-9c4533ea93da",
+      "topic": "8.2 Effects of Force",
+      "question": "Why can a worker lift a heavy load with a small effort using a wheelbarrow?",
+      "choices": [
+        "The effort is nearer to the fulcrum than the load",
+        "The wheel reduces the weight of the load",
+        "The fulcrum is between the load and the effort",
+        "The effort is farther from the fulcrum than the load"
+      ],
+      "answer": "D",
+      "explanation": "In a second class lever the effort is farther from the fulcrum (the wheel) than the load, so a small effort balances a large load.",
+      "diagram": false
+    },
+    {
+      "id": "047",
+      "source": "fbc067b0-442e-497b-afbd-3c8a99f7f77b",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows three types of levers, P, Q and R.\n\nWhich tools are examples of levers P, Q and R?",
+      "choices": [
+        "P: scissors | Q: fishing rod | R: wheelbarrow",
+        "P: fishing rod | Q: wheelbarrow | R: scissors",
+        "P: scissors | Q: wheelbarrow | R: fishing rod",
+        "P: wheelbarrow | Q: scissors | R: fishing rod"
+      ],
+      "answer": "C",
+      "explanation": "P has the fulcrum in the middle (first class, scissors), Q has the load in the middle (second class, wheelbarrow) and R has the effort in the middle (third class, fishing rod).",
+      "diagram": true
+    },
+    {
+      "id": "048",
+      "source": "fbc067b0-442e-497b-afbd-3c8a99f7f77b",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows three types of levers, P, Q and R.\n\nWhich statement about lever R is correct?",
+      "choices": [
+        "The effort is always smaller than the load",
+        "The effort is always greater than the load",
+        "The fulcrum is between the load and the effort",
+        "The load is between the fulcrum and the effort"
+      ],
+      "answer": "B",
+      "explanation": "In R the effort is nearer to the fulcrum than the load, so the effort must be greater than the load to balance it.",
+      "diagram": true
+    },
+    {
+      "id": "049",
+      "source": "fbc067b0-442e-497b-afbd-3c8a99f7f77b",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows three types of levers, P, Q and R.\n\nIn which lever is the effort needed always smaller than the load?",
+      "choices": [
+        "P only",
+        "R only",
+        "Q and R",
+        "Q only"
+      ],
+      "answer": "D",
+      "explanation": "In Q the effort is always farther from the fulcrum than the load, so the effort is always smaller. In P it depends on where the fulcrum is, and in R the effort is always greater.",
+      "diagram": true
+    },
+    {
+      "id": "050",
+      "source": "a119be70-6d36-4739-a1a9-044f40d0d915",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a model of a lever.\n\nWhich class of lever is it, and why?",
+      "choices": [
+        "Third class: the effort is between the fulcrum and the load",
+        "Third class: the load is between the fulcrum and the effort",
+        "First class: the fulcrum is at one end of the lever",
+        "Second class: the effort is between the fulcrum and the load"
+      ],
+      "answer": "A",
+      "explanation": "The effort acts between the fulcrum and the load, which is the arrangement of a third class lever.",
+      "diagram": true
+    },
+    {
+      "id": "051",
+      "source": "a119be70-6d36-4739-a1a9-044f40d0d915",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a model of a lever.\n\nWhich of the following works as this class of lever?",
+      "choices": [
+        "Wheelbarrow",
+        "Scissors",
+        "Nutcracker",
+        "Broom"
+      ],
+      "answer": "D",
+      "explanation": "The model is a third class lever (effort in the middle), like a broom. A wheelbarrow and a nutcracker are second class; scissors are first class.",
+      "diagram": true
+    },
+    {
+      "id": "052",
+      "source": "57f2c5ec-29f9-4366-b587-f3ae8c6f8f0e",
+      "topic": "8.2 Effects of Force",
+      "question": "A moment of force is found by multiplying a force in newtons by a perpendicular distance in metres. What is the unit of moment of force?",
+      "choices": [
+        "N/m²",
+        "N m",
+        "N m²",
+        "N/m"
+      ],
+      "answer": "B",
+      "explanation": "Moment of force = force (N) × perpendicular distance (m), so its unit is the newton metre (N m).",
+      "diagram": false
+    },
+    {
+      "id": "053",
+      "source": "57f2c5ec-29f9-4366-b587-f3ae8c6f8f0e",
+      "topic": "8.2 Effects of Force",
+      "question": "A boy pushes a door with a force of 15 N at a point 0.8 m from the hinge. The force is at right angles to the door. What is the moment of force?",
+      "choices": [
+        "18.75 N m",
+        "120 N m",
+        "1.2 N m",
+        "12 N m"
+      ],
+      "answer": "D",
+      "explanation": "Moment = force × perpendicular distance = 15 × 0.8 = 12 N m.",
+      "diagram": false
+    },
+    {
+      "id": "054",
+      "source": "57f2c5ec-29f9-4366-b587-f3ae8c6f8f0e",
+      "topic": "8.2 Effects of Force",
+      "question": "Why is a door handle fixed far from the hinge?",
+      "choices": [
+        "A small force produces a large moment",
+        "A large force produces a small moment",
+        "It increases the friction at the hinge",
+        "It reduces the weight of the door"
+      ],
+      "answer": "A",
+      "explanation": "Moment = force × perpendicular distance. A greater distance from the hinge gives a larger turning effect for the same force.",
+      "diagram": false
+    },
+    {
+      "id": "055",
+      "source": "48673033-2c0f-44e2-a025-195699e0a0e7",
+      "topic": "8.2 Effects of Force",
+      "question": "A crowbar is used to lift a rock of weight 200 N. The rock is 0.5 m from the fulcrum and the effort is applied 2 m from the fulcrum on the other side. What is the effort needed to balance the rock?",
+      "choices": [
+        "400 N",
+        "50 N",
+        "800 N",
+        "100 N"
+      ],
+      "answer": "B",
+      "explanation": "Load × distance = effort × distance: 200 × 0.5 = effort × 2, so effort = 100 ÷ 2 = 50 N.",
+      "diagram": false
+    },
+    {
+      "id": "056",
+      "source": "48673033-2c0f-44e2-a025-195699e0a0e7",
+      "topic": "8.2 Effects of Force",
+      "question": "A wheelbarrow carries a load of 600 N placed 0.4 m from the wheel. The worker lifts the handles at a point 1.2 m from the wheel. What effort is needed to lift the load?",
+      "choices": [
+        "200 N",
+        "1 800 N",
+        "300 N",
+        "500 N"
+      ],
+      "answer": "A",
+      "explanation": "Load × distance = effort × distance: 600 × 0.4 = effort × 1.2, so effort = 240 ÷ 1.2 = 200 N.",
+      "diagram": false
+    },
+    {
+      "id": "057",
+      "source": "48673033-2c0f-44e2-a025-195699e0a0e7",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a plank balanced on a fulcrum by an effort.\n\nWhat is the moment of the 60 N load about the fulcrum?",
+      "choices": [
+        "48 N m",
+        "300 N m",
+        "12 N m",
+        "36 N m"
+      ],
+      "answer": "C",
+      "explanation": "Moment = force × perpendicular distance from the fulcrum = 60 × 0.2 = 12 N m.",
+      "diagram": true
+    },
+    {
+      "id": "058",
+      "source": "48673033-2c0f-44e2-a025-195699e0a0e7",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a plank balanced on a fulcrum by an effort.\n\nThe effort is moved to a point 0.4 m from the fulcrum. What effort is now needed to balance the load?",
+      "choices": [
+        "15 N",
+        "120 N",
+        "30 N",
+        "20 N"
+      ],
+      "answer": "C",
+      "explanation": "60 × 0.2 = effort × 0.4, so effort = 12 ÷ 0.4 = 30 N. A shorter distance needs a larger effort.",
+      "diagram": true
+    },
+    {
+      "id": "059",
+      "source": "48673033-2c0f-44e2-a025-195699e0a0e7",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a plank balanced on a fulcrum by an effort.\n\nWhich tool works in the same way as the lever shown?",
+      "choices": [
+        "Bottle opener lifting a cap",
+        "Claw hammer pulling out a nail",
+        "Ice tongs picking up ice",
+        "Nutcracker cracking a nut"
+      ],
+      "answer": "B",
+      "explanation": "The fulcrum is between the load and the effort, so it is a first class lever, like a claw hammer pulling out a nail.",
+      "diagram": true
+    },
+    {
+      "id": "060",
+      "source": "62c3eb68-dcd2-440f-8405-c77a3899e44c",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a mechanic using a spanner to loosen a nut.\n\nThe mechanic increases the force to 80 N at the same point on the spanner. What is the moment of force on the nut?",
+      "choices": [
+        "10 N m",
+        "16 N m",
+        "1 600 N m",
+        "400 N m"
+      ],
+      "answer": "B",
+      "explanation": "Moment = force × perpendicular distance = 80 × 0.20 = 16 N m.",
+      "diagram": true
+    },
+    {
+      "id": "061",
+      "source": "62c3eb68-dcd2-440f-8405-c77a3899e44c",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a mechanic using a spanner to loosen a nut.\n\nThe mechanic now holds the spanner only 0.10 m from the nut. What force is needed to produce the same moment as before?",
+      "choices": [
+        "100 N",
+        "200 N",
+        "50 N",
+        "25 N"
+      ],
+      "answer": "A",
+      "explanation": "The moment was 50 × 0.20 = 10 N m. Force = 10 ÷ 0.10 = 100 N. Halving the distance doubles the force needed.",
+      "diagram": true
+    },
+    {
+      "id": "062",
+      "source": "57f2c5ec-29f9-4366-b587-f3ae8c6f8f0e",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a person loosening a nut on a car tyre with a spanner.\n\nThe person increases the force to 120 N at the same point. What is the moment of force?",
+      "choices": [
+        "3 600 N m",
+        "24 N m",
+        "4 N m",
+        "36 N m"
+      ],
+      "answer": "D",
+      "explanation": "30 cm = 0.3 m. Moment = 120 × 0.3 = 36 N m.",
+      "diagram": true
+    },
+    {
+      "id": "063",
+      "source": "57f2c5ec-29f9-4366-b587-f3ae8c6f8f0e",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a person loosening a nut on a car tyre with a spanner.\n\nThe nut is too tight to loosen. Which action helps the most without using a larger force?",
+      "choices": [
+        "Push the spanner towards the nut",
+        "Use a longer spanner",
+        "Use a shorter spanner",
+        "Hold the spanner nearer to the nut"
+      ],
+      "answer": "B",
+      "explanation": "A longer spanner increases the perpendicular distance from the nut, so the same force gives a larger moment.",
+      "diagram": true
+    },
+    {
+      "id": "064",
+      "source": "57f2c5ec-29f9-4366-b587-f3ae8c6f8f0e",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a person loosening a nut on a car tyre with a spanner.\n\nThe person moves the hand to a point 15 cm from the nut and still applies 80 N. What is the moment of force now?",
+      "choices": [
+        "12 N m",
+        "1 200 N m",
+        "95 N m",
+        "24 N m"
+      ],
+      "answer": "A",
+      "explanation": "15 cm = 0.15 m. Moment = 80 × 0.15 = 12 N m, half of the moment at 30 cm.",
+      "diagram": true
+    },
+    {
+      "id": "065",
+      "source": "0cf32dfe-4434-4543-8faf-b79d9fca41cc",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a person using a force of 500 N to balance a load of 800 N on a plank.\n\nWhat is the moment of the 500 N force about the fulcrum?",
+      "choices": [
+        "40 000 N m",
+        "580 N m",
+        "6.25 N m",
+        "64 000 N m"
+      ],
+      "answer": "A",
+      "explanation": "Moment = force × perpendicular distance from the fulcrum = 500 × 80 = 40 000 N m.",
+      "diagram": true
+    },
+    {
+      "id": "066",
+      "source": "0cf32dfe-4434-4543-8faf-b79d9fca41cc",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a person using a force of 500 N to balance a load of 800 N on a plank.\n\nWhy can a force of 500 N balance a load of 800 N?",
+      "choices": [
+        "The force acts in the same direction as the load",
+        "The force is farther from the fulcrum than the load",
+        "The force is nearer to the fulcrum than the load",
+        "The plank adds its own weight to the force"
+      ],
+      "answer": "B",
+      "explanation": "The smaller force acts at a greater distance from the fulcrum, so its moment equals the moment of the larger load.",
+      "diagram": true
+    },
+    {
+      "id": "067",
+      "source": "01263896-12e3-4476-ad0c-c8c6f9387041",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a boy of weight 600 N and a girl of weight 450 N on a seesaw.\n\nWhat is the moment of the girl's weight about the fulcrum?",
+      "choices": [
+        "675 N m",
+        "900 N m",
+        "1 575 N m",
+        "300 N m"
+      ],
+      "answer": "A",
+      "explanation": "Moment = force × perpendicular distance = 450 × 1.5 = 675 N m.",
+      "diagram": true
+    },
+    {
+      "id": "068",
+      "source": "01263896-12e3-4476-ad0c-c8c6f9387041",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a boy of weight 600 N and a girl of weight 450 N on a seesaw.\n\nThe seesaw is balanced. The boy then moves farther away from the fulcrum. What happens?",
+      "choices": [
+        "The boy's moment decreases",
+        "The boy's side moves down",
+        "The girl's side moves down",
+        "The seesaw stays balanced"
+      ],
+      "answer": "B",
+      "explanation": "A greater distance from the fulcrum gives the boy a larger moment than the girl, so his side moves down.",
+      "diagram": true
+    },
+    {
+      "id": "069",
+      "source": "01263896-12e3-4476-ad0c-c8c6f9387041",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a boy of weight 600 N and a girl of weight 450 N on a seesaw.\n\nThe girl is replaced by a child of weight 300 N sitting at the same place. What must the distance d be for the seesaw to balance?",
+      "choices": [
+        "0.5 m",
+        "1.125 m",
+        "0.75 m",
+        "3.0 m"
+      ],
+      "answer": "C",
+      "explanation": "600 × d = 300 × 1.5, so d = 450 ÷ 600 = 0.75 m.",
+      "diagram": true
+    },
+    {
+      "id": "070",
+      "source": "6937d7e6-5604-4646-b179-8ce53495c3ae",
+      "topic": "8.2 Effects of Force",
+      "question": "What is meant by pressure?",
+      "choices": [
+        "Force acting per unit volume of an object",
+        "Mass contained in a unit volume of an object",
+        "Force acting per unit area of a surface",
+        "Force multiplied by the distance from a pivot"
+      ],
+      "answer": "C",
+      "explanation": "Pressure = force ÷ area. Mass per unit volume is density, and force × distance from a pivot is moment of force.",
+      "diagram": false
+    },
+    {
+      "id": "071",
+      "source": "dad5e294-d6b3-42a4-af6a-a6e02ce91795",
+      "topic": "8.2 Effects of Force",
+      "question": "A crate of weight 600 N rests on the floor. The area in contact with the floor is 0.03 m². What is the pressure exerted on the floor?",
+      "choices": [
+        "20 000 N/m²",
+        "2 000 N/m²",
+        "18 N/m²",
+        "200 000 N/m²"
+      ],
+      "answer": "A",
+      "explanation": "Pressure = force ÷ area = 600 ÷ 0.03 = 20 000 N/m².",
+      "diagram": false
+    },
+    {
+      "id": "072",
+      "source": "dad5e294-d6b3-42a4-af6a-a6e02ce91795",
+      "topic": "8.2 Effects of Force",
+      "question": "A cupboard exerts a pressure of 500 N/m² on the floor. The area in contact with the floor is 0.2 m². What is the weight of the cupboard?",
+      "choices": [
+        "100 N",
+        "1 000 N",
+        "2 500 N",
+        "250 N"
+      ],
+      "answer": "A",
+      "explanation": "Force = pressure × area = 500 × 0.2 = 100 N.",
+      "diagram": false
+    },
+    {
+      "id": "073",
+      "source": "43a714b2-c48b-4047-85b3-302961774c6a",
+      "topic": "8.2 Effects of Force",
+      "question": "Why does a sharp knife cut a tomato more easily than a blunt knife?",
+      "choices": [
+        "Its edge has a larger area, so the pressure is higher",
+        "Its edge has a larger area, so the force is larger",
+        "Its edge has a smaller area, so the force is larger",
+        "Its edge has a smaller area, so the pressure is higher"
+      ],
+      "answer": "D",
+      "explanation": "The same force acts on a much smaller area at a sharp edge, so the pressure on the tomato is higher.",
+      "diagram": false
+    },
+    {
+      "id": "074",
+      "source": "43a714b2-c48b-4047-85b3-302961774c6a",
+      "topic": "8.2 Effects of Force",
+      "question": "A tractor used on soft, muddy fields has very wide tyres. What is the reason?",
+      "choices": [
+        "Wide tyres reduce the friction with the ground",
+        "Wide tyres reduce the weight of the tractor",
+        "A larger area lowers the pressure on the ground",
+        "A larger area raises the pressure on the ground"
+      ],
+      "answer": "C",
+      "explanation": "The weight is spread over a larger area, so the pressure is lower and the tractor does not sink into the mud.",
+      "diagram": false
+    },
+    {
+      "id": "075",
+      "source": "43a714b2-c48b-4047-85b3-302961774c6a",
+      "topic": "8.2 Effects of Force",
+      "question": "A woman of weight 500 N stands in flat shoes with a total contact area of 0.02 m². She then changes to high heels with a total contact area of 0.002 m². How does the pressure she exerts on the floor change?",
+      "choices": [
+        "It becomes 2 times greater",
+        "It becomes 10 times greater",
+        "It becomes 10 times smaller",
+        "It stays the same"
+      ],
+      "answer": "B",
+      "explanation": "Flat shoes: 500 ÷ 0.02 = 25 000 N/m². High heels: 500 ÷ 0.002 = 250 000 N/m², which is 10 times greater.",
+      "diagram": false
+    },
+    {
+      "id": "076",
+      "source": "43a714b2-c48b-4047-85b3-302961774c6a",
+      "topic": "8.2 Effects of Force",
+      "question": "A block of weight 60 N measures 10 cm × 20 cm × 30 cm. What is the maximum pressure it can exert on a table?",
+      "choices": [
+        "1 000 N/m²",
+        "2 000 N/m²",
+        "300 N/m²",
+        "3 000 N/m²"
+      ],
+      "answer": "D",
+      "explanation": "Maximum pressure needs the smallest face: 10 cm × 20 cm = 0.1 m × 0.2 m = 0.02 m². Pressure = 60 ÷ 0.02 = 3 000 N/m².",
+      "diagram": false
+    },
+    {
+      "id": "077",
+      "source": "43a714b2-c48b-4047-85b3-302961774c6a",
+      "topic": "8.2 Effects of Force",
+      "question": "A student places the same wooden block on a slab of plasticine, first on its largest face and then on its smallest face, and measures the depth of the dent each time. What is the manipulated variable?",
+      "choices": [
+        "The depth of the dent",
+        "The type of plasticine",
+        "The weight of the block",
+        "The surface area in contact"
+      ],
+      "answer": "D",
+      "explanation": "The student changes the surface area in contact. The depth of the dent is the responding variable and the weight is kept constant.",
+      "diagram": false
+    },
+    {
+      "id": "078",
+      "source": "fb13bd6e-1910-442a-bfd6-4ec19cf472e6",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a brick measuring 20 cm × 10 cm × 5 cm and weighing 40 N placed on a sponge in three positions, P, Q and R.\n\nWhat is the pressure exerted by the brick on the sponge in position P?",
+      "choices": [
+        "2 000 N/m²",
+        "8 000 N/m²",
+        "4 000 N/m²",
+        "800 N/m²"
+      ],
+      "answer": "A",
+      "explanation": "In P the base is 20 cm × 10 cm = 0.2 m × 0.1 m = 0.02 m². Pressure = 40 ÷ 0.02 = 2 000 N/m².",
+      "diagram": true
+    },
+    {
+      "id": "079",
+      "source": "fb13bd6e-1910-442a-bfd6-4ec19cf472e6",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a brick measuring 20 cm × 10 cm × 5 cm and weighing 40 N placed on a sponge in three positions, P, Q and R.\n\nWhat is the pressure exerted by the brick on the sponge in position Q?",
+      "choices": [
+        "4 000 N/m²",
+        "400 N/m²",
+        "8 000 N/m²",
+        "2 000 N/m²"
+      ],
+      "answer": "A",
+      "explanation": "In Q the base is 20 cm × 5 cm = 0.2 m × 0.05 m = 0.01 m². Pressure = 40 ÷ 0.01 = 4 000 N/m².",
+      "diagram": true
+    },
+    {
+      "id": "080",
+      "source": "fb13bd6e-1910-442a-bfd6-4ec19cf472e6",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a brick measuring 20 cm × 10 cm × 5 cm and weighing 40 N placed on a sponge in three positions, P, Q and R.\n\nWhy is the dent in the sponge deepest in position R?",
+      "choices": [
+        "The brick is the narrowest, so its mass is the greatest",
+        "The contact area is the largest, so the pressure is highest",
+        "The brick is the tallest, so its weight is the greatest",
+        "The contact area is the smallest, so the pressure is highest"
+      ],
+      "answer": "D",
+      "explanation": "The weight is the same in all positions. In R it acts on the smallest area (10 cm × 5 cm), so the pressure is the highest.",
+      "diagram": true
+    },
+    {
+      "id": "081",
+      "source": "fb13bd6e-1910-442a-bfd6-4ec19cf472e6",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a brick measuring 20 cm × 10 cm × 5 cm and weighing 40 N placed on a sponge in three positions, P, Q and R.\n\nWhich statement about the force acting on the sponge is correct?",
+      "choices": [
+        "It is greatest in position P",
+        "It is smallest in position Q",
+        "It is 40 N in every position",
+        "It is greatest in position R"
+      ],
+      "answer": "C",
+      "explanation": "The force is the weight of the brick, 40 N, whichever face it rests on. Only the contact area and the pressure change.",
+      "diagram": true
+    },
+    {
+      "id": "082",
+      "source": "cc4e5d16-91d9-4188-a49b-b22c5c6e2de9",
+      "topic": "8.2 Effects of Force",
+      "question": "What causes the pressure of the air inside a balloon?",
+      "choices": [
+        "Air particles pulling strongly on one another",
+        "Air particles colliding with the wall of the balloon",
+        "Air particles sticking to the wall of the balloon",
+        "Air particles resting on the bottom of the balloon"
+      ],
+      "answer": "B",
+      "explanation": "Gas particles move randomly and collide with the wall of the container. These collisions produce gas pressure.",
+      "diagram": false
+    },
+    {
+      "id": "083",
+      "source": "cc4e5d16-91d9-4188-a49b-b22c5c6e2de9",
+      "topic": "8.2 Effects of Force",
+      "question": "A sealed, empty spray can is left in a hot car. Why does the gas pressure inside the can increase?",
+      "choices": [
+        "The particles move faster and hit the wall more often",
+        "The number of particles inside the can increases",
+        "The particles grow bigger and take up more space",
+        "The particles move slower and stick to the wall"
+      ],
+      "answer": "A",
+      "explanation": "Heating gives the gas particles more kinetic energy. They move faster and collide with the wall more often and harder.",
+      "diagram": false
+    },
+    {
+      "id": "084",
+      "source": "cc4e5d16-91d9-4188-a49b-b22c5c6e2de9",
+      "topic": "8.2 Effects of Force",
+      "question": "The nozzle of a syringe filled with air is sealed and the piston is pushed in. What happens to the air inside?",
+      "choices": [
+        "Its volume decreases and its pressure increases",
+        "Its volume and its pressure stay the same",
+        "Its volume decreases and its pressure decreases",
+        "Its volume increases and its pressure increases"
+      ],
+      "answer": "A",
+      "explanation": "The same particles are squeezed into a smaller space, so they hit the walls more often and the gas pressure increases.",
+      "diagram": false
+    },
+    {
+      "id": "085",
+      "source": "b544d427-5e5f-485b-a4d9-c8d0809f21ca",
+      "topic": "8.2 Effects of Force",
+      "question": "What causes atmospheric pressure?",
+      "choices": [
+        "The rotation of the Earth on its own axis",
+        "The layer of air above pressing on the Earth's surface",
+        "The water vapour condensing to form clouds",
+        "The heat from the Sun warming the Earth's surface"
+      ],
+      "answer": "B",
+      "explanation": "Atmospheric pressure is the pressure exerted by the layer of air (the atmosphere) on the Earth's surface and on everything on it.",
+      "diagram": false
+    },
+    {
+      "id": "086",
+      "source": "b544d427-5e5f-485b-a4d9-c8d0809f21ca",
+      "topic": "8.2 Effects of Force",
+      "question": "The atmospheric pressure at different altitudes is:\n\n0 m: 101 kPa\n1 000 m: 90 kPa\n2 000 m: 80 kPa\n3 000 m: 70 kPa\n\nA climber's instrument shows an atmospheric pressure of 85 kPa. Which is the most likely altitude of the climber?",
+      "choices": [
+        "3 500 m",
+        "1 500 m",
+        "2 500 m",
+        "500 m"
+      ],
+      "answer": "B",
+      "explanation": "85 kPa is between 90 kPa (1 000 m) and 80 kPa (2 000 m), so the climber is at about 1 500 m. Atmospheric pressure decreases as altitude increases.",
+      "diagram": false
+    },
+    {
+      "id": "087",
+      "source": "ed3d21aa-168a-4bd5-bf32-219f1dc4efc0",
+      "topic": "8.2 Effects of Force",
+      "question": "A girl sucks a drink through a straw. What pushes the drink up the straw?",
+      "choices": [
+        "Buoyant force acting on the drink in the glass",
+        "Atmospheric pressure acting on the drink surface",
+        "Gas pressure of the air inside the straw",
+        "Elastic force of the wall of the straw"
+      ],
+      "answer": "B",
+      "explanation": "Sucking lowers the air pressure inside the straw. The higher atmospheric pressure on the surface of the drink pushes it up the straw.",
+      "diagram": false
+    },
+    {
+      "id": "088",
+      "source": "ed3d21aa-168a-4bd5-bf32-219f1dc4efc0",
+      "topic": "8.2 Effects of Force",
+      "question": "A rubber suction hook is pressed onto a smooth tile and stays in place. Why?",
+      "choices": [
+        "The air pressure outside is higher than under the cup",
+        "The gravitational force pulls the rubber to the tile",
+        "The air pressure outside is lower than under the cup",
+        "The buoyant force of the air holds the cup in place"
+      ],
+      "answer": "A",
+      "explanation": "Pressing the cup squeezes air out, leaving low pressure under it. The higher atmospheric pressure outside pushes the cup against the tile.",
+      "diagram": false
+    },
+    {
+      "id": "089",
+      "source": "5938c705-65d9-4e56-8d9f-9fcbaf2f3cb0",
+      "topic": "8.2 Effects of Force",
+      "question": "A little water is boiled in a metal can. The can is then sealed and cooled under running tap water, and it is crushed. Why?",
+      "choices": [
+        "The air pressure outside is higher than the pressure inside",
+        "The cold water makes the metal of the can shrink strongly",
+        "The air pressure inside is higher than the pressure outside",
+        "The steam inside the can pulls the walls of the can inwards"
+      ],
+      "answer": "A",
+      "explanation": "The steam condenses when cooled, so the pressure inside becomes very low. The higher atmospheric pressure outside crushes the can.",
+      "diagram": false
+    },
+    {
+      "id": "090",
+      "source": "ed3d21aa-168a-4bd5-bf32-219f1dc4efc0",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a siphon. Water flows out through the tube when the clip is opened.\n\nWhy is the beaker placed on a wooden block?",
+      "choices": [
+        "So the open end of the tube is below the water level",
+        "So the water in the beaker has a lower pressure",
+        "So the open end of the tube is above the water level",
+        "So the water in the beaker becomes less dense"
+      ],
+      "answer": "A",
+      "explanation": "A siphon works only when the outlet end of the tube is lower than the water level in the container.",
+      "diagram": true
+    },
+    {
+      "id": "091",
+      "source": "ed3d21aa-168a-4bd5-bf32-219f1dc4efc0",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows a siphon. Water flows out through the tube when the clip is opened.\n\nThe clip is left open. When will the water stop flowing out?",
+      "choices": [
+        "When the water level falls below the tube end in the beaker",
+        "When half of the water in the beaker has flowed out",
+        "When the water in the beaker reaches room temperature",
+        "When the tube outside the beaker is completely full of water"
+      ],
+      "answer": "A",
+      "explanation": "Once the water level drops below the end of the tube inside the beaker, air enters the tube and the flow stops.",
+      "diagram": true
+    },
+    {
+      "id": "092",
+      "source": "5938c705-65d9-4e56-8d9f-9fcbaf2f3cb0",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows hot water being poured from a kettle with a small hole in its cover.\n\nThe hole becomes blocked. What happens when the kettle is tilted to pour?",
+      "choices": [
+        "The water pours faster, as the pressure inside becomes higher",
+        "The water pours faster, as no air can escape from the kettle",
+        "The water pours slowly, as the pressure inside becomes lower",
+        "The water pours as before, as air pressure has no effect on it"
+      ],
+      "answer": "C",
+      "explanation": "With the hole blocked, air cannot enter to replace the water. The pressure inside falls below atmospheric pressure, which holds the water back.",
+      "diagram": true
+    },
+    {
+      "id": "093",
+      "source": "a0014c87-ba87-4f3f-812f-93463b01373f",
+      "topic": "8.2 Effects of Force",
+      "question": "A diver feels more pain in her ears as she swims deeper. Why?",
+      "choices": [
+        "Water temperature increases with depth",
+        "Water pressure decreases with depth",
+        "Water pressure increases with depth",
+        "Buoyant force decreases with depth"
+      ],
+      "answer": "C",
+      "explanation": "The deeper the diver goes, the higher the water pressure pressing on her eardrums.",
+      "diagram": false
+    },
+    {
+      "id": "094",
+      "source": "a0014c87-ba87-4f3f-812f-93463b01373f",
+      "topic": "8.2 Effects of Force",
+      "question": "Why is the water tank of a house placed high up, near the roof?",
+      "choices": [
+        "To give a higher water pressure at the taps",
+        "To reduce the weight of water in the pipes",
+        "To give a lower water pressure at the taps",
+        "To keep the water in the tank cooler"
+      ],
+      "answer": "A",
+      "explanation": "The taps are far below the water level in the tank. The greater the depth, the higher the water pressure, so the water flows out strongly.",
+      "diagram": false
+    },
+    {
+      "id": "095",
+      "source": "a0014c87-ba87-4f3f-812f-93463b01373f",
+      "topic": "8.2 Effects of Force",
+      "question": "Three containers of different shapes are filled with water to the same height of 20 cm. How do the water pressures at the bases of the containers compare?",
+      "choices": [
+        "It is highest in the widest container",
+        "It is highest in the narrowest container",
+        "It is highest in the container with most water",
+        "They are the same in all three containers"
+      ],
+      "answer": "D",
+      "explanation": "Pressure in a liquid depends on depth, not on the shape of the container or the amount of liquid. The depths are equal, so the pressures are equal.",
+      "diagram": false
+    },
+    {
+      "id": "096",
+      "source": "a0014c87-ba87-4f3f-812f-93463b01373f",
+      "topic": "8.2 Effects of Force",
+      "question": "A student makes three holes at different heights in a tall bottle filled with water to study how depth affects water pressure. What is the responding variable?",
+      "choices": [
+        "The size of each hole in the bottle",
+        "The type of liquid in the bottle",
+        "The depth of each hole in the bottle",
+        "The distance the water spurts out"
+      ],
+      "answer": "D",
+      "explanation": "The depth of the hole is changed (manipulated) and the distance of the water spurt is measured (responding). Hole size and liquid are kept constant.",
+      "diagram": false
+    },
+    {
+      "id": "097",
+      "source": "9c6af923-b014-4b09-a2e6-3cc866869914",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows water spurting out of three holes, P, Q and R, in the wall of a tank.\n\nAt which hole is the water pressure the lowest?",
+      "choices": [
+        "It is the same at all three holes",
+        "Q",
+        "P",
+        "R"
+      ],
+      "answer": "C",
+      "explanation": "P is nearest to the water surface, so it is at the smallest depth and has the lowest pressure. Its jet travels the shortest distance.",
+      "diagram": true
+    },
+    {
+      "id": "098",
+      "source": "9c6af923-b014-4b09-a2e6-3cc866869914",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows water spurting out of three holes, P, Q and R, in the wall of a tank.\n\nThe water level in the tank is allowed to fall. What happens to the jet of water from hole R?",
+      "choices": [
+        "It stops flowing immediately",
+        "It travels a shorter distance",
+        "It travels the same distance",
+        "It travels a longer distance"
+      ],
+      "answer": "B",
+      "explanation": "As the water level falls, the depth of water above R decreases, so the pressure at R is lower and the jet is weaker.",
+      "diagram": true
+    },
+    {
+      "id": "099",
+      "source": "9c6af923-b014-4b09-a2e6-3cc866869914",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows water spurting out of three holes, P, Q and R, in the wall of a tank.\n\nWhat conclusion can be drawn from this activity?",
+      "choices": [
+        "The pressure in a liquid decreases with depth",
+        "The pressure in a liquid increases with depth",
+        "The pressure in a liquid is the same at all depths",
+        "The pressure in a liquid depends on the hole size"
+      ],
+      "answer": "B",
+      "explanation": "The lowest hole, R, has the farthest jet. This shows that the pressure in a liquid increases with depth.",
+      "diagram": true
+    },
+    {
+      "id": "100",
+      "source": "9c6af923-b014-4b09-a2e6-3cc866869914",
+      "topic": "8.2 Effects of Force",
+      "question": "The diagram shows water spurting out of three holes, P, Q and R, in the wall of a tank.\n\nWhich structure is built based on the principle shown?",
+      "choices": [
+        "A knife blade that is sharpened thin",
+        "A door handle fixed far from the hinge",
+        "A dam wall that is thicker at the base",
+        "A tractor that is fitted with wide tyres"
+      ],
+      "answer": "C",
+      "explanation": "Water pressure increases with depth, so the base of a dam is made thicker to withstand the higher pressure there.",
+      "diagram": true
+    }
+  ]
+}
