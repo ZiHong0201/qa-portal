@@ -2236,6 +2236,771 @@
       "answer": "B",
       "explanation": "Photochromic glass is glass containing silver chloride and copper(I) chloride. Fibreglass is glass fibre in plastic, and reinforced concrete is concrete with steel bars.",
       "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "a4b95728-7c33-4269-be00-157d66d86532",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "The diagram shows the arrangement of atoms in brass. How does the zinc atom make brass harder than pure copper?",
+      "choices": [
+        "It makes all of the copper atoms larger in size",
+        "It reacts with the copper atoms to form a compound",
+        "It fills the spaces so that no atoms are in contact",
+        "It disrupts the orderly layers of copper atoms"
+      ],
+      "answer": "D",
+      "explanation": "The zinc atom has a different size, so the layers of copper atoms are no longer orderly and cannot slide over each other easily.",
+      "diagram": true
+    },
+    {
+      "id": "152",
+      "source": "a4b95728-7c33-4269-be00-157d66d86532",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "The diagram shows the arrangement of atoms in brass. A brass plate with a mass of 120 g contains 84 g of copper. What is the percentage of zinc by mass in the plate?",
+      "choices": [
+        "30%",
+        "36%",
+        "70%",
+        "84%"
+      ],
+      "answer": "A",
+      "explanation": "Mass of zinc = 120 − 84 = 36 g. Percentage of zinc = 36/120 × 100% = 30%.",
+      "diagram": true
+    },
+    {
+      "id": "153",
+      "source": "b7cbbcb5-19ce-4e2a-9598-671cf3904492",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "The diagram shows the arrangement of atoms in alloy A. Which statement about the composition of alloy A is correct?",
+      "choices": [
+        "Copper and tin are joined to form molecules of a compound",
+        "Tin is the main element and copper is the foreign element",
+        "Copper is the main element and tin is the foreign element",
+        "Copper and tin are present in equal numbers of atoms"
+      ],
+      "answer": "C",
+      "explanation": "There are many more copper atoms than tin atoms. A small amount of tin is added to copper to make bronze.",
+      "diagram": true
+    },
+    {
+      "id": "154",
+      "source": "ba1b785c-f8da-4f19-90d9-197198b912c9",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "The diagram shows a bridge that has collapsed. Its beams were made of pure iron, which bent under a heavy load. Why does pure iron bend easily?",
+      "choices": [
+        "Its atoms are held together by very weak forces",
+        "Its atoms are far apart from one another",
+        "Its atoms are of different sizes and cannot slide",
+        "Its atoms are in orderly layers that can slide"
+      ],
+      "answer": "D",
+      "explanation": "Atoms in a pure metal are the same size and are arranged in orderly layers. The layers slide over one another when a force is applied.",
+      "diagram": true
+    },
+    {
+      "id": "155",
+      "source": "ba1b785c-f8da-4f19-90d9-197198b912c9",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "The diagram shows a bridge that has collapsed. The new bridge will be beside the sea, so its railings must be strong and must not rust. Which material is the most suitable for the railings?",
+      "choices": [
+        "Pure iron",
+        "Pure copper",
+        "Stainless steel",
+        "Pewter"
+      ],
+      "answer": "C",
+      "explanation": "Stainless steel is strong, and its chromium forms an oxide layer that prevents rusting. Pure copper and pewter are too soft.",
+      "diagram": true
+    },
+    {
+      "id": "156",
+      "source": "971ebe2e-ff1c-42eb-8e2c-00bd563575d5",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "The diagram shows the dents made when the same weight is dropped from the same height onto materials X and Y. How many times deeper is the dent in Y than the dent in X?",
+      "choices": [
+        "0.4 times",
+        "5 times",
+        "7 times",
+        "0.2 times"
+      ],
+      "answer": "B",
+      "explanation": "The dents are 0.5 cm and 0.1 cm deep. 0.5/0.1 = 5, so Y is much softer than X.",
+      "diagram": true
+    },
+    {
+      "id": "157",
+      "source": "8242354c-225a-4a1e-9c07-6b37c4337566",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "The diagram shows the arrangement of particles in alloy Z. A block of alloy Z has a mass of 5.00 kg and contains 1% carbon by mass. What is the mass of iron in the block?",
+      "choices": [
+        "4.50 kg",
+        "4.99 kg",
+        "0.05 kg",
+        "4.95 kg"
+      ],
+      "answer": "D",
+      "explanation": "Mass of carbon = 1% × 5.00 = 0.05 kg. Mass of iron = 5.00 − 0.05 = 4.95 kg.",
+      "diagram": true
+    },
+    {
+      "id": "158",
+      "source": "971ebe2e-ff1c-42eb-8e2c-00bd563575d5",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "A weight is dropped from the same height onto three blocks of copper with different amounts of tin. The average diameters of the dents are:\n0% tin: 3.2 mm\n5% tin: 2.7 mm\n10% tin: 2.3 mm\nWhich conclusion is correct?",
+      "choices": [
+        "Adding tin makes the weight fall faster",
+        "Adding more tin makes the copper softer",
+        "Adding more tin makes the copper harder",
+        "Adding tin has no effect on the hardness"
+      ],
+      "answer": "C",
+      "explanation": "A smaller dent means a harder material. The dent becomes smaller as the percentage of tin increases from 0% to 10%.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "6f559814-6e2d-46d5-bfaa-f1a2871d470c",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "The density of duralumin is 2.8 g cm⁻³ and the density of steel is 7.8 g cm⁻³. An aeroplane panel has a volume of 500 cm³. How much lighter is the panel if it is made of duralumin instead of steel?",
+      "choices": [
+        "5300 g",
+        "2500 g",
+        "3900 g",
+        "1400 g"
+      ],
+      "answer": "B",
+      "explanation": "Mass of steel panel = 7.8 × 500 = 3900 g. Mass of duralumin panel = 2.8 × 500 = 1400 g. Difference = 2500 g.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "e8d3536c-1a73-45ae-8de1-30306894ccae",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "Which alloy is correctly matched with the main aim of making it?",
+      "choices": [
+        "Bronze: to make copper corrode more quickly",
+        "Stainless steel: to prevent the rusting of iron",
+        "Pewter: to make tin duller and easier to bend",
+        "Duralumin: to make aluminium softer and heavier"
+      ],
+      "answer": "B",
+      "explanation": "Chromium and nickel are added to steel so that it does not rust. The other choices are the opposite of the real aims of alloying.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "e8d3536c-1a73-45ae-8de1-30306894ccae",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "A necklace made of gold alloy has a mass of 25.0 g. The alloy contains 91.6% gold by mass. What is the mass of gold in the necklace?",
+      "choices": [
+        "20.9 g",
+        "24.1 g",
+        "2.1 g",
+        "22.9 g"
+      ],
+      "answer": "D",
+      "explanation": "Mass of gold = 91.6/100 × 25.0 = 22.9 g. The remaining 2.1 g is other metals that make the necklace harder.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "c968c726-8503-4df1-a09b-040ba3c05c5a",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "Which alloy is not correctly matched with its main element?",
+      "choices": [
+        "Steel: iron",
+        "Pewter: tin",
+        "Duralumin: copper",
+        "Brass: copper"
+      ],
+      "answer": "C",
+      "explanation": "The main element in duralumin is aluminium. It contains only a small amount of copper.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "b2d54b9b-3ddd-4882-bb9e-6e42d86df87a",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "A pewter tankard contains 380 g of tin. The pewter is 95% tin by mass. What is the total mass of the tankard?",
+      "choices": [
+        "400 g",
+        "399 g",
+        "475 g",
+        "361 g"
+      ],
+      "answer": "A",
+      "explanation": "95% of the total mass is 380 g, so the total mass = 380 × 100/95 = 400 g.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "b2d54b9b-3ddd-4882-bb9e-6e42d86df87a",
+      "topic": "8.1 Alloy and Its Importance",
+      "question": "A sample of brass contains 64.0 g of copper and 32.5 g of zinc. What is the ratio of copper atoms to zinc atoms in the sample?\n[Relative atomic mass: Cu = 64, Zn = 65]",
+      "choices": [
+        "2 : 1",
+        "1 : 2",
+        "1 : 1",
+        "3 : 1"
+      ],
+      "answer": "A",
+      "explanation": "Moles of Cu = 64.0/64 = 1.0 mol and moles of Zn = 32.5/65 = 0.5 mol. The ratio is 2 : 1.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "a334c784-204b-4821-809d-91b67aa62dc8",
+      "topic": "8.2 Composition of Glass and Its Uses",
+      "question": "The diagram shows a cooking pot with a glass lid, S. A cook replaces S with a lid made of soda-lime glass. What is likely to happen when the hot lid is rinsed with cold water?",
+      "choices": [
+        "The lid melts",
+        "The lid turns dark",
+        "The lid becomes soft",
+        "The lid cracks"
+      ],
+      "answer": "D",
+      "explanation": "Soda-lime glass has a high coefficient of thermal expansion and cannot withstand a sudden change in temperature.",
+      "diagram": true
+    },
+    {
+      "id": "166",
+      "source": "c8737e12-8901-44fe-8b64-60206e86f5e7",
+      "topic": "8.2 Composition of Glass and Its Uses",
+      "question": "A sample of glass contains 80% silicon dioxide, 13% boron oxide, 4% sodium oxide and 3% aluminium oxide by mass. What type of glass is it?",
+      "choices": [
+        "Fused silica glass",
+        "Lead crystal glass",
+        "Soda-lime glass",
+        "Borosilicate glass"
+      ],
+      "answer": "D",
+      "explanation": "Boron oxide is present only in borosilicate glass. Fused silica is almost pure silicon dioxide, and lead crystal glass contains lead(II) oxide.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "4275e0cc-217e-4832-9cc9-2642fe9cc77e",
+      "topic": "8.2 Composition of Glass and Its Uses",
+      "question": "Which statement about types of glass is not correct?",
+      "choices": [
+        "Fused silica glass has a very high melting point",
+        "Borosilicate glass contains lead(II) oxide",
+        "Lead crystal glass has a high refractive index",
+        "Soda-lime glass is used to make drinking glasses"
+      ],
+      "answer": "B",
+      "explanation": "Borosilicate glass contains boron oxide. Lead(II) oxide is found in lead crystal glass.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "4275e0cc-217e-4832-9cc9-2642fe9cc77e",
+      "topic": "8.2 Composition of Glass and Its Uses",
+      "question": "When the raw materials of soda-lime glass are heated in a furnace, calcium carbonate decomposes. Which gas is released?",
+      "choices": [
+        "Nitrogen dioxide",
+        "Hydrogen",
+        "Oxygen",
+        "Carbon dioxide"
+      ],
+      "answer": "D",
+      "explanation": "CaCO₃ → CaO + CO₂. The calcium oxide formed becomes part of the glass.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "5ac1e2ce-0aeb-4636-bc68-1e4e62cfa5c3",
+      "topic": "8.2 Composition of Glass and Its Uses",
+      "question": "A sheet of window glass has a mass of 12 kg and contains 75% silicon dioxide by mass. What is the mass of silicon dioxide in the sheet?",
+      "choices": [
+        "3.0 kg",
+        "7.5 kg",
+        "10.5 kg",
+        "9.0 kg"
+      ],
+      "answer": "D",
+      "explanation": "Mass of silicon dioxide = 75/100 × 12 = 9.0 kg.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "653f482a-966c-45d2-b14b-23877c8d82ab",
+      "topic": "8.2 Composition of Glass and Its Uses",
+      "question": "The cover of an electric light bulb is made of glass. Which two properties of glass are the most useful for this purpose?",
+      "choices": [
+        "Opaque and an electrical conductor",
+        "Transparent and an electrical insulator",
+        "Opaque and an electrical insulator",
+        "Transparent and an electrical conductor"
+      ],
+      "answer": "B",
+      "explanation": "The light must pass through the cover, and an electric current must not flow through it when it is touched.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "c8737e12-8901-44fe-8b64-60206e86f5e7",
+      "topic": "8.2 Composition of Glass and Its Uses",
+      "question": "A student wants to compare the resistance of soda-lime glass and borosilicate glass to thermal shock. Which method is suitable?",
+      "choices": [
+        "Cool both to the same temperature, then shine a light on them",
+        "Heat both to the same temperature, then put them in cold water",
+        "Heat only the soda-lime glass, then put both in cold water",
+        "Leave both at room temperature, then hit them with a hammer"
+      ],
+      "answer": "B",
+      "explanation": "Thermal shock is a sudden change in temperature. Both samples must go through the same change for a fair comparison.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "500e687f-6475-4b43-9ae2-45c055d14c4e",
+      "topic": "8.2 Composition of Glass and Its Uses",
+      "question": "Two lenses have the same shape and size. One is made of lead crystal glass and the other of soda-lime glass. What is the difference between them?",
+      "choices": [
+        "The lead crystal lens bends light more",
+        "The lead crystal lens has a lower density",
+        "The soda-lime lens has a higher refractive index",
+        "The soda-lime lens does not let light through"
+      ],
+      "answer": "A",
+      "explanation": "Lead(II) oxide gives lead crystal glass a higher refractive index and a higher density than soda-lime glass.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "3f7254b8-ecb7-4fd7-834e-8b4594928c78",
+      "topic": "8.2 Composition of Glass and Its Uses",
+      "question": "What is the chemical formula of boron oxide, which is used to make borosilicate glass?",
+      "choices": [
+        "BO₂",
+        "B₂O₃",
+        "BO",
+        "B₃O₂"
+      ],
+      "answer": "B",
+      "explanation": "Two boron atoms combine with every three oxygen atoms, so the formula is B₂O₃.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "4275e0cc-217e-4832-9cc9-2642fe9cc77e",
+      "topic": "8.2 Composition of Glass and Its Uses",
+      "question": "Which list shows the types of glass in ascending order of melting point?",
+      "choices": [
+        "Soda-lime, fused silica, borosilicate",
+        "Soda-lime, borosilicate, fused silica",
+        "Borosilicate, fused silica, soda-lime",
+        "Fused silica, borosilicate, soda-lime"
+      ],
+      "answer": "B",
+      "explanation": "Soda-lime glass melts at about 1000 °C and borosilicate glass at a higher temperature. Fused silica glass has the highest melting point, about 1700 °C.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "84c2f16b-8e20-47f7-9ded-667ad750604b",
+      "topic": "8.3 Composition of Ceramics and Its Uses",
+      "question": "The diagram shows a porcelain vase made from kaolin. Which compounds combine to form kaolin?",
+      "choices": [
+        "Aluminium oxide, lead(II) oxide and water",
+        "Calcium oxide, carbon dioxide and water",
+        "Aluminium oxide, silicon dioxide and water",
+        "Silicon dioxide, boron oxide and sodium oxide"
+      ],
+      "answer": "C",
+      "explanation": "Kaolin is hydrated aluminium silicate, Al₂O₃·2SiO₂·2H₂O.",
+      "diagram": true
+    },
+    {
+      "id": "176",
+      "source": "84c2f16b-8e20-47f7-9ded-667ad750604b",
+      "topic": "8.3 Composition of Ceramics and Its Uses",
+      "question": "The diagram shows a porcelain vase. An old vase like this is found buried in damp soil, but its material has not changed after hundreds of years. Which property of ceramic explains this?",
+      "choices": [
+        "It is a heat insulator",
+        "It is an electrical insulator",
+        "It is chemically inert",
+        "It is brittle"
+      ],
+      "answer": "C",
+      "explanation": "Ceramic does not react with water, air or acids in the soil, so it does not corrode.",
+      "diagram": true
+    },
+    {
+      "id": "177",
+      "source": "3ec2fffc-a09a-49b4-860c-2e49d350a028",
+      "topic": "8.3 Composition of Ceramics and Its Uses",
+      "question": "The formula of kaolin is Al₂O₃·2SiO₂·2H₂O and its relative formula mass is 258. What is the percentage of water by mass in kaolin?\n[Relative formula mass: H₂O = 18]",
+      "choices": [
+        "7.0%",
+        "18.0%",
+        "28.0%",
+        "14.0%"
+      ],
+      "answer": "D",
+      "explanation": "Mass of water in one mole = 2 × 18 = 36 g. Percentage = 36/258 × 100% = 14.0%.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "3ec2fffc-a09a-49b4-860c-2e49d350a028",
+      "topic": "8.3 Composition of Ceramics and Its Uses",
+      "question": "What mass of aluminium oxide can be obtained from 516 g of pure kaolin, Al₂O₃·2SiO₂·2H₂O?\n[Relative formula mass: kaolin = 258, Al₂O₃ = 102]",
+      "choices": [
+        "51 g",
+        "204 g",
+        "102 g",
+        "408 g"
+      ],
+      "answer": "B",
+      "explanation": "Moles of kaolin = 516/258 = 2 mol, which contains 2 mol of Al₂O₃. Mass = 2 × 102 = 204 g.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "61d4e1db-abe3-4b42-b5c6-345218358e70",
+      "topic": "8.3 Composition of Ceramics and Its Uses",
+      "question": "The following are ceramic materials.\nI Brick\nII Silicon carbide\nIII Porcelain\nIV Zirconia\nWhich are traditional ceramics?",
+      "choices": [
+        "I and II",
+        "I and III",
+        "III and IV",
+        "II and IV"
+      ],
+      "answer": "B",
+      "explanation": "Bricks and porcelain are made from clay, so they are traditional ceramics. Silicon carbide and zirconia are advanced ceramics.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "c415faec-02e7-4a20-969a-07a6e5be452a",
+      "topic": "8.3 Composition of Ceramics and Its Uses",
+      "question": "How do advanced ceramics differ from traditional ceramics?",
+      "choices": [
+        "They are made from clay, not from oxides, carbides or nitrides",
+        "They are made from polymers, not from inorganic substances",
+        "They are made from oxides, carbides or nitrides, not from clay",
+        "They are made from metals, not from non-metallic substances"
+      ],
+      "answer": "C",
+      "explanation": "Advanced ceramics such as alumina and silicon carbide are made from inorganic compounds. Traditional ceramics are made from clay.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "f9b7f375-d0e7-43ac-afc1-e1026fec3071",
+      "topic": "8.3 Composition of Ceramics and Its Uses",
+      "question": "What is the percentage of silicon by mass in silicon carbide, SiC?\n[Relative atomic mass: C = 12, Si = 28]",
+      "choices": [
+        "70%",
+        "50%",
+        "30%",
+        "43%"
+      ],
+      "answer": "A",
+      "explanation": "Relative formula mass of SiC = 28 + 12 = 40. Percentage of silicon = 28/40 × 100% = 70%.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "f9b7f375-d0e7-43ac-afc1-e1026fec3071",
+      "topic": "8.3 Composition of Ceramics and Its Uses",
+      "question": "The outside of a spacecraft that returns to Earth becomes extremely hot. Why is it covered with ceramic tiles?",
+      "choices": [
+        "They conduct heat quickly to the inside of the craft",
+        "They bend easily when the spacecraft changes speed",
+        "They melt easily and cover the spacecraft with liquid",
+        "They resist heat and stop it from reaching the inside"
+      ],
+      "answer": "D",
+      "explanation": "Ceramics have very high melting points and are good heat insulators, so the inside of the spacecraft stays cool.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "3ec2fffc-a09a-49b4-860c-2e49d350a028",
+      "topic": "8.3 Composition of Ceramics and Its Uses",
+      "question": "Equal volumes of water at 90 °C are poured into a metal cup and a ceramic cup of the same size and thickness. After 10 minutes, the water is at 58 °C in the metal cup and at 72 °C in the ceramic cup. What can be concluded?",
+      "choices": [
+        "Ceramic is a better heat conductor than metal",
+        "Ceramic has a lower melting point than metal",
+        "Ceramic reacts with hot water but metal does not",
+        "Ceramic is a better heat insulator than metal"
+      ],
+      "answer": "D",
+      "explanation": "The water in the ceramic cup loses less heat, so ceramic is the better heat insulator.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "61d4e1db-abe3-4b42-b5c6-345218358e70",
+      "topic": "8.3 Composition of Ceramics and Its Uses",
+      "question": "Which step in making a clay plate changes the soft clay permanently into a hard solid?",
+      "choices": [
+        "Mixing it with water",
+        "Firing it in a kiln",
+        "Leaving it to dry in the shade",
+        "Pressing it into a mould"
+      ],
+      "answer": "B",
+      "explanation": "Dried clay becomes soft again in water. Heating it at a high temperature in a kiln hardens it permanently.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "61d4e1db-abe3-4b42-b5c6-345218358e70",
+      "topic": "8.3 Composition of Ceramics and Its Uses",
+      "question": "A ceramic rod and a copper rod are each hit with a hammer. What is the likely result?",
+      "choices": [
+        "Both of the rods bend without breaking",
+        "The ceramic rod shatters and the copper rod bends",
+        "Both of the rods shatter into many small pieces",
+        "The ceramic rod bends and the copper rod shatters"
+      ],
+      "answer": "B",
+      "explanation": "Ceramics are brittle. Metals are malleable because their layers of atoms can slide over one another.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "c415faec-02e7-4a20-969a-07a6e5be452a",
+      "topic": "8.3 Composition of Ceramics and Its Uses",
+      "question": "Why are ceramics very hard and difficult to melt?",
+      "choices": [
+        "Their particles are arranged in layers that slide",
+        "Their particles are molecules with weak attraction",
+        "Their particles are free to move from place to place",
+        "Their particles are held together by strong bonds"
+      ],
+      "answer": "D",
+      "explanation": "The atoms or ions in ceramics are held by strong covalent or ionic bonds, which need a lot of energy to break.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "c2dc986f-4d3b-4fbd-8580-72ccb7203ac3",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "The diagram shows how substance X is formed from its components. In which material is substance X found naturally?",
+      "choices": [
+        "Marble",
+        "Wood",
+        "Clay",
+        "Sand"
+      ],
+      "answer": "B",
+      "explanation": "Wood is a natural composite. Its cellulose fibres are bound together by lignin.",
+      "diagram": true
+    },
+    {
+      "id": "188",
+      "source": "4d4e10fd-435c-4842-aa54-92317ae97275",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "The diagram shows a car. Material X is a body part made of fibreglass. The same part has a mass of 12 kg when it is made of steel and 7 kg when it is made of fibreglass. What is the advantage of using fibreglass?",
+      "choices": [
+        "The car is heavier, so it uses less fuel",
+        "The car conducts electricity better",
+        "The car needs a larger engine to move",
+        "The car is lighter, so it uses less fuel"
+      ],
+      "answer": "D",
+      "explanation": "The fibreglass part is 5 kg lighter. A lighter car needs less energy to move, so less fuel is used.",
+      "diagram": true
+    },
+    {
+      "id": "189",
+      "source": "4d4e10fd-435c-4842-aa54-92317ae97275",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "The diagram shows a car. Material X is a body part made of fibreglass. The paint on X is scratched and rainwater enters the scratch. Why does X not rust?",
+      "choices": [
+        "It contains chromium",
+        "It is heated by the engine",
+        "It reacts with the rainwater",
+        "It does not contain iron"
+      ],
+      "answer": "D",
+      "explanation": "Only iron and its alloys rust. Fibreglass is made of plastic and glass fibre, which do not corrode in water and air.",
+      "diagram": true
+    },
+    {
+      "id": "190",
+      "source": "ba1b785c-f8da-4f19-90d9-197198b912c9",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "The diagram shows a bridge that has collapsed. The deck of the new bridge must withstand both squeezing and stretching forces. Which material is the most suitable for the deck?",
+      "choices": [
+        "Reinforced concrete",
+        "Plain concrete",
+        "Soda-lime glass",
+        "Clay bricks"
+      ],
+      "answer": "A",
+      "explanation": "Concrete withstands squeezing (compression), and the steel bars in it withstand stretching (tension). The other materials crack easily when stretched.",
+      "diagram": true
+    },
+    {
+      "id": "191",
+      "source": "9ccb1ff7-a6a8-431a-8e4d-bd2953c78ea5",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "What is the function of the outer plastic jacket of an optical fibre?",
+      "choices": [
+        "To carry the light signals along the fibre",
+        "To change light signals into electric current",
+        "To protect the fibre from damage",
+        "To give out light when it is dark"
+      ],
+      "answer": "C",
+      "explanation": "The core carries the light, the cladding keeps the light in the core, and the outer jacket protects the fibre.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "2e173d6b-7d8e-4fff-82c4-02b64ea03fe6",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "The strengths of two building materials are measured.\nP: compressive strength 40 MPa, tensile strength 3 MPa\nQ: compressive strength 42 MPa, tensile strength 30 MPa\nWhich statement is correct?",
+      "choices": [
+        "Q is plain concrete because its compressive strength is high",
+        "Q is reinforced concrete because its tensile strength is high",
+        "P is reinforced concrete because its tensile strength is low",
+        "P is plain concrete because its compressive strength is zero"
+      ],
+      "answer": "B",
+      "explanation": "Steel bars increase the tensile strength of concrete greatly. Plain concrete has high compressive strength but low tensile strength.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "70244ce1-3866-44ef-98fb-84f0e0605737",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "Which equation represents the change that makes photochromic glass dark in sunlight?",
+      "choices": [
+        "2CuCl → 2Cu + Cl₂",
+        "Ag + Cu²⁺ → Ag⁺ + Cu⁺",
+        "2AgCl → 2Ag + Cl₂",
+        "Ag⁺ + Cl⁻ → AgCl"
+      ],
+      "answer": "C",
+      "explanation": "Ultraviolet rays decompose silver chloride into silver and chlorine. The silver atoms make the lens dark.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "70244ce1-3866-44ef-98fb-84f0e0605737",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "In photochromic glass, copper(II) ions react with silver atoms when the glass is moved into the shade:\nAg + Cu²⁺ → Ag⁺ + Cu⁺\nWhat is the result of this reaction?",
+      "choices": [
+        "The glass becomes even darker",
+        "The glass becomes clear again",
+        "The glass turns blue permanently",
+        "The glass becomes hot and melts"
+      ],
+      "answer": "B",
+      "explanation": "The dark silver atoms are changed back into silver ions, so the glass becomes transparent again.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "2e173d6b-7d8e-4fff-82c4-02b64ea03fe6",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "A material becomes a superconductor when it is colder than −181 °C. Which coolant can be used to keep it superconducting?",
+      "choices": [
+        "A mixture of ice and salt at −20 °C",
+        "Dry ice at −78 °C",
+        "Liquid nitrogen at −196 °C",
+        "Melting ice at 0 °C"
+      ],
+      "answer": "C",
+      "explanation": "The temperature must be below −181 °C. Only liquid nitrogen is cold enough.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "2e173d6b-7d8e-4fff-82c4-02b64ea03fe6",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "Which composite material is not correctly matched with its use?",
+      "choices": [
+        "Photochromic glass: electric cable",
+        "Optical fibre: endoscope",
+        "Fibreglass: water storage tank",
+        "Superconductor: maglev train magnet"
+      ],
+      "answer": "A",
+      "explanation": "Photochromic glass is used for lenses and windows because it darkens in sunlight. It does not conduct electricity well.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "2e173d6b-7d8e-4fff-82c4-02b64ea03fe6",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "In a reinforced concrete pillar near the sea, the steel bars must be completely covered by the concrete. What is the main reason?",
+      "choices": [
+        "To protect the steel from water and oxygen",
+        "To make the concrete pillar lighter",
+        "To make the steel bars react with cement",
+        "To protect the concrete from the sunlight"
+      ],
+      "answer": "A",
+      "explanation": "Steel rusts when it is exposed to water and oxygen, and it then becomes weak. The concrete acts as a protective layer.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "4d4e10fd-435c-4842-aa54-92317ae97275",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "A strip of plastic and a strip of fibreglass of the same size hold the same load at one end. What is expected?",
+      "choices": [
+        "Both strips bend by the same amount",
+        "The plastic strip bends more",
+        "The fibreglass strip stretches and melts",
+        "The fibreglass strip bends more"
+      ],
+      "answer": "B",
+      "explanation": "The glass fibres strengthen the plastic matrix, so fibreglass is stiffer and stronger than plastic alone.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "9ccb1ff7-a6a8-431a-8e4d-bd2953c78ea5",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "A telephone company replaces its copper cables with optical fibres. The cables run beside power lines. Why are the signals clearer in the optical fibres?",
+      "choices": [
+        "Electric signals in optical fibres are much stronger",
+        "Light signals are not affected by electrical interference",
+        "Light signals travel only when power lines are nearby",
+        "Electric signals in optical fibres have no resistance"
+      ],
+      "answer": "B",
+      "explanation": "Optical fibres carry data as light, so nearby electric currents do not disturb the signals.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "6aa3d21d-460e-4654-b052-89cc4b521e2d",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "Graphene is mixed into a polymer to make a composite. What are the roles of the polymer and the graphene?",
+      "choices": [
+        "Polymer: matrix; graphene: strengthening substance",
+        "Polymer: catalyst; graphene: matrix",
+        "Polymer: matrix; graphene: catalyst",
+        "Polymer: strengthening substance; graphene: matrix"
+      ],
+      "answer": "A",
+      "explanation": "The polymer surrounds and binds the graphene. The very strong graphene improves the strength of the composite.",
+      "diagram": false
+    },
+    {
+      "id": "201",
+      "source": "2e173d6b-7d8e-4fff-82c4-02b64ea03fe6",
+      "topic": "8.4 Composite Materials and Its Importance",
+      "question": "A dry concrete mix contains cement, sand and small stones in the ratio 1 : 2 : 4 by mass. What mass of cement is in 21 kg of the dry mix?",
+      "choices": [
+        "6 kg",
+        "7 kg",
+        "12 kg",
+        "3 kg"
+      ],
+      "answer": "D",
+      "explanation": "The ratio has 1 + 2 + 4 = 7 parts. Mass of cement = 1/7 × 21 = 3 kg.",
+      "diagram": false
     }
   ]
 }
