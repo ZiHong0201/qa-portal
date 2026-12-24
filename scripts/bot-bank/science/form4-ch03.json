@@ -2191,6 +2191,816 @@
       "answer": "B",
       "explanation": "A BMI of 28.4 kg m⁻² is in the overweight range. His temperature is normal, his blood pressure is optimal and his pulse rate is a usual resting value.",
       "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "debd287c-22bf-4128-98c9-38b914fb2e3f",
+      "topic": "3.1 Body Temperature",
+      "question": "A teacher uses an infrared thermometer to check a pupil's temperature. Where must the thermometer never be aimed?",
+      "choices": [
+        "At the pupil's forehead",
+        "At the skin above the nose",
+        "At the middle of the brow",
+        "At the pupil's eyes"
+      ],
+      "answer": "D",
+      "explanation": "An infrared thermometer is aimed at the forehead. It must not be aimed directly or indirectly at the eyes, because it may harm them.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "debd287c-22bf-4128-98c9-38b914fb2e3f",
+      "topic": "3.1 Body Temperature",
+      "question": "A guard holds an infrared thermometer 60 cm from visitors' foreheads and gets readings of about 33 °C. The visitors are healthy. What should he do?",
+      "choices": [
+        "Shake the thermometer before he takes each reading",
+        "Hold the thermometer about 100 cm from the forehead",
+        "Hold the thermometer about 5 cm from the forehead",
+        "Leave the thermometer in place for 2 to 3 minutes"
+      ],
+      "answer": "C",
+      "explanation": "The thermometer is too far away, so the readings are not accurate. It should be aimed at the forehead from about 5 cm.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "25eba52c-2326-400a-9c40-bc2f6e1ac0a2",
+      "topic": "3.1 Body Temperature",
+      "question": "Lim drinks a cup of hot tea and at once puts a clinical thermometer in his mouth. It reads 38.1 °C, but he feels well. What should he do?",
+      "choices": [
+        "Take medicine for fever because the reading is above normal",
+        "Record 38.1 °C because the reading of a thermometer is exact",
+        "Drink another cup of hot tea and then take the reading again",
+        "Wait for a while and then measure his temperature again"
+      ],
+      "answer": "D",
+      "explanation": "The hot drink warmed his mouth, so the reading does not show his real body temperature. He should wait and measure again.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "25eba52c-2326-400a-9c40-bc2f6e1ac0a2",
+      "topic": "3.1 Body Temperature",
+      "question": "A nurse uses the same clinical thermometer for several patients. Why does she clean it with alcohol after each patient?",
+      "choices": [
+        "To make the mercury rise faster for the next patient",
+        "To make the thermometer slide in more easily",
+        "To raise the reading to normal body temperature",
+        "To kill microorganisms that may spread to the next patient"
+      ],
+      "answer": "D",
+      "explanation": "The thermometer touches the mouth or armpit. Alcohol kills microorganisms on it, so diseases do not spread between patients.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "96697589-1666-490f-91fc-f3204c320983",
+      "topic": "3.1 Body Temperature",
+      "question": "The real body temperature of a man rescued from icy water is 33.5 °C. Why can an ordinary clinical thermometer not show this temperature?",
+      "choices": [
+        "It is too close to normal body temperature",
+        "It is above the highest reading on the scale",
+        "It is below the lowest reading on the scale",
+        "It changes too slowly for the mercury to rise"
+      ],
+      "answer": "C",
+      "explanation": "A clinical thermometer measures from 35 °C to 42 °C. A temperature of 33.5 °C is lower than its scale.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "25eba52c-2326-400a-9c40-bc2f6e1ac0a2",
+      "topic": "3.1 Body Temperature",
+      "question": "A pupil wants to use a clinical thermometer to measure hot water at about 70 °C. Why must he not do this?",
+      "choices": [
+        "The water will flow through the kink into the mercury",
+        "The temperature is far below the range of the thermometer",
+        "The temperature is far above the range of the thermometer",
+        "The water will turn the reading into degrees of fever"
+      ],
+      "answer": "C",
+      "explanation": "A clinical thermometer measures only up to 42 °C. In water at 70 °C the mercury expands too much and the thermometer may break.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "96697589-1666-490f-91fc-f3204c320983",
+      "topic": "3.1 Body Temperature",
+      "question": "A girl's body temperature rises from 36.9 °C to 37.8 °C during 30 minutes of vigorous exercise. What is the average rise in every 10 minutes?",
+      "choices": [
+        "0.3 °C",
+        "0.1 °C",
+        "0.9 °C",
+        "2.7 °C"
+      ],
+      "answer": "A",
+      "explanation": "Total rise = 37.8 – 36.9 = 0.9 °C in 30 minutes. In every 10 minutes the average rise is 0.9 ÷ 3 = 0.3 °C.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "25eba52c-2326-400a-9c40-bc2f6e1ac0a2",
+      "topic": "3.1 Body Temperature",
+      "question": "On a clinical thermometer there are ten equal divisions between 37 °C and 38 °C. The mercury stops at the sixth division above 37 °C. What is the reading?",
+      "choices": [
+        "38.6 °C",
+        "37.4 °C",
+        "37.6 °C",
+        "43.0 °C"
+      ],
+      "answer": "C",
+      "explanation": "Each division is 1 °C ÷ 10 = 0.1 °C. The reading is 37 + (6 × 0.1) = 37.6 °C.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "96697589-1666-490f-91fc-f3204c320983",
+      "topic": "3.1 Body Temperature",
+      "question": "Two thermometers are taken out of a pupil's mouth at the same time. Their readings are recorded.\n\nTime after removal (s) | P (°C) | Q (°C)\n0 | 37 | 37.0\n20 | 34 | 37.0\n40 | 32 | 37.0\n\nWhat can be inferred?",
+      "choices": [
+        "P has a kink in its tube, but Q does not",
+        "Q has a kink in its tube, but P does not",
+        "The pupil's body cooled down in 40 seconds",
+        "Both P and Q have a kink in their tubes"
+      ],
+      "answer": "B",
+      "explanation": "The reading of P falls quickly, as in a laboratory thermometer. The reading of Q stays the same because the kink stops the mercury from dropping.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "96697589-1666-490f-91fc-f3204c320983",
+      "topic": "3.1 Body Temperature",
+      "question": "A pupil sweats a lot on a hot afternoon. How does sweating help to keep his body temperature normal?",
+      "choices": [
+        "Sweat changes the heat of the body into energy for growth",
+        "Heat is removed from the skin when the sweat evaporates",
+        "Heat is taken in from the air when the sweat evaporates",
+        "Sweat covers the skin so that no heat can leave the body"
+      ],
+      "answer": "B",
+      "explanation": "Evaporation of sweat takes heat away from the skin, so the body cools. This helps to keep the body temperature stable.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "96697589-1666-490f-91fc-f3204c320983",
+      "topic": "3.1 Body Temperature",
+      "question": "A runner shows signs of heat stroke at a sports event on a very hot day. What should be done first while waiting for medical help?",
+      "choices": [
+        "Cover him with a thick blanket",
+        "Move him to a cool, shady place",
+        "Ask him to continue jogging slowly",
+        "Give him a cup of very hot soup"
+      ],
+      "answer": "B",
+      "explanation": "Heat stroke happens when the body gets too hot. Moving him out of the sun helps to cool his body. The other actions make him hotter.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "96697589-1666-490f-91fc-f3204c320983",
+      "topic": "3.1 Body Temperature",
+      "question": "A hiker is shivering, and her clothes are wet after hours in cold rain. Which action helps most to stop her body temperature from falling further?",
+      "choices": [
+        "Change her into dry clothes and wrap her in a blanket",
+        "Let her rest on the cold ground in her wet clothes",
+        "Put a cold, wet towel on her forehead and her neck",
+        "Fan her until the water on her clothes evaporates"
+      ],
+      "answer": "A",
+      "explanation": "Wet clothes and cold air take heat away from the body. Dry clothes and a blanket reduce the heat loss.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "25eba52c-2326-400a-9c40-bc2f6e1ac0a2",
+      "topic": "3.1 Body Temperature",
+      "question": "The information describes a thermometer.\n\n• Range: –10 °C to 110 °C\n• Accuracy: 1 °C\n• No kink in the tube\n\nWhich thermometer is it?",
+      "choices": [
+        "Infrared thermometer",
+        "Rectal thermometer",
+        "Clinical thermometer",
+        "Laboratory thermometer"
+      ],
+      "answer": "D",
+      "explanation": "A laboratory thermometer has this range and accuracy and is used for liquids. A clinical thermometer measures 35 °C to 42 °C and has a kink.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "f2c68256-2736-4375-a16d-073dbc42a1ce",
+      "topic": "3.2 Pulse Rate",
+      "question": "Why should the pulse at the wrist be felt with the fingertips of two fingers and not with the thumb?",
+      "choices": [
+        "The thumb has its own pulse, which may be counted by mistake",
+        "The thumb stops the pulse at all the other pulse points",
+        "The thumb is too weak to press on the skin above an artery",
+        "The thumb is too warm, so it makes the heart beat much faster"
+      ],
+      "answer": "A",
+      "explanation": "The pulse in the thumb can be felt easily. It may be mixed up with the pulse of the person being measured.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "7e9a9b62-1c48-4591-bb8a-ef7d64c50fb7",
+      "topic": "3.2 Pulse Rate",
+      "question": "A pupil counts the pulse beats for 15 seconds and multiplies by 4. She misses one beat while counting. How does this affect her answer?",
+      "choices": [
+        "It is 4 bpm too high",
+        "It is 1 bpm too low",
+        "It is 4 bpm too low",
+        "It is 15 bpm too low"
+      ],
+      "answer": "C",
+      "explanation": "The missed beat is also multiplied by 4, so the answer is 1 × 4 = 4 bpm too low. Counting for a full minute reduces this error.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "7d2da562-c96a-4134-b8ba-44e961db7902",
+      "topic": "3.2 Pulse Rate",
+      "question": "Hana joins a running club. Her resting pulse rate is recorded.\n\nMonth | Resting pulse rate (bpm)\n0 | 84\n2 | 79\n4 | 73\n6 | 68\n\nWhat is the best explanation for the change?",
+      "choices": [
+        "Her body needs no oxygen when she rests",
+        "Her heart has become smaller and weaker",
+        "Her arteries have moved closer to the skin",
+        "Her cardiac muscle has become stronger"
+      ],
+      "answer": "D",
+      "explanation": "Regular exercise makes the cardiac muscle stronger. Each beat pumps more blood, so fewer beats per minute are needed at rest.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "70aca86f-f2a1-4ea4-80d7-73afb40e1ee0",
+      "topic": "3.2 Pulse Rate",
+      "question": "The resting pulse rates of six pupils of the same age are shown.\n\nGirls (bpm) | 84, 80, 88\nBoys (bpm) | 72, 76, 74\n\nWhat is the difference between the average pulse rates of the girls and the boys?",
+      "choices": [
+        "16 bpm",
+        "8 bpm",
+        "12 bpm",
+        "10 bpm"
+      ],
+      "answer": "D",
+      "explanation": "Girls: (84 + 80 + 88) ÷ 3 = 84 bpm. Boys: (72 + 76 + 74) ÷ 3 = 74 bpm. Difference = 84 – 74 = 10 bpm.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "d2b3f043-3be3-4d91-a545-9b21bdce3f5f",
+      "topic": "3.2 Pulse Rate",
+      "question": "A group of pupils sits and watches a calm nature film. On another day the same pupils sit and watch a horror film. Their pulse is counted after each film. What is the manipulated variable?",
+      "choices": [
+        "Pulse rate",
+        "Type of film",
+        "Age of the pupils",
+        "Physical activity"
+      ],
+      "answer": "B",
+      "explanation": "The type of film is what is changed on purpose. The pulse rate is measured, and the pupils and their physical activity stay the same.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "d2b3f043-3be3-4d91-a545-9b21bdce3f5f",
+      "topic": "3.2 Pulse Rate",
+      "question": "Ravi's pulse rate is 80 bpm at rest and 120 bpm after climbing stairs. What is the percentage increase in his pulse rate?",
+      "choices": [
+        "40%",
+        "50%",
+        "33%",
+        "67%"
+      ],
+      "answer": "B",
+      "explanation": "Increase = 120 – 80 = 40 bpm. Percentage increase = 40 ÷ 80 × 100% = 50%.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "7e9a9b62-1c48-4591-bb8a-ef7d64c50fb7",
+      "topic": "3.2 Pulse Rate",
+      "question": "A sensor shows that a woman's heart beats once every 0.8 seconds while she is resting. What is her pulse rate?",
+      "choices": [
+        "68 bpm",
+        "80 bpm",
+        "75 bpm",
+        "48 bpm"
+      ],
+      "answer": "C",
+      "explanation": "Number of beats in one minute = 60 s ÷ 0.8 s = 75, so her pulse rate is 75 bpm.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "7d2da562-c96a-4134-b8ba-44e961db7902",
+      "topic": "3.2 Pulse Rate",
+      "question": "The table shows data for two men at rest.\n\nMan | Blood pumped in each beat (cm³) | Pulse rate (bpm)\nAthlete | 90 | 56\nNon-athlete | 70 | 72\n\nWhat do the data show?",
+      "choices": [
+        "The athlete's heart pumps a smaller volume in one minute",
+        "The non-athlete's heart beats fewer times in one minute",
+        "The non-athlete's heart pumps more blood in each beat",
+        "The athlete's heart pumps the same volume with fewer beats"
+      ],
+      "answer": "D",
+      "explanation": "Athlete: 90 × 56 = 5040 cm³ per minute. Non-athlete: 70 × 72 = 5040 cm³ per minute. The volumes are the same, but the athlete's heart beats less often.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "d2b3f043-3be3-4d91-a545-9b21bdce3f5f",
+      "topic": "3.2 Pulse Rate",
+      "question": "Jason has been sitting quietly for 20 minutes. His watch shows a pulse rate of 148 bpm, but he feels normal. What should he do first to check the reading?",
+      "choices": [
+        "Count his pulse at the wrist with a stopwatch",
+        "Run for two minutes and read the watch again",
+        "Hold his breath until the reading is lower",
+        "Measure his body mass and his height again"
+      ],
+      "answer": "A",
+      "explanation": "A reading of 148 bpm is unusual at rest, so the watch may be wrong. Counting the pulse for one minute is a simple way to check it.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "d2b3f043-3be3-4d91-a545-9b21bdce3f5f",
+      "topic": "3.2 Pulse Rate",
+      "question": "Two boys of the same age run the same distance at the same speed. Their resting pulse rates are both 74 bpm.\n\nBoy | Pulse rate after running (bpm) | Time to return to 74 bpm (minutes)\nAmir | 122 | 3\nBen | 151 | 9\n\nWhat can be inferred?",
+      "choices": [
+        "Ben is physically fitter than Amir",
+        "Ben is younger than Amir by 3 years",
+        "Amir is physically fitter than Ben",
+        "Amir did not take part in the run"
+      ],
+      "answer": "C",
+      "explanation": "Amir's pulse rate rises less and returns to normal sooner after the same activity. This suggests that his heart works more efficiently.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "7e9a9b62-1c48-4591-bb8a-ef7d64c50fb7",
+      "topic": "3.2 Pulse Rate",
+      "question": "In a class experiment, all pupils must record their pulse rate in bpm. Mei counts 41 beats in 30 seconds and writes 41 bpm. How should her result be corrected?",
+      "choices": [
+        "Change it to 20.5 bpm",
+        "Change it to 71 bpm",
+        "Change it to 123 bpm",
+        "Change it to 82 bpm"
+      ],
+      "answer": "D",
+      "explanation": "Pulse rate is the number of beats in one minute. 41 beats in 30 seconds is 41 × 2 = 82 bpm.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "f2c68256-2736-4375-a16d-073dbc42a1ce",
+      "topic": "3.2 Pulse Rate",
+      "question": "Both of a patient's hands and wrists are covered with thick bandages. Where can a nurse most easily feel his pulse?",
+      "choices": [
+        "On top of his shoulder",
+        "At the side of his neck",
+        "At the tip of his nose",
+        "In the middle of his palm"
+      ],
+      "answer": "B",
+      "explanation": "The neck is a pulse point because an artery lies close to the skin there. The other places are not pulse points.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "7e9a9b62-1c48-4591-bb8a-ef7d64c50fb7",
+      "topic": "3.2 Pulse Rate",
+      "question": "Gender, age and physical activity affect the pulse rate. Which person is likely to have the highest pulse rate?",
+      "choices": [
+        "A 60-year-old woman who is reading",
+        "A 6-year-old boy who is sleeping",
+        "A 6-year-old girl who is running",
+        "A 60-year-old man who is sitting"
+      ],
+      "answer": "C",
+      "explanation": "The pulse rate is higher in young people and females, and during vigorous activity. The running girl has all three factors.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "33a5f1b3-831b-43a1-bd3e-a5a4c849ddf5",
+      "topic": "3.3 Blood Pressure",
+      "question": "A woman is having her blood pressure measured. How should her arm with the cuff be placed?",
+      "choices": [
+        "Resting on a table at the level of her heart",
+        "Folded tightly behind her back",
+        "Hanging down loosely beside her chair",
+        "Raised straight up high above her head"
+      ],
+      "answer": "A",
+      "explanation": "The arm should be relaxed and at the same level as the heart. An arm that is too high or too low gives an inaccurate reading.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "3e46772a-68d6-4097-83e7-e7d1ac23e569",
+      "topic": "3.3 Blood Pressure",
+      "question": "A doctor pumps up the cuff on a patient's arm and then slowly lets the air out while listening with a stethoscope. What does the reading show when the first tapping sound is heard?",
+      "choices": [
+        "Resting pulse rate",
+        "Body temperature",
+        "Diastolic pressure",
+        "Systolic pressure"
+      ],
+      "answer": "D",
+      "explanation": "The first tapping sound is heard when blood starts to flow through the artery again. The reading at that moment is the systolic pressure.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "3e46772a-68d6-4097-83e7-e7d1ac23e569",
+      "topic": "3.3 Blood Pressure",
+      "question": "Why is the systolic pressure always higher than the diastolic pressure?",
+      "choices": [
+        "The resting heart pushes blood out with a greater force",
+        "The arteries stop carrying blood when the heart is resting",
+        "The arteries hold no blood while the heart is contracting",
+        "The contracting heart pushes blood out with a greater force"
+      ],
+      "answer": "D",
+      "explanation": "Systolic pressure is taken when the heart muscle contracts and forces blood into the arteries. The pressure falls when the heart muscle rests.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "aa674d0c-1694-45dc-8da5-ad18b5191240",
+      "topic": "3.3 Blood Pressure",
+      "question": "A man has a systolic pressure of 156 mmHg. With exercise and a better diet, it falls by 4 mmHg every month. After how many full months will it first be below 140 mmHg?",
+      "choices": [
+        "6 months",
+        "4 months",
+        "5 months",
+        "3 months"
+      ],
+      "answer": "C",
+      "explanation": "After 4 months: 156 – 16 = 140 mmHg, which is not below 140. After 5 months: 156 – 20 = 136 mmHg.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "22825439-59c8-4037-998d-ba8c60869ed6",
+      "topic": "3.3 Blood Pressure",
+      "question": "Puan Mala's blood pressure is measured three times. The readings are 134/88, 138/86 and 136/87 mmHg.\n[Adult blood pressure (mmHg): optimal below 120/80; normal 120–129/80–84; at risk 130–139/85–89; stage 1 high 140–159/90–99; stage 2 high 160–179/100–109; stage 3 high 180 and above/110 and above]\n\nWhat are her average blood pressure and its category?",
+      "choices": [
+        "136/87 mmHg, at risk",
+        "134/86 mmHg, optimal",
+        "136/87 mmHg, normal",
+        "138/88 mmHg, stage 1 high"
+      ],
+      "answer": "A",
+      "explanation": "Average systolic = (134 + 138 + 136) ÷ 3 = 136. Average diastolic = (88 + 86 + 87) ÷ 3 = 87. 136/87 mmHg is in the at-risk category.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "aa674d0c-1694-45dc-8da5-ad18b5191240",
+      "topic": "3.3 Blood Pressure",
+      "question": "The table shows the average systolic pressure of three groups of adults of the same age.\n\nSalt eaten each day (g) | Average systolic pressure (mmHg)\n4 | 117\n8 | 127\n12 | 142\n\nWhat can be concluded?",
+      "choices": [
+        "Adults who eat no salt at all have the highest pressure",
+        "Eating more salt is linked with a higher blood pressure",
+        "The amount of salt eaten has no link with blood pressure",
+        "Eating more salt is linked with a lower blood pressure"
+      ],
+      "answer": "B",
+      "explanation": "The systolic pressure rises from 117 to 142 mmHg as the salt eaten increases. Eating less salty food helps to prevent high blood pressure.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "22825439-59c8-4037-998d-ba8c60869ed6",
+      "topic": "3.3 Blood Pressure",
+      "question": "Mr Tan has an argument and his blood pressure is 146/92 mmHg a minute later. His readings on other days are about 122/80 mmHg. Why does the doctor not say that he has high blood pressure?",
+      "choices": [
+        "His blood pressure can only be measured after exercise",
+        "His diastolic pressure is lower than his systolic pressure",
+        "His readings are not high over a long period",
+        "His first reading was taken without a thermometer"
+      ],
+      "answer": "C",
+      "explanation": "High blood pressure means that the readings stay high for a long time. A single high reading may be caused by strong emotions.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "aa674d0c-1694-45dc-8da5-ad18b5191240",
+      "topic": "3.3 Blood Pressure",
+      "question": "Fatty food can cause fat to collect on the inner walls of the arteries. How does this affect blood pressure?",
+      "choices": [
+        "It rises because the space for blood flow is narrower",
+        "It rises because the arteries become wider and softer",
+        "It falls because the space for blood flow is narrower",
+        "It stays the same because fat does not touch the blood"
+      ],
+      "answer": "A",
+      "explanation": "Fat makes the arteries narrower. Blood is then pushed through a smaller space, so the pressure on the artery walls is higher.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "33a5f1b3-831b-43a1-bd3e-a5a4c849ddf5",
+      "topic": "3.3 Blood Pressure",
+      "question": "A healthy woman's blood pressure is recorded.\n\nTime | Blood pressure (mmHg)\nBefore running | 117/76\nJust after running | 148/80\n10 minutes after running | 118/77\n\nWhat do the readings show?",
+      "choices": [
+        "Running raises her systolic pressure for a short time",
+        "Running has no effect on her blood pressure",
+        "Running lowers her blood pressure while she runs",
+        "Running raises her systolic pressure permanently"
+      ],
+      "answer": "A",
+      "explanation": "The systolic pressure rises to 148 mmHg just after running and returns to about the same value after 10 minutes of rest.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "55a2c7ef-8780-44eb-a5ec-1162b0ea93ac",
+      "topic": "3.3 Blood Pressure",
+      "question": "The blood pressures of six adults are 112/71, 126/82, 134/86, 145/93, 118/77 and 138/88 mmHg.\n[Adult blood pressure (mmHg): optimal below 120/80; normal 120–129/80–84; at risk 130–139/85–89; stage 1 high 140–159/90–99; stage 2 high 160–179/100–109; stage 3 high 180 and above/110 and above]\n\nHow many of them are in the at-risk category?",
+      "choices": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "answer": "A",
+      "explanation": "The at-risk category is 130–139/85–89 mmHg. Only 134/86 and 138/88 mmHg are in this range.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "22825439-59c8-4037-998d-ba8c60869ed6",
+      "topic": "3.3 Blood Pressure",
+      "question": "The table shows the blood pressure of four patients before and after treatment.\n\nPatient | Before (mmHg) | After (mmHg)\nP | 182/112 | 168/104\nQ | 165/102 | 152/96\nR | 148/94 | 135/87\nS | 136/88 | 126/82\n\n[Adult blood pressure (mmHg): optimal below 120/80; normal 120–129/80–84; at risk 130–139/85–89; stage 1 high 140–159/90–99; stage 2 high 160–179/100–109; stage 3 high 180 and above/110 and above]\n\nWho has moved from stage 2 to stage 1 high blood pressure?",
+      "choices": [
+        "R",
+        "Q",
+        "P",
+        "S"
+      ],
+      "answer": "B",
+      "explanation": "Q was 165/102 mmHg (stage 2) and is now 152/96 mmHg (stage 1). P moved from stage 3 to stage 2, R from stage 1 to at risk, and S from at risk to normal.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "3e46772a-68d6-4097-83e7-e7d1ac23e569",
+      "topic": "3.3 Blood Pressure",
+      "question": "A girl's systolic pressure is 122 mmHg. Her diastolic pressure is 44 mmHg lower. How should her blood pressure be written?",
+      "choices": [
+        "166/122 mmHg",
+        "122/78 mmHg",
+        "122/44 mmHg",
+        "78/122 mmHg"
+      ],
+      "answer": "B",
+      "explanation": "Diastolic pressure = 122 – 44 = 78 mmHg. Blood pressure is written as systolic/diastolic, so it is 122/78 mmHg.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "aa674d0c-1694-45dc-8da5-ad18b5191240",
+      "topic": "3.3 Blood Pressure",
+      "question": "The lifestyles of four men of the same age are shown.\n\nMan | Smokes | Exercises | Food\nP | No | Often | Low in salt\nQ | Yes | Never | High in salt\nR | No | Often | High in salt\nS | Yes | Often | Low in salt\n\nWho is most likely to get high blood pressure?",
+      "choices": [
+        "Q",
+        "P",
+        "R",
+        "S"
+      ],
+      "answer": "A",
+      "explanation": "Smoking, lack of exercise and salty food all increase the risk of high blood pressure. Q has all three habits.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "bd3cedce-a5ff-4eba-a6f6-bd50cf3ef5a0",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "Two sisters are both 1.60 m tall. One has a BMI of 20.0 kg m⁻² and the other has a BMI of 25.0 kg m⁻².\nBMI = Body mass (kg) ÷ (Height)² (m²)\n\nWhat is the difference between their body masses?",
+      "choices": [
+        "64.0 kg",
+        "12.8 kg",
+        "8.0 kg",
+        "5.0 kg"
+      ],
+      "answer": "B",
+      "explanation": "Body mass = BMI × height². The masses are 20.0 × 2.56 = 51.2 kg and 25.0 × 2.56 = 64.0 kg. Difference = 12.8 kg.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "ee14c222-c006-4922-8922-f95a861a3a1f",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "The table shows a boy's growth.\n\nAge | Body mass (kg) | Height (m)\n14 | 50 | 1.55\n16 | 56 | 1.70\n\nBMI = Body mass (kg) ÷ (Height)² (m²)\n\nHow has his BMI changed?",
+      "choices": [
+        "It stayed the same at 20.8 kg m⁻²",
+        "It rose from 19.4 to 20.8 kg m⁻²",
+        "It fell from 20.8 to 19.4 kg m⁻²",
+        "It rose from 32.3 to 32.9 kg m⁻²"
+      ],
+      "answer": "C",
+      "explanation": "Age 14: 50 ÷ 1.55² = 20.8 kg m⁻². Age 16: 56 ÷ 1.70² = 19.4 kg m⁻². His mass rose, but his height squared rose by a greater factor.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "bd3cedce-a5ff-4eba-a6f6-bd50cf3ef5a0",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "A teenager is 1.60 m tall.\nBMI = Body mass (kg) ÷ (Height)² (m²)\n[BMI chart: below 18.5 = underweight; 18.5 – 24.9 = desirable weight; 25.0 – 29.9 = overweight; 30.0 and above = obese]\n\nWhich range of body mass is a desirable weight for him?",
+      "choices": [
+        "29.6 kg to 39.8 kg",
+        "40.0 kg to 47.3 kg",
+        "47.4 kg to 63.7 kg",
+        "64.0 kg to 76.5 kg"
+      ],
+      "answer": "C",
+      "explanation": "Lowest mass = 18.5 × 1.60² = 47.4 kg. Highest mass = 24.9 × 1.60² = 63.7 kg.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "be203bab-ec24-4569-862a-6c454e663bf5",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "Zul weighs himself while carrying a 4 kg school bag. The scale shows 68 kg. His height is 1.60 m.\nBMI = Body mass (kg) ÷ (Height)² (m²)\n\nWhat is his actual BMI?",
+      "choices": [
+        "25.0 kg m⁻²",
+        "40.0 kg m⁻²",
+        "26.6 kg m⁻²",
+        "28.1 kg m⁻²"
+      ],
+      "answer": "A",
+      "explanation": "Actual body mass = 68 – 4 = 64 kg. BMI = 64 ÷ 1.60² = 64 ÷ 2.56 = 25.0 kg m⁻².",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "be30aae9-17cb-46fc-a479-236ee5d2156b",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "A woman wears high-heeled shoes when her height is measured. Her body mass is measured without the shoes.\nBMI = Body mass (kg) ÷ (Height)² (m²)\n\nHow does this affect the BMI that is calculated?",
+      "choices": [
+        "It is lower than her actual BMI",
+        "It is exactly half of her actual BMI",
+        "It is the same as her actual BMI",
+        "It is higher than her actual BMI"
+      ],
+      "answer": "A",
+      "explanation": "The shoes make the measured height too large. Dividing the mass by a larger height squared gives a smaller BMI.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "be203bab-ec24-4569-862a-6c454e663bf5",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "The BMI of 40 pupils is recorded.\n\nBMI (kg m⁻²) | Number of pupils\nBelow 18.5 | 5\n18.5 – 24.9 | 22\n25.0 – 29.9 | 9\n30.0 and above | 4\n\n[BMI chart: below 18.5 = underweight; 18.5 – 24.9 = desirable weight; 25.0 – 29.9 = overweight; 30.0 and above = obese]\n\nWhat percentage of the pupils are NOT in the desirable weight category?",
+      "choices": [
+        "18%",
+        "45%",
+        "32.5%",
+        "55%"
+      ],
+      "answer": "B",
+      "explanation": "Pupils not in the desirable category = 5 + 9 + 4 = 18. Percentage = 18 ÷ 40 × 100% = 45%.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "bd3cedce-a5ff-4eba-a6f6-bd50cf3ef5a0",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "Mrs Lee is 1.60 m tall and has a body mass of 72 kg. She loses half a kilogram every week for 8 weeks.\nBMI = Body mass (kg) ÷ (Height)² (m²)\n[BMI chart: below 18.5 = underweight; 18.5 – 24.9 = desirable weight; 25.0 – 29.9 = overweight; 30.0 and above = obese]\n\nWhat are her BMI and category after 8 weeks?",
+      "choices": [
+        "24.9 kg m⁻², desirable weight",
+        "25.0 kg m⁻², desirable weight",
+        "28.1 kg m⁻², overweight",
+        "26.6 kg m⁻², overweight"
+      ],
+      "answer": "D",
+      "explanation": "Mass lost = 0.5 × 8 = 4 kg, so her mass is 68 kg. BMI = 68 ÷ 1.60² = 26.6 kg m⁻², which is overweight.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "feef5e9b-9b49-4246-9776-1f3fa9c45b16",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "Half of Adam's plate is rice, a quarter is chicken and a quarter is vegetables. How should he change it to follow the Malaysian Healthy Plate?",
+      "choices": [
+        "Keep the rice at half and replace the vegetables with more chicken",
+        "Remove the chicken and fill half of the plate with rice and noodles",
+        "Reduce the rice to a quarter and fill half with vegetables and fruits",
+        "Reduce the vegetables and fill three quarters of the plate with rice"
+      ],
+      "answer": "C",
+      "explanation": "The Malaysian Healthy Plate has a quarter grains or cereals, a quarter protein such as fish or chicken, and half vegetables and fruits.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "2f9c071f-d986-4efc-9aa2-4ca02b36b092",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "One can of a soft drink contains 35 g of sugar. An overweight teenager drinks 3 cans every day. How much less sugar will he take in a week if he drinks plain water instead?",
+      "choices": [
+        "700 g",
+        "245 g",
+        "105 g",
+        "735 g"
+      ],
+      "answer": "D",
+      "explanation": "Sugar in one day = 3 × 35 = 105 g. Sugar in one week = 105 × 7 = 735 g. Avoiding sugary drinks helps to decrease body mass.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "2f9c071f-d986-4efc-9aa2-4ca02b36b092",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "The table shows the energy that four adults take in from food and use up each day.\n\nAdult | Energy from food (kJ) | Energy used (kJ)\nP | 8000 | 8000\nQ | 11500 | 8500\nR | 9000 | 9800\nS | 10500 | 10400\n\nWhose body mass will increase the most if this continues?",
+      "choices": [
+        "S",
+        "Q",
+        "R",
+        "P"
+      ],
+      "answer": "B",
+      "explanation": "Extra energy is stored in the body as fat. Q takes in 11500 – 8500 = 3000 kJ more than he uses each day, which is the largest excess.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "e68014f3-b64e-4bf3-9f1d-24c880f98ebc",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "Nadia says, 'Only overweight people need to worry about their health. I am underweight, so I am safe.' Why is she wrong?",
+      "choices": [
+        "Underweight people also have a higher risk of health problems",
+        "Underweight people always have a higher BMI than obese people",
+        "Overweight people have the same BMI as people who are underweight",
+        "Overweight people never suffer from any kind of health problem"
+      ],
+      "answer": "A",
+      "explanation": "Being underweight increases the risk of problems such as anaemia, fatigue and a weaker defence against diseases.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "303d0da8-3b21-423d-82b4-e5d569f0ba9c",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "Why do overweight people have a higher risk of problems with their knee joints?",
+      "choices": [
+        "The bones in the knees become longer and thinner",
+        "The knees receive blood at a lower temperature",
+        "The bones in the knees change into fat tissue",
+        "The knees must support a larger body mass"
+      ],
+      "answer": "D",
+      "explanation": "The knee joints carry the mass of the body. A larger body mass puts more pressure on them every day, so they are damaged more easily.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "303d0da8-3b21-423d-82b4-e5d569f0ba9c",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "The table shows the health report of a woman at rest.\n\nBody temperature | 38.6 °C\nPulse rate | 74 bpm\nBlood pressure | 116/75 mmHg\nBMI | 17.3 kg m⁻²\n\n[Adult blood pressure (mmHg): optimal below 120/80; normal 120–129/80–84; at risk 130–139/85–89; stage 1 high 140–159/90–99; stage 2 high 160–179/100–109; stage 3 high 180 and above/110 and above]\n[BMI chart: below 18.5 = underweight; 18.5 – 24.9 = desirable weight; 25.0 – 29.9 = overweight; 30.0 and above = obese]\n\nWhich two results are not healthy?",
+      "choices": [
+        "Body temperature and BMI",
+        "Blood pressure and BMI",
+        "Body temperature and pulse rate",
+        "Pulse rate and blood pressure"
+      ],
+      "answer": "A",
+      "explanation": "38.6 °C is above the normal 36.9 °C, so she has a fever. A BMI of 17.3 kg m⁻² is underweight. Her pulse rate is normal, and her blood pressure is optimal.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "ee14c222-c006-4922-8922-f95a861a3a1f",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "Four pupils choose instruments to measure health parameters.\n\nPupil | Parameter | Instrument\nP | Body temperature | Clinical thermometer\nQ | Pulse rate | Stopwatch\nR | Blood pressure | Weighing scale\nS | Height for BMI | Measuring tape\n\nWho has chosen the wrong instrument?",
+      "choices": [
+        "P",
+        "R",
+        "Q",
+        "S"
+      ],
+      "answer": "B",
+      "explanation": "Blood pressure is measured with a sphygmomanometer. A weighing scale measures body mass, which is needed for the BMI.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "be30aae9-17cb-46fc-a479-236ee5d2156b",
+      "topic": "3.4 Body Mass Index (BMI)",
+      "question": "A pupil measures four health parameters before and just after running fast for 10 minutes. Which parameter will be almost unchanged?",
+      "choices": [
+        "Body temperature",
+        "Body Mass Index",
+        "Pulse rate",
+        "Systolic pressure"
+      ],
+      "answer": "B",
+      "explanation": "BMI depends only on body mass and height, which hardly change in 10 minutes. Vigorous exercise raises the other three.",
+      "diagram": false
     }
   ]
 }
