@@ -2401,6 +2401,606 @@
       "answer": "D",
       "explanation": "A spring balance measures weight, W = mg. The mass does not change, so a smaller reading means g is slightly smaller at that place.",
       "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "895f2953-0fc4-4c1b-b6e5-107a609d831c",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of an object. The object reaches a velocity of 12 m s⁻¹ at t = 4 s.\n\nWhat is its displacement in the 4 s?",
+      "choices": [
+        "48 m",
+        "16 m",
+        "3 m",
+        "24 m"
+      ],
+      "answer": "D",
+      "explanation": "Displacement = area under the graph = ½ × 4 × 12 = 24 m. The answer 48 m is the area of a rectangle, not a triangle.",
+      "diagram": true
+    },
+    {
+      "id": "162",
+      "source": "895f2953-0fc4-4c1b-b6e5-107a609d831c",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The diagram shows the velocity-time graph of an object. The graph of a second object also starts at the origin, but its straight line is steeper.\n\nHow does the motion of the second object differ?",
+      "choices": [
+        "It has a larger acceleration",
+        "It has a larger initial velocity",
+        "It has a smaller acceleration",
+        "It moves at a constant velocity"
+      ],
+      "answer": "A",
+      "explanation": "The gradient of a velocity-time graph is the acceleration. A steeper line means a larger acceleration. Both objects start from rest.",
+      "diagram": true
+    },
+    {
+      "id": "163",
+      "source": "4a63a33a-1811-486d-86c7-35b144fa38e2",
+      "topic": "2.6 Force",
+      "question": "The diagram shows a loaded lorry. The lorry unloads its load and then drives off with the same net force as before.\n\nHow does its acceleration change?",
+      "choices": [
+        "It is larger, because the total inertia is larger",
+        "It is larger, because the total mass is smaller",
+        "It is the same, because the net force is the same",
+        "It is smaller, because the total mass is smaller"
+      ],
+      "answer": "B",
+      "explanation": "From F = ma, the same net force on a smaller mass gives a larger acceleration.",
+      "diagram": true
+    },
+    {
+      "id": "164",
+      "source": "fe8fb5b9-6af8-4ea2-86b5-6e87716d2575",
+      "topic": "2.3 Free Fall Motion",
+      "question": "The diagram shows a drum major stick being thrown vertically upwards. It leaves the hand at 10.0 m s⁻¹.\n\nWhat is its velocity 0.50 s later? [g = 9.81 m s⁻²; ignore air resistance]",
+      "choices": [
+        "5.10 m s⁻¹ upwards",
+        "14.9 m s⁻¹ upwards",
+        "4.91 m s⁻¹ upwards",
+        "5.10 m s⁻¹ downwards"
+      ],
+      "answer": "A",
+      "explanation": "v = u − gt = 10.0 − 9.81 × 0.50 = 5.10 m s⁻¹. The value is positive, so the stick is still moving upwards.",
+      "diagram": true
+    },
+    {
+      "id": "165",
+      "source": "2622e9c4-2c22-4459-a59e-b9becd864475",
+      "topic": "2.4 Inertia",
+      "question": "The diagram shows a boy running in a zigzag path to escape from a bull.\n\nWhy can the boy change direction more easily than the bull?",
+      "choices": [
+        "He has a smaller mass, so his inertia is smaller",
+        "He has a smaller mass, so his inertia is larger",
+        "He has a larger velocity, so his inertia is smaller",
+        "He has a larger momentum, so his inertia is larger"
+      ],
+      "answer": "A",
+      "explanation": "Inertia depends on mass. The boy has a much smaller mass than the bull, so it is easier to change his state of motion.",
+      "diagram": true
+    },
+    {
+      "id": "166",
+      "source": "ee2af24f-530f-4af6-81ee-ad5c27d7622a",
+      "topic": "2.4 Inertia",
+      "question": "The diagram shows a motorcyclist being thrown forwards when his motorcycle hits a car.\n\nWhich law explains why he keeps moving forwards?",
+      "choices": [
+        "Newton's Law of Gravitation",
+        "Newton's Third Law of Motion",
+        "Newton's First Law of Motion",
+        "Newton's Second Law of Motion"
+      ],
+      "answer": "C",
+      "explanation": "The motorcycle is stopped by the car, but the motorcyclist tends to continue in his state of motion. This is Newton's First Law (inertia).",
+      "diagram": true
+    },
+    {
+      "id": "167",
+      "source": "eaf4563d-e417-4571-bc78-7ad9d01b805a",
+      "topic": "2.6 Force",
+      "question": "The diagram shows a ball hitting a can. During the collision, the ball exerts a force F on the can.\n\nWhat force does the can exert on the ball at the same time?",
+      "choices": [
+        "A force F in the same direction",
+        "A force F in the opposite direction",
+        "No force, because the can was at rest",
+        "A force smaller than F in the opposite direction"
+      ],
+      "answer": "B",
+      "explanation": "By Newton's Third Law, the two objects exert forces of the same size on each other in opposite directions.",
+      "diagram": true
+    },
+    {
+      "id": "168",
+      "source": "7271070f-0a77-46b4-961d-f5aa01896464",
+      "topic": "2.8 Weight",
+      "question": "The diagram shows a man standing on an electronic balance in an elevator. The elevator is at rest and the man has a mass of 65 kg.\n\nWhat is the size of the force of the balance on the man? [g = 9.81 N kg⁻¹]",
+      "choices": [
+        "65 N",
+        "6.63 N",
+        "638 N",
+        "1276 N"
+      ],
+      "answer": "C",
+      "explanation": "The man is at rest, so the forces on him are balanced. The upward force of the balance equals his weight: 65 × 9.81 = 638 N.",
+      "diagram": true
+    },
+    {
+      "id": "169",
+      "source": "6e06e4ff-768d-4ec1-9cc1-175d9eb735bd",
+      "topic": "2.6 Force",
+      "question": "The diagram shows a water rocket. When the rocket is launched, it pushes water out downwards through the nozzle.\n\nWhich force is the reaction that pushes the rocket upwards?",
+      "choices": [
+        "The force of the water on the rocket",
+        "The force of air resistance on the water",
+        "The force of the rocket on the water",
+        "The force of gravity on the rocket"
+      ],
+      "answer": "A",
+      "explanation": "The rocket pushes the water downwards (action), and the water pushes the rocket upwards with an equal force (reaction).",
+      "diagram": true
+    },
+    {
+      "id": "170",
+      "source": "6e06e4ff-768d-4ec1-9cc1-175d9eb735bd",
+      "topic": "2.5 Momentum",
+      "question": "The diagram shows a water rocket. A student launches it again with compressed air of the same pressure but with no water inside. The rocket does not rise as high.\n\nWhy?",
+      "choices": [
+        "The mass pushed out is small, so the rocket gains less momentum",
+        "The total momentum is no longer conserved without water",
+        "The empty rocket has a larger inertia than the filled rocket",
+        "The mass pushed out is large, so the rocket gains less momentum"
+      ],
+      "answer": "A",
+      "explanation": "The upward momentum of the rocket equals the downward momentum of what is pushed out. Air has a much smaller mass than water, so the rocket gains less momentum.",
+      "diagram": true
+    },
+    {
+      "id": "171",
+      "source": "85f86ee0-7c25-4f73-9dc5-74343cde92b1",
+      "topic": "2.5 Momentum",
+      "question": "The diagram shows an apparatus used to study momentum. The marble rolls down the ruler and hits the folded cardboard.\n\nWhich observation shows that the marble had a larger momentum?",
+      "choices": [
+        "The cardboard is pushed over a longer distance",
+        "The marble takes a longer time to roll down",
+        "The marble stops as soon as it hits the cardboard",
+        "The cardboard is pushed over a shorter distance"
+      ],
+      "answer": "A",
+      "explanation": "A marble with a larger momentum is harder to stop, so it pushes the cardboard farther before stopping.",
+      "diagram": true
+    },
+    {
+      "id": "172",
+      "source": "85f86ee0-7c25-4f73-9dc5-74343cde92b1",
+      "topic": "2.5 Momentum",
+      "question": "The diagram shows an apparatus used to study momentum. A student releases a glass marble and then a heavier steel marble of the same size from the same point on the ruler.\n\nWhat is the student studying?",
+      "choices": [
+        "The effect of friction on mass",
+        "The effect of time on impulse",
+        "The effect of mass on momentum",
+        "The effect of velocity on momentum"
+      ],
+      "answer": "C",
+      "explanation": "Both marbles start from the same height, so they reach the bottom at about the same velocity. Only the mass is changed.",
+      "diagram": true
+    },
+    {
+      "id": "173",
+      "source": "85f86ee0-7c25-4f73-9dc5-74343cde92b1",
+      "topic": "2.5 Momentum",
+      "question": "The diagram shows an apparatus used to study momentum.\n\nHow can a student give the same marble a larger momentum when it hits the cardboard?",
+      "choices": [
+        "Release the marble from a lower point",
+        "Use a thinner book to lower the ruler",
+        "Use a thicker book to raise the ruler",
+        "Move the cardboard closer to the ruler"
+      ],
+      "answer": "C",
+      "explanation": "A steeper ruler makes the marble reach the bottom at a higher velocity. For the same mass, a higher velocity gives a larger momentum (p = mv).",
+      "diagram": true
+    },
+    {
+      "id": "174",
+      "source": "fa6def15-8545-4646-836c-c1856cf6d682",
+      "topic": "2.4 Inertia",
+      "question": "The diagram shows an oil tanker lorry. Suppose the same amount of oil is carried in one large tank instead.\n\nWhat happens when the lorry stops suddenly?",
+      "choices": [
+        "The oil loses its inertia, so it has no effect on the tank",
+        "The whole mass of oil surges backwards and hits the back of the tank",
+        "The oil stops at the same instant as the lorry because it is a liquid",
+        "The whole mass of oil surges forwards and hits the front of the tank"
+      ],
+      "answer": "D",
+      "explanation": "The oil tends to keep moving forwards. In one large tank, the whole mass of oil has a large inertia and hits the front with a large force. Separate tanks reduce this effect.",
+      "diagram": true
+    },
+    {
+      "id": "175",
+      "source": "e81bfce8-c18f-4615-852d-375b9edcef63",
+      "topic": "2.4 Inertia",
+      "question": "The diagram shows a knife stuck in a potato. When the handle of the knife is hit downwards with the hammer, the potato moves up the blade.\n\nWhat is the reason?",
+      "choices": [
+        "The potato loses mass each time the knife is hit",
+        "The potato tends to move up while the knife stays at rest",
+        "The potato tends to stay at rest while the knife moves down",
+        "The potato is pushed upwards by the force of the hammer"
+      ],
+      "answer": "C",
+      "explanation": "The hammer makes the knife move down suddenly. The inertia of the potato keeps it at rest, so the blade moves down through it.",
+      "diagram": true
+    },
+    {
+      "id": "176",
+      "source": "afe5711d-0818-4cd0-b6c9-1f5e5cb150ee",
+      "topic": "2.5 Momentum",
+      "question": "The diagram shows the balls of a Newton's cradle before and after three collisions.\n\nIf four balls are pulled aside on the left and released, how many balls swing out on the right?",
+      "choices": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": "A",
+      "explanation": "The number of balls that swing out equals the number released, so the total momentum before and after the collision is the same.",
+      "diagram": true
+    },
+    {
+      "id": "177",
+      "source": "84bac6cc-55d2-4031-b677-f225c29c9e1b",
+      "topic": "2.6 Force",
+      "question": "The diagram shows two men on a bicycle. In (a) only man A pedals. In (b) both men pedal and each produces the same force. Friction is ignored.\n\nWhich quantity is the same in (a) and (b)?",
+      "choices": [
+        "The rate of change of momentum",
+        "The net force on the bicycle",
+        "The total mass that is accelerated",
+        "The acceleration of the bicycle"
+      ],
+      "answer": "C",
+      "explanation": "Both men are on the bicycle in (a) and (b), so the total mass is the same. In (b) the net force is doubled, so the acceleration and the rate of change of momentum are doubled too.",
+      "diagram": true
+    },
+    {
+      "id": "178",
+      "source": "5f7d25a5-0d0c-4ed8-8db7-0de9507812f8",
+      "topic": "2.4 Inertia",
+      "question": "The diagram shows box M on the roof of a stationary car. The car then moves off suddenly to the left.\n\nWhat happens to box M?",
+      "choices": [
+        "It slides towards the left of the roof, because it tends to stay at rest",
+        "It moves off together with the car, because it has no inertia",
+        "It slides towards the right of the roof, because it tends to stay at rest",
+        "It slides towards the left of the roof, because it tends to keep moving"
+      ],
+      "answer": "C",
+      "explanation": "Box M was at rest and tends to stay at rest. The car moves to the left under it, so the box slides towards the right (the back of the roof).",
+      "diagram": true
+    },
+    {
+      "id": "179",
+      "source": "5f7d25a5-0d0c-4ed8-8db7-0de9507812f8",
+      "topic": "2.4 Inertia",
+      "question": "The diagram shows box N on the roof of a moving mini truck. The driver brakes hard before reaching the car.\n\nWhat happens to box N?",
+      "choices": [
+        "It slides to the right, because it tends to keep moving",
+        "It slides to the left, because it tends to keep moving",
+        "It rises from the roof, because its weight decreases",
+        "It slides to the right, because it tends to stay at rest"
+      ],
+      "answer": "B",
+      "explanation": "Box N is moving to the left with the truck. When the truck slows down, the inertia of the box makes it continue moving to the left.",
+      "diagram": true
+    },
+    {
+      "id": "180",
+      "source": "abafafbf-f2c5-43ee-869a-f32d85088c32",
+      "topic": "2.3 Free Fall Motion",
+      "question": "The diagram shows a coconut falling from rest from a height of 10 m.\n\nWhat is its velocity when it is halfway to the ground? [g = 9.81 m s⁻²; ignore air resistance]",
+      "choices": [
+        "9.90 m s⁻¹",
+        "7.00 m s⁻¹",
+        "14.0 m s⁻¹",
+        "49.1 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "It has fallen 5 m: v² = 2gs = 2 × 9.81 × 5 = 98.1, so v = 9.90 m s⁻¹. This is not half of the final velocity (14.0 m s⁻¹).",
+      "diagram": true
+    },
+    {
+      "id": "181",
+      "source": "959234f5-f147-4212-afc8-f10786351628",
+      "topic": "2.1 Linear Motion",
+      "question": "The diagram shows a car moving at 20 m s⁻¹. It slows down uniformly and stops after travelling 50 m.\n\nHow far has it travelled when its velocity is 10 m s⁻¹?",
+      "choices": [
+        "40.0 m",
+        "25.0 m",
+        "37.5 m",
+        "12.5 m"
+      ],
+      "answer": "C",
+      "explanation": "a = (0 − 20²) ÷ (2 × 50) = −4 m s⁻². From 20 to 10 m s⁻¹: s = (10² − 20²) ÷ (2 × −4) = 37.5 m.",
+      "diagram": true
+    },
+    {
+      "id": "182",
+      "source": "4263e798-11c8-43f1-b577-2df71ccc9aa7",
+      "topic": "2.3 Free Fall Motion",
+      "question": "The diagram shows a ball thrown vertically upwards that returns to the hand. It leaves the hand at 35 m s⁻¹. Air resistance is ignored.\n\nWhat is its velocity just before it reaches the hand again?",
+      "choices": [
+        "0 m s⁻¹",
+        "35 m s⁻¹ downwards",
+        "70 m s⁻¹ downwards",
+        "35 m s⁻¹ upwards"
+      ],
+      "answer": "B",
+      "explanation": "With no air resistance, the ball returns to the same level at the same speed, but its direction is now downwards.",
+      "diagram": true
+    },
+    {
+      "id": "183",
+      "source": "c6928984-b51d-422e-8c93-9a0272732416",
+      "topic": "2.5 Momentum",
+      "question": "The diagram shows two balls, P and Q, held at the same height. They are released at the same time and air resistance is ignored.\n\nHow does the momentum of P compare with that of Q just before they reach the floor?",
+      "choices": [
+        "P's momentum is half of Q's",
+        "P's momentum is twice Q's",
+        "P's momentum is equal to Q's",
+        "P's momentum is four times Q's"
+      ],
+      "answer": "B",
+      "explanation": "Both balls fall with acceleration g and reach the floor at the same velocity. P has twice the mass (2M), so its momentum (mv) is twice as large.",
+      "diagram": true
+    },
+    {
+      "id": "184",
+      "source": "02820827-2dd5-4b0a-832a-93ffdf281e54",
+      "topic": "2.5 Momentum",
+      "question": "The diagram shows a bullet fired from a pistol.\n\nWhy is the recoil speed of the pistol much lower than the speed of the bullet?",
+      "choices": [
+        "The pistol has a much smaller momentum than the bullet",
+        "The pistol has a much larger mass than the bullet",
+        "The total momentum is not conserved during firing",
+        "The bullet exerts a smaller force on the pistol"
+      ],
+      "answer": "B",
+      "explanation": "The bullet and the pistol have momentum of equal size in opposite directions. Since p = mv, the larger mass has the lower speed.",
+      "diagram": true
+    },
+    {
+      "id": "185",
+      "source": "7efae5a5-5c5a-461e-ae12-cff790b57b71",
+      "topic": "2.7 Impulse and Impulsive Force",
+      "question": "Which unit is equivalent to kg m s⁻¹, the SI unit of momentum?",
+      "choices": [
+        "N kg⁻¹",
+        "N s",
+        "N m",
+        "N s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "1 N = 1 kg m s⁻², so 1 N s = 1 (kg m s⁻²) × s = 1 kg m s⁻¹. Impulse and momentum have the same unit.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "4faa5d7a-c0cf-4ff3-b407-e29c863126e0",
+      "topic": "2.1 Linear Motion",
+      "question": "A boy walks 40 m to the east and then 30 m to the west along a straight road.\n\nWhat are the distance he walks and his displacement?",
+      "choices": [
+        "70 m; 10 m to the east",
+        "10 m; 70 m to the east",
+        "70 m; 10 m to the west",
+        "70 m; 50 m to the east"
+      ],
+      "answer": "A",
+      "explanation": "Distance is the total length walked: 40 + 30 = 70 m. Displacement is from start to finish: 40 − 30 = 10 m to the east.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "9f52a2d5-3902-453c-8de6-05f34970bcc5",
+      "topic": "2.6 Force",
+      "question": "A trolley moves at a constant velocity with balanced forces on it. The forward force is then increased and stays at the new value. Friction does not change.\n\nWhat happens to the trolley?",
+      "choices": [
+        "It moves with a constant acceleration",
+        "It speeds up at first and then stops",
+        "It moves at a higher constant velocity",
+        "It moves at the same constant velocity"
+      ],
+      "answer": "A",
+      "explanation": "The forces are no longer balanced. A constant net force forwards gives a constant acceleration (F = ma), so the velocity keeps increasing.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "ee2a1284-6452-41c5-87cf-2bd1d3bf4437",
+      "topic": "2.3 Free Fall Motion",
+      "question": "On the Moon, an astronaut drops a hammer and a feather from the same height at the same time.\n\nWhat will he observe?",
+      "choices": [
+        "They float, because there is no gravity on the Moon",
+        "They land together, because their weights are equal",
+        "The hammer lands first, because its weight is larger",
+        "They land together, because there is no air resistance"
+      ],
+      "answer": "D",
+      "explanation": "The Moon has almost no atmosphere, so both objects are in free fall. They have the same acceleration even though their weights are different.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "55003335-be53-46aa-8bb3-108ddd307553",
+      "topic": "2.1 Linear Motion",
+      "question": "The velocity of a toy car is recorded at equal times.\n\nTime (s): 0, 1, 2, 3\nVelocity (m s⁻¹): 0, 1, 4, 9\n\nWhich describes its motion?",
+      "choices": [
+        "Its acceleration is increasing",
+        "Its acceleration is zero",
+        "Its acceleration is decreasing",
+        "Its acceleration is constant"
+      ],
+      "answer": "A",
+      "explanation": "The velocity increases by 1, then 3, then 5 m s⁻¹ in each second. The increase gets bigger, so the acceleration is increasing.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "63d03d9f-6431-4344-94f7-1fa131b125f4",
+      "topic": "2.1 Linear Motion",
+      "question": "A tape chart is made from five 10-tick strips. The ticker timer has a frequency of 50 Hz. The strips are 2 cm, 4 cm, 6 cm, 8 cm and 10 cm long.\n\nWhat is the average velocity of the trolley for the whole motion?",
+      "choices": [
+        "50 cm s⁻¹",
+        "6 cm s⁻¹",
+        "30 cm s⁻¹",
+        "150 cm s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "Each 10-tick strip takes 10 × 0.02 = 0.2 s, so five strips take 1.0 s. The total displacement is 30 cm. Average velocity = 30 ÷ 1.0 = 30 cm s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "2f12815a-b805-4d21-9f5d-4a031664d6b2",
+      "topic": "2.1 Linear Motion",
+      "question": "A card 10 cm long is fixed on a trolley. It takes 0.05 s to pass through a photogate connected to an electronic timer.\n\nWhat is the velocity of the trolley at the photogate?",
+      "choices": [
+        "0.5 m s⁻¹",
+        "0.2 m s⁻¹",
+        "5.0 m s⁻¹",
+        "2.0 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Velocity = length of card ÷ time = 0.10 m ÷ 0.05 s = 2.0 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "595c948b-ffac-41d3-b1a6-a9695fd0425e",
+      "topic": "2.5 Momentum",
+      "question": "A trolley of mass 2 kg moving at 6 m s⁻¹ hits a stationary trolley of unknown mass. They stick together and move at 4 m s⁻¹.\n\nWhat is the unknown mass?",
+      "choices": [
+        "1 kg",
+        "4 kg",
+        "2 kg",
+        "3 kg"
+      ],
+      "answer": "A",
+      "explanation": "Momentum is conserved: 2 × 6 = (2 + m) × 4. So 2 + m = 3 and m = 1 kg.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "65763be4-df7d-44c1-a93d-ab55c330ea3e",
+      "topic": "2.7 Impulse and Impulsive Force",
+      "question": "The force on a ball during a hit rises steadily from zero to 800 N and then falls steadily back to zero. The whole hit lasts 0.02 s.\n\nWhat is the impulse on the ball?",
+      "choices": [
+        "40 N s",
+        "16 N s",
+        "8 N s",
+        "4 N s"
+      ],
+      "answer": "C",
+      "explanation": "The force-time graph is a triangle. Impulse = area = ½ × 0.02 × 800 = 8 N s.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "92e82f87-ae1d-4ee7-9648-a7f5869de304",
+      "topic": "2.1 Linear Motion",
+      "question": "A car moving at a speed v stops in a distance d when the brakes are applied. The same car then moves at 2v and brakes with the same deceleration.\n\nWhat is the stopping distance now?",
+      "choices": [
+        "2d",
+        "8d",
+        "4d",
+        "d"
+      ],
+      "answer": "C",
+      "explanation": "From v² = u² + 2as with a final velocity of zero, the distance is proportional to u². Doubling the speed makes the stopping distance 2² = 4 times as long.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "5a2b0142-e3e2-446f-afd1-b10424a1644c",
+      "topic": "2.3 Free Fall Motion",
+      "question": "A stone is thrown vertically downwards from a tall building at 5.0 m s⁻¹.\n\nWhat is its velocity after 2.0 s? [g = 9.81 m s⁻²; ignore air resistance]",
+      "choices": [
+        "19.6 m s⁻¹",
+        "14.8 m s⁻¹",
+        "14.6 m s⁻¹",
+        "24.6 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "v = u + gt = 5.0 + 9.81 × 2.0 = 24.6 m s⁻¹. The answer 19.6 m s⁻¹ leaves out the initial velocity.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "14b904b6-db54-4ff4-b4a7-fbe33e904fab",
+      "topic": "2.4 Inertia",
+      "question": "A student records the period of an inertial balance with different loads.\n\n1 brass block: 0.30 s\n2 brass blocks: 0.42 s\n3 brass blocks: 0.52 s\nStone X: 0.42 s\n\nEach brass block has a mass of 0.20 kg. What is the mass of stone X?",
+      "choices": [
+        "0.60 kg",
+        "0.42 kg",
+        "0.40 kg",
+        "0.20 kg"
+      ],
+      "answer": "C",
+      "explanation": "Objects with the same mass have the same period. Stone X has the same period as 2 blocks, so its mass is 2 × 0.20 = 0.40 kg.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "b775edf9-d54e-4119-9450-21c53e283a36",
+      "topic": "2.8 Weight",
+      "question": "A student measures the weight, W, of several masses, m, with a spring balance. When W is plotted against m, a straight line through the origin is obtained.\n\nWhat does the gradient of this line represent?",
+      "choices": [
+        "The inertia of the masses",
+        "The gravitational field strength",
+        "The stiffness of the spring",
+        "The impulse of the balance"
+      ],
+      "answer": "B",
+      "explanation": "W = mg, so the gradient W/m equals g, the gravitational field strength.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "627af97b-8ba3-4a5a-8479-23e47bf359ff",
+      "topic": "2.6 Force",
+      "question": "According to Newton's Second Law of Motion, the rate of change of momentum of an object is directly proportional to",
+      "choices": [
+        "the mass of the object",
+        "the inertia of the object",
+        "the net force on the object",
+        "the velocity of the object"
+      ],
+      "answer": "C",
+      "explanation": "Newton's Second Law states that the rate of change of momentum is directly proportional to the net force and acts in the direction of that force. This leads to F = ma.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "742a430b-032f-4c55-824b-7fc5d489e2da",
+      "topic": "2.2 Linear Motion Graphs",
+      "question": "The displacement-time graph of a cyclist is a curve that starts steep and becomes less and less steep until it is horizontal.\n\nHow does the cyclist move?",
+      "choices": [
+        "She turns back to her starting point",
+        "She speeds up and then stops",
+        "She moves at a constant velocity",
+        "She slows down and then stops"
+      ],
+      "answer": "D",
+      "explanation": "The gradient of a displacement-time graph is the velocity. The gradient becomes smaller until it is zero, so she slows down and stops.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "5bf6d0b7-2d0b-4b83-8f11-57378731d45b",
+      "topic": "2.3 Free Fall Motion",
+      "question": "In an experiment, a steel ball is dropped from rest from several heights. The height, h, and the time of fall, t, are measured each time.\n\nWhich graph is a straight line through the origin?",
+      "choices": [
+        "h against t²",
+        "h against t",
+        "h² against t",
+        "t² against 1/h"
+      ],
+      "answer": "A",
+      "explanation": "For free fall from rest, h = ½gt². So h is directly proportional to t², and the gradient of the graph is ½g.",
+      "diagram": false
     }
   ]
 }
