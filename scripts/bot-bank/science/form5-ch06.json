@@ -1501,6 +1501,1506 @@
       "answer": "C",
       "explanation": "Sodium and potassium are very reactive metals. They react violently with water, so they cannot be dipped safely into an aqueous electrolyte.",
       "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "83594dd3-4636-4d39-a729-2c6057388286",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "The diagram shows the apparatus set-up for an electrolysis experiment.\n\nIn which direction do electrons flow in the wire joined to P?",
+      "choices": [
+        "From P to the positive terminal of the cells",
+        "From the positive terminal of the cells to P",
+        "From the negative terminal of the cells to P",
+        "From P to the negative terminal of the cells"
+      ],
+      "answer": "A",
+      "explanation": "P is joined to the positive terminal, so it is the anode. Negative ions release electrons at P, and these electrons flow through the wire to the positive terminal of the cells.",
+      "diagram": true
+    },
+    {
+      "id": "102",
+      "source": "1f79db4f-80c9-48ca-bcb0-54b0bbd16b1c",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "What is an electrolyte?",
+      "choices": [
+        "A compound that conducts electricity only when it is a solid",
+        "A compound that conducts electricity when molten or in solution",
+        "A metal that conducts electricity when it is solid or molten",
+        "A liquid that cannot conduct electricity at any temperature"
+      ],
+      "answer": "B",
+      "explanation": "An electrolyte is a compound that conducts electricity in the molten or aqueous state, because its ions are then free to move. Metals are conductors, not electrolytes.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "1f79db4f-80c9-48ca-bcb0-54b0bbd16b1c",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "How is an electrolyte different from a metal conductor when an electric current passes through it?",
+      "choices": [
+        "The electrolyte is chemically changed; the metal is not",
+        "The metal conducts only when molten; the electrolyte when solid",
+        "The electrolyte conducts by electrons; the metal by ions",
+        "The metal is chemically changed; the electrolyte is not"
+      ],
+      "answer": "A",
+      "explanation": "An electrolyte is decomposed at the electrodes when it conducts. A metal conducts by its free electrons and stays chemically unchanged.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "257b4ca2-9ebf-4e9d-9868-858e2f0da1f1",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Molten zinc chloride is electrolysed using carbon electrodes. What is observed at the anode (the positive electrode)?",
+      "choices": [
+        "A brown gas is released",
+        "A colourless gas is released",
+        "A greenish-yellow gas is released",
+        "A grey metal is deposited"
+      ],
+      "answer": "C",
+      "explanation": "Molten zinc chloride contains only zinc ions and chloride ions. Chloride ions are discharged at the anode to form chlorine, a greenish-yellow gas. Zinc forms at the cathode.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "257b4ca2-9ebf-4e9d-9868-858e2f0da1f1",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "The electrolysis of molten lead(II) bromide is carried out in a fume chamber. Why?",
+      "choices": [
+        "The bromine vapour produced is poisonous",
+        "The carbon electrodes burn very brightly",
+        "The lead metal produced is radioactive",
+        "The hydrogen gas produced is explosive"
+      ],
+      "answer": "A",
+      "explanation": "Brown bromine vapour is released at the anode and it is poisonous, so the experiment is done in a fume chamber. No hydrogen is produced because there is no water.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "f6146d06-685e-47ee-b9e7-12aca62a8222",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Concentrated sodium chloride solution is electrolysed using carbon electrodes. What are the products at the electrodes?",
+      "choices": [
+        "Sodium at the cathode and chlorine at the anode",
+        "Hydrogen at the cathode and chlorine at the anode",
+        "Hydrogen at the cathode and oxygen at the anode",
+        "Sodium at the cathode and oxygen at the anode"
+      ],
+      "answer": "B",
+      "explanation": "At the cathode, H⁺ ions are discharged instead of Na⁺ ions, giving hydrogen. At the anode, chloride ions are discharged because they are much more concentrated than hydroxide ions, giving chlorine.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "f6ba3ba8-7a7b-41e5-a3b8-c07498bcd61b",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Copper(II) sulphate solution is electrolysed using carbon electrodes. Which gas is released at the anode (the positive electrode), and why?",
+      "choices": [
+        "Hydrogen, because hydrogen ions are discharged more easily than copper(II) ions",
+        "Oxygen, because sulphate ions are discharged more easily than hydroxide ions",
+        "Oxygen, because hydroxide ions are discharged more easily than sulphate ions",
+        "Sulphur dioxide, because sulphate ions are discharged more easily than hydroxide ions"
+      ],
+      "answer": "C",
+      "explanation": "Hydroxide ions and sulphate ions both move to the anode. Hydroxide ions are lower in the electrochemical series, so they are discharged and oxygen gas is released.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "1f79db4f-80c9-48ca-bcb0-54b0bbd16b1c",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Which ions are present in dilute sulphuric acid?",
+      "choices": [
+        "H⁺ and SO₄²⁻ only",
+        "H⁺, SO₄²⁻ and OH⁻",
+        "H⁺ and OH⁻ only",
+        "SO₄²⁻ and OH⁻ only"
+      ],
+      "answer": "B",
+      "explanation": "Sulphuric acid gives H⁺ and SO₄²⁻ ions. The water in the dilute acid ionises slightly to give H⁺ and OH⁻ ions, so three types of ions are present.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "ef84f17c-3f6c-40c9-99f9-f70da6b755f2",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Four dilute solutions are electrolysed using carbon electrodes. Which solution releases hydrogen gas at the cathode (the negative electrode)?",
+      "choices": [
+        "Silver nitrate solution",
+        "Copper(II) sulphate solution",
+        "Potassium sulphate solution",
+        "Copper(II) nitrate solution"
+      ],
+      "answer": "C",
+      "explanation": "K⁺ ions are above H⁺ ions in the electrochemical series, so H⁺ ions are discharged and hydrogen is released. Cu²⁺ and Ag⁺ ions are below H⁺, so the metal is deposited instead.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "f6ba3ba8-7a7b-41e5-a3b8-c07498bcd61b",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Before an iron spoon is electroplated, it is rubbed with sandpaper and washed. Why?",
+      "choices": [
+        "To remove rust and grease so the new layer sticks well",
+        "To make the spoon a better conductor of heat",
+        "To change the spoon from a cathode to an anode",
+        "To make the spoon lighter before it is weighed"
+      ],
+      "answer": "A",
+      "explanation": "A clean metal surface lets the plating metal stick firmly and evenly. Rust or grease would make the layer peel off.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "f6ba3ba8-7a7b-41e5-a3b8-c07498bcd61b",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "A student tries to electroplate an iron key with copper using copper(II) sulphate solution. The key is joined to the positive terminal of the battery and a copper plate to the negative terminal. No copper forms on the key. What is the mistake?",
+      "choices": [
+        "The battery should be changed to a voltmeter",
+        "The copper plate should be changed to a carbon rod",
+        "The key should be joined to the negative terminal",
+        "The electrolyte should be changed to a dilute acid"
+      ],
+      "answer": "C",
+      "explanation": "The object to be plated must be the cathode (joined to the negative terminal), because copper(II) ions are positive and are discharged at the cathode. The copper plate should be the anode.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "f6ba3ba8-7a7b-41e5-a3b8-c07498bcd61b",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "The steel used to make food cans is electroplated with tin. What is the main purpose?",
+      "choices": [
+        "To help the food in the can cook more quickly",
+        "To make the can much heavier and harder to dent",
+        "To make the can a better conductor of electricity",
+        "To stop the steel from rusting and spoiling the food"
+      ],
+      "answer": "D",
+      "explanation": "The thin layer of tin keeps air, water and food acids away from the steel, so the can does not rust.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "f6ba3ba8-7a7b-41e5-a3b8-c07498bcd61b",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Impure copper is purified by electrolysis. The impure copper anode loses 5.0 g and the pure copper cathode gains 4.6 g. What is the mass of impurities that came out of the anode?",
+      "choices": [
+        "9.6 g",
+        "4.6 g",
+        "5.0 g",
+        "0.4 g"
+      ],
+      "answer": "D",
+      "explanation": "Only the copper from the anode is deposited on the cathode. Mass of impurities = 5.0 g − 4.6 g = 0.4 g. They fall to the bottom below the anode.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "f6ba3ba8-7a7b-41e5-a3b8-c07498bcd61b",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Why is copper purified by electrolysis before it is made into electrical wires?",
+      "choices": [
+        "Pure copper is a much harder metal",
+        "Pure copper conducts electricity better",
+        "Pure copper has a brighter blue colour",
+        "Pure copper does not melt when heated"
+      ],
+      "answer": "B",
+      "explanation": "Impurities lower the electrical conductivity of copper. Very pure copper lets current pass more easily, so less energy is wasted in the wires.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "257b4ca2-9ebf-4e9d-9868-858e2f0da1f1",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "What is the main ore from which aluminium is extracted?",
+      "choices": [
+        "Haematite",
+        "Bauxite",
+        "Limestone",
+        "Cassiterite"
+      ],
+      "answer": "B",
+      "explanation": "Bauxite contains aluminium oxide. Haematite is iron ore and cassiterite is tin ore.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "257b4ca2-9ebf-4e9d-9868-858e2f0da1f1",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "People are encouraged to recycle aluminium cans. Which reason is linked to the way aluminium is extracted?",
+      "choices": [
+        "Extraction by electrolysis produces no waste at all",
+        "Recycled aluminium is much stronger than newly made aluminium",
+        "Extraction by electrolysis uses a lot of electrical energy",
+        "Aluminium ore can be found in only one country in the world"
+      ],
+      "answer": "C",
+      "explanation": "Extracting aluminium by electrolysis of molten aluminium oxide needs a very large amount of electricity. Recycling used aluminium saves most of this energy.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "92e4f9f6-abbf-4d50-a2a4-d8c00e707e53",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "In the extraction of aluminium, how many electrons does each aluminium ion, Al³⁺, receive at the cathode to become an aluminium atom?",
+      "choices": [
+        "6",
+        "1",
+        "3",
+        "2"
+      ],
+      "answer": "C",
+      "explanation": "An Al³⁺ ion has a charge of 3+, so it must receive 3 electrons to become a neutral aluminium atom.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "257b4ca2-9ebf-4e9d-9868-858e2f0da1f1",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "In the industrial extraction of aluminium by electrolysis, in what form is the aluminium collected?",
+      "choices": [
+        "As a solid powder floating on the surface",
+        "As a molten liquid at the bottom of the cell",
+        "As a solid layer coating the carbon anodes",
+        "As a gas that escapes around the anodes"
+      ],
+      "answer": "B",
+      "explanation": "The cell is very hot, so the aluminium formed at the cathode is molten. It sinks to the bottom of the cell and is drained off.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "83594dd3-4636-4d39-a729-2c6057388286",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Which pair of materials are both inert electrodes?",
+      "choices": [
+        "Zinc and platinum",
+        "Carbon and platinum",
+        "Copper and silver",
+        "Carbon and copper"
+      ],
+      "answer": "B",
+      "explanation": "Inert electrodes conduct electricity but do not take part in the reaction. Carbon and platinum are inert. Copper, silver and zinc anodes can dissolve during electrolysis.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "f6146d06-685e-47ee-b9e7-12aca62a8222",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "A student wants to study how the concentration of the electrolyte affects the products of electrolysis. Which pair of cells should be compared?",
+      "choices": [
+        "Concentrated sodium chloride solution, with carbon and with copper electrodes",
+        "Dilute and concentrated sodium chloride solution, both with carbon electrodes",
+        "Concentrated sodium chloride and copper(II) sulphate solutions, with carbon electrodes",
+        "Dilute sodium chloride solution and molten sodium chloride, with carbon electrodes"
+      ],
+      "answer": "B",
+      "explanation": "Only the concentration should be different. The type of electrolyte and the type of electrode must be kept the same.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "f6146d06-685e-47ee-b9e7-12aca62a8222",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "A little dilute sulphuric acid is added to pure water before the water is electrolysed. Why?",
+      "choices": [
+        "To increase the number of ions so the water conducts better",
+        "To change the gas produced at the cathode into oxygen",
+        "To stop the carbon electrodes from dissolving in water",
+        "To lower the temperature of the water during electrolysis"
+      ],
+      "answer": "A",
+      "explanation": "Pure water has very few ions and is a very poor conductor. The acid supplies many free-moving ions, so a current can flow.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "1f79db4f-80c9-48ca-bcb0-54b0bbd16b1c",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "In a conductivity test, a bulb glows brightly with dilute hydrochloric acid but only dimly with vinegar of the same concentration. Why?",
+      "choices": [
+        "Vinegar contains heavier water molecules",
+        "Vinegar contains no ions of any kind",
+        "Vinegar contains fewer free-moving ions",
+        "Vinegar contains more free electrons"
+      ],
+      "answer": "C",
+      "explanation": "Vinegar (ethanoic acid) ionises only partly in water, so it has fewer free-moving ions to carry the charge and the current is smaller. It still has some ions, so the bulb glows dimly.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "1f79db4f-80c9-48ca-bcb0-54b0bbd16b1c",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Four substances are listed.\n\nI: Molten sodium chloride\nII: Dilute hydrochloric acid\nIII: Molten sulphur\nIV: Sodium hydroxide solution\n\nWhich of them are electrolytes?",
+      "choices": [
+        "II, III and IV only",
+        "I, II and IV only",
+        "I, II, III and IV",
+        "I and III only"
+      ],
+      "answer": "B",
+      "explanation": "Molten salts, acids and alkalis in water contain free-moving ions. Molten sulphur is made of molecules and has no ions, so it is not an electrolyte.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "f6ba3ba8-7a7b-41e5-a3b8-c07498bcd61b",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "A solution is electrolysed using carbon electrodes. A brown solid forms at the cathode, and the gas released at the anode relights a glowing wooden splinter. What is the solution?",
+      "choices": [
+        "Sodium nitrate solution",
+        "Copper(II) nitrate solution",
+        "Concentrated hydrochloric acid",
+        "Dilute sulphuric acid"
+      ],
+      "answer": "B",
+      "explanation": "The brown solid is copper, so the solution contains copper(II) ions. The gas is oxygen, from hydroxide ions. The other three solutions give hydrogen at the cathode.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "ef84f17c-3f6c-40c9-99f9-f70da6b755f2",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Which list shows the ions in order from the hardest to the easiest to discharge at the cathode?",
+      "choices": [
+        "K⁺, Al³⁺, Zn²⁺, Cu²⁺",
+        "K⁺, Zn²⁺, Al³⁺, Cu²⁺",
+        "Cu²⁺, Zn²⁺, Al³⁺, K⁺",
+        "Al³⁺, K⁺, Cu²⁺, Zn²⁺"
+      ],
+      "answer": "A",
+      "explanation": "The lower an ion is in the electrochemical series, the more easily it is discharged. From top to bottom the order is K⁺, Al³⁺, Zn²⁺, Cu²⁺.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "f6ba3ba8-7a7b-41e5-a3b8-c07498bcd61b",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "An iron ring is electroplated with copper. Which change gives a thicker layer of copper on the ring?",
+      "choices": [
+        "Replacing the copper anode with a carbon rod",
+        "Connecting the ring to the positive terminal",
+        "Using a larger beaker for the same electrolyte",
+        "Carrying out the electrolysis for a longer time"
+      ],
+      "answer": "D",
+      "explanation": "The longer the current flows, the more copper(II) ions are discharged on the ring, so the layer is thicker.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "f6ba3ba8-7a7b-41e5-a3b8-c07498bcd61b",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "During electroplating, 0.15 g of silver is deposited on a spoon every minute. The spoon has a mass of 20.00 g at the start. What is its mass after 8 minutes?",
+      "choices": [
+        "21.50 g",
+        "21.20 g",
+        "20.15 g",
+        "20.80 g"
+      ],
+      "answer": "B",
+      "explanation": "Mass of silver deposited = 0.15 g × 8 = 1.20 g. Mass of spoon = 20.00 g + 1.20 g = 21.20 g.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "92e4f9f6-abbf-4d50-a2a4-d8c00e707e53",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Copper(II) chloride solution is electrolysed using carbon electrodes J and K. A brown solid forms on J. Which statement is correct?",
+      "choices": [
+        "J is the anode, joined to the positive terminal",
+        "J is the cathode, joined to the positive terminal",
+        "J is the anode, joined to the negative terminal",
+        "J is the cathode, joined to the negative terminal"
+      ],
+      "answer": "D",
+      "explanation": "The brown solid is copper. Positive copper(II) ions are discharged at the cathode, which is the electrode joined to the negative terminal.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "1f79db4f-80c9-48ca-bcb0-54b0bbd16b1c",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Two carbon rods joined to a battery and a bulb are dipped in water. The bulb glows brighter as more salt is stirred into the water. Why?",
+      "choices": [
+        "The salt makes the carbon rods conduct better",
+        "There are more free electrons in the salt solution",
+        "There are more free-moving ions to carry the charge",
+        "The salt increases the voltage of the battery"
+      ],
+      "answer": "C",
+      "explanation": "Dissolving more salt gives more sodium ions and chloride ions. More ions carry more charge, so the current is larger and the bulb is brighter.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "f6ba3ba8-7a7b-41e5-a3b8-c07498bcd61b",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "What is the same in both the electroplating of a spoon with silver and the purification of copper by electrolysis?",
+      "choices": [
+        "A gas is released at the surface of the anode",
+        "The electrolyte loses its colour completely",
+        "The anode becomes thinner as its metal forms ions",
+        "The cathode becomes thinner as its metal forms ions"
+      ],
+      "answer": "C",
+      "explanation": "In both processes the anode is a metal that dissolves to form ions, and the same metal is deposited on the cathode, which becomes thicker.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "93c9320d-1454-44dc-9404-11dc4505b435",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "In the electrolysis of copper(II) sulphate solution using carbon electrodes, what happens to the sulphate ions?",
+      "choices": [
+        "They move to the anode but are not discharged",
+        "They move to the cathode and are discharged",
+        "They move to the cathode but are not discharged",
+        "They move to the anode and are discharged"
+      ],
+      "answer": "A",
+      "explanation": "Sulphate ions are negative, so they are attracted to the anode. Hydroxide ions are discharged there instead, so the sulphate ions stay in the solution.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "1f79db4f-80c9-48ca-bcb0-54b0bbd16b1c",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Which pair is classified correctly?",
+      "choices": [
+        "Electrolyte: sugar solution; non-electrolyte: salt solution",
+        "Electrolyte: dilute nitric acid; non-electrolyte: petrol",
+        "Electrolyte: petrol; non-electrolyte: dilute nitric acid",
+        "Electrolyte: copper wire; non-electrolyte: molten salt"
+      ],
+      "answer": "B",
+      "explanation": "Dilute nitric acid has free-moving ions, so it is an electrolyte. Petrol is made of molecules and does not conduct. Copper is a conductor but not an electrolyte.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "f6ba3ba8-7a7b-41e5-a3b8-c07498bcd61b",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Copper(II) sulphate solution is electrolysed using copper electrodes. No gas is released at the anode (the positive electrode). Why?",
+      "choices": [
+        "Copper atoms of the anode release electrons instead",
+        "Hydroxide ions are not attracted to the anode",
+        "The oxygen formed dissolves fully in the solution",
+        "Sulphate ions are discharged without forming gas"
+      ],
+      "answer": "A",
+      "explanation": "With a copper anode, the copper atoms themselves release electrons and become copper(II) ions. No ions are discharged at the anode, so no gas forms and the anode dissolves.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "f6146d06-685e-47ee-b9e7-12aca62a8222",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Dilute sulphuric acid is electrolysed using carbon electrodes. A total of 30 cm³ of gas is collected from both electrodes. What volume of this gas is hydrogen?",
+      "choices": [
+        "10 cm³",
+        "30 cm³",
+        "15 cm³",
+        "20 cm³"
+      ],
+      "answer": "D",
+      "explanation": "Hydrogen and oxygen are produced in the ratio 2 : 1 by volume. Hydrogen = 2/3 × 30 cm³ = 20 cm³, and oxygen = 10 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "92e4f9f6-abbf-4d50-a2a4-d8c00e707e53",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Which statement about the movement of electrons in an electrolytic cell is correct?",
+      "choices": [
+        "They flow from the cathode through the electrolyte to the anode",
+        "They flow from the anode through the electrolyte to the cathode",
+        "They flow from the negative terminal of the battery to the cathode",
+        "They flow from the positive terminal of the battery to the anode"
+      ],
+      "answer": "C",
+      "explanation": "Electrons move only in the wires: from the negative terminal to the cathode, and from the anode back to the positive terminal. In the electrolyte the charge is carried by ions.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "1f79db4f-80c9-48ca-bcb0-54b0bbd16b1c",
+      "topic": "6.1 Electrolytic Cell",
+      "question": "Some sports drinks are said to \"replace electrolytes\" lost in sweat. In science, what does this mean the drink contains?",
+      "choices": [
+        "Dissolved ions such as sodium ions",
+        "Free electrons that carry charge",
+        "Tiny pieces of solid metal",
+        "Sugar molecules that give energy"
+      ],
+      "answer": "A",
+      "explanation": "An electrolyte in solution contains free-moving ions. Sports drinks contain dissolved salts, which give ions such as sodium and potassium ions.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "A student dips a zinc plate and a copper plate into salt solution, but the voltmeter reads zero. What is the most likely reason?",
+      "choices": [
+        "The two plates are made of different metals",
+        "A connecting wire has come loose from one plate",
+        "The salt solution contains free-moving ions",
+        "Zinc is more electropositive than copper"
+      ],
+      "answer": "B",
+      "explanation": "A chemical cell needs a complete circuit. Two different metals and an electrolyte with free ions are exactly what a cell needs, so they are not the fault.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "84ddf2ca-f0c0-4ba6-bccc-e862caeff3ee",
+      "topic": "6.2 Chemical Cell",
+      "question": "Aluminium and lead plates are dipped in sodium chloride solution and joined by a wire. In which direction do electrons flow?",
+      "choices": [
+        "From lead to aluminium through the solution",
+        "From aluminium to lead through the solution",
+        "From lead to aluminium through the wire",
+        "From aluminium to lead through the wire"
+      ],
+      "answer": "D",
+      "explanation": "Aluminium is more electropositive than lead, so it releases electrons and is the negative terminal. Electrons flow through the wire, not through the solution.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "84ddf2ca-f0c0-4ba6-bccc-e862caeff3ee",
+      "topic": "6.2 Chemical Cell",
+      "question": "An iron plate and a tin plate are used to make a simple chemical cell. Which plate is the negative terminal, and why?",
+      "choices": [
+        "Iron, because it is more electropositive than tin",
+        "Iron, because it is less electropositive than tin",
+        "Tin, because it is more electropositive than iron",
+        "Tin, because it is less electropositive than iron"
+      ],
+      "answer": "A",
+      "explanation": "Iron is above tin in the electrochemical series, so iron is more electropositive. The more electropositive metal releases electrons and is the negative terminal.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "4ae4b6fe-8f2c-4a88-8ec6-4c7e0186e812",
+      "topic": "6.2 Chemical Cell",
+      "question": "Zinc and copper plates in dilute sulphuric acid form a chemical cell. What happens to the mass of the copper plate?",
+      "choices": [
+        "It stays the same, because hydrogen gas forms there",
+        "It increases, because copper is deposited on it",
+        "It decreases, because copper dissolves in the acid",
+        "It increases, because zinc is deposited on it"
+      ],
+      "answer": "A",
+      "explanation": "At the copper plate (the positive terminal), hydrogen ions from the acid receive electrons and form hydrogen gas. No metal is deposited and copper does not dissolve.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "3fb6ef27-e41b-4e3a-a41e-16f432a1839f",
+      "topic": "6.2 Chemical Cell",
+      "question": "Metal X paired with copper gives 2.0 V, and metal Y paired with copper gives 0.5 V. Copper is the positive terminal in both cells. What is expected from a cell made of X and Y?",
+      "choices": [
+        "Y is the negative terminal; about 2.5 V",
+        "X is the negative terminal; about 1.5 V",
+        "Y is the negative terminal; about 1.5 V",
+        "X is the negative terminal; about 2.5 V"
+      ],
+      "answer": "B",
+      "explanation": "Both are more electropositive than copper, and X is further from copper than Y. So X is more electropositive than Y, and the voltage is about 2.0 V − 0.5 V = 1.5 V.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "3fb6ef27-e41b-4e3a-a41e-16f432a1839f",
+      "topic": "6.2 Chemical Cell",
+      "question": "A zinc–copper cell gives 1.1 V. The copper plate is replaced with a silver plate. What happens to the voltmeter reading?",
+      "choices": [
+        "It increases, because silver is further from zinc in the series",
+        "It drops to zero, because silver cannot conduct electricity",
+        "It stays the same, because zinc is still the negative terminal",
+        "It decreases, because silver is nearer to zinc in the series"
+      ],
+      "answer": "A",
+      "explanation": "Silver is below copper in the electrochemical series, so zinc and silver are further apart than zinc and copper. The further apart the metals, the higher the voltage.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "84ddf2ca-f0c0-4ba6-bccc-e862caeff3ee",
+      "topic": "6.2 Chemical Cell",
+      "question": "A magnesium–copper cell is set up. The copper plate is then replaced with an iron plate. What is the effect?",
+      "choices": [
+        "Lower reading; magnesium is still the negative terminal",
+        "Lower reading; magnesium becomes the positive terminal",
+        "Higher reading; magnesium is still the negative terminal",
+        "Higher reading; magnesium becomes the positive terminal"
+      ],
+      "answer": "A",
+      "explanation": "Iron is nearer to magnesium in the electrochemical series than copper is, so the voltage is lower. Magnesium is still more electropositive than iron, so it stays the negative terminal.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "ca259d31-9ca6-47f8-bc87-55930b079a9e",
+      "topic": "6.2 Chemical Cell",
+      "question": "A centre-zero voltmeter is connected to a zinc–iron cell and the needle deflects to the right. The zinc plate is then replaced with a copper plate, and the wires are not moved. What happens to the needle?",
+      "choices": [
+        "It deflects to the left, because iron is now the negative terminal",
+        "It deflects further right, because copper is more electropositive",
+        "It stays at zero, because copper and iron cannot form a cell",
+        "It does not change, because the iron plate has not been changed"
+      ],
+      "answer": "A",
+      "explanation": "With zinc, iron is the positive terminal. With copper, iron is the more electropositive metal and becomes the negative terminal, so electrons flow the opposite way.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "3fb6ef27-e41b-4e3a-a41e-16f432a1839f",
+      "topic": "6.2 Chemical Cell",
+      "question": "Which change does NOT increase the voltmeter reading of a zinc–copper cell?",
+      "choices": [
+        "Replacing the zinc with magnesium",
+        "Using larger zinc and copper plates",
+        "Joining a second cell in series",
+        "Replacing the copper with silver"
+      ],
+      "answer": "B",
+      "explanation": "The voltage depends on how far apart the two metals are in the electrochemical series, not on the size of the plates. Larger plates only let the cell last longer.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "659f0c79-7b93-4945-907e-e86bbaa46faf",
+      "topic": "6.2 Chemical Cell",
+      "question": "A lemon with a zinc nail and a copper nail lights up an LED. Which item can replace the lemon so that the LED still lights up?",
+      "choices": [
+        "A slice of pineapple",
+        "A piece of dry wood",
+        "A block of candle wax",
+        "A rubber eraser"
+      ],
+      "answer": "A",
+      "explanation": "Pineapple juice is acidic and contains free-moving ions, so it can act as the electrolyte. Wax, dry wood and rubber have no free ions.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "659f0c79-7b93-4945-907e-e86bbaa46faf",
+      "topic": "6.2 Chemical Cell",
+      "question": "Some emergency lights on life jackets switch on by themselves when they fall into the sea. They contain two different metals. What is the role of the seawater?",
+      "choices": [
+        "It acts as the electrolyte of the cell",
+        "It acts as the negative terminal",
+        "It cools the two metal plates",
+        "It supplies electrons to the bulb"
+      ],
+      "answer": "A",
+      "explanation": "Seawater contains dissolved salts with free-moving ions. When it fills the space between the two metals, a chemical cell is formed and the light comes on.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "2118cadb-8777-498f-b0c5-ce2943b4982a",
+      "topic": "6.2 Chemical Cell",
+      "question": "One potato cell made with a zinc nail and a copper nail gives 0.8 V. A buzzer needs at least 3.0 V to work. What is the smallest number of potato cells in series that can work the buzzer?",
+      "choices": [
+        "3",
+        "2",
+        "5",
+        "4"
+      ],
+      "answer": "D",
+      "explanation": "Three cells give 3 × 0.8 V = 2.4 V, which is not enough. Four cells give 4 × 0.8 V = 3.2 V, which is more than 3.0 V.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "2118cadb-8777-498f-b0c5-ce2943b4982a",
+      "topic": "6.2 Chemical Cell",
+      "question": "Two lemon cells, each with a zinc nail and a copper nail, are joined to give a higher voltage. How should they be connected?",
+      "choices": [
+        "Zinc nail of one lemon to the zinc nail of the other",
+        "Copper nail of one lemon to the copper nail of the other",
+        "Both nails of one lemon to the zinc nail of the other",
+        "Zinc nail of one lemon to the copper nail of the other"
+      ],
+      "answer": "D",
+      "explanation": "Cells in series are joined negative to positive: the zinc nail (negative) of one lemon to the copper nail (positive) of the next. Then the voltages add up.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "In a zinc–carbon dry cell, what is the carbon rod?",
+      "choices": [
+        "The electrolyte",
+        "The positive terminal",
+        "The negative terminal",
+        "The outer casing"
+      ],
+      "answer": "B",
+      "explanation": "The carbon rod in the centre is the positive terminal. The zinc casing is the negative terminal.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "Which substance is the electrolyte in a zinc–carbon dry cell?",
+      "choices": [
+        "Ammonium chloride paste",
+        "Dilute sulphuric acid",
+        "Copper(II) sulphate solution",
+        "Molten sodium chloride"
+      ],
+      "answer": "A",
+      "explanation": "A zinc–carbon dry cell uses a paste of ammonium chloride as its electrolyte. Dilute sulphuric acid is used in a lead–acid accumulator.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "Why is a zinc–carbon cell called a \"dry\" cell?",
+      "choices": [
+        "Its electrolyte is a moist paste, not a free liquid",
+        "It contains no electrolyte at all inside it",
+        "Its zinc casing never reacts or wears away",
+        "It only works when the air around it is dry"
+      ],
+      "answer": "A",
+      "explanation": "The electrolyte is a paste, so it does not spill. This makes the cell easy to carry and use in any position.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "A 12 V car battery is made of lead–acid cells joined in series. Each cell gives 2 V. How many cells are in the battery?",
+      "choices": [
+        "12",
+        "4",
+        "8",
+        "6"
+      ],
+      "answer": "D",
+      "explanation": "In series the voltages add up. Number of cells = 12 V ÷ 2 V = 6.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "An old zinc–carbon dry cell left in a toy for a long time often leaks. Why?",
+      "choices": [
+        "The metal cap rusts and falls off the cell",
+        "The carbon rod slowly dissolves into the paste",
+        "The paste freezes solid and cracks the casing",
+        "The zinc casing is slowly used up and gets thin"
+      ],
+      "answer": "D",
+      "explanation": "The zinc casing is the negative terminal. Zinc atoms keep changing into zinc ions, so the casing becomes thin and holes form, letting the paste leak out.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "Which statement about an alkaline battery, compared with a zinc–carbon dry cell of the same size, is correct?",
+      "choices": [
+        "It gives a voltage of 12 volts",
+        "It contains a liquid acid inside",
+        "It lasts longer before going flat",
+        "It can be recharged many times"
+      ],
+      "answer": "C",
+      "explanation": "An alkaline battery lasts longer than a zinc–carbon cell of the same size. It is not rechargeable, its electrolyte is an alkali, and it also gives about 1.5 V.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "What are the electrodes of a lead–acid accumulator made of?",
+      "choices": [
+        "Zinc and carbon",
+        "Copper and zinc",
+        "Nickel and cadmium",
+        "Lead and lead(IV) oxide"
+      ],
+      "answer": "D",
+      "explanation": "A lead–acid accumulator has lead plates as the negative terminal and lead(IV) oxide plates as the positive terminal, dipped in sulphuric acid.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "Why is a lead–acid accumulator suitable for starting a car engine?",
+      "choices": [
+        "It never needs any care or replacement",
+        "It supplies a large current and can be recharged",
+        "It is very light and can be carried in a pocket",
+        "It contains no harmful or corrosive substances"
+      ],
+      "answer": "B",
+      "explanation": "Starting an engine needs a large current, which a lead–acid accumulator can supply. It is recharged while the engine runs. It is heavy and contains corrosive acid and toxic lead.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "2118cadb-8777-498f-b0c5-ce2943b4982a",
+      "topic": "6.2 Chemical Cell",
+      "question": "What are the energy changes when a mobile phone battery is being charged, and when the phone is being used?",
+      "choices": [
+        "Charging: chemical → electrical; using: electrical → chemical",
+        "Charging: electrical → heat; using: heat → electrical",
+        "Charging: electrical → chemical; using: chemical → electrical",
+        "Charging: chemical → light; using: light → chemical"
+      ],
+      "answer": "C",
+      "explanation": "During charging, electrical energy is stored as chemical energy in the battery. During use, the battery works as a chemical cell and changes chemical energy back into electrical energy.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "Why can a zinc–carbon dry cell not be recharged?",
+      "choices": [
+        "Its voltage is too low to be recharged",
+        "Its carbon rod does not conduct electricity",
+        "Its electrolyte is a paste and not a liquid",
+        "Its chemical reactions cannot be reversed"
+      ],
+      "answer": "D",
+      "explanation": "In a dry cell the chemical reactions go one way only. Passing a current backwards does not change the products back into the starting substances.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "Why are lithium-ion batteries used in mobile phones and laptops?",
+      "choices": [
+        "They are light and store a lot of energy",
+        "They are cheap and can never catch fire",
+        "They are filled with dilute sulphuric acid",
+        "They are heavy and give a small current"
+      ],
+      "answer": "A",
+      "explanation": "Lithium-ion batteries are light, store a lot of energy for their size and can be recharged many times, so they suit portable devices.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "505a633d-2b4a-44bc-b8b7-157f9c002b85",
+      "topic": "6.2 Chemical Cell",
+      "question": "A torch that uses dry cells is switched on. Which energy changes take place?",
+      "choices": [
+        "Chemical → electrical → light",
+        "Chemical → light → electrical",
+        "Electrical → chemical → light",
+        "Light → electrical → chemical"
+      ],
+      "answer": "A",
+      "explanation": "The dry cells change chemical energy into electrical energy, and the bulb changes electrical energy into light (and heat).",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "659f0c79-7b93-4945-907e-e86bbaa46faf",
+      "topic": "6.2 Chemical Cell",
+      "question": "How is the set-up of a chemical cell different from that of an electrolytic cell?",
+      "choices": [
+        "A chemical cell has only one electrode in the electrolyte",
+        "A chemical cell has no electrolyte between its electrodes",
+        "A chemical cell has no battery or power supply in its circuit",
+        "A chemical cell has no wires joining its two electrodes"
+      ],
+      "answer": "C",
+      "explanation": "A chemical cell produces its own electrical energy, so it needs no battery. An electrolytic cell must be connected to a battery or power supply.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "Which feature is found in both an electrolytic cell and a simple chemical cell?",
+      "choices": [
+        "A battery as the source of energy",
+        "A change of electrical to chemical energy",
+        "An electrolyte with free-moving ions",
+        "Two electrodes of different metals"
+      ],
+      "answer": "C",
+      "explanation": "Both cells have two electrodes dipped in an electrolyte. Only the electrolytic cell needs a battery, and only the chemical cell needs two different metals.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "Which set-up is a chemical cell?",
+      "choices": [
+        "Iron and copper plates in salt solution, joined to a voltmeter",
+        "Two carbon rods in salt solution, joined to a battery",
+        "Two copper plates in salt solution, joined to a battery",
+        "Two carbon rods in salt solution, joined to a voltmeter"
+      ],
+      "answer": "A",
+      "explanation": "A chemical cell has two different metals in an electrolyte and no battery. Two carbon rods are the same material, so they produce no voltage.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "3fb6ef27-e41b-4e3a-a41e-16f432a1839f",
+      "topic": "6.2 Chemical Cell",
+      "question": "What is meant by the electropositivity of a metal?",
+      "choices": [
+        "Its tendency to release electrons and form positive ions",
+        "Its tendency to receive electrons and form negative ions",
+        "Its ability to conduct electricity when it is a solid",
+        "Its ability to dissolve in water to form a solution"
+      ],
+      "answer": "A",
+      "explanation": "A more electropositive metal releases electrons more easily to form positive ions. Metals higher in the electrochemical series are more electropositive.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "ca259d31-9ca6-47f8-bc87-55930b079a9e",
+      "topic": "6.2 Chemical Cell",
+      "question": "Two chemical cells are tested.\n\nW and X: W is the negative terminal, 0.5 V\nX and Y: X is the negative terminal, 0.9 V\n\nWhat voltage is expected from a cell made of W and Y?",
+      "choices": [
+        "0.9 V",
+        "1.4 V",
+        "0.5 V",
+        "0.4 V"
+      ],
+      "answer": "B",
+      "explanation": "W is more electropositive than X, and X is more electropositive than Y. W and Y are the furthest apart, so the voltage is 0.5 V + 0.9 V = 1.4 V.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "3fb6ef27-e41b-4e3a-a41e-16f432a1839f",
+      "topic": "6.2 Chemical Cell",
+      "question": "Which pair of metals gives the lowest voltage in a simple chemical cell?",
+      "choices": [
+        "Zinc and iron",
+        "Magnesium and copper",
+        "Magnesium and silver",
+        "Aluminium and copper"
+      ],
+      "answer": "A",
+      "explanation": "Zinc and iron are next to each other in the electrochemical series. The closer the two metals are, the lower the voltage.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "84ddf2ca-f0c0-4ba6-bccc-e862caeff3ee",
+      "topic": "6.2 Chemical Cell",
+      "question": "A student wants zinc to be the positive terminal of a simple chemical cell. Which metal should be paired with the zinc?",
+      "choices": [
+        "Iron",
+        "Tin",
+        "Magnesium",
+        "Copper"
+      ],
+      "answer": "C",
+      "explanation": "Zinc is the positive terminal only when the other metal is more electropositive. Magnesium is above zinc in the electrochemical series; iron, tin and copper are below it.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "Which device gets its electrical energy from a chemical cell?",
+      "choices": [
+        "A calculator that runs on a solar panel",
+        "A fan that runs on the mains supply",
+        "A wall clock that runs on a dry cell",
+        "A bicycle lamp that runs on a dynamo"
+      ],
+      "answer": "C",
+      "explanation": "A dry cell is a chemical cell. A solar panel uses light energy, and a dynamo and the mains supply use generators.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "4ae4b6fe-8f2c-4a88-8ec6-4c7e0186e812",
+      "topic": "6.2 Chemical Cell",
+      "question": "Why is a simple cell made of two metal plates in a beaker of acid not practical for use in a torch?",
+      "choices": [
+        "The acid does not contain any free ions",
+        "The liquid electrolyte can spill easily",
+        "The two metals cannot produce a voltage",
+        "The cell changes light to electrical energy"
+      ],
+      "answer": "B",
+      "explanation": "A liquid electrolyte spills when the cell is tilted or carried. Dry cells solve this by using a paste as the electrolyte.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "Which cell is the most suitable for a wristwatch?",
+      "choices": [
+        "A small button cell",
+        "A zinc–copper cell in acid",
+        "A lead–acid accumulator",
+        "A lemon cell with nails"
+      ],
+      "answer": "A",
+      "explanation": "A button cell is very small and light and lasts a long time with the tiny current a watch needs. The others are too big or contain liquid.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "ca259d31-9ca6-47f8-bc87-55930b079a9e",
+      "topic": "6.2 Chemical Cell",
+      "question": "Two metal plates, J and K, are dipped in copper(II) sulphate solution and joined by a wire. After 30 minutes, the mass of J has changed from 5.20 g to 4.95 g and the mass of K from 6.10 g to 6.38 g. Which statement is correct?",
+      "choices": [
+        "K is the negative terminal and electrons flow from K to J",
+        "J is the positive terminal and electrons flow from K to J",
+        "J is the negative terminal and electrons flow from J to K",
+        "K is the negative terminal and electrons flow from J to K"
+      ],
+      "answer": "C",
+      "explanation": "J loses mass, so its atoms are releasing electrons and dissolving as ions: J is the negative terminal. The electrons flow through the wire to K, where copper is deposited.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "659f0c79-7b93-4945-907e-e86bbaa46faf",
+      "topic": "6.2 Chemical Cell",
+      "question": "A person with a metal tooth filling bites a piece of aluminium foil and feels a small tingle. Why?",
+      "choices": [
+        "The two metals and saliva form a chemical cell",
+        "The foil and filling attract like magnets",
+        "The foil becomes hot when it is bitten hard",
+        "The saliva is decomposed by electrolysis"
+      ],
+      "answer": "A",
+      "explanation": "The aluminium foil and the metal filling are two different metals, and saliva is an electrolyte. Together they form a chemical cell that produces a small current.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "2118cadb-8777-498f-b0c5-ce2943b4982a",
+      "topic": "6.2 Chemical Cell",
+      "question": "A student stacks copper coins and zinc discs in turn, with paper soaked in salt water between them. The stack lights up an LED. Which change makes the LED go out?",
+      "choices": [
+        "Letting the paper dry out completely",
+        "Using fresh salt water on the paper",
+        "Adding two more coins and discs",
+        "Soaking the paper in vinegar instead"
+      ],
+      "answer": "A",
+      "explanation": "Ions can move only when the salt is dissolved in water. When the paper dries, there is no electrolyte between the metals, so no current flows.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "ca259d31-9ca6-47f8-bc87-55930b079a9e",
+      "topic": "6.2 Chemical Cell",
+      "question": "Metal S and copper are used in a chemical cell. The voltmeter reads 0.5 V and copper is the negative terminal. What can be concluded about S?",
+      "choices": [
+        "S is not a conductor of electricity",
+        "S is less electropositive than copper",
+        "S is more electropositive than copper",
+        "S is as electropositive as copper"
+      ],
+      "answer": "B",
+      "explanation": "The more electropositive metal is the negative terminal. Copper is the negative terminal here, so S is less electropositive than copper (for example, silver).",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "4ae4b6fe-8f2c-4a88-8ec6-4c7e0186e812",
+      "topic": "6.2 Chemical Cell",
+      "question": "A magnesium–copper cell uses copper(II) sulphate solution as the electrolyte. Which ions increase in number in the solution as the cell is used?",
+      "choices": [
+        "Copper(II) ions",
+        "Hydroxide ions",
+        "Sulphate ions",
+        "Magnesium ions"
+      ],
+      "answer": "D",
+      "explanation": "Magnesium is the negative terminal. Its atoms release electrons and enter the solution as magnesium ions. Copper(II) ions decrease because they are discharged at the copper plate.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "Which instrument can be used in place of the voltmeter to show that a simple chemical cell produces an electric current?",
+      "choices": [
+        "Thermometer",
+        "Galvanometer",
+        "Barometer",
+        "Rheostat"
+      ],
+      "answer": "B",
+      "explanation": "A galvanometer detects small currents: its needle deflects when a current flows. A rheostat only changes resistance.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "505a633d-2b4a-44bc-b8b7-157f9c002b85",
+      "topic": "6.2 Chemical Cell",
+      "question": "A zinc–copper cell is connected to a voltmeter, but the needle tries to move backwards past zero. What should the student do?",
+      "choices": [
+        "Swap the two wires at the voltmeter terminals",
+        "Add more electrolyte into the beaker",
+        "Replace the copper plate with a zinc plate",
+        "Move the two plates closer together"
+      ],
+      "answer": "A",
+      "explanation": "The voltmeter is connected the wrong way round. Its positive terminal must be joined to the copper plate (the positive terminal of the cell) and its negative terminal to the zinc plate.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "ca259d31-9ca6-47f8-bc87-55930b079a9e",
+      "topic": "6.2 Chemical Cell",
+      "question": "Copper and silver plates are dipped in colourless silver nitrate solution and joined by a wire. What is observed after some time?",
+      "choices": [
+        "The copper plate becomes thicker and the solution stays colourless",
+        "The copper plate becomes thinner and the solution turns blue",
+        "The silver plate becomes thinner and the solution turns blue",
+        "The silver plate becomes thinner and the solution stays colourless"
+      ],
+      "answer": "B",
+      "explanation": "Copper is more electropositive than silver, so it is the negative terminal. Copper atoms dissolve as blue copper(II) ions, and silver is deposited on the silver plate.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "A dry cell is connected to two carbon rods dipped in a beaker of copper(II) sulphate solution. Which statement about this set-up is correct?",
+      "choices": [
+        "The dry cell is an electrolytic cell; the beaker is a chemical cell",
+        "The dry cell and the beaker are both examples of chemical cells",
+        "The dry cell and the beaker are both examples of electrolytic cells",
+        "The dry cell is a chemical cell; the beaker is an electrolytic cell"
+      ],
+      "answer": "D",
+      "explanation": "The dry cell changes chemical energy into electrical energy (a chemical cell). In the beaker, this electrical energy decomposes the solution (an electrolytic cell).",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "What is one advantage of an electric car that runs on rechargeable batteries, compared with a petrol car?",
+      "choices": [
+        "Its batteries last forever without wearing out",
+        "It releases no exhaust gases while it is moving",
+        "It never needs to be supplied with any energy",
+        "Its batteries contain no chemicals of any kind"
+      ],
+      "answer": "B",
+      "explanation": "An electric car gets its energy from chemical cells, so no fuel is burnt in the car and no exhaust gases are released on the road. The batteries still need recharging.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "84ddf2ca-f0c0-4ba6-bccc-e862caeff3ee",
+      "topic": "6.2 Chemical Cell",
+      "question": "Magnesium, zinc, iron and silver are paired in turn to make chemical cells. Which metal is the positive terminal in every cell it is used in?",
+      "choices": [
+        "Zinc",
+        "Iron",
+        "Magnesium",
+        "Silver"
+      ],
+      "answer": "D",
+      "explanation": "Silver is the least electropositive of the four metals, so the other metal always releases the electrons and silver is always the positive terminal.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "505a633d-2b4a-44bc-b8b7-157f9c002b85",
+      "topic": "6.2 Chemical Cell",
+      "question": "The following statements are about a zinc–copper cell with dilute sulphuric acid.\n\nI: Electrons flow from zinc to copper through the wire\nII: The zinc plate becomes thinner\nIII: Copper is the negative terminal\n\nWhich statements are correct?",
+      "choices": [
+        "I, II and III",
+        "I and III only",
+        "I and II only",
+        "II and III only"
+      ],
+      "answer": "C",
+      "explanation": "Zinc is more electropositive, so it is the negative terminal: it releases electrons, dissolves and becomes thinner. Copper is the positive terminal, so III is wrong.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "3fb6ef27-e41b-4e3a-a41e-16f432a1839f",
+      "topic": "6.2 Chemical Cell",
+      "question": "Magnesium, zinc and iron are used in turn with a copper plate to make chemical cells. Which hypothesis is suitable for this experiment?",
+      "choices": [
+        "The larger the volume of the electrolyte used, the higher the voltage",
+        "The closer together the two metals in the series, the higher the voltage",
+        "The longer the time the cell has been in use, the higher the voltage",
+        "The further apart the two metals in the series, the higher the voltage"
+      ],
+      "answer": "D",
+      "explanation": "The experiment changes the pair of metals, so the hypothesis must link the distance between the metals in the electrochemical series to the voltage.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "3fb6ef27-e41b-4e3a-a41e-16f432a1839f",
+      "topic": "6.2 Chemical Cell",
+      "question": "Before a chemical cell experiment, the metal plates are rubbed with sandpaper. Why?",
+      "choices": [
+        "To make the metals more electropositive",
+        "To remove the oxide layer on the metal surface",
+        "To make the plates thinner and lighter",
+        "To warm the plates before they are used"
+      ],
+      "answer": "B",
+      "explanation": "An oxide layer stops the metal from touching the electrolyte properly. Removing it lets the metal react, so the voltmeter reading is accurate.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "505a633d-2b4a-44bc-b8b7-157f9c002b85",
+      "topic": "6.2 Chemical Cell",
+      "question": "In a simple chemical cell, the two metal plates must not touch each other in the electrolyte. Why?",
+      "choices": [
+        "The electrolyte would stop having free-moving ions",
+        "The voltmeter reading would become far too high",
+        "The cell is short-circuited and the voltmeter reads zero",
+        "The two plates would join into a single new metal"
+      ],
+      "answer": "C",
+      "explanation": "If the plates touch, electrons pass directly from one metal to the other instead of through the wire and voltmeter, so no reading is shown.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "3fb6ef27-e41b-4e3a-a41e-16f432a1839f",
+      "topic": "6.2 Chemical Cell",
+      "question": "Magnesium, aluminium, zinc and iron are each paired with copper in a chemical cell. The voltmeter readings, not in order, are 0.8 V, 1.1 V, 2.0 V and 2.7 V. Which metal gave 2.0 V?",
+      "choices": [
+        "Zinc",
+        "Aluminium",
+        "Iron",
+        "Magnesium"
+      ],
+      "answer": "B",
+      "explanation": "The further a metal is from copper in the electrochemical series, the higher the voltage. The order is magnesium (2.7 V), aluminium (2.0 V), zinc (1.1 V), iron (0.8 V).",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "Which source produces electricity without using a chemical reaction?",
+      "choices": [
+        "An accumulator in a car",
+        "A dry cell in a torch",
+        "A lemon cell with two nails",
+        "A solar cell on a roof"
+      ],
+      "answer": "D",
+      "explanation": "A solar cell changes light energy directly into electrical energy. The other three are chemical cells, which change chemical energy into electrical energy.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "An AA-size and a D-size zinc–carbon dry cell are compared. Which statement is correct?",
+      "choices": [
+        "The AA cell gives a higher voltage and lasts longer",
+        "Both last equally long, but the D cell gives 3 V",
+        "The D cell gives a higher voltage and lasts longer",
+        "Both give 1.5 V, but the D cell lasts longer"
+      ],
+      "answer": "D",
+      "explanation": "Both cells use the same materials, so both give 1.5 V. The larger D cell contains more reacting substances, so it can supply current for a longer time.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "84ddf2ca-f0c0-4ba6-bccc-e862caeff3ee",
+      "topic": "6.2 Chemical Cell",
+      "question": "In which pair of metals is the negative terminal of the chemical cell named correctly?",
+      "choices": [
+        "Copper and lead: copper",
+        "Tin and zinc: tin",
+        "Aluminium and iron: aluminium",
+        "Silver and iron: silver"
+      ],
+      "answer": "C",
+      "explanation": "The more electropositive metal is the negative terminal. Aluminium is above iron. In the other pairs the negative terminal should be zinc, lead and iron.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "4ae4b6fe-8f2c-4a88-8ec6-4c7e0186e812",
+      "topic": "6.2 Chemical Cell",
+      "question": "In a zinc–copper cell, the zinc plate slowly becomes thinner. Why?",
+      "choices": [
+        "Zinc reacts with the copper plate to form a new metal",
+        "Zinc ions change into zinc atoms that fall to the bottom",
+        "Zinc atoms change into zinc ions that enter the solution",
+        "Zinc atoms move through the wire to the copper plate"
+      ],
+      "answer": "C",
+      "explanation": "Zinc is the negative terminal. Each zinc atom releases electrons and becomes a zinc ion, which goes into the electrolyte. Only electrons move through the wire.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "659f0c79-7b93-4945-907e-e86bbaa46faf",
+      "topic": "6.2 Chemical Cell",
+      "question": "Why must there be an electrolyte between the two metals of a chemical cell?",
+      "choices": [
+        "It keeps both metals at the same temperature",
+        "It stops the two metals from releasing electrons",
+        "Its molecules carry electrons from metal to metal",
+        "Its moving ions complete the circuit between the metals"
+      ],
+      "answer": "D",
+      "explanation": "Electrons flow in the wire, and ions move in the electrolyte. Without free-moving ions between the metals, the circuit is not complete and no current flows.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "84ddf2ca-f0c0-4ba6-bccc-e862caeff3ee",
+      "topic": "6.2 Chemical Cell",
+      "question": "The diagram shows a simple chemical cell. The iron electrode is replaced with a copper electrode, and M is not changed.\n\nWhat happens?",
+      "choices": [
+        "The reading increases and M is still the negative terminal",
+        "The reading decreases and M is still the negative terminal",
+        "The reading decreases and M becomes the positive terminal",
+        "The reading increases and M becomes the positive terminal"
+      ],
+      "answer": "A",
+      "explanation": "M is the negative terminal, so M is more electropositive than iron. Copper is below iron in the electrochemical series, so M and copper are further apart: the voltage is higher and M stays negative.",
+      "diagram": true
+    },
+    {
+      "id": "194",
+      "source": "4ae4b6fe-8f2c-4a88-8ec6-4c7e0186e812",
+      "topic": "6.2 Chemical Cell",
+      "question": "The needle of a voltmeter connected to a magnesium–copper cell deflects. What does this show?",
+      "choices": [
+        "Both metals are releasing electrons equally",
+        "Electrons are flowing through the electrolyte",
+        "Electrons are flowing through the external circuit",
+        "Electrical energy is changing to chemical energy"
+      ],
+      "answer": "C",
+      "explanation": "The deflection shows that a voltage is produced and electrons flow through the wires from magnesium to copper. Chemical energy is changing into electrical energy.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "659f0c79-7b93-4945-907e-e86bbaa46faf",
+      "topic": "6.2 Chemical Cell",
+      "question": "A student tests four liquids as the electrolyte of a zinc–copper cell and records the voltmeter readings.\n\nVinegar: 0.9 V\nSalt solution: 0.8 V\nLime juice: 0.9 V\nLiquid T: 0.0 V\n\nWhat could liquid T be?",
+      "choices": [
+        "Seawater",
+        "Dilute acid",
+        "Cooking oil",
+        "Orange juice"
+      ],
+      "answer": "C",
+      "explanation": "A reading of zero means T has no free-moving ions, so it is a non-electrolyte such as cooking oil. Seawater, orange juice and dilute acid all contain ions.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "3fb6ef27-e41b-4e3a-a41e-16f432a1839f",
+      "topic": "6.2 Chemical Cell",
+      "question": "A student pushes a zinc nail and a copper nail into a lemon, then an orange, then a potato, and records the voltage each time. What is the manipulated variable?",
+      "choices": [
+        "Type of fruit or vegetable used",
+        "Voltmeter reading obtained",
+        "Pair of metals used as nails",
+        "Distance between the two nails"
+      ],
+      "answer": "A",
+      "explanation": "The student changes the fruit or vegetable, so that is the manipulated variable. The voltmeter reading is the responding variable, and the nails are kept the same.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "505a633d-2b4a-44bc-b8b7-157f9c002b85",
+      "topic": "6.2 Chemical Cell",
+      "question": "A zinc–copper cell uses copper(II) sulphate solution. After some time, the zinc plate is taken out, dried and weighed. Its mass has fallen from 12.60 g to 11.95 g. What mass of zinc has gone into the solution as ions?",
+      "choices": [
+        "1.35 g",
+        "0.65 g",
+        "0.75 g",
+        "1.65 g"
+      ],
+      "answer": "B",
+      "explanation": "Mass of zinc dissolved = 12.60 g − 11.95 g = 0.65 g.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "84ddf2ca-f0c0-4ba6-bccc-e862caeff3ee",
+      "topic": "6.2 Chemical Cell",
+      "question": "When tin is paired with metal Q in a chemical cell, tin is the negative terminal. When tin is paired with metal R, tin is the positive terminal. Which shows the three metals in descending order of electropositivity?",
+      "choices": [
+        "R, Q, tin",
+        "Q, tin, R",
+        "R, tin, Q",
+        "Tin, R, Q"
+      ],
+      "answer": "C",
+      "explanation": "The negative terminal is the more electropositive metal. Tin is more electropositive than Q, and R is more electropositive than tin, so the order is R, tin, Q.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "cdd7f60e-455e-4af0-bd2a-a2a8008fb3c1",
+      "topic": "6.2 Chemical Cell",
+      "question": "What do a dry cell, a lead–acid accumulator and a lithium-ion battery all have in common?",
+      "choices": [
+        "All give exactly the same voltage of 1.5 volts",
+        "All can be recharged after they have gone flat",
+        "All change chemical energy to electrical energy",
+        "All contain a liquid acid as their electrolyte"
+      ],
+      "answer": "C",
+      "explanation": "All three are chemical cells, which change chemical energy into electrical energy. A dry cell cannot be recharged, and only the lead–acid accumulator contains liquid acid.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "92e4f9f6-abbf-4d50-a2a4-d8c00e707e53",
+      "topic": "6.2 Chemical Cell",
+      "question": "In a chemical cell, zinc releases electrons and is the negative terminal. In an electrolytic cell, at which electrode do ions release electrons, and what is its charge?",
+      "choices": [
+        "The anode, which is negative",
+        "The cathode, which is negative",
+        "The anode, which is positive",
+        "The cathode, which is positive"
+      ],
+      "answer": "C",
+      "explanation": "In an electrolytic cell, negative ions move to the anode and release electrons there. The anode is joined to the positive terminal of the battery, so it is positive.",
+      "diagram": false
     }
   ]
 }
