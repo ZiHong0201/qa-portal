@@ -706,6 +706,1506 @@
       "answer": "C",
       "explanation": "In the oven, the sodium hydrogen carbonate in baking powder absorbs heat and decomposes to release carbon dioxide, making the cake rise. The other three release heat.",
       "diagram": false
+    },
+    {
+      "id": "48",
+      "source": "16cbc5e0-6da6-4cee-90ac-6efe6d3c1363",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "The diagram shows the energy profile for the reaction P + Q → R + S.\n\nWhich statement about the bonds in this reaction is correct?",
+      "choices": [
+        "More heat is absorbed to break bonds than is released when bonds form",
+        "No heat is needed to break the bonds in P and Q",
+        "More heat is released when bonds form than is absorbed to break bonds",
+        "The heat absorbed and the heat released are equal"
+      ],
+      "answer": "A",
+      "explanation": "R + S are 200 − 70 = 130 kJ above P + Q, so the reaction is endothermic. Bond breaking absorbs more heat than bond formation releases.",
+      "diagram": true
+    },
+    {
+      "id": "49",
+      "source": "16cbc5e0-6da6-4cee-90ac-6efe6d3c1363",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "The diagram shows the energy profile for the reaction P + Q → R + S.\n\nHow much heat is absorbed in the reaction, and what happens to the temperature of the surroundings?",
+      "choices": [
+        "130 kJ; it rises",
+        "130 kJ; it falls",
+        "200 kJ; it rises",
+        "70 kJ; it falls"
+      ],
+      "answer": "B",
+      "explanation": "Heat absorbed = 200 − 70 = 130 kJ. The heat is taken from the surroundings, so their temperature falls.",
+      "diagram": true
+    },
+    {
+      "id": "50",
+      "source": "2779f131-0f1e-4e54-8ddb-eab8830cfdcb",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "The diagram shows the energy profile for the reaction between hydrochloric acid and sodium hydroxide.\n\nWhich relationship between the labels is correct?",
+      "choices": [
+        "Y = X + Z",
+        "W = X − Y",
+        "X = Y + Z",
+        "Z = X + Y"
+      ],
+      "answer": "C",
+      "explanation": "X runs from the peak down to the products. It is made up of Y (peak to reactants) and Z (reactants to products), so X = Y + Z.",
+      "diagram": true
+    },
+    {
+      "id": "51",
+      "source": "2779f131-0f1e-4e54-8ddb-eab8830cfdcb",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "The diagram shows the energy profile for the reaction between hydrochloric acid and sodium hydroxide.\n\nWhat does W represent?",
+      "choices": [
+        "The energy content of the reactants",
+        "The activation energy",
+        "The heat of reaction",
+        "The energy content of the products"
+      ],
+      "answer": "D",
+      "explanation": "W is measured from the bottom of the energy axis up to the lower level, which is the level of the products. The heat of reaction is Z and the activation energy is Y.",
+      "diagram": true
+    },
+    {
+      "id": "52",
+      "source": "b3b4f66a-9c9a-4d80-b937-bfbe3bb76a9d",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "The diagram shows the energy profile for the reaction between Q and R to form U and V.\n\nWhich statement is correct?",
+      "choices": [
+        "Heat is absorbed, because E₁ is higher than E₂",
+        "Heat is released, because E₃ is lower than E₂",
+        "Heat is released, because E₁ is higher than E₃",
+        "Heat is absorbed, because E₃ is lower than E₂"
+      ],
+      "answer": "B",
+      "explanation": "The products U + V (E₃) have less energy than the reactants Q + R (E₂). The difference is released as heat, so the reaction is exothermic.",
+      "diagram": true
+    },
+    {
+      "id": "53",
+      "source": "b3b4f66a-9c9a-4d80-b937-bfbe3bb76a9d",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "The diagram shows the energy profile for the reaction between Q and R to form U and V. E₁ = 250 kJ, E₂ = 180 kJ and E₃ = 40 kJ.\n\nWhat are the heat of reaction and the activation energy?",
+      "choices": [
+        "−140 kJ and 210 kJ",
+        "−210 kJ and 70 kJ",
+        "+140 kJ and 70 kJ",
+        "−140 kJ and 70 kJ"
+      ],
+      "answer": "D",
+      "explanation": "ΔH = E₃ − E₂ = 40 − 180 = −140 kJ. Activation energy = E₁ − E₂ = 250 − 180 = 70 kJ.",
+      "diagram": true
+    },
+    {
+      "id": "54",
+      "source": "b481497b-e967-4bc0-af35-876576f6682b",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "The diagram shows the energy level diagram for the reaction W + X → Y + Z.\n\nWhat is the heat change when 0.5 mol of W reacts completely with X?",
+      "choices": [
+        "0.5Q kJ is absorbed",
+        "2Q kJ is released",
+        "0.5Q kJ is released",
+        "2Q kJ is absorbed"
+      ],
+      "answer": "A",
+      "explanation": "ΔH = +Q kJ mol⁻¹ means Q kJ is absorbed for 1 mol of W. For 0.5 mol, 0.5 × Q = 0.5Q kJ is absorbed.",
+      "diagram": true
+    },
+    {
+      "id": "55",
+      "source": "b481497b-e967-4bc0-af35-876576f6682b",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "The diagram shows the energy level diagram for the reaction W + X → Y + Z.\n\nWhat is ΔH for the reverse reaction, Y + Z → W + X?",
+      "choices": [
+        "−2Q kJ mol⁻¹",
+        "−Q kJ mol⁻¹",
+        "+Q kJ mol⁻¹",
+        "+2Q kJ mol⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Going from Y + Z down to W + X, the same amount of energy is given out instead of taken in. So ΔH = −Q kJ mol⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "56",
+      "source": "7e81134b-ffe5-4fee-88cd-c1634702b353",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The diagram shows the energy level diagram for the reaction between sodium hydroxide and hydrochloric acid.\n\nWhat is the most likely value of X?",
+      "choices": [
+        "−57.3",
+        "+57.3",
+        "+114.6",
+        "−114.6"
+      ],
+      "answer": "A",
+      "explanation": "A strong acid and a strong alkali give a heat of neutralisation of about −57.3 kJ mol⁻¹. The sign is negative because the products are lower than the reactants.",
+      "diagram": true
+    },
+    {
+      "id": "57",
+      "source": "7e81134b-ffe5-4fee-88cd-c1634702b353",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The diagram shows the energy level diagram for the reaction between sodium hydroxide and hydrochloric acid. The hydrochloric acid is replaced with ethanoic acid.\n\nHow does the energy level diagram change?",
+      "choices": [
+        "The gap between the two levels becomes smaller",
+        "The arrow now points upwards",
+        "The products are now above the reactants",
+        "The gap between the two levels becomes larger"
+      ],
+      "answer": "A",
+      "explanation": "Ethanoic acid is a weak acid. Some heat is used to ionise it completely, so less heat is released (about −55 kJ mol⁻¹) and the gap is smaller. The reaction is still exothermic.",
+      "diagram": true
+    },
+    {
+      "id": "58",
+      "source": "b0096073-b456-41ea-909e-9b94f1e35a7a",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The diagram shows an energy level diagram for a reaction.\n\nWhich pair of solutions reacts with this heat change?",
+      "choices": [
+        "Silver nitrate and sodium chloride",
+        "Ethanoic acid and sodium hydroxide",
+        "Nitric acid and potassium hydroxide",
+        "Hydrochloric acid and ammonia"
+      ],
+      "answer": "C",
+      "explanation": "H⁺ + OH⁻ → H₂O with ΔH = −57.3 kJ mol⁻¹ is the neutralisation of a strong acid by a strong alkali. Weak acids or weak alkalis release less heat.",
+      "diagram": true
+    },
+    {
+      "id": "59",
+      "source": "b0096073-b456-41ea-909e-9b94f1e35a7a",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The diagram shows the energy level diagram for the reaction between hydrogen ions and hydroxide ions. In one experiment, 2.865 kJ of heat is released.\n\nHow many moles of water are formed?",
+      "choices": [
+        "0.50 mol",
+        "0.10 mol",
+        "0.05 mol",
+        "0.025 mol"
+      ],
+      "answer": "C",
+      "explanation": "Moles of water = heat released ÷ 57.3 = 2.865 ÷ 57.3 = 0.05 mol.",
+      "diagram": true
+    },
+    {
+      "id": "60",
+      "source": "78267fd2-4963-498a-b0d2-150d98d5957a",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The diagram shows energy level diagrams for reaction A and reaction B.\n\nWhich ionic equation represents reaction A?",
+      "choices": [
+        "Ba²⁺ + CO₃²⁻ → BaCO₃",
+        "K⁺ + Cl⁻ → KCl",
+        "2K⁺ + CO₃²⁻ → K₂CO₃",
+        "Ba²⁺ + 2Cl⁻ → BaCl₂"
+      ],
+      "answer": "A",
+      "explanation": "Barium ions and carbonate ions join to form the insoluble salt barium carbonate. K⁺ and Cl⁻ ions stay in the solution and do not take part.",
+      "diagram": true
+    },
+    {
+      "id": "61",
+      "source": "78267fd2-4963-498a-b0d2-150d98d5957a",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The diagram shows energy level diagrams for reaction A and reaction B.\n\nWhich observation is made in both reactions?",
+      "choices": [
+        "A white precipitate is formed",
+        "The solution turns blue",
+        "The thermometer reading rises",
+        "Bubbles of gas are released"
+      ],
+      "answer": "A",
+      "explanation": "BaCO₃ and MgCO₃ are both insoluble white solids. The temperature rises only in reaction A; it falls in reaction B.",
+      "diagram": true
+    },
+    {
+      "id": "62",
+      "source": "48072361-39c7-4734-8772-e0d6f95f9520",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The diagram shows magnesium nitrate solution mixed with sodium carbonate solution. The experiment is repeated with the same volumes of both solutions, each at twice the concentration and at 29.0 °C.\n\nWhat is the most likely temperature of the reaction mixture?",
+      "choices": [
+        "26.0 °C",
+        "27.5 °C",
+        "23.0 °C",
+        "32.0 °C"
+      ],
+      "answer": "C",
+      "explanation": "The fall in temperature was 29.0 − 26.0 = 3.0 °C. Twice the moles react in the same volume, so twice the heat is absorbed and the fall is 6.0 °C: 29.0 − 6.0 = 23.0 °C.",
+      "diagram": true
+    },
+    {
+      "id": "63",
+      "source": "48072361-39c7-4734-8772-e0d6f95f9520",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The diagram shows magnesium nitrate solution mixed with sodium carbonate solution to form a white precipitate.\n\nWhich ions do not take part in the reaction?",
+      "choices": [
+        "Na⁺ and NO₃⁻",
+        "Mg²⁺ and CO₃²⁻",
+        "Mg²⁺ and NO₃⁻",
+        "Na⁺ and CO₃²⁻"
+      ],
+      "answer": "A",
+      "explanation": "The ionic equation is Mg²⁺ + CO₃²⁻ → MgCO₃. Sodium ions and nitrate ions remain in the solution unchanged.",
+      "diagram": true
+    },
+    {
+      "id": "64",
+      "source": "3d3b2352-bde2-490e-a27c-5b826de70a59",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "What is studied in thermochemistry?",
+      "choices": [
+        "The masses of reacting substances",
+        "Electron transfer in reactions",
+        "Heat changes in chemical reactions",
+        "The speed of chemical reactions"
+      ],
+      "answer": "C",
+      "explanation": "Thermochemistry is the study of the heat changes that take place during chemical reactions.",
+      "diagram": false
+    },
+    {
+      "id": "65",
+      "source": "cb95a299-4862-4482-b1e0-ef453e4a5f59",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "Solid sodium hydroxide is dissolved in water in a beaker. The beaker feels hot. Which statement is correct?",
+      "choices": [
+        "The process is exothermic and ΔH is positive",
+        "The process is exothermic and ΔH is negative",
+        "The process is endothermic and ΔH is positive",
+        "The process is endothermic and ΔH is negative"
+      ],
+      "answer": "B",
+      "explanation": "The beaker becomes hot because heat is released to the surroundings. A process that releases heat is exothermic and has a negative ΔH.",
+      "diagram": false
+    },
+    {
+      "id": "66",
+      "source": "cb95a299-4862-4482-b1e0-ef453e4a5f59",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "A student dissolves solid ammonium chloride in water. The thermometer reading falls from 29.0 °C to 24.0 °C. What can be concluded?",
+      "choices": [
+        "Heat is released to the water",
+        "The solid has a higher temperature than the water",
+        "Heat is absorbed from the water",
+        "No energy change takes place"
+      ],
+      "answer": "C",
+      "explanation": "The temperature of the water falls because the dissolving process takes in heat from it. The process is endothermic.",
+      "diagram": false
+    },
+    {
+      "id": "67",
+      "source": "b89450e3-922c-43ff-8e49-2f670aa0fa3d",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "Which pair of processes are both exothermic?",
+      "choices": [
+        "Respiration and photosynthesis",
+        "Respiration and rusting of iron",
+        "Rusting of iron and melting of ice",
+        "Photosynthesis and combustion"
+      ],
+      "answer": "B",
+      "explanation": "Respiration and rusting both release heat. Photosynthesis and melting of ice absorb heat.",
+      "diagram": false
+    },
+    {
+      "id": "68",
+      "source": "549b6c1c-e604-46ee-b56e-98529a6e0987",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "N₂(g) + 3H₂(g) → 2NH₃(g)   ΔH = −92 kJ\nHow much heat is released when 0.5 mol of nitrogen reacts completely with hydrogen?",
+      "choices": [
+        "46 kJ",
+        "23 kJ",
+        "184 kJ",
+        "92 kJ"
+      ],
+      "answer": "A",
+      "explanation": "92 kJ is released for 1 mol of N₂. For 0.5 mol: 0.5 × 92 = 46 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "e4e2d577-a7c2-4ba3-96ad-96f1ea925cd0",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "Which statement about bond breaking and bond formation is correct?",
+      "choices": [
+        "Breaking bonds absorbs heat; forming bonds releases heat",
+        "Both breaking and forming bonds absorb heat",
+        "Both breaking and forming bonds release heat",
+        "Breaking bonds releases heat; forming bonds absorbs heat"
+      ],
+      "answer": "A",
+      "explanation": "Energy must be supplied to break the bonds in the reactants. Energy is given out when new bonds form in the products.",
+      "diagram": false
+    },
+    {
+      "id": "70",
+      "source": "e4e2d577-a7c2-4ba3-96ad-96f1ea925cd0",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "In a reaction, 600 kJ of heat is absorbed to break the bonds in the reactants and 750 kJ is released when the bonds in the products form. What is the heat change of the reaction?",
+      "choices": [
+        "+150 kJ",
+        "−1350 kJ",
+        "−150 kJ",
+        "+1350 kJ"
+      ],
+      "answer": "C",
+      "explanation": "More heat is released than absorbed, so the reaction is exothermic. Heat change = 600 − 750 = −150 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "71",
+      "source": "5acf3c9f-1ff0-4193-b1ab-3542851ddc6a",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "A student draws the energy levels for an exothermic reaction. Which description is correct?",
+      "choices": [
+        "Reactants on the upper level, products on the lower level, arrow pointing down",
+        "Reactants on the lower level, products on the upper level, arrow pointing up",
+        "Reactants on the lower level, products on the upper level, arrow pointing down",
+        "Reactants on the upper level, products on the lower level, arrow pointing up"
+      ],
+      "answer": "A",
+      "explanation": "In an exothermic reaction the reactants lose energy as heat, so the products are lower. The arrow goes from the reactants down to the products.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "b89450e3-922c-43ff-8e49-2f670aa0fa3d",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "Which energy change takes place during photosynthesis?",
+      "choices": [
+        "Heat energy is released to the surroundings",
+        "Chemical energy is released as light energy",
+        "Light energy is absorbed and stored as chemical energy",
+        "Chemical energy is changed to heat energy"
+      ],
+      "answer": "C",
+      "explanation": "Photosynthesis is endothermic. Plants absorb light energy and store it as chemical energy in glucose.",
+      "diagram": false
+    },
+    {
+      "id": "73",
+      "source": "3d3b2352-bde2-490e-a27c-5b826de70a59",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "Which statement about an exothermic reaction is NOT correct?",
+      "choices": [
+        "The products have less energy than the reactants",
+        "The surroundings become hotter",
+        "Chemical energy is changed to heat energy",
+        "The value of ΔH is positive"
+      ],
+      "answer": "D",
+      "explanation": "An exothermic reaction releases heat, so the energy content falls and ΔH is negative, not positive.",
+      "diagram": false
+    },
+    {
+      "id": "74",
+      "source": "b89450e3-922c-43ff-8e49-2f670aa0fa3d",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "Four solids are dissolved separately in 50 cm³ of water at 28.0 °C. The final temperatures are:\nP: 34.5 °C\nQ: 28.0 °C\nR: 22.5 °C\nS: 31.0 °C\nWhich solid dissolves endothermically?",
+      "choices": [
+        "P",
+        "R",
+        "S",
+        "Q"
+      ],
+      "answer": "B",
+      "explanation": "Only R makes the temperature fall (28.0 °C to 22.5 °C), so heat is absorbed from the water. P and S release heat; Q shows no change.",
+      "diagram": false
+    },
+    {
+      "id": "75",
+      "source": "549b6c1c-e604-46ee-b56e-98529a6e0987",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "CaCO₃(s) → CaO(s) + CO₂(g)   ΔH = +178 kJ mol⁻¹\nHow much heat is needed to decompose 0.25 mol of calcium carbonate completely?",
+      "choices": [
+        "89.0 kJ",
+        "178.0 kJ",
+        "44.5 kJ",
+        "712.0 kJ"
+      ],
+      "answer": "C",
+      "explanation": "178 kJ is absorbed by 1 mol of CaCO₃. For 0.25 mol: 0.25 × 178 = 44.5 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "76",
+      "source": "5acf3c9f-1ff0-4193-b1ab-3542851ddc6a",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "2H₂(g) + O₂(g) → 2H₂O(l)   ΔH = −572 kJ\nHow much heat is released when 1 mol of hydrogen gas burns completely?",
+      "choices": [
+        "1144 kJ",
+        "143 kJ",
+        "286 kJ",
+        "572 kJ"
+      ],
+      "answer": "C",
+      "explanation": "572 kJ is released when 2 mol of H₂ burn. For 1 mol: 572 ÷ 2 = 286 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "77",
+      "source": "549b6c1c-e604-46ee-b56e-98529a6e0987",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "C(s) + O₂(g) → CO₂(g)   ΔH = −394 kJ mol⁻¹\nHow much heat is released when 3.0 g of carbon burns completely? [Relative atomic mass: C = 12]",
+      "choices": [
+        "394.0 kJ",
+        "98.5 kJ",
+        "1182.0 kJ",
+        "131.3 kJ"
+      ],
+      "answer": "B",
+      "explanation": "Moles of carbon = 3.0 ÷ 12 = 0.25 mol. Heat released = 0.25 × 394 = 98.5 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "78",
+      "source": "3d3b2352-bde2-490e-a27c-5b826de70a59",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "Burning natural gas is exothermic, but the gas does not burn until it is lit with a spark. Why?",
+      "choices": [
+        "The products have more energy than the reactants",
+        "Energy is needed first to break the bonds in the reactants",
+        "The spark changes the reaction to an endothermic one",
+        "The reaction absorbs more heat than it releases"
+      ],
+      "answer": "B",
+      "explanation": "Even an exothermic reaction needs activation energy to start breaking the bonds in the reactants. Once it starts, the heat released keeps it going.",
+      "diagram": false
+    },
+    {
+      "id": "79",
+      "source": "cb95a299-4862-4482-b1e0-ef453e4a5f59",
+      "topic": "3.1 Heat Change in Reactions",
+      "question": "In experiment I, the temperature of 50 cm³ of solution rises by 10.0 °C. In experiment II, the temperature of 200 cm³ of solution rises by 4.0 °C. [Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; density of solution = 1 g cm⁻³]\nWhich experiment releases more heat, and how much heat does it release?",
+      "choices": [
+        "Experiment II; 3360 J",
+        "Experiment I; 3360 J",
+        "Experiment II; 2100 J",
+        "Experiment I; 2100 J"
+      ],
+      "answer": "A",
+      "explanation": "Q = mcθ. Experiment I: 50 × 4.2 × 10.0 = 2100 J. Experiment II: 200 × 4.2 × 4.0 = 3360 J. A bigger temperature rise does not always mean more heat.",
+      "diagram": false
+    },
+    {
+      "id": "80",
+      "source": "7ed93e98-8897-4e20-af9b-63acacb768c4",
+      "topic": "3.2 Heat of Reaction",
+      "question": "What is meant by the heat of reaction?",
+      "choices": [
+        "The heat released when 1 g of a substance is burnt completely",
+        "The heat needed to raise the temperature of 1 g of a substance by 1 °C",
+        "The heat change when 1 mol of reactant reacts or 1 mol of product is formed",
+        "The highest temperature reached by the reaction mixture"
+      ],
+      "answer": "C",
+      "explanation": "The heat of reaction, ΔH, is the heat change when 1 mol of reactant reacts or 1 mol of product is formed. Its unit is kJ mol⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "81",
+      "source": "12138fd4-da55-43df-8b1d-1de0e900c322",
+      "topic": "3.2 Heat of Reaction",
+      "question": "In the formula Q = mcθ used for reactions in solution, what does m stand for?",
+      "choices": [
+        "The mass of the precipitate",
+        "The mass of the solution",
+        "The mass of the solute only",
+        "The mass of the polystyrene cup"
+      ],
+      "answer": "B",
+      "explanation": "The heat released or absorbed changes the temperature of the whole solution, so m is the total mass of the solution in the cup.",
+      "diagram": false
+    },
+    {
+      "id": "82",
+      "source": "5123a842-9b10-4048-ba1f-d852f7bb7db3",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Why is zinc powder, and not a zinc strip, used when the heat of displacement of copper is determined?",
+      "choices": [
+        "It is a poorer conductor of heat than a strip",
+        "It reacts faster, so less heat is lost during the reaction",
+        "It contains more moles of zinc for the same mass",
+        "It releases more heat for each mole of copper displaced"
+      ],
+      "answer": "B",
+      "explanation": "Powder has a larger total surface area, so the reaction is over quickly and there is less time for heat to escape.",
+      "diagram": false
+    },
+    {
+      "id": "83",
+      "source": "fbb64cb6-bedc-4127-8232-009552d102f3",
+      "topic": "3.2 Heat of Reaction",
+      "question": "A student repeats a heat of neutralisation experiment using a copper can in place of a polystyrene cup. How does this affect the result?",
+      "choices": [
+        "The reaction becomes endothermic",
+        "The temperature rise is larger",
+        "The temperature rise is smaller",
+        "More moles of water are formed"
+      ],
+      "answer": "C",
+      "explanation": "Copper is a good conductor of heat, so more heat is lost to the surroundings and absorbed by the can. The temperature rise measured is smaller.",
+      "diagram": false
+    },
+    {
+      "id": "84",
+      "source": "12138fd4-da55-43df-8b1d-1de0e900c322",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Which assumption is made when a heat of reaction in solution is calculated with Q = mcθ?",
+      "choices": [
+        "The solution has a much higher density than water",
+        "The solution has the same specific heat capacity as water",
+        "The polystyrene cup absorbs half of the heat released",
+        "The thermometer absorbs most of the heat released"
+      ],
+      "answer": "B",
+      "explanation": "The solutions are dilute, so they are taken to have c = 4.2 J g⁻¹ °C⁻¹ and density 1 g cm⁻³ like water, with no heat lost.",
+      "diagram": false
+    },
+    {
+      "id": "85",
+      "source": "12138fd4-da55-43df-8b1d-1de0e900c322",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The temperature of 150 cm³ of a reaction mixture rises by 6.5 °C. [Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; density of solution = 1 g cm⁻³]\nHow much heat is released?",
+      "choices": [
+        "27300 J",
+        "630 J",
+        "975 J",
+        "4095 J"
+      ],
+      "answer": "D",
+      "explanation": "Q = mcθ = 150 × 4.2 × 6.5 = 4095 J.",
+      "diagram": false
+    },
+    {
+      "id": "86",
+      "source": "5958c6de-1d61-4725-8e88-226854380f61",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Solution X at 28.0 °C is mixed with an equal volume of solution Y at 29.0 °C. The highest temperature reached is 35.0 °C. What is the temperature rise?",
+      "choices": [
+        "6.0 °C",
+        "7.5 °C",
+        "7.0 °C",
+        "6.5 °C"
+      ],
+      "answer": "D",
+      "explanation": "Average initial temperature = (28.0 + 29.0) ÷ 2 = 28.5 °C. Rise = 35.0 − 28.5 = 6.5 °C.",
+      "diagram": false
+    },
+    {
+      "id": "87",
+      "source": "5acf3c9f-1ff0-4193-b1ab-3542851ddc6a",
+      "topic": "3.2 Heat of Reaction",
+      "question": "What is meant by the heat of precipitation?",
+      "choices": [
+        "The heat change when 1 mol of precipitate is formed from its ions in aqueous solution",
+        "The heat change when 1 mol of water is formed from an acid and an alkali",
+        "The heat change when 1 mol of a salt dissolves completely in water",
+        "The heat change when 1 mol of metal is displaced from its salt solution"
+      ],
+      "answer": "A",
+      "explanation": "Heat of precipitation is the heat change when 1 mol of precipitate forms from its ions in aqueous solution.",
+      "diagram": false
+    },
+    {
+      "id": "88",
+      "source": "5acf3c9f-1ff0-4193-b1ab-3542851ddc6a",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)   ΔH = −65.5 kJ mol⁻¹\nWhich statement is correct?",
+      "choices": [
+        "65.5 kJ is released when 1 mol of silver chloride dissolves",
+        "65.5 kJ is absorbed when 1 mol of silver chloride is precipitated",
+        "65.5 kJ is released when 1 g of silver chloride is precipitated",
+        "65.5 kJ is released when 1 mol of silver chloride is precipitated"
+      ],
+      "answer": "D",
+      "explanation": "The negative sign shows heat is released, and the amount is for 1 mol of AgCl formed from its ions.",
+      "diagram": false
+    },
+    {
+      "id": "89",
+      "source": "42163178-b26e-4210-af4c-1f01ee31c8a3",
+      "topic": "3.2 Heat of Reaction",
+      "question": "50 cm³ of 1.0 mol dm⁻³ barium chloride solution is added to 50 cm³ of 0.5 mol dm⁻³ sodium sulphate solution. The temperature rises by 2.5 °C. [Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; density of solution = 1 g cm⁻³]\nWhat is the heat of precipitation of barium sulphate?",
+      "choices": [
+        "−42 kJ mol⁻¹",
+        "−21 kJ mol⁻¹",
+        "−84 kJ mol⁻¹",
+        "−14 kJ mol⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Heat = 100 × 4.2 × 2.5 = 1050 J. Ba²⁺ = 0.05 mol but SO₄²⁻ = 0.025 mol, so only 0.025 mol of BaSO₄ forms. ΔH = −1050 ÷ 0.025 = −42 kJ mol⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "90",
+      "source": "42163178-b26e-4210-af4c-1f01ee31c8a3",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)   ΔH = −42 kJ mol⁻¹\nHow much heat is released when 4.66 g of barium sulphate is precipitated? [Relative atomic mass: O = 16, S = 32, Ba = 137]",
+      "choices": [
+        "9.01 kJ",
+        "0.42 kJ",
+        "0.84 kJ",
+        "8.40 kJ"
+      ],
+      "answer": "C",
+      "explanation": "Molar mass of BaSO₄ = 137 + 32 + 64 = 233 g mol⁻¹. Moles = 4.66 ÷ 233 = 0.02 mol. Heat = 0.02 × 42 = 0.84 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "91",
+      "source": "11a8943b-cc43-4eaf-bf3a-75de768ac0ca",
+      "topic": "3.2 Heat of Reaction",
+      "question": "AgNO₃(aq) + KCl(aq) → AgCl(s) + KNO₃(aq)   ΔH = −65.5 kJ mol⁻¹\n20 cm³ of 1.0 mol dm⁻³ silver nitrate solution is mixed with 20 cm³ of 1.0 mol dm⁻³ potassium chloride solution. Both are at 28.0 °C. [Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; density of solution = 1 g cm⁻³]\nWhat is the highest temperature reached?",
+      "choices": [
+        "7.8 °C",
+        "43.6 °C",
+        "35.8 °C",
+        "31.9 °C"
+      ],
+      "answer": "C",
+      "explanation": "Moles of AgCl = 0.02 × 1.0 = 0.02 mol. Heat = 0.02 × 65 500 = 1310 J. θ = 1310 ÷ (40 × 4.2) = 7.8 °C. Highest temperature = 28.0 + 7.8 = 35.8 °C.",
+      "diagram": false
+    },
+    {
+      "id": "92",
+      "source": "11a8943b-cc43-4eaf-bf3a-75de768ac0ca",
+      "topic": "3.2 Heat of Reaction",
+      "question": "25 cm³ of 0.5 mol dm⁻³ lead(II) nitrate solution is mixed with 25 cm³ of 0.5 mol dm⁻³ sodium sulphate solution and the temperature rises by θ °C. The experiment is repeated with 50 cm³ of each solution. What is the temperature rise?",
+      "choices": [
+        "½θ °C",
+        "θ °C",
+        "4θ °C",
+        "2θ °C"
+      ],
+      "answer": "B",
+      "explanation": "Twice the moles react, so twice the heat is released, but the mass of solution to be heated is also doubled. The temperature rise stays the same.",
+      "diagram": false
+    },
+    {
+      "id": "93",
+      "source": "5acf3c9f-1ff0-4193-b1ab-3542851ddc6a",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The heat of precipitation of silver chloride is the same whether silver nitrate solution is mixed with sodium chloride solution or with potassium chloride solution. Why?",
+      "choices": [
+        "Sodium and potassium are in the same group",
+        "Sodium ions and potassium ions release the same heat",
+        "Both reactions have the same ionic equation, Ag⁺ + Cl⁻ → AgCl",
+        "Both chloride solutions have the same density"
+      ],
+      "answer": "C",
+      "explanation": "Only Ag⁺ and Cl⁻ ions take part. Na⁺, K⁺ and NO₃⁻ are spectator ions, so the heat change per mole of AgCl is the same.",
+      "diagram": false
+    },
+    {
+      "id": "94",
+      "source": "11a8943b-cc43-4eaf-bf3a-75de768ac0ca",
+      "topic": "3.2 Heat of Reaction",
+      "question": "50 cm³ of 0.5 mol dm⁻³ silver nitrate solution reacts with 50 cm³ of 0.5 mol dm⁻³ sodium chloride solution. The experiment is repeated with both solutions at 1.0 mol dm⁻³. How do the temperature rise and the heat of precipitation compare with the first experiment?",
+      "choices": [
+        "The temperature rise is unchanged; the heat of precipitation doubles",
+        "The temperature rise is unchanged; the heat of precipitation is unchanged",
+        "The temperature rise doubles; the heat of precipitation doubles",
+        "The temperature rise doubles; the heat of precipitation is unchanged"
+      ],
+      "answer": "D",
+      "explanation": "Twice the moles react in the same volume, so the temperature rise doubles. The heat of precipitation is per mole of AgCl, so it does not change.",
+      "diagram": false
+    },
+    {
+      "id": "95",
+      "source": "42163178-b26e-4210-af4c-1f01ee31c8a3",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)   ΔH = −65.52 kJ mol⁻¹\n100 cm³ of silver nitrate solution is mixed with 100 cm³ of sodium chloride solution of the same concentration. The temperature rises by 3.9 °C. [Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; density of solution = 1 g cm⁻³] [Relative atomic mass: Cl = 35.5, Ag = 108]\nWhat mass of silver chloride is formed?",
+      "choices": [
+        "14.35 g",
+        "7.18 g",
+        "5.40 g",
+        "3.59 g"
+      ],
+      "answer": "B",
+      "explanation": "Heat = 200 × 4.2 × 3.9 = 3276 J. Moles of AgCl = 3276 ÷ 65 520 = 0.05 mol. Mass = 0.05 × 143.5 = 7.18 g.",
+      "diagram": false
+    },
+    {
+      "id": "96",
+      "source": "42163178-b26e-4210-af4c-1f01ee31c8a3",
+      "topic": "3.2 Heat of Reaction",
+      "question": "A student determines the heat of precipitation of lead(II) sulphate by mixing two solutions in a polystyrene cup. Which measurement is NOT needed?",
+      "choices": [
+        "The volume of each solution",
+        "The highest temperature of the mixture",
+        "The mass of the dried precipitate",
+        "The initial temperature of each solution"
+      ],
+      "answer": "C",
+      "explanation": "The moles of precipitate are found from the volume and concentration of the solutions. The heat is found from the volumes and the temperature change.",
+      "diagram": false
+    },
+    {
+      "id": "97",
+      "source": "42163178-b26e-4210-af4c-1f01ee31c8a3",
+      "topic": "3.2 Heat of Reaction",
+      "question": "25 cm³ of 2.0 mol dm⁻³ calcium nitrate solution is mixed with 25 cm³ of 2.0 mol dm⁻³ sodium carbonate solution. The temperature of the mixture falls by 5.0 °C. [Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; density of solution = 1 g cm⁻³]\nWhat is the heat of precipitation of calcium carbonate?",
+      "choices": [
+        "+10.5 kJ mol⁻¹",
+        "+21.0 kJ mol⁻¹",
+        "−10.5 kJ mol⁻¹",
+        "−21.0 kJ mol⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Heat absorbed = 50 × 4.2 × 5.0 = 1050 J. Moles of CaCO₃ = 0.025 × 2.0 = 0.05 mol. ΔH = +1050 ÷ 0.05 = +21.0 kJ mol⁻¹; positive because the temperature falls.",
+      "diagram": false
+    },
+    {
+      "id": "98",
+      "source": "5123a842-9b10-4048-ba1f-d852f7bb7db3",
+      "topic": "3.2 Heat of Reaction",
+      "question": "What is meant by the heat of displacement?",
+      "choices": [
+        "The heat change when 1 mol of metal dissolves completely in a dilute acid",
+        "The heat change when 1 mol of metal burns completely in excess oxygen",
+        "The heat change when 1 mol of metal is displaced from its salt solution by a more electropositive metal",
+        "The heat change when 1 mol of metal ions is precipitated as an insoluble salt"
+      ],
+      "answer": "C",
+      "explanation": "Heat of displacement is the heat change when 1 mol of a metal is displaced from its salt solution by a more electropositive metal.",
+      "diagram": false
+    },
+    {
+      "id": "99",
+      "source": "9d561d72-1dad-4860-944b-4d421948639c",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Which ionic equation represents the reaction when zinc powder is added to copper(II) sulphate solution?",
+      "choices": [
+        "Zn + Cu²⁺ → Zn²⁺ + Cu",
+        "Zn + SO₄²⁻ → ZnSO₄",
+        "Cu²⁺ + SO₄²⁻ → CuSO₄",
+        "Zn²⁺ + Cu → Zn + Cu²⁺"
+      ],
+      "answer": "A",
+      "explanation": "Zinc is more electropositive than copper, so zinc atoms form Zn²⁺ ions and Cu²⁺ ions become copper atoms. Sulphate ions do not take part.",
+      "diagram": false
+    },
+    {
+      "id": "100",
+      "source": "12138fd4-da55-43df-8b1d-1de0e900c322",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Excess copper powder is added to 100 cm³ of 0.5 mol dm⁻³ silver nitrate solution. The temperature rises by 8.5 °C. [Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; density of solution = 1 g cm⁻³]\nCu + 2Ag⁺ → Cu²⁺ + 2Ag\nWhat is the heat of displacement of silver?",
+      "choices": [
+        "−35.7 kJ mol⁻¹",
+        "−142.8 kJ mol⁻¹",
+        "−71.4 kJ mol⁻¹",
+        "+71.4 kJ mol⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "Heat = 100 × 4.2 × 8.5 = 3570 J. Moles of silver displaced = 0.1 × 0.5 = 0.05 mol. ΔH = −3570 ÷ 0.05 = −71.4 kJ mol⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "11a8943b-cc43-4eaf-bf3a-75de768ac0ca",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Fe + CuSO₄ → FeSO₄ + Cu   ΔH = −150 kJ mol⁻¹\nExcess iron powder is added to 50 cm³ of 0.5 mol dm⁻³ copper(II) sulphate solution at 28.0 °C. [Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; density of solution = 1 g cm⁻³]\nWhat is the highest temperature reached?",
+      "choices": [
+        "63.7 °C",
+        "36.9 °C",
+        "45.9 °C",
+        "17.9 °C"
+      ],
+      "answer": "C",
+      "explanation": "Moles of Cu²⁺ = 0.05 × 0.5 = 0.025 mol. Heat = 0.025 × 150 000 = 3750 J. θ = 3750 ÷ (50 × 4.2) = 17.9 °C. Highest temperature = 28.0 + 17.9 = 45.9 °C.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "5123a842-9b10-4048-ba1f-d852f7bb7db3",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Zn + CuSO₄ → ZnSO₄ + Cu   ΔH = −210 kJ mol⁻¹\nIn an experiment, 4.2 kJ of heat is released. What mass of copper is displaced? [Relative atomic mass: Cu = 64]",
+      "choices": [
+        "2.56 g",
+        "13.00 g",
+        "1.28 g",
+        "0.64 g"
+      ],
+      "answer": "C",
+      "explanation": "Moles of copper = 4.2 ÷ 210 = 0.02 mol. Mass = 0.02 × 64 = 1.28 g.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "9d561d72-1dad-4860-944b-4d421948639c",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Excess magnesium powder and excess zinc powder are added separately to 50 cm³ of 0.5 mol dm⁻³ copper(II) sulphate solution. Which statement is correct?",
+      "choices": [
+        "Neither metal causes a temperature change",
+        "Both give the same temperature rise",
+        "Zinc gives a larger temperature rise",
+        "Magnesium gives a larger temperature rise"
+      ],
+      "answer": "D",
+      "explanation": "Magnesium is more electropositive than zinc, so it is further from copper in the electrochemical series. More heat is released when it displaces copper.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "9d561d72-1dad-4860-944b-4d421948639c",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Zn + CuSO₄ → ZnSO₄ + Cu   ΔH = −210 kJ mol⁻¹\n0.65 g of zinc powder is added to 50 cm³ of 0.5 mol dm⁻³ copper(II) sulphate solution. [Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; density of solution = 1 g cm⁻³] [Relative atomic mass: Zn = 65]\nWhat is the temperature rise?",
+      "choices": [
+        "10.0 °C",
+        "20.0 °C",
+        "25.0 °C",
+        "5.0 °C"
+      ],
+      "answer": "A",
+      "explanation": "Zinc = 0.65 ÷ 65 = 0.01 mol; Cu²⁺ = 0.025 mol, so zinc is used up first. Heat = 0.01 × 210 000 = 2100 J. θ = 2100 ÷ (50 × 4.2) = 10.0 °C.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "5123a842-9b10-4048-ba1f-d852f7bb7db3",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Copper powder is added to zinc sulphate solution in a polystyrene cup. What happens to the thermometer reading?",
+      "choices": [
+        "It rises, then falls below the start",
+        "It falls sharply",
+        "It rises sharply",
+        "It does not change"
+      ],
+      "answer": "D",
+      "explanation": "Copper is less electropositive than zinc, so it cannot displace zinc from its salt solution. No reaction takes place and no heat change occurs.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "9d561d72-1dad-4860-944b-4d421948639c",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Excess zinc is added to copper(II) sulphate solution and, in another experiment, to copper(II) nitrate solution of the same volume and concentration. How do the heats of displacement compare?",
+      "choices": [
+        "The sulphate gives more, because its ion has a 2− charge",
+        "The nitrate gives more, because it has more ions",
+        "They are the same, because the same ions react",
+        "They differ, because the salts have different formulae"
+      ],
+      "answer": "C",
+      "explanation": "In both, Zn + Cu²⁺ → Zn²⁺ + Cu. The sulphate and nitrate ions are spectator ions, so the heat of displacement is the same.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "11a8943b-cc43-4eaf-bf3a-75de768ac0ca",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Excess zinc powder is added to 50 cm³ of 0.2 mol dm⁻³ copper(II) sulphate solution. The experiment is repeated with 100 cm³ of the same solution. How do the heat released and the temperature rise change?",
+      "choices": [
+        "Heat released is unchanged; temperature rise halves",
+        "Heat released is unchanged; temperature rise is unchanged",
+        "Heat released doubles; temperature rise doubles",
+        "Heat released doubles; temperature rise is unchanged"
+      ],
+      "answer": "D",
+      "explanation": "Twice the moles of Cu²⁺ react, so twice the heat is released. It heats twice the mass of solution, so the temperature rise is the same.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "5123a842-9b10-4048-ba1f-d852f7bb7db3",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Zn + CuSO₄ → ZnSO₄ + Cu   ΔH = −210 kJ mol⁻¹\nExcess zinc powder is added to 50 cm³ of copper(II) sulphate solution. The temperature rises by 5.0 °C. [Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; density of solution = 1 g cm⁻³]\nWhat is the concentration of the copper(II) sulphate solution?",
+      "choices": [
+        "0.10 mol dm⁻³",
+        "0.05 mol dm⁻³",
+        "0.50 mol dm⁻³",
+        "0.20 mol dm⁻³"
+      ],
+      "answer": "A",
+      "explanation": "Heat = 50 × 4.2 × 5.0 = 1050 J. Moles of Cu²⁺ = 1050 ÷ 210 000 = 0.005 mol. Concentration = 0.005 ÷ 0.05 = 0.10 mol dm⁻³.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "99b6f358-6d26-4516-a50e-836aa93f1a98",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Why is the heat of neutralisation about −57 kJ mol⁻¹ for any strong acid reacting with any strong alkali?",
+      "choices": [
+        "All strong alkalis contain the same metal ion",
+        "The only reaction is H⁺ + OH⁻ → H₂O in every case",
+        "All the salts formed are insoluble in water",
+        "All strong acids have the same concentration"
+      ],
+      "answer": "B",
+      "explanation": "Strong acids and strong alkalis ionise completely, so the reaction is always H⁺ + OH⁻ → H₂O. The other ions are spectator ions.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "fa59846e-6f9c-4db8-9dea-b4763048f274",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Experiment I: 50 cm³ of 1.0 mol dm⁻³ hydrochloric acid + 50 cm³ of 1.0 mol dm⁻³ sodium hydroxide solution.\nExperiment II: 50 cm³ of 1.0 mol dm⁻³ sulphuric acid + 50 cm³ of 2.0 mol dm⁻³ sodium hydroxide solution.\nHow do the results of experiment II compare with experiment I?",
+      "choices": [
+        "Same temperature rise; same heat of neutralisation",
+        "Same temperature rise; twice the heat of neutralisation",
+        "Twice the temperature rise; twice the heat of neutralisation",
+        "Twice the temperature rise; same heat of neutralisation"
+      ],
+      "answer": "D",
+      "explanation": "Sulphuric acid is diprotic, so 0.1 mol of water forms instead of 0.05 mol and twice the heat warms the same 100 cm³. The heat per mole of water is unchanged.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "5958c6de-1d61-4725-8e88-226854380f61",
+      "topic": "3.2 Heat of Reaction",
+      "question": "100 cm³ of 1.0 mol dm⁻³ nitric acid is mixed with 100 cm³ of 1.0 mol dm⁻³ sodium hydroxide solution. The temperature rises from 28.0 °C to 34.8 °C. [Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; density of solution = 1 g cm⁻³]\nWhat is the heat of neutralisation?",
+      "choices": [
+        "−28.6 kJ mol⁻¹",
+        "−114.2 kJ mol⁻¹",
+        "−57.1 kJ mol⁻¹",
+        "+57.1 kJ mol⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "θ = 6.8 °C. Heat = 200 × 4.2 × 6.8 = 5712 J. Moles of water = 0.1 × 1.0 = 0.1 mol. ΔH = −5712 ÷ 0.1 = −57.1 kJ mol⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "3444f0be-7124-47c1-ad5e-c7043557ab15",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Three neutralisation reactions are carried out:\nI: hydrochloric acid + sodium hydroxide solution\nII: ethanoic acid + sodium hydroxide solution\nIII: ethanoic acid + ammonia solution\nWhich shows the heat released per mole of water, from most to least?",
+      "choices": [
+        "II, I, III",
+        "I, III, II",
+        "I, II, III",
+        "III, II, I"
+      ],
+      "answer": "C",
+      "explanation": "I uses a strong acid and a strong alkali (most heat). II has one weak reactant and III has two, and heat is used to ionise each weak reactant completely.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "fbb64cb6-bedc-4127-8232-009552d102f3",
+      "topic": "3.2 Heat of Reaction",
+      "question": "50 cm³ of 2.0 mol dm⁻³ hydrochloric acid is mixed with 50 cm³ of 1.0 mol dm⁻³ sodium hydroxide solution. The heat of neutralisation is −57 kJ mol⁻¹. How much heat is released?",
+      "choices": [
+        "1.425 kJ",
+        "2.85 kJ",
+        "8.55 kJ",
+        "5.70 kJ"
+      ],
+      "answer": "B",
+      "explanation": "HCl = 0.1 mol, NaOH = 0.05 mol, so NaOH is used up and 0.05 mol of water forms. Heat = 0.05 × 57 = 2.85 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "5958c6de-1d61-4725-8e88-226854380f61",
+      "topic": "3.2 Heat of Reaction",
+      "question": "25 cm³ of 1.0 mol dm⁻³ sulphuric acid is mixed with 50 cm³ of 1.0 mol dm⁻³ sodium hydroxide solution. The heat of neutralisation is −57 kJ mol⁻¹. [Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; density of solution = 1 g cm⁻³]\nWhat is the temperature rise?",
+      "choices": [
+        "13.6 °C",
+        "4.5 °C",
+        "9.0 °C",
+        "6.8 °C"
+      ],
+      "answer": "C",
+      "explanation": "H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Water formed = 0.05 mol. Heat = 0.05 × 57 000 = 2850 J. Mass of solution = 75 g. θ = 2850 ÷ (75 × 4.2) = 9.0 °C.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "3444f0be-7124-47c1-ad5e-c7043557ab15",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Experiment I: 50 cm³ of 1.0 mol dm⁻³ hydrochloric acid + 50 cm³ of 1.0 mol dm⁻³ sodium hydroxide solution; temperature rise 6.8 °C.\nExperiment II: 50 cm³ of 1.0 mol dm⁻³ hydrochloric acid + 50 cm³ of 1.0 mol dm⁻³ ammonia solution; temperature rise 6.1 °C.\nWhy is the rise smaller in experiment II?",
+      "choices": [
+        "Heat is absorbed to ionise the ammonia completely",
+        "Fewer moles of water form in experiment II",
+        "Ammonia solution has a lower density than water",
+        "Ammonia is a stronger alkali than sodium hydroxide"
+      ],
+      "answer": "A",
+      "explanation": "Ammonia is a weak alkali that ionises partially in water. Part of the heat released is used to complete its ionisation, so less heat warms the solution.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "99b6f358-6d26-4516-a50e-836aa93f1a98",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Acid X and acid Y, each 1.0 mol dm⁻³ and monoprotic, are neutralised by sodium hydroxide solution. The heats of neutralisation are −57.3 kJ mol⁻¹ for X and −55.0 kJ mol⁻¹ for Y. What could X and Y be?",
+      "choices": [
+        "X: ethanoic acid; Y: nitric acid",
+        "X: nitric acid; Y: ethanoic acid",
+        "X: nitric acid; Y: hydrochloric acid",
+        "X: ethanoic acid; Y: hydrochloric acid"
+      ],
+      "answer": "B",
+      "explanation": "A strong acid such as nitric acid gives −57.3 kJ mol⁻¹. Ethanoic acid is weak and gives a smaller value because heat is used to ionise it.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "e4cfb7a9-d394-4f70-84ea-8753a843dd3d",
+      "topic": "3.2 Heat of Reaction",
+      "question": "50 cm³ of 1.0 mol dm⁻³ hydrochloric acid is mixed with 50 cm³ of 1.0 mol dm⁻³ potassium hydroxide solution. The temperature rises by 6.5 °C. A student uses 50 g as the mass of solution in the calculation. [Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; density of solution = 1 g cm⁻³]\nWhich values are the student's answer and the correct answer?",
+      "choices": [
+        "Student: −54.6 kJ mol⁻¹; correct: −27.3 kJ mol⁻¹",
+        "Student: −27.3 kJ mol⁻¹; correct: −54.6 kJ mol⁻¹",
+        "Student: −27.3 kJ mol⁻¹; correct: −109.2 kJ mol⁻¹",
+        "Student: −13.7 kJ mol⁻¹; correct: −54.6 kJ mol⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "The total mass is 100 g. Correct: 100 × 4.2 × 6.5 = 2730 J; 2730 ÷ 0.05 = −54.6 kJ mol⁻¹. With 50 g the student gets half: −27.3 kJ mol⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "fa59846e-6f9c-4db8-9dea-b4763048f274",
+      "topic": "3.2 Heat of Reaction",
+      "question": "50 cm³ of 1.0 mol dm⁻³ hydrochloric acid and 50 cm³ of 1.0 mol dm⁻³ sodium hydroxide solution give a temperature rise of 6.8 °C. Both solutions are replaced with 0.5 mol dm⁻³ solutions of the same volumes. What is the temperature rise?",
+      "choices": [
+        "6.8 °C",
+        "1.7 °C",
+        "13.6 °C",
+        "3.4 °C"
+      ],
+      "answer": "D",
+      "explanation": "Half the moles of water form, so half the heat is released into the same 100 cm³ of solution. The rise is 6.8 ÷ 2 = 3.4 °C.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "99b6f358-6d26-4516-a50e-836aa93f1a98",
+      "topic": "3.2 Heat of Reaction",
+      "question": "H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l)   ΔH = −114 kJ\nThe heat of neutralisation is −57 kJ mol⁻¹. Why is ΔH for this equation −114 kJ?",
+      "choices": [
+        "Sodium sulphate releases heat when it forms",
+        "2 mol of water are formed in the equation",
+        "2 mol of sulphuric acid react in the equation",
+        "Sulphuric acid is stronger than hydrochloric acid"
+      ],
+      "answer": "B",
+      "explanation": "Heat of neutralisation is for 1 mol of water. The equation forms 2 mol of water, so 2 × 57 = 114 kJ is released.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "7ed93e98-8897-4e20-af9b-63acacb768c4",
+      "topic": "3.2 Heat of Reaction",
+      "question": "What is meant by the heat of combustion?",
+      "choices": [
+        "The heat released when 1 g of a substance is burnt completely in excess oxygen",
+        "The heat released when 1 mol of oxygen gas is used to burn a substance",
+        "The heat absorbed when 1 mol of a substance is heated to its boiling point",
+        "The heat released when 1 mol of a substance is burnt completely in excess oxygen"
+      ],
+      "answer": "D",
+      "explanation": "Heat of combustion is the heat released when 1 mol of a substance burns completely in excess oxygen. The heat per gram is the fuel value.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "042cf6d0-583d-46ab-b2d5-11c36cfbbc3a",
+      "topic": "3.2 Heat of Reaction",
+      "question": "0.64 g of methanol, CH₃OH, is burnt to heat 250 cm³ of water. The temperature of the water rises by 12.0 °C. [Specific heat capacity of water = 4.2 J g⁻¹ °C⁻¹; density of water = 1 g cm⁻³] [Relative atomic mass: H = 1, C = 12, O = 16]\nWhat is the heat of combustion of methanol from this experiment?",
+      "choices": [
+        "−630 kJ mol⁻¹",
+        "−1260 kJ mol⁻¹",
+        "−20 kJ mol⁻¹",
+        "−315 kJ mol⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Heat = 250 × 4.2 × 12.0 = 12600 J. Moles of methanol = 0.64 ÷ 32 = 0.02 mol. ΔH = −12600 ÷ 0.02 = −630 kJ mol⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "7ed93e98-8897-4e20-af9b-63acacb768c4",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The heat of combustion of ethanol, C₂H₅OH, is −1376 kJ mol⁻¹. What mass of ethanol must be burnt to raise the temperature of 500 cm³ of water by 40.0 °C? [Specific heat capacity of water = 4.2 J g⁻¹ °C⁻¹; density of water = 1 g cm⁻³] [Relative molecular mass of ethanol = 46]",
+      "choices": [
+        "1.83 g",
+        "5.62 g",
+        "1.40 g",
+        "2.81 g"
+      ],
+      "answer": "D",
+      "explanation": "Heat needed = 500 × 4.2 × 40.0 = 84000 J = 84 kJ. Moles of ethanol = 84 ÷ 1376 = 0.0610 mol. Mass = 0.0610 × 46 = 2.81 g.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "042cf6d0-583d-46ab-b2d5-11c36cfbbc3a",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The heat of combustion of butan-1-ol, C₄H₉OH, is −2676 kJ mol⁻¹. 1.48 g of butan-1-ol is burnt completely and all the heat is used to warm 400 cm³ of water. [Specific heat capacity of water = 4.2 J g⁻¹ °C⁻¹; density of water = 1 g cm⁻³] [Relative molecular mass of butan-1-ol = 74]\nWhat is the temperature rise of the water?",
+      "choices": [
+        "21.5 °C",
+        "31.9 °C",
+        "63.7 °C",
+        "15.9 °C"
+      ],
+      "answer": "B",
+      "explanation": "Moles = 1.48 ÷ 74 = 0.02 mol. Heat = 0.02 × 2676 = 53.52 kJ = 53520 J. θ = 53520 ÷ (400 × 4.2) = 31.9 °C.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "7ed93e98-8897-4e20-af9b-63acacb768c4",
+      "topic": "3.2 Heat of Reaction",
+      "question": "In an experiment to determine the heat of combustion of an alcohol, the water is heated in a copper can and not in a glass beaker. Why?",
+      "choices": [
+        "Copper is a good conductor of heat",
+        "Copper has a high melting point",
+        "Copper is a good insulator of heat",
+        "Copper does not react with alcohol"
+      ],
+      "answer": "A",
+      "explanation": "A thin copper can passes the heat from the flame to the water quickly, so less heat is lost.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "7ed93e98-8897-4e20-af9b-63acacb768c4",
+      "topic": "3.2 Heat of Reaction",
+      "question": "In an experiment to determine the heat of combustion of ethanol, a wind shield is placed around the spirit lamp and the can. What is its purpose?",
+      "choices": [
+        "To keep the water at room temperature",
+        "To stop the ethanol from evaporating",
+        "To reduce heat loss caused by moving air",
+        "To supply more oxygen to the flame"
+      ],
+      "answer": "C",
+      "explanation": "Draughts carry heat away from the flame and the can. The wind shield keeps more of the heat going into the water.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "042cf6d0-583d-46ab-b2d5-11c36cfbbc3a",
+      "topic": "3.2 Heat of Reaction",
+      "question": "In a heat of combustion experiment, the spirit lamp is weighed before and after burning. Why?",
+      "choices": [
+        "To find the mass of alcohol burnt",
+        "To find the mass of soot formed",
+        "To find the mass of oxygen used",
+        "To find the mass of water heated"
+      ],
+      "answer": "A",
+      "explanation": "The loss in mass of the lamp is the mass of alcohol burnt. It is used to calculate the number of moles of alcohol.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "7ed93e98-8897-4e20-af9b-63acacb768c4",
+      "topic": "3.2 Heat of Reaction",
+      "question": "After a heat of combustion experiment, black soot is seen on the bottom of the copper can. What does this show, and how does it affect the result?",
+      "choices": [
+        "Combustion was incomplete; the value obtained is higher",
+        "Combustion was incomplete; the value obtained is lower",
+        "Combustion was complete; the value obtained is higher",
+        "Combustion was complete; the value obtained is lower"
+      ],
+      "answer": "B",
+      "explanation": "Soot is unburnt carbon, so the alcohol did not burn completely. Less heat is released than in complete combustion.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "7ed93e98-8897-4e20-af9b-63acacb768c4",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The heats of combustion of methanol, ethanol, propan-1-ol and butan-1-ol are plotted against the number of carbon atoms per molecule. What pattern is seen?",
+      "choices": [
+        "The heat released rises by about the same amount for each extra carbon atom",
+        "The heat released stays the same for all four alcohols",
+        "The heat released doubles for each extra carbon atom",
+        "The heat released falls by about the same amount for each extra carbon atom"
+      ],
+      "answer": "A",
+      "explanation": "Each member has one more CH₂ group than the one before, so burning it releases about 650 kJ mol⁻¹ more each time.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "042cf6d0-583d-46ab-b2d5-11c36cfbbc3a",
+      "topic": "3.2 Heat of Reaction",
+      "question": "The heat of combustion of ethanol, C₂H₅OH, is −1376 kJ mol⁻¹. How much heat is released when 2.3 g of ethanol burns completely? [Relative molecular mass of ethanol = 46]",
+      "choices": [
+        "59.8 kJ",
+        "31.6 kJ",
+        "137.6 kJ",
+        "68.8 kJ"
+      ],
+      "answer": "D",
+      "explanation": "Moles of ethanol = 2.3 ÷ 46 = 0.05 mol. Heat released = 0.05 × 1376 = 68.8 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "042cf6d0-583d-46ab-b2d5-11c36cfbbc3a",
+      "topic": "3.2 Heat of Reaction",
+      "question": "Heats of combustion: methanol, CH₃OH, −726 kJ mol⁻¹; ethanol, C₂H₅OH, −1376 kJ mol⁻¹; propan-1-ol, C₃H₇OH, −2016 kJ mol⁻¹; butan-1-ol, C₄H₉OH, −2676 kJ mol⁻¹.\n0.37 g of one of these alcohols releases 13.38 kJ when burnt completely. Which alcohol is it? [Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "Propan-1-ol",
+        "Butan-1-ol",
+        "Ethanol",
+        "Methanol"
+      ],
+      "answer": "B",
+      "explanation": "For butan-1-ol (Mr = 74): 0.37 ÷ 74 = 0.005 mol, and 0.005 × 2676 = 13.38 kJ. The other alcohols give 8.4 kJ, 11.1 kJ and 12.4 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "697d6260-a59d-4aa0-a37c-9aa18f3470e1",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "What is meant by the fuel value of a fuel?",
+      "choices": [
+        "The mass of fuel needed to boil 1 dm³ of water",
+        "The heat released when 1 mol of the fuel is burnt completely",
+        "The cost of 1 kg of the fuel",
+        "The heat released when 1 g of the fuel is burnt completely"
+      ],
+      "answer": "D",
+      "explanation": "Fuel value is the heat energy released when 1 g of fuel burns completely in excess oxygen. Its unit is kJ g⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "619e40e0-bbad-45ba-a708-05abc8b8976a",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "The heat of combustion of ethanol, C₂H₅OH, is −1376 kJ mol⁻¹. What is the fuel value of ethanol? [Relative molecular mass of ethanol = 46]",
+      "choices": [
+        "59.8 kJ g⁻¹",
+        "13.8 kJ g⁻¹",
+        "29.9 kJ g⁻¹",
+        "15.0 kJ g⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "Fuel value = heat of combustion ÷ molar mass = 1376 ÷ 46 = 29.9 kJ g⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "697d6260-a59d-4aa0-a37c-9aa18f3470e1",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "Fuel values and prices of four fuels:\nP: 30 kJ g⁻¹, RM1.50 per kg\nQ: 50 kJ g⁻¹, RM4.00 per kg\nR: 45 kJ g⁻¹, RM3.00 per kg\nS: 34 kJ g⁻¹, RM2.00 per kg\nWhich fuel gives the most heat energy for each ringgit spent?",
+      "choices": [
+        "S",
+        "R",
+        "P",
+        "Q"
+      ],
+      "answer": "C",
+      "explanation": "Energy per ringgit: P = 30 000 ÷ 1.50 = 20000 kJ; Q = 12500 kJ; R = 15000 kJ; S = 17000 kJ. P is the highest, although its fuel value is the lowest.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "697d6260-a59d-4aa0-a37c-9aa18f3470e1",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "Natural gas has a fuel value of 50 kJ g⁻¹. What mass of natural gas must be burnt to heat 2000 cm³ of water from 30 °C to 100 °C, if no heat is lost? [Specific heat capacity of water = 4.2 J g⁻¹ °C⁻¹; density of water = 1 g cm⁻³]",
+      "choices": [
+        "23.52 g",
+        "5.88 g",
+        "11.76 g",
+        "16.80 g"
+      ],
+      "answer": "C",
+      "explanation": "Heat needed = 2000 × 4.2 × 70 = 588000 J = 588 kJ. Mass = 588 ÷ 50 = 11.76 g.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "f294f29b-ff13-44b2-bc39-174ef7ca8b10",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "Petrol has a fuel value of 34 kJ g⁻¹. How much heat energy is released when 20 kg of petrol burns completely?",
+      "choices": [
+        "340 MJ",
+        "68 MJ",
+        "588 MJ",
+        "680 MJ"
+      ],
+      "answer": "D",
+      "explanation": "20 kg = 20 000 g. Energy = 20 000 × 34 = 680000 kJ = 680 MJ.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "697d6260-a59d-4aa0-a37c-9aa18f3470e1",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "Which factor is LEAST important when choosing a fuel for cooking at home?",
+      "choices": [
+        "The effect of the fuel on the environment",
+        "The fuel value of the fuel",
+        "The colour of the fuel",
+        "The cost of the fuel"
+      ],
+      "answer": "C",
+      "explanation": "A suitable fuel is chosen by its fuel value, cost, availability and effect on the environment. Its colour does not matter.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "cfec70b1-a887-47c9-b6df-3e666569fcf4",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "5 g of each solid is dissolved in 50 cm³ of water at 28 °C. The final temperatures are:\nW: 21 °C\nX: 28 °C\nY: 36 °C\nZ: 31 °C\nWhich solid is the most suitable for an instant cold pack?",
+      "choices": [
+        "Z",
+        "X",
+        "W",
+        "Y"
+      ],
+      "answer": "C",
+      "explanation": "A cold pack needs a substance that absorbs heat when it dissolves. Only W lowers the temperature.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "f2ad3810-9a7f-4909-82d0-7df5b27744f5",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "A self-heating food can has an outer chamber where water is mixed with a solid to warm the food. Which solid is suitable?",
+      "choices": [
+        "Ammonium chloride",
+        "Calcium oxide",
+        "Sodium chloride",
+        "Ammonium nitrate"
+      ],
+      "answer": "B",
+      "explanation": "Calcium oxide reacts with water in a strongly exothermic reaction. Ammonium salts absorb heat when they dissolve, and sodium chloride causes almost no heat change.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "f2ad3810-9a7f-4909-82d0-7df5b27744f5",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "Railway tracks are welded using the reaction between aluminium powder and iron(III) oxide. Why is this reaction suitable?",
+      "choices": [
+        "It produces molten aluminium to fill the gap",
+        "It is highly exothermic and produces molten iron",
+        "It is highly endothermic and cools the track",
+        "It absorbs heat and hardens the iron(III) oxide"
+      ],
+      "answer": "B",
+      "explanation": "The thermite reaction releases so much heat that the iron formed is molten. The molten iron flows into the gap and joins the rails.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "619e40e0-bbad-45ba-a708-05abc8b8976a",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "Hydrogen has a very high fuel value. Which is a disadvantage of using hydrogen as a fuel for cars?",
+      "choices": [
+        "It is difficult to store safely because it is a flammable gas",
+        "It releases less heat per gram than petrol",
+        "It produces carbon dioxide when it burns",
+        "It produces soot when it burns"
+      ],
+      "answer": "A",
+      "explanation": "Hydrogen is a gas that forms explosive mixtures with air, so it must be stored under pressure in strong tanks. Burning it gives only water.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "697d6260-a59d-4aa0-a37c-9aa18f3470e1",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "Fuel X: 1.5 g burns and heats 200 cm³ of water by 30.0 °C.\nFuel Y: 2.0 g burns and heats 250 cm³ of water by 36.0 °C.\n[Specific heat capacity of water = 4.2 J g⁻¹ °C⁻¹; density of water = 1 g cm⁻³]\nWhich statement is correct?",
+      "choices": [
+        "Y has the higher fuel value: 37.8 kJ g⁻¹",
+        "Y has the higher fuel value: 18.9 kJ g⁻¹",
+        "X has the higher fuel value: 18.9 kJ g⁻¹",
+        "X has the higher fuel value: 25.2 kJ g⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "X: 200 × 4.2 × 30.0 = 25.2 kJ; ÷ 1.5 g = 16.8 kJ g⁻¹. Y: 250 × 4.2 × 36.0 = 37.8 kJ; ÷ 2.0 g = 18.9 kJ g⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "619e40e0-bbad-45ba-a708-05abc8b8976a",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "Butane, C₄H₁₀, has a fuel value of 49.6 kJ g⁻¹. What is its heat of combustion? [Relative atomic mass: H = 1, C = 12]",
+      "choices": [
+        "+2877 kJ mol⁻¹",
+        "−694 kJ mol⁻¹",
+        "−2381 kJ mol⁻¹",
+        "−2877 kJ mol⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Molar mass of C₄H₁₀ = 48 + 10 = 58 g mol⁻¹. Heat of combustion = 49.6 × 58 = 2877 kJ mol⁻¹, with a negative sign because heat is released.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "619e40e0-bbad-45ba-a708-05abc8b8976a",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "A family buys a 14 kg cylinder of cooking gas with a fuel value of 50 kJ g⁻¹. They use 20 MJ of heat energy each day. For how many days does the cylinder last?",
+      "choices": [
+        "7 days",
+        "140 days",
+        "35 days",
+        "70 days"
+      ],
+      "answer": "C",
+      "explanation": "Total energy = 14 000 g × 50 kJ g⁻¹ = 700000 kJ = 700 MJ. Days = 700 ÷ 20 = 35.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "f294f29b-ff13-44b2-bc39-174ef7ca8b10",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "A boiler burns 30 kg of fuel P (fuel value 45 kJ g⁻¹) each day. Fuel P is replaced with fuel Q (fuel value 30 kJ g⁻¹). What mass of fuel Q gives the same heat energy each day?",
+      "choices": [
+        "60 kg",
+        "20 kg",
+        "45 kg",
+        "35 kg"
+      ],
+      "answer": "C",
+      "explanation": "Energy needed = 30 000 × 45 = 1350000 kJ. Mass of Q = 1350000 ÷ 30 = 45000 g = 45 kg.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "f2ad3810-9a7f-4909-82d0-7df5b27744f5",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "A disposable hand warmer contains iron powder that reacts with oxygen when the packet is opened. Why does it become warm?",
+      "choices": [
+        "The oxidation of iron is endothermic",
+        "The oxidation of iron is exothermic",
+        "Oxygen dissolves in the iron powder",
+        "Iron powder absorbs heat from the hand"
+      ],
+      "answer": "B",
+      "explanation": "Iron reacts with oxygen (rusting) and releases heat. The fine powder reacts fast enough for the heat to be felt.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "f294f29b-ff13-44b2-bc39-174ef7ca8b10",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "Hydrogen has a fuel value of 143 kJ g⁻¹ and kerosene 37 kJ g⁻¹. Why is liquid hydrogen chosen as a rocket fuel?",
+      "choices": [
+        "It releases much more energy for the same mass of fuel",
+        "It needs no oxygen to burn in space",
+        "It absorbs heat from the engine when it burns",
+        "It releases much less energy for the same mass of fuel"
+      ],
+      "answer": "A",
+      "explanation": "A rocket must carry its fuel, so a fuel that gives the most energy per gram keeps the load light.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "697d6260-a59d-4aa0-a37c-9aa18f3470e1",
+      "topic": "3.3 Application of Exothermic and Endothermic Reactions in Daily Life",
+      "question": "1.5 g of petrol (fuel value 34 kJ g⁻¹) is burnt to heat 500 cm³ of water. Only half of the heat released is absorbed by the water. [Specific heat capacity of water = 4.2 J g⁻¹ °C⁻¹; density of water = 1 g cm⁻³]\nWhat is the temperature rise of the water?",
+      "choices": [
+        "24.3 °C",
+        "6.1 °C",
+        "12.1 °C",
+        "16.2 °C"
+      ],
+      "answer": "C",
+      "explanation": "Heat released = 1.5 × 34 = 51 kJ. Heat absorbed by water = 25.5 kJ = 25500 J. θ = 25500 ÷ (500 × 4.2) = 12.1 °C.",
+      "diagram": false
     }
   ]
 }
