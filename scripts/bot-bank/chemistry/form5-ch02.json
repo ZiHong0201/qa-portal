@@ -2281,6 +2281,726 @@
       "answer": "B",
       "explanation": "The longest chain containing the double bond has 3 carbon atoms, the double bond starts at carbon 1 and a methyl group is on carbon 2.",
       "diagram": true
+    },
+    {
+      "id": "153",
+      "source": "b8291286-b1e3-4f9d-bece-ed48a94aedee",
+      "topic": "2.1 Types of Carbon Compounds",
+      "question": "Why is petroleum described as a non-renewable source of hydrocarbons?",
+      "choices": [
+        "It takes millions of years to form",
+        "It can only be used as a fuel",
+        "It cannot be stored for a long time",
+        "It is a mixture of many compounds"
+      ],
+      "answer": "A",
+      "explanation": "Petroleum forms from the remains of marine organisms over millions of years, so it is used up much faster than it can be replaced.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "b8291286-b1e3-4f9d-bece-ed48a94aedee",
+      "topic": "2.1 Types of Carbon Compounds",
+      "question": "A sample of crude oil is distilled in a laboratory. Four fractions are collected.\nP: 30–80 °C\nQ: 80–120 °C\nR: 120–160 °C\nS: 160–200 °C\nWhich fraction burns with the most soot?",
+      "choices": [
+        "P",
+        "S",
+        "Q",
+        "R"
+      ],
+      "answer": "B",
+      "explanation": "S has the highest boiling range, so it has the largest hydrocarbon molecules. Larger molecules burn less completely and give more soot.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "d8fa3e92-947e-409f-b8b7-08927a2d6091",
+      "topic": "2.1 Types of Carbon Compounds",
+      "question": "Dodecane is cracked as shown.\nC₁₂H₂₆ → C₈H₁₈ + 2C₂H₄\nWhat volume of ethene is produced from 0.1 mol of dodecane at room conditions? [1 mol of gas occupies 24 dm³ at room conditions]",
+      "choices": [
+        "7.2 dm³",
+        "2.4 dm³",
+        "1.2 dm³",
+        "4.8 dm³"
+      ],
+      "answer": "D",
+      "explanation": "1 mol of dodecane gives 2 mol of ethene, so 0.1 mol gives 0.2 mol. Volume = 0.2 × 24 = 4.8 dm³.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "d8fa3e92-947e-409f-b8b7-08927a2d6091",
+      "topic": "2.1 Types of Carbon Compounds",
+      "question": "Medicinal paraffin, a mixture of long-chain alkanes, does not react with bromine water. When its vapour is passed over a hot catalyst, the gas collected decolourises bromine water. What does this show?",
+      "choices": [
+        "The alkanes have been boiled but not changed chemically",
+        "The alkanes have been oxidised to form an alcohol",
+        "The alkanes have been cracked to form an alkene",
+        "The alkanes have been burnt to form carbon dioxide"
+      ],
+      "answer": "C",
+      "explanation": "Only an unsaturated hydrocarbon decolourises bromine water, so cracking has produced an alkene from the long-chain alkanes.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "b8291286-b1e3-4f9d-bece-ed48a94aedee",
+      "topic": "2.1 Types of Carbon Compounds",
+      "question": "The table compares the supply and demand of two petroleum fractions.\nPetrol: supply 20%, demand 32%\nFuel oil: supply 45%, demand 18%\nWhat is the best way for a refinery to meet the demand for petrol?",
+      "choices": [
+        "Burn the extra fuel oil to form petrol vapour",
+        "Crack part of the fuel oil into smaller molecules",
+        "Distil the petrol fraction for a second time",
+        "Mix part of the fuel oil directly with the petrol"
+      ],
+      "answer": "B",
+      "explanation": "Fuel oil is in surplus and has large molecules. Cracking breaks them into smaller molecules in the petrol range.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "135a169c-5fdc-4c78-8ec1-ff6d9feea330",
+      "topic": "2.2 Homologous Series",
+      "question": "What is the molecular formula of the sixth member of the alkene homologous series?",
+      "choices": [
+        "C₇H₁₄",
+        "C₇H₁₆",
+        "C₆H₁₂",
+        "C₆H₁₄"
+      ],
+      "answer": "A",
+      "explanation": "The first alkene is ethene, C₂H₄, so the sixth member has 7 carbon atoms. Using CₙH₂ₙ, the formula is C₇H₁₄.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "afee0471-d9da-4fd4-84dc-7114a01ca2e5",
+      "topic": "2.2 Homologous Series",
+      "question": "In which homologous series do all members have the same empirical formula?",
+      "choices": [
+        "Alkynes",
+        "Alkenes",
+        "Alcohols",
+        "Alkanes"
+      ],
+      "answer": "B",
+      "explanation": "Every alkene is CₙH₂ₙ, which simplifies to CH₂. The C : H ratio changes from member to member in the other three series.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "1bc0d3a5-ea1f-4e74-9c99-489c6618abcc",
+      "topic": "2.2 Homologous Series",
+      "question": "An alkane has a relative molecular mass of 86. What is the relative molecular mass of the next member of the series? [Relative atomic mass: H = 1, C = 12]",
+      "choices": [
+        "100",
+        "98",
+        "102",
+        "87"
+      ],
+      "answer": "A",
+      "explanation": "Successive members differ by CH₂, which has a relative mass of 12 + 2(1) = 14. So 86 + 14 = 100.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "fba1d875-774b-4bf6-9cd8-36303c30de57",
+      "topic": "2.2 Homologous Series",
+      "question": "The boiling points of some alcohols are:\nMethanol: 65 °C\nEthanol: 78 °C\nPropanol: ?\nButanol: 118 °C\nWhat is the most likely boiling point of propanol?",
+      "choices": [
+        "138 °C",
+        "78 °C",
+        "58 °C",
+        "97 °C"
+      ],
+      "answer": "D",
+      "explanation": "The boiling point rises gradually as the number of carbon atoms increases, so propanol must boil between 78 °C and 118 °C.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "fba1d875-774b-4bf6-9cd8-36303c30de57",
+      "topic": "2.2 Homologous Series",
+      "question": "Methanol, ethanol and propanol mix completely with water, but hexanol dissolves only slightly. What is the reason?",
+      "choices": [
+        "Hexanol ionises completely when it is added to water",
+        "The hydrocarbon part of the molecule is larger in hexanol",
+        "Hexanol molecules do not have a hydroxyl group",
+        "The hydroxyl group is larger in hexanol than in ethanol"
+      ],
+      "answer": "B",
+      "explanation": "The −OH group helps an alcohol dissolve. As the hydrocarbon chain gets longer, the molecule becomes less soluble in water.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "1bc0d3a5-ea1f-4e74-9c99-489c6618abcc",
+      "topic": "2.2 Homologous Series",
+      "question": "Hexane has a density of 0.66 g cm⁻³. It is shaken with water in a test tube and left to stand. What is observed?",
+      "choices": [
+        "One colourless solution forms",
+        "A white precipitate forms at the bottom",
+        "Two layers form, with hexane on top",
+        "Two layers form, with water on top"
+      ],
+      "answer": "C",
+      "explanation": "Alkanes are insoluble in water and hexane is less dense than water (1 g cm⁻³), so it floats as a separate upper layer.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "1bc0d3a5-ea1f-4e74-9c99-489c6618abcc",
+      "topic": "2.2 Homologous Series",
+      "question": "A hydrocarbon contains 80% carbon by mass and has a relative molecular mass of 30. What is its molecular formula? [Relative atomic mass: H = 1, C = 12]",
+      "choices": [
+        "CH₃",
+        "C₂H₆",
+        "C₃H₈",
+        "C₂H₄"
+      ],
+      "answer": "B",
+      "explanation": "C : H = 80/12 : 20/1 = 6.67 : 20 = 1 : 3, so the empirical formula is CH₃ (15). 30 ÷ 15 = 2, giving C₂H₆.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "00739dbd-def9-4324-bfc0-ef8c94552ee7",
+      "topic": "2.2 Homologous Series",
+      "question": "Why does pure ethanol not conduct electricity?",
+      "choices": [
+        "Its ions are held in fixed positions in a lattice",
+        "Its molecules are too heavy to move through the liquid",
+        "It consists of molecules and has no free-moving ions",
+        "It contains atoms of carbon, which is a non-metal"
+      ],
+      "answer": "C",
+      "explanation": "Ethanol is a covalent compound made of neutral molecules, so there are no free-moving ions to carry charge.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "8393c6c4-087f-407f-8eb8-913ce2064149",
+      "topic": "2.2 Homologous Series",
+      "question": "The general formula of carboxylic acids is CₙH₂ₙ₊₁COOH. What is the name of the acid when n = 3?",
+      "choices": [
+        "Pentanoic acid",
+        "Propanoic acid",
+        "Butanoic acid",
+        "Ethanoic acid"
+      ],
+      "answer": "C",
+      "explanation": "When n = 3 the acid is C₃H₇COOH. Counting the carbon in −COOH, it has 4 carbon atoms, so it is butanoic acid.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "afee0471-d9da-4fd4-84dc-7114a01ca2e5",
+      "topic": "2.2 Homologous Series",
+      "question": "The formulae of four compounds are:\nW: C₂H₄\nX: C₃H₈\nY: C₃H₇OH\nZ: C₂H₅COOH\nWhich statement is correct?",
+      "choices": [
+        "W and X belong to the same homologous series",
+        "Y and Z have the same number of carbon atoms",
+        "W and Z are both saturated hydrocarbons",
+        "X and Y have the same functional group"
+      ],
+      "answer": "B",
+      "explanation": "Y (C₃H₇OH) and Z (C₂H₅COOH) each have 3 carbon atoms. W is an alkene, X an alkane, Y an alcohol and Z a carboxylic acid.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "88bd6013-164c-41cd-8434-2483fcc542a8",
+      "topic": "2.2 Homologous Series",
+      "question": "How many covalent bonds are there in one molecule of propane, C₃H₈?",
+      "choices": [
+        "8",
+        "10",
+        "9",
+        "11"
+      ],
+      "answer": "B",
+      "explanation": "Propane has 8 C–H bonds and 2 C–C bonds, a total of 10 single covalent bonds.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "17dc6fd6-f58c-4a73-9d27-e320c75b7378",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Ethane, ethene and ethyne are burnt separately in air. Which order shows the flames from least sooty to most sooty? [Relative atomic mass: H = 1, C = 12]",
+      "choices": [
+        "Ethane, ethene, ethyne",
+        "Ethane, ethyne, ethene",
+        "Ethyne, ethene, ethane",
+        "Ethene, ethane, ethyne"
+      ],
+      "answer": "A",
+      "explanation": "The percentage of carbon by mass is 80.0% in C₂H₆, 85.7% in C₂H₄ and 92.3% in C₂H₂. A higher percentage of carbon gives a sootier flame.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "ad43fdc2-7c14-41b6-9bab-fc90f69fee6f",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "When 0.1 mol of a hydrocarbon burns completely, 0.4 mol of carbon dioxide and 0.4 mol of water are formed. What is the hydrocarbon?",
+      "choices": [
+        "C₂H₄",
+        "C₄H₈",
+        "C₄H₄",
+        "C₄H₁₀"
+      ],
+      "answer": "B",
+      "explanation": "1 mol gives 4 mol CO₂ (4 C atoms) and 4 mol H₂O (8 H atoms), so the formula is C₄H₈.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "ad43fdc2-7c14-41b6-9bab-fc90f69fee6f",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Ethanol burns completely in excess oxygen.\nC₂H₅OH + 3O₂ → 2CO₂ + 3H₂O\nHow many moles of oxygen react with 9.2 g of ethanol? [Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "0.2 mol",
+        "0.6 mol",
+        "0.4 mol",
+        "1.8 mol"
+      ],
+      "answer": "B",
+      "explanation": "Moles of ethanol = 9.2 ÷ 46 = 0.2 mol. Each mole needs 3 mol of O₂, so 0.2 × 3 = 0.6 mol.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "88bd6013-164c-41cd-8434-2483fcc542a8",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "A jar of methane and chlorine is left in sunlight until the green colour disappears. Damp blue litmus paper placed in the jar then turns red. Which substance causes this?",
+      "choices": [
+        "Unreacted methane",
+        "Tetrachloromethane",
+        "Hydrogen chloride",
+        "Chloromethane"
+      ],
+      "answer": "C",
+      "explanation": "Substitution forms hydrogen chloride gas, which dissolves in the water on the litmus paper to give an acid. The organic products are not acidic.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "bcd47370-0e8e-4c55-ab06-5b1555aef921",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Propene reacts with chlorine gas at room temperature. What is the name of the product?",
+      "choices": [
+        "1,3-dichloropropane",
+        "2-chloropropane",
+        "1,2-dichloropropane",
+        "1,1-dichloropropane"
+      ],
+      "answer": "C",
+      "explanation": "In the addition reaction, one chlorine atom joins each carbon atom of the double bond, which are carbon 1 and carbon 2.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "756918c2-c3ce-408a-8279-b4f233d229bf",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "What is the mass of 1,2-dibromoethane formed when 2.8 g of ethene reacts completely with bromine? [Relative atomic mass: H = 1, C = 12, Br = 80]",
+      "choices": [
+        "16.0 g",
+        "10.8 g",
+        "37.6 g",
+        "18.8 g"
+      ],
+      "answer": "D",
+      "explanation": "C₂H₄ + Br₂ → C₂H₄Br₂. Moles of ethene = 2.8 ÷ 28 = 0.1 mol. Mass of product = 0.1 × 188 = 18.8 g.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "f4438004-e14f-4d2a-b995-6d43f1729bad",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Four unlabelled bottles contain hexane, hexene, ethanol and ethanoic acid. Sodium carbonate is used to identify one liquid and bromine water is used to identify another. Which test tells the remaining two liquids apart?",
+      "choices": [
+        "Add limewater; only one of them turns it chalky",
+        "Add water; only one of them mixes with it",
+        "Add litmus paper; only one of them turns it red",
+        "Add copper; only one of them releases a gas"
+      ],
+      "answer": "B",
+      "explanation": "Sodium carbonate identifies ethanoic acid and bromine water identifies hexene. Of hexane and ethanol, only ethanol mixes with water.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "932072dc-4948-45fc-b406-c4fd93ee62f8",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "In a fermentation experiment, the end of the delivery tube is kept under limewater so that air cannot enter the flask. Why must air be kept out?",
+      "choices": [
+        "Glucose burns easily when it is mixed with air",
+        "Nitrogen in the air kills the yeast in the flask",
+        "Air turns carbon dioxide into carbon monoxide",
+        "Yeast produces ethanol only when oxygen is absent"
+      ],
+      "answer": "D",
+      "explanation": "Fermentation takes place without oxygen. If air enters, less ethanol is formed and the ethanol may be oxidised to ethanoic acid.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "932072dc-4948-45fc-b406-c4fd93ee62f8",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Ethanol boils at 78 °C and water at 100 °C. Which method is used to obtain ethanol from a fermented mixture after it has been filtered?",
+      "choices": [
+        "Crystallisation",
+        "Evaporation to dryness",
+        "Precipitation",
+        "Fractional distillation"
+      ],
+      "answer": "D",
+      "explanation": "Ethanol and water mix completely but have different boiling points, so ethanol distils over first at about 78 °C.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "932072dc-4948-45fc-b406-c4fd93ee62f8",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Two flasks contain equal volumes of glucose solution. Fresh yeast is added to flask P and boiled, cooled yeast is added to flask Q. After two days, bubbles are seen only in flask P. What explains the result for flask Q?",
+      "choices": [
+        "The ethanol in Q was changed back to glucose",
+        "Boiling removed the glucose from the flask",
+        "The carbon dioxide in Q turned into a liquid",
+        "Boiling destroyed the enzyme in the yeast"
+      ],
+      "answer": "D",
+      "explanation": "Fermentation is catalysed by zymase in yeast. Boiling destroys this enzyme, so no ethanol or carbon dioxide is formed in Q.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "932072dc-4948-45fc-b406-c4fd93ee62f8",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Ethanol made from sugar cane is mixed with petrol as a fuel for cars. What is an advantage of the ethanol?",
+      "choices": [
+        "It comes from a renewable source",
+        "It burns without using any oxygen",
+        "It does not catch fire easily",
+        "It does not form carbon dioxide"
+      ],
+      "answer": "A",
+      "explanation": "Sugar cane can be replanted, so this ethanol is renewable. Ethanol is flammable and still needs oxygen and forms carbon dioxide when it burns.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "08da348c-5ba7-4062-ad51-52fec6a41d56",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Ethanol is heated with excess concentrated sulphuric acid at 180 °C. The gas produced decolourises bromine water. What is the role of the acid?",
+      "choices": [
+        "It removes water from ethanol",
+        "It adds hydrogen to ethanol",
+        "It adds oxygen to ethanol",
+        "It neutralises the ethanol"
+      ],
+      "answer": "A",
+      "explanation": "Concentrated sulphuric acid is a dehydrating agent. It removes a water molecule from ethanol: C₂H₅OH → C₂H₄ + H₂O.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "08da348c-5ba7-4062-ad51-52fec6a41d56",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Which alcohol can form both but-1-ene and but-2-ene when it is dehydrated?",
+      "choices": [
+        "Propan-2-ol",
+        "2-methylpropan-2-ol",
+        "Butan-2-ol",
+        "Butan-1-ol"
+      ],
+      "answer": "C",
+      "explanation": "In butan-2-ol the −OH is on carbon 2, so the double bond can form between carbons 1 and 2 or between carbons 2 and 3.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "4bfb7ae0-630b-407a-8aa6-abe7c8c1f3e7",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The pH of 0.1 mol dm⁻³ hydrochloric acid is 1, but the pH of 0.1 mol dm⁻³ ethanoic acid is about 3. Why is the pH of ethanoic acid higher?",
+      "choices": [
+        "It forms hydroxide ions in water",
+        "It has a smaller molecule than HCl",
+        "It ionises only partially in water",
+        "It does not contain hydrogen atoms"
+      ],
+      "answer": "C",
+      "explanation": "Ethanoic acid is a weak acid. Only some of its molecules ionise, so the concentration of H⁺ ions is lower and the pH is higher.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "4bfb7ae0-630b-407a-8aa6-abe7c8c1f3e7",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Copper(II) oxide powder is warmed with ethanoic acid. What is observed?",
+      "choices": [
+        "The black powder stays unchanged in a colourless liquid",
+        "The blue powder dissolves to form a colourless solution",
+        "The black powder dissolves to form a blue solution",
+        "The black powder turns brown and a gas is released"
+      ],
+      "answer": "C",
+      "explanation": "Ethanoic acid reacts with the basic oxide to form copper(II) ethanoate, which is blue in solution, and water.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "4bfb7ae0-630b-407a-8aa6-abe7c8c1f3e7",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "20.0 cm³ of ethanoic acid exactly neutralises 25.0 cm³ of 0.2 mol dm⁻³ sodium hydroxide solution. What is the concentration of the acid?",
+      "choices": [
+        "0.16 mol dm⁻³",
+        "0.50 mol dm⁻³",
+        "0.25 mol dm⁻³",
+        "0.20 mol dm⁻³"
+      ],
+      "answer": "C",
+      "explanation": "CH₃COOH and NaOH react in the ratio 1 : 1. Moles = 0.2 × 25/1000 = 0.005 mol, so concentration = 0.005 ÷ 0.020 = 0.25 mol dm⁻³.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "4bfb7ae0-630b-407a-8aa6-abe7c8c1f3e7",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Propanoic acid reacts with magnesium oxide. What is the formula of the salt formed?",
+      "choices": [
+        "(C₃H₇COO)₂Mg",
+        "C₂H₅COOMg₂",
+        "C₂H₅COOMg",
+        "(C₂H₅COO)₂Mg"
+      ],
+      "answer": "D",
+      "explanation": "The propanoate ion is C₂H₅COO⁻ and the magnesium ion is Mg²⁺, so two propanoate ions are needed for each magnesium ion.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "5a752992-ef4f-4003-a77d-1445cd7d0e9b",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "A mixture of ethanol, ethanoic acid and concentrated sulphuric acid is heated to prepare an ester. Why should a water bath be used instead of a naked flame?",
+      "choices": [
+        "The ester forms only below 0 °C",
+        "Ethanol vapour catches fire easily",
+        "The acid catalyst freezes in a flame",
+        "Ethanoic acid does not absorb heat"
+      ],
+      "answer": "B",
+      "explanation": "Ethanol is volatile and flammable, so heating it with a naked flame is a fire hazard.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "0e7426dd-3cea-424c-9f84-d41d7f08d11c",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "An ester has the molecular formula C₄H₈O₂. It is made from a carboxylic acid with two carbon atoms per molecule. Which alcohol is used?",
+      "choices": [
+        "Ethanol",
+        "Butanol",
+        "Propanol",
+        "Methanol"
+      ],
+      "answer": "A",
+      "explanation": "The ester has 4 carbon atoms and 2 come from the acid, so 2 come from the alcohol. The ester is ethyl ethanoate.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "932072dc-4948-45fc-b406-c4fd93ee62f8",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Which sequence of processes can be used to obtain ethene from glucose?",
+      "choices": [
+        "Fermentation, then hydration",
+        "Fermentation, then dehydration",
+        "Oxidation, then esterification",
+        "Hydrogenation, then cracking"
+      ],
+      "answer": "B",
+      "explanation": "Fermentation changes glucose into ethanol, and dehydration then removes water from ethanol to form ethene.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "4bfb7ae0-630b-407a-8aa6-abe7c8c1f3e7",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "Vinegar is used to remove the hard white layer of calcium carbonate inside an electric kettle. Why does this work?",
+      "choices": [
+        "The alcohol in vinegar dissolves it without any reaction",
+        "The alkali in vinegar neutralises it to form an insoluble salt",
+        "The ester in vinegar melts it at a low temperature",
+        "The acid in vinegar reacts with it to form a soluble salt"
+      ],
+      "answer": "D",
+      "explanation": "Ethanoic acid in vinegar reacts with calcium carbonate to form soluble calcium ethanoate, carbon dioxide and water.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "5850536b-fe6a-41b2-97c4-5adf9d22a1f3",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows the structural formula of a carbon compound.\n\nThe compound reacts with bromine. What is the name of the product?",
+      "choices": [
+        "2,2-dibromo-3-methylbutane",
+        "1,4-dibromo-2-methylbutane",
+        "2,3-dibromo-2-methylbutane",
+        "1,2-dibromo-2-methylbutane"
+      ],
+      "answer": "C",
+      "explanation": "The compound is 2-methylbut-2-ene. One bromine atom adds to each carbon of the double bond, which are carbon 2 and carbon 3.",
+      "diagram": true
+    },
+    {
+      "id": "191",
+      "source": "d1cc48f6-d280-4d50-9eb5-c95b861aa6c2",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows the structural formula of a hydrocarbon.\n\nHow many moles of oxygen are needed to burn 1 mol of this hydrocarbon completely?",
+      "choices": [
+        "6 mol",
+        "12 mol",
+        "8 mol",
+        "4 mol"
+      ],
+      "answer": "A",
+      "explanation": "The hydrocarbon is C₄H₈. C₄H₈ + 6O₂ → 4CO₂ + 4H₂O, so 6 mol of oxygen are needed.",
+      "diagram": true
+    },
+    {
+      "id": "192",
+      "source": "43a725f7-47ef-42ae-bb6d-0d357e21693f",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The diagram shows the structural formula of an organic compound.\n\nWhich compound is an isomer of it?",
+      "choices": [
+        "Pent-2-ene",
+        "But-2-ene",
+        "2-methylbutane",
+        "2-methylpent-1-ene"
+      ],
+      "answer": "A",
+      "explanation": "The compound is 2-methylbut-1-ene, C₅H₁₀. Pent-2-ene is also C₅H₁₀ but has a straight chain.",
+      "diagram": true
+    },
+    {
+      "id": "193",
+      "source": "843f5ce5-701e-40e3-b09a-a676dc2eb669",
+      "topic": "2.3 Chemical Properties and Interconversion of Compounds between Homologous Series",
+      "question": "The diagram shows the structural formula of ester Y.\n\nHow many moles of carbon dioxide are formed when 1 mol of ester Y burns completely?",
+      "choices": [
+        "12 mol",
+        "3 mol",
+        "6 mol",
+        "5 mol"
+      ],
+      "answer": "C",
+      "explanation": "Ester Y has 6 carbon atoms per molecule (3 from the acid and 3 from the alcohol), so 1 mol gives 6 mol of CO₂.",
+      "diagram": true
+    },
+    {
+      "id": "194",
+      "source": "50eb79c1-0c2f-4142-a57b-70ac0c90c42c",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "What is the IUPAC name of CH≡CCH(CH₃)CH₃?",
+      "choices": [
+        "2-methylbut-3-yne",
+        "3-methylbut-1-ene",
+        "2-methylbut-1-yne",
+        "3-methylbut-1-yne"
+      ],
+      "answer": "D",
+      "explanation": "The longest chain has 4 carbon atoms. Numbering from the end nearer the triple bond puts the triple bond at carbon 1 and the methyl group at carbon 3.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "55220d85-dc81-43ae-98d1-411787278059",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "A student names the compound CH₃CH₂CH(C₂H₅)CH₃ as 2-ethylbutane. What is its correct IUPAC name?",
+      "choices": [
+        "2-methylpentane",
+        "2,3-dimethylbutane",
+        "3-ethylbutane",
+        "3-methylpentane"
+      ],
+      "answer": "D",
+      "explanation": "The longest chain goes through the ethyl group and has 5 carbon atoms, with a methyl group on carbon 3.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "404b5c99-fcf1-4e8d-a944-35f9ae6b9055",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "How many structural isomers does the alkane C₆H₁₄ have?",
+      "choices": [
+        "5",
+        "6",
+        "3",
+        "4"
+      ],
+      "answer": "A",
+      "explanation": "The isomers are hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane and 2,3-dimethylbutane.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "404b5c99-fcf1-4e8d-a944-35f9ae6b9055",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "Which compound is not an isomer of hexane?",
+      "choices": [
+        "2-methylpentane",
+        "2,3-dimethylbutane",
+        "2,2-dimethylbutane",
+        "2,2-dimethylpentane"
+      ],
+      "answer": "D",
+      "explanation": "2,2-dimethylpentane has 5 + 2 = 7 carbon atoms, C₇H₁₆. The other three have the same molecular formula as hexane, C₆H₁₄.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "404b5c99-fcf1-4e8d-a944-35f9ae6b9055",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "The boiling points of three isomers of C₅H₁₂ are:\nPentane: 36 °C\n2-methylbutane: 28 °C\n2,2-dimethylpropane: 10 °C\nWhat can be concluded?",
+      "choices": [
+        "A higher molecular mass gives a lower boiling point",
+        "Isomers with the same formula have equal boiling points",
+        "More branches give a higher boiling point",
+        "More branches give a lower boiling point"
+      ],
+      "answer": "D",
+      "explanation": "The isomers have the same molecular mass. Branched molecules are more compact and attract one another less strongly, so less heat is needed to separate them.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "d1cc48f6-d280-4d50-9eb5-c95b861aa6c2",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "An alkene with the molecular formula C₄H₈ reacts with bromine to form 1,2-dibromobutane. What is the alkene?",
+      "choices": [
+        "But-2-ene",
+        "2-methylpropene",
+        "But-1-ene",
+        "Buta-1,3-diene"
+      ],
+      "answer": "C",
+      "explanation": "The bromine atoms join the two carbon atoms of the double bond. They are on carbons 1 and 2 of a straight chain, so the alkene is but-1-ene.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "50eb79c1-0c2f-4142-a57b-70ac0c90c42c",
+      "topic": "2.4 Isomers and Naming Based on IUPAC Nomenclature",
+      "question": "Which structural formula represents hex-3-ene?",
+      "choices": [
+        "CH₃CH₂CH=CHCH₂CH₃",
+        "CH₂=CHCH₂CH₂CH₂CH₃",
+        "CH₃CH=CHCH₂CH₂CH₃",
+        "CH₃CH₂CH=CHCH₂CH₂CH₃"
+      ],
+      "answer": "A",
+      "explanation": "Hex-3-ene has 6 carbon atoms with the double bond starting at carbon 3.",
+      "diagram": false
     }
   ]
 }
