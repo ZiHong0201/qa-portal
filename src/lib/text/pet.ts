@@ -70,11 +70,11 @@ export const petText = {
   growthTotal: (n: number) => `${n} correct answer${n === 1 ? "" : "s"}`,
   todayGoal: "Today",
   todayOf: (n: number, goal: number) => `${Math.min(n, goal)} / ${goal} correct`,
-  goalDone: "Fed for today",
+  goalDone: "Goal met",
   streak: "Streak",
   streakDays: (n: number) => `${n} day${n === 1 ? "" : "s"}`,
   capReached: "That's all the growing it can do today - the rest still earns you marks.",
-  howItWorks: "Each correct answer is 1 growth, up to 30 a day. Getting 5 right in a day feeds it.",
+  howItWorks: "Each correct answer is 1 growth, up to 30 a day. Getting 5 right in a day keeps your streak.",
   practise: "Practise a set",
 
   moods: {
@@ -138,7 +138,7 @@ export const petText = {
     health: ["Rusty", "Tired", "Okay", "Good", "Great"],
     mood: ["Sleepy", "Sleepy", "Waiting", "Content", "Happy"],
   } satisfies Record<Status, readonly string[]>,
-  statusHow: "Right answers and snacks fill it up. Practising often keeps it healthy.",
+  statusHow: "Hunger drops a block every 4 hours. Right answers and snacks fill it up, and practising often keeps it healthy.",
   clothesKinds: {
     hats: "Hats",
     tops: "Tops",

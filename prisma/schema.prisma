@@ -808,6 +808,9 @@ model StudyPet {
 
   // The last day it was given a snack: it is happy for the rest of that day.
   treatDay String?
+  // When hunger runs down to its last block, in minutes since 1970: see feed()
+  // in src/lib/study-pet.ts. Null is hungry now.
+  hungryAt Int?
 
   // The animal in the egg, a key of SPECIES in src/lib/study-pet.ts. Null
   // means the element's first, as for every pet from before there were more.

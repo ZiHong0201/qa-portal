@@ -5,7 +5,7 @@ import { dayKey } from "@/lib/check-in";
 import { getPetRow } from "@/lib/study-pet.server";
 import { getStudentNav } from "@/lib/points";
 import { getPetCollection, getPetPricing, getPetThings } from "@/lib/pet-house.server";
-import { PET_ITEMS, SNACKS_A_DAY, petPrice, type PetItem, type PetPrice } from "@/lib/pet-house";
+import { PET_ITEMS, petPrice, type PetItem, type PetPrice } from "@/lib/pet-house";
 import {
   DAILY_GOAL,
   DAILY_GROWTH_CAP,
@@ -141,7 +141,7 @@ export default async function PetPage({ searchParams }: { searchParams: Promise<
         prices={prices}
         owned={things.owned}
         snacksLeft={things.snacksLeft}
-        status={statusOf(row, today, SNACKS_A_DAY - things.snacksLeft)}
+        status={statusOf(row, today)}
         justHatched={!shown && justNow(row.hatchedAt)}
         justEvolved={!shown && justNow(row.evolvedAt)}
         evolveAt={collecting ? evolveAt : null}

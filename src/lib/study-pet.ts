@@ -132,20 +132,38 @@ export const STATUSES = ["hunger", "health", "mood"] as const;
 export type Status = (typeof STATUSES)[number];
 export const STATUS_FULL = 5;
 
+/** Hunger loses a block this often, so a full pet wants feeding twice a day. */
+export const HUNGER_BLOCK_MINUTES = 4 * 60;
+/** From full down to the last block, which it never loses. */
+export const HUNGER_FULL_MINUTES = (STATUS_FULL - 1) * HUNGER_BLOCK_MINUTES;
+export const SNACK_BLOCKS = 2;
+
+export const toMinutes = (at: Date) => Math.floor(at.getTime() / 60_000);
+
+/** The new hungryAt after eating: that many blocks more, up to full. */
+export function feed(hungryAt: number | null, blocks: number, now: Date): number {
+  const minute = toMinutes(now);
+  return Math.min(minute + HUNGER_FULL_MINUTES, Math.max(hungryAt ?? 0, minute) + blocks * HUNGER_BLOCK_MINUTES);
+}
+
 const MOOD_LEVEL: Record<Mood, number> = { happy: 5, back: 5, content: 4, waiting: 3, asleep: 2 };
 
 /**
- * The status bars, worked out from what is already stored. Hunger fills with
- * today's right answers, two blocks to a snack; health is full while the
+ * The status bars, worked out from what is already stored. Hunger fills a block
+ * to a right answer, two to a snack, and empties by the clock; health is full while the
  * student practises and slips a block for each further day away; mood is
  * moodOf. None goes below one block and nothing comes of a low one, for the
  * reason moodOf gives: one good day puts it all right.
  */
-export function statusOf(pet: PetDays, today: string, snacksToday: number): Record<Status, number> {
+export function statusOf(
+  pet: PetDays & { hungryAt: number | null },
+  today: string,
+  now: Date = new Date()
+): Record<Status, number> {
   const away = pet.studyDay ? daysBetween(pet.studyDay, today) : STATUS_FULL;
   const level = (n: number) => Math.min(STATUS_FULL, Math.max(1, n));
   return {
-    hunger: level(countToday(pet, today) + 2 * snacksToday),
+    hunger: level(1 + Math.ceil(((pet.hungryAt ?? 0) - toMinutes(now)) / HUNGER_BLOCK_MINUTES)),
     health: level(STATUS_FULL + 1 - away),
     mood: MOOD_LEVEL[moodOf(pet, today)],
   };

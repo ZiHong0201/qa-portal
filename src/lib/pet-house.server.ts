@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { PET_COLLECTION_KEY, parsePetCollection, type PetCollection } from "@/lib/pet-collection";
 import { dayKey } from "@/lib/check-in";
 import { getStudentBalance } from "@/lib/points";
+import { SNACK_BLOCKS, feed } from "@/lib/study-pet";
 import {
   FOODS,
   PET_ITEMS_KEY,
@@ -101,7 +102,7 @@ export async function buyForPet(
 
   try {
     await prisma.$transaction(async (tx) => {
-      const row = await tx.studyPet.findUnique({ where: { ownerId: studentId }, select: { name: true, shownId: true } });
+      const row = await tx.studyPet.findUnique({ where: { ownerId: studentId }, select: { name: true, shownId: true, hungryAt: true } });
       // The one in the room, which is what gets fed, dressed and renamed.
       const shown = row?.shownId
         ? await tx.collectedPet.findFirst({ where: { id: row.shownId, ownerId: studentId }, select: { id: true, name: true } })
@@ -115,7 +116,10 @@ export async function buyForPet(
       if (food) {
         const eaten = await tx.petPurchase.count({ where: { studentId, item: { in: [...FOODS] }, day: today } });
         if (eaten > SNACKS_A_DAY) throw new PetRefused("full");
-        await tx.studyPet.update({ where: { ownerId: studentId }, data: { treatDay: today } });
+        await tx.studyPet.update({
+          where: { ownerId: studentId },
+          data: { treatDay: today, hungryAt: feed(row!.hungryAt, SNACK_BLOCKS, new Date()) },
+        });
       } else if (item === "rename") {
         if (newName === name) throw new PetRefused("sameName");
         if (shown) await tx.collectedPet.update({ where: { id: shown.id }, data: { name: newName! } });

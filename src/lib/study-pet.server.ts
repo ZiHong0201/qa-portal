@@ -1,7 +1,15 @@
 import { randomUUID } from "crypto";
 import { prisma } from "@/lib/prisma";
 import { dayKey, previousDayKey } from "@/lib/check-in";
-import { DAILY_GOAL, DAILY_GROWTH_CAP, type PetRow } from "@/lib/study-pet";
+import {
+  DAILY_GOAL,
+  DAILY_GROWTH_CAP,
+  HUNGER_BLOCK_MINUTES,
+  HUNGER_FULL_MINUTES,
+  feed,
+  toMinutes,
+  type PetRow,
+} from "@/lib/study-pet";
 
 // About one pet in twenty hatches in its element's rare colours.
 const RARE_ODDS = 20;
@@ -20,6 +28,7 @@ const RARE_ODDS = 20;
 export async function recordCorrectAnswer(studentId: string, now: Date = new Date()) {
   const today = dayKey(now);
   const yesterday = previousDayKey(today);
+  const minute = toMinutes(now);
   // The count this answer brings today to. Used three times below, each with
   // its own bound parameter for today.
   const newCount = `(CASE WHEN "studyDay" = ? THEN "todayCount" + 1 ELSE 1 END)`;
@@ -27,8 +36,8 @@ export async function recordCorrectAnswer(studentId: string, now: Date = new Dat
   // The first answer of all: one growth, one answer today. DAILY_GOAL is
   // above one, so it cannot have met the goal yet.
   await prisma.$executeRawUnsafe(
-    `INSERT INTO "StudyPet" ("id", "ownerId", "rare", "growth", "studyDay", "todayCount")
-     VALUES (?, ?, (abs(random()) % ${RARE_ODDS} = 0), 1, ?, 1)
+    `INSERT INTO "StudyPet" ("id", "ownerId", "rare", "growth", "studyDay", "todayCount", "hungryAt")
+     VALUES (?, ?, (abs(random()) % ${RARE_ODDS} = 0), 1, ?, 1, ?)
      ON CONFLICT ("ownerId") DO UPDATE SET
        "growth" = "growth" + CASE WHEN "studyDay" = ? AND "todayCount" >= ${DAILY_GROWTH_CAP} THEN 0 ELSE 1 END,
        "prevStudyDay" = CASE WHEN "studyDay" = ? THEN "prevStudyDay" ELSE "studyDay" END,
@@ -36,17 +45,22 @@ export async function recordCorrectAnswer(studentId: string, now: Date = new Dat
                        THEN CASE WHEN "goalDay" = ? THEN "streak" + 1 ELSE 1 END
                        ELSE "streak" END,
        "goalDay" = CASE WHEN ${newCount} = ${DAILY_GOAL} THEN ? ELSE "goalDay" END,
+       -- feed() in study-pet.ts, one block.
+       "hungryAt" = MIN(? + ${HUNGER_FULL_MINUTES}, MAX(COALESCE("hungryAt", 0), ?) + ${HUNGER_BLOCK_MINUTES}),
        "todayCount" = ${newCount},
        "studyDay" = ?`,
     randomUUID(),
     studentId,
     today, // VALUES studyDay
+    feed(null, 1, now), // VALUES hungryAt
     today, // growth
     today, // prevStudyDay
     today, // streak: newCount
     yesterday, // streak: was yesterday a goal day?
     today, // goalDay: newCount
     today, // goalDay: set to today
+    minute, // hungryAt: full from now
+    minute, // hungryAt: hungry until now
     today, // todayCount: newCount
     today // studyDay
   );
@@ -66,12 +80,14 @@ export const PET_ROW_SELECT = {
   goalDay: true,
   streak: true,
   treatDay: true,
+  hungryAt: true,
 } as const;
 
 type StoredPet = PetRow & {
   evolvedAt: Date | null;
   hatchedAt: Date | null;
   shownId: string | null;
+  hungryAt: number | null;
   /** The evolved pets that came before it, oldest first. */
   collected: { id: string; species: string; name: string; rare: boolean }[];
 };
