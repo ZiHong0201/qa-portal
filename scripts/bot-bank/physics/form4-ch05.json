@@ -2146,6 +2146,861 @@
       "answer": "C",
       "explanation": "Warm objects give out infrared radiation, and a hotter body gives out more. The camera detects this infrared.",
       "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "31f84a45-4d36-4f70-908b-a3f808d568db",
+      "topic": "5.1 Fundamentals of Waves",
+      "question": "The diagram shows a wave moving along a slinky spring to the right.\n\nWhat happens to coil H when the wave reaches it?",
+      "choices": [
+        "It stays still the whole time",
+        "It moves to the left, against the wave",
+        "It moves up and down, then returns to its position",
+        "It moves to the right together with the wave"
+      ],
+      "answer": "C",
+      "explanation": "The wave carries energy along the spring. Each coil only vibrates about its own equilibrium position as the wave passes.",
+      "diagram": true
+    },
+    {
+      "id": "146",
+      "source": "cmtvagks500mrz0wk9e04qyw6",
+      "topic": "5.1 Fundamentals of Waves",
+      "question": "Consider these waves:\n\nI. Sound wave\nII. Radio wave\nIII. Water wave\nIV. Light wave\n\nWhich are mechanical waves?",
+      "choices": [
+        "I and III only",
+        "III and IV only",
+        "I and II only",
+        "II and IV only"
+      ],
+      "answer": "A",
+      "explanation": "Mechanical waves need a medium to travel. Sound and water waves do; radio waves and light are electromagnetic waves.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "d024c67b-d685-4550-a0d6-3f9d79ca2192",
+      "topic": "5.1 Fundamentals of Waves",
+      "question": "A transverse wave travels along a rope at a frequency of 5 Hz. The horizontal distance between a crest and the next trough is 0.4 m.\n\nWhat is the speed of the wave?",
+      "choices": [
+        "4.0 m s⁻¹",
+        "2.0 m s⁻¹",
+        "12.5 m s⁻¹",
+        "8.0 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Crest to next trough is half a wavelength, so λ = 0.8 m. v = fλ = 5 × 0.8 = 4.0 m s⁻¹.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "51b2dd00-3f22-42a3-815e-766721bfb11d",
+      "topic": "5.1 Fundamentals of Waves",
+      "question": "Waves P and Q travel at the same speed. The wavelength of P is 6 cm and the wavelength of Q is 2 cm. The frequency of P is 5 Hz.\n\nWhat is the frequency of Q?",
+      "choices": [
+        "15 Hz",
+        "30 Hz",
+        "1.7 Hz",
+        "5 Hz"
+      ],
+      "answer": "A",
+      "explanation": "v = fλ = 5 × 6 = 30 cm s⁻¹. For Q, f = 30 ÷ 2 = 15 Hz.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "89fd6a81-409c-45d5-a346-6ff929b4cf0c",
+      "topic": "5.1 Fundamentals of Waves",
+      "question": "What is the amplitude of a wave?",
+      "choices": [
+        "The horizontal distance between two crests",
+        "The vertical distance between a crest and a trough",
+        "The maximum displacement from the equilibrium position",
+        "The number of oscillations made in one second"
+      ],
+      "answer": "C",
+      "explanation": "Amplitude is measured from the equilibrium position. The vertical distance from crest to trough is twice the amplitude.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "c25758b0-b826-486d-b5f7-0e946afa9f80",
+      "topic": "5.1 Fundamentals of Waves",
+      "question": "A sound wave travels in air at 340 m s⁻¹. The distance between the centre of a compression and the centre of the next rarefaction is 0.5 m.\n\nWhat is the frequency of the sound?",
+      "choices": [
+        "680 Hz",
+        "340 Hz",
+        "1360 Hz",
+        "170 Hz"
+      ],
+      "answer": "B",
+      "explanation": "A compression to the next rarefaction is half a wavelength, so λ = 1.0 m. f = v ÷ λ = 340 ÷ 1.0 = 340 Hz.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "d572e9d9-344b-40e2-aa14-5c7b756854c0",
+      "topic": "5.2 Damping and Resonance",
+      "question": "The diagram shows two identical tuning forks, X and Y, near each other. Fork X is struck and fork Y begins to vibrate, although nothing touches it.\n\nHow does the energy get from X to Y?",
+      "choices": [
+        "Through the light reflected between them",
+        "Through the vibration of the air between them",
+        "Through air that is blown from X to Y",
+        "Through the flow of heat between them"
+      ],
+      "answer": "B",
+      "explanation": "Fork X sends out sound waves. The vibrating air forces Y to oscillate at its natural frequency.",
+      "diagram": true
+    },
+    {
+      "id": "152",
+      "source": "d572e9d9-344b-40e2-aa14-5c7b756854c0",
+      "topic": "5.2 Damping and Resonance",
+      "question": "The diagram shows two identical tuning forks, X and Y, near each other. Fork Y is replaced with a fork of a different natural frequency, and X is struck again.\n\nWhat happens to the new fork?",
+      "choices": [
+        "It takes on the same natural frequency as X",
+        "It makes fork X vibrate more strongly",
+        "It vibrates with a very small amplitude",
+        "It vibrates with a very large amplitude"
+      ],
+      "answer": "C",
+      "explanation": "Resonance, with a large amplitude, happens only when the forcing frequency is equal to the natural frequency of the fork.",
+      "diagram": true
+    },
+    {
+      "id": "153",
+      "source": "33c74f54-50b9-4e6c-ae7f-38fe94d1e071",
+      "topic": "5.2 Damping and Resonance",
+      "question": "The diagram shows a suspension bridge that collapsed in a strong wind because of resonance.\n\nHow can engineers stop this from happening to a new bridge?",
+      "choices": [
+        "Reduce the damping so that the bridge can swing freely in the wind",
+        "Change the design so that its natural frequency equals that of the wind's force",
+        "Change the design so that its natural frequency differs from that of the wind's force",
+        "Paint the bridge so that it absorbs less energy from the wind"
+      ],
+      "answer": "C",
+      "explanation": "Resonance happens when the external force has the same frequency as the natural frequency. Making these different, and adding damping, keeps the amplitude small.",
+      "diagram": true
+    },
+    {
+      "id": "154",
+      "source": "9484c89a-bc8f-4faa-8ea9-c8f526c7ee71",
+      "topic": "5.2 Damping and Resonance",
+      "question": "The diagram shows the displacement-time graph of a pendulum that experiences damping. A large sheet of card is then fixed to the pendulum bob and the pendulum is set swinging again from the same height.\n\nHow does the graph change?",
+      "choices": [
+        "The dotted lines come together sooner",
+        "The first peak becomes much higher",
+        "The dotted lines come together later",
+        "The dotted lines become parallel"
+      ],
+      "answer": "A",
+      "explanation": "The card increases air resistance, so energy is lost faster and the amplitude falls to zero sooner.",
+      "diagram": true
+    },
+    {
+      "id": "155",
+      "source": "33c74f54-50b9-4e6c-ae7f-38fe94d1e071",
+      "topic": "5.2 Damping and Resonance",
+      "question": "The natural frequencies of four buildings are:\n\nBuilding W: 0.4 Hz\nBuilding X: 1.2 Hz\nBuilding Y: 2.0 Hz\nBuilding Z: 3.5 Hz\n\nAn earthquake shakes the ground at 1.2 Hz. Which building is likely to vibrate with the largest amplitude?",
+      "choices": [
+        "Building Z",
+        "Building Y",
+        "Building X",
+        "Building W"
+      ],
+      "answer": "C",
+      "explanation": "The frequency of the ground is equal to the natural frequency of building X, so resonance occurs in X.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "9484c89a-bc8f-4faa-8ea9-c8f526c7ee71",
+      "topic": "5.2 Damping and Resonance",
+      "question": "The amplitude of a damped pendulum is measured every 20 s:\n\nTime (s): 0, 20, 40, 60\nAmplitude (cm): 16, 8, 4, 2\n\nIf the pattern continues, what is the amplitude at 80 s?",
+      "choices": [
+        "4 cm",
+        "0 cm",
+        "1 cm",
+        "1.5 cm"
+      ],
+      "answer": "C",
+      "explanation": "The amplitude halves every 20 s, so after another 20 s it is 2 ÷ 2 = 1 cm.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "cmtvag6kp00juz0wkk3fo9iz6",
+      "topic": "5.2 Damping and Resonance",
+      "question": "The diagram shows a tuning fork held above a resonance tube. A loud sound is heard. The tuning fork is replaced with one of a different frequency and the sound becomes soft.\n\nWhat should be done to hear a loud sound again?",
+      "choices": [
+        "Move the retort stand to another place",
+        "Use a beaker of cold water instead",
+        "Change the length of the air column",
+        "Hold the tuning fork further away"
+      ],
+      "answer": "C",
+      "explanation": "The natural frequency of the air column depends on its length. Raising or lowering the tube can make it match the new fork.",
+      "diagram": true
+    },
+    {
+      "id": "158",
+      "source": "dfba4941-817f-4f3f-9481-f5a84068776f",
+      "topic": "5.2 Damping and Resonance",
+      "question": "Which is a harmful effect of resonance?",
+      "choices": [
+        "A radio picks up the programme of one station",
+        "A gentle push keeps a playground swing moving",
+        "A flute produces a loud and clear musical note",
+        "A long bridge sways violently in a steady wind"
+      ],
+      "answer": "D",
+      "explanation": "Resonance produces a large amplitude. In a bridge this can damage the structure; the other cases make good use of resonance.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "5e481a65-a2c1-4765-bc5d-186d32ef4850",
+      "topic": "5.2 Damping and Resonance",
+      "question": "A pendulum clock has a wound spring that gives the pendulum a small push in every swing.\n\nWhy are these pushes needed?",
+      "choices": [
+        "To replace the energy lost through damping",
+        "To stop the pendulum from reaching resonance",
+        "To increase the natural frequency each time",
+        "To make the amplitude smaller in every swing"
+      ],
+      "answer": "A",
+      "explanation": "Air resistance and friction take energy from the pendulum. The pushes replace it, so the amplitude stays constant.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "8f248a00-00e2-4a5f-aa93-6e8e00821f6e",
+      "topic": "5.2 Damping and Resonance",
+      "question": "The empty drum of a washing machine starts to spin slowly and speeds up. The machine shakes violently at one spinning speed but runs smoothly at higher speeds.\n\nWhat explains this?",
+      "choices": [
+        "At that speed the drum loses all of its energy to the surroundings",
+        "At that speed the drum forces the machine at its natural frequency",
+        "At that speed the natural frequency of the machine becomes zero",
+        "At that speed the damping of the machine is at its greatest value"
+      ],
+      "answer": "B",
+      "explanation": "Resonance occurs when the frequency of the external force equals the natural frequency. At higher speeds they no longer match.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "54e878b4-f43b-4e90-8fbe-196e8f6d7315",
+      "topic": "5.3 Reflection of Waves",
+      "question": "The diagram shows plane water waves moving towards a plane reflector. The reflector is then turned until it is perpendicular to the direction of the incident wave.\n\nIn which direction do the reflected waves travel?",
+      "choices": [
+        "At 45° to the surface of the reflector",
+        "Straight back along the incident path",
+        "Straight on through the reflector",
+        "Along the surface of the reflector"
+      ],
+      "answer": "B",
+      "explanation": "The angle of incidence is now 0°, so the angle of reflection is also 0° and the waves return along the same path.",
+      "diagram": true
+    },
+    {
+      "id": "162",
+      "source": "8d7a8c6b-fab9-4691-863f-9a1c82c7e132",
+      "topic": "5.3 Reflection of Waves",
+      "question": "The diagram shows sound waves reflected by a concrete wall. The wall is then covered with a thick, soft curtain.\n\nHow does the reflected wave change?",
+      "choices": [
+        "Its frequency becomes smaller",
+        "Its amplitude becomes smaller",
+        "Its speed becomes larger",
+        "Its amplitude becomes larger"
+      ],
+      "answer": "B",
+      "explanation": "A soft material absorbs much of the sound energy, so the reflected wave has less energy and a smaller amplitude. Its speed and frequency do not change.",
+      "diagram": true
+    },
+    {
+      "id": "163",
+      "source": "6b7fb2a9-d95b-4782-8332-a0a6c25cd3b8",
+      "topic": "5.3 Reflection of Waves",
+      "question": "The diagram shows sound waves reflected from a wall. The person claps and hears the echo after 0.30 s. He walks towards the wall and claps again. The echo is now heard after 0.20 s.\n\nHow far did he walk? [Speed of sound in air = 340 m s⁻¹]",
+      "choices": [
+        "51 m",
+        "85 m",
+        "34 m",
+        "17 m"
+      ],
+      "answer": "D",
+      "explanation": "First distance = 340 × 0.30 ÷ 2 = 51 m. Second distance = 340 × 0.20 ÷ 2 = 34 m. He walked 51 − 34 = 17 m.",
+      "diagram": true
+    },
+    {
+      "id": "164",
+      "source": "44f230c2-3633-4bac-979f-672c96857301",
+      "topic": "5.3 Reflection of Waves",
+      "question": "An airport radar sends a signal towards an aeroplane and receives the reflected signal 8.0 × 10⁻⁵ s later. The speed of the signal is 3.0 × 10⁸ m s⁻¹.\n\nHow far away is the aeroplane?",
+      "choices": [
+        "12 km",
+        "48 km",
+        "24 km",
+        "120 km"
+      ],
+      "answer": "A",
+      "explanation": "d = vt ÷ 2 = (3.0 × 10⁸ × 8.0 × 10⁻⁵) ÷ 2 = 12 000 m = 12 km.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "4ecec8bf-21fd-4ac1-b315-6034293c1d81",
+      "topic": "5.3 Reflection of Waves",
+      "question": "Plane water waves move towards a plane reflector. The wavefronts make an angle of 30° with the surface of the reflector.\n\nWhat is the angle of reflection?",
+      "choices": [
+        "45°",
+        "90°",
+        "30°",
+        "60°"
+      ],
+      "answer": "C",
+      "explanation": "The direction of the wave is perpendicular to the wavefronts, so the angle between that direction and the normal is also 30°. The angle of reflection equals the angle of incidence, 30°.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "cmtvagduk00ldz0wkk6a59xrw",
+      "topic": "5.3 Reflection of Waves",
+      "question": "The sonar of a fishing boat receives two echoes of one pulse. The echo from a shoal of fish arrives after 0.16 s and the echo from the seabed arrives after 0.40 s. The speed of sound in sea water is 1500 m s⁻¹.\n\nHow far above the seabed are the fish?",
+      "choices": [
+        "180 m",
+        "300 m",
+        "120 m",
+        "360 m"
+      ],
+      "answer": "A",
+      "explanation": "Depth of fish = 1500 × 0.16 ÷ 2 = 120 m. Depth of seabed = 1500 × 0.40 ÷ 2 = 300 m. Difference = 180 m.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "54e878b4-f43b-4e90-8fbe-196e8f6d7315",
+      "topic": "5.3 Reflection of Waves",
+      "question": "Which statement about the reflection of water waves by a plane reflector is NOT correct?",
+      "choices": [
+        "The direction of propagation changes after the reflection",
+        "The wavelength is the same before and after the reflection",
+        "The frequency is the same before and after the reflection",
+        "The angle of incidence is larger than the angle of reflection"
+      ],
+      "answer": "D",
+      "explanation": "By the law of reflection, the two angles are equal.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "c5361c24-83af-4c06-9f56-680b7ea467d0",
+      "topic": "5.3 Reflection of Waves",
+      "question": "A doctor uses ultrasound to form an image of a baby in its mother's womb.\n\nOn which behaviour of the ultrasound does the image depend?",
+      "choices": [
+        "Resonance of the bones at the ultrasound frequency",
+        "Total absorption of the ultrasound by the baby",
+        "Reflection at the surfaces of different tissues",
+        "Interference from two coherent ultrasound sources"
+      ],
+      "answer": "C",
+      "explanation": "Pulses of ultrasound are reflected where one tissue meets another. The machine uses these echoes to build the image.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "a67d524d-e7df-4104-abfa-bf011ca98eca",
+      "topic": "5.3 Reflection of Waves",
+      "question": "Why is the receiving dish of a satellite television system curved?",
+      "choices": [
+        "To change the waves from microwaves into sound",
+        "To reflect the waves to one point, where the receiver is",
+        "To spread the waves out over the whole of the roof",
+        "To refract the waves so that they move much faster"
+      ],
+      "answer": "B",
+      "explanation": "The curved dish reflects the incoming microwaves so that they meet at the receiver, giving a stronger signal.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "2881159c-213a-4402-b264-18bc9d2ad5ad",
+      "topic": "5.4 Refraction of Waves",
+      "question": "The diagram shows the refraction of water waves from region X to region Y.\n\nHow does the angle of refraction compare with the angle of incidence?",
+      "choices": [
+        "It is smaller, as the waves speed up",
+        "It is equal, as the frequency is constant",
+        "It is larger, as the waves slow down",
+        "It is smaller, as the waves slow down"
+      ],
+      "answer": "D",
+      "explanation": "Waves travel more slowly in shallow water, so they bend towards the normal and the angle of refraction is smaller.",
+      "diagram": true
+    },
+    {
+      "id": "171",
+      "source": "2881159c-213a-4402-b264-18bc9d2ad5ad",
+      "topic": "5.4 Refraction of Waves",
+      "question": "The diagram shows the refraction of water waves at the boundary between a deep region X and a shallow region Y. Waves of the same frequency are now sent the other way, from Y to X, at an angle to the boundary.\n\nWhat happens to these waves as they enter X?",
+      "choices": [
+        "Wavelength increases; they bend away from the normal",
+        "Wavelength decreases; they bend towards the normal",
+        "Wavelength decreases; they bend away from the normal",
+        "Wavelength increases; they bend towards the normal"
+      ],
+      "answer": "A",
+      "explanation": "From shallow to deep water the speed increases, so the wavelength increases and the waves bend away from the normal.",
+      "diagram": true
+    },
+    {
+      "id": "172",
+      "source": "28e58792-f2f1-4f8d-9c82-b01d7226b235",
+      "topic": "5.4 Refraction of Waves",
+      "question": "The diagram shows water waves travelling from a deep area, P, to a shallow area, Q. The frequency of the dipper is then doubled.\n\nWhat happens to the wavelengths in P and Q?",
+      "choices": [
+        "Only the wavelength in Q is halved",
+        "Only the wavelength in P is halved",
+        "Both wavelengths are doubled",
+        "Both wavelengths are halved"
+      ],
+      "answer": "D",
+      "explanation": "The wave speed in each area depends on the depth, which has not changed. Since λ = v ÷ f, doubling f halves λ in both areas.",
+      "diagram": true
+    },
+    {
+      "id": "173",
+      "source": "d8d5f42e-31d3-4757-a30d-8bb610269645",
+      "topic": "5.4 Refraction of Waves",
+      "question": "The diagram shows water waves moving from the sea to the beach. A boy counts 12 waves reaching the beach in one minute.\n\nHow many waves pass a buoy far out at sea in one minute?",
+      "choices": [
+        "None, because waves are formed only near the beach",
+        "12, because the frequency does not change",
+        "Fewer than 12, because the wavelength is longer there",
+        "More than 12, because the waves are faster there"
+      ],
+      "answer": "B",
+      "explanation": "The speed and wavelength change with depth, but the frequency is fixed by the source and stays the same.",
+      "diagram": true
+    },
+    {
+      "id": "174",
+      "source": "40816f0b-28c1-4b00-8167-0b3095869d2a",
+      "topic": "5.4 Refraction of Waves",
+      "question": "The diagram shows a water wave travelling from a deep region to a shallow region. The frequency of the wave is 5 Hz. The wavelength is 1.6 cm in the deep region and 1.0 cm in the shallow region.\n\nBy how much does the wave speed decrease?",
+      "choices": [
+        "8.0 cm s⁻¹",
+        "3.0 cm s⁻¹",
+        "5.0 cm s⁻¹",
+        "0.6 cm s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Deep: 5 × 1.6 = 8.0 cm s⁻¹. Shallow: 5 × 1.0 = 5.0 cm s⁻¹. The decrease is 3.0 cm s⁻¹.",
+      "diagram": true
+    },
+    {
+      "id": "175",
+      "source": "cmtvagj0r00mcz0wkiu3360sg",
+      "topic": "5.4 Refraction of Waves",
+      "question": "A headland (cape) is worn away by the sea faster than the bay beside it.\n\nWhich statement explains this?",
+      "choices": [
+        "Refraction makes the wave energy converge on the headland",
+        "Refraction makes the wave energy spread out at the headland",
+        "Diffraction makes the waves lose all their energy in the bay",
+        "Reflection sends the waves from the headland into the bay"
+      ],
+      "answer": "A",
+      "explanation": "The water is shallower in front of the headland, so the wavefronts bend towards it. The energy is concentrated there and the waves are stronger.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "abbf8c51-ab1f-4361-9014-7e2949b21367",
+      "topic": "5.4 Refraction of Waves",
+      "question": "Blue light has a wavelength of 450 nm in air, where its speed is 3.0 × 10⁸ m s⁻¹. It enters a transparent block, where its speed is 2.0 × 10⁸ m s⁻¹.\n\nWhat is its wavelength in the block?",
+      "choices": [
+        "675 nm",
+        "450 nm",
+        "300 nm",
+        "150 nm"
+      ],
+      "answer": "C",
+      "explanation": "The frequency is constant, so λ is proportional to v: λ = 450 × (2.0 ÷ 3.0) = 300 nm.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "151676af-855c-401a-b21e-234c92972a8e",
+      "topic": "5.4 Refraction of Waves",
+      "question": "A sound of frequency 700 Hz passes from cool air, where its speed is 330 m s⁻¹, into warm air, where its speed is 350 m s⁻¹.\n\nWhat is the wavelength of the sound in the warm air?",
+      "choices": [
+        "0.47 m",
+        "0.53 m",
+        "2.00 m",
+        "0.50 m"
+      ],
+      "answer": "D",
+      "explanation": "The frequency stays at 700 Hz. λ = v ÷ f = 350 ÷ 700 = 0.50 m.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "20465646-4efb-4ae1-867b-d00fbfed4c63",
+      "topic": "5.5 Diffraction of Waves",
+      "question": "The diagram shows a plane wave moving towards a gap. The size of the gap is about the same as the wavelength.\n\nWhat is the shape of the wavefronts after the gap?",
+      "choices": [
+        "Circular, closing in towards one point",
+        "Straight, with the same width as the gap",
+        "Nearly circular, spreading out from the gap",
+        "Straight, but tilted to one side of the gap"
+      ],
+      "answer": "C",
+      "explanation": "Diffraction is most obvious when the gap is about the size of the wavelength, so the wavefronts become nearly circular.",
+      "diagram": true
+    },
+    {
+      "id": "179",
+      "source": "a67d524d-e7df-4104-abfa-bf011ca98eca",
+      "topic": "5.5 Diffraction of Waves",
+      "question": "The diagram shows a receiver behind a mountain picking up radio waves from a transmitter. A beam of light sent from the transmitter cannot reach the receiver.\n\nWhy?",
+      "choices": [
+        "The wavelength of light is too short for noticeable diffraction",
+        "The light is a longitudinal wave, so the mountain stops it",
+        "The speed of light in air is much lower than that of radio waves",
+        "The wavelength of light is too long for noticeable diffraction"
+      ],
+      "answer": "A",
+      "explanation": "Diffraction round a large obstacle is noticeable only for long waves. Light has a very short wavelength, so the mountain blocks it.",
+      "diagram": true
+    },
+    {
+      "id": "180",
+      "source": "c3fd2d64-63b6-458c-8338-2428bb14a536",
+      "topic": "5.5 Diffraction of Waves",
+      "question": "The diagram shows a woman in a house who hears a lawnmower through an open window. She walks to a corner of the room where she can no longer see the lawnmower, but she still hears it.\n\nWhat happens to the sound at the window?",
+      "choices": [
+        "It changes to a lower frequency as it passes through",
+        "It spreads out into the room as it passes through",
+        "It is completely reflected by the open window",
+        "It passes through in a narrow, straight beam only"
+      ],
+      "answer": "B",
+      "explanation": "The wavelength of sound is similar to the size of the window, so the sound is diffracted and reaches the corners of the room.",
+      "diagram": true
+    },
+    {
+      "id": "181",
+      "source": "c986b1bd-fb17-43d5-bcdf-036fe4f6d43b",
+      "topic": "5.5 Diffraction of Waves",
+      "question": "The diagram shows three students near the corner of a building. The speaker gives out a high-frequency sound that only Ali hears clearly.\n\nWhich change would help Abu and Adi to hear the speaker clearly?",
+      "choices": [
+        "Use a sound of a lower frequency",
+        "Use a sound of a higher frequency",
+        "Use an ultrasonic sound instead",
+        "Use a sound of a shorter wavelength"
+      ],
+      "answer": "A",
+      "explanation": "A lower frequency has a longer wavelength, so the sound is diffracted more round the corner.",
+      "diagram": true
+    },
+    {
+      "id": "182",
+      "source": "ce7b71d9-138d-45c7-aa34-c365c8533ada",
+      "topic": "5.5 Diffraction of Waves",
+      "question": "The diagram shows a water wave passing through a small gap. The frequency of the wave is then increased a lot, with the gap and the depth of the water unchanged.\n\nHow does the pattern after the gap change?",
+      "choices": [
+        "The waves spread out less",
+        "The waves become longer",
+        "The waves travel faster",
+        "The waves spread out more"
+      ],
+      "answer": "A",
+      "explanation": "At the same speed, a higher frequency gives a shorter wavelength. The gap is now large compared with the wavelength, so there is less diffraction.",
+      "diagram": true
+    },
+    {
+      "id": "183",
+      "source": "d7bf6d48-54ae-451b-a5cf-760ff42f8f5f",
+      "topic": "5.5 Diffraction of Waves",
+      "question": "Water waves of the same wavelength pass through gaps of different widths. The angle through which the waves spread is measured:\n\nWidth of gap (cm): 2, 4, 8\nAngle of spread (°): 60, 30, 15\n\nWhich is the best estimate of the angle for a gap 6 cm wide?",
+      "choices": [
+        "45°",
+        "20°",
+        "10°",
+        "60°"
+      ],
+      "answer": "B",
+      "explanation": "A wider gap gives a smaller spread. For 6 cm the angle must be between 30° (4 cm) and 15° (8 cm).",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "ce7b71d9-138d-45c7-aa34-c365c8533ada",
+      "topic": "5.5 Diffraction of Waves",
+      "question": "Red laser light passes through a very narrow single slit and falls on a screen.\n\nWhat is seen on the screen?",
+      "choices": [
+        "A single sharp bright line that has exactly the same width as the slit",
+        "A completely dark screen, because the slit stops the light",
+        "A set of bright fringes in all of the colours of the rainbow",
+        "A wide bright middle fringe with narrower, dimmer fringes on each side"
+      ],
+      "answer": "D",
+      "explanation": "Light is diffracted by the narrow slit. The central bright fringe is the widest and brightest.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "cmtvag3kn00jfz0wkc6dt95ve",
+      "topic": "5.5 Diffraction of Waves",
+      "question": "What is meant by the diffraction of waves?",
+      "choices": [
+        "The spreading of waves as they pass a gap or an obstacle",
+        "The return of waves after they hit the surface of an object",
+        "The overlapping of waves from two sources at the same point",
+        "The bending of waves as their speed changes at a boundary"
+      ],
+      "answer": "A",
+      "explanation": "Diffraction is the spreading of waves at a gap or round an edge. The others describe refraction, reflection and superposition.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "4527978b-f1dc-42fd-a765-9d72cf1dce8c",
+      "topic": "5.6 Interference of Waves",
+      "question": "The diagram shows interference patterns made by three coloured lights with the same double slit and the same distance to the screen. Pattern N is made by green light.\n\nWhich light could have made pattern M?",
+      "choices": [
+        "Violet light",
+        "Another green light",
+        "Red light",
+        "Blue light"
+      ],
+      "answer": "C",
+      "explanation": "The fringes in M are further apart than in N. As x = λD ÷ a, the light has a longer wavelength than green, such as red.",
+      "diagram": true
+    },
+    {
+      "id": "187",
+      "source": "8dd0dd74-f715-4eca-adcc-f1357a7eb6f9",
+      "topic": "5.6 Interference of Waves",
+      "question": "The diagram shows the pattern on the screen in a Young's double-slit experiment. The black bars are dark fringes. The distance from the centre of the first dark fringe to the centre of the last one is 12.0 mm.\n\nWhat is the distance between two consecutive dark fringes?",
+      "choices": [
+        "2.0 mm",
+        "6.0 mm",
+        "3.0 mm",
+        "2.4 mm"
+      ],
+      "answer": "D",
+      "explanation": "There are 6 dark fringes, so there are 5 spaces between them: 12.0 ÷ 5 = 2.4 mm.",
+      "diagram": true
+    },
+    {
+      "id": "188",
+      "source": "8dd0dd74-f715-4eca-adcc-f1357a7eb6f9",
+      "topic": "5.6 Interference of Waves",
+      "question": "The diagram shows the pattern on the screen in a Young's double-slit experiment. The black bars are dark fringes.\n\nWhat happens at the centre of a dark fringe?",
+      "choices": [
+        "A crest from one slit meets a trough from the other",
+        "No light wave from either of the slits reaches there",
+        "A crest from one slit meets a crest from the other",
+        "A trough from one slit meets a trough from the other"
+      ],
+      "answer": "A",
+      "explanation": "Light from both slits arrives there in antiphase, so destructive interference gives darkness.",
+      "diagram": true
+    },
+    {
+      "id": "189",
+      "source": "f329f716-4427-4ec4-843d-61705462c91b",
+      "topic": "5.6 Interference of Waves",
+      "question": "Two loudspeakers connected to the same signal generator produce interference of sound waves. A microphone connected to a C.R.O. is moved along a line in front of them.\n\nWhy is the trace taller at a position of loud sound?",
+      "choices": [
+        "The two sound waves add up to a higher frequency",
+        "The two sound waves add up to a larger amplitude",
+        "The two sound waves travel faster at that position",
+        "The two sound waves cancel each other completely"
+      ],
+      "answer": "B",
+      "explanation": "At a loud position there is constructive interference. The resultant amplitude is larger, so the trace is taller.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "05e84b22-2257-4ec7-a82e-9a42f00259a8",
+      "topic": "5.6 Interference of Waves",
+      "question": "The diagram shows two speakers producing loud and soft sounds along a line. The speakers are 1.0 m apart and the line is 5.0 m from the speakers. The distance from the top loud sound to the bottom loud sound is 6.0 m.\n\nWhat is the wavelength of the sound?",
+      "choices": [
+        "0.24 m",
+        "0.30 m",
+        "0.75 m",
+        "1.20 m"
+      ],
+      "answer": "B",
+      "explanation": "There are 5 loud sounds, so x = 6.0 ÷ 4 = 1.5 m. λ = ax ÷ D = 1.0 × 1.5 ÷ 5.0 = 0.30 m.",
+      "diagram": true
+    },
+    {
+      "id": "191",
+      "source": "ea4e7582-402e-4e98-acd8-5055a29475e6",
+      "topic": "5.6 Interference of Waves",
+      "question": "In a Young's double-slit experiment, light of wavelength 6.0 × 10⁻⁷ m gives bright fringes 2.4 mm apart on a screen 2.0 m from the slits.\n\nWhat is the distance between the two slits?",
+      "choices": [
+        "2.00 mm",
+        "0.72 mm",
+        "5.00 mm",
+        "0.50 mm"
+      ],
+      "answer": "D",
+      "explanation": "a = λD ÷ x = (6.0 × 10⁻⁷ × 2.0) ÷ (2.4 × 10⁻³) = 5.0 × 10⁻⁴ m = 0.50 mm.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "f7c5cbb2-fb01-4856-976e-9aa98305460a",
+      "topic": "5.6 Interference of Waves",
+      "question": "Two coherent water waves have amplitudes of 5 cm and 3 cm where they meet.\n\nWhat are the largest and the smallest amplitudes that their superposition can give?",
+      "choices": [
+        "8 cm and 2 cm",
+        "5 cm and 3 cm",
+        "15 cm and 2 cm",
+        "8 cm and 0 cm"
+      ],
+      "answer": "A",
+      "explanation": "In constructive interference the amplitudes add: 5 + 3 = 8 cm. In destructive interference they subtract: 5 − 3 = 2 cm.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "d0b8bb18-d543-45a2-a513-140657e6c598",
+      "topic": "5.6 Interference of Waves",
+      "question": "The lenses of some spectacles have a thin coating that reduces the glare of reflected light. Light is reflected from both the front and the back surfaces of the coating.\n\nHow does the coating reduce the glare?",
+      "choices": [
+        "The two reflected waves interfere constructively",
+        "The two reflected waves turn into infrared waves",
+        "The two reflected waves interfere destructively",
+        "The two reflected waves are diffracted by the frame"
+      ],
+      "answer": "C",
+      "explanation": "The coating is made so that the two reflected waves are in antiphase. They cancel, so less light is reflected.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "44a2157b-dd99-4f2b-a1d8-45a1d3553270",
+      "topic": "5.7 Electromagnetic Waves",
+      "question": "The diagram shows a communication satellite.\n\nWhy are microwaves suitable for sending signals between the Earth and this satellite?",
+      "choices": [
+        "They pass through the Earth's atmosphere easily",
+        "They travel faster than light in a vacuum",
+        "They have a longer wavelength than radio waves",
+        "They are strongly absorbed by the atmosphere"
+      ],
+      "answer": "A",
+      "explanation": "Microwaves have a high frequency and can pass through the atmosphere, so the signal reaches the satellite with little loss.",
+      "diagram": true
+    },
+    {
+      "id": "195",
+      "source": "498c502d-46f6-4359-834a-03a3db103fd8",
+      "topic": "5.7 Electromagnetic Waves",
+      "question": "The diagram shows a television remote control. The television does not respond when a thick book is held in front of the remote control.\n\nWhat does this show about the wave it uses?",
+      "choices": [
+        "The wave cannot pass through the book",
+        "The wave needs a medium to travel",
+        "The wave is a longitudinal wave",
+        "The wave can be heard by humans"
+      ],
+      "answer": "A",
+      "explanation": "The remote control uses infrared. It cannot pass through the thick book, and its wavelength is too short for it to bend round the book noticeably.",
+      "diagram": true
+    },
+    {
+      "id": "196",
+      "source": "9391a6da-5186-4981-a592-dc5eef0efa96",
+      "topic": "5.7 Electromagnetic Waves",
+      "question": "The diagram shows the electromagnetic spectrum.\n\nWhich wave has a wavelength longer than that of visible light but shorter than that of microwaves?",
+      "choices": [
+        "Infrared ray",
+        "X-ray",
+        "Ultraviolet ray",
+        "Radio wave"
+      ],
+      "answer": "A",
+      "explanation": "The wavelength increases from gamma rays to radio waves. Infrared lies between visible light and microwaves.",
+      "diagram": true
+    },
+    {
+      "id": "197",
+      "source": "63d4a181-5412-4c19-9dc9-c777735c5615",
+      "topic": "5.7 Electromagnetic Waves",
+      "question": "The diagram shows an image of the bones in a man's body, taken with an electromagnetic wave.\n\nWhy can the bones be seen clearly in the image?",
+      "choices": [
+        "The wave heats up the bones until they give out visible light",
+        "The wave passes through flesh but is mostly absorbed by bone",
+        "The wave is given out by the bones and absorbed by the flesh",
+        "The wave passes through bone but is mostly absorbed by flesh"
+      ],
+      "answer": "B",
+      "explanation": "X-rays pass through soft tissue easily, but bone absorbs much more of them, so the bones stand out in the image.",
+      "diagram": true
+    },
+    {
+      "id": "198",
+      "source": "cmtvagmkz00nbz0wkygurjrqx",
+      "topic": "5.7 Electromagnetic Waves",
+      "question": "A radio station broadcasts at a frequency of 100 MHz. The speed of radio waves is 3.0 × 10⁸ m s⁻¹.\n\nWhat is the wavelength of the waves?",
+      "choices": [
+        "300 m",
+        "3.0 m",
+        "0.3 m",
+        "30 m"
+      ],
+      "answer": "B",
+      "explanation": "λ = v ÷ f = 3.0 × 10⁸ ÷ (100 × 10⁶) = 3.0 m.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "44a2157b-dd99-4f2b-a1d8-45a1d3553270",
+      "topic": "5.7 Electromagnetic Waves",
+      "question": "A microwave signal is sent from the Earth to a satellite 36 000 km above the ground. The speed of microwaves is 3.0 × 10⁸ m s⁻¹.\n\nHow long does the signal take to reach the satellite?",
+      "choices": [
+        "0.12 s",
+        "0.012 s",
+        "1.2 s",
+        "0.24 s"
+      ],
+      "answer": "A",
+      "explanation": "36 000 km = 3.6 × 10⁷ m. t = d ÷ v = 3.6 × 10⁷ ÷ (3.0 × 10⁸) = 0.12 s.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "3716d0f2-138c-4c28-bef2-49288447d1b5",
+      "topic": "5.7 Electromagnetic Waves",
+      "question": "Sunlight contains a wave that helps the skin to produce vitamin D, but too much of it can cause sunburn and skin cancer.\n\nWhich wave is this?",
+      "choices": [
+        "Radio wave",
+        "Microwave",
+        "Infrared",
+        "Ultraviolet"
+      ],
+      "answer": "D",
+      "explanation": "Ultraviolet rays help the body to make vitamin D. Because of their high energy, too much exposure damages the skin.",
+      "diagram": false
+    },
+    {
+      "id": "201",
+      "source": "daf78560-d8e8-4297-aed6-c7dba28fc26a",
+      "topic": "5.7 Electromagnetic Waves",
+      "question": "Which statement about electromagnetic waves is NOT correct?",
+      "choices": [
+        "They need a medium to carry their energy",
+        "They transfer energy from place to place",
+        "They are transverse waves",
+        "They can be reflected and refracted"
+      ],
+      "answer": "A",
+      "explanation": "Electromagnetic waves can travel through a vacuum, so they do not need a medium.",
+      "diagram": false
     }
   ]
 }
