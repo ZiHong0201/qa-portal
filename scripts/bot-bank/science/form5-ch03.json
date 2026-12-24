@@ -2026,6 +2026,981 @@
       "answer": "B",
       "explanation": "Untreated rainwater is not safe for drinking, cooking or wounds, but it can replace treated water for plants and toilets.",
       "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "4acbf98a-3c2d-4755-8540-663887a21737",
+      "topic": "3.1 Product Life Cycle",
+      "question": "The following steps are part of the life cycle of an exercise book:\nP: Pupils write in the book.\nQ: Trees are cut down for wood.\nR: Books are carried by lorry to shops.\nS: Wood is made into paper, which is bound into books.\nWhat is the correct order?",
+      "choices": [
+        "Q, R, S, P",
+        "Q, S, P, R",
+        "S, Q, R, P",
+        "Q, S, R, P"
+      ],
+      "answer": "D",
+      "explanation": "The order is raw material, manufacturing, transportation and then use.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "55539d96-29ae-478b-8c83-79aaaf21c06f",
+      "topic": "3.1 Product Life Cycle",
+      "question": "A house has five 60 W lamps that are replaced with five 10 W LED lamps of the same brightness. The lamps are used 4 hours a day for 30 days. Producing 1 kWh of electricity releases 0.6 kg of carbon dioxide. How much less carbon dioxide is released?",
+      "choices": [
+        "18 kg",
+        "30 kg",
+        "3.6 kg",
+        "36 kg"
+      ],
+      "answer": "A",
+      "explanation": "Power saved = 5 × 50 W = 250 W. Energy saved = 0.25 kW × 120 h = 30 kWh. 30 × 0.6 = 18 kg.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "55539d96-29ae-478b-8c83-79aaaf21c06f",
+      "topic": "3.1 Product Life Cycle",
+      "question": "Four workers each drive their own car 20 km to the same factory. Each car releases 0.2 kg of carbon dioxide per kilometre. How much less carbon dioxide is released on one trip if all four share one car?",
+      "choices": [
+        "3 kg",
+        "4 kg",
+        "16 kg",
+        "12 kg"
+      ],
+      "answer": "D",
+      "explanation": "Three fewer cars are used. 3 × 20 km × 0.2 kg = 12 kg.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "55539d96-29ae-478b-8c83-79aaaf21c06f",
+      "topic": "3.1 Product Life Cycle",
+      "question": "The greenhouse gases released in producing 1 kg of food are:\nBeef: 27 kg\nChicken: 7 kg\nVegetables: 2 kg\nA canteen replaces 2 kg of beef with 2 kg of chicken each day. By how much does the amount released each day fall?",
+      "choices": [
+        "14 kg",
+        "20 kg",
+        "40 kg",
+        "50 kg"
+      ],
+      "answer": "C",
+      "explanation": "2 × (27 − 7) = 40 kg.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "29ea8221-d150-491c-b51f-3c5baaedfbcb",
+      "topic": "3.1 Product Life Cycle",
+      "question": "A company designs a water heater that uses half the electricity of other models. Thousands of families buy it and their electricity use falls. What has the company increased by helping these families?",
+      "choices": [
+        "Its fossil fuel use",
+        "Its landfill waste",
+        "Its carbon footprint",
+        "Its carbon handprint"
+      ],
+      "answer": "D",
+      "explanation": "A carbon handprint is a positive action that helps to reduce the greenhouse gases released, including by other people.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "55539d96-29ae-478b-8c83-79aaaf21c06f",
+      "topic": "3.1 Product Life Cycle",
+      "question": "Making one cotton bag releases 4.0 kg of carbon dioxide, while making one plastic bag releases 0.04 kg. How many single-use plastic bags must the cotton bag replace so that the amounts released are equal?",
+      "choices": [
+        "10",
+        "40",
+        "100",
+        "16"
+      ],
+      "answer": "C",
+      "explanation": "4.0 ÷ 0.04 = 100. The cotton bag helps the environment only if it is used many times.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "7afb83ea-c55d-4a96-94f4-25120507ce48",
+      "topic": "3.1 Product Life Cycle",
+      "question": "A family plans its meals and buys only the food it needs, so that less food waste is produced. Which practice is shown?",
+      "choices": [
+        "Rot",
+        "Repair",
+        "Reduce",
+        "Recycle"
+      ],
+      "answer": "C",
+      "explanation": "Buying only what is needed cuts down the waste at its source, which is reducing.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "7afb83ea-c55d-4a96-94f4-25120507ce48",
+      "topic": "3.1 Product Life Cycle",
+      "question": "In the 5R practice, which action is an example of \"rot\"?",
+      "choices": [
+        "Putting vegetable peelings in a compost bin",
+        "Saying no to a free plastic straw at a stall",
+        "Sending old newspapers to a paper factory",
+        "Giving clothes that are too small to a cousin"
+      ],
+      "answer": "A",
+      "explanation": "Rot means letting organic waste decompose into compost. The other actions are reuse, refuse and recycle.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "503a1d3e-ae21-4770-9d81-2ebc202312d3",
+      "topic": "3.1 Product Life Cycle",
+      "question": "A company sells a concentrated detergent in a small packet. Only half the usual amount is needed for each wash. How does this lower the carbon footprint of the detergent?",
+      "choices": [
+        "More water must be carried by lorry with the detergent",
+        "More packets are needed for the same number of washes",
+        "Less detergent is dissolved, so more plastic is needed",
+        "Less packaging and transport are needed for each wash"
+      ],
+      "answer": "D",
+      "explanation": "Smaller packets use less material, and a lorry can carry enough detergent for many more washes.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "4acbf98a-3c2d-4755-8540-663887a21737",
+      "topic": "3.1 Product Life Cycle",
+      "question": "Which chair is the most suitable for a cradle-to-cradle life cycle?",
+      "choices": [
+        "One with metal and plastic parts that are glued together",
+        "One made of mixed materials that cannot be separated",
+        "One made cheaply so that it breaks after a few months",
+        "One with metal and wooden parts that can be unscrewed"
+      ],
+      "answer": "D",
+      "explanation": "Parts that can be taken apart easily can be repaired, or sorted by material and recycled into new products.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "7afb83ea-c55d-4a96-94f4-25120507ce48",
+      "topic": "3.1 Product Life Cycle",
+      "question": "A school produces 800 kg of solid waste in a month. It sends 120 kg of paper, 80 kg of plastic and 40 kg of metal for recycling. What percentage of the waste is recycled?",
+      "choices": [
+        "30%",
+        "24%",
+        "15%",
+        "70%"
+      ],
+      "answer": "A",
+      "explanation": "120 + 80 + 40 = 240 kg. 240 ÷ 800 × 100% = 30%.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "7afb83ea-c55d-4a96-94f4-25120507ce48",
+      "topic": "3.1 Product Life Cycle",
+      "question": "A landfill has space for 36 500 tonnes of waste and receives 50 tonnes every day. If recycling cuts this to 25 tonnes a day, how long will the space last? [1 year = 365 days]",
+      "choices": [
+        "2 years",
+        "1 year",
+        "8 years",
+        "4 years"
+      ],
+      "answer": "D",
+      "explanation": "36 500 ÷ 25 = 1460 days = 4 years. Without recycling, it would last only 2 years.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "b8c4413b-78d5-4f09-92bf-e22573e8df06",
+      "topic": "3.1 Product Life Cycle",
+      "question": "Which item can release microplastics into waste water when it is washed in a washing machine?",
+      "choices": [
+        "A pure wool jumper",
+        "A pure silk scarf",
+        "A polyester jacket",
+        "A pure cotton shirt"
+      ],
+      "answer": "C",
+      "explanation": "Polyester is a type of plastic. Tiny fibres come off during washing and flow into rivers and the sea.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "b8c4413b-78d5-4f09-92bf-e22573e8df06",
+      "topic": "3.1 Product Life Cycle",
+      "question": "A sea turtle swallows floating plastic bags that look like jellyfish. How can this cause the turtle to die?",
+      "choices": [
+        "The plastic is digested into too much fat",
+        "The plastic turns seawater into fresh water",
+        "The plastic blocks its digestive system",
+        "The plastic gives it too much energy"
+      ],
+      "answer": "C",
+      "explanation": "Plastic cannot be digested. It collects in the digestive system, so the turtle cannot take in enough food.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "503a1d3e-ae21-4770-9d81-2ebc202312d3",
+      "topic": "3.1 Product Life Cycle",
+      "question": "Why does recovering metals such as gold and copper from old mobile phones help to protect the environment?",
+      "choices": [
+        "The metals can then be burned as clean fuel",
+        "Less land has to be mined for new metals",
+        "The phones become biodegradable in the soil",
+        "More ores have to be dug out of the ground"
+      ],
+      "answer": "B",
+      "explanation": "Recovered metals can be used in new products, so fewer ores need to be mined.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "7afb83ea-c55d-4a96-94f4-25120507ce48",
+      "topic": "3.1 Product Life Cycle",
+      "question": "Why should waste paper be kept apart from food waste before it is sent for recycling?",
+      "choices": [
+        "Paper soiled with food is difficult to recycle",
+        "Food waste changes the paper into plastic",
+        "Paper stops the food waste from decomposing",
+        "Food waste makes the paper too light to carry"
+      ],
+      "answer": "A",
+      "explanation": "Oil and food dirty the paper fibres. Separating waste at source keeps the materials clean enough to be recycled.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "55539d96-29ae-478b-8c83-79aaaf21c06f",
+      "topic": "3.1 Product Life Cycle",
+      "question": "Which habit increases a family's carbon footprint the most, compared with using a fan?",
+      "choices": [
+        "Drying the clothes on a line under the sun in the afternoon",
+        "Opening the windows to let the evening breeze into the room",
+        "Switching off the lamps when nobody is using the room",
+        "Running an air conditioner at 16 °C with the windows open"
+      ],
+      "answer": "D",
+      "explanation": "The air conditioner uses much more electricity, and it must work even harder because cool air escapes through the windows.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "b8c4413b-78d5-4f09-92bf-e22573e8df06",
+      "topic": "3.1 Product Life Cycle",
+      "question": "Making a glass bottle releases 400 g of carbon dioxide. The bottle is used 20 times in total, and preparing it for each use releases another 10 g. How much carbon dioxide is released for each use?",
+      "choices": [
+        "410 g",
+        "41 g",
+        "20 g",
+        "30 g"
+      ],
+      "answer": "D",
+      "explanation": "(400 ÷ 20) + 10 = 20 + 10 = 30 g for each use.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "b8c4413b-78d5-4f09-92bf-e22573e8df06",
+      "topic": "3.1 Product Life Cycle",
+      "question": "The approximate times for some types of waste to decompose are:\nBanana peel: 5 weeks\nCotton cloth: 5 months\nAluminium can: 200 years\nPlastic bottle: 450 years\nIf all four are buried today, which would still be found after 100 years?",
+      "choices": [
+        "Banana peel and plastic bottle",
+        "Banana peel and cotton cloth",
+        "Cotton cloth and aluminium can",
+        "Aluminium can and plastic bottle"
+      ],
+      "answer": "D",
+      "explanation": "Only the aluminium can and plastic bottle take longer than 100 years to decompose.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "7afb83ea-c55d-4a96-94f4-25120507ce48",
+      "topic": "3.1 Product Life Cycle",
+      "question": "A modern landfill is lined with a thick layer that water cannot pass through. What is the purpose of this layer?",
+      "choices": [
+        "To stop polluted liquid from reaching the groundwater",
+        "To let rainwater carry the waste into the nearest river",
+        "To make plastic waste decompose within a few weeks",
+        "To supply more oxygen to the waste that is buried"
+      ],
+      "answer": "A",
+      "explanation": "Rainwater that passes through the waste picks up harmful substances. The lining keeps this liquid out of the soil and groundwater.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "b8c4413b-78d5-4f09-92bf-e22573e8df06",
+      "topic": "3.1 Product Life Cycle",
+      "question": "In some countries, solid waste is burnt in a special plant and the heat is used to produce steam. What is the extra benefit of this method compared with simple burning?",
+      "choices": [
+        "The ash can be eaten by farm animals safely",
+        "Electricity can be generated from the waste",
+        "The waste can be changed back to raw material",
+        "No carbon dioxide is released by the burning"
+      ],
+      "answer": "B",
+      "explanation": "The steam turns turbines to generate electricity. Burning still releases carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "4acbf98a-3c2d-4755-8540-663887a21737",
+      "topic": "3.1 Product Life Cycle",
+      "question": "At which stage of a T-shirt's life cycle are the shirts carried by ship and lorry from the factory to shops?",
+      "choices": [
+        "Disposal",
+        "Transportation",
+        "Raw material",
+        "Manufacturing"
+      ],
+      "answer": "B",
+      "explanation": "Moving finished goods from the factory to shops is the transportation or distribution stage. The fuel burnt adds to the carbon footprint.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "505208e8-9f5d-45b7-a230-a366141c2533",
+      "topic": "3.2 Environmental Pollution",
+      "question": "A cement factory fits filters inside its chimneys. How do the filters reduce air pollution?",
+      "choices": [
+        "They change all the dust into oxygen for the workers",
+        "They cool the smoke so that it sinks into the river",
+        "They trap dust and soot before the smoke is released",
+        "They increase the height that the dust can travel to"
+      ],
+      "answer": "C",
+      "explanation": "The filters remove tiny solid particles, which can harm the lungs when they are breathed in.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "505208e8-9f5d-45b7-a230-a366141c2533",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Cars are fitted with catalytic converters. What does a catalytic converter do to the carbon monoxide in the exhaust gases?",
+      "choices": [
+        "Changes it into sulphur dioxide",
+        "Changes it into carbon dioxide",
+        "Stores it as solid carbon in a tank",
+        "Mixes it with petrol to burn again"
+      ],
+      "answer": "B",
+      "explanation": "Carbon monoxide is poisonous. The converter changes it into carbon dioxide, which is much less poisonous but is still a greenhouse gas.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "505208e8-9f5d-45b7-a230-a366141c2533",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The following events lead to acid rain:\nP: Sulphur dioxide dissolves in water droplets in clouds.\nQ: Coal that contains sulphur is burnt.\nR: Rain with a low pH falls on forests.\nS: Sulphur dioxide is released into the air.\nWhat is the correct order?",
+      "choices": [
+        "Q, S, P, R",
+        "S, Q, P, R",
+        "P, Q, S, R",
+        "Q, P, S, R"
+      ],
+      "answer": "A",
+      "explanation": "Burning the coal releases sulphur dioxide, which dissolves in water in the clouds and falls as acid rain.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "505208e8-9f5d-45b7-a230-a366141c2533",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Twenty seeds in each dish are watered with solutions of different pH. The numbers that germinate are:\npH 7: 18 seeds\npH 5: 12 seeds\npH 3: 2 seeds\nWhat does this suggest about acid rain?",
+      "choices": [
+        "More acidic rain increases seed germination",
+        "More acidic rain reduces seed germination",
+        "Acid rain has no effect on seed germination",
+        "Seeds can germinate only in acidic water"
+      ],
+      "answer": "B",
+      "explanation": "The number of seeds that germinate falls as the water becomes more acidic.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "81f04e04-3d57-44a1-a260-92291f3cc2b3",
+      "topic": "3.2 Environmental Pollution",
+      "question": "In a certain country, 76% of the greenhouse gases released is carbon dioxide. If the country releases 500 million tonnes of greenhouse gases in a year, how much of it is carbon dioxide?",
+      "choices": [
+        "424 million tonnes",
+        "576 million tonnes",
+        "120 million tonnes",
+        "380 million tonnes"
+      ],
+      "answer": "D",
+      "explanation": "76% × 500 million = 380 million tonnes.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "81f04e04-3d57-44a1-a260-92291f3cc2b3",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Which greenhouse gas is released from soil when large amounts of nitrogen fertiliser are used?",
+      "choices": [
+        "Oxygen",
+        "Nitrous oxide",
+        "Methane",
+        "Carbon monoxide"
+      ],
+      "answer": "B",
+      "explanation": "Bacteria in the soil change some of the nitrogen fertiliser into nitrous oxide (dinitrogen monoxide), a greenhouse gas.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "c4dd525f-a508-45f1-b63e-44e74592d0b9",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Which two changes caused by global warming make the sea level rise?",
+      "choices": [
+        "Land ice forms and seawater contracts",
+        "Land ice melts and seawater expands",
+        "Land ice melts and seawater contracts",
+        "Rain stops falling and seawater expands"
+      ],
+      "answer": "B",
+      "explanation": "Water from melting ice on land flows into the sea, and water takes up more space when it becomes warmer.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "c4dd525f-a508-45f1-b63e-44e74592d0b9",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The average temperature of a region was 14.9 °C in 2020. If it rises by 0.2 °C every ten years, what will the average temperature be in 2050?",
+      "choices": [
+        "15.1 °C",
+        "20.9 °C",
+        "15.3 °C",
+        "15.5 °C"
+      ],
+      "answer": "D",
+      "explanation": "From 2020 to 2050 there are 3 periods of ten years. 14.9 + (3 × 0.2) = 15.5 °C.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "c4dd525f-a508-45f1-b63e-44e74592d0b9",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Corals in a shallow sea lose their colour and die after several months of unusually high temperatures. Which environmental problem is most likely to be linked to this?",
+      "choices": [
+        "Global warming",
+        "Light pollution",
+        "Haze",
+        "Sound pollution"
+      ],
+      "answer": "A",
+      "explanation": "Corals are sensitive to temperature. When the sea becomes too warm, they lose the algae that supply them with food.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "81f04e04-3d57-44a1-a260-92291f3cc2b3",
+      "topic": "3.2 Environmental Pollution",
+      "question": "What is the function of the ozone layer in the atmosphere?",
+      "choices": [
+        "To supply the oxygen that humans breathe in",
+        "To absorb most of the Sun's ultraviolet rays",
+        "To produce rain when the air becomes warm",
+        "To trap the smoke that comes from factories"
+      ],
+      "answer": "B",
+      "explanation": "The ozone layer shields living things from too much ultraviolet radiation.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "cc2a1c53-1545-45b6-8228-374896f2921b",
+      "topic": "3.2 Environmental Pollution",
+      "question": "After trees on a hill are cleared for a housing project, a river below becomes brown and shallow during the rainy season. What is the main cause?",
+      "choices": [
+        "Rain washes loose soil into the river",
+        "Fish in the river stir up the mud",
+        "The river water is heated by the Sun",
+        "Rain dissolves oxygen out of the river"
+      ],
+      "answer": "A",
+      "explanation": "Without tree roots to hold it, soil is easily eroded. The soil makes the water cloudy and settles on the river bed.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "523dae41-941b-4899-81aa-64f319e15370",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The concentration of a pesticide in a lake food chain was measured.\nWater plants: 0.04 units\nSmall fish: 0.5 units\nLarge fish: 2 units\nEagles: 25 units\nWhat does the data show?",
+      "choices": [
+        "The pesticide is broken down by small fish",
+        "The pesticide decreases along the food chain",
+        "The pesticide builds up along the food chain",
+        "The pesticide affects only the water plants"
+      ],
+      "answer": "C",
+      "explanation": "The pesticide is not easily broken down, so it becomes more concentrated at each level of the food chain.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "8ebc39b7-65df-465a-a77a-c46ba91928d6",
+      "topic": "3.2 Environmental Pollution",
+      "question": "What does the Biochemical Oxygen Demand (BOD) of a water sample measure?",
+      "choices": [
+        "Oxygen that must be added to change the water into steam",
+        "Oxygen given out by water plants during photosynthesis",
+        "Oxygen needed by microorganisms to decompose organic matter",
+        "Oxygen needed by fish to swim from one place to another"
+      ],
+      "answer": "C",
+      "explanation": "BOD is the amount of oxygen used by microorganisms to break down the organic matter in the water.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "8ebc39b7-65df-465a-a77a-c46ba91928d6",
+      "topic": "3.2 Environmental Pollution",
+      "question": "A sample of river water contains 8.5 mg/L of dissolved oxygen. After five days in a closed, dark bottle, it contains 3.2 mg/L. How much oxygen has been used by the microorganisms?",
+      "choices": [
+        "11.7 mg/L",
+        "5.3 mg/L",
+        "6.3 mg/L",
+        "1.7 mg/L"
+      ],
+      "answer": "B",
+      "explanation": "8.5 − 3.2 = 5.3 mg/L. This is the BOD of the sample over five days.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "c47eb382-7d65-44c7-81f2-d1ecd357ea8d",
+      "topic": "3.2 Environmental Pollution",
+      "question": "In a methylene blue test on river water, one bottle contains distilled water instead of river water. Why does the solution in this bottle stay blue the longest?",
+      "choices": [
+        "Distilled water changes methylene blue into a permanent dye",
+        "Distilled water has almost no organic matter or microorganisms",
+        "Distilled water has no dissolved oxygen for the methylene blue",
+        "Distilled water has more bacteria to use the dissolved oxygen"
+      ],
+      "answer": "B",
+      "explanation": "With very few microorganisms, the dissolved oxygen is used up very slowly, so the colour remains.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "cc2a1c53-1545-45b6-8228-374896f2921b",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Sewage enters a river at the 2 km point. The dissolved oxygen along the river is:\n0 km: 8.0 mg/L\n4 km: 3.0 mg/L\n10 km: 5.0 mg/L\n20 km: 7.5 mg/L\nWhy does the dissolved oxygen rise again after 4 km?",
+      "choices": [
+        "Organic matter is used up and oxygen dissolves from the air",
+        "The bacteria release oxygen when they decompose the sewage",
+        "The fish in the river breathe out oxygen as they swim along",
+        "More sewage flows into the river at the 10 km and 20 km points"
+      ],
+      "answer": "A",
+      "explanation": "As the organic matter is broken down, bacteria use less oxygen, and more oxygen from the air dissolves in the flowing water.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "523dae41-941b-4899-81aa-64f319e15370",
+      "topic": "3.2 Environmental Pollution",
+      "question": "A farmer uses so much pesticide that the bacteria, fungi and earthworms in the soil die. What is the long-term effect on the soil?",
+      "choices": [
+        "It becomes more fertile as pests can no longer live in it",
+        "It becomes less fertile as dead matter is not decomposed",
+        "It produces its own minerals without any dead matter",
+        "It holds more air as there are no animals to dig through it"
+      ],
+      "answer": "B",
+      "explanation": "Decomposers and earthworms return nutrients to the soil and loosen it. Without them, the soil becomes poor.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "cc2a1c53-1545-45b6-8228-374896f2921b",
+      "topic": "3.2 Environmental Pollution",
+      "question": "A power station must return cooling water to a river. Which step prevents thermal pollution?",
+      "choices": [
+        "Adding fertiliser to the water before release",
+        "Letting the water cool in a tower or pond first",
+        "Releasing the hot water only during the night",
+        "Heating the river before the water is released"
+      ],
+      "answer": "B",
+      "explanation": "The water should be brought down to about the temperature of the river before it is released.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "505208e8-9f5d-45b7-a230-a366141c2533",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The sound levels at four places are:\nLibrary: 40 dB\nClassroom: 60 dB\nBusy road: 80 dB\nConcert hall: 110 dB\nLong exposure to sound above 85 dB can damage hearing. At which place are ear plugs needed the most?",
+      "choices": [
+        "Busy road",
+        "Concert hall",
+        "Classroom",
+        "Library"
+      ],
+      "answer": "B",
+      "explanation": "Only the sound level in the concert hall, 110 dB, is above 85 dB.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "505208e8-9f5d-45b7-a230-a366141c2533",
+      "topic": "3.2 Environmental Pollution",
+      "question": "How does a thick row of trees planted between a highway and a housing area reduce sound pollution?",
+      "choices": [
+        "The trees make the vehicles produce less sound",
+        "The trees make the sound travel much faster",
+        "The trees absorb and block some of the sound",
+        "The trees change the sound into carbon dioxide"
+      ],
+      "answer": "C",
+      "explanation": "Leaves, branches and trunks absorb and reflect part of the sound before it reaches the houses.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "505208e8-9f5d-45b7-a230-a366141c2533",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Newly hatched sea turtles move towards the brightest area, which is normally the sea at night. What happens when hotels on the beach leave bright lights on?",
+      "choices": [
+        "The young turtles return to their eggs until morning",
+        "The young turtles grow bigger before leaving the beach",
+        "The young turtles reach the sea faster than normal",
+        "The young turtles move inland instead of to the sea"
+      ],
+      "answer": "D",
+      "explanation": "This is an effect of light pollution. The lights confuse the hatchlings, and many die before they reach the sea.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "505208e8-9f5d-45b7-a230-a366141c2533",
+      "topic": "3.2 Environmental Pollution",
+      "question": "The API in a town rises from 60 to 180 although there is no burning in the town or nearby. Satellite pictures show large forest fires in a neighbouring country. What does this show?",
+      "choices": [
+        "Forest fires lower the API of distant towns",
+        "Clean air always moves towards forest fires",
+        "The API measures only the air temperature",
+        "Wind can carry pollutants across borders"
+      ],
+      "answer": "D",
+      "explanation": "Smoke and dust from fires can be carried by the wind over long distances, so haze affects other countries too.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "cc2a1c53-1545-45b6-8228-374896f2921b",
+      "topic": "3.2 Environmental Pollution",
+      "question": "What is the best way to deal with used cooking oil at home?",
+      "choices": [
+        "Pour it into the kitchen sink while hot",
+        "Collect it for making soap or biodiesel",
+        "Pour it into the drain with detergent",
+        "Bury it in the soil near a water well"
+      ],
+      "answer": "B",
+      "explanation": "Oil poured away blocks drains and pollutes water. Collected oil can be turned into useful products.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "523dae41-941b-4899-81aa-64f319e15370",
+      "topic": "3.2 Environmental Pollution",
+      "question": "A wide strip of grass and shrubs is planted between a vegetable farm and a river. How does this help to prevent eutrophication?",
+      "choices": [
+        "The plants absorb nutrients before they reach the river",
+        "The plants add more nitrates and phosphates to the river",
+        "The plants produce algae that live in the river water",
+        "The plants stop sunlight from reaching the vegetables"
+      ],
+      "answer": "A",
+      "explanation": "The strip slows the flow of rainwater from the farm, and its plants take in much of the extra fertiliser.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "8be99a4f-4dd2-4bfc-ad26-2f2b4933af9d",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Large forests in the upper part of a river valley are cut down. Why do towns in the valley have more flash floods afterwards?",
+      "choices": [
+        "More rainwater is absorbed, so the river becomes much deeper",
+        "The soil becomes harder to erode, so the river is wider",
+        "Less rainwater is absorbed, so it flows quickly into the river",
+        "The trees that remain release their water into the river"
+      ],
+      "answer": "C",
+      "explanation": "Forests slow down and absorb rainwater. Without them, water and eroded soil rush into rivers, which overflow.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "523dae41-941b-4899-81aa-64f319e15370",
+      "topic": "3.2 Environmental Pollution",
+      "question": "Which practice helps farmers to avoid open burning of paddy straw after the harvest?",
+      "choices": [
+        "Turning the straw into compost or animal feed",
+        "Leaving the straw to block the village drains",
+        "Throwing the straw into the irrigation canal",
+        "Burning the straw at night instead of by day"
+      ],
+      "answer": "A",
+      "explanation": "Using the straw as compost or feed gives a useful product without releasing smoke and carbon dioxide.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "fca4b485-0590-4954-a6ca-f79f5aed7c3a",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "The diagram shows a wasp laying its eggs in butterfly eggs.\n\nThe young wasps feed on the contents of the butterfly eggs. Which type of interaction is this?",
+      "choices": [
+        "Commensalism",
+        "Parasitism",
+        "Mutualism",
+        "Competition"
+      ],
+      "answer": "B",
+      "explanation": "The wasp benefits while the butterfly eggs, which are the host, are harmed.",
+      "diagram": true
+    },
+    {
+      "id": "185",
+      "source": "8be99a4f-4dd2-4bfc-ad26-2f2b4933af9d",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "An area of sea is made a marine park and fishing is banned there. What is the most likely result after several years?",
+      "choices": [
+        "The seawater there turns into fresh water",
+        "The number and variety of fish increase",
+        "The number of fishing boats there increases",
+        "The coral reefs are destroyed by the fish"
+      ],
+      "answer": "B",
+      "explanation": "Fish can breed and grow without being caught, so their populations recover.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "8be99a4f-4dd2-4bfc-ad26-2f2b4933af9d",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "The number of Malayan tigers in the wild is falling because of forest clearing and illegal hunting. Which plan deals with both causes?",
+      "choices": [
+        "Build more roads so that visitors can see the tigers",
+        "Plant oil palm in the forests where the tigers live",
+        "Protect the forests and stop poachers with patrols",
+        "Move all the prey animals to a zoo in another state"
+      ],
+      "answer": "C",
+      "explanation": "Protecting the habitat deals with forest clearing, and patrols deal with illegal hunting.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "4fb308ae-3147-4e52-a887-89d52c2900fe",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "Solar panels on a roof have an output of 4 kW for 5 hours a day. Each kWh from the power station would release 0.6 kg of carbon dioxide. How much carbon dioxide is avoided in 30 days by using the panels?",
+      "choices": [
+        "1000 kg",
+        "360 kg",
+        "600 kg",
+        "72 kg"
+      ],
+      "answer": "B",
+      "explanation": "Energy = 4 × 5 × 30 = 600 kWh. 600 × 0.6 = 360 kg.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "7afb83ea-c55d-4a96-94f4-25120507ce48",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "A palm oil mill collects the methane given off by its waste water and uses it to generate electricity. Why does this reduce global warming in two ways?",
+      "choices": [
+        "Less methane escapes and less fossil fuel is burnt",
+        "Less methane escapes and more coal has to be burnt",
+        "More waste water is formed and less oil is produced",
+        "More methane escapes and less electricity is used"
+      ],
+      "answer": "A",
+      "explanation": "Methane is a strong greenhouse gas. Capturing it stops it from escaping, and the electricity replaces some that would come from fossil fuels.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "55539d96-29ae-478b-8c83-79aaaf21c06f",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "A new office building has large windows for daylight and plants growing on its roof. How do these features save energy?",
+      "choices": [
+        "Less electricity is used for lighting and cooling",
+        "More electricity is used for lighting and cooling",
+        "The windows store electricity for use at night",
+        "The plants generate electricity for the lamps"
+      ],
+      "answer": "A",
+      "explanation": "Daylight replaces some lamps, and the plants keep the roof cool so less air conditioning is needed.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "2139fe5e-f38c-4188-8f2d-b27be841107f",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "Electrocoagulation is a green technology used to treat waste water. How does it work?",
+      "choices": [
+        "An electric current makes tiny pollutants clump together",
+        "A strong magnet pulls the bacteria out of the waste water",
+        "A layer of oil on the surface absorbs the waste water",
+        "An electric current boils the waste water until it is dry"
+      ],
+      "answer": "A",
+      "explanation": "The clumps formed are large enough to float or settle, so they can be removed easily.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "cc2a1c53-1545-45b6-8228-374896f2921b",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "A floating trash trap is placed across a river. Which pollutant can it NOT remove from the water?",
+      "choices": [
+        "Polystyrene boxes",
+        "Dissolved fertiliser",
+        "Tree branches",
+        "Plastic bottles"
+      ],
+      "answer": "B",
+      "explanation": "A trash trap holds back floating solid waste. Dissolved substances pass through it with the water.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "4fb308ae-3147-4e52-a887-89d52c2900fe",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "A country releases 330 million tonnes of carbon dioxide a year. Its forests absorb 250 million tonnes, and Negative Emission Technology removes another 30 million tonnes. How much carbon dioxide is added to the atmosphere each year overall?",
+      "choices": [
+        "110 million tonnes",
+        "300 million tonnes",
+        "80 million tonnes",
+        "50 million tonnes"
+      ],
+      "answer": "D",
+      "explanation": "330 − 250 − 30 = 50 million tonnes.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "4fb308ae-3147-4e52-a887-89d52c2900fe",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "A city plans to become carbon neutral by 2050. What does carbon neutral mean?",
+      "choices": [
+        "The carbon dioxide released is twice the amount removed",
+        "The carbon dioxide released equals the amount removed",
+        "No product that contains carbon is used in the city",
+        "No living thing in the city is allowed to respire"
+      ],
+      "answer": "B",
+      "explanation": "The city may still release some carbon dioxide, but an equal amount must be taken out of the atmosphere.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "29ea8221-d150-491c-b51f-3c5baaedfbcb",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "A programme cleans beaches and stops plastic waste from entering the sea. Which United Nations Sustainable Development Goal does it support most directly?",
+      "choices": [
+        "Life Below Water",
+        "Zero Hunger",
+        "Gender Equality",
+        "Quality Education"
+      ],
+      "answer": "A",
+      "explanation": "Life Below Water aims to protect the oceans and marine life.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "505208e8-9f5d-45b7-a230-a366141c2533",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "A resident sees a factory burning rubbish in the open every night. What is the most responsible action to take?",
+      "choices": [
+        "Burn household rubbish at the same time",
+        "Ignore it because it takes place at night",
+        "Report it to the Department of Environment",
+        "Go into the factory alone to put out the fire"
+      ],
+      "answer": "C",
+      "explanation": "The Department of Environment is responsible for controlling pollution in Malaysia, including open burning.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "8be99a4f-4dd2-4bfc-ad26-2f2b4933af9d",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "Which behaviour by a group of hikers best protects a forest reserve?",
+      "choices": [
+        "Collecting wild orchids to plant in their own gardens",
+        "Feeding the monkeys with leftover bread and snacks",
+        "Keeping to the trail and taking their rubbish home",
+        "Cutting young trees to clear a wider path for others"
+      ],
+      "answer": "C",
+      "explanation": "Staying on the trail avoids damage to plants, and taking rubbish home keeps the habitat clean.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "25b5020f-3e9b-4b85-86b7-d00b060a0e1d",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "Fishermen are told to use nets with larger holes. How does this help to keep fish as a sustainable resource?",
+      "choices": [
+        "More fish of all sizes are caught each day",
+        "Adult fish escape and stop breeding",
+        "Young fish escape and grow up to breed",
+        "More plankton are trapped for fish to eat"
+      ],
+      "answer": "C",
+      "explanation": "If young fish are not caught, they can grow and reproduce, so there will be fish to catch in future.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "8be99a4f-4dd2-4bfc-ad26-2f2b4933af9d",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "Scientists collect the seeds of rare forest plants and store them in a cold, dry seed bank. What is the purpose of doing this?",
+      "choices": [
+        "To change the seeds into a type of fuel for vehicles",
+        "To allow the plants to be grown again if they die out",
+        "To make the seeds germinate as soon as they are stored",
+        "To make the rare plants extinct in their natural home"
+      ],
+      "answer": "B",
+      "explanation": "A seed bank conserves plant species. The seeds can be used to replant them if they disappear from the wild.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "4fb308ae-3147-4e52-a887-89d52c2900fe",
+      "topic": "3.3 Preservation and Conservation of the Environment",
+      "question": "A hydroelectric dam produces electricity without burning fuel. What is one harmful effect of building a large dam?",
+      "choices": [
+        "The amount of haze in the air increases",
+        "A large area of forest is flooded",
+        "A large amount of coal is used up",
+        "The ozone layer above it becomes thinner"
+      ],
+      "answer": "B",
+      "explanation": "Water held behind the dam covers a large area of land, which destroys habitats. Even renewable energy must be planned carefully.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "505208e8-9f5d-45b7-a230-a366141c2533",
+      "topic": "3.2 Environmental Pollution",
+      "question": "During a month when most people in a city stayed at home, the average API fell from 95 to 40, while the factories kept running as usual. What is the best inference?",
+      "choices": [
+        "The API does not depend on what people do",
+        "Staying at home produces more smoke than driving",
+        "Factories were the only source of the air pollution",
+        "Vehicles were a major source of the air pollution"
+      ],
+      "answer": "D",
+      "explanation": "The factories did not change, but there were far fewer vehicles on the road, so less exhaust gas was released.",
+      "diagram": false
     }
   ]
 }
