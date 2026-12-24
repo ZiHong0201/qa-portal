@@ -2206,6 +2206,801 @@
       "answer": "D",
       "explanation": "The number of cells falls from 800 to 120 as the dose rises from 0 to 15 mg, so a higher dose is more effective in this test.",
       "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "214c6411-2348-43e5-bd18-bfd4ba828171",
+      "topic": "6.1 Cell Division",
+      "question": "Chromatin threads in a nucleus are made up mainly of two substances. What are they?",
+      "choices": [
+        "Lipid and protein",
+        "Glucose and lipid",
+        "DNA and protein",
+        "DNA and starch"
+      ],
+      "answer": "C",
+      "explanation": "Chromatin consists of long DNA molecules wound around proteins. It condenses to form chromosomes.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "07af1b45-fd55-4c7d-958d-048dafaae4bf",
+      "topic": "6.1 Cell Division",
+      "question": "Which part of a flowering plant contains cells with haploid nuclei?",
+      "choices": [
+        "Leaf epidermis",
+        "Pollen grain",
+        "Root tip",
+        "Stem cortex"
+      ],
+      "answer": "B",
+      "explanation": "Pollen grains are formed by meiosis, so their nuclei are haploid. The other parts consist of diploid somatic cells.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "214c6411-2348-43e5-bd18-bfd4ba828171",
+      "topic": "6.1 Cell Division",
+      "question": "A chimpanzee and a potato plant both have 48 chromosomes in each body cell. Why are they so different?",
+      "choices": [
+        "Their chromosomes carry different genes",
+        "Only one of them has chromosomes in a nucleus",
+        "Their chromosomes are not made of DNA",
+        "Only one of them has homologous chromosomes"
+      ],
+      "answer": "A",
+      "explanation": "The features of an organism depend on the genes in its chromosomes, not just on the number of chromosomes.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "214c6411-2348-43e5-bd18-bfd4ba828171",
+      "topic": "6.1 Cell Division",
+      "question": "The gene for a characteristic is near the tip of one chromosome. Where is the gene for the same characteristic on its homologous partner?",
+      "choices": [
+        "At the opposite end of the partner",
+        "At any position along the partner",
+        "It is not found on the partner",
+        "At the same position near the tip"
+      ],
+      "answer": "D",
+      "explanation": "Homologous chromosomes carry genes for the same characteristics at the same positions.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "214c6411-2348-43e5-bd18-bfd4ba828171",
+      "topic": "6.1 Cell Division",
+      "question": "How many DNA molecules are in one chromosome that consists of two sister chromatids?",
+      "choices": [
+        "4",
+        "1",
+        "2",
+        "46"
+      ],
+      "answer": "C",
+      "explanation": "Each chromatid contains one DNA molecule. The two are identical copies made by DNA replication.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "Dividing cells are given labelled nucleotides for a short time. In which cells will the nuclei take in the most label to build DNA?",
+      "choices": [
+        "Cells in the G2 phase",
+        "Cells in the G1 phase",
+        "Cells in the M phase",
+        "Cells in the S phase"
+      ],
+      "answer": "D",
+      "explanation": "Nucleotides are the units of DNA. They are joined to make new DNA during the S phase.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "The amount of DNA is measured in 200 cells of a dividing tissue:\n\n10 units: 110 cells\nBetween 10 and 20 units: 50 cells\n20 units: 40 cells\n\nWhat percentage of the cells are in the S phase?",
+      "choices": [
+        "50%",
+        "20%",
+        "55%",
+        "25%"
+      ],
+      "answer": "D",
+      "explanation": "Cells replicating their DNA have between 10 and 20 units. 50 ÷ 200 × 100 = 25%.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "Which two processes make up the M phase of the cell cycle?",
+      "choices": [
+        "DNA replication and mitosis",
+        "Mitosis and cytokinesis",
+        "DNA replication and cell growth",
+        "Cell growth and cytokinesis"
+      ],
+      "answer": "B",
+      "explanation": "In the M phase the nucleus divides (mitosis) and then the cytoplasm divides (cytokinesis). Growth and DNA replication take place in interphase.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "Cell X divides every 12 hours and cell Y divides every 24 hours. One cell of each type is cultured for 48 hours and no cell dies. How many times as many X cells as Y cells are there?",
+      "choices": [
+        "8 times",
+        "12 times",
+        "4 times",
+        "2 times"
+      ],
+      "answer": "C",
+      "explanation": "X divides 4 times to give 16 cells. Y divides twice to give 4 cells. 16 ÷ 4 = 4.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "A 24-hour cell cycle is drawn as a pie chart. The sector for the S phase has an angle of 120°. How long is the S phase?",
+      "choices": [
+        "12 hours",
+        "5 hours",
+        "8 hours",
+        "6 hours"
+      ],
+      "answer": "C",
+      "explanation": "120 ÷ 360 × 24 hours = 8 hours.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "At metaphase of mitosis, each chromosome is attached to spindle fibres from both poles of the cell. Why is this important?",
+      "choices": [
+        "Its two chromatids can be pulled to the same pole",
+        "It can exchange segments with another chromosome",
+        "Its DNA can be replicated again before anaphase",
+        "Its two chromatids can be pulled to opposite poles"
+      ],
+      "answer": "D",
+      "explanation": "One sister chromatid is attached to each pole, so each daughter cell receives one copy.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "The distance between the sister chromatids of a chromosome is measured in a living cell:\n\n0 minutes: 0 µm\n5 minutes: 0 µm\n10 minutes: 0 µm\n15 minutes: 6 µm\n20 minutes: 12 µm\n\nWhen does anaphase begin?",
+      "choices": [
+        "Between 10 and 15 minutes",
+        "Between 5 and 10 minutes",
+        "Between 15 and 20 minutes",
+        "Between 0 and 5 minutes"
+      ],
+      "answer": "A",
+      "explanation": "Anaphase begins when the sister chromatids start to separate. They are still together at 10 minutes and are apart at 15 minutes.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "Scientists often count the chromosomes of a cell when it is in metaphase. Why is this stage suitable?",
+      "choices": [
+        "The chromosomes have already moved to the two poles",
+        "The chromosomes have changed back into chromatin",
+        "The chromosomes are fully condensed and easy to see",
+        "The chromosomes are long and thin inside the nucleus"
+      ],
+      "answer": "C",
+      "explanation": "At metaphase the chromosomes are short, thick and arranged at the equator, so they can be seen clearly.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "What would happen if the nuclear membrane did not break down during prophase of mitosis?",
+      "choices": [
+        "The chromatin could not replicate its DNA",
+        "The cell would immediately form four nuclei",
+        "Spindle fibres could not reach the chromosomes",
+        "Ribosomes could no longer make any protein"
+      ],
+      "answer": "C",
+      "explanation": "In mitosis of animals and plants, the nuclear membrane breaks down so that spindle fibres can attach to the chromosomes and move them.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "Why does a plant cell not divide its cytoplasm by forming a cleavage furrow?",
+      "choices": [
+        "Its rigid cell wall cannot be pulled inwards",
+        "Its nucleus does not divide before the cytoplasm",
+        "Its chromosomes stay at the equator of the cell",
+        "Its cytoplasm does not contain any vesicles"
+      ],
+      "answer": "A",
+      "explanation": "The cell wall is firm, so the cell cannot be pinched in the middle. A cell plate forms from the centre instead.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "A cell with 8 chromosomes divides by mitosis. By mistake, both sister chromatids of one chromosome go to the same pole. How many chromosomes do the two daughter cells have?",
+      "choices": [
+        "9 and 7",
+        "10 and 6",
+        "8 and 8",
+        "5 and 3"
+      ],
+      "answer": "A",
+      "explanation": "Each pole should receive 8. One pole receives an extra chromosome (8 + 1 = 9) and the other lacks one (8 − 1 = 7).",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "A cell has 2n = 14. How many DNA molecules are in the nucleus of each daughter cell just after mitosis ends?",
+      "choices": [
+        "56",
+        "14",
+        "28",
+        "7"
+      ],
+      "answer": "B",
+      "explanation": "Each daughter cell receives 14 chromosomes. Each consists of one DNA molecule until the DNA is replicated again.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "In preparing a slide of an onion root tip, the root tip is placed in warm dilute hydrochloric acid for a few minutes. What is the purpose of the acid?",
+      "choices": [
+        "To supply energy so that the cells divide faster",
+        "To replicate the DNA so that chromosomes appear",
+        "To stain the chromosomes so that they look red",
+        "To soften the tissue so that the cells separate"
+      ],
+      "answer": "D",
+      "explanation": "The acid loosens the bonds between the cell walls, so the root tip can be squashed into a thin layer of cells.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "01da0bae-c75b-4147-ac27-274e7f4f10f0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "In a root tip, 8% of the cells are in mitosis at any time. How many cells in mitosis are expected in a sample of 650 cells?",
+      "choices": [
+        "80",
+        "598",
+        "8",
+        "52"
+      ],
+      "answer": "D",
+      "explanation": "8 ÷ 100 × 650 = 52 cells.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "3781e181-87ff-406c-977a-59a913dc59b0",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "A plant cell with 12 chromosomes is treated with a chemical after its DNA has been replicated. The sister chromatids separate but do not move to the poles, and one nuclear membrane forms around all of them. How many chromosomes are in this nucleus?",
+      "choices": [
+        "24",
+        "12",
+        "48",
+        "6"
+      ],
+      "answer": "A",
+      "explanation": "The 12 chromosomes have 24 chromatids. After separating, each chromatid is a chromosome, and all 24 are in one nucleus.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "In plant tissue culture, the glassware and nutrient medium are sterilised before use. Why?",
+      "choices": [
+        "To kill the plant cells that divide too slowly",
+        "To make the plant cells divide by meiosis",
+        "To change the genes of the plant tissue",
+        "To kill microorganisms that would harm the tissue"
+      ],
+      "answer": "D",
+      "explanation": "Bacteria and fungi would grow quickly on the nutrient medium and destroy the plant tissue.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "Why is glucose added to the culture medium when a small piece of plant tissue is grown in the laboratory?",
+      "choices": [
+        "To give the tissue new genetic material",
+        "To stop the cells from forming a callus",
+        "To provide energy for the cells to divide",
+        "To kill bacteria growing on the tissue"
+      ],
+      "answer": "C",
+      "explanation": "The small piece of tissue cannot make enough food by photosynthesis. Glucose is used in cellular respiration to release energy for growth and mitosis.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "The steps below are used to grow orchids by tissue culture:\n\n1 A callus forms\n2 Plantlets are moved to soil\n3 A piece of tissue is placed in nutrient medium\n4 The callus develops into plantlets\n\nWhat is the correct order?",
+      "choices": [
+        "3, 4, 1, 2",
+        "1, 3, 4, 2",
+        "3, 1, 2, 4",
+        "3, 1, 4, 2"
+      ],
+      "answer": "D",
+      "explanation": "The tissue divides by mitosis into a callus, the callus develops into plantlets, and the plantlets are then planted in soil.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "A patient with serious burns is treated with a sheet of skin grown from his own healthy skin cells. Why is this skin accepted by his body?",
+      "choices": [
+        "It is genetically identical to his other cells",
+        "It has half the chromosomes of his other cells",
+        "It is made of cells that contain no nucleus",
+        "It has new combinations of his parents' genes"
+      ],
+      "answer": "A",
+      "explanation": "The sheet of skin is formed by mitosis from his own cells, so its genes are the same and his body does not treat it as foreign.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "Cultured meat is produced from a few stem cells taken from a cow. The cells are kept in a nutrient medium until there are millions of muscle cells. Which process increases the number of cells?",
+      "choices": [
+        "Mitosis",
+        "Fertilisation",
+        "Crossing over",
+        "Meiosis"
+      ],
+      "answer": "A",
+      "explanation": "Mitosis makes many genetically identical cells from the few stem cells.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "The liver cells of an elephant and a mouse are nearly the same size. Why is the liver of an elephant so much larger?",
+      "choices": [
+        "Its cells contain many more chromosomes",
+        "Its cells have many more nuclei than usual",
+        "More rounds of meiosis have formed more cells",
+        "More rounds of mitosis have formed more cells"
+      ],
+      "answer": "D",
+      "explanation": "If the cells are about the same size, a larger organ must have more cells. Body cells are added by mitosis.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "41bacf6d-aef9-4bde-9554-422df2026c99",
+      "topic": "6.2 Cell Cycle and Mitosis",
+      "question": "Human red blood cells live for about 120 days. What would happen after a few months if cells in the bone marrow could no longer divide by mitosis?",
+      "choices": [
+        "The red blood cells would divide by themselves",
+        "The number of red blood cells would fall",
+        "The number of red blood cells would stay the same",
+        "The red blood cells would become haploid"
+      ],
+      "answer": "B",
+      "explanation": "Old red blood cells are replaced by new cells formed from dividing bone marrow cells. Without mitosis, the dead cells are not replaced.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "33fecc90-9af2-4269-9b10-9b54d564605e",
+      "topic": "6.3 Meiosis",
+      "question": "An animal has 2n = 8. One of its cells is in late anaphase II of meiosis. How many chromosomes are in the whole cell at this moment?",
+      "choices": [
+        "4",
+        "8",
+        "16",
+        "2"
+      ],
+      "answer": "B",
+      "explanation": "The cell enters meiosis II with 4 chromosomes. When the sister chromatids separate there are 8 chromosomes, with 4 moving to each pole.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "33fecc90-9af2-4269-9b10-9b54d564605e",
+      "topic": "6.3 Meiosis",
+      "question": "A cell with 2n = 10 completes meiosis I. What is found in the nucleus of each cell formed?",
+      "choices": [
+        "10 chromosomes and 10 chromatids",
+        "5 chromosomes and 5 chromatids",
+        "5 chromosomes and 10 chromatids",
+        "10 chromosomes and 20 chromatids"
+      ],
+      "answer": "C",
+      "explanation": "Each cell receives one chromosome from each of the 5 pairs. Every chromosome still has two sister chromatids: 5 × 2 = 10.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "2ad4d46e-3cf7-49cb-8893-90ff92328ac7",
+      "topic": "6.3 Meiosis",
+      "question": "A cell has 2n = 16. During anaphase I of meiosis, how many chromosomes and chromatids move to each pole?",
+      "choices": [
+        "16 chromosomes, 16 chromatids",
+        "16 chromosomes, 32 chromatids",
+        "8 chromosomes, 16 chromatids",
+        "8 chromosomes, 8 chromatids"
+      ],
+      "answer": "C",
+      "explanation": "Homologous chromosomes separate, so 8 chromosomes go to each pole. Each still has two chromatids: 8 × 2 = 16.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "2ad4d46e-3cf7-49cb-8893-90ff92328ac7",
+      "topic": "6.3 Meiosis",
+      "question": "An organism has two pairs of homologous chromosomes. If there is no crossing over, how many different combinations of chromosomes are possible in its gametes?",
+      "choices": [
+        "6",
+        "4",
+        "2",
+        "8"
+      ],
+      "answer": "B",
+      "explanation": "A gamete receives either one of the first pair and either one of the second pair: 2 × 2 = 4 combinations.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "33fecc90-9af2-4269-9b10-9b54d564605e",
+      "topic": "6.3 Meiosis",
+      "question": "Two cells from an animal with 2n = 6 are observed. In cell X, 6 chromosomes lie in a single row at the equator. In cell Y, 3 homologous pairs lie at the equator. Which divisions are taking place?",
+      "choices": [
+        "X: meiosis II, Y: meiosis I",
+        "X: mitosis, Y: meiosis II",
+        "X: meiosis I, Y: mitosis",
+        "X: mitosis, Y: meiosis I"
+      ],
+      "answer": "D",
+      "explanation": "Homologous chromosomes are arranged in pairs only in metaphase I. A single row of all 6 chromosomes shows metaphase of mitosis.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "33fecc90-9af2-4269-9b10-9b54d564605e",
+      "topic": "6.3 Meiosis",
+      "question": "An animal has 2n = 6. One of its cells has 3 chromosomes in a single row at the equator, and each chromosome has two chromatids. Which stage is the cell in?",
+      "choices": [
+        "Anaphase II of meiosis",
+        "Metaphase II of meiosis",
+        "Metaphase of mitosis",
+        "Metaphase I of meiosis"
+      ],
+      "answer": "B",
+      "explanation": "The cell is haploid (n = 3) and its chromosomes are in a single row with their chromatids still joined, so it is in metaphase II.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "2ad4d46e-3cf7-49cb-8893-90ff92328ac7",
+      "topic": "6.3 Meiosis",
+      "question": "The amount of DNA in a nucleus changes in this order during one cell division process:\n\n10 units → 20 units → 10 units → 5 units\n\nWhich process is this?",
+      "choices": [
+        "Mitosis, as the DNA is halved twice",
+        "Meiosis, as the DNA is doubled twice",
+        "Meiosis, as the DNA is halved twice",
+        "Mitosis, as the DNA returns to 10 units"
+      ],
+      "answer": "C",
+      "explanation": "DNA is replicated once (10 to 20), then halved at meiosis I (20 to 10) and again at meiosis II (10 to 5).",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "2ad4d46e-3cf7-49cb-8893-90ff92328ac7",
+      "topic": "6.3 Meiosis",
+      "question": "Why would an exchange of segments between two sister chromatids not produce genetic variation?",
+      "choices": [
+        "Sister chromatids come from two parents",
+        "Sister chromatids contain no genes",
+        "Sister chromatids carry identical DNA",
+        "Sister chromatids are found only in mitosis"
+      ],
+      "answer": "C",
+      "explanation": "Sister chromatids are exact copies of each other, so exchanging equal segments changes nothing. Variation needs non-sister chromatids.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "2ad4d46e-3cf7-49cb-8893-90ff92328ac7",
+      "topic": "6.3 Meiosis",
+      "question": "One chromosome in a man's sperm has some segments that came from his father and others that came from his mother. What caused this?",
+      "choices": [
+        "DNA replication in the S phase",
+        "Separation of chromatids in anaphase II",
+        "Crossing over in prophase I",
+        "Cytokinesis after telophase I"
+      ],
+      "answer": "C",
+      "explanation": "In prophase I, non-sister chromatids of a homologous pair exchange segments, giving a chromosome with a new combination of genes.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "2ad4d46e-3cf7-49cb-8893-90ff92328ac7",
+      "topic": "6.3 Meiosis",
+      "question": "Besides events in meiosis, which event adds to the genetic variation among the children of the same parents?",
+      "choices": [
+        "Division of the zygote by mitosis",
+        "Replication of DNA in body cells",
+        "Growth of the embryo in the uterus",
+        "Random fusion of a sperm with an ovum"
+      ],
+      "answer": "D",
+      "explanation": "Each sperm and each ovum has a different combination of genes, and any sperm may fertilise the ovum.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "2ad4d46e-3cf7-49cb-8893-90ff92328ac7",
+      "topic": "6.3 Meiosis",
+      "question": "At the end of meiosis I, each chromosome still has two chromatids. Why are the cells formed already called haploid?",
+      "choices": [
+        "They have lost the DNA that came from one parent",
+        "They have one chromosome from each homologous pair",
+        "They have both chromosomes from each homologous pair",
+        "They have half as many chromatids in each chromosome"
+      ],
+      "answer": "B",
+      "explanation": "A haploid cell has only one set of chromosomes. The number of chromatids in each chromosome does not matter.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "214c6411-2348-43e5-bd18-bfd4ba828171",
+      "topic": "6.3 Meiosis",
+      "question": "A mule has 63 chromosomes, which come from two different species. Why is a mule usually unable to produce gametes?",
+      "choices": [
+        "Its chromosomes cannot all form homologous pairs",
+        "Its cells have too few chromosomes to stay alive",
+        "Its chromosomes do not contain any genetic material",
+        "Its body cells cannot divide by mitosis at all"
+      ],
+      "answer": "A",
+      "explanation": "In prophase I, homologous chromosomes must pair up. Chromosomes from two species do not match properly, so meiosis fails.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "c0342d02-117b-47cb-8cf3-84bb69d5f72b",
+      "topic": "6.3 Meiosis",
+      "question": "Which event does not take place during prophase I of meiosis?",
+      "choices": [
+        "Sister chromatids move to opposite poles",
+        "Segments of non-sister chromatids are exchanged",
+        "Chromosomes become shorter and thicker",
+        "Homologous chromosomes come together in pairs"
+      ],
+      "answer": "A",
+      "explanation": "Sister chromatids separate and move to the poles only in anaphase II.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "c0342d02-117b-47cb-8cf3-84bb69d5f72b",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "The chance of having a baby with Down syndrome is given for mothers of different ages:\n\n25 years: 1 in 1200\n35 years: 1 in 350\n45 years: 1 in 30\n\nWhat can be concluded?",
+      "choices": [
+        "The chance is the same for mothers of all ages",
+        "The chance increases with the mother's age",
+        "The chance decreases with the mother's age",
+        "Only mothers above 45 have babies with the syndrome"
+      ],
+      "answer": "B",
+      "explanation": "1 in 30 is a much greater chance than 1 in 1200, so the risk is higher for older mothers. Younger mothers can still be affected.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "c0342d02-117b-47cb-8cf3-84bb69d5f72b",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "Which failure during the formation of an ovum could directly cause it to receive an extra chromosome?",
+      "choices": [
+        "Homologous chromosomes do not cross over",
+        "The cytoplasm does not divide into equal parts",
+        "Spindle fibres do not separate a homologous pair",
+        "The ovum does not store enough food substances"
+      ],
+      "answer": "C",
+      "explanation": "If a homologous pair is not pulled apart, both chromosomes go to the same pole and may end up in the ovum.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "c0342d02-117b-47cb-8cf3-84bb69d5f72b",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "A plant has 2n = 8. All its chromosomes fail to separate during meiosis, so a gamete with 8 chromosomes is formed. This gamete fuses with a normal gamete. How many chromosomes are in the zygote?",
+      "choices": [
+        "8",
+        "12",
+        "16",
+        "4"
+      ],
+      "answer": "B",
+      "explanation": "A normal gamete has n = 4 chromosomes. 8 + 4 = 12.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "c0342d02-117b-47cb-8cf3-84bb69d5f72b",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "Why can Down syndrome not be cured by taking medicine?",
+      "choices": [
+        "The body cells have lost all of their chromosomes",
+        "The extra chromosome is present in the body cells",
+        "The body cells of the patient cannot divide at all",
+        "The microorganism that causes it cannot be killed"
+      ],
+      "answer": "B",
+      "explanation": "The extra chromosome 21 was present in the zygote and is copied into the body cells by mitosis. Medicine cannot remove it.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "24dd8a0a-cc3c-4484-ba37-b8d60f9d181e",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "Which change in a normal cell can turn it into a cancer cell?",
+      "choices": [
+        "An increase in the amount of glucose used",
+        "A rise in the number of ribosomes in the cell",
+        "Loss of water from the cell by osmosis",
+        "Damage to genes that control cell division"
+      ],
+      "answer": "D",
+      "explanation": "Mutation in the genes that control the cell cycle lets the cell divide by mitosis without control.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "24dd8a0a-cc3c-4484-ba37-b8d60f9d181e",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "People who work outdoors are advised to use sunscreen and wear long sleeves. How does this lower the risk of skin cancer?",
+      "choices": [
+        "Less oxygen reaches the mitochondria of skin cells",
+        "Less ultraviolet light reaches the DNA of skin cells",
+        "Skin cells stop dividing by mitosis under the cloth",
+        "More ultraviolet light is absorbed by the skin cells"
+      ],
+      "answer": "B",
+      "explanation": "Ultraviolet rays can damage DNA and cause mutations, which may lead to uncontrolled mitosis.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "24dd8a0a-cc3c-4484-ba37-b8d60f9d181e",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "Two tissue samples are taken from the same organ of a patient. In sample 1, 2% of the cells are in mitosis. In sample 2, 18% of the cells are in mitosis. What should the doctor suspect?",
+      "choices": [
+        "Sample 1 contains cells dividing by meiosis",
+        "Sample 2 may contain cancer cells",
+        "Sample 1 may contain cancer cells",
+        "Sample 2 contains cells that cannot divide"
+      ],
+      "answer": "B",
+      "explanation": "An unusually high percentage of dividing cells suggests uncontrolled mitosis. More tests are needed to confirm it.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "24dd8a0a-cc3c-4484-ba37-b8d60f9d181e",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "The yearly deaths from lung cancer per 100 000 men in a study are:\n\nNon-smokers: 10\n10 cigarettes a day: 60\n20 cigarettes a day: 120\n\nThe death rate of men who smoke 20 cigarettes a day is how many times that of non-smokers?",
+      "choices": [
+        "6 times",
+        "2 times",
+        "12 times",
+        "110 times"
+      ],
+      "answer": "C",
+      "explanation": "120 ÷ 10 = 12. The data show that smoking more cigarettes goes with a higher death rate from lung cancer.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "24dd8a0a-cc3c-4484-ba37-b8d60f9d181e",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "How do cancer cells differ from normal skin cells that are healing a wound?",
+      "choices": [
+        "Cancer cells divide by meiosis instead of by mitosis",
+        "Cancer cells do not stop dividing when enough cells form",
+        "Cancer cells divide without replicating their DNA",
+        "Cancer cells stop dividing as soon as they touch each other"
+      ],
+      "answer": "B",
+      "explanation": "Normal cells stop dividing when the wound has closed. Cancer cells ignore this control and form a tumour.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "3781e181-87ff-406c-977a-59a913dc59b0",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "During radiotherapy, the beam of radiation is aimed carefully at the tumour only. Why?",
+      "choices": [
+        "To make the tumour cells divide by meiosis",
+        "To help healthy cells divide more quickly",
+        "To avoid damaging the DNA of healthy cells",
+        "To stop healthy cells from using oxygen"
+      ],
+      "answer": "C",
+      "explanation": "Radiation can damage any cell it passes through, so healthy tissue around the tumour must receive as little as possible.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "3781e181-87ff-406c-977a-59a913dc59b0",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "A cancer has spread from the lung to the liver and bones. Why may chemotherapy be more suitable than surgery on the lung alone?",
+      "choices": [
+        "The drug changes cancer cells into healthy lung cells",
+        "The drug acts only on the organ where cancer began",
+        "The drug has no effect on any normal cell in the body",
+        "The drug is carried in the blood to all these organs"
+      ],
+      "answer": "D",
+      "explanation": "Surgery on the lung removes only the tumour there. Drugs in the bloodstream can reach cancer cells in many parts of the body.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "3781e181-87ff-406c-977a-59a913dc59b0",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "A patient's tumour can no longer be seen after treatment, but the doctor gives a few more rounds of chemotherapy. Why?",
+      "choices": [
+        "The drug is needed to keep normal cells dividing",
+        "The drug replaces chromosomes lost by the patient",
+        "A few remaining cancer cells help to heal the organ",
+        "A few remaining cancer cells could form a new tumour"
+      ],
+      "answer": "D",
+      "explanation": "Even one surviving cancer cell can divide again and again by mitosis, so the treatment aims to kill any that remain.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "3781e181-87ff-406c-977a-59a913dc59b0",
+      "topic": "6.4 Issues of Cell Division on Human Health",
+      "question": "A cancer drug stops the spindle fibres from shortening, but the chromosomes can still line up. At which point in the cell cycle will the treated cells stop?",
+      "choices": [
+        "Cytokinesis",
+        "Telophase",
+        "Prophase",
+        "Metaphase"
+      ],
+      "answer": "D",
+      "explanation": "The chromosomes reach the equator, but the sister chromatids cannot be pulled apart, so the cells do not go through anaphase.",
+      "diagram": false
     }
   ]
 }
