@@ -871,6 +871,1506 @@
       "answer": "A",
       "explanation": "Folic acid helps the baby's nervous system develop properly, so it is recommended for pregnant women.",
       "diagram": false
+    },
+    {
+      "id": "59",
+      "source": "5cfda45e-a689-4ed3-a442-50b3f62fe071",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The table shows the calorific values of three types of food.\n\nWhat mass of cucumber supplies the same amount of energy as 11 g of white bread?",
+      "choices": [
+        "64 g",
+        "20 g",
+        "165 g",
+        "212 g"
+      ],
+      "answer": "D",
+      "explanation": "Energy in the bread = 11 × 10.6 = 116.6 kJ. Mass of cucumber = 116.6 ÷ 0.55 = 212 g.",
+      "diagram": true
+    },
+    {
+      "id": "60",
+      "source": "5cfda45e-a689-4ed3-a442-50b3f62fe071",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The table shows the calorific values of three types of food.\n\nA piece of one of these foods has a mass of 65 g and supplies 689 kJ of energy. Which food is it?",
+      "choices": [
+        "Chicken meat",
+        "Either white bread or chicken meat",
+        "White bread",
+        "Cucumber"
+      ],
+      "answer": "C",
+      "explanation": "Energy per gram = 689 ÷ 65 = 10.6 kJ/g, which is the calorific value of white bread.",
+      "diagram": true
+    },
+    {
+      "id": "61",
+      "source": "c6781189-2600-4db4-b367-18beb367f1a6",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The first table shows the calorific values of several foods. The second table shows the breakfast menus of four people.\n\nHow much more energy does Firman's breakfast supply than Izzul's breakfast?",
+      "choices": [
+        "704.48 kJ",
+        "968.00 kJ",
+        "811.32 kJ",
+        "1431.50 kJ"
+      ],
+      "answer": "C",
+      "explanation": "Firman: 1272 + 624 + 2622 = 4518 kJ. Izzul: 1272 + 780 + 1654 + 0.68 = 3706.68 kJ. The difference is 811.32 kJ.",
+      "diagram": true
+    },
+    {
+      "id": "62",
+      "source": "eea355e7-03f5-4639-af0c-ae5ac798411e",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The table shows the calorific values of some foods.\n\nHow many bananas supply the same amount of energy as one glass of orange juice?",
+      "choices": [
+        "5",
+        "6",
+        "3",
+        "19"
+      ],
+      "answer": "B",
+      "explanation": "One glass of orange juice supplies 150 kJ and one banana supplies 25 kJ. 150 ÷ 25 = 6 bananas.",
+      "diagram": true
+    },
+    {
+      "id": "63",
+      "source": "eea355e7-03f5-4639-af0c-ae5ac798411e",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The table shows the calorific values of some foods.\n\nLina usually has a bowl of rice and a glass of orange juice. Which change lowers the energy in her meal by exactly 125 kJ?",
+      "choices": [
+        "Replacing the orange juice with plain water",
+        "Replacing the orange juice with a banana",
+        "Adding a banana to the meal",
+        "Replacing the rice with a banana"
+      ],
+      "answer": "B",
+      "explanation": "Her meal changes from 480 + 150 = 630 kJ to 480 + 25 = 505 kJ, a drop of 125 kJ. Plain water would lower it by 150 kJ.",
+      "diagram": true
+    },
+    {
+      "id": "64",
+      "source": "5cfda45e-a689-4ed3-a442-50b3f62fe071",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "What is meant by the calorific value of a food?",
+      "choices": [
+        "The energy needed to cook 1 g of the food until it is ready",
+        "The energy lost when 1 g of the food cools to room temperature",
+        "The energy released when 1 g of the food is completely oxidised",
+        "The energy stored in 1 g of the food as vitamins and minerals"
+      ],
+      "answer": "C",
+      "explanation": "Calorific value is the energy released by complete oxidation or combustion of 1 g of food. It is measured in kJ/g or kcal/g.",
+      "diagram": false
+    },
+    {
+      "id": "65",
+      "source": "eea355e7-03f5-4639-af0c-ae5ac798411e",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "The label on a cereal bar states that it supplies 250 kcal of energy. What is this value in kilojoules?\n[1 kcal = 4.2 kJ]",
+      "choices": [
+        "1000 kJ",
+        "60 kJ",
+        "254 kJ",
+        "1050 kJ"
+      ],
+      "answer": "D",
+      "explanation": "250 × 4.2 = 1050 kJ. Dividing by 4.2 instead of multiplying gives the wrong answer of about 60 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "66",
+      "source": "c6781189-2600-4db4-b367-18beb367f1a6",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "A pupil has taken in 6300 kJ of energy by evening. How many kilocalories is this?\n[1 kcal = 4.2 kJ]",
+      "choices": [
+        "1575 kcal",
+        "1500 kcal",
+        "6304 kcal",
+        "26 460 kcal"
+      ],
+      "answer": "B",
+      "explanation": "6300 ÷ 4.2 = 1500 kcal. Multiplying by 4.2 would give 26 460, which is wrong.",
+      "diagram": false
+    },
+    {
+      "id": "67",
+      "source": "5cfda45e-a689-4ed3-a442-50b3f62fe071",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "A small packet of nuts contains 14 g of fat, 6 g of carbohydrate and 8 g of protein. Fat supplies 37 kJ/g, while carbohydrate and protein each supply 17 kJ/g. Which nutrient supplies the most energy in the packet?",
+      "choices": [
+        "Fat, 238 kJ",
+        "Fat, 518 kJ",
+        "Protein, 136 kJ",
+        "Carbohydrate, 102 kJ"
+      ],
+      "answer": "B",
+      "explanation": "Fat: 14 × 37 = 518 kJ; protein: 8 × 17 = 136 kJ; carbohydrate: 6 × 17 = 102 kJ. 238 kJ comes from using 17 kJ/g for fat.",
+      "diagram": false
+    },
+    {
+      "id": "68",
+      "source": "c6781189-2600-4db4-b367-18beb367f1a6",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "Two adults of the same age and sex do the same office job. P has a mass of 85 kg and Q has a mass of 55 kg. Why does P need more energy each day than Q?",
+      "choices": [
+        "A larger body digests its food more slowly",
+        "A larger body loses no heat to the surroundings",
+        "A larger body needs more energy to keep it working",
+        "A larger body does not store any energy as fat"
+      ],
+      "answer": "C",
+      "explanation": "Body size affects energy needs. A larger body has more living tissue, so it needs more energy for its basic processes.",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "eea355e7-03f5-4639-af0c-ae5ac798411e",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "Two people of the same age, sex, body size and occupation live in different countries. One lives in a very cold country and the other in Malaysia. Who needs more energy each day, and why?",
+      "choices": [
+        "The one in the cold country, to maintain body temperature",
+        "Both need the same, because climate has no effect",
+        "The one in Malaysia, because hot food is eaten more often",
+        "The one in Malaysia, because sweating releases energy"
+      ],
+      "answer": "A",
+      "explanation": "In a cold climate the body loses heat faster, so more energy is needed to keep the body temperature constant.",
+      "diagram": false
+    },
+    {
+      "id": "70",
+      "source": "c6781189-2600-4db4-b367-18beb367f1a6",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "Four people have the same body mass. Their activities on one day are:\nP: sleeps for 9 hours and reads\nQ: drives a taxi\nR: cleans the house\nS: carries cement bags at a building site\n\nWhich order shows their energy needs from the lowest to the highest?",
+      "choices": [
+        "P, R, Q, S",
+        "S, R, Q, P",
+        "Q, P, S, R",
+        "P, Q, R, S"
+      ],
+      "answer": "D",
+      "explanation": "The more vigorous the activity, the more energy is used. Resting uses the least and carrying heavy loads uses the most.",
+      "diagram": false
+    },
+    {
+      "id": "71",
+      "source": "c6781189-2600-4db4-b367-18beb367f1a6",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "For several months, Hafiz takes in 12 500 kJ of energy a day but uses only 10 200 kJ a day. What happens to the extra 2300 kJ each day?",
+      "choices": [
+        "It is stored in his body as extra water",
+        "It is changed into vitamins and minerals",
+        "It is removed from his body in urine",
+        "It is stored in his body as fat"
+      ],
+      "answer": "D",
+      "explanation": "When energy intake is more than energy use, the excess is stored as fat. Over time this leads to overweight and obesity.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "c6781189-2600-4db4-b367-18beb367f1a6",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "For a long time, a boy takes in much less energy than his body uses. Which effect is most likely?",
+      "choices": [
+        "His body begins to make its own food",
+        "He loses body mass and becomes weak",
+        "His blood vessels become blocked with fat",
+        "He gains body mass and becomes obese"
+      ],
+      "answer": "B",
+      "explanation": "With too little energy from food, the body breaks down its own fat and muscle. He becomes thin and tired.",
+      "diagram": false
+    },
+    {
+      "id": "73",
+      "source": "5cfda45e-a689-4ed3-a442-50b3f62fe071",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "A 0.5 g peanut is burnt completely under a boiling tube of water, and the water absorbs 6 kJ of heat. Based on this result, what is the calorific value of the peanut?",
+      "choices": [
+        "6 kJ/g",
+        "3 kJ/g",
+        "6.5 kJ/g",
+        "12 kJ/g"
+      ],
+      "answer": "D",
+      "explanation": "Calorific value = energy ÷ mass of food = 6 ÷ 0.5 = 12 kJ/g. Multiplying by 0.5 gives the wrong answer of 3 kJ/g.",
+      "diagram": false
+    },
+    {
+      "id": "74",
+      "source": "5cfda45e-a689-4ed3-a442-50b3f62fe071",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "A pupil burns a piece of bread under a test tube of water to estimate its calorific value. The value obtained is lower than the true value. What is the most likely reason?",
+      "choices": [
+        "The thermometer was placed in the water",
+        "The bread was weighed before it was burnt",
+        "Some heat was lost to the surrounding air",
+        "The water absorbed heat from the bread"
+      ],
+      "answer": "C",
+      "explanation": "Not all the heat from the burning bread reaches the water. Some is lost to the surroundings, so the calculated value is too low.",
+      "diagram": false
+    },
+    {
+      "id": "75",
+      "source": "eea355e7-03f5-4639-af0c-ae5ac798411e",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "A piece of boiled chicken supplies 480 kJ of energy. The same piece supplies 680 kJ when it is deep fried in oil. Which statement best explains the difference?",
+      "choices": [
+        "Boiling adds minerals that lower the energy value",
+        "The fried chicken absorbs oil, which is rich in energy",
+        "Frying turns the water in the chicken into protein",
+        "The high temperature is stored in the fried chicken"
+      ],
+      "answer": "B",
+      "explanation": "Oil is a fat and supplies more energy per gram than any other class of food. Oil absorbed during frying raises the energy value.",
+      "diagram": false
+    },
+    {
+      "id": "76",
+      "source": "eea355e7-03f5-4639-af0c-ae5ac798411e",
+      "topic": "2.1 Calorific Value of Food",
+      "question": "A cup of sweet drink supplies 700 kJ of energy. Cycling uses 28 kJ of energy per minute. How long must a pupil cycle to use up the energy from the drink?",
+      "choices": [
+        "25 minutes",
+        "196 minutes",
+        "28 minutes",
+        "20 minutes"
+      ],
+      "answer": "A",
+      "explanation": "Time = 700 ÷ 28 = 25 minutes.",
+      "diagram": false
+    },
+    {
+      "id": "77",
+      "source": "7612347c-cc82-48df-b968-d7ceaa80ff2c",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "The diagram shows a plant with a nutrient deficiency.\n\nThe N : P : K ratios of four fertilisers are given below. Which fertiliser is the most suitable for this plant?",
+      "choices": [
+        "5 : 5 : 20",
+        "10 : 10 : 5",
+        "20 : 5 : 5",
+        "5 : 20 : 5"
+      ],
+      "answer": "A",
+      "explanation": "Brown spots on the older leaves show a lack of potassium (K). The fertiliser with the ratio 5 : 5 : 20 has the largest share of potassium.",
+      "diagram": true
+    },
+    {
+      "id": "78",
+      "source": "7612347c-cc82-48df-b968-d7ceaa80ff2c",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "The diagram shows a plant that lacks a certain nutrient.\n\nWhich description of the affected leaves is correct?",
+      "choices": [
+        "All the leaves have fallen off the stem",
+        "The older, lower leaves have brown spots",
+        "All the leaves have turned completely purple",
+        "The youngest leaves at the top have brown spots"
+      ],
+      "answer": "B",
+      "explanation": "Only the two lowest, oldest leaves have brown spots. The young leaves near the top look healthy.",
+      "diagram": true
+    },
+    {
+      "id": "79",
+      "source": "627b7474-ddd2-4f81-b5f6-b0309ea2e1ee",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "The diagram shows a set-up used to study the growth of a seedling.\n\nA pupil wants to find out the effect of a lack of magnesium. What should the pupil change in the set-up?",
+      "choices": [
+        "Remove the black paper from the boiling tube",
+        "Use a culture solution with every nutrient except magnesium",
+        "Use a culture solution that contains only magnesium",
+        "Use a seedling that has had its roots cut off"
+      ],
+      "answer": "B",
+      "explanation": "Only the nutrient being studied should be missing. Any difference from a seedling in a complete solution is then due to the lack of magnesium.",
+      "diagram": true
+    },
+    {
+      "id": "80",
+      "source": "627b7474-ddd2-4f81-b5f6-b0309ea2e1ee",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "The diagram shows a seedling growing in a culture solution.\n\nTo study the effect of a lack of nitrogen, a second seedling is needed as the control. In which solution should the control seedling be grown?",
+      "choices": [
+        "Distilled water without nutrients",
+        "A culture solution without potassium",
+        "A culture solution without nitrogen",
+        "A complete culture solution"
+      ],
+      "answer": "D",
+      "explanation": "The control receives all the nutrients, so it shows normal growth for comparison with the seedling that lacks nitrogen.",
+      "diagram": true
+    },
+    {
+      "id": "81",
+      "source": "627b7474-ddd2-4f81-b5f6-b0309ea2e1ee",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "The diagram shows a seedling growing in a culture solution.\n\nA pupil compares several such set-ups, each lacking a different nutrient. Which factor must be kept the same in all of them?",
+      "choices": [
+        "The type and size of the seedlings",
+        "The height of the seedlings at the end",
+        "The colour of the leaves at the end",
+        "The nutrient missing from the solution"
+      ],
+      "answer": "A",
+      "explanation": "The type and size of the seedlings are constant variables. The missing nutrient is changed, and the leaf colour and height are the results.",
+      "diagram": true
+    },
+    {
+      "id": "82",
+      "source": "627b7474-ddd2-4f81-b5f6-b0309ea2e1ee",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "Air is pumped regularly into the culture solution in which a seedling is growing. Why is this done?",
+      "choices": [
+        "To supply nitrogen gas for the leaves to use",
+        "To supply oxygen for the roots to respire",
+        "To keep the culture solution free of minerals",
+        "To stop the culture solution from getting light"
+      ],
+      "answer": "B",
+      "explanation": "Root cells need oxygen for respiration, and there is little oxygen in still water. Plants cannot use nitrogen gas directly.",
+      "diagram": false
+    },
+    {
+      "id": "83",
+      "source": "9a1c1622-6adc-44d9-8fae-c67ce95d33b8",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "Three macronutrients are obtained by plants from air and water, not from mineral salts in the soil. Which elements are they?",
+      "choices": [
+        "Iron, copper and zinc",
+        "Calcium, magnesium and sulphur",
+        "Nitrogen, phosphorus and potassium",
+        "Carbon, hydrogen and oxygen"
+      ],
+      "answer": "D",
+      "explanation": "Plants obtain carbon and oxygen from the air, and hydrogen and oxygen from water. The other elements are absorbed as mineral ions from the soil.",
+      "diagram": false
+    },
+    {
+      "id": "84",
+      "source": "9a1c1622-6adc-44d9-8fae-c67ce95d33b8",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "Which pair consists of one macronutrient and one micronutrient, in that order?",
+      "choices": [
+        "Copper and manganese",
+        "Sulphur and magnesium",
+        "Calcium and boron",
+        "Zinc and nitrogen"
+      ],
+      "answer": "C",
+      "explanation": "Calcium is a macronutrient and boron is a micronutrient. Zinc and nitrogen are given in the opposite order.",
+      "diagram": false
+    },
+    {
+      "id": "85",
+      "source": "7612347c-cc82-48df-b968-d7ceaa80ff2c",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "The leaves of a plant turn yellow between the veins because the plant cannot make enough chlorophyll. Which macronutrient, found in the chlorophyll molecule, is it lacking?",
+      "choices": [
+        "Potassium",
+        "Calcium",
+        "Phosphorus",
+        "Magnesium"
+      ],
+      "answer": "D",
+      "explanation": "Magnesium is a component of chlorophyll. Without enough of it, the leaves lose their green colour, starting between the veins.",
+      "diagram": false
+    },
+    {
+      "id": "86",
+      "source": "9a1c1622-6adc-44d9-8fae-c67ce95d33b8",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "What is the main function of nitrogen in a plant?",
+      "choices": [
+        "To store starch",
+        "To make proteins",
+        "To open the stomata",
+        "To absorb sunlight directly"
+      ],
+      "answer": "B",
+      "explanation": "Nitrogen is needed to make proteins, and also chlorophyll. That is why plants that lack nitrogen are stunted and yellow.",
+      "diagram": false
+    },
+    {
+      "id": "87",
+      "source": "9a1c1622-6adc-44d9-8fae-c67ce95d33b8",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "Which nutrient is needed to build strong cell walls in plants?",
+      "choices": [
+        "Nitrogen",
+        "Molybdenum",
+        "Copper",
+        "Calcium"
+      ],
+      "answer": "D",
+      "explanation": "Calcium is needed to form the cell walls (middle lamella). A lack of it causes the young leaves and shoot tips to become deformed.",
+      "diagram": false
+    },
+    {
+      "id": "88",
+      "source": "627b7474-ddd2-4f81-b5f6-b0309ea2e1ee",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "Four similar seedlings are grown for four weeks in different culture solutions. The results are:\nComplete solution: height 24 cm, green leaves\nWithout nitrogen: height 11 cm, yellow leaves\nWithout phosphorus: height 16 cm, purplish leaves\nWithout magnesium: height 19 cm, yellow leaves\n\nThe lack of which nutrient reduces the height of the seedlings the most?",
+      "choices": [
+        "Nitrogen",
+        "Phosphorus",
+        "Magnesium",
+        "Phosphorus and magnesium equally"
+      ],
+      "answer": "A",
+      "explanation": "Compared with 24 cm in the complete solution, the seedling without nitrogen is 13 cm shorter. The others are 8 cm and 5 cm shorter.",
+      "diagram": false
+    },
+    {
+      "id": "89",
+      "source": "9a1c1622-6adc-44d9-8fae-c67ce95d33b8",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "A pupil says, \"Micronutrients are not important because plants need so little of them.\" Which reply is correct?",
+      "choices": [
+        "Plants can use more nitrogen to replace a micronutrient",
+        "Growth is still affected if a micronutrient is missing",
+        "Micronutrients are needed only by animals, not by plants",
+        "Plants need more micronutrients than macronutrients"
+      ],
+      "answer": "B",
+      "explanation": "Micronutrients are needed only in small amounts, but plants cannot grow normally without them, and other nutrients cannot replace them.",
+      "diagram": false
+    },
+    {
+      "id": "90",
+      "source": "9a1c1622-6adc-44d9-8fae-c67ce95d33b8",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "The young leaves of a vegetable plant turn yellow although the soil has enough macronutrients. Which micronutrient, needed to make chlorophyll, is the plant likely to be lacking?",
+      "choices": [
+        "Iron",
+        "Potassium",
+        "Boron",
+        "Sulphur"
+      ],
+      "answer": "A",
+      "explanation": "Iron is a micronutrient needed to make chlorophyll. A lack of it makes the young leaves yellow. Potassium and sulphur are macronutrients.",
+      "diagram": false
+    },
+    {
+      "id": "91",
+      "source": "7612347c-cc82-48df-b968-d7ceaa80ff2c",
+      "topic": "2.2 Nutrient Requirements of Plants",
+      "question": "The label on a 20 kg bag of fertiliser shows that it contains 15% nitrogen, 10% phosphorus and 5% potassium by mass. What mass of nitrogen is in the bag?",
+      "choices": [
+        "1 kg",
+        "15 kg",
+        "2 kg",
+        "3 kg"
+      ],
+      "answer": "D",
+      "explanation": "Mass of nitrogen = 15 ÷ 100 × 20 = 3 kg. The bag has 2 kg of phosphorus and 1 kg of potassium.",
+      "diagram": false
+    },
+    {
+      "id": "92",
+      "source": "b439e11d-9817-48af-808d-7b0f204fa27a",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The diagram shows part of the nitrogen cycle.\n\nWhat is the effect on crops if process M happens too quickly in the soil?",
+      "choices": [
+        "They grow faster because they take in the nitrogen gas",
+        "They grow faster because there is more nitrate to absorb",
+        "They grow poorly because there is less nitrate to absorb",
+        "They are not affected because nitrate is not a nutrient"
+      ],
+      "answer": "C",
+      "explanation": "M turns nitrate ions into nitrogen gas, which plants cannot use. The soil loses nitrates, so the crops make less protein.",
+      "diagram": true
+    },
+    {
+      "id": "93",
+      "source": "b439e11d-9817-48af-808d-7b0f204fa27a",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The diagram shows part of the nitrogen cycle.\n\nWhat can a farmer do to slow down process M in the soil?",
+      "choices": [
+        "Loosen the soil and improve its drainage",
+        "Cover the soil with an airtight plastic sheet",
+        "Flood the field with water for many weeks",
+        "Press the soil down with heavy machines"
+      ],
+      "answer": "A",
+      "explanation": "M is denitrification, which happens fastest when there is little oxygen. Loose, well-drained soil contains more air.",
+      "diagram": true
+    },
+    {
+      "id": "94",
+      "source": "b439e11d-9817-48af-808d-7b0f204fa27a",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The diagram shows part of the nitrogen cycle.\n\nWhich process changes the product of M back into compounds that plants can use?",
+      "choices": [
+        "Denitrification",
+        "Nitrogen fixation",
+        "Transpiration",
+        "Respiration"
+      ],
+      "answer": "B",
+      "explanation": "The product of M is nitrogen gas. Nitrogen fixation by bacteria or lightning turns it into nitrogen compounds again.",
+      "diagram": true
+    },
+    {
+      "id": "95",
+      "source": "76cb4747-745c-4e42-9a51-1f5832c6ded5",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The diagram shows part of the nitrogen cycle.\n\nHow are the ammonium compounds in the soil produced before process K takes place?",
+      "choices": [
+        "Nitrite ions are absorbed by plant roots",
+        "Dead organisms and waste are decomposed",
+        "Nitrate ions are washed into the river",
+        "Nitrogen gas is released by leaves"
+      ],
+      "answer": "B",
+      "explanation": "Bacteria and fungi decompose dead organisms, faeces and urine into ammonium compounds. Process K then changes these into nitrite ions.",
+      "diagram": true
+    },
+    {
+      "id": "96",
+      "source": "76cb4747-745c-4e42-9a51-1f5832c6ded5",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The diagram shows part of the nitrogen cycle.\n\nWhat must happen to the product of process K before most plants use it?",
+      "choices": [
+        "It is changed into nitrogen gas",
+        "It is changed into protein in the soil",
+        "It is changed into nitrate ions",
+        "It is changed back into ammonium compounds"
+      ],
+      "answer": "C",
+      "explanation": "The nitrite ions are changed into nitrate ions in the second stage of nitrification. Plants then absorb the nitrate ions.",
+      "diagram": true
+    },
+    {
+      "id": "97",
+      "source": "76cb4747-745c-4e42-9a51-1f5832c6ded5",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The diagram shows part of the nitrogen cycle.\n\nA chemical spilt on a field kills the bacteria that carry out process K. Which change happens first in the soil?",
+      "choices": [
+        "Nitrite ions build up",
+        "Nitrate ions build up",
+        "Root nodules build up",
+        "Ammonium compounds build up"
+      ],
+      "answer": "D",
+      "explanation": "Without these bacteria, ammonium compounds are still produced by decomposition but are no longer changed into nitrite ions, so they build up.",
+      "diagram": true
+    },
+    {
+      "id": "98",
+      "source": "9e995dd6-3ea7-44d6-bf0e-3e65450e7022",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The diagram shows the roots of a leguminous plant that contain bacteria R.\n\nBacteria R and the plant both benefit from living together. What do bacteria R obtain from the plant?",
+      "choices": [
+        "Food made by the plant",
+        "Sunlight absorbed by the roots",
+        "Nitrogen gas made by the plant",
+        "Nitrates stored in the leaves"
+      ],
+      "answer": "A",
+      "explanation": "The plant supplies food such as sugars and shelter to the bacteria. In return, the bacteria supply nitrogen compounds. This is mutualism.",
+      "diagram": true
+    },
+    {
+      "id": "99",
+      "source": "9e995dd6-3ea7-44d6-bf0e-3e65450e7022",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The diagram shows the roots of a leguminous plant that contain bacteria R.\n\nAfter the harvest, a farmer ploughs these roots into the soil. How does this help the next crop?",
+      "choices": [
+        "The decomposed roots add nitrogen compounds to the soil",
+        "The bacteria turn nitrates into nitrogen gas for the crop",
+        "The decomposed roots remove nitrates from the soil",
+        "The living roots shade the next crop from sunlight"
+      ],
+      "answer": "A",
+      "explanation": "The roots and nodules are rich in nitrogen compounds. When they decompose, the soil gains nitrates for the next crop.",
+      "diagram": true
+    },
+    {
+      "id": "100",
+      "source": "60d8b9ed-cbbc-4da0-b2ef-98336b91594f",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "About 78% of the air is nitrogen, yet plants may still suffer from a lack of nitrogen. Why?",
+      "choices": [
+        "Plants cannot use nitrogen gas directly from the air",
+        "Nitrogen gas is destroyed by strong sunlight",
+        "Plants take in nitrogen gas only during the night",
+        "Nitrogen gas is too heavy to reach the leaves"
+      ],
+      "answer": "A",
+      "explanation": "Nitrogen gas must first be fixed into compounds such as nitrates. Plants absorb these from the soil through their roots.",
+      "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "f500cda6-b0d5-4a06-a851-e63896f2171b",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "How do animals obtain the nitrogen they need to make body proteins?",
+      "choices": [
+        "By drinking water without minerals",
+        "By absorbing nitrates through the skin",
+        "By eating plants or other animals",
+        "By breathing in nitrogen gas"
+      ],
+      "answer": "C",
+      "explanation": "Plants use nitrates to make plant proteins. Animals obtain the nitrogen when they eat plants or other animals.",
+      "diagram": false
+    },
+    {
+      "id": "102",
+      "source": "1f00ab5f-e285-4522-acc4-a03fbe4af50e",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "After heavy rain, some nitrate ions from farmland are carried into a river. What is this loss of nitrate ions from the soil called?",
+      "choices": [
+        "Nitrogen fixation",
+        "Decomposition",
+        "Nitrification",
+        "Leaching"
+      ],
+      "answer": "D",
+      "explanation": "Nitrate ions dissolve easily in water. Rainwater washes them out of the soil, which is called leaching.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "f500cda6-b0d5-4a06-a851-e63896f2171b",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The following processes occur in the nitrogen cycle:\n\nI  Nitrogen fixation by bacteria\nII  Denitrification\nIII  Fixation by lightning\nIV  Leaching\n\nWhich processes increase the nitrogen compounds in the soil?",
+      "choices": [
+        "I and II only",
+        "I and III only",
+        "III and IV only",
+        "II and IV only"
+      ],
+      "answer": "B",
+      "explanation": "Nitrogen-fixing bacteria and lightning turn nitrogen gas into compounds that enter the soil. Denitrification and leaching remove nitrates from the soil.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "1f00ab5f-e285-4522-acc4-a03fbe4af50e",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "The following steps are part of the nitrogen cycle:\n\nP: Nitrates are absorbed by plants.\nQ: Dead plants are decomposed into ammonium compounds.\nR: Ammonium compounds are changed into nitrates.\nS: Plants use the nitrates to make proteins.\n\nStarting with P, what is the correct order?",
+      "choices": [
+        "P, S, R, Q",
+        "P, R, S, Q",
+        "P, S, Q, R",
+        "P, Q, R, S"
+      ],
+      "answer": "C",
+      "explanation": "Plants absorb nitrates, use them to make proteins and then die. Decomposers produce ammonium compounds, which nitrifying bacteria change into nitrates.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "60d8b9ed-cbbc-4da0-b2ef-98336b91594f",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "In one year, a field gains 40 kg of nitrogen from fixation and 25 kg from decomposition. It loses 30 kg to crops, 15 kg through leaching and 8 kg through denitrification. What is the overall change in the nitrogen in the soil?",
+      "choices": [
+        "A gain of 20 kg",
+        "A gain of 65 kg",
+        "A loss of 12 kg",
+        "A gain of 12 kg"
+      ],
+      "answer": "D",
+      "explanation": "Gains: 40 + 25 = 65 kg. Losses: 30 + 15 + 8 = 53 kg. Overall: 65 − 53 = 12 kg gained.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "1f00ab5f-e285-4522-acc4-a03fbe4af50e",
+      "topic": "2.3 Nitrogen Cycle",
+      "question": "Farmer P plants maize on the same field every season. Farmer Q plants maize and then long beans in turn. After several years, Q's soil has more nitrates. Why?",
+      "choices": [
+        "Maize changes all the nitrates into ammonium",
+        "Long beans do not need to absorb any nutrients to grow",
+        "Maize roots release nitrogen gas into the soil",
+        "Long beans have nitrogen-fixing bacteria in their roots"
+      ],
+      "answer": "D",
+      "explanation": "Long beans are leguminous plants. The bacteria in their root nodules fix nitrogen from the air, which replaces the nitrates used by the maize.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "fe5924df-99b1-4d8f-befa-ade57e60ab21",
+      "topic": "2.4 Food Production Technology",
+      "question": "The diagram shows a fertigation system used on a farm.\n\nWhat is carried to the plants through the pipes?",
+      "choices": [
+        "Soil mixed with natural compost",
+        "Water mixed with dissolved fertiliser",
+        "Dry fertiliser in the form of powder",
+        "Air mixed with chemical pesticides"
+      ],
+      "answer": "B",
+      "explanation": "Fertigation combines fertilising with irrigation. Fertiliser from the tank dissolves in water and flows through the pipes to the plants.",
+      "diagram": true
+    },
+    {
+      "id": "108",
+      "source": "fe5924df-99b1-4d8f-befa-ade57e60ab21",
+      "topic": "2.4 Food Production Technology",
+      "question": "The diagram shows a modern method used in food production.\n\nWhat is the advantage of having the controller?",
+      "choices": [
+        "The farmer does not need to provide any fertiliser",
+        "The farmer can adjust the system from a distance",
+        "The plants can grow without any light energy",
+        "The plants can grow without water or nutrients"
+      ],
+      "answer": "B",
+      "explanation": "The controller is linked wirelessly to the system, so the farmer can control the water and fertiliser supply without walking to each bed.",
+      "diagram": true
+    },
+    {
+      "id": "109",
+      "source": "fe5924df-99b1-4d8f-befa-ade57e60ab21",
+      "topic": "2.4 Food Production Technology",
+      "question": "The diagram shows a modern method used in food production.\n\nHow does this method reduce the waste of fertiliser compared with spreading it by hand?",
+      "choices": [
+        "The right amount is sent straight to the plants",
+        "The fertiliser is changed into nitrogen gas first",
+        "The fertiliser is spread evenly over all empty land",
+        "The plants no longer absorb any mineral salts"
+      ],
+      "answer": "A",
+      "explanation": "The system delivers a measured amount of dissolved fertiliser directly to the plants, so less is wasted or washed away.",
+      "diagram": true
+    },
+    {
+      "id": "110",
+      "source": "0c8a6dc6-5bf0-42f6-9271-41e33994b425",
+      "topic": "2.4 Food Production Technology",
+      "question": "A research institute crosses a paddy plant that gives a high yield with one that resists disease. What is the aim of this work?",
+      "choices": [
+        "To produce paddy that needs no sunlight or water",
+        "To reduce the number of paddy grains on each plant",
+        "To stop farmers from planting paddy twice a year",
+        "To produce a quality breed with both useful features"
+      ],
+      "answer": "D",
+      "explanation": "Research into quality breeds combines useful features, such as high yield and disease resistance, so more food can be produced.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "0c8a6dc6-5bf0-42f6-9271-41e33994b425",
+      "topic": "2.4 Food Production Technology",
+      "question": "A farmer changes from an ordinary paddy variety to a quality breed. His yield rises from 4 tonnes to 6 tonnes per hectare. What is the percentage increase in yield?",
+      "choices": [
+        "50%",
+        "20%",
+        "33%",
+        "67%"
+      ],
+      "answer": "A",
+      "explanation": "Increase = 6 − 4 = 2 tonnes. Percentage increase = 2 ÷ 4 × 100% = 50%.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "fe5924df-99b1-4d8f-befa-ade57e60ab21",
+      "topic": "2.4 Food Production Technology",
+      "question": "How does using a combine harvester help to increase food production in Malaysia?",
+      "choices": [
+        "Pests are attracted away from the crop by the machine",
+        "The soil gains nitrates each time the machine is used",
+        "A large area can be harvested quickly by few workers",
+        "The paddy plants grow taller before they are harvested"
+      ],
+      "answer": "C",
+      "explanation": "Modern machines save time and labour, so larger areas can be planted and harvested.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "ca99cb02-27c0-47c9-992f-5adb42a2be7a",
+      "topic": "2.4 Food Production Technology",
+      "question": "On an integrated farm, chicken droppings feed the fish in a pond, and the pond water is used on the vegetables. What is the main advantage of this system?",
+      "choices": [
+        "More chemical fertiliser has to be bought",
+        "The animals no longer need to be fed",
+        "Waste from one activity is used by another",
+        "Each activity needs a separate plot of land"
+      ],
+      "answer": "C",
+      "explanation": "Integrated farming makes good use of land and reduces waste, because the waste from one activity is a resource for another.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "ca99cb02-27c0-47c9-992f-5adb42a2be7a",
+      "topic": "2.4 Food Production Technology",
+      "question": "Rubber smallholders rear goats between the rows of trees. Which benefit does this give?",
+      "choices": [
+        "The goats eat the weeds and their droppings fertilise the soil",
+        "The goats pollinate the trees and their droppings kill pests",
+        "The goats provide shade and their droppings store rainwater",
+        "The goats loosen the bark so that more latex can be collected"
+      ],
+      "answer": "A",
+      "explanation": "The land produces both rubber and meat. The goats control the weeds and their droppings act as natural fertiliser.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "ca99cb02-27c0-47c9-992f-5adb42a2be7a",
+      "topic": "2.4 Food Production Technology",
+      "question": "A farmer plants maize, groundnuts and cassava on the same plot in different seasons, one after another. What is this practice called?",
+      "choices": [
+        "Hydroponics",
+        "Fertigation",
+        "Crop rotation",
+        "Mixed cropping"
+      ],
+      "answer": "C",
+      "explanation": "In crop rotation, different crops are planted in turn on the same land. In mixed cropping, different crops are planted at the same time.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "97e3b7a0-af7f-43b9-8744-03da96c36e0f",
+      "topic": "2.4 Food Production Technology",
+      "question": "Which is a disadvantage of using too much chemical pesticide on a farm?",
+      "choices": [
+        "It increases the number of natural enemies of the pests",
+        "It can kill useful insects and pollute the environment",
+        "It turns all the nitrates in the soil into proteins",
+        "It always makes the crops grow more slowly than weeds"
+      ],
+      "answer": "B",
+      "explanation": "Pesticides can also kill useful organisms such as bees, and leave harmful residues in the soil, water and food.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "97e3b7a0-af7f-43b9-8744-03da96c36e0f",
+      "topic": "2.4 Food Production Technology",
+      "question": "Before introducing a predator to control an insect pest, scientists study what the predator eats. What is the main reason for this?",
+      "choices": [
+        "To make sure it eats the crop together with the pest",
+        "To find out how much chemical pesticide it can store",
+        "To make sure it does not harm other useful organisms",
+        "To find out how much fertiliser it adds to the soil"
+      ],
+      "answer": "C",
+      "explanation": "In biological control, the predator should attack the pest only. If it eats useful organisms, the balance of the ecosystem is upset.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "0c8a6dc6-5bf0-42f6-9271-41e33994b425",
+      "topic": "2.4 Food Production Technology",
+      "question": "The government holds courses to teach farmers modern farming methods and financial planning. Which effort to increase food production does this show?",
+      "choices": [
+        "Education and guidance for farmers",
+        "Optimum use of land and water",
+        "Biological control of crop pests",
+        "Research into new quality breeds"
+      ],
+      "answer": "A",
+      "explanation": "Courses and advice help farmers learn new skills and technology so that they can produce more food.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "0c8a6dc6-5bf0-42f6-9271-41e33994b425",
+      "topic": "2.4 Food Production Technology",
+      "question": "A growing population needs more food, but the farmland in a district cannot be enlarged. Which step is the most suitable?",
+      "choices": [
+        "Grow vegetables in stacked layers in a building",
+        "Leave part of the land unplanted for many years",
+        "Plant fewer crops so that each gets more space",
+        "Turn the farmland into a new housing area"
+      ],
+      "answer": "A",
+      "explanation": "Growing crops in layers (vertical farming) produces more food from the same area of land.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "259cef34-be92-4dba-854e-871429ce731f",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a basket of strawberries that carries a symbol.\n\nWhy are strawberries treated using the technology shown by the symbol instead of being canned?",
+      "choices": [
+        "They become drier because water is removed",
+        "They stay cold because ice is packed with them",
+        "They stay fresh because little heat is used",
+        "They become sweeter because sugar is added"
+      ],
+      "answer": "C",
+      "explanation": "The symbol shows that the fruit has been irradiated. Irradiation kills microorganisms without cooking the fruit, so it stays fresh.",
+      "diagram": true
+    },
+    {
+      "id": "121",
+      "source": "259cef34-be92-4dba-854e-871429ce731f",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a basket of strawberries that carries a symbol.\n\nA customer worries that eating the strawberries will expose her to radiation. Which reply is correct?",
+      "choices": [
+        "The radiation can be washed off with water",
+        "The radiation is removed by freezing the fruit",
+        "The fruit is radioactive but only on its skin",
+        "The treated fruit does not become radioactive"
+      ],
+      "answer": "D",
+      "explanation": "The radiation passes through the fruit and kills microorganisms. It does not stay in the fruit, so the fruit is not radioactive.",
+      "diagram": true
+    },
+    {
+      "id": "122",
+      "source": "259cef34-be92-4dba-854e-871429ce731f",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a basket of strawberries that carries a symbol.\n\nHow does the treatment shown by the symbol slow down the spoiling of the strawberries?",
+      "choices": [
+        "It kills the microorganisms on the fruit",
+        "It removes all the oxygen around the fruit",
+        "It lowers the temperature of the fruit",
+        "It covers the fruit with a layer of salt"
+      ],
+      "answer": "A",
+      "explanation": "Irradiation uses radiation such as gamma rays to kill microorganisms and insects, so the fruit spoils more slowly.",
+      "diagram": true
+    },
+    {
+      "id": "123",
+      "source": "0c72d618-31c8-4798-bc27-81c416ec8a26",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a substance used in cooking.\n\nWho should be the most careful to limit the use of this substance?",
+      "choices": [
+        "A person who lacks vitamin C",
+        "A person with poor eyesight",
+        "A person with high blood pressure",
+        "A person who is lactose intolerant"
+      ],
+      "answer": "C",
+      "explanation": "Monosodium glutamate contains sodium. Too much sodium raises blood pressure, so people with hypertension should limit it.",
+      "diagram": true
+    },
+    {
+      "id": "124",
+      "source": "0c72d618-31c8-4798-bc27-81c416ec8a26",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a substance used in cooking.\n\nWhy does a cook add this substance to a pot of soup?",
+      "choices": [
+        "To give the soup a brighter colour",
+        "To make the soup thick and smooth",
+        "To make the taste of the soup stronger",
+        "To stop the oil in the soup separating"
+      ],
+      "answer": "C",
+      "explanation": "Monosodium glutamate (MSG) is a flavouring. It enhances the taste of food but does not change its colour or thickness.",
+      "diagram": true
+    },
+    {
+      "id": "125",
+      "source": "937de15c-bd3d-4ad9-8ad8-423828f35605",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows the change in an apple slice after it is left in the air.\n\nA pupil wants to show that lemon juice prevents this change. Which control should be used?",
+      "choices": [
+        "A whole apple with its skin, kept in a refrigerator",
+        "A similar slice with lemon juice, left in the air",
+        "A similar slice without lemon juice, left in the air",
+        "A slice of mango with lemon juice, left in the air"
+      ],
+      "answer": "C",
+      "explanation": "The control should differ only in the lemon juice. If it turns brown while the treated slice does not, the lemon juice prevented the change.",
+      "diagram": true
+    },
+    {
+      "id": "126",
+      "source": "937de15c-bd3d-4ad9-8ad8-423828f35605",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows the change in an apple slice after it is left in the air.\n\nBesides coating the slice with an antioxidant, which step would slow down this change the most?",
+      "choices": [
+        "Leaving the slice in warm sunlight",
+        "Placing the slice in front of a fan",
+        "Sealing the slice in a vacuum pack",
+        "Cutting the slice into smaller pieces"
+      ],
+      "answer": "C",
+      "explanation": "The change is caused by oxidation. Vacuum packing removes the air, so there is little oxygen to react with the slice.",
+      "diagram": true
+    },
+    {
+      "id": "127",
+      "source": "937de15c-bd3d-4ad9-8ad8-423828f35605",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows the change in an apple slice after it is left in the air.\n\nWhich type of food additive is used in processed food to prevent this kind of change?",
+      "choices": [
+        "Antioxidant",
+        "Flavouring",
+        "Sweetener",
+        "Emulsifier"
+      ],
+      "answer": "A",
+      "explanation": "The slice turns brown because it is oxidised. Antioxidants, such as ascorbic acid, prevent or slow down oxidation.",
+      "diagram": true
+    },
+    {
+      "id": "128",
+      "source": "e9097c2f-79c4-4636-b8e9-b862cfa294e3",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows fish and squid being preserved.\n\nWhy are the fish and squid placed on a net instead of on a solid board?",
+      "choices": [
+        "Salt can fall through so they taste less salty",
+        "Sunlight is blocked so they stay cool longer",
+        "Water is held back so they stay moist longer",
+        "Air can reach both sides so they dry faster"
+      ],
+      "answer": "D",
+      "explanation": "The holes in the net let air move around the food, so water evaporates from both sides and the food dries faster.",
+      "diagram": true
+    },
+    {
+      "id": "129",
+      "source": "e9097c2f-79c4-4636-b8e9-b862cfa294e3",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows fish and squid being preserved.\n\nThe total mass of the fish falls from 2.0 kg to 0.8 kg during this process. What percentage of the original mass has been lost?",
+      "choices": [
+        "12%",
+        "150%",
+        "60%",
+        "40%"
+      ],
+      "answer": "C",
+      "explanation": "Mass lost = 2.0 − 0.8 = 1.2 kg, mostly water. Percentage = 1.2 ÷ 2.0 × 100% = 60%.",
+      "diagram": true
+    },
+    {
+      "id": "130",
+      "source": "edfda313-37c2-4b16-8cd4-f1496b6a63fb",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows fish being processed at a fishing village.\n\nWhich is a disadvantage of processing the fish in this way?",
+      "choices": [
+        "Dust and flies can reach the uncovered fish",
+        "The fish gain water and become much heavier",
+        "The fish must be kept frozen all the time",
+        "A lot of electricity is needed to dry the fish"
+      ],
+      "answer": "A",
+      "explanation": "The fish are spread out in the open, so they can be contaminated by dust and flies. The Sun supplies the energy free of charge.",
+      "diagram": true
+    },
+    {
+      "id": "131",
+      "source": "edfda313-37c2-4b16-8cd4-f1496b6a63fb",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows fish being dried at a fishing village.\n\nWhich equipment would let the villagers continue this type of food processing during the rainy season?",
+      "choices": [
+        "A pressure cooker",
+        "An electric food dryer",
+        "A vacuum flask",
+        "A chest freezer"
+      ],
+      "answer": "B",
+      "explanation": "An electric dryer removes water from the fish using warm air, so it does not depend on the weather. A freezer keeps food but does not dry it.",
+      "diagram": true
+    },
+    {
+      "id": "132",
+      "source": "5165e66a-c9b7-4f9d-8434-44a7aa8ffa0b",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a bottle of milk and the storage instructions on its label.\n\nWhich action follows both instructions?",
+      "choices": [
+        "Keep it in a warm cupboard and drink it on the day after the expiry date",
+        "Keep it on the kitchen table and finish it before the expiry date",
+        "Keep it in a refrigerator and drink it a week after the expiry date",
+        "Keep it in a refrigerator and finish it before the expiry date"
+      ],
+      "answer": "D",
+      "explanation": "The label says \"Keep refrigerated\" and \"Use before expiry date\". Both must be followed for the milk to be safe.",
+      "diagram": true
+    },
+    {
+      "id": "133",
+      "source": "5165e66a-c9b7-4f9d-8434-44a7aa8ffa0b",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a bottle of milk and part of its label.\n\nA shop stocks this milk and also sealed boxes of UHT milk. How should the two be stored before they are opened?",
+      "choices": [
+        "This milk in a refrigerator, UHT milk at room temperature",
+        "This milk at room temperature, UHT milk in a refrigerator",
+        "Both kinds of milk must be stored at room temperature",
+        "Both kinds of milk must be stored inside a freezer"
+      ],
+      "answer": "A",
+      "explanation": "This label says \"Keep refrigerated\". UHT milk has had all its microorganisms killed and is sealed, so it keeps at room temperature.",
+      "diagram": true
+    },
+    {
+      "id": "134",
+      "source": "b1f08b5a-a047-40d7-b5a6-8d838cd46ab5",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a jar of mayonnaise and its ingredients.\n\nWhich ingredient supplies the most energy per gram?",
+      "choices": [
+        "Salt",
+        "Vinegar",
+        "Vegetable oil",
+        "Sugar"
+      ],
+      "answer": "C",
+      "explanation": "Vegetable oil is a fat, and fats supply more energy per gram than any other class of food.",
+      "diagram": true
+    },
+    {
+      "id": "135",
+      "source": "b1f08b5a-a047-40d7-b5a6-8d838cd46ab5",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows a jar of mayonnaise and its ingredients.\n\nWhich two ingredients would separate into layers if they were shaken together and left to stand?",
+      "choices": [
+        "Water and vegetable oil",
+        "Water and salt",
+        "Water and vinegar",
+        "Water and sugar"
+      ],
+      "answer": "A",
+      "explanation": "Oil does not mix with water and floats on top of it. Vinegar mixes with water, and sugar and salt dissolve in it.",
+      "diagram": true
+    },
+    {
+      "id": "136",
+      "source": "41630e92-fcfa-482f-9ee3-7de576ce9b34",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows the label of a bottle of chili sauce.\n\nBesides sodium benzoate, which ingredient helps to stop the growth of microorganisms?",
+      "choices": [
+        "Vinegar",
+        "No other ingredient",
+        "Chili paste",
+        "Colouring"
+      ],
+      "answer": "A",
+      "explanation": "Vinegar is acidic, and most microorganisms cannot grow well in acidic conditions. Colouring only changes how the sauce looks.",
+      "diagram": true
+    },
+    {
+      "id": "137",
+      "source": "41630e92-fcfa-482f-9ee3-7de576ce9b34",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows the label of a bottle of chili sauce.\n\nA family uses 15 g of this sauce every day. How many days will one full bottle last?",
+      "choices": [
+        "15 days",
+        "20 days",
+        "30 days",
+        "45 days"
+      ],
+      "answer": "B",
+      "explanation": "The net weight is 300 g. 300 ÷ 15 = 20 days.",
+      "diagram": true
+    },
+    {
+      "id": "138",
+      "source": "41630e92-fcfa-482f-9ee3-7de576ce9b34",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows the label of a bottle of chili sauce.\n\nWhat is the purpose of the additive that is listed just before sodium benzoate?",
+      "choices": [
+        "To stop bacteria growing in the sauce",
+        "To stop the sauce from being oxidised",
+        "To make the sauce look more attractive",
+        "To make the sauce taste more sour"
+      ],
+      "answer": "C",
+      "explanation": "The ingredient before sodium benzoate is colouring. It improves the appearance of the sauce or replaces colour lost in processing.",
+      "diagram": true
+    },
+    {
+      "id": "139",
+      "source": "ab7fcd1d-50e1-47ec-941e-ef1816a385e9",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows the label on a can of mangoes. The ingredients are fresh mango, sugar, salt, benzoic acid, flavouring and sunset yellow.\n\nHow do the sugar and salt help the mangoes to keep longer?",
+      "choices": [
+        "They seal the can so that air cannot enter it",
+        "They lower the temperature inside the can",
+        "They supply oxygen that microorganisms cannot use",
+        "They draw water out of microorganisms by osmosis"
+      ],
+      "answer": "D",
+      "explanation": "In a concentrated sugar or salt solution, microorganisms lose water by osmosis and cannot grow.",
+      "diagram": true
+    },
+    {
+      "id": "140",
+      "source": "ab7fcd1d-50e1-47ec-941e-ef1816a385e9",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The diagram shows the label on a can of mangoes. The ingredients are fresh mango, sugar, salt, benzoic acid, flavouring and sunset yellow.\n\nWhich ingredient should a person with diabetes mellitus be most careful about?",
+      "choices": [
+        "Sunset yellow",
+        "Sugar",
+        "Salt",
+        "Benzoic acid"
+      ],
+      "answer": "B",
+      "explanation": "The body of a person with diabetes mellitus cannot control the blood sugar level well, so added sugar should be limited.",
+      "diagram": true
+    },
+    {
+      "id": "141",
+      "source": "c4b248fd-e955-4d46-9c4b-8e99dfbefaeb",
+      "topic": "2.5 Food Processing Technology",
+      "question": "Pasteurised milk lasts only a few days in a refrigerator, but UHT milk in a sealed pack lasts for months. Which statement explains this?",
+      "choices": [
+        "Some microorganisms survive pasteurisation",
+        "Pasteurisation adds microorganisms to the milk",
+        "UHT treatment removes all the water from milk",
+        "UHT milk contains no nutrients for bacteria"
+      ],
+      "answer": "A",
+      "explanation": "Pasteurisation kills most but not all microorganisms. The much higher temperature in UHT treatment kills all of them.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "7f949601-ccc6-46c5-9d3a-4a14060558bc",
+      "topic": "2.5 Food Processing Technology",
+      "question": "A shopper finds a can of sardines that is swollen at both ends. What should the shopper do, and why?",
+      "choices": [
+        "Buy it, because the gas shows that the fish is still fresh",
+        "Leave it, because microorganisms inside may have made gas",
+        "Buy it, because a swollen can holds more food than normal",
+        "Leave it, because the can must contain too much water"
+      ],
+      "answer": "B",
+      "explanation": "A swollen can shows that microorganisms are growing in the food and releasing gas. The food is not safe to eat.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "68b52ec9-1b5a-4766-91c6-d71618e3932c",
+      "topic": "2.5 Food Processing Technology",
+      "question": "Four pieces of the same bread are kept under these conditions:\nP: moist, 30 °C\nQ: moist, 4 °C\nR: dry, 4 °C\nS: moist, 20 °C\n\nOn which piece will mould appear first?",
+      "choices": [
+        "S",
+        "Q",
+        "P",
+        "R"
+      ],
+      "answer": "C",
+      "explanation": "Microorganisms grow fastest in moist and warm conditions. A low temperature or a lack of water slows their growth.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "6b9bd72a-2375-41bc-853a-f70e6c6d2233",
+      "topic": "2.5 Food Processing Technology",
+      "question": "A food trader adds an amount of preservative that is above the permitted limit. Why is this wrong?",
+      "choices": [
+        "It turns the food into a health food",
+        "It makes the food lighter in mass",
+        "It makes the food spoil much sooner",
+        "It can harm the health of consumers"
+      ],
+      "answer": "D",
+      "explanation": "Food additives must be permitted types used within the legal limits. Too much can harm the health of consumers over time.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "273b31ac-908f-45f9-8bd7-7b68fe433dd6",
+      "topic": "2.5 Food Processing Technology",
+      "question": "The label on a tub of ice cream lists sucrose, lecithin, tartrazine and vanilla essence. Which additive is matched correctly with its type?",
+      "choices": [
+        "Vanilla essence: colouring",
+        "Sucrose: antioxidant",
+        "Lecithin: emulsifier",
+        "Tartrazine: preservative"
+      ],
+      "answer": "C",
+      "explanation": "Lecithin is an emulsifier. Tartrazine is a colouring, sucrose is a sweetener and vanilla essence is a flavouring.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "98515066-66e6-4ef1-be50-e98b27af569d",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "The diagram shows the food groups on a healthy plate.\n\nWhich food could replace the piece of meat without changing the food group?",
+      "choices": [
+        "Tofu",
+        "Watermelon",
+        "Potato",
+        "Noodles"
+      ],
+      "answer": "A",
+      "explanation": "Meat fills the protein section. Tofu is made from soya beans and is rich in protein, while noodles and potato are carbohydrates.",
+      "diagram": true
+    },
+    {
+      "id": "147",
+      "source": "98515066-66e6-4ef1-be50-e98b27af569d",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "The diagram shows the food groups on a healthy plate.\n\nA boy always leaves out the foods in the largest section. Which problem is he most likely to have?",
+      "choices": [
+        "Constipation, due to a lack of fibre",
+        "Low energy, due to a lack of starch",
+        "Muscle loss, due to a lack of protein",
+        "Obesity, due to too many vitamins"
+      ],
+      "answer": "A",
+      "explanation": "The largest section holds vegetables and fruit, which supply fibre, vitamins and minerals. A lack of fibre causes constipation.",
+      "diagram": true
+    },
+    {
+      "id": "148",
+      "source": "98515066-66e6-4ef1-be50-e98b27af569d",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "The diagram shows the food groups on a healthy plate.\n\nWhat is the main function of the foods in the section with the bread?",
+      "choices": [
+        "To supply energy for the body",
+        "To build and repair body tissues",
+        "To help the blood carry oxygen",
+        "To prevent the disease scurvy"
+      ],
+      "answer": "A",
+      "explanation": "Bread is rich in carbohydrates, which are the main source of energy. Proteins are used to build and repair tissues.",
+      "diagram": true
+    },
+    {
+      "id": "149",
+      "source": "cce4cff9-fdbb-41ed-916e-2798b449d086",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "The diagram shows a girl with an eating disorder looking into a mirror.\n\nWhat does the reflection represent?",
+      "choices": [
+        "How she will look if she eats less food",
+        "How her body looked before she grew up",
+        "How she wrongly thinks her body looks",
+        "How other people see her body at present"
+      ],
+      "answer": "C",
+      "explanation": "She is very thin, but the image in the mirror is fat. This shows that people with anorexia nervosa believe they are fat when they are not.",
+      "diagram": true
+    },
+    {
+      "id": "150",
+      "source": "cce4cff9-fdbb-41ed-916e-2798b449d086",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "The diagram shows a girl with an eating disorder looking into a mirror.\n\nWhich action would help the girl the most?",
+      "choices": [
+        "Avoiding her family and eating meals alone",
+        "Exercising for longer and skipping her meals",
+        "Getting help from a doctor and a counsellor",
+        "Taking slimming pills and drinking less water"
+      ],
+      "answer": "C",
+      "explanation": "Anorexia nervosa affects both the mind and the body, so she needs medical treatment, counselling and support from her family.",
+      "diagram": true
+    },
+    {
+      "id": "151",
+      "source": "97ebf983-5ef8-4cba-ae8f-78d1b6a8e808",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "The diagram shows the favourite foods of a teenage girl.\n\nWhich snack would be a healthier choice for her?",
+      "choices": [
+        "Fresh guava slices",
+        "Fried banana with syrup",
+        "Chocolate biscuits",
+        "Sweetened yoghurt drink"
+      ],
+      "answer": "A",
+      "explanation": "Fresh guava is rich in fibre and vitamin C and has no added sugar. The other snacks are high in sugar or fat.",
+      "diagram": true
+    },
+    {
+      "id": "152",
+      "source": "97ebf983-5ef8-4cba-ae8f-78d1b6a8e808",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "The diagram shows the favourite foods of a teenage girl.\n\nBesides raising her blood sugar level, how can eating these foods often harm her teeth?",
+      "choices": [
+        "Bacteria turn the sugar into acid that attacks the enamel",
+        "Fat in the food replaces the calcium found in the enamel",
+        "Protein in the food makes the enamel grow too thick",
+        "Fibre in the food scrapes the enamel off the teeth"
+      ],
+      "answer": "A",
+      "explanation": "Bacteria in the mouth act on sugar and produce acid. The acid dissolves the enamel and causes tooth decay.",
+      "diagram": true
+    },
+    {
+      "id": "153",
+      "source": "761cf0ff-5278-40f3-ba3f-41c2fe82529c",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "Which statement about health supplements is correct?",
+      "choices": [
+        "They must be taken every day by all healthy people",
+        "They supply all the energy that the body needs in a day",
+        "They add nutrients but do not replace a balanced diet",
+        "They can be taken in any amount without any side effects"
+      ],
+      "answer": "C",
+      "explanation": "Supplements such as vitamin tablets add nutrients that the diet may lack. A balanced diet is still needed, and too much can be harmful.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "761cf0ff-5278-40f3-ba3f-41c2fe82529c",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "An online seller claims that a health drink cures every disease. What should a consumer do first before buying it?",
+      "choices": [
+        "Check that many famous people have advertised it",
+        "Check that it is approved by the Ministry of Health",
+        "Check that the bottle has an attractive colour",
+        "Check that it is the most expensive drink on sale"
+      ],
+      "answer": "B",
+      "explanation": "Health products should be approved by or registered with the Ministry of Health Malaysia. Price, advertisements and packaging do not prove safety.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "97ebf983-5ef8-4cba-ae8f-78d1b6a8e808",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "The label on a 500 ml bottle of isotonic drink states that it contains 7 g of sugar per 100 ml. How much sugar does a pupil take in by drinking the whole bottle?",
+      "choices": [
+        "71 g",
+        "14 g",
+        "35 g",
+        "7 g"
+      ],
+      "answer": "C",
+      "explanation": "500 ml is 5 × 100 ml, so the sugar taken in is 5 × 7 = 35 g.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "761cf0ff-5278-40f3-ba3f-41c2fe82529c",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "What is the main purpose of an isotonic drink for an athlete after a long, tiring race?",
+      "choices": [
+        "To replace water and mineral salts lost in sweat",
+        "To remove extra oxygen from the lungs quickly",
+        "To supply protein that builds muscles at once",
+        "To lower the amount of water in the blood"
+      ],
+      "answer": "A",
+      "explanation": "Sweating removes water and mineral salts from the body. An isotonic drink replaces them and also supplies some sugar.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "97ebf983-5ef8-4cba-ae8f-78d1b6a8e808",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "Two drinks have these contents in one glass:\nDrink X: 28 g of sugar, 0 g of fibre\nDrink Y: 9 g of sugar, 4 g of fibre\n\nWhich drink is the better choice for daily use, and why?",
+      "choices": [
+        "X, because it has less sugar and more fibre",
+        "Y, because it has more sugar and more fibre",
+        "X, because it has more sugar and less fibre",
+        "Y, because it has less sugar and more fibre"
+      ],
+      "answer": "D",
+      "explanation": "Drink Y has less sugar, so it lowers the risk of obesity and diabetes mellitus. It also has fibre, which helps to prevent constipation.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "0c72d618-31c8-4798-bc27-81c416ec8a26",
+      "topic": "2.6 Health Food and Health Drinks",
+      "question": "An adult is advised to take in not more than 2000 mg of sodium a day. A bowl of instant noodles with all its seasoning contains 1600 mg of sodium. What is the best advice for an adult who has eaten one bowl?",
+      "choices": [
+        "Take in not more than 400 mg of sodium from other food",
+        "Eat one more bowl to reach the advised amount of sodium",
+        "Take in not more than 1600 mg of sodium from other food",
+        "Eat salted fish and crisps because the limit is not reached"
+      ],
+      "answer": "A",
+      "explanation": "2000 − 1600 = 400 mg is left for the day. Going above the limit often increases the risk of hypertension.",
+      "diagram": false
     }
   ]
 }
