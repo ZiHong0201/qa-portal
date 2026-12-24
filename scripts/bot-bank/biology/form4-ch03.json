@@ -2086,6 +2086,921 @@
       "answer": "D",
       "explanation": "In osmosis water moves by itself towards the concentrated solution. In reverse osmosis, pressure pushes water the other way, from the concentrated to the dilute side.",
       "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "69abebf0-7956-40bf-a122-6bbb0fa1a2a2",
+      "topic": "3.1 Structure of Plasma Membrane",
+      "question": "A few phospholipid molecules are spread in a single layer on the surface of water in a dish. How will they be arranged?",
+      "choices": [
+        "Heads and tails both lying under the water",
+        "Heads in the water and tails in the air",
+        "Tails joined to one another in a closed ring",
+        "Tails in the water and heads in the air"
+      ],
+      "answer": "B",
+      "explanation": "The heads are hydrophilic, so they stay in the water. The hydrophobic tails point away from it, into the air.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "69abebf0-7956-40bf-a122-6bbb0fa1a2a2",
+      "topic": "3.1 Structure of Plasma Membrane",
+      "question": "A scientist examines both surfaces of a piece of plasma membrane. Carbohydrate chains are found on surface 1 but not on surface 2. What can be concluded?",
+      "choices": [
+        "Surface 1 faced the outside of the cell",
+        "Surface 2 was attached to a cell wall",
+        "Surface 1 faced the cytoplasm of the cell",
+        "Surface 1 has no phospholipid heads"
+      ],
+      "answer": "A",
+      "explanation": "The carbohydrate chains of glycoproteins and glycolipids are on the outer surface of the plasma membrane.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "87b92825-cbfe-4655-aa29-8ce16de91b16",
+      "topic": "3.1 Structure of Plasma Membrane",
+      "question": "Pieces of beetroot were washed and kept in water at different temperatures for 10 minutes. The colour of the water was recorded.\n\n25 °C: colourless\n45 °C: very pale pink\n65 °C: dark red\n\nWhat is the best explanation for the result at 65 °C?",
+      "choices": [
+        "Heat damaged the membranes, so pigment leaked out",
+        "Heat made the cell walls close all their pores",
+        "Heat made the cells produce more of the pigment",
+        "Heat supplied ATP for pumping the pigment out"
+      ],
+      "answer": "A",
+      "explanation": "High temperature denatures the membrane proteins and disrupts the bilayer. The membrane is no longer selectively permeable, so the pigment escapes.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "87b92825-cbfe-4655-aa29-8ce16de91b16",
+      "topic": "3.1 Structure of Plasma Membrane",
+      "question": "Living yeast cells and boiled yeast cells are placed in a blue dye. After a while only the boiled cells are blue inside. What does this show about the living cells?",
+      "choices": [
+        "Their cytoplasm destroys all dyes",
+        "Their cell wall keeps the dye out",
+        "Their plasma membrane keeps the dye out",
+        "Their nucleus changes the dye colour"
+      ],
+      "answer": "C",
+      "explanation": "A working plasma membrane is selectively permeable and does not let the dye in. Boiling destroys this control.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "bc498748-8f4e-4765-a23c-b4bd9baecfd8",
+      "topic": "3.1 Structure of Plasma Membrane",
+      "question": "Five substances are listed: oxygen, glucose, sodium ions, carbon dioxide and amino acids. How many of them need a transport protein to cross the plasma membrane?",
+      "choices": [
+        "2",
+        "4",
+        "1",
+        "3"
+      ],
+      "answer": "D",
+      "explanation": "Glucose, sodium ions and amino acids need transport proteins. Oxygen and carbon dioxide are small and non-polar, so they pass through the bilayer.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "bc498748-8f4e-4765-a23c-b4bd9baecfd8",
+      "topic": "3.1 Structure of Plasma Membrane",
+      "question": "Which substance is matched WRONGLY with the part of the plasma membrane it passes through?",
+      "choices": [
+        "Potassium ion: channel protein",
+        "Amino acid: phospholipid bilayer",
+        "Glycerol: phospholipid bilayer",
+        "Glucose: carrier protein"
+      ],
+      "answer": "B",
+      "explanation": "Amino acids are water-soluble and too large to cross the bilayer directly, so they need carrier proteins.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "69abebf0-7956-40bf-a122-6bbb0fa1a2a2",
+      "topic": "3.1 Structure of Plasma Membrane",
+      "question": "White blood cells attack the cells of a transplanted organ but not the body's own cells. Which membrane component helps them tell the two kinds of cells apart?",
+      "choices": [
+        "Channel protein",
+        "Cholesterol",
+        "Phospholipid tail",
+        "Glycoprotein"
+      ],
+      "answer": "D",
+      "explanation": "Glycoproteins on the outer surface act as markers, so cells can recognise one another as \"own\" or \"foreign\".",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "87b92825-cbfe-4655-aa29-8ce16de91b16",
+      "topic": "3.1 Structure of Plasma Membrane",
+      "question": "Why must the movement of ions across the plasma membrane be controlled carefully?",
+      "choices": [
+        "To let the cell store all its energy in the form of mineral ions",
+        "To make the plasma membrane become fully permeable to all ions",
+        "To keep the ionic content and pH suitable for enzymes in the cell",
+        "To stop water from ever passing through the plasma membrane"
+      ],
+      "answer": "C",
+      "explanation": "Enzymes in the cell work well only when the pH and ionic concentration of the cell are suitable.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "87b92825-cbfe-4655-aa29-8ce16de91b16",
+      "topic": "3.1 Structure of Plasma Membrane",
+      "question": "A student compares the cell wall with the plasma membrane of a plant cell. Which comparison is correct?",
+      "choices": [
+        "Both of them let all water-soluble substances through freely",
+        "The membrane lets sucrose through freely, but the wall blocks it",
+        "Both of them are made of a phospholipid bilayer with proteins",
+        "The wall lets sucrose through, but the membrane controls its entry"
+      ],
+      "answer": "D",
+      "explanation": "The cell wall is fully permeable, while the plasma membrane is selectively permeable.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "95520f33-6631-44ea-b539-fe720acdb798",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "The pores of a semi-permeable membrane are 2.4 nm wide. The sizes of three kinds of particles are:\n\nJ: 0.3 nm\nK: 0.9 nm\nL: 9.0 nm\n\nWhich particles can pass through the membrane?",
+      "choices": [
+        "J and K only",
+        "J only",
+        "J, K and L",
+        "K and L only"
+      ],
+      "answer": "A",
+      "explanation": "Only particles smaller than the 2.4 nm pores can pass through. L is too large.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "95520f33-6631-44ea-b539-fe720acdb798",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "A student ties Visking tubing holding sucrose solution to a capillary tube and places it in distilled water. Which set-up is the best control for this experiment?",
+      "choices": [
+        "The same set-up with a wider beaker of water",
+        "The same set-up without any capillary tube",
+        "The same set-up with distilled water in the tubing",
+        "The same set-up with stronger sucrose in the tubing"
+      ],
+      "answer": "C",
+      "explanation": "With distilled water on both sides there is no difference in water potential, so any rise in the first set-up must be due to the sucrose.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "95520f33-6631-44ea-b539-fe720acdb798",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "In an osmosis experiment, why is a narrow capillary tube joined to the Visking tubing instead of a wide tube?",
+      "choices": [
+        "It raises the water potential of the sucrose solution",
+        "It stops the sucrose from passing through the tubing",
+        "A small gain in volume gives a clear rise in level",
+        "It makes the water molecules move by active transport"
+      ],
+      "answer": "C",
+      "explanation": "The same volume of liquid rises much higher in a narrow tube, so the change is easier to see and measure.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "95520f33-6631-44ea-b539-fe720acdb798",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "A student sets up an osmometer with sucrose solution in Visking tubing. The liquid level in the capillary tube falls slowly, although the tubing is in distilled water. What is the most likely mistake?",
+      "choices": [
+        "The distilled water was poured in too quickly",
+        "The sucrose solution was too concentrated",
+        "The knot on the tubing was not tied tightly",
+        "The capillary tube was held upright in a clamp"
+      ],
+      "answer": "C",
+      "explanation": "Water should enter and make the level rise. A falling level means that solution is leaking out of the tubing.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "95520f33-6631-44ea-b539-fe720acdb798",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "The liquid in an osmometer rises to 18 cm and then stays at that height. What is the reason?",
+      "choices": [
+        "The distilled water outside has become hypertonic to the sucrose",
+        "All the sucrose molecules have been changed into water molecules",
+        "The Visking tubing has become impermeable to all the molecules",
+        "The pressure of the liquid column balances the entry of water"
+      ],
+      "answer": "D",
+      "explanation": "As the column gets taller, its pressure pushes water out as fast as osmosis brings it in, so there is no net movement.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "bc498748-8f4e-4765-a23c-b4bd9baecfd8",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "The concentration of oxygen outside and inside four cells is given in units.\n\nCell P: 20 outside, 15 inside\nCell Q: 20 outside, 4 inside\nCell R: 12 outside, 2 inside\nCell S: 9 outside, 9 inside\n\nThe cells are alike in all other ways. Into which cell does oxygen diffuse fastest?",
+      "choices": [
+        "Cell Q",
+        "Cell S",
+        "Cell P",
+        "Cell R"
+      ],
+      "answer": "A",
+      "explanation": "The differences are 5, 16, 10 and 0 units. The steepest concentration gradient, in Q, gives the fastest diffusion.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "bc498748-8f4e-4765-a23c-b4bd9baecfd8",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "A gas diffuses through four membranes that differ only in thickness.\n\nK: 8 nm\nL: 15 nm\nM: 30 nm\nN: 60 nm\n\nThrough which membrane does the gas diffuse at the lowest rate?",
+      "choices": [
+        "N",
+        "L",
+        "K",
+        "M"
+      ],
+      "answer": "A",
+      "explanation": "The longer the diffusion distance, the slower the diffusion, so the thickest membrane gives the lowest rate.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "bc498748-8f4e-4765-a23c-b4bd9baecfd8",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "An agar cube with sides of 2 cm is placed in dye. The dye moves 0.5 cm into the cube from every side. What volume of the cube is still uncoloured?",
+      "choices": [
+        "7 cm³",
+        "2 cm³",
+        "1 cm³",
+        "4 cm³"
+      ],
+      "answer": "C",
+      "explanation": "The uncoloured cube has sides of 2 − 0.5 − 0.5 = 1 cm, so its volume is 1 × 1 × 1 = 1 cm³.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "bc498748-8f4e-4765-a23c-b4bd9baecfd8",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "Four agar blocks each have a volume of 8 cm³. They are placed in the same dye. Which block takes in the dye at the highest rate?",
+      "choices": [
+        "8 cm × 1 cm × 1 cm",
+        "2 cm × 2 cm × 2 cm",
+        "4 cm × 2 cm × 1 cm",
+        "A ball of the same volume"
+      ],
+      "answer": "A",
+      "explanation": "The long, thin block has the largest surface area (34 cm²) for the same volume, so dye enters it fastest.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "bc498748-8f4e-4765-a23c-b4bd9baecfd8",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "A student wants to find out how the size of particles affects the rate of diffusion in agar jelly. Which plan is suitable?",
+      "choices": [
+        "Different dyes at the same temperature and concentration",
+        "The same dye at several different concentrations",
+        "Different dyes, each one kept at a different temperature",
+        "The same dye in jelly kept at several temperatures"
+      ],
+      "answer": "A",
+      "explanation": "Only the particle size should be changed. Temperature and concentration must be kept constant.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "95520f33-6631-44ea-b539-fe720acdb798",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "A semi-permeable membrane lets only water through. It separates two solutions of equal volume.\n\nSide 1: 10% glucose\nSide 2: 10% glucose and 5% sucrose\n\nWhat happens?",
+      "choices": [
+        "Sucrose moves from side 2 to side 1",
+        "There is no net movement of water",
+        "Water moves from side 1 to side 2",
+        "Water moves from side 2 to side 1"
+      ],
+      "answer": "C",
+      "explanation": "Side 2 has more dissolved solute in total, so its water potential is lower and water moves into it.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "ede674a9-2238-4b6d-a601-a3868d93361b",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "What do facilitated diffusion by carrier proteins and active transport have in common?",
+      "choices": [
+        "Both move substances up a concentration gradient",
+        "Both continue only when ATP is being broken down",
+        "Both use proteins that bind specific substances",
+        "Both stop when the two concentrations are equal"
+      ],
+      "answer": "C",
+      "explanation": "Carrier proteins that bind specific substances are used in both. Only active transport needs ATP and works against the gradient.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "bc498748-8f4e-4765-a23c-b4bd9baecfd8",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "Three processes are compared.\n\nProcess 1: no transport protein, no ATP\nProcess 2: transport protein, no ATP\nProcess 3: transport protein and ATP\n\nWhat are processes 1, 2 and 3?",
+      "choices": [
+        "Simple diffusion, facilitated diffusion, active transport",
+        "Facilitated diffusion, simple diffusion, active transport",
+        "Simple diffusion, active transport, facilitated diffusion",
+        "Active transport, facilitated diffusion, simple diffusion"
+      ],
+      "answer": "A",
+      "explanation": "Simple diffusion needs neither. Facilitated diffusion needs only a protein. Active transport needs both.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "bc498748-8f4e-4765-a23c-b4bd9baecfd8",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "The rate of entry of two substances into a cell was measured as their concentration outside was raised.\n\nConcentration (units): 2, 4, 6, 8\nRate of M: 5, 10, 15, 20\nRate of N: 9, 15, 18, 18\n\nNeither substance needs ATP. How do M and N most likely enter the cell?",
+      "choices": [
+        "M by active transport, N by simple diffusion",
+        "M by osmosis, N by active transport",
+        "M by simple diffusion, N by facilitated diffusion",
+        "M by facilitated diffusion, N by simple diffusion"
+      ],
+      "answer": "C",
+      "explanation": "The rate for M keeps rising with concentration. The rate for N levels off because all its transport proteins are in use.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "ede674a9-2238-4b6d-a601-a3868d93361b",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "Roots were kept in a solution of mineral ions with plenty of air. As more ions were taken in, the amount of sugar in the root cells fell. Why did the sugar fall?",
+      "choices": [
+        "It was used in respiration to make ATP for ion uptake",
+        "It was changed into mineral ions inside the cells",
+        "It was exchanged for ions by simple diffusion",
+        "It was lost because the cells burst during ion uptake"
+      ],
+      "answer": "A",
+      "explanation": "Active transport of ions needs ATP, which comes from respiration, and respiration uses up sugar.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "ede674a9-2238-4b6d-a601-a3868d93361b",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "The uptake of an ion by active transport was measured at different temperatures.\n\n10 °C: 12 units\n25 °C: 35 units\n35 °C: 52 units\n65 °C: 0 units\n\nWhy is there no uptake at 65 °C?",
+      "choices": [
+        "The concentration gradient of the ion is too steep",
+        "The ions have too little kinetic energy to move",
+        "The carrier proteins and enzymes are denatured",
+        "The ions have become too large for the carriers"
+      ],
+      "answer": "C",
+      "explanation": "High temperature changes the shape of carrier proteins and respiratory enzymes, so neither transport nor ATP production can go on.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "bc498748-8f4e-4765-a23c-b4bd9baecfd8",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "These are steps in the action of the sodium-potassium pump.\n\n1 Potassium ions are released into the cell\n2 ATP is used and the protein changes its shape\n3 Three sodium ions from the cell bind to the protein\n4 Sodium ions are released outside and potassium ions bind\n\nWhat is the correct order?",
+      "choices": [
+        "1, 2, 3, 4",
+        "3, 2, 4, 1",
+        "4, 2, 3, 1",
+        "3, 4, 2, 1"
+      ],
+      "answer": "B",
+      "explanation": "Sodium ions bind inside, ATP changes the shape of the protein, sodium is released outside where potassium binds, and potassium is then released inside.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "d1e6662f-d6c1-41ee-a7e3-dc5afecc1b67",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "What do phagocytosis and exocytosis have in common?",
+      "choices": [
+        "Both work only in plant cells",
+        "Both bring large particles into the cell",
+        "Both depend on channel proteins",
+        "Both use vesicles and need energy"
+      ],
+      "answer": "D",
+      "explanation": "Both are bulk transport using vesicles or vacuoles and need ATP. Phagocytosis takes material in and exocytosis sends it out.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "d1e6662f-d6c1-41ee-a7e3-dc5afecc1b67",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "A cell keeps forming vesicles from its plasma membrane by endocytosis, but its surface area hardly changes. What is the best explanation?",
+      "choices": [
+        "Osmosis stretches the membrane that remains",
+        "Exocytosis returns membrane to the surface",
+        "The cell wall supplies new phospholipids",
+        "The vesicles are made only from cytoplasm"
+      ],
+      "answer": "B",
+      "explanation": "When vesicles fuse with the plasma membrane during exocytosis, their membrane becomes part of it and replaces what was lost.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "d1e6662f-d6c1-41ee-a7e3-dc5afecc1b67",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "In a gland cell, vesicles containing an enzyme can no longer fuse with the plasma membrane. Everything else works normally. What will be seen first?",
+      "choices": [
+        "The enzyme is no longer made by the ribosomes",
+        "The cell takes the enzyme in from its surroundings",
+        "Vesicles of the enzyme build up inside the cell",
+        "The enzyme leaves the cell by simple diffusion"
+      ],
+      "answer": "C",
+      "explanation": "The enzyme is still made and packed, but it cannot be released by exocytosis, so the vesicles collect in the cell.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "95520f33-6631-44ea-b539-fe720acdb798",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "Visking tubing with glucose solution was placed in distilled water. Samples of the water were tested with Benedict's solution.\n\n0 min: blue\n5 min: green\n15 min: yellow\n30 min: brick-red\n\nWhat do the results show?",
+      "choices": [
+        "Glucose entered the tubing from the water",
+        "Water stopped entering the tubing at 5 min",
+        "Glucose was changed to starch in the water",
+        "More glucose left the tubing as time passed"
+      ],
+      "answer": "D",
+      "explanation": "The colours blue, green, yellow and brick-red show an increasing amount of glucose in the water outside.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "95520f33-6631-44ea-b539-fe720acdb798",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "Visking tubing with starch suspension stood in distilled water for an hour. Iodine solution was then added to a sample of the water outside. Which result shows that starch cannot pass through the tubing?",
+      "choices": [
+        "The sample is brick-red",
+        "The sample is blue-black",
+        "The sample stays yellowish",
+        "The sample turns milky white"
+      ],
+      "answer": "C",
+      "explanation": "Iodine solution keeps its yellowish brown colour when no starch is present, so no starch had passed out.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "601b3d32-c3dc-446c-ab9b-5e01bbe8232f",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "A hollow is cut in the top of a peeled raw potato and filled with sugar. The potato stands in a dish of water. After some hours the hollow is full of liquid. What has happened?",
+      "choices": [
+        "Water moved through the potato cells to the sugar by osmosis",
+        "Water evaporated from the dish and settled in the hollow",
+        "Sugar pumped water through the potato cells using ATP",
+        "Starch in the potato cells changed into a sweet liquid"
+      ],
+      "answer": "A",
+      "explanation": "The sugar makes a solution of very low water potential, so water moves by osmosis from the dish, cell by cell, into the hollow.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "601b3d32-c3dc-446c-ab9b-5e01bbe8232f",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "A potato with a hollow full of sugar draws water up from a dish. When a boiled potato is used instead, the liquid level in the hollow does not rise in the same way. Why?",
+      "choices": [
+        "Its membranes are no longer selectively permeable",
+        "Its starch has used up all the sugar in the hollow",
+        "Its cell sap has turned into distilled water",
+        "Its cell walls have become impermeable to water"
+      ],
+      "answer": "A",
+      "explanation": "Osmosis needs a selectively permeable membrane. Boiling kills the cells and destroys their plasma membranes.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "95520f33-6631-44ea-b539-fe720acdb798",
+      "topic": "3.2 Concept of Movement of Substances across a Plasma Membrane",
+      "question": "The shell of an egg was removed with vinegar, leaving the membrane. The mass of the egg was then measured.\n\nAfter a day in distilled water: 80 g\nAfter another day in thick syrup: 52 g\n\nWhat was the percentage change in mass in the syrup?",
+      "choices": [
+        "A decrease of 28%",
+        "A decrease of 54%",
+        "A decrease of 65%",
+        "A decrease of 35%"
+      ],
+      "answer": "D",
+      "explanation": "(80 − 52) ÷ 80 × 100% = 35%. Water left the egg because the syrup is hypertonic to its contents.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "c7a412a4-18fe-4254-a234-b974b595bcb8",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "A unicellular organism that lives in the sea has no contractile vacuole. Why can it survive without one?",
+      "choices": [
+        "Sea water is hypotonic to its cytoplasm",
+        "Its cell wall is impermeable to water",
+        "Its cytoplasm contains no dissolved solutes",
+        "Sea water is isotonic to its cytoplasm"
+      ],
+      "answer": "D",
+      "explanation": "If the surroundings are isotonic, there is no net entry of water, so there is no excess water to expel.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "c7a412a4-18fe-4254-a234-b974b595bcb8",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "A contractile vacuole empties 5 times a minute and expels 40 units of water each time. How much water does it expel in 10 minutes?",
+      "choices": [
+        "4000 units",
+        "400 units",
+        "200 units",
+        "2000 units"
+      ],
+      "answer": "D",
+      "explanation": "5 × 40 × 10 = 2000 units.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "c7a412a4-18fe-4254-a234-b974b595bcb8",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "Amoeba sp. has no lungs or blood. How does it remove the carbon dioxide made during respiration?",
+      "choices": [
+        "By active transport through its carrier proteins",
+        "By osmosis through its contractile vacuole",
+        "By simple diffusion through its plasma membrane",
+        "By exocytosis of carbon dioxide in vesicles"
+      ],
+      "answer": "C",
+      "explanation": "Carbon dioxide is more concentrated inside the cell, is small and non-polar, and diffuses straight out through the membrane.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "ede674a9-2238-4b6d-a601-a3868d93361b",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "These events take place in a root hair cell.\n\n1 Water enters the cell by osmosis\n2 Mineral ions are pumped into the cell\n3 The water potential of the cell sap falls\n\nWhat is the correct order?",
+      "choices": [
+        "2, 3, 1",
+        "3, 1, 2",
+        "1, 2, 3",
+        "2, 1, 3"
+      ],
+      "answer": "A",
+      "explanation": "Active transport of ions into the cell makes the cell sap more concentrated. Its water potential falls, so water enters by osmosis.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "bc498748-8f4e-4765-a23c-b4bd9baecfd8",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "A chemical stops ATP production in the epithelial cells of a villus. The absorption of which nutrients will be affected the LEAST?",
+      "choices": [
+        "Mineral ions",
+        "Fatty acids and glycerol",
+        "Amino acids",
+        "The last traces of glucose"
+      ],
+      "answer": "B",
+      "explanation": "Fatty acids and glycerol enter by simple diffusion, which needs no ATP. The others depend on active transport.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "bc498748-8f4e-4765-a23c-b4bd9baecfd8",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "A medicine reduces the active transport of sodium ions out of the renal tubule into the blood. What will happen to the urine?",
+      "choices": [
+        "Its volume decreases because more water is reabsorbed",
+        "Its volume increases because less glucose is filtered",
+        "Its volume decreases because more ions are reabsorbed",
+        "Its volume increases because less water is reabsorbed"
+      ],
+      "answer": "D",
+      "explanation": "With more ions left in the tubule, the fluid keeps a lower water potential. Less water returns to the blood by osmosis, so more urine forms.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "b85382e6-19ba-488f-9aff-9752c180bb74",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "Red blood cells are 7.5 µm wide in blood plasma. Their width was measured in three solutions.\n\nSolution P: 8.4 µm\nSolution Q: 7.5 µm\nSolution R: 5.9 µm\n\nHow are P, Q and R described, compared with the cells?",
+      "choices": [
+        "P hypotonic, Q hypertonic, R isotonic",
+        "P hypotonic, Q isotonic, R hypertonic",
+        "P hypertonic, Q isotonic, R hypotonic",
+        "P isotonic, Q hypotonic, R hypertonic"
+      ],
+      "answer": "B",
+      "explanation": "Cells swell in a hypotonic solution, stay the same in an isotonic one and shrink in a hypertonic one.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "356d917a-8ebc-4ee0-8d8f-cbcca3e1122e",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "Red blood cells and onion cells are both placed in 10% sodium chloride solution. What happens to both kinds of cells?",
+      "choices": [
+        "They lose water by osmosis",
+        "They burst and release their contents",
+        "They take in water and become turgid",
+        "They become plasmolysed"
+      ],
+      "answer": "A",
+      "explanation": "The solution is hypertonic to both, so both lose water. Only the onion cells, which have a cell wall, can become plasmolysed.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "b85382e6-19ba-488f-9aff-9752c180bb74",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "Which change in a cell CANNOT be reversed by moving the cell into a suitable solution?",
+      "choices": [
+        "An onion cell that is plasmolysed",
+        "A potato cell that has become flaccid",
+        "A leaf cell that has become turgid",
+        "A red blood cell that has burst"
+      ],
+      "answer": "D",
+      "explanation": "Once the plasma membrane has burst, the contents are lost. The other changes are only gains or losses of water.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "b85382e6-19ba-488f-9aff-9752c180bb74",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "A drop of blood is added to each of two test tubes. The liquid in tube 1 is cloudy. The liquid in tube 2 is clear and red. Which liquids were in the tubes?",
+      "choices": [
+        "Tube 1: 0.9% salt solution; tube 2: distilled water",
+        "Tube 1: distilled water; tube 2: 5% salt solution",
+        "Tube 1: 0.9% salt solution; tube 2: 5% salt solution",
+        "Tube 1: distilled water; tube 2: 0.9% salt solution"
+      ],
+      "answer": "A",
+      "explanation": "In distilled water the cells burst and release haemoglobin, giving a clear red liquid. Whole cells in the salt solution make it cloudy.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "601b3d32-c3dc-446c-ab9b-5e01bbe8232f",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "A plant cell is in an isotonic solution and is flaccid. Which statement describes the cell?",
+      "choices": [
+        "Its cell wall is stretched by a very full vacuole",
+        "Its contents do not press firmly on the cell wall",
+        "Its water moves out faster than it moves in",
+        "Its plasma membrane has pulled away from the wall"
+      ],
+      "answer": "B",
+      "explanation": "Water enters and leaves at the same rate, so the cell is neither turgid nor plasmolysed and there is little turgor pressure.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "356d917a-8ebc-4ee0-8d8f-cbcca3e1122e",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "In a field of view, a student counts 40 onion cells. In 18 of them the plasma membrane has pulled away from the cell wall. What percentage of the cells are plasmolysed?",
+      "choices": [
+        "22%",
+        "55%",
+        "18%",
+        "45%"
+      ],
+      "answer": "D",
+      "explanation": "18 ÷ 40 × 100% = 45%.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "356d917a-8ebc-4ee0-8d8f-cbcca3e1122e",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "Why is the purple epidermis of a red onion better than a colourless one for studying plasmolysis under a microscope?",
+      "choices": [
+        "The coloured sap keeps the cells alive in distilled water",
+        "The coloured sap makes the shrinking vacuole easy to see",
+        "The colour helps water to leave the cells more quickly",
+        "The coloured cells do not have a cell wall around them"
+      ],
+      "answer": "B",
+      "explanation": "The purple pigment is in the cell sap, so the change in the size of the vacuole can be followed easily.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "356d917a-8ebc-4ee0-8d8f-cbcca3e1122e",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "The purple vacuole of a red onion cell becomes smaller and darker in a concentrated sucrose solution. Why does it become darker?",
+      "choices": [
+        "The pigment is more concentrated after water leaves",
+        "Pigment from the cell wall moves into the vacuole",
+        "Sucrose enters the vacuole and turns it purple",
+        "More pigment is made as the cell loses its water"
+      ],
+      "answer": "A",
+      "explanation": "The amount of pigment is the same, but there is less water in the vacuole, so the colour looks deeper.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "356d917a-8ebc-4ee0-8d8f-cbcca3e1122e",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "Plasmolysed onion cells are under a cover slip in sucrose solution. How can a student replace the solution with distilled water without lifting the cover slip?",
+      "choices": [
+        "Heat the slide gently until all of the sucrose solution has evaporated",
+        "Press on the cover slip until the sucrose solution is squeezed out",
+        "Drip water on top of the cover slip and wait for it to pass through",
+        "Drip water at one edge and draw liquid out with filter paper at the other"
+      ],
+      "answer": "D",
+      "explanation": "The filter paper soaks up the sucrose solution and pulls the distilled water across under the cover slip.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "601b3d32-c3dc-446c-ab9b-5e01bbe8232f",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "Potato strips are left in two solutions for an hour. Strip M bends easily when it is held at one end. Strip N stays straight and firm. What does this show?",
+      "choices": [
+        "M took in solute and N lost starch by diffusion",
+        "M lost water and N gained water by osmosis",
+        "M gained water and N lost water by osmosis",
+        "M lost its cell walls and N formed new ones"
+      ],
+      "answer": "B",
+      "explanation": "Cells that lose water become soft, so the strip bends. Cells that gain water are turgid and keep the strip firm.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "601b3d32-c3dc-446c-ab9b-5e01bbe8232f",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "Test tubes of sucrose solution with potato strips are left on a bench overnight. Why should the tubes be covered?",
+      "choices": [
+        "To stop light from changing the sucrose into starch",
+        "To stop the potato strips from floating to the top",
+        "To stop evaporation from changing the concentration",
+        "To stop oxygen from entering the potato cells"
+      ],
+      "answer": "C",
+      "explanation": "If water evaporates, the sucrose solution becomes more concentrated and the results are not accurate.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "601b3d32-c3dc-446c-ab9b-5e01bbe8232f",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "After an hour in a salt solution, a carrot strip has lost 10% of its mass. It now has a mass of 3.6 g. What was its mass at the start?",
+      "choices": [
+        "4.6 g",
+        "3.7 g",
+        "4.0 g",
+        "3.9 g"
+      ],
+      "answer": "C",
+      "explanation": "3.6 g is 90% of the starting mass, so the starting mass is 3.6 ÷ 0.9 = 4.0 g.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "601b3d32-c3dc-446c-ab9b-5e01bbe8232f",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "The cell sap of potato P is isotonic to 0.27 mol dm⁻³ sucrose. The cell sap of sweet potato Q is isotonic to 0.50 mol dm⁻³ sucrose. Strips of both are placed in 0.40 mol dm⁻³ sucrose. What happens to their mass?",
+      "choices": [
+        "P gains mass and Q loses mass",
+        "P and Q both gain mass",
+        "P and Q both lose mass",
+        "P loses mass and Q gains mass"
+      ],
+      "answer": "D",
+      "explanation": "The solution is hypertonic to P, so P loses water. It is hypotonic to Q, so Q gains water.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "ede674a9-2238-4b6d-a601-a3868d93361b",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "On a hot afternoon a healthy plant in moist soil wilts, but it recovers in the evening. What is the best explanation for the wilting?",
+      "choices": [
+        "Its leaves lose water faster than its roots absorb it",
+        "Its soil water becomes hypertonic only in the afternoon",
+        "Its leaves take in too much water from the moist air",
+        "Its roots stop osmosis whenever there is bright light"
+      ],
+      "answer": "A",
+      "explanation": "When transpiration is faster than absorption, the cells lose turgor. In the evening transpiration slows and the cells become turgid again.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "356d917a-8ebc-4ee0-8d8f-cbcca3e1122e",
+      "topic": "3.3 Movement of Substances across a Plasma Membrane in Living Organisms",
+      "question": "Sea water floods a paddy field, and the paddy plants wilt although the soil is very wet. Why?",
+      "choices": [
+        "The salt makes the root cells burst and dry up",
+        "The soil water is now hypertonic to the root cells",
+        "The salt blocks the pores in the root cell walls",
+        "The soil water is now hypotonic to the root cells"
+      ],
+      "answer": "B",
+      "explanation": "The salt lowers the water potential of the soil water below that of the root cell sap, so water leaves the roots by osmosis.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "b85382e6-19ba-488f-9aff-9752c180bb74",
+      "topic": "3.4 Movement of Substances across a Plasma Membrane and its Application in Daily Life",
+      "question": "A packet of oral rehydration salts should be mixed with 250 ml of water. A mother uses only 50 ml. Why is this harmful to her sick child?",
+      "choices": [
+        "The drink has too little salt to replace what has been lost",
+        "The drink is hypotonic and may make the body cells burst",
+        "The drink is isotonic and cannot be absorbed by the body",
+        "The drink is hypertonic and may draw water from body cells"
+      ],
+      "answer": "D",
+      "explanation": "With too little water, the solution is too concentrated. It draws water out of cells and makes the dehydration worse.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "b85382e6-19ba-488f-9aff-9752c180bb74",
+      "topic": "3.4 Movement of Substances across a Plasma Membrane and its Application in Daily Life",
+      "question": "Contact lenses are rinsed with a sterile 0.9% salt solution and not with distilled water. What is the main reason, in terms of osmosis?",
+      "choices": [
+        "The solution is hypotonic, so it fills the eye cells",
+        "The solution has the same water potential as pure water",
+        "The solution is hypertonic, so it dries the eye surface",
+        "The solution is isotonic to the cells on the eye surface"
+      ],
+      "answer": "D",
+      "explanation": "An isotonic solution causes no net movement of water, so the cells on the eye surface neither swell nor shrink.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "a2ca1683-bc1b-43e7-ae5c-2a5e5bd3a6e0",
+      "topic": "3.4 Movement of Substances across a Plasma Membrane and its Application in Daily Life",
+      "question": "A person with a sore, swollen throat gargles with concentrated salt water. How does this reduce the swelling?",
+      "choices": [
+        "Water moves out of the swollen tissue by osmosis",
+        "Water moves into the swollen tissue by osmosis",
+        "Salt gives the swollen tissue energy to shrink",
+        "Salt moves out of the swollen tissue by diffusion"
+      ],
+      "answer": "A",
+      "explanation": "The salt water is hypertonic to the tissue, so it draws out the excess water by osmosis.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "a2ca1683-bc1b-43e7-ae5c-2a5e5bd3a6e0",
+      "topic": "3.4 Movement of Substances across a Plasma Membrane and its Application in Daily Life",
+      "question": "Pieces of fish were rubbed with different amounts of salt. The time before each piece spoiled was recorded.\n\n0 g salt per 100 g fish: 1 day\n5 g: 3 days\n15 g: 12 days\n25 g: 30 days\n\nWhat is the best conclusion?",
+      "choices": [
+        "Salt has no effect until 25 g of it has been used",
+        "More salt adds more water, so bacteria grow less",
+        "More salt removes more water, so bacteria grow less",
+        "Salt feeds the bacteria, so the fish lasts longer"
+      ],
+      "answer": "C",
+      "explanation": "A higher salt concentration draws more water out of the fish and the bacteria, so spoilage takes longer.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "69abebf0-7956-40bf-a122-6bbb0fa1a2a2",
+      "topic": "3.4 Movement of Substances across a Plasma Membrane and its Application in Daily Life",
+      "question": "Some medicines are destroyed by digestive juices in the stomach. How does putting such a medicine in a liposome help?",
+      "choices": [
+        "The bilayer shields the medicine until it is absorbed",
+        "The liposome turns the medicine into a phospholipid",
+        "The bilayer digests the juices in the stomach first",
+        "The liposome pumps the medicine out in the stomach"
+      ],
+      "answer": "A",
+      "explanation": "The phospholipid bilayer forms a coat around the medicine, so enzymes and acid cannot reach it easily.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "95520f33-6631-44ea-b539-fe720acdb798",
+      "topic": "3.4 Movement of Substances across a Plasma Membrane and its Application in Daily Life",
+      "question": "A reverse osmosis unit is making fresh water from sea water when its pump suddenly stops. The two liquids are still separated by the membrane. What will happen?",
+      "choices": [
+        "Fresh water moves back to the sea water side",
+        "Water stops crossing the membrane completely",
+        "Salt moves with water to the fresh water side",
+        "Sea water keeps moving to the fresh water side"
+      ],
+      "answer": "A",
+      "explanation": "Without the applied pressure, ordinary osmosis takes over and water moves from the dilute side to the concentrated side.",
+      "diagram": false
     }
   ]
 }
