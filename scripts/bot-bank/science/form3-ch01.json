@@ -2116,6 +2116,891 @@
       "answer": "D",
       "explanation": "A rabbit has monocular vision: eyes at the sides, a wide field of vision and little overlap. It also uses both ears to find the direction of a sound.",
       "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "Which statement best describes a response?",
+      "choices": [
+        "An organ that detects a stimulus",
+        "A cell that carries nerve impulses",
+        "A change detected in the surroundings",
+        "An action taken because of a stimulus"
+      ],
+      "answer": "D",
+      "explanation": "A response is the action the body takes after a stimulus is detected. The change in the surroundings is the stimulus.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "In what form does information travel along the neurones in the body?",
+      "choices": [
+        "Light rays",
+        "Red blood cells",
+        "Sound waves",
+        "Nerve impulses"
+      ],
+      "answer": "D",
+      "explanation": "Receptors change stimuli into nerve impulses, and the neurones carry these impulses.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "97592e2a-9c95-4966-bd24-5db3aa3649af",
+      "topic": "1.1 Human Nervous System",
+      "question": "The flow shows the pathway of a voluntary action.\n\nReceptor → Sensory neurone → M → Motor neurone → N\n\nWhat are M and N?",
+      "choices": [
+        "M: Effector | N: Brain",
+        "M: Brain | N: Effector",
+        "M: Stimulus | N: Response",
+        "M: Muscle | N: Spinal cord"
+      ],
+      "answer": "B",
+      "explanation": "In a voluntary action the brain interprets the impulse (M), and the motor neurone carries the impulse to the effector (N), such as a muscle.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "After a head injury, a woman walks steadily and breathes normally. However, she cannot recognise her family or form sentences. Which part of her nervous system is most likely injured?",
+      "choices": [
+        "Spinal cord",
+        "Medulla oblongata",
+        "Cerebrum",
+        "Cerebellum"
+      ],
+      "answer": "C",
+      "explanation": "The cerebrum controls memory, thinking and speech. Balance (cerebellum) and breathing (medulla oblongata) are not affected.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "The nerves that link the eyes and the ears directly to the brain belong to which group of nerves?",
+      "choices": [
+        "Motor nerves of the legs",
+        "Spinal nerves",
+        "Cranial nerves",
+        "Nerves of the spinal cord"
+      ],
+      "answer": "C",
+      "explanation": "Cranial nerves connect the brain with organs such as the eyes and ears. Spinal nerves come out of the spinal cord.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "Danial is chased by a dog. His heart beats faster although he does not think about it. Which row is correct about his faster heartbeat?",
+      "choices": [
+        "Type of action: Involuntary | Controlled by: Cerebrum",
+        "Type of action: Involuntary | Controlled by: Medulla oblongata",
+        "Type of action: Voluntary | Controlled by: Medulla oblongata",
+        "Type of action: Voluntary | Controlled by: Cerebellum"
+      ],
+      "answer": "B",
+      "explanation": "The heartbeat cannot be controlled by will, so it is involuntary. It is controlled by the medulla oblongata.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "A pupil sorts four actions into two groups.\n\nGroup 1: Writing, singing\nGroup 2: Heartbeat, peristalsis\n\nWhat is the difference used to sort the actions?",
+      "choices": [
+        "Whether the action is carried out under the will of the person",
+        "Whether the action uses the muscles of the body",
+        "Whether the action needs energy from food",
+        "Whether the action involves nerve impulses"
+      ],
+      "answer": "A",
+      "explanation": "Writing and singing are voluntary (under a person's will). Heartbeat and peristalsis are involuntary. All four use energy, impulses and muscles.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "The table shows the average time taken by a group of drivers to press the brake after a red light appears.\n\nHours of sleep | Time (s)\n8 | 0.5\n6 | 0.7\n4 | 1.1\n\nWhat can be concluded?",
+      "choices": [
+        "Drivers who sleep for 4 hours cannot see red",
+        "Sleep has no effect on the response of drivers",
+        "Drivers respond faster when they sleep less",
+        "Drivers respond more slowly when they sleep less"
+      ],
+      "answer": "D",
+      "explanation": "As the hours of sleep fall from 8 to 4, the time to respond rises from 0.5 s to 1.1 s, so the response is slower.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "Why is it dangerous to read messages on a mobile phone while driving?",
+      "choices": [
+        "The brain takes longer to respond to danger on the road",
+        "The eyes of the driver can no longer detect any light",
+        "The spinal cord stops all the reflex actions of the driver",
+        "The medulla oblongata stops controlling the heartbeat"
+      ],
+      "answer": "A",
+      "explanation": "Braking for a danger is a voluntary action. When the brain is busy with the phone, the danger is noticed and acted on later.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "In a ruler-dropping activity, a pupil catches the ruler at 18 cm, 16 cm and 14 cm in three attempts. What is the average distance?",
+      "choices": [
+        "48 cm",
+        "14 cm",
+        "16 cm",
+        "18 cm"
+      ],
+      "answer": "C",
+      "explanation": "Average = (18 + 16 + 14) ÷ 3 = 48 ÷ 3 = 16 cm.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "Two groups of pupils test how listening to music affects the time taken to catch a falling ruler. Which of the following should be kept the same for both groups?",
+      "choices": [
+        "The distance fallen before the ruler is caught",
+        "The height from which the ruler is dropped",
+        "The speed of response of each pupil",
+        "The presence of music during the test"
+      ],
+      "answer": "B",
+      "explanation": "The height of release is a constant variable. The music is the manipulated variable and the distance fallen is the responding variable.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "A patient has been unconscious for a week. He cannot speak or answer questions, but he still breathes and his heart still beats. What can be inferred?",
+      "choices": [
+        "His spinal cord produces his heartbeat",
+        "His cerebellum has taken over his speech",
+        "His cerebrum controls his breathing",
+        "His medulla oblongata is still working"
+      ],
+      "answer": "D",
+      "explanation": "Breathing and heartbeat are controlled by the medulla oblongata, so it must still be working.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "What are two functions of the spinal cord?",
+      "choices": [
+        "Controls memory and links the eyes to the ears",
+        "Controls body balance and interprets smells",
+        "Controls breathing and makes red blood cells",
+        "Controls some reflex actions and links the brain to the spinal nerves"
+      ],
+      "answer": "D",
+      "explanation": "The spinal cord carries impulses between the brain and the spinal nerves, and it controls reflexes such as pulling the hand away from a hot object.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.1 Human Nervous System",
+      "question": "Which action needs the cerebrum to interpret the stimulus before the response is made?",
+      "choices": [
+        "Pulling the foot off a sharp nail",
+        "Picking up a ringing telephone",
+        "Pulling the hand off a hot kettle",
+        "Kicking when the knee is tapped"
+      ],
+      "answer": "B",
+      "explanation": "Answering a telephone is a voluntary action, so the brain first interprets the sound. The other three are reflex actions controlled by the spinal cord.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "1019fe00-d685-4b85-83c9-421254eaf8b9",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "What is the function of the conjunctiva?",
+      "choices": [
+        "Changes the thickness of the eye lens",
+        "Controls the size of the pupil",
+        "Protects the front part of the sclera",
+        "Carries nerve impulses to the brain"
+      ],
+      "answer": "C",
+      "explanation": "The conjunctiva is a thin transparent membrane that protects the front part of the sclera.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "85ce7943-829a-4142-932d-0e3b8ff82c99",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "When we look straight at a word in a book, on which part of the retina does its image fall so that the word is seen most clearly?",
+      "choices": [
+        "Blind spot",
+        "Choroid",
+        "Optic nerve",
+        "Yellow spot"
+      ],
+      "answer": "D",
+      "explanation": "The yellow spot has the most photoreceptors, so the image formed there is the clearest.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "9507dfaf-4659-4aa3-a9f4-ba07ad6c08c3",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Light has just passed through the pupil of the eye. Which part does it pass through next?",
+      "choices": [
+        "Eye lens",
+        "Conjunctiva",
+        "Aqueous humour",
+        "Cornea"
+      ],
+      "answer": "A",
+      "explanation": "The path is cornea → aqueous humour → pupil → eye lens → vitreous humour → retina.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "e916afde-2b13-425c-986a-3ceef2df197d",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "To which three colours are the three types of cone cells sensitive?",
+      "choices": [
+        "Red, green and blue",
+        "Orange, green and purple",
+        "Black, white and grey",
+        "Red, yellow and blue"
+      ],
+      "answer": "A",
+      "explanation": "There are three types of cone cells: one each for red, green and blue light.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "ea5ae970-3e50-40ef-b81d-32b7079c3f88",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Azri is watching birds far away. He then looks down to read his book. What happens in his eyes?",
+      "choices": [
+        "The retinas move forward and the eyeballs become longer",
+        "The ciliary muscles relax and the eye lenses become thinner",
+        "The ciliary muscles contract and the eye lenses become thicker",
+        "The irises contract and the corneas become much flatter"
+      ],
+      "answer": "C",
+      "explanation": "To focus light from a near object the lens must be thicker. This happens when the ciliary muscles contract.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "e6301217-b7a5-405c-b670-a3556fcd8700",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "A boy is born with eyeballs that are shorter than normal. Which activity is the most difficult for him without spectacles?",
+      "choices": [
+        "Threading a needle",
+        "Watching a distant plane",
+        "Reading a far road sign",
+        "Looking at the moon"
+      ],
+      "answer": "A",
+      "explanation": "Eyeballs that are too short cause long-sightedness, so near objects such as a needle look blurred.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "7aedb4ce-baac-47bb-ae99-857202e29b38",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "The width of a girl's pupils was measured in three places.\n\nPlace P: 2 mm\nPlace Q: 7 mm\nPlace R: 4 mm\n\nWhich arrangement shows the places from the brightest to the darkest?",
+      "choices": [
+        "P, R, Q",
+        "Q, R, P",
+        "R, P, Q",
+        "P, Q, R"
+      ],
+      "answer": "A",
+      "explanation": "The pupil becomes smaller in bright light. The smallest pupil (2 mm) is in the brightest place and the largest (7 mm) is in the darkest.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "1c127ced-6736-4a89-abe3-31e7bd00b604",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "A group of pupils wants to watch a hornbill in a tree far across a valley. Which device should they use?",
+      "choices": [
+        "Binoculars",
+        "Stethoscope",
+        "Light microscope",
+        "X-ray machine"
+      ],
+      "answer": "A",
+      "explanation": "Binoculars are used to view distant objects. A microscope is for tiny objects.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "1c127ced-6736-4a89-abe3-31e7bd00b604",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Which pair of devices helps us to see tiny objects that cannot be seen with the eyes alone?",
+      "choices": [
+        "Stethoscope and loudspeaker",
+        "Periscope and ultrasound machine",
+        "Binoculars and telescope",
+        "Light microscope and electron microscope"
+      ],
+      "answer": "D",
+      "explanation": "Both types of microscope magnify tiny objects; the electron microscope shows finer detail. Binoculars and telescopes are for distant objects.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "9267cea1-2e9c-4976-bd47-4330094cf6d6",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "The retina of a patient is damaged, but his cornea and eye lens are normal. Why can he not see clearly?",
+      "choices": [
+        "Few nerve impulses are produced from the light that reaches it",
+        "The brain can no longer receive impulses from the ears",
+        "The size of the pupil can no longer be changed",
+        "Light can no longer be refracted when it enters the eye"
+      ],
+      "answer": "A",
+      "explanation": "The photoreceptors in the retina change light into nerve impulses. If they are damaged, the brain receives little information about the image.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "1ac6672c-7eb2-42ff-b948-91d833d1da2f",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "A passenger feels discomfort in her ears when an aeroplane takes off. Swallowing makes the feeling go away. Which part of the ear balances the air pressure on both sides of the eardrum?",
+      "choices": [
+        "Semicircular canals",
+        "Auditory nerve",
+        "Eustachian tube",
+        "Oval window"
+      ],
+      "answer": "C",
+      "explanation": "Swallowing opens the Eustachian tube, so the air pressure in the middle ear becomes equal to that outside.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "7b85bad6-83db-4f6a-8e3c-71d4e2134b39",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "A patient's eardrum, ossicles and cochlea are normal, but he cannot hear with his left ear. Which part connected to the left ear is most likely damaged?",
+      "choices": [
+        "Ear canal wall",
+        "Eustachian tube",
+        "Auditory nerve",
+        "Optic nerve"
+      ],
+      "answer": "C",
+      "explanation": "The cochlea still makes nerve impulses, but without a working auditory nerve they cannot reach the brain.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "a673dcfc-a001-461b-ad0b-f047c8b11684",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "An old man cups his hand behind his ear to hear his grandson better. How does this help?",
+      "choices": [
+        "The cochlea makes sound waves for the brain",
+        "The eardrum becomes thicker and stronger",
+        "More sound waves are directed into the ear canal",
+        "The ossicles vibrate without any sound waves"
+      ],
+      "answer": "C",
+      "explanation": "The hand acts like a larger earlobe, which collects and directs more sound waves into the ear canal.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "7872aa57-0270-456a-94c7-89b2dac91819",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "The table shows the highest frequency that people of different ages can hear.\n\nAge (years) | Highest frequency (Hz)\n15 | 19 000\n40 | 15 000\n65 | 9 000\n\nA sound of 16 000 Hz is played. Who can hear it?",
+      "choices": [
+        "The 40-year-old and the 65-year-old",
+        "The 15-year-old only",
+        "The 65-year-old only",
+        "The 15-year-old and the 40-year-old"
+      ],
+      "answer": "B",
+      "explanation": "Only the 15-year-old can hear sounds up to 19 000 Hz. The highest limits of the other two are below 16 000 Hz.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "1c127ced-6736-4a89-abe3-31e7bd00b604",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "A headmaster has to speak to 1 000 pupils in a large field. Which device helps the pupils at the back to hear him?",
+      "choices": [
+        "Hearing implant",
+        "Stethoscope",
+        "Binoculars",
+        "Loudspeaker"
+      ],
+      "answer": "D",
+      "explanation": "A loudspeaker amplifies sound so that it can be heard from far away. A stethoscope is for listening to sounds inside the body.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "e6e2bf43-8c1e-49e6-9b12-083d1156e49b",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "The list shows parts of the ear.\n\nP: Oval window\nQ: Eardrum\nR: Cochlea\nS: Ossicles\n\nIn which order do sound vibrations pass through these parts?",
+      "choices": [
+        "Q, S, P, R",
+        "S, Q, R, P",
+        "P, Q, S, R",
+        "Q, P, S, R"
+      ],
+      "answer": "A",
+      "explanation": "The eardrum vibrates first, then the ossicles, the oval window and finally the cochlea.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "a673dcfc-a001-461b-ad0b-f047c8b11684",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Where are the smell receptors found?",
+      "choices": [
+        "At the roof of the nasal cavity",
+        "At the back of the tongue",
+        "On the hairs in the nostrils",
+        "In the walls of the trachea"
+      ],
+      "answer": "A",
+      "explanation": "The smell receptors are at the roof of the nasal cavity and are covered with mucus.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "a673dcfc-a001-461b-ad0b-f047c8b11684",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "The statements describe how a smell is detected.\n\n1. Nerve impulses are produced\n2. The smell is interpreted by the brain\n3. Chemical substances dissolve in the mucus\n4. The smell receptors are stimulated\n\nWhich is the correct order?",
+      "choices": [
+        "1, 3, 4, 2",
+        "3, 1, 2, 4",
+        "4, 3, 2, 1",
+        "3, 4, 1, 2"
+      ],
+      "answer": "D",
+      "explanation": "Chemicals dissolve in the mucus (3) and stimulate the receptors (4). Impulses are produced (1) and interpreted by the brain (2).",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "a673dcfc-a001-461b-ad0b-f047c8b11684",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Hot curry has a stronger smell than the same curry when it is cold. Why?",
+      "choices": [
+        "The hot curry stops the brain from interpreting other stimuli",
+        "The hot curry makes more smell receptors grow inside the nose",
+        "The cold curry contains no chemical substances that have a smell",
+        "More chemical substances from the hot curry reach the nose through the air"
+      ],
+      "answer": "D",
+      "explanation": "Heat makes the chemical substances evaporate faster, so more of them enter the nose and stimulate the smell receptors.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "055f4460-87d1-4b31-af9d-5d5e319a2df2",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "A pupil tastes a soup that contains monosodium glutamate (MSG). Which basic taste does the MSG give?",
+      "choices": [
+        "Sour",
+        "Bitter",
+        "Umami",
+        "Sweet"
+      ],
+      "answer": "C",
+      "explanation": "The five basic tastes are sweet, salty, sour, bitter and umami. MSG gives the umami taste.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "055f4460-87d1-4b31-af9d-5d5e319a2df2",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Which pair of senses both detect chemical substances?",
+      "choices": [
+        "Sight and hearing",
+        "Smell and taste",
+        "Touch and sight",
+        "Hearing and taste"
+      ],
+      "answer": "B",
+      "explanation": "Smell receptors detect chemicals dissolved in mucus and taste receptors detect chemicals dissolved in saliva.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "85ce7943-829a-4142-932d-0e3b8ff82c99",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Which list shows only stimuli that are detected by receptors in the skin?",
+      "choices": [
+        "Sound, pressure and heat",
+        "Pressure, heat and pain",
+        "Light, touch and cold",
+        "Taste, pain and light"
+      ],
+      "answer": "B",
+      "explanation": "The skin has receptors for touch, pressure, pain, heat and cold. Light, sound and taste are detected by other sense organs.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "85ce7943-829a-4142-932d-0e3b8ff82c99",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Aida holds an ice cube and it feels cold. Then the ice cube is pressed hard onto her palm. Which receptors are stimulated by the cold and by the hard press?",
+      "choices": [
+        "Cold: Pain receptor | Hard press: Cold receptor",
+        "Cold: Pressure receptor | Hard press: Heat receptor",
+        "Cold: Cold receptor | Hard press: Pressure receptor",
+        "Cold: Heat receptor | Hard press: Touch receptor only"
+      ],
+      "answer": "C",
+      "explanation": "Each receptor in the skin detects its own stimulus. Low temperature stimulates the cold receptors and a hard press stimulates the pressure receptors.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "85ce7943-829a-4142-932d-0e3b8ff82c99",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "What are the two main layers of human skin, starting from the outside?",
+      "choices": [
+        "Fatty layer, then dermis",
+        "Muscle, then epidermis",
+        "Dermis, then epidermis",
+        "Epidermis, then dermis"
+      ],
+      "answer": "D",
+      "explanation": "The epidermis is the outer layer of the skin and the dermis is the inner layer.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "85ce7943-829a-4142-932d-0e3b8ff82c99",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "A nurse usually gives an injection in the upper arm or the buttock, not in the fingertip. What is the best reason?",
+      "choices": [
+        "The buttock has a thinner epidermis than the fingertip",
+        "The fingertip has many more receptors, so it would hurt more",
+        "The upper arm has no receptors, so nothing is felt",
+        "The fingertip has no blood vessels to carry the medicine"
+      ],
+      "answer": "B",
+      "explanation": "Parts with fewer receptors are less sensitive, so the injection hurts less. The fingertip has many receptors.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "85ce7943-829a-4142-932d-0e3b8ff82c99",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "Farah puts her left hand in ice water and her right hand in warm water for two minutes. She then puts both hands in tap water. Her left hand feels warm but her right hand feels cool. What does this show?",
+      "choices": [
+        "The skin cannot measure temperature accurately",
+        "The left hand has no cold receptors at all",
+        "The tap water has two different temperatures",
+        "The right hand can no longer detect stimuli"
+      ],
+      "answer": "A",
+      "explanation": "The same tap water feels different to each hand, so the skin is not a reliable way to measure temperature. A thermometer should be used.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "85ce7943-829a-4142-932d-0e3b8ff82c99",
+      "topic": "1.2 Stimuli and Responses in Humans",
+      "question": "In an experiment, a blindfolded pupil is touched lightly with toothpicks on the fingertip, palm, elbow and back of the neck. What is the manipulated variable?",
+      "choices": [
+        "The part of the body that is touched",
+        "The number of correct answers given",
+        "The force used to touch the skin",
+        "The type of toothpick that is used"
+      ],
+      "answer": "A",
+      "explanation": "The part of the body is changed. The number of correct answers is the responding variable, and the toothpick and the force are kept the same.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "9267cea1-2e9c-4976-bd47-4330094cf6d6",
+      "topic": "1.3 Stimuli and Responses in Plants",
+      "question": "The angle between a shoot and the vertical was measured after a lamp was placed on its left side.\n\nDay 0: 0°\nDay 1: 8°\nDay 2: 25°\nDay 3: 33°\n\nDuring which period did the shoot bend the most?",
+      "choices": [
+        "From Day 0 to Day 1",
+        "From Day 2 to Day 3",
+        "From Day 1 to Day 2",
+        "Before Day 0"
+      ],
+      "answer": "C",
+      "explanation": "The changes are 8°, 17° and 8°. The greatest change, 17°, took place from Day 1 to Day 2.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "9267cea1-2e9c-4976-bd47-4330094cf6d6",
+      "topic": "1.3 Stimuli and Responses in Plants",
+      "question": "Which is the most suitable hypothesis for an experiment that studies the response of roots to gravity?",
+      "choices": [
+        "The direction in which the roots grow",
+        "The seedlings are kept in a dark box",
+        "How do roots respond to gravity?",
+        "Roots grow in the direction of gravity"
+      ],
+      "answer": "D",
+      "explanation": "A hypothesis is a statement that links the variables and can be tested. The others are a constant condition, a variable and a question.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "9267cea1-2e9c-4976-bd47-4330094cf6d6",
+      "topic": "1.3 Stimuli and Responses in Plants",
+      "question": "A pupil wants to show that a cucumber tendril coils because it touches a support. Which set-up should be used for comparison?",
+      "choices": [
+        "A different plant with a support",
+        "A cucumber fruit beside a support",
+        "A similar plant with two supports",
+        "A similar plant without any support"
+      ],
+      "answer": "D",
+      "explanation": "In the control, everything is the same except that the support is missing. If its tendril does not coil, touch is the cause.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "9267cea1-2e9c-4976-bd47-4330094cf6d6",
+      "topic": "1.3 Stimuli and Responses in Plants",
+      "question": "The time taken for four plant responses to be seen is recorded.\n\nW: 2 days\nX: 3 seconds\nY: 4 days\nZ: 1 day\n\nWhich response is most likely a nastic movement?",
+      "choices": [
+        "Z",
+        "X",
+        "W",
+        "Y"
+      ],
+      "answer": "B",
+      "explanation": "A nastic movement is much faster than a tropism. Tropisms are growth responses that take hours or days.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "9267cea1-2e9c-4976-bd47-4330094cf6d6",
+      "topic": "1.3 Stimuli and Responses in Plants",
+      "question": "Which four stimuli can be detected by plants?",
+      "choices": [
+        "Taste, water, smell and light",
+        "Water, smell, gravity and sound",
+        "Light, sound, taste and touch",
+        "Light, water, gravity and touch"
+      ],
+      "answer": "D",
+      "explanation": "Plants respond to light, water, gravity and touch. They have no sense organs for sound, smell or taste.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "9267cea1-2e9c-4976-bd47-4330094cf6d6",
+      "topic": "1.3 Stimuli and Responses in Plants",
+      "question": "A strong wind blows across a field of Mimosa plants and their leaves fold up. Which statement explains this?",
+      "choices": [
+        "The folded leaves grow towards the direction of the wind",
+        "The folded leaves take in more light for photosynthesis",
+        "The folded leaves absorb water vapour from the wind",
+        "The folded leaves are less likely to be damaged by the wind"
+      ],
+      "answer": "D",
+      "explanation": "Folding is a nastic movement that protects the leaves against strong wind and enemies.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "9267cea1-2e9c-4976-bd47-4330094cf6d6",
+      "topic": "1.3 Stimuli and Responses in Plants",
+      "question": "Tropisms cause the shoots and the roots of a plant to grow in different directions. How does this help the plant as a whole?",
+      "choices": [
+        "Shoots avoid the light while roots avoid all the water",
+        "Leaves receive light while roots reach water and mineral salts",
+        "Shoots hold the soil firmly while roots make the food",
+        "Leaves reach mineral salts while roots receive more light"
+      ],
+      "answer": "B",
+      "explanation": "Shoots grow up towards light for photosynthesis. Roots grow down and towards water to absorb water and mineral salts and to hold the plant firmly.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "f2a12aaf-584c-4d5b-8dbe-bce0e549b80f",
+      "topic": "1.4 Importance of Stimuli and Responses in Other Animals",
+      "question": "A fish has a line of receptors along each side of its body, called the lateral line. How does this help the fish in dark water?",
+      "choices": [
+        "It stores food for the fish to use at night",
+        "It gives out light so that the fish can see",
+        "It detects movements in the water around the fish",
+        "It takes in oxygen from the water for the fish"
+      ],
+      "answer": "C",
+      "explanation": "The lateral line detects vibrations and movements in the water, so the fish can sense prey, enemies and objects nearby.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "055f4460-87d1-4b31-af9d-5d5e319a2df2",
+      "topic": "1.4 Importance of Stimuli and Responses in Other Animals",
+      "question": "A snake often flicks out its tongue as it moves. Why?",
+      "choices": [
+        "To collect chemical substances in the air so that it can detect prey",
+        "To measure the distance of its prey with both eyes",
+        "To listen for sound waves of very high frequency",
+        "To cool its body when the weather is very hot"
+      ],
+      "answer": "A",
+      "explanation": "The tongue picks up chemical substances and brings them to a sense organ in the roof of the mouth, which helps the snake to find prey.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "85ce7943-829a-4142-932d-0e3b8ff82c99",
+      "topic": "1.4 Importance of Stimuli and Responses in Other Animals",
+      "question": "The whiskers of a cat are very sensitive to touch. When is this most useful to the cat?",
+      "choices": [
+        "When it moves through narrow spaces in the dark",
+        "When it listens to a mouse from far away",
+        "When it tastes food that has gone bad",
+        "When it looks for the colour of its food"
+      ],
+      "answer": "A",
+      "explanation": "The whiskers detect touch, so the cat can feel objects and judge the width of a space even when it cannot see well.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "7872aa57-0270-456a-94c7-89b2dac91819",
+      "topic": "1.4 Importance of Stimuli and Responses in Other Animals",
+      "question": "A flying bat makes sounds of high frequency and listens for the echoes that come back. What does this allow the bat to do?",
+      "choices": [
+        "See the colours of flowers in the dark",
+        "Hear sounds that have no vibrations",
+        "Find insects and avoid objects in the dark",
+        "Smell fruits that are very far away"
+      ],
+      "answer": "C",
+      "explanation": "The echoes tell the bat where objects and prey are, so it can hunt and fly safely at night.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "f2a12aaf-584c-4d5b-8dbe-bce0e549b80f",
+      "topic": "1.4 Importance of Stimuli and Responses in Other Animals",
+      "question": "Each eye of a horse has a field of vision of 190°. The two fields overlap by 30°. What is the total field of vision of the horse?",
+      "choices": [
+        "350°",
+        "220°",
+        "380°",
+        "160°"
+      ],
+      "answer": "A",
+      "explanation": "Total = 190° + 190° − 30° = 350°. The overlap is subtracted because it would be counted twice.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "f2a12aaf-584c-4d5b-8dbe-bce0e549b80f",
+      "topic": "1.4 Importance of Stimuli and Responses in Other Animals",
+      "question": "A chicken has its eyes at the sides of its head. What is a disadvantage of this type of vision?",
+      "choices": [
+        "It cannot judge distances accurately",
+        "It cannot see objects at the side",
+        "Its field of vision is too narrow",
+        "It cannot see enemies behind it"
+      ],
+      "answer": "A",
+      "explanation": "Monocular vision gives a wide field of vision but mostly 2D images, so distance is hard to judge.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "f2a12aaf-584c-4d5b-8dbe-bce0e549b80f",
+      "topic": "1.4 Importance of Stimuli and Responses in Other Animals",
+      "question": "A monkey leaps from one branch to another high up in a tree. Which feature helps it to land safely?",
+      "choices": [
+        "Both ears face backward, so it can judge height",
+        "Its eyes are at the sides, so it sees flat images",
+        "Both eyes face forward, so it can judge distance",
+        "Its field of vision is as wide as that of a rabbit"
+      ],
+      "answer": "C",
+      "explanation": "Eyes at the front give stereoscopic vision and 3D images, so the monkey can judge the distance to the next branch.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "2ae6eb0f-0e02-4211-bd39-4c0c86767df6",
+      "topic": "1.4 Importance of Stimuli and Responses in Other Animals",
+      "question": "A resting horse turns its earlobes towards a rustling sound in the grass. What is the advantage of this?",
+      "choices": [
+        "The noise in the grass is made much softer",
+        "The sound is changed into light for the eyes",
+        "The sound frequency becomes lower than 20 Hz",
+        "More of the sound is collected from that direction"
+      ],
+      "answer": "D",
+      "explanation": "Turning the earlobes directs more sound waves from that direction into the ears, so the horse can detect danger early.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "a673dcfc-a001-461b-ad0b-f047c8b11684",
+      "topic": "1.4 Importance of Stimuli and Responses in Other Animals",
+      "question": "Police use dogs to find hidden drugs at airports. Which feature of dogs makes them suitable?",
+      "choices": [
+        "They have a very sensitive sense of smell",
+        "They have eyes that can see inside closed bags",
+        "They have a very wide range of colour vision",
+        "They have taste buds on the soles of their feet"
+      ],
+      "answer": "A",
+      "explanation": "Dogs have many more smell receptors than humans, so they can detect very faint smells.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "a673dcfc-a001-461b-ad0b-f047c8b11684",
+      "topic": "1.4 Importance of Stimuli and Responses in Other Animals",
+      "question": "A shark can smell a small amount of blood in the sea from far away. How does this help it to survive?",
+      "choices": [
+        "It can see its prey in 3D images",
+        "It can hide from its own prey",
+        "It can find injured prey easily",
+        "It can breathe better in deep water"
+      ],
+      "answer": "C",
+      "explanation": "A sensitive sense of smell helps the shark to locate food that it cannot see yet.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "4d6a351b-1b99-4928-aa02-987877facd32",
+      "topic": "1.4 Importance of Stimuli and Responses in Other Animals",
+      "question": "The table shows the hearing ranges of two animals.\n\nSea lion: 450 – 50 000 Hz\nElephant: 16 – 12 000 Hz\n\nWhich range of frequencies can be heard by both animals?",
+      "choices": [
+        "450 – 12 000 Hz",
+        "12 000 – 50 000 Hz",
+        "16 – 50 000 Hz",
+        "16 – 450 Hz"
+      ],
+      "answer": "A",
+      "explanation": "Both ranges cover the frequencies from 450 Hz (the lower limit of the sea lion) to 12 000 Hz (the upper limit of the elephant).",
+      "diagram": false
     }
   ]
 }
