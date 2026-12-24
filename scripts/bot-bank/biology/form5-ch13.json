@@ -254,7 +254,7 @@
         "M"
       ],
       "answer": "B",
-      "explanation": "Recombinant DNA is first formed in step O, when the Bt gene is joined into the cut bacterial plasmid. L only extracts the DNA and N multiplies the plasmid.",
+      "explanation": "Recombinant DNA is first formed in step O, when the Bt gene is joined into the cut bacterial plasmid. L only extracts the DNA and N multiplies the plasmid. Note: the plasmid is cut by a restriction enzyme and the gene is joined by DNA ligase, although the diagram prints \"Ligase\" beside the scissors.",
       "diagram": true
     },
     {
@@ -1485,6 +1485,1521 @@
       ],
       "answer": "A",
       "explanation": "The DNA pattern of the meat can be compared with known DNA patterns of species, so DNA profiling can identify its source.",
+      "diagram": false
+    },
+    {
+      "id": "101",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "The diagram shows steps in the production of genetically modified corn.\nWhich step shows the Bt gene becoming part of the genetic material of the corn plant?",
+      "choices": [
+        "N",
+        "L",
+        "M",
+        "O"
+      ],
+      "answer": "C",
+      "explanation": "In M, the Bt gene is seen on a corn cell chromosome. In O it is only in a plasmid, and in N it is still in bacteria.",
+      "diagram": true
+    },
+    {
+      "id": "102",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "How is genetic engineering different from selective breeding?",
+      "choices": [
+        "The parents are chosen and allowed to mate naturally",
+        "Only organisms of the same species can be used",
+        "The new traits always appear after many generations",
+        "A gene can be transferred between unrelated species"
+      ],
+      "answer": "D",
+      "explanation": "Selective breeding depends on mating within a species. Genetic engineering can move a chosen gene between species, such as from a bacterium to corn.",
+      "diagram": false
+    },
+    {
+      "id": "103",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A circular plasmid has one site that a certain restriction enzyme can cut. What is formed when the enzyme acts on it?",
+      "choices": [
+        "One smaller circle with a missing gene",
+        "Two separate circular pieces of DNA",
+        "One open piece of DNA with two free ends",
+        "Many single nucleotides in the solution"
+      ],
+      "answer": "C",
+      "explanation": "A single cut opens the ring, giving one linear piece. The wanted gene can then be joined to the two free ends.",
+      "diagram": false
+    },
+    {
+      "id": "104",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A linear piece of DNA has three sites that a restriction enzyme can cut. How many fragments are formed when all the sites are cut?",
+      "choices": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "answer": "B",
+      "explanation": "Each cut in a linear molecule adds one more piece: 3 cuts give 4 fragments.",
+      "diagram": false
+    },
+    {
+      "id": "105",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A circular plasmid has three sites that a restriction enzyme can cut. How many fragments are formed when all the sites are cut?",
+      "choices": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": "A",
+      "explanation": "The first cut only opens the ring. In a circle, the number of fragments is equal to the number of cuts, so 3 cuts give 3 fragments.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A restriction enzyme leaves a cut plasmid with a short single-stranded end, A-A-T-T. Which single-stranded end of a gene can pair with it?",
+      "choices": [
+        "U-U-A-A",
+        "T-T-A-A",
+        "G-G-C-C",
+        "A-A-T-T-A"
+      ],
+      "answer": "B",
+      "explanation": "Base pairing in DNA is A with T and C with G, so A-A-T-T pairs with T-T-A-A. U is found only in RNA.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A student lists the materials for making a recombinant plasmid: plasmid, insulin gene, restriction enzyme and nutrient solution. Which important material is missing, and what would happen without it?",
+      "choices": [
+        "Radioactive probe; the plasmid would not be cut open",
+        "DNA ligase; the plasmid would not be cut open",
+        "DNA ligase; the gene would not be joined to the plasmid",
+        "Radioactive probe; the gene would not be joined to the plasmid"
+      ],
+      "answer": "C",
+      "explanation": "DNA ligase joins the insulin gene to the opened plasmid. Cutting is done by the restriction enzyme.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A plasmid carries a gene for resistance to an antibiotic as well as the insulin gene. After the plasmids are mixed with bacteria, the bacteria are grown on agar that contains the antibiotic. Why?",
+      "choices": [
+        "The antibiotic helps the insulin gene enter the bacteria",
+        "The antibiotic supplies energy for making the insulin",
+        "Only bacteria without the plasmid can form colonies",
+        "Only bacteria that have taken in the plasmid can grow"
+      ],
+      "answer": "D",
+      "explanation": "Bacteria without the plasmid are killed by the antibiotic, so the surviving colonies are those that carry the plasmid.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Bacteria are mixed with recombinant plasmids that carry an antibiotic resistance gene. Equal samples are spread on two plates. The plate without the antibiotic has 200 colonies and the plate with the antibiotic has 5 colonies. What percentage of the bacteria took in the plasmid?",
+      "choices": [
+        "2.5%",
+        "25%",
+        "97.5%",
+        "5%"
+      ],
+      "answer": "A",
+      "explanation": "Only bacteria with the plasmid grow on the antibiotic: 5/200 x 100% = 2.5%.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "In a fermenter used to produce insulin, the temperature, pH and oxygen supply are carefully controlled. Why?",
+      "choices": [
+        "To cut the plasmids into fragments of equal size",
+        "To change the insulin gene into another gene",
+        "To stop the bacteria from making any protein",
+        "To keep the best conditions for the bacteria to grow"
+      ],
+      "answer": "D",
+      "explanation": "Enzymes in the bacteria work best at a certain temperature and pH, so the bacteria grow and make insulin quickly.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Before genetically modified bacteria are added, the fermenter and its nutrient solution are sterilised. What is the purpose of this step?",
+      "choices": [
+        "To join the insulin gene to the plasmid",
+        "To give the bacteria some extra nutrients for their growth",
+        "To mutate the plasmids in the modified bacteria",
+        "To kill other microorganisms that could contaminate the culture"
+      ],
+      "answer": "D",
+      "explanation": "Other microorganisms would compete for nutrients and could add unwanted or harmful substances to the product.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "The mass of insulin made by modified bacteria at different temperatures is recorded.\n25 °C: 12 mg\n30 °C: 30 mg\n37 °C: 58 mg\n42 °C: 15 mg\nWhich conclusion is supported by the data?",
+      "choices": [
+        "The highest yield among these temperatures is at 37 °C",
+        "No insulin is made at temperatures below 30 °C",
+        "The yield keeps on rising as the temperature rises",
+        "The insulin gene is lost when it is colder than 37 °C"
+      ],
+      "answer": "A",
+      "explanation": "The yield rises up to 37 °C and then falls at 42 °C, because the bacteria's enzymes start to be affected by the heat.",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Which sequence shows how a modified bacterium uses the human insulin gene to make insulin?",
+      "choices": [
+        "DNA -> mRNA -> polypeptide",
+        "Polypeptide -> mRNA -> DNA",
+        "mRNA -> DNA -> polypeptide",
+        "DNA -> polypeptide -> mRNA"
+      ],
+      "answer": "A",
+      "explanation": "The gene (DNA) is transcribed into mRNA, which is then translated at the ribosomes into a polypeptide.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Why can golden rice help to prevent vitamin A deficiency?",
+      "choices": [
+        "The body can change its starch into vitamin A",
+        "Its grains contain vitamin A tablets in powder form",
+        "Its grains contain bacteria that make vitamin A",
+        "The body can change its beta-carotene into vitamin A"
+      ],
+      "answer": "D",
+      "explanation": "Golden rice contains beta-carotene, which gives the golden colour. The body uses beta-carotene to make vitamin A.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Vitamin tablets and golden rice can both prevent vitamin A deficiency. Why may golden rice be more practical in poor villages where rice is the staple food?",
+      "choices": [
+        "Golden rice cures every disease caused by poor diet",
+        "Golden rice can be grown without water or sunlight",
+        "People will no longer need any other type of food",
+        "People can get the nutrient from food they eat every day"
+      ],
+      "answer": "D",
+      "explanation": "Rice is already eaten daily, so there is no need to deliver tablets regularly. It does not replace a balanced diet.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Bt corn and ordinary corn are planted in two plots with the same number of corn borer caterpillars. After six weeks, 5% of the Bt leaves and 45% of the ordinary leaves are damaged. What can be concluded?",
+      "choices": [
+        "The caterpillars prefer to feed on Bt corn",
+        "The Bt gene makes the corn grow without any leaves",
+        "The Bt gene protects the corn against the caterpillars",
+        "The ordinary corn has been genetically modified"
+      ],
+      "answer": "C",
+      "explanation": "The conditions are the same except for the Bt gene, so the much lower damage is due to the toxin made by Bt corn.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A scientist compares insect damage on Bt corn and ordinary corn. Which factor should be DIFFERENT between the two plots?",
+      "choices": [
+        "Number of insects released in the plot",
+        "Amount of water and fertiliser supplied",
+        "Distance between the corn plants",
+        "Presence of the Bt gene in the corn"
+      ],
+      "answer": "D",
+      "explanation": "The Bt gene is the manipulated variable. All other factors are kept the same so that the comparison is fair.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Ordinary corn gives a yield of 6.0 tonnes per hectare. Under the same conditions, Bt corn gives 7.5 tonnes per hectare. What is the percentage increase in yield?",
+      "choices": [
+        "20%",
+        "25%",
+        "125%",
+        "15%"
+      ],
+      "answer": "B",
+      "explanation": "Increase = 7.5 - 6.0 = 1.5. Percentage increase = 1.5/6.0 x 100% = 25%.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A farmer with 50 hectares of corn used to spray pesticide 8 times in a season. With Bt corn he needs only 2 sprays. Each spray costs RM40 per hectare. How much does he save on spraying in a season?",
+      "choices": [
+        "RM4000",
+        "RM2000",
+        "RM12 000",
+        "RM16 000"
+      ],
+      "answer": "C",
+      "explanation": "He saves 8 - 2 = 6 sprays: 6 x RM40 x 50 = RM12 000.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "What is a possible harmful effect of growing herbicide-resistant crops over a large area?",
+      "choices": [
+        "Weeds will grow better because no herbicide can be used at all",
+        "Farmers may use more herbicide, which pollutes the soil and water",
+        "Insects will feed on the herbicide and grow to a much larger size",
+        "The crops will be killed when the herbicide is sprayed on them"
+      ],
+      "answer": "B",
+      "explanation": "The crop is not harmed by the herbicide, so farmers may spray it freely, and the excess can pollute the environment.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Which of the following is an economic concern for small farmers who wish to grow genetically modified crops?",
+      "choices": [
+        "The seeds may cost more and must be bought from a company",
+        "The crops always need more pesticide than ordinary crops",
+        "The crops cannot be grown on the same land twice",
+        "The harvest cannot be sold in any country in the world"
+      ],
+      "answer": "A",
+      "explanation": "Companies own the rights to many modified seeds, so small farmers may depend on them and pay a higher price.",
+      "diagram": false
+    },
+    {
+      "id": "122",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Fast-growing genetically modified salmon escape from a fish farm into the sea. What is a possible effect on the wild salmon?",
+      "choices": [
+        "They may lose in the competition for food",
+        "They will stop reproducing by fertilisation",
+        "They will change into another species of fish",
+        "They will all receive the growth gene at once"
+      ],
+      "answer": "A",
+      "explanation": "The larger, faster-growing fish may take more food and space, so the number of wild salmon may fall.",
+      "diagram": false
+    },
+    {
+      "id": "123",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A gene from a nut plant is transferred to soya beans to improve their protein content. Who should be the most careful about eating the new soya beans?",
+      "choices": [
+        "People who eat a lot of vegetables",
+        "People who are allergic to nuts",
+        "People who have blood group O",
+        "People who take insulin injections"
+      ],
+      "answer": "B",
+      "explanation": "The new gene may make a nut protein in the soya beans, which could cause an allergic reaction in people allergic to nuts.",
+      "diagram": false
+    },
+    {
+      "id": "124",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Before a genetically modified food is sold, scientists compare its nutrients with those of ordinary food and test it for toxins and allergens. What is the purpose of these tests?",
+      "choices": [
+        "To make the food ripen in a shorter time",
+        "To add new genes to people who eat the food",
+        "To make sure that the food is safe to eat",
+        "To change the food into an ordinary variety"
+      ],
+      "answer": "C",
+      "explanation": "A new gene may lead to new substances in the food, so its safety must be checked before people eat it.",
+      "diagram": false
+    },
+    {
+      "id": "125",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "To produce a transgenic sheep, the foreign gene is inserted into a fertilised egg and not into an adult sheep. Why?",
+      "choices": [
+        "The zygote is larger than all the cells of an adult",
+        "All cells formed from the zygote will carry the gene",
+        "An adult sheep does not have genes in its cells",
+        "The gene is destroyed when the zygote divides"
+      ],
+      "answer": "B",
+      "explanation": "The zygote divides by mitosis, so the gene is copied and passed to every cell of the animal.",
+      "diagram": false
+    },
+    {
+      "id": "126",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "The Bt gene is inserted into a chromosome of a corn cell, and the cell grows into a plant. Why may the seeds of this plant also produce Bt corn?",
+      "choices": [
+        "The gene can be passed on through the gametes",
+        "The toxin in the leaves changes into a gene",
+        "The seeds take in bacteria from the leaves",
+        "The gene spreads to the seeds through the soil"
+      ],
+      "answer": "A",
+      "explanation": "The gene is part of the chromosome, so it is copied and may be carried by the pollen or egg cells into the seeds.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A corn plant has the Bt gene on only one chromosome of a homologous pair. It is crossed with ordinary corn that has no Bt gene. What percentage of the offspring is expected to carry the Bt gene?",
+      "choices": [
+        "50%",
+        "75%",
+        "100%",
+        "25%"
+      ],
+      "answer": "A",
+      "explanation": "Half of the gametes of the Bt plant carry the gene. All gametes of ordinary corn lack it, so half of the offspring get the gene.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Banana plantlets are produced from a parent plant by tissue culture. Why are they NOT genetically modified organisms?",
+      "choices": [
+        "They have fewer chromosomes than the parent",
+        "No gene was changed or added to their cells",
+        "They all have different genotypes",
+        "They were grown in a laboratory for a time"
+      ],
+      "answer": "B",
+      "explanation": "Tissue culture only multiplies cells by mitosis. The plantlets have the same genes as the parent plant.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A 5000-litre fermenter produces 0.2 g of insulin in every litre. If a patient needs 0.5 g of insulin a year, how many patients can be supplied for a year from one full fermenter?",
+      "choices": [
+        "5000",
+        "500",
+        "1000",
+        "2000"
+      ],
+      "answer": "D",
+      "explanation": "Total insulin = 5000 x 0.2 = 1000 g. Number of patients = 1000/0.5 = 2000.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Insulin is made only in the pancreas, but a scientist can obtain the insulin gene from a person's white blood cells. Why?",
+      "choices": [
+        "The pancreas sends its genes to the white blood cells",
+        "Body cells with a nucleus have the same set of genes",
+        "White blood cells also release insulin into the blood",
+        "White blood cells are formed in the pancreas by mitosis"
+      ],
+      "answer": "B",
+      "explanation": "All body cells come from one zygote by mitosis and carry the full genome, although each cell uses only some of its genes.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Making a recombinant plasmid is compared with inserting a new piece into a ribbon. Which row matches the tools correctly?",
+      "choices": [
+        "Scissors: plasmid; glue: DNA ligase",
+        "Scissors: restriction enzyme; glue: DNA ligase",
+        "Scissors: DNA ligase; glue: restriction enzyme",
+        "Scissors: restriction enzyme; glue: plasmid"
+      ],
+      "answer": "B",
+      "explanation": "Restriction enzymes cut DNA at specific sequences and DNA ligase joins the pieces. The plasmid is like the ribbon.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Which statement about bacterial plasmids is NOT correct?",
+      "choices": [
+        "They are found inside the nucleus of the bacterium",
+        "They are separate from the bacterial chromosome",
+        "They can carry a gene from another organism",
+        "They can replicate inside the bacterial cell"
+      ],
+      "answer": "A",
+      "explanation": "Bacteria are prokaryotes and have no nucleus. Plasmids are found in the cytoplasm.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A plasmid has 4000 base pairs. A gene of 1200 base pairs is inserted into it without removing any part of the plasmid. How many base pairs does the recombinant plasmid have?",
+      "choices": [
+        "2800",
+        "6400",
+        "5200",
+        "4000"
+      ],
+      "answer": "C",
+      "explanation": "The gene is added to the plasmid: 4000 + 1200 = 5200 base pairs.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "More bees and ladybirds are seen in a field of insect-resistant corn than in a field of ordinary corn that is sprayed often. What is the most likely reason?",
+      "choices": [
+        "The Bt gene has been transferred to the ladybirds",
+        "Fewer useful insects are killed by chemical sprays",
+        "The insect pests have changed into useful insects",
+        "More nectar is produced by the insect-resistant corn"
+      ],
+      "answer": "B",
+      "explanation": "Chemical pesticides kill many types of insects. The toxin in the corn mainly affects insects that eat the plant.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Some people object to making transgenic animals because the new genes may cause the animals pain or illness. What type of concern is this?",
+      "choices": [
+        "A technical concern about cutting the DNA",
+        "An ethical concern about animal welfare",
+        "An economic concern about the price of meat",
+        "A legal concern about the labels on food"
+      ],
+      "answer": "B",
+      "explanation": "Ethics is about what is right or wrong. Causing suffering to animals for human benefit is an ethical issue.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A gene from an animal is inserted into a vegetable. Which group is most likely to object to eating the vegetable?",
+      "choices": [
+        "People who prefer food with more nutrients",
+        "People who want food with a longer shelf life",
+        "People who grow the vegetable in their gardens",
+        "People who avoid that animal for religious reasons"
+      ],
+      "answer": "D",
+      "explanation": "Some people may not accept food with genes from animals that their religion forbids or that they do not eat as vegetarians.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A vaccine is made by yeast that carries only one gene from a virus. The yeast makes a protein found on the surface of the virus. Why can this vaccine NOT cause the viral disease?",
+      "choices": [
+        "It contains living yeast that eats the virus",
+        "It kills all the lymphocytes in the body",
+        "It changes the genes of the person's cells",
+        "It contains no complete virus that can multiply"
+      ],
+      "answer": "D",
+      "explanation": "Only one viral protein is made. It acts as an antigen to stimulate antibodies but cannot infect cells.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "After the Bt gene has been inserted into a single corn cell, how is a whole plant obtained?",
+      "choices": [
+        "By tissue culture, in which the cell divides by mitosis",
+        "By fermentation, in which the cell divides by meiosis",
+        "By gel electrophoresis on a nutrient agar plate",
+        "By adding radioactive probes to the plant cell"
+      ],
+      "answer": "A",
+      "explanation": "The modified cell divides by mitosis in a nutrient medium and develops into a plantlet, so all its cells have the Bt gene.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Consider these effects.\nI. Useful insects may be harmed\nII. Genes may spread to wild plants\nIII. Crop yield may increase\nIV. Some people may have allergies\nWhich are possible disadvantages of genetically modified crops?",
+      "choices": [
+        "I and III only",
+        "I, III and IV only",
+        "II and III only",
+        "I, II and IV only"
+      ],
+      "answer": "D",
+      "explanation": "A higher yield is an advantage. Harm to other insects, gene transfer to wild plants and allergies are possible disadvantages.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Farmer P loses his crop to leaf-eating caterpillars. Farmer Q loses his crop because weeds take the nutrients. Which genetically modified crops suit them?",
+      "choices": [
+        "P: slow-ripening; Q: insect-resistant",
+        "P: insect-resistant; Q: herbicide-resistant",
+        "P: herbicide-resistant; Q: slow-ripening",
+        "P: herbicide-resistant; Q: insect-resistant"
+      ],
+      "answer": "B",
+      "explanation": "An insect-resistant crop kills the caterpillars. With a herbicide-resistant crop, weeds can be sprayed without harming the crop.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "The yields of two varieties of paddy are compared in a dry field and a wet field.\nOrdinary: dry 1.2 t/ha, wet 5.0 t/ha\nModified: dry 3.0 t/ha, wet 5.0 t/ha\nWhat trait was most likely given to the modified paddy?",
+      "choices": [
+        "Slower ripening of the grains",
+        "Resistance to a herbicide",
+        "Tolerance to drought",
+        "Resistance to insect pests"
+      ],
+      "answer": "C",
+      "explanation": "The two varieties give the same yield in the wet field, but the modified paddy does much better when water is scarce.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "421afbff-585a-477d-a99b-87df46cb8986",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A mosquito, a rice plant and a human have different genomes. What does this mean?",
+      "choices": [
+        "Their genes are found outside the DNA",
+        "Their cells contain no genes in common",
+        "Their DNA is made of different types of bases",
+        "Their complete sets of DNA are different"
+      ],
+      "answer": "D",
+      "explanation": "The genome is the full set of genetic material of an organism. All use the same four bases, but the sequences and genes differ.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "Human growth hormone was once taken from the bodies of dead people. Why is the hormone made by modified bacteria safer?",
+      "choices": [
+        "It contains living bacteria that fight infection",
+        "It is free from diseases carried by human tissue",
+        "It changes the genes of the patient permanently",
+        "It works without having to enter the bloodstream"
+      ],
+      "answer": "B",
+      "explanation": "Tissue from dead people may carry pathogens. The hormone made in a clean fermenter is purified and avoids this risk.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.1 Genetic Engineering",
+      "question": "A bacterium takes in a plasmid that has been cut and rejoined WITHOUT the insulin gene. What will the bacterium do?",
+      "choices": [
+        "Stop dividing, but produce insulin",
+        "Multiply, but produce no insulin",
+        "Change into a human pancreas cell",
+        "Multiply, and produce human insulin"
+      ],
+      "answer": "B",
+      "explanation": "The bacterium lives and divides normally, but it has no instructions for making insulin.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "In DNA profiling, which step is carried out immediately AFTER the DNA fragments are separated by gel electrophoresis?",
+      "choices": [
+        "The fragments are transferred to a nylon membrane",
+        "The DNA is cut with a restriction enzyme",
+        "The DNA is extracted from the blood sample",
+        "The X-ray film is developed to show the bands"
+      ],
+      "answer": "A",
+      "explanation": "The order is extraction, cutting, electrophoresis, transfer to the nylon membrane, adding probes and then X-ray film.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "What do the dark bands on the X-ray film in DNA profiling represent?",
+      "choices": [
+        "DNA fragments bound to radioactive probes",
+        "Restriction enzymes left behind in the gel",
+        "Chromosomes that have not been cut at all",
+        "Red blood cells stuck to the nylon membrane"
+      ],
+      "answer": "A",
+      "explanation": "The radiation from the probes darkens the film, so each band shows the position of a labelled DNA fragment.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "Why is a hair pulled out with its root a better sample for DNA profiling than a piece of cut hair?",
+      "choices": [
+        "The root has more melanin than the hair",
+        "The root has a stronger protein structure",
+        "The root has more water than the hair",
+        "The root has living cells with nuclei"
+      ],
+      "answer": "D",
+      "explanation": "DNA for profiling comes from the nuclei of cells at the hair root. The hair shaft is made mainly of dead material.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "After gel electrophoresis, four bands are found 1.2 cm, 2.5 cm, 4.0 cm and 5.5 cm from the starting point. Which band contains the largest DNA fragments?",
+      "choices": [
+        "The band at 4.0 cm",
+        "The band at 5.5 cm",
+        "The band at 2.5 cm",
+        "The band at 1.2 cm"
+      ],
+      "answer": "D",
+      "explanation": "Large fragments move more slowly through the gel, so they stay closest to the starting point.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "DNA from a crime scene and DNA from three suspects are cut with the same restriction enzyme. Why must the same enzyme be used?",
+      "choices": [
+        "So that no DNA fragments are formed at all",
+        "So that all the samples give the same pattern",
+        "So that the band patterns can be compared fairly",
+        "So that the DNA becomes positively charged"
+      ],
+      "answer": "C",
+      "explanation": "A different enzyme cuts at different sites and gives a different pattern even for the same person's DNA.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "A mixture of DNA fragments of known sizes (300, 500, 700 and 900 base pairs) is run next to a sample in the same gel. A band of the sample lies between the 500 and 700 bands. What is the most likely size of the sample fragment?",
+      "choices": [
+        "600 base pairs",
+        "800 base pairs",
+        "400 base pairs",
+        "1000 base pairs"
+      ],
+      "answer": "A",
+      "explanation": "Fragments are separated by size, so a band between 500 and 700 has a size between these two values.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "A linear DNA molecule of 5000 base pairs is cut by a restriction enzyme at positions 1200 and 3000. What are the sizes of the fragments, in base pairs?",
+      "choices": [
+        "1200 and 3800",
+        "1200, 3000 and 5000",
+        "1200, 1800 and 2000",
+        "1800, 2000 and 3000"
+      ],
+      "answer": "C",
+      "explanation": "The pieces are 0-1200 (1200), 1200-3000 (1800) and 3000-5000 (2000). They add up to 5000.",
+      "diagram": false
+    },
+    {
+      "id": "152",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "During gel electrophoresis, a student switches off the electric current after only a very short time. What is the likely result?",
+      "choices": [
+        "The DNA fragments are joined into one long piece",
+        "The bands move to the wrong end of the gel",
+        "The bands are too close together to be told apart",
+        "The DNA fragments change into protein molecules"
+      ],
+      "answer": "C",
+      "explanation": "The fragments have not moved far, so fragments of different sizes are not yet well separated.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "A child has DNA bands at positions 2, 4, 7, 9, 10 and 12. The mother has bands at positions 2, 5, 7, 8, 11 and 12. Which of the child's bands must have come from the biological father?",
+      "choices": [
+        "5, 8 and 11",
+        "4, 9 and 10",
+        "4, 7 and 10",
+        "2, 7 and 12"
+      ],
+      "answer": "B",
+      "explanation": "Bands 2, 7 and 12 match the mother. The other bands of the child, 4, 9 and 10, must come from the father.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "Blood at a crime scene and the blood of a suspect are both group O. Why is this weaker evidence than a match between their DNA profiles?",
+      "choices": [
+        "Blood groups can be tested only when a person is still alive",
+        "Many people have blood group O, but DNA profiles are almost unique",
+        "Blood group O can change with age, but DNA profiles cannot",
+        "Blood group O is found only in males, but DNA is found in everyone"
+      ],
+      "answer": "B",
+      "explanation": "A large part of the population has blood group O. Except for identical twins, two people hardly ever have the same DNA profile.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "A body found after a fire cannot be recognised. The police believe it is Mr Tan. Whose DNA profiles would be most useful for comparison?",
+      "choices": [
+        "His neighbours' or friends'",
+        "His doctor's or dentist's",
+        "His wife's or her sister's",
+        "His parents' or children's"
+      ],
+      "answer": "D",
+      "explanation": "Half of a person's bands match each parent, and each child shares half with him. A wife and friends are not blood relatives.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "The DNA profile of a hair found in a stolen car matches that of Mr K. Which conclusion is the most reasonable?",
+      "choices": [
+        "Mr K stole the car, and no more evidence is needed",
+        "The hair came from Mr K, but other evidence is needed",
+        "Mr K has never been in contact with the stolen car",
+        "The hair cannot belong to Mr K or to his family"
+      ],
+      "answer": "B",
+      "explanation": "A DNA match shows whose hair it is. It does not show when or why the hair got there.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "A stain on a victim's shirt is a mixture of the blood of the victim and the attacker. The stain has bands at 1, 3, 4, 5, 6 and 8. The victim has bands at 1, 4, 6 and 8. Which suspect could be the attacker?",
+      "choices": [
+        "Suspect with bands at 2, 3, 5 and 7",
+        "Suspect with bands at 1, 4, 6 and 8",
+        "Suspect with bands at 3, 4, 7 and 8",
+        "Suspect with bands at 1, 3, 5 and 8"
+      ],
+      "answer": "D",
+      "explanation": "Bands 3 and 5 do not come from the victim, so the attacker must have both. All of the attacker's bands must also be found in the stain.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "A father has DNA bands at 2, 5, 8 and 11. The mother has bands at 1, 4, 8 and 10. Four children have these bands:\nP: 1, 2, 5, 10\nQ: 2, 4, 8, 11\nR: 1, 3, 5, 9\nS: 4, 5, 8, 10\nWhich child is adopted?",
+      "choices": [
+        "Q",
+        "P",
+        "S",
+        "R"
+      ],
+      "answer": "D",
+      "explanation": "Every band of a biological child must match a band of the father or the mother. Bands 3 and 9 of R are not found in either parent.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "A plantation company wants to confirm that its young oil palm trees really belong to the high-yield variety it paid for. Which method gives the most reliable result before the trees bear fruit?",
+      "choices": [
+        "Compare the number of leaves on each young tree",
+        "Compare their DNA profiles with that of the variety",
+        "Compare the colour of the soil around each tree",
+        "Compare the heights of the trees after one week"
+      ],
+      "answer": "B",
+      "explanation": "Leaves and height are affected by the environment, but the DNA profile shows the genetic identity of a plant at any age.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "A healthy young man takes a DNA test that finds a faulty gene linked to a disease that appears after the age of 40. What is the main benefit of knowing this early?",
+      "choices": [
+        "He can pass the faulty gene to a friend",
+        "He can be sure that he is already ill",
+        "He can remove the gene by eating well",
+        "He can plan check-ups and early treatment"
+      ],
+      "answer": "D",
+      "explanation": "Early detection of a faulty gene allows monitoring and early action. Having the gene does not mean that he is ill now.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "A skin sample and a saliva sample are collected from the same person. The DNA profiles of the two samples are",
+      "choices": [
+        "the same, because all people have the same DNA",
+        "different, because saliva has only enzymes and water",
+        "different, because skin and saliva do different jobs",
+        "the same, because body cells have the same DNA"
+      ],
+      "answer": "D",
+      "explanation": "Both samples contain body cells that came from the same zygote by mitosis. Saliva contains cells from the lining of the mouth.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "A radioactive probe used in DNA profiling is a short single strand of DNA with the bases A-T-T-G-C. To which base sequence will it bind?",
+      "choices": [
+        "T-A-A-C-G",
+        "U-A-A-C-G",
+        "A-T-T-G-C",
+        "G-C-C-A-T"
+      ],
+      "answer": "A",
+      "explanation": "The probe binds by complementary base pairing: A with T, and G with C. U is not found in DNA.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "A student carries out every step of DNA profiling correctly but forgets to add the radioactive probes. What will be seen on the X-ray film?",
+      "choices": [
+        "Bands of the normal pattern",
+        "No bands at all",
+        "Bands in many colours",
+        "One very thick band only"
+      ],
+      "answer": "B",
+      "explanation": "The film is darkened by radiation from the probes. Without probes, no radiation reaches the film.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "A man's DNA profile is made when he is 20 and again when he is 60. What is expected?",
+      "choices": [
+        "The second profile has no bands at all",
+        "The two profiles have no bands in common",
+        "The second profile has twice the bands",
+        "The two profiles have the same bands"
+      ],
+      "answer": "D",
+      "explanation": "The DNA in a person's body cells stays basically the same for life, so a DNA profile can be used at any age.",
+      "diagram": false
+    },
+    {
+      "id": "165",
+      "source": "da815fae-b80a-493a-bca3-95a6e24dd024",
+      "topic": "13.2 Biotechnology",
+      "question": "A normal gene is cut by a restriction enzyme into two fragments. A mutation in the gene destroys the site where the enzyme cuts. How many fragments does the mutated gene give?",
+      "choices": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": "B",
+      "explanation": "The enzyme can no longer recognise the site, so the gene is not cut and stays as one longer piece. This helps to detect the mutation.",
+      "diagram": false
+    },
+    {
+      "id": "166",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.2 Biotechnology",
+      "question": "The following are steps in gene therapy.\nP: The virus carries the gene into the patient's cells\nQ: The normal gene is isolated\nR: The patient's cells make the normal protein\nS: The normal gene is inserted into a modified virus\nWhat is the correct order?",
+      "choices": [
+        "Q, P, S, R",
+        "P, Q, S, R",
+        "S, Q, R, P",
+        "Q, S, P, R"
+      ],
+      "answer": "D",
+      "explanation": "The normal gene is first isolated, then placed in the vector. The vector enters the cells, which then use the gene to make the protein.",
+      "diagram": false
+    },
+    {
+      "id": "167",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.2 Biotechnology",
+      "question": "How is gene therapy different from taking medicine that relieves the symptoms of a genetic disease?",
+      "choices": [
+        "It deals only with the pain felt by the patient",
+        "It must be swallowed as a tablet three times a day",
+        "It removes all the chromosomes from the cells",
+        "It deals with the cause, which is the faulty gene"
+      ],
+      "answer": "D",
+      "explanation": "Ordinary medicine may ease the symptoms, but gene therapy supplies a normal gene to make up for the faulty one.",
+      "diagram": false
+    },
+    {
+      "id": "168",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.2 Biotechnology",
+      "question": "A normal gene is inserted into the lining cells of a patient's airways. Why may the treatment have to be repeated after some time?",
+      "choices": [
+        "The normal gene moves from the cells into the gametes",
+        "The patient's body cells stop dividing by mitosis",
+        "The treated cells die and are replaced by untreated ones",
+        "The faulty gene changes the normal gene into a virus"
+      ],
+      "answer": "C",
+      "explanation": "Lining cells do not live long. New cells formed from untreated cells still have only the faulty gene.",
+      "diagram": false
+    },
+    {
+      "id": "169",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.2 Biotechnology",
+      "question": "Which gene should be given to a haemophilia patient in gene therapy?",
+      "choices": [
+        "A normal gene for a clotting factor",
+        "A normal gene for making melanin",
+        "A gene for making human insulin",
+        "A gene for resistance to antibiotics"
+      ],
+      "answer": "A",
+      "explanation": "Haemophilia is caused by a faulty gene for a clotting factor, so the patient needs a working copy of that gene.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.2 Biotechnology",
+      "question": "Why is Down syndrome much harder to treat by gene therapy than a disease caused by one faulty gene?",
+      "choices": [
+        "The patient has no chromosomes in the body cells",
+        "The patient has only one chromosome in each cell",
+        "The disease is caused by bacteria and not by genes",
+        "A whole extra chromosome with many genes is involved"
+      ],
+      "answer": "D",
+      "explanation": "Gene therapy adds a normal copy of a gene. It cannot easily correct the effects of an extra chromosome 21 in every cell.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.2 Biotechnology",
+      "question": "In a trial of gene therapy for cystic fibrosis, the modified virus is given as a spray that is breathed in. Why is this method chosen?",
+      "choices": [
+        "The virus can live only in the air of a room",
+        "The gene must be digested before it can work",
+        "The gene must reach the cells lining the airways",
+        "The virus must enter the gametes of the patient"
+      ],
+      "answer": "C",
+      "explanation": "Cystic fibrosis causes thick mucus in the airways, so the normal gene is delivered directly to the cells there.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.2 Biotechnology",
+      "question": "In gene therapy, the new gene may be inserted at the wrong place in a patient's DNA. Why is this dangerous?",
+      "choices": [
+        "It may damage a gene that controls cell division",
+        "It may change the patient into another species",
+        "It may make the patient's blood group disappear",
+        "It may turn all body cells into sperm cells"
+      ],
+      "answer": "A",
+      "explanation": "If a gene that controls the cell cycle is disrupted, the cell may divide without control and cause cancer.",
+      "diagram": false
+    },
+    {
+      "id": "173",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.2 Biotechnology",
+      "question": "Many people accept changing genes in body cells but object to changing genes in gametes or embryos. What is the main reason?",
+      "choices": [
+        "Changes in gametes are passed to future generations",
+        "Embryos are formed from body cells by meiosis",
+        "Gametes do not have any genes that can be changed",
+        "Changes in gametes cost less than other treatment"
+      ],
+      "answer": "A",
+      "explanation": "Changes in body cells affect only the patient. Changes in gametes or embryos affect descendants, who cannot give their consent.",
+      "diagram": false
+    },
+    {
+      "id": "174",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.2 Biotechnology",
+      "question": "Which result shows that gene therapy has worked in a patient who cannot make protein X?",
+      "choices": [
+        "The patient's cells continue to lack protein X",
+        "The patient's cells begin to make protein X",
+        "The patient's body makes antibodies against protein X",
+        "The patient's cells begin to destroy the normal gene"
+      ],
+      "answer": "B",
+      "explanation": "The aim is for the inserted normal gene to be used by the cells to make the protein that was missing.",
+      "diagram": false
+    },
+    {
+      "id": "175",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "What is meant by bioremediation?",
+      "choices": [
+        "The use of strong chemicals to break up oil",
+        "The use of machines to collect solid waste",
+        "The use of computers to study biological data",
+        "The use of living organisms to clean up pollutants"
+      ],
+      "answer": "D",
+      "explanation": "In bioremediation, organisms such as bacteria break down or remove pollutants from the environment.",
+      "diagram": false
+    },
+    {
+      "id": "176",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "Seawater polluted with 800 mg of oil per litre is treated with oil-degrading bacteria. After 10 days, 200 mg of oil per litre remains. What percentage of the oil has been broken down?",
+      "choices": [
+        "75%",
+        "25%",
+        "60%",
+        "80%"
+      ],
+      "answer": "A",
+      "explanation": "Oil broken down = 800 - 200 = 600 mg. 600/800 x 100% = 75%.",
+      "diagram": false
+    },
+    {
+      "id": "177",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "A student tests how well a type of bacteria breaks down oil.\nFlask 1: seawater, oil and bacteria\nFlask 2: seawater and oil only\nBoth flasks use sterilised seawater. What is the purpose of Flask 2?",
+      "choices": [
+        "To supply more oil when the oil in Flask 1 has been used up",
+        "To show that any extra loss of oil in Flask 1 is due to the bacteria",
+        "To show that the bacteria can also live in water without any oil",
+        "To keep the bacteria in Flask 1 at the best temperature for growth"
+      ],
+      "answer": "B",
+      "explanation": "Flask 2 is the control. Some oil may evaporate by itself, so the two flasks must be compared.",
+      "diagram": false
+    },
+    {
+      "id": "178",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "Bacteria break down an oil spill more slowly in a very cold sea than in a warm sea. Why?",
+      "choices": [
+        "Their DNA breaks into pieces at a low temperature",
+        "Their enzymes are less active at a low temperature",
+        "Their enzymes are denatured at a low temperature",
+        "Their food changes into metal at a low temperature"
+      ],
+      "answer": "B",
+      "explanation": "At low temperatures, enzymes and substrates collide less often. The enzymes are not denatured; they work again when it is warmer.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "Bacteria in the sea use the hydrocarbons in spilled oil for aerobic respiration. Which harmless products are formed when the oil is completely broken down?",
+      "choices": [
+        "Methane and ammonia",
+        "Oxygen and glucose",
+        "Carbon monoxide and soot",
+        "Carbon dioxide and water"
+      ],
+      "answer": "D",
+      "explanation": "In aerobic respiration, compounds that contain carbon and hydrogen are oxidised to carbon dioxide and water, and energy is released.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "What is a limitation of using bacteria to clean up a very large oil spill?",
+      "choices": [
+        "The process uses more fuel than burning the oil",
+        "The bacteria cannot grow where there is oil",
+        "The bacteria turn the oil into heavy metals",
+        "The process may take weeks or months"
+      ],
+      "answer": "D",
+      "explanation": "Bioremediation is environmentally friendly but slow, and it depends on temperature, oxygen and nutrients.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "Plants are grown on soil polluted with lead. When the plants are fully grown, workers must harvest and dispose of them safely. Why?",
+      "choices": [
+        "The lead is changed into oxygen by photosynthesis",
+        "The lead absorbed by the plants stays in their tissues",
+        "The plants release seeds that are made of lead",
+        "The plants make the soil more acidic when they are cut"
+      ],
+      "answer": "B",
+      "explanation": "Heavy metals cannot be broken down like oil. They collect in the plant and would return to the soil or food chain if left there.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "How does the removal of an oil layer by bacteria help algae and fish in the sea?",
+      "choices": [
+        "More heavy metals are released into the water",
+        "More light and oxygen can enter the water",
+        "More oil can dissolve in the deeper water",
+        "More carbon dioxide is trapped under the oil"
+      ],
+      "answer": "B",
+      "explanation": "An oil layer blocks light needed for photosynthesis and reduces the oxygen that dissolves from the air.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "Bacteria in a treatment plant break down the organic matter in sewage before the water is released into a river. How does this protect the river?",
+      "choices": [
+        "Less oxygen in the river is used up by decomposers",
+        "Less water flows in the river during the rainy season",
+        "More organic matter is carried to the fish downstream",
+        "More nutrients are supplied for the growth of algae"
+      ],
+      "answer": "A",
+      "explanation": "Untreated organic matter would be decomposed in the river by bacteria that use up dissolved oxygen, and fish could die.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "The drain of a restaurant is often blocked with fat. A product that contains bacteria is added to the drain. Which enzyme must these bacteria produce to solve the problem?",
+      "choices": [
+        "Cellulase",
+        "Lipase",
+        "Protease",
+        "Amylase"
+      ],
+      "answer": "B",
+      "explanation": "Lipase breaks down fat (lipid) into fatty acids and glycerol. The other enzymes act on starch, cellulose and protein.",
+      "diagram": false
+    },
+    {
+      "id": "185",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "Which statement about bioremediation is NOT correct?",
+      "choices": [
+        "It is friendlier to the environment than many chemicals",
+        "It makes use of microorganisms or plants",
+        "It can remove every type of pollutant within a day",
+        "It works better when conditions suit the organisms"
+      ],
+      "answer": "C",
+      "explanation": "Bioremediation takes time, and each type of organism can deal only with certain pollutants.",
+      "diagram": false
+    },
+    {
+      "id": "186",
+      "source": "421afbff-585a-477d-a99b-87df46cb8986",
+      "topic": "13.2 Biotechnology",
+      "question": "Scientists want to find which gene, among more than 20 000 human genes, is linked to a disease. How does bioinformatics help them?",
+      "choices": [
+        "It inserts a normal gene into each patient's cells",
+        "It compares the DNA data of many people by computer",
+        "It separates the DNA of the patients on a gel",
+        "It grows bacteria that can break down the faulty gene"
+      ],
+      "answer": "B",
+      "explanation": "Computers can store and compare very large sets of base sequences to find differences between healthy people and patients.",
+      "diagram": false
+    },
+    {
+      "id": "187",
+      "source": "421afbff-585a-477d-a99b-87df46cb8986",
+      "topic": "13.2 Biotechnology",
+      "question": "The DNA base sequence of species X is compared by computer with that of three other species. The similarity is 98% with P, 85% with Q and 60% with R. What can be concluded?",
+      "choices": [
+        "X is most closely related to R",
+        "X is most closely related to P",
+        "X is most closely related to Q",
+        "X, P, Q and R are the same species"
+      ],
+      "answer": "B",
+      "explanation": "The more similar the base sequences, the closer the relationship between two species.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "421afbff-585a-477d-a99b-87df46cb8986",
+      "topic": "13.2 Biotechnology",
+      "question": "The human genome has about 3 000 000 000 base pairs. If one page of a book can hold 3000 letters, about how many pages are needed to print one letter for each base pair?",
+      "choices": [
+        "10 000 000",
+        "1 000 000",
+        "100 000",
+        "9 000 000"
+      ],
+      "answer": "B",
+      "explanation": "3 000 000 000 divided by 3000 = 1 000 000 pages. This is why computers are needed to store and study genomes.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "421afbff-585a-477d-a99b-87df46cb8986",
+      "topic": "13.2 Biotechnology",
+      "question": "A new disease spreads quickly around the world. Laboratories in different countries place the DNA data of the pathogen in a shared online database. What is the main advantage of this?",
+      "choices": [
+        "Scientists everywhere can study the data and develop tests faster",
+        "Laboratories no longer need to take samples from any patients",
+        "Patients can be cured by reading the data on their computers",
+        "The pathogen will lose its genes once the data are shared"
+      ],
+      "answer": "A",
+      "explanation": "Sharing biological data is an important use of bioinformatics. It speeds up research on tests, drugs and vaccines.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "A cell has a diameter of 10 µm and a nanoparticle has a diameter of 50 nm. How many times larger is the diameter of the cell than that of the nanoparticle? [1 µm = 1000 nm]",
+      "choices": [
+        "500",
+        "5000",
+        "20",
+        "200"
+      ],
+      "answer": "D",
+      "explanation": "10 µm = 10 000 nm. 10 000/50 = 200 times. Nanoparticles are small enough to enter cells.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.2 Biotechnology",
+      "question": "Making soy sauce with fungi and making insulin with modified bacteria are both biotechnology. What makes the second one modern biotechnology?",
+      "choices": [
+        "The product is made with the help of a living organism",
+        "The genes of the microorganism have been altered",
+        "The process takes place in a clean container",
+        "The product is useful to human beings"
+      ],
+      "answer": "B",
+      "explanation": "Traditional biotechnology uses natural microorganisms. Modern biotechnology includes changing their genes to get the product.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.2 Biotechnology",
+      "question": "Three products of biotechnology are insulin, biogas and Bt cotton. Which row shows the field in which each product is used?",
+      "choices": [
+        "Insulin: medicine; biogas: agriculture; Bt cotton: energy",
+        "Insulin: medicine; biogas: energy; Bt cotton: agriculture",
+        "Insulin: energy; biogas: medicine; Bt cotton: agriculture",
+        "Insulin: agriculture; biogas: energy; Bt cotton: medicine"
+      ],
+      "answer": "B",
+      "explanation": "Insulin treats diabetes, biogas is burnt as a fuel and Bt cotton is a crop that resists insect pests.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "Yeast is used to turn sugar from leftover pineapple peel into a liquid fuel for vehicles. What is the fuel?",
+      "choices": [
+        "Ethanol",
+        "Glycerol",
+        "Methane",
+        "Lactic acid"
+      ],
+      "answer": "A",
+      "explanation": "Yeast carries out anaerobic respiration (fermentation) of sugar to form ethanol and carbon dioxide. Methane is a gas.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "A farm collects animal dung in a closed tank to make biogas for cooking. How does this help the environment?",
+      "choices": [
+        "The bacteria in the tank absorb all carbon dioxide",
+        "The dung is changed into a fossil fuel in the tank",
+        "More methane from the dung escapes into the air",
+        "Less methane from the dung escapes into the air"
+      ],
+      "answer": "D",
+      "explanation": "Dung left in the open may release methane, a greenhouse gas. In the tank the methane is collected and used as a renewable fuel.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "8c86542c-cd08-41a6-bb8d-e1266d6b756e",
+      "topic": "13.2 Biotechnology",
+      "question": "Enzymes from microorganisms are added to washing powder. What is an advantage of this?",
+      "choices": [
+        "Stains can be removed in cooler water",
+        "Stains can be removed only in boiling water",
+        "The washing powder can be used without water",
+        "The washing powder contains living bacteria"
+      ],
+      "answer": "A",
+      "explanation": "The enzymes digest protein, starch or fat stains at moderate temperatures, which saves energy. Boiling water would denature most enzymes.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.2 Biotechnology",
+      "question": "What does the term \"bioethics\" refer to?",
+      "choices": [
+        "The use of computers to store biological data",
+        "The study of how organisms use energy from food",
+        "The use of organisms to clean up polluted land",
+        "The study of moral issues in biology"
+      ],
+      "answer": "D",
+      "explanation": "Bioethics considers whether the use of biology and biotechnology, such as changing human genes, is right or wrong.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "2542f8e7-6009-473d-85d7-2a19f58f653e",
+      "topic": "13.2 Biotechnology",
+      "question": "Why does a country need laws on the release of genetically modified organisms into the environment?",
+      "choices": [
+        "To stop scientists from studying any type of gene",
+        "To make sure that all crops are genetically modified",
+        "To protect human health and natural ecosystems",
+        "To increase the rate of mutation in wild organisms"
+      ],
+      "answer": "C",
+      "explanation": "Laws make sure that modified organisms are tested and controlled, because once they are released they may be hard to remove.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "421afbff-585a-477d-a99b-87df46cb8986",
+      "topic": "13.2 Biotechnology",
+      "question": "A company asks job applicants to hand in the results of a genetic test before hiring them. Why do many people object to this?",
+      "choices": [
+        "Applicants may be rejected because of their genes",
+        "Applicants may have their genes changed by the test",
+        "Applicants may all have the same genetic test result",
+        "Applicants may lose their DNA after taking the test"
+      ],
+      "answer": "A",
+      "explanation": "Genetic information is private. It could be used to discriminate against people who have a risk of disease but are healthy.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "Match the situation with the correct technology.\nK: Soil is polluted with diesel\nL: A baby's father needs to be identified\nM: A patient has one faulty gene",
+      "choices": [
+        "K: bioremediation; L: DNA profiling; M: gene therapy",
+        "K: DNA profiling; L: gene therapy; M: bioremediation",
+        "K: bioremediation; L: gene therapy; M: DNA profiling",
+        "K: gene therapy; L: bioremediation; M: DNA profiling"
+      ],
+      "answer": "A",
+      "explanation": "Microorganisms can break down diesel, DNA bands show family relationships, and gene therapy supplies a normal gene.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "b7f86796-26ae-4d99-ad42-f42605a11a32",
+      "topic": "13.2 Biotechnology",
+      "question": "After an oil spill has been cleaned up, the number of oil-degrading bacteria in the sea falls sharply. Why?",
+      "choices": [
+        "The bacteria have all changed into algae",
+        "The oil that they use as food has been used up",
+        "The bacteria have moved into the bodies of fish",
+        "The oil has made the seawater much warmer"
+      ],
+      "answer": "B",
+      "explanation": "The bacteria multiplied because oil was plentiful. When the oil is gone, there is not enough food for a large population.",
+      "diagram": false
+    },
+    {
+      "id": "201",
+      "source": "5e3caacf-1d16-4c4e-ad63-eed302c3a150",
+      "topic": "13.1 Genetic Engineering",
+      "question": "In one Bt corn plant, a mutation changes the base sequence of the Bt gene. Caterpillars can now eat the leaves without harm. What is the best explanation?",
+      "choices": [
+        "The corn plant no longer has any DNA in its leaf cells",
+        "The protein made from the gene is no longer toxic",
+        "The caterpillars have received the Bt gene from the leaves",
+        "The gene now makes a toxin that kills only bacteria"
+      ],
+      "answer": "B",
+      "explanation": "The base sequence of a gene decides the amino acids in the protein. A changed protein may have a different shape and lose its effect.",
       "diagram": false
     }
   ]
