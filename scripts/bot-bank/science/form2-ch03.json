@@ -111,7 +111,7 @@
       "id": "08",
       "source": "48d81186-2802-4d9d-a9d3-dac1f380e612",
       "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
-      "question": "The diagram shows the human digestive system.\n\nThe inner wall of J has many finger-like villi. What is their advantage?",
+      "question": "The inner wall of the small intestine has many finger-like villi. What is their advantage?",
       "choices": [
         "They produce hydrochloric acid",
         "They store bile",
@@ -119,8 +119,8 @@
         "They push faeces out of the body"
       ],
       "answer": "C",
-      "explanation": "J is the small intestine. The many villi give a very large surface area, so digested food is absorbed quickly.",
-      "diagram": true
+      "explanation": "The many villi give the small intestine a very large surface area, so digested food is absorbed quickly.",
+      "diagram": false
     },
     {
       "id": "09",
@@ -646,6 +646,1506 @@
       "answer": "D",
       "explanation": "Regular meals and less salt and sugar lower the risk of high blood pressure, diabetes and obesity.",
       "diagram": false
+    },
+    {
+      "id": "44",
+      "source": "4b85874b-d15c-4539-9f9f-d9433b7acf15",
+      "topic": "3.1 Classes of Food",
+      "question": "Which list contains only carbohydrates?",
+      "choices": [
+        "Starch, amino acids, glycogen",
+        "Glucose, glycerol, starch",
+        "Cellulose, fatty acids, sucrose",
+        "Glucose, starch, cellulose"
+      ],
+      "answer": "D",
+      "explanation": "Glucose, starch and cellulose are all carbohydrates. Glycerol and fatty acids come from fats, and amino acids come from protein.",
+      "diagram": false
+    },
+    {
+      "id": "45",
+      "source": "d1495169-f294-48d7-9fab-45e04fa18683",
+      "topic": "3.1 Classes of Food",
+      "question": "In which form is carbohydrate stored in the human liver and muscles?",
+      "choices": [
+        "Glycogen",
+        "Maltose",
+        "Cellulose",
+        "Starch"
+      ],
+      "answer": "A",
+      "explanation": "Animals and humans store extra glucose as glycogen. Plants store it as starch.",
+      "diagram": false
+    },
+    {
+      "id": "46",
+      "source": "4b85874b-d15c-4539-9f9f-d9433b7acf15",
+      "topic": "3.1 Classes of Food",
+      "question": "Which carbohydrate makes up the cell walls of plants and acts as fibre in our diet?",
+      "choices": [
+        "Glycogen",
+        "Cellulose",
+        "Sucrose",
+        "Glucose"
+      ],
+      "answer": "B",
+      "explanation": "Plant cell walls are made of cellulose. Humans cannot digest it, so it passes through the body as fibre.",
+      "diagram": false
+    },
+    {
+      "id": "47",
+      "source": "80a135dc-086e-4b1c-81df-1a63532bdfbf",
+      "topic": "3.1 Classes of Food",
+      "question": "What is the main function of carbohydrates in the human body?",
+      "choices": [
+        "To supply energy",
+        "To clot the blood",
+        "To prevent scurvy",
+        "To repair tissues"
+      ],
+      "answer": "A",
+      "explanation": "Carbohydrates are the main source of energy. Repairing tissues is the function of protein.",
+      "diagram": false
+    },
+    {
+      "id": "48",
+      "source": "5ecac63e-abc8-41ad-b539-5d5d6276696e",
+      "topic": "3.1 Classes of Food",
+      "question": "Which meal is richest in carbohydrates?",
+      "choices": [
+        "Fried chicken with nuts",
+        "Spinach with tomatoes",
+        "Noodles with potatoes",
+        "Grilled fish with egg"
+      ],
+      "answer": "C",
+      "explanation": "Noodles and potatoes are both rich in starch. Fish, eggs, chicken and nuts are rich in protein, and vegetables supply mainly fibre, vitamins and minerals.",
+      "diagram": false
+    },
+    {
+      "id": "49",
+      "source": "5c621b5b-5b71-48df-8b96-b77c673500e5",
+      "topic": "3.1 Classes of Food",
+      "question": "Which list contains only foods that are rich in fats?",
+      "choices": [
+        "Palm oil, papaya, bread",
+        "Cheese, potato, cabbage",
+        "Butter, cheese, palm oil",
+        "Butter, rice, spinach"
+      ],
+      "answer": "C",
+      "explanation": "Butter, cheese and palm oil are all rich in fats. The other lists contain starchy foods, fruits or vegetables.",
+      "diagram": false
+    },
+    {
+      "id": "50",
+      "source": "a6816e95-f808-4e62-9a27-abf7f77c5969",
+      "topic": "3.1 Classes of Food",
+      "question": "A cut on Aina's knee heals after a week as new skin tissue forms. Which class of food is most important for this?",
+      "choices": [
+        "Fats",
+        "Carbohydrates",
+        "Protein",
+        "Fibre"
+      ],
+      "answer": "C",
+      "explanation": "Protein is needed for growth and to replace damaged or dead cells and tissues.",
+      "diagram": false
+    },
+    {
+      "id": "51",
+      "source": "467c31d9-f017-470c-9ddb-8259df04412d",
+      "topic": "3.1 Classes of Food",
+      "question": "Which group of vitamins dissolves in water?",
+      "choices": [
+        "A and K",
+        "A and D",
+        "B and C",
+        "E and K"
+      ],
+      "answer": "C",
+      "explanation": "Vitamins B and C are water-soluble. Vitamins A, D, E and K are fat-soluble.",
+      "diagram": false
+    },
+    {
+      "id": "52",
+      "source": "467c31d9-f017-470c-9ddb-8259df04412d",
+      "topic": "3.1 Classes of Food",
+      "question": "A person's diet has almost no fat for a long time. The absorption of which vitamins is most affected?",
+      "choices": [
+        "Vitamins B and C",
+        "Vitamins A and D",
+        "Vitamin C only",
+        "Vitamin B only"
+      ],
+      "answer": "B",
+      "explanation": "Vitamins A, D, E and K dissolve in fats, so the body needs some fat to absorb them. Vitamins B and C dissolve in water.",
+      "diagram": false
+    },
+    {
+      "id": "53",
+      "source": "f9c6db08-54cf-4898-86eb-bca32d25183c",
+      "topic": "3.1 Classes of Food",
+      "question": "Hakim finds it hard to see in dim light, although he sees well in daylight. Which food should he eat more of?",
+      "choices": [
+        "Sugar cane",
+        "Plain biscuits",
+        "White rice",
+        "Carrots"
+      ],
+      "answer": "D",
+      "explanation": "Night blindness is caused by a lack of vitamin A. Carrots are a good source of vitamin A.",
+      "diagram": false
+    },
+    {
+      "id": "54",
+      "source": "f9c6db08-54cf-4898-86eb-bca32d25183c",
+      "topic": "3.1 Classes of Food",
+      "question": "Which disease is caused by a lack of vitamin B in the diet?",
+      "choices": [
+        "Rickets",
+        "Beri-beri",
+        "Goitre",
+        "Scurvy"
+      ],
+      "answer": "B",
+      "explanation": "A lack of vitamin B causes beri-beri. Scurvy is due to a lack of vitamin C, goitre to a lack of iodine and rickets to a lack of vitamin D.",
+      "diagram": false
+    },
+    {
+      "id": "55",
+      "source": "f9c6db08-54cf-4898-86eb-bca32d25183c",
+      "topic": "3.1 Classes of Food",
+      "question": "Which vitamin is made in the skin when the skin is exposed to sunlight?",
+      "choices": [
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin A",
+        "Vitamin K"
+      ],
+      "answer": "A",
+      "explanation": "The skin makes vitamin D in the presence of sunlight. The vitamin helps the body absorb calcium.",
+      "diagram": false
+    },
+    {
+      "id": "56",
+      "source": "2cbb5ed0-961b-4014-8718-28bcfd938283",
+      "topic": "3.1 Classes of Food",
+      "question": "A patient's small wounds bleed for a much longer time than normal. A lack of which vitamin could cause this?",
+      "choices": [
+        "Vitamin D",
+        "Vitamin K",
+        "Vitamin E",
+        "Vitamin A"
+      ],
+      "answer": "B",
+      "explanation": "Vitamin K helps the blood to clot. Without enough of it, bleeding takes longer to stop.",
+      "diagram": false
+    },
+    {
+      "id": "57",
+      "source": "ebcd8edc-e8ab-418a-ba7e-97c9a12173b2",
+      "topic": "3.1 Classes of Food",
+      "question": "Which vitamin is matched correctly with its function?",
+      "choices": [
+        "Vitamin E – maintains the reproductive system",
+        "Vitamin K – keeps the eyesight good at night",
+        "Vitamin C – helps the absorption of calcium",
+        "Vitamin A – helps the clotting of the blood"
+      ],
+      "answer": "A",
+      "explanation": "Vitamin E helps to maintain the reproductive system. Vitamin K helps blood clotting, vitamin A helps night vision and vitamin D helps calcium absorption.",
+      "diagram": false
+    },
+    {
+      "id": "58",
+      "source": "c52210fe-3eca-4c66-8e1a-71bbe8b7cdbc",
+      "topic": "3.1 Classes of Food",
+      "question": "Why does a lack of iron make a person pale and easily tired?",
+      "choices": [
+        "The blood clots too quickly",
+        "The bones become too soft",
+        "Less thyroid hormone is made",
+        "Less haemoglobin is made"
+      ],
+      "answer": "D",
+      "explanation": "Iron is needed to make haemoglobin in red blood cells, which carries oxygen. With less haemoglobin the person has anaemia, looks pale and feels tired.",
+      "diagram": false
+    },
+    {
+      "id": "59",
+      "source": "c52210fe-3eca-4c66-8e1a-71bbe8b7cdbc",
+      "topic": "3.1 Classes of Food",
+      "question": "Which food is the best choice for a person with anaemia?",
+      "choices": [
+        "Sugar and honey",
+        "Liver and spinach",
+        "Butter and cooking oil",
+        "White bread and jam"
+      ],
+      "answer": "B",
+      "explanation": "Anaemia is caused by a lack of iron. Liver and green leafy vegetables such as spinach are rich in iron.",
+      "diagram": false
+    },
+    {
+      "id": "60",
+      "source": "779ef8ac-cbef-442c-87c7-13ff30cfd6e2",
+      "topic": "3.1 Classes of Food",
+      "question": "Which mineral works together with calcium to form strong bones and teeth?",
+      "choices": [
+        "Iodine",
+        "Sodium",
+        "Phosphorus",
+        "Iron"
+      ],
+      "answer": "C",
+      "explanation": "Calcium and phosphorus are both needed to form strong bones and teeth.",
+      "diagram": false
+    },
+    {
+      "id": "61",
+      "source": "779ef8ac-cbef-442c-87c7-13ff30cfd6e2",
+      "topic": "3.1 Classes of Food",
+      "question": "Which pair of foods is a good source of calcium?",
+      "choices": [
+        "Milk and anchovies",
+        "Rice and corn oil",
+        "Bread and margarine",
+        "Honey and potatoes"
+      ],
+      "answer": "A",
+      "explanation": "Milk, cheese and anchovies eaten with their bones are rich in calcium.",
+      "diagram": false
+    },
+    {
+      "id": "62",
+      "source": "a7ac3c2f-08f7-4c97-acd8-a79d98a9ade9",
+      "topic": "3.1 Classes of Food",
+      "question": "What is the function of fibre in the diet?",
+      "choices": [
+        "To produce haemoglobin",
+        "To stimulate peristalsis",
+        "To supply heat energy",
+        "To repair damaged tissues"
+      ],
+      "answer": "B",
+      "explanation": "Fibre is not digested. It adds bulk to the food and stimulates peristalsis, so it prevents constipation.",
+      "diagram": false
+    },
+    {
+      "id": "63",
+      "source": "a7ac3c2f-08f7-4c97-acd8-a79d98a9ade9",
+      "topic": "3.1 Classes of Food",
+      "question": "Which food supplies the most fibre?",
+      "choices": [
+        "Fried egg",
+        "Fresh milk",
+        "Steamed fish",
+        "Wholemeal bread"
+      ],
+      "answer": "D",
+      "explanation": "Fibre comes from plants, such as wholemeal bread, vegetables and fruits. Eggs, milk and fish have no fibre.",
+      "diagram": false
+    },
+    {
+      "id": "64",
+      "source": "e225a908-f2ed-424f-8fd0-41719db9f33c",
+      "topic": "3.1 Classes of Food",
+      "question": "Which statement about the functions of water in the body is WRONG?",
+      "choices": [
+        "It supplies a large amount of energy",
+        "It carries dissolved food and oxygen",
+        "It is a medium for chemical reactions",
+        "It helps to control body temperature"
+      ],
+      "answer": "A",
+      "explanation": "Water does not supply energy. It is a medium for transport and chemical reactions and helps to control body temperature.",
+      "diagram": false
+    },
+    {
+      "id": "65",
+      "source": "d1941c17-03ae-4c2d-b19c-43a372a50c1f",
+      "topic": "3.1 Classes of Food",
+      "question": "Iodine solution is dropped on four foods. Which food turns the solution blue-black?",
+      "choices": [
+        "Egg white",
+        "Butter",
+        "Bread",
+        "Cooking oil"
+      ],
+      "answer": "C",
+      "explanation": "Iodine solution turns blue-black with starch. Bread is rich in starch, but butter, egg white and cooking oil are not.",
+      "diagram": false
+    },
+    {
+      "id": "66",
+      "source": "d1941c17-03ae-4c2d-b19c-43a372a50c1f",
+      "topic": "3.1 Classes of Food",
+      "question": "Cooking oil is shaken with ethanol, and the mixture is then poured into water. What is observed?",
+      "choices": [
+        "The mixture turns blue-black",
+        "The mixture stays clear and blue",
+        "A milky white emulsion forms",
+        "A brick-red precipitate forms"
+      ],
+      "answer": "C",
+      "explanation": "This is the alcohol-emulsion test. Fats give a milky white emulsion when the ethanol mixture is added to water.",
+      "diagram": false
+    },
+    {
+      "id": "67",
+      "source": "d1941c17-03ae-4c2d-b19c-43a372a50c1f",
+      "topic": "3.1 Classes of Food",
+      "question": "A food sample gives these results:\n\nIodine solution: blue-black\nBenedict's test: stays blue\nMillon's test: red precipitate\n\nWhich nutrients are present?",
+      "choices": [
+        "Starch and protein",
+        "Protein and fats",
+        "Starch and glucose",
+        "Glucose and protein"
+      ],
+      "answer": "A",
+      "explanation": "Blue-black with iodine shows starch and a red precipitate with Millon's reagent shows protein. Benedict's solution stays blue, so there is no glucose.",
+      "diagram": false
+    },
+    {
+      "id": "68",
+      "source": "d1941c17-03ae-4c2d-b19c-43a372a50c1f",
+      "topic": "3.1 Classes of Food",
+      "question": "Three foods are tested.\n\nFood J: iodine solution stays yellowish-brown; Benedict's test gives a brick-red precipitate\nFood K: iodine solution turns blue-black; Benedict's solution stays blue\nFood L: iodine solution stays yellowish-brown; Benedict's solution stays blue\n\nWhich conclusion is correct?",
+      "choices": [
+        "J contains glucose but not starch",
+        "J contains both starch and glucose",
+        "L contains both starch and glucose",
+        "K contains glucose but not starch"
+      ],
+      "answer": "A",
+      "explanation": "J is positive only for glucose. K is positive only for starch, and L contains neither.",
+      "diagram": false
+    },
+    {
+      "id": "69",
+      "source": "d1941c17-03ae-4c2d-b19c-43a372a50c1f",
+      "topic": "3.1 Classes of Food",
+      "question": "A student wants to test a glucose solution, a starch solution and distilled water with iodine solution. What is the purpose of testing the distilled water?",
+      "choices": [
+        "To provide starch for the iodine to react with",
+        "To make the iodine solution more concentrated",
+        "To wash the starch out of the test tube",
+        "To compare the colour when no starch is present"
+      ],
+      "answer": "D",
+      "explanation": "Distilled water contains no starch, so it acts as a control. The colour of the other tubes can be compared with it.",
+      "diagram": false
+    },
+    {
+      "id": "70",
+      "source": "d8321b71-dff2-4bf2-9eba-b8e75cc9c9f0",
+      "topic": "3.1 Classes of Food",
+      "question": "A class of food contains the elements carbon, hydrogen, oxygen and nitrogen. Which food is rich in it?",
+      "choices": [
+        "Fish",
+        "Rice",
+        "Sugar",
+        "Butter"
+      ],
+      "answer": "A",
+      "explanation": "These elements show that the food is protein, because carbohydrates and fats have no nitrogen. Fish is rich in protein.",
+      "diagram": false
+    },
+    {
+      "id": "71",
+      "source": "e225a908-f2ed-424f-8fd0-41719db9f33c",
+      "topic": "3.1 Classes of Food",
+      "question": "Which classes of food do NOT supply energy to the body?",
+      "choices": [
+        "Vitamins, minerals, fibre and water",
+        "Carbohydrates, fats and proteins",
+        "Fats, vitamins and minerals",
+        "Proteins, fibre and water"
+      ],
+      "answer": "A",
+      "explanation": "Only carbohydrates, proteins and fats supply energy. Vitamins and minerals are needed in small amounts to maintain health.",
+      "diagram": false
+    },
+    {
+      "id": "72",
+      "source": "be326774-a444-4f6b-bab7-88aafda6334e",
+      "topic": "3.1 Classes of Food",
+      "question": "The diagram shows a food test.\n\nWhat is the colour of the labelled solution in the test tube before the food sample is added?",
+      "choices": [
+        "Brown",
+        "Red",
+        "Milky white",
+        "Blue"
+      ],
+      "answer": "D",
+      "explanation": "The labelled solution is Benedict's solution, which is blue. It turns brick-red when heated with glucose.",
+      "diagram": true
+    },
+    {
+      "id": "73",
+      "source": "be326774-a444-4f6b-bab7-88aafda6334e",
+      "topic": "3.1 Classes of Food",
+      "question": "The diagram shows a food test.\n\nThe food sample is cooking oil. What will be observed in the test tube after a few minutes?",
+      "choices": [
+        "The solution turns blue-black",
+        "A red precipitate forms at once",
+        "A brick-red precipitate forms",
+        "No brick-red precipitate forms"
+      ],
+      "answer": "D",
+      "explanation": "Cooking oil is a fat and has no glucose, so Benedict's test is negative and no brick-red precipitate forms.",
+      "diagram": true
+    },
+    {
+      "id": "74",
+      "source": "3ab18a15-24e9-4d68-a0db-b70830f1fa50",
+      "topic": "3.1 Classes of Food",
+      "question": "The diagram shows a food test.\n\nMilk is placed in both test tubes and heated. A precipitate forms in P. What does the result in test tube P show about milk?",
+      "choices": [
+        "It contains fibre",
+        "It contains vitamins",
+        "It contains starch",
+        "It contains protein"
+      ],
+      "answer": "D",
+      "explanation": "Test tube P contains Millon's reagent. A red precipitate with Millon's reagent shows that protein is present.",
+      "diagram": true
+    },
+    {
+      "id": "75",
+      "source": "3ab18a15-24e9-4d68-a0db-b70830f1fa50",
+      "topic": "3.1 Classes of Food",
+      "question": "The diagram shows a food test.\n\nWhich nutrient is tested for in test tube Q but NOT in test tube P?",
+      "choices": [
+        "Fats",
+        "Glucose",
+        "Starch",
+        "Protein"
+      ],
+      "answer": "B",
+      "explanation": "Q contains Benedict's reagent, which tests for glucose. P contains Millon's reagent, which tests for protein.",
+      "diagram": true
+    },
+    {
+      "id": "76",
+      "source": "47e7ffcb-72e1-42dc-b651-c9136a060784",
+      "topic": "3.1 Classes of Food",
+      "question": "The diagram shows an activity to test a class of food. Solution X is Benedict's solution.\n\nThe activity is repeated with egg white instead of the glucose solution. What is the final colour of the mixture?",
+      "choices": [
+        "Brick-red",
+        "Blue",
+        "Yellow",
+        "Blue-black"
+      ],
+      "answer": "B",
+      "explanation": "Egg white is protein and does not contain glucose, so Benedict's solution stays blue.",
+      "diagram": true
+    },
+    {
+      "id": "77",
+      "source": "47e7ffcb-72e1-42dc-b651-c9136a060784",
+      "topic": "3.1 Classes of Food",
+      "question": "The diagram shows an activity to test a class of food. Solution X is Benedict's solution.\n\nWhy is the water in the beaker heated?",
+      "choices": [
+        "To supply water to the test tube",
+        "To dilute the solution in the test tube",
+        "To wash the outside of the test tube",
+        "To heat the contents of the test tube"
+      ],
+      "answer": "D",
+      "explanation": "The hot water acts as a water bath. Benedict's solution reacts with glucose only when the mixture is heated.",
+      "diagram": true
+    },
+    {
+      "id": "78",
+      "source": "4017368f-4024-48ae-bc6e-2511c47125d6",
+      "topic": "3.1 Classes of Food",
+      "question": "The diagram shows a few types of food.\n\nWhich other food belongs to the same class as most of these foods?",
+      "choices": [
+        "Soya beans",
+        "Papaya",
+        "Margarine",
+        "Potatoes"
+      ],
+      "answer": "A",
+      "explanation": "The chicken, fish, meat, eggs and nuts are rich in protein. Soya beans are a plant source of protein.",
+      "diagram": true
+    },
+    {
+      "id": "79",
+      "source": "4017368f-4024-48ae-bc6e-2511c47125d6",
+      "topic": "3.1 Classes of Food",
+      "question": "The diagram shows a few types of food that are rich in protein.\n\nA child does not eat enough of these foods. What is the most likely effect?",
+      "choices": [
+        "Growth becomes slower",
+        "Night vision becomes poor",
+        "The gums begin to bleed",
+        "The thyroid gland swells"
+      ],
+      "answer": "A",
+      "explanation": "Protein is needed for growth and new tissues. A child who lacks protein grows slowly and may get kwashiorkor.",
+      "diagram": true
+    },
+    {
+      "id": "80",
+      "source": "a7ac3c2f-08f7-4c97-acd8-a79d98a9ade9",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "What is a balanced diet?",
+      "choices": [
+        "A diet with equal masses of every class of food",
+        "A diet with only fruits, vegetables and water",
+        "A diet with all classes of food in the right amounts",
+        "A diet with a lot of protein and very little fat"
+      ],
+      "answer": "C",
+      "explanation": "A balanced diet has all seven classes of food in the quantities the body needs. The amounts are not equal.",
+      "diagram": false
+    },
+    {
+      "id": "81",
+      "source": "a7ac3c2f-08f7-4c97-acd8-a79d98a9ade9",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "A lunch consists of rice, fried chicken and plain water. Which food should be added to make it more balanced?",
+      "choices": [
+        "Fish balls",
+        "Kangkung",
+        "Noodles",
+        "French fries"
+      ],
+      "answer": "B",
+      "explanation": "The meal has carbohydrate, protein, fat and water, but little fibre, vitamins and minerals. A vegetable such as kangkung supplies them.",
+      "diagram": false
+    },
+    {
+      "id": "82",
+      "source": "950d5d9b-4f43-46e4-a4b3-e5d6f62568ce",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "The energy value of fat is 37 kJ/g. How much energy is supplied by 25 g of fat?",
+      "choices": [
+        "425 kJ",
+        "925 kJ",
+        "62 kJ",
+        "1480 kJ"
+      ],
+      "answer": "B",
+      "explanation": "Energy = 25 × 37 = 925 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "83",
+      "source": "950d5d9b-4f43-46e4-a4b3-e5d6f62568ce",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "A glass of milk supplies 150 kcal of energy. What is this value in kilojoules? [1 kcal = 4.2 kJ]",
+      "choices": [
+        "420 kJ",
+        "357 kJ",
+        "154 kJ",
+        "630 kJ"
+      ],
+      "answer": "D",
+      "explanation": "150 × 4.2 = 630 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "84",
+      "source": "950d5d9b-4f43-46e4-a4b3-e5d6f62568ce",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "A plate of fried rice supplies 1680 kJ of energy. What is this value in kilocalories? [1 kcal = 4.2 kJ]",
+      "choices": [
+        "400 kcal",
+        "168 kcal",
+        "700 kcal",
+        "7056 kcal"
+      ],
+      "answer": "A",
+      "explanation": "1680 ÷ 4.2 = 400 kcal.",
+      "diagram": false
+    },
+    {
+      "id": "85",
+      "source": "7610c1d6-ca97-4df9-804a-a997087f59cc",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "The energy values are: carbohydrate 17 kJ/g, protein 17 kJ/g, fat 37 kJ/g. Which snack supplies the most energy?",
+      "choices": [
+        "12 g of carbohydrate and 4 g of fat",
+        "15 g of protein and 1 g of fat",
+        "10 g of fat only",
+        "20 g of carbohydrate only"
+      ],
+      "answer": "C",
+      "explanation": "10 g of fat gives 370 kJ. The others give 20 × 17 = 340 kJ, 255 + 37 = 292 kJ and 204 + 148 = 352 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "86",
+      "source": "7610c1d6-ca97-4df9-804a-a997087f59cc",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "The energy in some foods is: one piece of roti canai 600 kJ, one fried egg 350 kJ, one glass of teh tarik 450 kJ. Siva eats two pieces of roti canai and one egg, and drinks one glass of teh tarik. How much energy does he get?",
+      "choices": [
+        "1750 kJ",
+        "1400 kJ",
+        "2000 kJ",
+        "2600 kJ"
+      ],
+      "answer": "C",
+      "explanation": "(2 × 600) + 350 + 450 = 2000 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "87",
+      "source": "7610c1d6-ca97-4df9-804a-a997087f59cc",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "A bowl of cereal with milk supplies 865 kJ. It contains 30 g of carbohydrate, 10 g of protein and some fat. The energy values are: carbohydrate 17 kJ/g, protein 17 kJ/g, fat 37 kJ/g. What is the mass of fat?",
+      "choices": [
+        "10 g",
+        "23 g",
+        "5 g",
+        "37 g"
+      ],
+      "answer": "C",
+      "explanation": "Energy from carbohydrate and protein = 510 + 170 = 680 kJ. Energy from fat = 865 − 680 = 185 kJ. Mass of fat = 185 ÷ 37 = 5 g.",
+      "diagram": false
+    },
+    {
+      "id": "88",
+      "source": "7610c1d6-ca97-4df9-804a-a997087f59cc",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "Farid needs 9000 kJ of energy a day but his food supplies 10 500 kJ. Cycling uses 500 kJ every 10 minutes. How long must he cycle to use up the extra energy?",
+      "choices": [
+        "30 minutes",
+        "15 minutes",
+        "180 minutes",
+        "90 minutes"
+      ],
+      "answer": "A",
+      "explanation": "Extra energy = 10 500 − 9000 = 1500 kJ. Time = (1500 ÷ 500) × 10 = 30 minutes.",
+      "diagram": false
+    },
+    {
+      "id": "89",
+      "source": "8a51ea08-3802-4213-8fa5-ffbee13e3404",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "A 30-year-old man and a 30-year-old woman have the same type of job and the same body size. The man usually needs more energy. Which factor explains this?",
+      "choices": [
+        "Gender",
+        "Age",
+        "Climate",
+        "Occupation"
+      ],
+      "answer": "A",
+      "explanation": "Their age, job and body size are the same, so the difference is due to gender. Men usually have more muscle and need more energy than women.",
+      "diagram": false
+    },
+    {
+      "id": "90",
+      "source": "8a51ea08-3802-4213-8fa5-ffbee13e3404",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "Why do people living in a cold country usually need more energy than people living in Malaysia?",
+      "choices": [
+        "They need less food to keep warm",
+        "They digest all their food more slowly",
+        "They lose heat to the surroundings faster",
+        "They sweat much more during the day"
+      ],
+      "answer": "C",
+      "explanation": "In a cold climate the body loses heat faster, so more energy from food is needed to keep the body temperature constant.",
+      "diagram": false
+    },
+    {
+      "id": "91",
+      "source": "8a51ea08-3802-4213-8fa5-ffbee13e3404",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "The daily energy needs of four males are: 5-year-old boy 5400 kJ, 15-year-old boy 11 000 kJ, 35-year-old clerk 9200 kJ, 70-year-old man 7600 kJ. Which conclusion is supported by the data?",
+      "choices": [
+        "Energy needs do not depend on age",
+        "Energy needs always fall with age",
+        "Energy needs rise, then fall with age",
+        "Energy needs always rise with age"
+      ],
+      "answer": "C",
+      "explanation": "The value rises from 5400 kJ to 11 000 kJ in the teenage years and then falls to 9200 kJ and 7600 kJ.",
+      "diagram": false
+    },
+    {
+      "id": "92",
+      "source": "8a51ea08-3802-4213-8fa5-ffbee13e3404",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "Two students of the same age, gender and activity have body masses of 40 kg and 60 kg. Who usually needs more energy each day, and why?",
+      "choices": [
+        "The 40 kg student, because a smaller body uses more energy",
+        "The 40 kg student, because he has less stored fat to burn",
+        "The 60 kg student, because a bigger body uses more energy",
+        "Both the same, because only age affects the energy needed"
+      ],
+      "answer": "C",
+      "explanation": "Body size affects energy needs. A larger body has more cells, so it uses more energy.",
+      "diagram": false
+    },
+    {
+      "id": "93",
+      "source": "8a51ea08-3802-4213-8fa5-ffbee13e3404",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "A teenager eats much less food than his body needs for many months. Which effect is most likely?",
+      "choices": [
+        "His blood sugar rises",
+        "His bones grow faster",
+        "He becomes overweight",
+        "He becomes thin and weak"
+      ],
+      "answer": "D",
+      "explanation": "When food supplies too little energy and nutrients, the body uses its own stores and tissues, so the person becomes thin and weak.",
+      "diagram": false
+    },
+    {
+      "id": "94",
+      "source": "7610c1d6-ca97-4df9-804a-a997087f59cc",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "In the Malaysian Food Pyramid, which foods are placed at the top level, and how much of them should be eaten?",
+      "choices": [
+        "Fish, meat and eggs – eat a little",
+        "Rice, noodles and bread – eat plenty",
+        "Fats, oils, sugar and salt – eat a little",
+        "Vegetables and fruits – eat plenty"
+      ],
+      "answer": "C",
+      "explanation": "The top level is the smallest. Fats, oils, sugar and salt are found there because they should be eaten in small amounts.",
+      "diagram": false
+    },
+    {
+      "id": "95",
+      "source": "7610c1d6-ca97-4df9-804a-a997087f59cc",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "According to the Malaysian Food Pyramid, how should fish, poultry, meat and legumes be eaten?",
+      "choices": [
+        "In moderation",
+        "In the smallest amount",
+        "As much as possible",
+        "Not on most days"
+      ],
+      "answer": "A",
+      "explanation": "These protein foods should be eaten in moderation. The smallest amounts are for fats, oils, sugar and salt.",
+      "diagram": false
+    },
+    {
+      "id": "96",
+      "source": "3a5fafdf-6634-4dea-8ff0-1438e3f0975c",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "Mei Ling has high blood pressure. Which change to her diet is most suitable?",
+      "choices": [
+        "Eat fewer fresh fruits",
+        "Eat less salty food",
+        "Drink less plain water",
+        "Eat less leafy food"
+      ],
+      "answer": "B",
+      "explanation": "Too much salt in the diet can cause high blood pressure, so salty food should be reduced.",
+      "diagram": false
+    },
+    {
+      "id": "97",
+      "source": "3a5fafdf-6634-4dea-8ff0-1438e3f0975c",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "Which health problem is most closely linked to taking too much sugar for many years?",
+      "choices": [
+        "Diabetes",
+        "Night blindness",
+        "Scurvy",
+        "Goitre"
+      ],
+      "answer": "A",
+      "explanation": "Too much sugar raises the risk of obesity and diabetes. The other problems are due to a lack of iodine, vitamin C or vitamin A.",
+      "diagram": false
+    },
+    {
+      "id": "98",
+      "source": "3a5fafdf-6634-4dea-8ff0-1438e3f0975c",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "The labels of four drinks show the sugar in each 250 cm³ bottle: P 26 g, Q 12 g, R 0 g, S 31 g. A person with diabetes is choosing a drink. Which order goes from the most suitable to the least suitable?",
+      "choices": [
+        "S, P, Q, R",
+        "R, P, Q, S",
+        "R, Q, P, S",
+        "Q, R, S, P"
+      ],
+      "answer": "C",
+      "explanation": "A person with diabetes should take less sugar. From the least sugar to the most: R (0 g), Q (12 g), P (26 g), S (31 g).",
+      "diagram": false
+    },
+    {
+      "id": "99",
+      "source": "8a51ea08-3802-4213-8fa5-ffbee13e3404",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "The diagram shows two individuals in two different situations.\n\nThe man on the right changes to an office job but eats the same amount of food as before. What is likely to happen?",
+      "choices": [
+        "He suffers from scurvy",
+        "His body mass decreases",
+        "He needs more energy",
+        "His body mass increases"
+      ],
+      "answer": "D",
+      "explanation": "An office job uses less energy than construction work. The extra energy from his food is stored as fat, so his body mass increases.",
+      "diagram": true
+    },
+    {
+      "id": "100",
+      "source": "8a51ea08-3802-4213-8fa5-ffbee13e3404",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "The diagram shows two individuals in two different situations.\n\nWhich meal is most suitable to give the man on the right the energy he needs for his work?",
+      "choices": [
+        "Lettuce salad with water",
+        "Clear soup and cucumber",
+        "Rice, fish and vegetables",
+        "Two slices of papaya"
+      ],
+      "answer": "C",
+      "explanation": "Heavy physical work needs a lot of energy. Rice is rich in carbohydrate, while the other meals supply very little energy.",
+      "diagram": true
+    },
+    {
+      "id": "101",
+      "source": "b784dbc9-c5b5-4925-b0e2-0d75f3dc0610",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "The diagram shows a child who is suffering from a disease.\n\nWhat is the disease?",
+      "choices": [
+        "Scurvy",
+        "Goitre",
+        "Kwashiorkor",
+        "Beri-beri"
+      ],
+      "answer": "C",
+      "explanation": "The swollen belly with thin arms and visible ribs is a sign of kwashiorkor, which is caused by a lack of protein.",
+      "diagram": true
+    },
+    {
+      "id": "102",
+      "source": "b784dbc9-c5b5-4925-b0e2-0d75f3dc0610",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "The diagram shows a child who is suffering from a disease caused by a lack of protein.\n\nThe child eats mostly plain rice porridge every day. Why does this diet lead to the disease?",
+      "choices": [
+        "It has too much fat and very little water",
+        "It has mainly fibre and very little starch",
+        "It has mainly starch and very little protein",
+        "It has too much protein and very little starch"
+      ],
+      "answer": "C",
+      "explanation": "Plain rice porridge supplies mainly starch. Without enough protein the child cannot build new tissues and gets kwashiorkor.",
+      "diagram": true
+    },
+    {
+      "id": "103",
+      "source": "189fc4d5-f3c9-4726-83f1-f3cb69909d0a",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "The diagram shows two classes of food in a balanced diet.\n\nA runner needs a quick supply of energy for a long race. Which food should he eat more of, and why?",
+      "choices": [
+        "N, because it is rich in vitamin C",
+        "N, because it is rich in carbohydrate",
+        "M, because it is rich in starch and fat",
+        "M, because it is rich in protein"
+      ],
+      "answer": "B",
+      "explanation": "N is bread, which is rich in carbohydrate, the main source of energy. M is fruits, which are rich in fibre, vitamins and minerals.",
+      "diagram": true
+    },
+    {
+      "id": "104",
+      "source": "189fc4d5-f3c9-4726-83f1-f3cb69909d0a",
+      "topic": "3.2 Importance of a Balanced Diet",
+      "question": "The diagram shows two classes of food in a balanced diet.\n\nA boy eats N every day but never eats M or any vegetables. Which problem is he most likely to have?",
+      "choices": [
+        "Lack of starch",
+        "Swollen thyroid",
+        "Lack of energy",
+        "Bleeding gums"
+      ],
+      "answer": "D",
+      "explanation": "M is fruits. Without fruits and vegetables he lacks vitamin C, which causes scurvy with bleeding gums. N still supplies starch for energy.",
+      "diagram": true
+    },
+    {
+      "id": "105",
+      "source": "20e091b8-ed9f-4a1f-b791-c2033a577886",
+      "topic": "3.3 Human Digestive System",
+      "question": "What is digestion?",
+      "choices": [
+        "Breaking down large food molecules into small, soluble molecules",
+        "Removing undigested food from the body through the anus",
+        "Moving small, soluble food molecules into the bloodstream",
+        "Building large food molecules from small, soluble molecules"
+      ],
+      "answer": "A",
+      "explanation": "Digestion breaks large, complex molecules into smaller molecules that can be absorbed. Moving them into the blood is absorption.",
+      "diagram": false
+    },
+    {
+      "id": "106",
+      "source": "20e091b8-ed9f-4a1f-b791-c2033a577886",
+      "topic": "3.3 Human Digestive System",
+      "question": "Which is the correct order of the parts that food passes through?",
+      "choices": [
+        "Mouth → oesophagus → stomach → duodenum → small intestine",
+        "Mouth → stomach → oesophagus → duodenum → small intestine",
+        "Mouth → oesophagus → duodenum → stomach → small intestine",
+        "Mouth → oesophagus → stomach → small intestine → duodenum"
+      ],
+      "answer": "A",
+      "explanation": "Food moves from the mouth down the oesophagus to the stomach, then to the duodenum and the rest of the small intestine.",
+      "diagram": false
+    },
+    {
+      "id": "107",
+      "source": "545d9d02-5a50-4b11-9c4a-5076093d0a4c",
+      "topic": "3.3 Human Digestive System",
+      "question": "Which organs help digestion although food does NOT pass through them?",
+      "choices": [
+        "Duodenum and rectum",
+        "Liver and pancreas",
+        "Oesophagus and pancreas",
+        "Stomach and liver"
+      ],
+      "answer": "B",
+      "explanation": "The liver makes bile and the pancreas makes pancreatic juice. Both juices flow into the duodenum, but food never enters these organs.",
+      "diagram": false
+    },
+    {
+      "id": "108",
+      "source": "545d9d02-5a50-4b11-9c4a-5076093d0a4c",
+      "topic": "3.3 Human Digestive System",
+      "question": "Into which part do bile and pancreatic juice flow?",
+      "choices": [
+        "Large intestine",
+        "Duodenum",
+        "Gall bladder",
+        "Oesophagus"
+      ],
+      "answer": "B",
+      "explanation": "Bile and pancreatic juice flow through ducts into the duodenum, the first part of the small intestine.",
+      "diagram": false
+    },
+    {
+      "id": "109",
+      "source": "545d9d02-5a50-4b11-9c4a-5076093d0a4c",
+      "topic": "3.3 Human Digestive System",
+      "question": "Bile contains no enzymes. How does it still help the digestion of fats?",
+      "choices": [
+        "It changes fats into fatty acids and glycerol",
+        "It moves fats quickly to the rectum",
+        "It changes fats into simple sugars",
+        "It breaks large fat drops into tiny droplets"
+      ],
+      "answer": "D",
+      "explanation": "Bile emulsifies fats into tiny droplets. This gives lipase a larger surface area to act on.",
+      "diagram": false
+    },
+    {
+      "id": "110",
+      "source": "37cc5590-9de2-4f2d-a981-7e04c3ff14cb",
+      "topic": "3.3 Human Digestive System",
+      "question": "How does chewing help the digestion of food?",
+      "choices": [
+        "It kills the bacteria that are in the food",
+        "It gives enzymes a larger surface area to act on",
+        "It changes all the protein into amino acids",
+        "It removes the water from the food swallowed"
+      ],
+      "answer": "B",
+      "explanation": "Teeth cut and grind the food into small pieces. Smaller pieces have a larger total surface area, so enzymes act faster.",
+      "diagram": false
+    },
+    {
+      "id": "111",
+      "source": "37cc5590-9de2-4f2d-a981-7e04c3ff14cb",
+      "topic": "3.3 Human Digestive System",
+      "question": "Plain rice tastes slightly sweet after it is chewed for a few minutes. What is the reason?",
+      "choices": [
+        "Hydrochloric acid changes starch into glucose",
+        "Salivary amylase changes starch into maltose",
+        "Salivary protease changes protein into sugar",
+        "The teeth change the starch into cellulose"
+      ],
+      "answer": "B",
+      "explanation": "Saliva contains amylase, which digests starch into maltose. Maltose is a sugar, so the rice tastes sweet.",
+      "diagram": false
+    },
+    {
+      "id": "112",
+      "source": "3fac3abb-3d13-44e8-8d10-41d6b74533b3",
+      "topic": "3.3 Human Digestive System",
+      "question": "Which enzyme is matched correctly with the food it digests?",
+      "choices": [
+        "Maltase – fish meat",
+        "Protease – egg white",
+        "Amylase – butter",
+        "Lipase – white rice"
+      ],
+      "answer": "B",
+      "explanation": "Protease digests protein, such as that in egg white. Rice is starch (amylase), butter is fat (lipase) and fish is protein (protease).",
+      "diagram": false
+    },
+    {
+      "id": "113",
+      "source": "3fac3abb-3d13-44e8-8d10-41d6b74533b3",
+      "topic": "3.3 Human Digestive System",
+      "question": "What are the end products of fat digestion?",
+      "choices": [
+        "Glucose and glycerol",
+        "Amino acids and glucose",
+        "Fatty acids and glycerol",
+        "Maltose and fatty acids"
+      ],
+      "answer": "C",
+      "explanation": "Lipase breaks fats down into fatty acids and glycerol.",
+      "diagram": false
+    },
+    {
+      "id": "114",
+      "source": "3fac3abb-3d13-44e8-8d10-41d6b74533b3",
+      "topic": "3.3 Human Digestive System",
+      "question": "Which three enzymes are found in the pancreatic juice?",
+      "choices": [
+        "Amylase, protease and lipase",
+        "Protease, lipase and bile",
+        "Amylase, maltase and bile",
+        "Lipase, bile and maltose"
+      ],
+      "answer": "A",
+      "explanation": "The pancreas releases amylase, protease and lipase into the duodenum. Bile is not an enzyme and maltose is a sugar.",
+      "diagram": false
+    },
+    {
+      "id": "115",
+      "source": "f2664765-cabc-44d5-9254-22b21a538e84",
+      "topic": "3.3 Human Digestive System",
+      "question": "A man takes too many antacid tablets, so his stomach is no longer acidic. The digestion of which food in the stomach slows down the most?",
+      "choices": [
+        "Bread",
+        "Butter",
+        "Fish",
+        "Rice"
+      ],
+      "answer": "C",
+      "explanation": "Protease in the stomach works best in an acidic medium. Fish is rich in protein, so its digestion slows down.",
+      "diagram": false
+    },
+    {
+      "id": "116",
+      "source": "f2664765-cabc-44d5-9254-22b21a538e84",
+      "topic": "3.3 Human Digestive System",
+      "question": "Salivary amylase stops working soon after food reaches the stomach. What is the reason?",
+      "choices": [
+        "The stomach is too acidic for it",
+        "The stomach has no starch in it",
+        "The stomach has too much bile",
+        "The stomach is too cold for it"
+      ],
+      "answer": "A",
+      "explanation": "Salivary amylase does not work in an acidic medium. The hydrochloric acid in gastric juice stops its action.",
+      "diagram": false
+    },
+    {
+      "id": "117",
+      "source": "5512ab1d-c22d-4900-ba62-d7f350352bcb",
+      "topic": "3.3 Human Digestive System",
+      "question": "Which statement about digestion is WRONG?",
+      "choices": [
+        "Digestion of fats takes place in the duodenum",
+        "Digestion of protein begins in the stomach",
+        "Digestion of starch begins in the stomach",
+        "Digestion of food is completed in the small intestine"
+      ],
+      "answer": "C",
+      "explanation": "Starch digestion begins in the mouth because saliva contains amylase. The other three statements are correct.",
+      "diagram": false
+    },
+    {
+      "id": "118",
+      "source": "37cc5590-9de2-4f2d-a981-7e04c3ff14cb",
+      "topic": "3.3 Human Digestive System",
+      "question": "Test tube P contains starch solution and saliva. Test tube Q contains starch solution and boiled saliva. Both are kept at 37 °C for 20 minutes and then tested with iodine solution. Only Q turns blue-black. What can be concluded?",
+      "choices": [
+        "Saliva contains starch before boiling",
+        "Starch is digested only in test tube Q",
+        "Boiling makes the amylase work faster",
+        "Boiling destroys the amylase in saliva"
+      ],
+      "answer": "D",
+      "explanation": "In P the amylase digested the starch, so the iodine stays yellowish-brown. In Q the boiled enzyme no longer works, so starch remains.",
+      "diagram": false
+    },
+    {
+      "id": "119",
+      "source": "37cc5590-9de2-4f2d-a981-7e04c3ff14cb",
+      "topic": "3.3 Human Digestive System",
+      "question": "In an experiment on the action of saliva on starch, why are the test tubes kept in water at 37 °C?",
+      "choices": [
+        "It is the boiling point of saliva",
+        "It is close to human body temperature",
+        "It stops the enzyme from working",
+        "It keeps the starch from dissolving"
+      ],
+      "answer": "B",
+      "explanation": "The enzyme in saliva works best near body temperature, 37 °C, so the test tubes are kept at this temperature.",
+      "diagram": false
+    },
+    {
+      "id": "120",
+      "source": "37cc5590-9de2-4f2d-a981-7e04c3ff14cb",
+      "topic": "3.3 Human Digestive System",
+      "question": "Starch solution is mixed with saliva. A drop is tested with iodine solution every 2 minutes:\n\n0 min: blue-black\n2 min: blue-black\n4 min: light blue\n6 min: yellowish-brown\n8 min: yellowish-brown\n\nWhen was all the starch first seen to be digested?",
+      "choices": [
+        "8 minutes",
+        "6 minutes",
+        "4 minutes",
+        "2 minutes"
+      ],
+      "answer": "B",
+      "explanation": "Iodine solution stays yellowish-brown when there is no starch. This first happens at 6 minutes.",
+      "diagram": false
+    },
+    {
+      "id": "121",
+      "source": "1d35ad06-6e98-4faf-aa74-e9e28c2e2771",
+      "topic": "3.3 Human Digestive System",
+      "question": "The diagram shows the human digestive system.\n\nIn which part does the digestion of starch begin?",
+      "choices": [
+        "M",
+        "N",
+        "L",
+        "K"
+      ],
+      "answer": "D",
+      "explanation": "K is the mouth. Saliva in the mouth contains amylase, which starts to digest starch.",
+      "diagram": true
+    },
+    {
+      "id": "122",
+      "source": "1d35ad06-6e98-4faf-aa74-e9e28c2e2771",
+      "topic": "3.3 Human Digestive System",
+      "question": "The diagram shows the human digestive system.\n\nWhat is part M?",
+      "choices": [
+        "Rectum",
+        "Gall bladder",
+        "Duodenum",
+        "Oesophagus"
+      ],
+      "answer": "C",
+      "explanation": "M is the duodenum, the first part of the small intestine, just after the stomach (L).",
+      "diagram": true
+    },
+    {
+      "id": "123",
+      "source": "1d35ad06-6e98-4faf-aa74-e9e28c2e2771",
+      "topic": "3.3 Human Digestive System",
+      "question": "The diagram shows the human digestive system.\n\nWhat happens to food in part L?",
+      "choices": [
+        "It mixes with bile",
+        "It mixes with gastric juice",
+        "It is chewed by teeth",
+        "It loses most of its water"
+      ],
+      "answer": "B",
+      "explanation": "L is the stomach. Its walls secrete gastric juice, which contains hydrochloric acid and protease.",
+      "diagram": true
+    },
+    {
+      "id": "124",
+      "source": "20e091b8-ed9f-4a1f-b791-c2033a577886",
+      "topic": "3.3 Human Digestive System",
+      "question": "The diagram shows the human digestive system.\n\nWhich process takes place at P but does NOT take place at Q?",
+      "choices": [
+        "Mixing with gastric juice",
+        "Chewing by the teeth",
+        "Secretion of acid",
+        "Digestion of protein"
+      ],
+      "answer": "B",
+      "explanation": "P is the mouth, where the teeth chew food. Q is the stomach, where acid and protease in gastric juice act on protein.",
+      "diagram": true
+    },
+    {
+      "id": "125",
+      "source": "20e091b8-ed9f-4a1f-b791-c2033a577886",
+      "topic": "3.3 Human Digestive System",
+      "question": "The diagram shows the human digestive system.\n\nA slice of bread and a piece of meat are eaten. Which statement is correct?",
+      "choices": [
+        "The digestion of the bread begins at P",
+        "The digestion of the meat ends at Q",
+        "The digestion of the meat begins at P",
+        "The digestion of the bread ends at Q"
+      ],
+      "answer": "A",
+      "explanation": "Bread is rich in starch, which is first digested by amylase in the mouth (P). Protein in the meat is first digested in the stomach (Q), and digestion ends in the small intestine (R).",
+      "diagram": true
+    },
+    {
+      "id": "126",
+      "source": "21903c2b-03ca-443f-bf27-20c6e014071c",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "What is meant by the absorption of digested food?",
+      "choices": [
+        "The squeezing of food along the oesophagus",
+        "The removal of faeces through the anus",
+        "The movement of digested food into the bloodstream",
+        "The breaking down of food by enzymes"
+      ],
+      "answer": "C",
+      "explanation": "Absorption is the movement of the end products of digestion through the wall of the small intestine into the bloodstream.",
+      "diagram": false
+    },
+    {
+      "id": "127",
+      "source": "21903c2b-03ca-443f-bf27-20c6e014071c",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "Which end product of digestion is matched correctly with the part of the villus that absorbs it?",
+      "choices": [
+        "Amino acids – lacteal",
+        "Glucose – lacteal",
+        "Glycerol – lacteal",
+        "Fatty acids – blood capillary"
+      ],
+      "answer": "C",
+      "explanation": "Fatty acids and glycerol enter the lacteal. Glucose and amino acids enter the blood capillaries.",
+      "diagram": false
+    },
+    {
+      "id": "128",
+      "source": "9ed94dbe-7764-46e0-ae13-094a427a1fda",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "Why does the villus have a dense network of blood capillaries?",
+      "choices": [
+        "To produce digestive enzymes quickly",
+        "To reabsorb water from the faeces",
+        "To grind the food into small pieces",
+        "To carry absorbed food away quickly"
+      ],
+      "answer": "D",
+      "explanation": "Many blood capillaries carry the absorbed glucose and amino acids away quickly, so absorption can continue at a high rate.",
+      "diagram": false
+    },
+    {
+      "id": "129",
+      "source": "9ed94dbe-7764-46e0-ae13-094a427a1fda",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "The small intestine of an adult is about 6 m long. How does its length help the body?",
+      "choices": [
+        "More hydrochloric acid can be produced",
+        "Food passes to the anus in a shorter time",
+        "More bile can be stored for later use",
+        "There is more time and surface for absorption"
+      ],
+      "answer": "D",
+      "explanation": "A long small intestine gives a large surface area and more time for digestion and absorption to be completed.",
+      "diagram": false
+    },
+    {
+      "id": "130",
+      "source": "9ed94dbe-7764-46e0-ae13-094a427a1fda",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "A disease flattens the villi in a patient's small intestine. Why does the patient lose weight although he eats normally?",
+      "choices": [
+        "Too much water is reabsorbed",
+        "More digested food is absorbed",
+        "Food can no longer be chewed",
+        "Less digested food is absorbed"
+      ],
+      "answer": "D",
+      "explanation": "Flat villi have a smaller surface area, so less digested food enters the blood and the body cells get fewer nutrients.",
+      "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "21903c2b-03ca-443f-bf27-20c6e014071c",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "Which system carries absorbed glucose and amino acids to all the cells of the body?",
+      "choices": [
+        "Circulatory system",
+        "Digestive system",
+        "Nervous system",
+        "Respiratory system"
+      ],
+      "answer": "A",
+      "explanation": "The blood circulatory system transports the end products of digestion to the body cells.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "21903c2b-03ca-443f-bf27-20c6e014071c",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "What do body cells use glucose for after it reaches them?",
+      "choices": [
+        "To form a layer under the skin",
+        "To release energy in respiration",
+        "To build and repair new tissues",
+        "To make bile for digestion"
+      ],
+      "answer": "B",
+      "explanation": "Glucose is used in cellular respiration to release energy. Amino acids are used to build and repair tissues.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "21903c2b-03ca-443f-bf27-20c6e014071c",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "How do cells use the amino acids that are carried to them by the blood?",
+      "choices": [
+        "To form cellulose for cell walls",
+        "To form starch as a food store",
+        "To form new cells and repair tissues",
+        "To form bile and hydrochloric acid only"
+      ],
+      "answer": "C",
+      "explanation": "Amino acids are used to build new cells and to repair damaged tissues.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "5512ab1d-c22d-4900-ba62-d7f350352bcb",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "Which materials make up faeces?",
+      "choices": [
+        "Undigested food, dead cells and bacteria",
+        "Glucose, amino acids and glycerol",
+        "Bile, saliva and gastric juice only",
+        "Urea, sweat and carbon dioxide"
+      ],
+      "answer": "A",
+      "explanation": "Faeces contain undigested food such as fibre, dead cells and bacteria. The useful digested food has already been absorbed.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "5512ab1d-c22d-4900-ba62-d7f350352bcb",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "What is the process of removing faeces from the body through the anus called?",
+      "choices": [
+        "Peristalsis",
+        "Defecation",
+        "Absorption",
+        "Digestion"
+      ],
+      "answer": "B",
+      "explanation": "Defecation is the removal of faeces through the anus. Peristalsis is the squeezing movement that pushes food along.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "5512ab1d-c22d-4900-ba62-d7f350352bcb",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "What happens if faeces stay in the large intestine for too long?",
+      "choices": [
+        "They become hard and dry",
+        "They are absorbed by the villi",
+        "They become soft and watery",
+        "They turn back into digested food"
+      ],
+      "answer": "A",
+      "explanation": "Water continues to be reabsorbed, so the faeces become hard and dry and are difficult to pass out. This is constipation.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "5512ab1d-c22d-4900-ba62-d7f350352bcb",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "A student has diarrhoea and passes very watery faeces. Which process has NOT been carried out properly?",
+      "choices": [
+        "Production of bile in the liver",
+        "Digestion of starch in the mouth",
+        "Reabsorption of water in the large intestine",
+        "Chewing of food in the mouth"
+      ],
+      "answer": "C",
+      "explanation": "The large intestine normally reabsorbs water. If too little water is reabsorbed, the faeces are watery.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "9ed94dbe-7764-46e0-ae13-094a427a1fda",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "The diagram shows the structure of a villus in the small intestine.\n\nHow does glucose from digested food reach the bloodstream?",
+      "choices": [
+        "It passes through R and enters Q",
+        "It passes through R and enters P",
+        "It passes through Q and enters R",
+        "It passes through P and enters Q"
+      ],
+      "answer": "B",
+      "explanation": "Glucose diffuses through the epithelium (R) into the blood capillaries (P). The lacteal (Q) takes in fatty acids and glycerol.",
+      "diagram": true
+    },
+    {
+      "id": "139",
+      "source": "20e091b8-ed9f-4a1f-b791-c2033a577886",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "The diagram shows the human digestive system.\n\nWhat happens to amino acids at part R?",
+      "choices": [
+        "They are removed together with the faeces",
+        "They are broken down into protein molecules",
+        "They are mixed with hydrochloric acid",
+        "They are absorbed into the blood capillaries"
+      ],
+      "answer": "D",
+      "explanation": "R is the small intestine. Amino acids are small, soluble molecules that are absorbed through the villi into the blood capillaries.",
+      "diagram": true
+    },
+    {
+      "id": "140",
+      "source": "afca6538-989d-42f1-bad4-cc62efe048b6",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "The diagram shows an experiment to study absorption.\n\nWhat does the distilled water in the beaker represent in the human body?",
+      "choices": [
+        "Saliva",
+        "Bile",
+        "Gastric juice",
+        "Blood"
+      ],
+      "answer": "D",
+      "explanation": "The Visking tubing represents the wall of the small intestine, so the water around it represents the blood that receives the absorbed food.",
+      "diagram": true
+    },
+    {
+      "id": "141",
+      "source": "afca6538-989d-42f1-bad4-cc62efe048b6",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "The diagram shows an experiment to study absorption.\n\nAfter 30 minutes, a few drops of the solution INSIDE the tubing are tested with iodine solution. What is observed?",
+      "choices": [
+        "It turns brick-red",
+        "It turns milky white",
+        "It turns blue-black",
+        "It stays yellowish-brown"
+      ],
+      "answer": "C",
+      "explanation": "Starch molecules are too large to leave the tubing, so starch is still inside and the iodine solution turns blue-black.",
+      "diagram": true
+    },
+    {
+      "id": "142",
+      "source": "9389b6d4-ba63-4af4-a12f-a589c9fa6600",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "The diagram shows the set-up of an apparatus to investigate absorption.\n\nBoth ends of the tubing must be tied tightly. What is the reason?",
+      "choices": [
+        "To stop the solution from leaking out",
+        "To keep the solution at a high temperature",
+        "To let the starch pass out into the water",
+        "To stop the glucose from moving out"
+      ],
+      "answer": "A",
+      "explanation": "If the solution leaks, starch would enter the water by itself and the result would be wrong. Glucose must leave only through the wall of the tubing.",
+      "diagram": true
+    },
+    {
+      "id": "143",
+      "source": "9389b6d4-ba63-4af4-a12f-a589c9fa6600",
+      "topic": "3.4 Process of Absorption and Transportation of Digested Food and Defecation",
+      "question": "The diagram shows the set-up of an apparatus to investigate absorption.\n\nThe outside of the tubing is rinsed with distilled water before it is placed in the beaker. What is the purpose of this step?",
+      "choices": [
+        "To colour the solution in the tubing",
+        "To remove any solution spilt on the outside",
+        "To help the starch become glucose",
+        "To make the holes in the tubing bigger"
+      ],
+      "answer": "B",
+      "explanation": "Any starch or glucose on the outside would enter the water directly and give a false result, so it is rinsed off first.",
+      "diagram": true
     }
   ]
 }
