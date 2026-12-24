@@ -1951,6 +1951,1056 @@
       "answer": "A",
       "explanation": "Units used = RM45.00 ÷ RM0.30 = 150 units (150 kWh).",
       "diagram": false
+    },
+    {
+      "id": "131",
+      "source": "3dab26fa-efba-4fbf-864d-0f0b28b4abdc",
+      "topic": "6.1 Generation of Electricity",
+      "question": "The electricity of a country is generated from these sources:\n\nCoal: 45%\nNatural gas: 35%\nHydro: 15%\nSolar: 5%\n\nWhat percentage of the electricity comes from renewable energy sources?",
+      "choices": [
+        "80%",
+        "50%",
+        "20%",
+        "5%"
+      ],
+      "answer": "C",
+      "explanation": "Hydro and solar are renewable: 15% + 5% = 20%. Coal and natural gas are non-renewable.",
+      "diagram": false
+    },
+    {
+      "id": "132",
+      "source": "cfbbb0c8-bc5a-493f-9108-56d55aa6daaa",
+      "topic": "6.1 Generation of Electricity",
+      "question": "During a long drought, a hydroelectric power station generates less electricity than usual. What is the reason?",
+      "choices": [
+        "The dry air stops the direct current from flowing out of the power station",
+        "The water level behind the dam falls, so the water has less potential energy",
+        "The generator needs rain water to cool down before it can start to work",
+        "The water becomes too hot to change into steam for turning the turbine"
+      ],
+      "answer": "B",
+      "explanation": "With a lower water level, the water has less gravitational potential energy to change into kinetic energy for turning the turbine.",
+      "diagram": false
+    },
+    {
+      "id": "133",
+      "source": "6ce481b0-7eb1-492f-a6a0-5a57137300a1",
+      "topic": "6.1 Generation of Electricity",
+      "question": "The average wind speed at four places is measured for a year.\n\nP: 2 m/s, strong only in December\nQ: 9 m/s, steady all year\nR: 3 m/s, steady all year\nS: 1 m/s, steady all year\n\nWhich place is the most suitable for a wind power station?",
+      "choices": [
+        "S",
+        "Q",
+        "R",
+        "P"
+      ],
+      "answer": "B",
+      "explanation": "A wind turbine needs strong and steady wind. Q has the highest wind speed and it blows all year.",
+      "diagram": false
+    },
+    {
+      "id": "134",
+      "source": "6ce481b0-7eb1-492f-a6a0-5a57137300a1",
+      "topic": "6.1 Generation of Electricity",
+      "question": "Which power station is correctly matched with what turns its turbine?",
+      "choices": [
+        "Wind power station: high-pressure steam",
+        "Hydroelectric power station: moving air",
+        "Coal power station: high-pressure steam",
+        "Nuclear power station: falling water"
+      ],
+      "answer": "C",
+      "explanation": "Coal is burnt to boil water into high-pressure steam. Moving air turns wind turbines and falling water turns hydroelectric turbines.",
+      "diagram": false
+    },
+    {
+      "id": "135",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A student drops a bar magnet through a solenoid from different heights and records the largest galvanometer reading.\n\n10 cm: 2 divisions\n20 cm: 3 divisions\n40 cm: 4 divisions\n\nWhat explains the results?",
+      "choices": [
+        "The magnet becomes stronger when it is dropped from a greater height",
+        "The galvanometer is heated more when the magnet falls from higher up",
+        "The solenoid has more turns when the magnet is dropped from higher up",
+        "The magnet cuts the coil faster when it is dropped from a greater height"
+      ],
+      "answer": "D",
+      "explanation": "A magnet dropped from higher up passes through the solenoid at a higher speed, so the field lines are cut faster and a larger current is induced.",
+      "diagram": false
+    },
+    {
+      "id": "136",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A student investigates how the number of turns of a solenoid affects the induced current. Which must be kept the same?",
+      "choices": [
+        "The number of turns and the magnet's speed",
+        "The strength and the speed of the magnet",
+        "The galvanometer reading and the magnet",
+        "The number of turns and the galvanometer reading"
+      ],
+      "answer": "B",
+      "explanation": "The number of turns is changed and the galvanometer reading is measured. The magnet's strength and speed also affect the current, so they must be constant.",
+      "diagram": false
+    },
+    {
+      "id": "137",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A bar magnet is fixed on a table. A solenoid connected to a galvanometer is moved quickly towards the magnet. What happens?",
+      "choices": [
+        "The pointer does not move because only a moving magnet induces current",
+        "The pointer deflects because the solenoid cuts the magnetic field lines",
+        "The pointer does not move because the solenoid is not joined to a dry cell",
+        "The pointer deflects because the solenoid turns into a permanent magnet"
+      ],
+      "answer": "B",
+      "explanation": "A current is induced whenever field lines are cut. It does not matter whether the magnet or the solenoid moves.",
+      "diagram": false
+    },
+    {
+      "id": "138",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A magnet is held inside a solenoid that is connected to a galvanometer. Both are moved to the right together at the same speed. What does the galvanometer show?",
+      "choices": [
+        "A deflection that changes direction",
+        "A deflection to the left only",
+        "No deflection",
+        "A deflection to the right only"
+      ],
+      "answer": "C",
+      "explanation": "The magnet and the solenoid do not move relative to each other, so no magnetic field lines are cut and no current is induced.",
+      "diagram": false
+    },
+    {
+      "id": "139",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.1 Generation of Electricity",
+      "question": "When the north pole of a magnet is pushed into a solenoid, the galvanometer pointer deflects to the right. Which action will also make the pointer deflect to the right?",
+      "choices": [
+        "Holding the north pole still inside the solenoid",
+        "Pulling the north pole out of the same end",
+        "Pushing the south pole into the same end",
+        "Pulling the south pole out of the same end"
+      ],
+      "answer": "D",
+      "explanation": "Changing the pole reverses the current, and changing the direction of motion reverses it again. Two reversals give the original direction.",
+      "diagram": false
+    },
+    {
+      "id": "140",
+      "source": "64b48453-3240-46ea-9f8c-4acb912bec0f",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A copper wire joined to a galvanometer is placed between the north pole and the south pole of two magnets. Which movement of the wire does NOT produce an induced current?",
+      "choices": [
+        "Moving it slowly downwards between the two poles",
+        "Moving it quickly upwards between the two poles",
+        "Moving it straight from the north pole to the south pole",
+        "Moving it up and down many times between the poles"
+      ],
+      "answer": "C",
+      "explanation": "The field lines run from the north pole to the south pole. Moving along the lines does not cut them, so no current is induced.",
+      "diagram": false
+    },
+    {
+      "id": "141",
+      "source": "0be1f791-4234-4075-98e6-d6a4fc37bf7b",
+      "topic": "6.1 Generation of Electricity",
+      "question": "Why is a centre-zero galvanometer suitable for studying the current induced in a solenoid?",
+      "choices": [
+        "It supplies a small current to the solenoid",
+        "It changes direct current to alternating current",
+        "It increases the current flowing in the solenoid",
+        "It detects a small current and shows its direction"
+      ],
+      "answer": "D",
+      "explanation": "The pointer can move to either side of zero, so it shows both that a small current flows and in which direction it flows.",
+      "diagram": false
+    },
+    {
+      "id": "142",
+      "source": "ebb555d8-3eba-40df-955c-b80669183a5e",
+      "topic": "6.1 Generation of Electricity",
+      "question": "Two light-emitting diodes (LEDs), red and green, are connected to a coil in opposite directions. When a magnet is moved in and out of the coil, the LEDs light up one after the other. What does this show?",
+      "choices": [
+        "The coil stores electric charge like a dry cell",
+        "The magnet becomes weaker each time it is moved",
+        "The current in the coil keeps changing direction",
+        "The current in the coil flows in one direction only"
+      ],
+      "answer": "C",
+      "explanation": "An LED lights up only when current flows through it in one direction. The two LEDs light up in turn because the current is alternating.",
+      "diagram": false
+    },
+    {
+      "id": "143",
+      "source": "64b48453-3240-46ea-9f8c-4acb912bec0f",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A torch has a handle that turns a small generator inside it. Why does the torch become brighter when the handle is turned faster?",
+      "choices": [
+        "The number of turns in the coil increases, so a larger current is induced",
+        "The chemicals in the generator react faster, so a larger current is made",
+        "The magnetic field lines are cut faster, so a larger current is induced",
+        "The magnet in the generator gets hotter, so its magnetic field is stronger"
+      ],
+      "answer": "C",
+      "explanation": "A generator produces a larger induced current when its coil and magnet move faster relative to each other.",
+      "diagram": false
+    },
+    {
+      "id": "144",
+      "source": "af266ba5-1ce9-43a8-80f9-227baaddbbdd",
+      "topic": "6.1 Generation of Electricity",
+      "question": "One dry cell connected to a cathode ray oscilloscope (C.R.O.) gives a horizontal line 1 cm above the centre line. What is seen when two of the dry cells in series are connected in the same way?",
+      "choices": [
+        "A wave with a height of 2 cm on the screen",
+        "Two horizontal lines 1 cm above the centre line",
+        "A horizontal line 1 cm below the centre line",
+        "A horizontal line 2 cm above the centre line"
+      ],
+      "answer": "D",
+      "explanation": "Two cells in series give twice the voltage, so the straight line is twice as high. It is still direct current.",
+      "diagram": false
+    },
+    {
+      "id": "145",
+      "source": "af266ba5-1ce9-43a8-80f9-227baaddbbdd",
+      "topic": "6.1 Generation of Electricity",
+      "question": "An alternating current supply is connected to a cathode ray oscilloscope (C.R.O.) with the time-base switched off. What is seen on the screen?",
+      "choices": [
+        "A dot at the centre",
+        "A vertical line",
+        "A horizontal line",
+        "A wave"
+      ],
+      "answer": "B",
+      "explanation": "Without the time-base the spot does not move across the screen. The alternating voltage only moves it up and down, giving a vertical line.",
+      "diagram": false
+    },
+    {
+      "id": "146",
+      "source": "ebb555d8-3eba-40df-955c-b80669183a5e",
+      "topic": "6.1 Generation of Electricity",
+      "question": "The mains supply in Malaysia has a frequency of 50 Hz. How many complete cycles does the current make in 1 minute?",
+      "choices": [
+        "500",
+        "50",
+        "3 000",
+        "300"
+      ],
+      "answer": "C",
+      "explanation": "50 Hz means 50 cycles in 1 second. In 60 seconds: 50 × 60 = 3 000 cycles.",
+      "diagram": false
+    },
+    {
+      "id": "147",
+      "source": "3dab26fa-efba-4fbf-864d-0f0b28b4abdc",
+      "topic": "6.1 Generation of Electricity",
+      "question": "A country has 600 million tonnes of coal left and uses 20 million tonnes every year. If the use does not change, how long will the coal last?",
+      "choices": [
+        "30 years",
+        "580 years",
+        "12 years",
+        "300 years"
+      ],
+      "answer": "A",
+      "explanation": "600 ÷ 20 = 30 years. Coal is non-renewable, so it will be used up.",
+      "diagram": false
+    },
+    {
+      "id": "148",
+      "source": "cfbbb0c8-bc5a-493f-9108-56d55aa6daaa",
+      "topic": "6.1 Generation of Electricity",
+      "question": "What is a harmful effect of building a large dam for a hydroelectric power station?",
+      "choices": [
+        "Smoke from the dam causes haze in nearby towns",
+        "Radioactive waste flows into the river below",
+        "Forests are flooded and animals lose their habitats",
+        "Fossil fuels near the dam are used up faster"
+      ],
+      "answer": "C",
+      "explanation": "The lake behind the dam covers a large area of land, which destroys habitats and may force people to move.",
+      "diagram": false
+    },
+    {
+      "id": "149",
+      "source": "6ce481b0-7eb1-492f-a6a0-5a57137300a1",
+      "topic": "6.1 Generation of Electricity",
+      "question": "The mass of carbon dioxide released when 1 kWh of electricity is generated is shown.\n\nCoal: 1.0 kg\nNatural gas: 0.5 kg\nHydro: almost 0 kg\n\nA town uses 8 000 kWh generated from coal. By how much is the carbon dioxide reduced if natural gas is used instead?",
+      "choices": [
+        "4 000 kg",
+        "12 000 kg",
+        "8 000 kg",
+        "16 000 kg"
+      ],
+      "answer": "A",
+      "explanation": "Coal: 8 000 × 1.0 = 8 000 kg. Natural gas: 8 000 × 0.5 = 4 000 kg. The reduction is 4 000 kg.",
+      "diagram": false
+    },
+    {
+      "id": "150",
+      "source": "3dab26fa-efba-4fbf-864d-0f0b28b4abdc",
+      "topic": "6.1 Generation of Electricity",
+      "question": "An island gets its electricity from a hybrid system of solar panels, wind turbines and a diesel generator. What is the main advantage of this system?",
+      "choices": [
+        "The diesel fuel used by the system can never be used up",
+        "The system changes all the energy supplied into electricity",
+        "Electricity is still supplied when one source is not available",
+        "Electricity can be generated without using any energy source"
+      ],
+      "answer": "C",
+      "explanation": "At night or when there is no wind, another source takes over, so the supply is not cut off.",
+      "diagram": false
+    },
+    {
+      "id": "151",
+      "source": "0e17c1f6-cbb4-4718-9969-6b49202fb9c8",
+      "topic": "6.1 Generation of Electricity",
+      "question": "The diagram shows how electricity is generated in a nuclear power station.\n\nWhich part shown is NOT needed in a hydroelectric power station?",
+      "choices": [
+        "Shaft joining the turbine to the generator",
+        "Generator",
+        "Turbine",
+        "Condenser"
+      ],
+      "answer": "D",
+      "explanation": "A hydroelectric power station uses falling water, not steam, so there is no steam to condense. It still needs a turbine and a generator.",
+      "diagram": true
+    },
+    {
+      "id": "152",
+      "source": "d5eff6c5-3866-4877-94d5-576a92b0142d",
+      "topic": "6.2 Transformer",
+      "question": "Why is the soft iron core of a transformer made of thin layers (laminated) instead of one solid block?",
+      "choices": [
+        "To make the core heavy so that it does not move",
+        "To reduce the energy lost as heat in the core",
+        "To make the input voltage equal the output voltage",
+        "To let direct current flow through the core"
+      ],
+      "answer": "B",
+      "explanation": "A laminated core reduces the currents induced in the iron itself, so less energy is lost as heat and the transformer is more efficient.",
+      "diagram": false
+    },
+    {
+      "id": "153",
+      "source": "9bc6d6c2-a71f-4c5e-b12a-0f864e6526f7",
+      "topic": "6.2 Transformer",
+      "question": "A student changes the number of turns in the secondary coil of a transformer and measures the output voltage.\n\n10 turns: 1.5 V\n20 turns: 3.0 V\n30 turns: 4.5 V\n\nWhat is the output voltage when the secondary coil has 50 turns?",
+      "choices": [
+        "15 V",
+        "7.5 V",
+        "9.0 V",
+        "6.0 V"
+      ],
+      "answer": "B",
+      "explanation": "The output voltage increases by 0.15 V for each turn: 50 × 0.15 V = 7.5 V.",
+      "diagram": false
+    },
+    {
+      "id": "154",
+      "source": "9bc6d6c2-a71f-4c5e-b12a-0f864e6526f7",
+      "topic": "6.2 Transformer",
+      "question": "Which set of values is possible for a transformer?",
+      "choices": [
+        "Primary: 600 turns, 10 V | Secondary: 200 turns, 30 V",
+        "Primary: 200 turns, 10 V | Secondary: 600 turns, 30 V",
+        "Primary: 200 turns, 10 V | Secondary: 600 turns, 60 V",
+        "Primary: 200 turns, 30 V | Secondary: 600 turns, 10 V"
+      ],
+      "answer": "B",
+      "explanation": "The voltage ratio must equal the turns ratio. 10 : 30 = 200 : 600. The coil with more turns has the higher voltage.",
+      "diagram": false
+    },
+    {
+      "id": "155",
+      "source": "210e008f-0cc8-4244-bff4-eb9dfa496a9c",
+      "topic": "6.2 Transformer",
+      "question": "A 240 V supply is connected to transformer X with a turns ratio of primary : secondary = 10 : 1. The output of X is connected to transformer Y with a turns ratio of 1 : 2. What is the output voltage of Y?",
+      "choices": [
+        "48 V",
+        "24 V",
+        "12 V",
+        "4 800 V"
+      ],
+      "answer": "A",
+      "explanation": "X: 240 ÷ 10 = 24 V. Y: 24 × 2 = 48 V.",
+      "diagram": false
+    },
+    {
+      "id": "156",
+      "source": "fff168cb-6d6c-4a76-95d1-fa2d00743aac",
+      "topic": "6.2 Transformer",
+      "question": "Part of a microwave oven needs 2 400 V but the oven is plugged into the 240 V mains. Which transformer is needed inside the oven?",
+      "choices": [
+        "Step-up, primary : secondary = 1 : 10",
+        "Step-up, primary : secondary = 10 : 1",
+        "Step-down, primary : secondary = 10 : 1",
+        "Step-down, primary : secondary = 1 : 10"
+      ],
+      "answer": "A",
+      "explanation": "The voltage increases 10 times, so the secondary coil must have 10 times as many turns as the primary coil.",
+      "diagram": false
+    },
+    {
+      "id": "157",
+      "source": "5c0dd341-6ab1-4a77-85fd-13fc003b327d",
+      "topic": "6.2 Transformer",
+      "question": "The input voltage and the secondary coil of a transformer are not changed, but more turns are added to the primary coil. What happens to the output voltage?",
+      "choices": [
+        "It decreases",
+        "It changes to direct voltage",
+        "It increases",
+        "It stays the same"
+      ],
+      "answer": "A",
+      "explanation": "Output voltage = input voltage × secondary turns ÷ primary turns. A bigger number of primary turns gives a smaller output voltage.",
+      "diagram": false
+    },
+    {
+      "id": "158",
+      "source": "9bc6d6c2-a71f-4c5e-b12a-0f864e6526f7",
+      "topic": "6.2 Transformer",
+      "question": "A transformer has one coil with 100 turns and another with 300 turns. A 6 V alternating current supply is connected first to the 100-turn coil, then to the 300-turn coil. What are the two output voltages?",
+      "choices": [
+        "18 V, then 2 V",
+        "12 V, then 3 V",
+        "18 V, then 18 V",
+        "2 V, then 18 V"
+      ],
+      "answer": "A",
+      "explanation": "First: 6 × 300 ÷ 100 = 18 V. Second: 6 × 100 ÷ 300 = 2 V.",
+      "diagram": false
+    },
+    {
+      "id": "159",
+      "source": "210e008f-0cc8-4244-bff4-eb9dfa496a9c",
+      "topic": "6.2 Transformer",
+      "question": "An adapter can be set to give 3 V, 6 V or 9 V from the 240 V mains by using different numbers of turns on the secondary coil. The primary coil has 800 turns. How many more secondary turns are used for 9 V than for 3 V?",
+      "choices": [
+        "10",
+        "20",
+        "60",
+        "30"
+      ],
+      "answer": "B",
+      "explanation": "3 V: 3 ÷ 240 × 800 = 10 turns. 9 V: 9 ÷ 240 × 800 = 30 turns. The difference is 20 turns.",
+      "diagram": false
+    },
+    {
+      "id": "160",
+      "source": "d5eff6c5-3866-4877-94d5-576a92b0142d",
+      "topic": "6.2 Transformer",
+      "question": "The soft iron core of a working transformer is replaced with a wooden block of the same size. What happens to the output voltage, and why?",
+      "choices": [
+        "It becomes a direct voltage, because wood is an electrical insulator",
+        "It drops greatly, because wood does not strengthen the magnetic field",
+        "It stays the same, because the number of turns has not changed",
+        "It rises greatly, because wood is lighter than the soft iron core"
+      ],
+      "answer": "B",
+      "explanation": "The soft iron core carries the changing magnetic field to the secondary coil. Wood is not magnetic, so very little voltage is induced.",
+      "diagram": false
+    },
+    {
+      "id": "161",
+      "source": "1c8646b5-d897-450b-9b27-c4a8056becd3",
+      "topic": "6.2 Transformer",
+      "question": "The ratio of the input voltage to the output voltage of a transformer is 3 : 2. The secondary coil has 40 turns. How many turns are there in the primary coil?",
+      "choices": [
+        "27",
+        "80",
+        "60",
+        "120"
+      ],
+      "answer": "C",
+      "explanation": "Primary turns ÷ 40 = 3 ÷ 2, so primary turns = 60.",
+      "diagram": false
+    },
+    {
+      "id": "162",
+      "source": "fff168cb-6d6c-4a76-95d1-fa2d00743aac",
+      "topic": "6.2 Transformer",
+      "question": "A 5 V phone battery must be charged with direct current from the 240 V mains. What must the charger do to the mains supply?",
+      "choices": [
+        "Raise the voltage and keep it as alternating current",
+        "Lower the voltage and keep it as alternating current",
+        "Lower the voltage and change it to direct current",
+        "Raise the voltage and change it to direct current"
+      ],
+      "answer": "C",
+      "explanation": "A step-down transformer lowers 240 V to 5 V, and another part of the charger changes the alternating current to direct current.",
+      "diagram": false
+    },
+    {
+      "id": "163",
+      "source": "2bea05f7-a80e-485c-be42-9c0b4a2a87c0",
+      "topic": "6.2 Transformer",
+      "question": "A bulb is connected to the secondary coil of a transformer. The primary coil is connected to a battery and a switch. The bulb flashes for a moment when the switch is closed, then goes off. Why does it go off?",
+      "choices": [
+        "The iron core stops the current from entering the primary coil",
+        "The battery is used up at the moment the switch is closed",
+        "The magnetic field stops changing once the current is steady",
+        "The secondary coil melts when the current becomes too large"
+      ],
+      "answer": "C",
+      "explanation": "A voltage is induced only while the magnetic field changes. A steady direct current gives a constant field, so nothing is induced after the first moment.",
+      "diagram": false
+    },
+    {
+      "id": "164",
+      "source": "ea4dabde-8d73-4fc4-950f-bab264a15acf",
+      "topic": "6.2 Transformer",
+      "question": "The diagram shows the symbol of a transformer.\n\nThe primary coil is connected to a 12 V alternating current supply. Which output voltage is possible?",
+      "choices": [
+        "12 V",
+        "240 V",
+        "24 V",
+        "5 V"
+      ],
+      "answer": "D",
+      "explanation": "The secondary coil has fewer turns than the primary coil, so the output voltage must be lower than 12 V.",
+      "diagram": true
+    },
+    {
+      "id": "165",
+      "source": "ffa64dc0-73e2-47ea-9dd2-877d41961772",
+      "topic": "6.2 Transformer",
+      "question": "The diagram shows the circuit diagram of a transformer.\n\nThe same transformer is taken to a country where the mains supply is 120 V. What is the output voltage there?",
+      "choices": [
+        "5 V",
+        "10 V",
+        "2.5 V",
+        "0.4 V"
+      ],
+      "answer": "C",
+      "explanation": "The transformer lowers the voltage 240 ÷ 5 = 48 times. With 120 V: 120 ÷ 48 = 2.5 V.",
+      "diagram": true
+    },
+    {
+      "id": "166",
+      "source": "b0f50315-6302-48ea-a110-d3e3d08d2ac4",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows how electricity is transmitted from a power station to consumers.\n\nThe primary coil of the step-up transformer has 400 turns. How many turns does its secondary coil have?",
+      "choices": [
+        "10 000",
+        "4 400",
+        "16",
+        "110 000"
+      ],
+      "answer": "A",
+      "explanation": "275 kV ÷ 11 kV = 25, so the secondary coil has 25 × 400 = 10 000 turns.",
+      "diagram": true
+    },
+    {
+      "id": "167",
+      "source": "c89e101c-8cee-4ce9-858f-69950e566bb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows electricity leaving a power station.\n\nTransformer P raises the voltage to 132 kV. What is the turns ratio of primary coil : secondary coil in P?",
+      "choices": [
+        "1 : 120",
+        "1 : 144",
+        "1 : 11",
+        "11 : 1"
+      ],
+      "answer": "C",
+      "explanation": "The voltage increases 132 ÷ 12 = 11 times, so the secondary coil has 11 times as many turns as the primary coil.",
+      "diagram": true
+    },
+    {
+      "id": "168",
+      "source": "9624da83-e6e2-4cff-a0b9-8225756c0819",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows an electricity distribution system with four transformers, P, Q, R and S.\n\nTransformer S breaks down but the others still work. What happens?",
+      "choices": [
+        "The 415 V consumer loses its supply but the houses still have electricity",
+        "The houses lose their supply but the 415 V consumer still has electricity",
+        "No consumer is affected because transformer R takes over the work of S",
+        "All the consumers lose their supply because no current can flow through Q"
+      ],
+      "answer": "A",
+      "explanation": "S supplies only the 415 V consumer. The houses are supplied through P, Q and R, which still work.",
+      "diagram": true
+    },
+    {
+      "id": "169",
+      "source": "42f4b33e-18ca-4a91-b919-c5449acaac9e",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "A power station sends out 500 MW of electrical power. Only 460 MW reaches the consumers. What percentage of the power is lost during transmission?",
+      "choices": [
+        "92%",
+        "40%",
+        "4%",
+        "8%"
+      ],
+      "answer": "D",
+      "explanation": "Power lost = 500 − 460 = 40 MW. Percentage lost = 40 ÷ 500 × 100% = 8%.",
+      "diagram": false
+    },
+    {
+      "id": "170",
+      "source": "42f4b33e-18ca-4a91-b919-c5449acaac9e",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "A power of 1 000 000 W is sent through cables. What is the current in the cables if the voltage is 100 000 V, and if it is 10 000 V?",
+      "choices": [
+        "10 A at 100 000 V and 10 A at 10 000 V",
+        "100 A at 100 000 V and 10 A at 10 000 V",
+        "1 A at 100 000 V and 1 000 A at 10 000 V",
+        "10 A at 100 000 V and 100 A at 10 000 V"
+      ],
+      "answer": "D",
+      "explanation": "Current = power ÷ voltage. The higher voltage gives a smaller current (10 A), so less energy is lost as heat in the cables.",
+      "diagram": false
+    },
+    {
+      "id": "171",
+      "source": "584ca6ab-1e11-4890-a7d9-0275b3a353bb",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "Which is the correct order of the parts that electricity passes through on its way to a house?",
+      "choices": [
+        "Power station → branch substation → step-up transformer → pylon cables → main substation",
+        "Power station → pylon cables → step-up transformer → branch substation → main substation",
+        "Power station → main substation → branch substation → step-up transformer → pylon cables",
+        "Power station → step-up transformer → pylon cables → main substation → branch substation"
+      ],
+      "answer": "D",
+      "explanation": "The voltage is stepped up before the National Grid Network, then stepped down at the main substation and again at the branch substation near consumers.",
+      "diagram": false
+    },
+    {
+      "id": "172",
+      "source": "735e7146-431e-4a8b-9698-e07ddd38dcb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a safety component used in home electrical wiring.\n\nEach time a new one is fitted in the plug of a fan, its wire melts at once. What should the owner do?",
+      "choices": [
+        "Fit it to the neutral wire and switch on the fan again",
+        "Remove it and join the live wire directly to the pin",
+        "Stop using the fan and have it checked for a fault",
+        "Fit one with a much higher rating into the plug"
+      ],
+      "answer": "C",
+      "explanation": "A fuse that keeps blowing shows that too large a current is flowing because of a fault. The fault must be repaired first.",
+      "diagram": true
+    },
+    {
+      "id": "173",
+      "source": "735e7146-431e-4a8b-9698-e07ddd38dcb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a safety component used in home electrical wiring.\n\nThe component is marked 5 A. The appliance connected to it uses a current of 3 A. What happens when the appliance is switched on?",
+      "choices": [
+        "The appliance works after the wire has melted",
+        "The appliance works and the wire does not melt",
+        "The wire limits the current to exactly 5 A",
+        "The wire melts because the current is below 5 A"
+      ],
+      "answer": "B",
+      "explanation": "The wire melts only when the current is higher than its rating. 3 A is less than 5 A, so the appliance works normally.",
+      "diagram": true
+    },
+    {
+      "id": "174",
+      "source": "8abae41b-53be-43d6-b63f-233faadfe75e",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a safety component in a house wiring system.\n\nHow must this component be connected so that it can protect an appliance?",
+      "choices": [
+        "In series with the appliance",
+        "Between the earth wire and the ground",
+        "Between the two ends of the neutral wire",
+        "In parallel with the appliance"
+      ],
+      "answer": "A",
+      "explanation": "In series, all the current for the appliance passes through the fuse. When the fuse melts, the circuit is broken.",
+      "diagram": true
+    },
+    {
+      "id": "175",
+      "source": "432977b7-3c63-43ab-8e22-e0120f121fbb",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug and the wires in an electric cable.\n\nA table lamp with a metal stand has a switch on its cable. Which wire should the switch break when it is turned off?",
+      "choices": [
+        "Z",
+        "Y",
+        "Y and Z",
+        "X"
+      ],
+      "answer": "D",
+      "explanation": "X is the brown live wire. Breaking the live wire cuts the lamp off from the high voltage when the switch is off.",
+      "diagram": true
+    },
+    {
+      "id": "176",
+      "source": "5386adc2-b78d-46d0-b46d-b483f1c123b2",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug.\n\nWhich wire completes the circuit by returning the current from the appliance to the supply?",
+      "choices": [
+        "R",
+        "Q",
+        "P",
+        "P and R"
+      ],
+      "answer": "B",
+      "explanation": "Q is the neutral wire. Current comes in through the live wire (R) and returns through the neutral wire (Q). P is the earth wire.",
+      "diagram": true
+    },
+    {
+      "id": "177",
+      "source": "a14792d1-e958-4092-b575-f60b87c26fce",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The diagram shows a 3-pin plug on an electric iron.\n\nWire P has come loose from its pin but the iron still becomes hot. Why must the plug be repaired?",
+      "choices": [
+        "If wire P is loose, the current through the heating element doubles",
+        "If current leaks to the metal body, the user may get an electric shock",
+        "The iron uses more electrical energy when wire P is not connected",
+        "The current cannot return to the supply when wire P is not connected"
+      ],
+      "answer": "B",
+      "explanation": "P is the earth wire. The iron works without it, but leaked current can no longer flow safely to the ground.",
+      "diagram": true
+    },
+    {
+      "id": "178",
+      "source": "735e7146-431e-4a8b-9698-e07ddd38dcb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The MCB of a kitchen circuit is rated 20 A. The currents used by the appliances are:\n\nOven: 9 A\nKettle: 8 A\nToaster: 4 A\nBlender: 2 A\n\nWhich appliances will trip the MCB when they are switched on together?",
+      "choices": [
+        "Oven, kettle and toaster",
+        "Kettle, toaster and blender",
+        "Oven, toaster and blender",
+        "Oven, kettle and blender"
+      ],
+      "answer": "A",
+      "explanation": "Oven, kettle and toaster: 9 + 8 + 4 = 21 A, which is more than 20 A. The other groups use 19 A, 15 A and 14 A.",
+      "diagram": false
+    },
+    {
+      "id": "179",
+      "source": "c61713cb-ef32-4372-9133-8aeab2540c06",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "Which two parts are found in a 3-pin plug but not in a 2-pin plug?",
+      "choices": [
+        "Earth wire and neutral wire",
+        "Live wire and neutral wire",
+        "Live wire and fuse",
+        "Earth wire and fuse"
+      ],
+      "answer": "D",
+      "explanation": "Both plugs have a live wire and a neutral wire. Only the 3-pin plug has an earth wire and a fuse.",
+      "diagram": false
+    },
+    {
+      "id": "180",
+      "source": "735e7146-431e-4a8b-9698-e07ddd38dcb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "The lights and the wall sockets of a house are connected to separate circuits, each with its own MCB. What is the advantage?",
+      "choices": [
+        "The lights and the sockets can be supplied with direct current",
+        "A fault in one circuit does not cut off the supply to the other",
+        "The electric meter measures only the energy used by the sockets",
+        "The appliances can be used without earth wires or any fuses"
+      ],
+      "answer": "B",
+      "explanation": "When a fault happens at a socket, only the MCB of that circuit trips. The lights still work.",
+      "diagram": false
+    },
+    {
+      "id": "181",
+      "source": "c61713cb-ef32-4372-9133-8aeab2540c06",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "Which comparison between single-phase wiring and three-phase wiring is correct?",
+      "choices": [
+        "Single-phase: 1 live wire, 415 V | Three-phase: 3 live wires, 240 V",
+        "Single-phase: 1 live wire, 240 V | Three-phase: 3 live wires, 415 V",
+        "Single-phase: 3 live wires, 415 V | Three-phase: 1 live wire, 240 V",
+        "Single-phase: 3 live wires, 240 V | Three-phase: 1 live wire, 415 V"
+      ],
+      "answer": "B",
+      "explanation": "Single-phase wiring has one live wire and one neutral wire at 240 V. Three-phase wiring has three live wires and one neutral wire at 415 V.",
+      "diagram": false
+    },
+    {
+      "id": "182",
+      "source": "584ca6ab-1e11-4890-a7d9-0275b3a353bb",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "Why is it dangerous to fly a kite near the pylon cables of the National Grid Network?",
+      "choices": [
+        "The kite may increase the voltage that is supplied to the houses",
+        "The current may flow through the kite and its string to the person",
+        "The kite may change the alternating current into direct current",
+        "The wind from the cables may pull the person off the ground"
+      ],
+      "answer": "B",
+      "explanation": "The cables carry a very high voltage. If the kite touches them, current can flow down the string and give a fatal electric shock.",
+      "diagram": false
+    },
+    {
+      "id": "183",
+      "source": "735e7146-431e-4a8b-9698-e07ddd38dcb9",
+      "topic": "6.3 Transmission and Distribution of Electricity",
+      "question": "An electric toaster catches fire. Which action is the safest?",
+      "choices": [
+        "Switch off the main supply and do not use water on the fire",
+        "Pour a bucket of water over the toaster while it is still on",
+        "Switch the toaster to its lowest setting and wait for it to cool",
+        "Pull the toaster away by holding its cable with wet hands"
+      ],
+      "answer": "A",
+      "explanation": "Water conducts electricity and may cause an electric shock. The supply must be cut off first.",
+      "diagram": false
+    },
+    {
+      "id": "184",
+      "source": "016f39cc-243f-416b-a167-f515a2e3f7ef",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The diagram shows the label on an electric oven.\n\nHow long can the oven be used before it has used 3 units of electricity?",
+      "choices": [
+        "1.5 hours",
+        "3 hours",
+        "6 hours",
+        "0.7 hours"
+      ],
+      "answer": "A",
+      "explanation": "2 000 W = 2 kW and 1 unit = 1 kWh. Time = 3 ÷ 2 = 1.5 hours.",
+      "diagram": true
+    },
+    {
+      "id": "185",
+      "source": "6a91629d-90ea-45c4-98b0-8210868a43fe",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The diagram shows the label on an electric iron.\n\nSeveral irons of this type are plugged into one extension lead that can carry at most 13 A. What is the largest number of irons that can be switched on safely?",
+      "choices": [
+        "5",
+        "2",
+        "13",
+        "3"
+      ],
+      "answer": "B",
+      "explanation": "Current of one iron = 1 200 ÷ 240 = 5 A. Two irons use 10 A, but three use 15 A, which is more than 13 A.",
+      "diagram": true
+    },
+    {
+      "id": "186",
+      "source": "f2d554c2-585c-4a9d-84a8-5e84aee4aca6",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The diagram shows the label on a hair dryer.\n\nHow much electrical energy does the hair dryer use every second?",
+      "choices": [
+        "60 J",
+        "3 000 J",
+        "50 J",
+        "220 J"
+      ],
+      "answer": "B",
+      "explanation": "Power is the electrical energy used in 1 second. 3 000 W = 3 000 J every second.",
+      "diagram": true
+    },
+    {
+      "id": "187",
+      "source": "6d802b42-a171-4bee-9ecf-a279f550ba21",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The energy supplied to four lamps and the light energy they give out are shown.\n\nP: 100 J supplied, 10 J light\nQ: 20 J supplied, 8 J light\nR: 10 J supplied, 6 J light\nS: 75 J supplied, 30 J light\n\nWhich lamp is the most efficient?",
+      "choices": [
+        "S",
+        "R",
+        "Q",
+        "P"
+      ],
+      "answer": "B",
+      "explanation": "Efficiency: P = 10%, Q = 40%, R = 60%, S = 40%. R changes the largest percentage of energy into light.",
+      "diagram": false
+    },
+    {
+      "id": "188",
+      "source": "cdef3ad2-53d7-4588-9d91-7a9aa1f2e4fc",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "One unit of electricity costs 30 sen. For how long can a 2 kW heater be used for RM6.00?",
+      "choices": [
+        "3 hours",
+        "10 hours",
+        "40 hours",
+        "20 hours"
+      ],
+      "answer": "B",
+      "explanation": "RM6.00 ÷ RM0.30 = 20 units (kWh). Time = 20 ÷ 2 = 10 hours.",
+      "diagram": false
+    },
+    {
+      "id": "189",
+      "source": "cdef3ad2-53d7-4588-9d91-7a9aa1f2e4fc",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "An old 1 500 W air conditioner is replaced with a new 900 W model. Each is used 8 hours a day. How much electrical energy is saved in 30 days?",
+      "choices": [
+        "360 kWh",
+        "4.8 kWh",
+        "144 kWh",
+        "216 kWh"
+      ],
+      "answer": "C",
+      "explanation": "Power saved = 600 W = 0.6 kW. Energy saved = 0.6 × 8 × 30 = 144 kWh.",
+      "diagram": false
+    },
+    {
+      "id": "190",
+      "source": "e145aa24-01f9-45a9-9ce5-d00425c167ee",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "An electric meter read 10 245 units on 1 June and 10 365 units on 11 June. What was the average use of electricity per day?",
+      "choices": [
+        "1 036 units",
+        "12 units",
+        "120 units",
+        "11 units"
+      ],
+      "answer": "B",
+      "explanation": "Units used = 10 365 − 10 245 = 120 units in 10 days. Average = 12 units per day.",
+      "diagram": false
+    },
+    {
+      "id": "191",
+      "source": "e145aa24-01f9-45a9-9ce5-d00425c167ee",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The tariff for electricity is:\n\nFirst 200 units: 22 sen per unit\nEvery additional unit: 34 sen per unit\n\nA family pays RM61.00 for one month. How many units did the family use?",
+      "choices": [
+        "179 units",
+        "50 units",
+        "277 units",
+        "250 units"
+      ],
+      "answer": "D",
+      "explanation": "The first 200 units cost RM44.00. The other RM17.00 ÷ RM0.34 = 50 units. Total = 250 units.",
+      "diagram": false
+    },
+    {
+      "id": "192",
+      "source": "a9ff1e66-9a9c-49ae-a5b5-b27ebbf16d02",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "A phone charger gives a current of 2 A at a voltage of 5 V. How much electrical energy does it supply in 1 minute?",
+      "choices": [
+        "600 J",
+        "10 J",
+        "24 J",
+        "150 J"
+      ],
+      "answer": "A",
+      "explanation": "Power = 5 × 2 = 10 W. Energy = 10 × 60 = 600 J.",
+      "diagram": false
+    },
+    {
+      "id": "193",
+      "source": "1714f0ca-9170-4132-a5cc-167d3fd555d4",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "Which use of electricity takes the same amount of energy as a 2 kW kettle switched on for 1 hour?",
+      "choices": [
+        "A 250 W television used for 4 hours",
+        "A 1 kW iron used for 30 minutes",
+        "A 100 W fan used for 2 hours",
+        "A 500 W rice cooker used for 4 hours"
+      ],
+      "answer": "D",
+      "explanation": "Kettle: 2 × 1 = 2 kWh. Rice cooker: 0.5 × 4 = 2 kWh. The others use 0.2, 0.5 and 1 kWh.",
+      "diagram": false
+    },
+    {
+      "id": "194",
+      "source": "1714f0ca-9170-4132-a5cc-167d3fd555d4",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "Two kettles boil the same amount of water.\n\nKettle P: 2 000 W, takes 4 minutes\nKettle Q: 1 500 W, takes 6 minutes\n\nWhich statement is correct?",
+      "choices": [
+        "Both use the same energy because the water is the same",
+        "P uses less energy because 480 kJ is less than 540 kJ",
+        "P uses more energy because its power is higher than Q's",
+        "Q uses less energy because its power is lower than P's"
+      ],
+      "answer": "B",
+      "explanation": "Energy = power × time. P: 2 000 × 240 = 480 000 J. Q: 1 500 × 360 = 540 000 J. A higher power does not always mean more energy is used.",
+      "diagram": false
+    },
+    {
+      "id": "195",
+      "source": "6d802b42-a171-4bee-9ecf-a279f550ba21",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "The energy label on a refrigerator shows that it uses 292 kWh in a year. What is the cost of using it for one year if one unit costs 25 sen?",
+      "choices": [
+        "RM116.80",
+        "RM73.00",
+        "RM7.30",
+        "RM730.00"
+      ],
+      "answer": "B",
+      "explanation": "Cost = 292 × RM0.25 = RM73.00.",
+      "diagram": false
+    },
+    {
+      "id": "196",
+      "source": "3da3b71e-d74d-482a-b7bd-baa4f459ad8d",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "A heater made for 240 V and a heater made for 120 V both have a power of 1 200 W. How do their normal currents compare?",
+      "choices": [
+        "The 120 V heater uses twice the current of the 240 V heater",
+        "Both heaters use the same current of 10 A",
+        "The 240 V heater uses twice the current of the 120 V heater",
+        "Both heaters use the same current of 5 A"
+      ],
+      "answer": "A",
+      "explanation": "Current = power ÷ voltage. 1 200 ÷ 240 = 5 A and 1 200 ÷ 120 = 10 A.",
+      "diagram": false
+    },
+    {
+      "id": "197",
+      "source": "56178dfc-7656-4d91-9600-918d19a5f050",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "Why should hot food be left to cool before it is put into a refrigerator?",
+      "choices": [
+        "The refrigerator uses less energy because it has less heat to remove",
+        "The voltage supplied to the refrigerator falls when the food is hot",
+        "The refrigerator stops using electricity when all its food is cool",
+        "The refrigerator changes to direct current when the food is hot"
+      ],
+      "answer": "A",
+      "explanation": "Hot food warms the inside of the refrigerator, so it must work longer and use more electrical energy to cool it again.",
+      "diagram": false
+    },
+    {
+      "id": "198",
+      "source": "56178dfc-7656-4d91-9600-918d19a5f050",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "A family saves 50 kWh of electricity in a month. Generating 1 kWh releases 0.7 kg of carbon dioxide. By how much does the family reduce its carbon dioxide emission?",
+      "choices": [
+        "350 kg",
+        "71 kg",
+        "50.7 kg",
+        "35 kg"
+      ],
+      "answer": "D",
+      "explanation": "50 × 0.7 = 35 kg. Saving electricity also reduces the carbon footprint.",
+      "diagram": false
+    },
+    {
+      "id": "199",
+      "source": "6d802b42-a171-4bee-9ecf-a279f550ba21",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "Refrigerator X costs RM1 000 and uses 500 units a year. Refrigerator Y costs RM1 200 and uses 300 units a year. One unit costs 50 sen. After how many years will the money saved on electricity cover the higher price of Y?",
+      "choices": [
+        "2 years",
+        "5 years",
+        "4 years",
+        "1 year"
+      ],
+      "answer": "A",
+      "explanation": "Y saves 200 units × RM0.50 = RM100 a year. The price difference of RM200 is covered in 200 ÷ 100 = 2 years.",
+      "diagram": false
+    },
+    {
+      "id": "200",
+      "source": "56178dfc-7656-4d91-9600-918d19a5f050",
+      "topic": "6.4 Calculating the Cost of Electricity Consumption",
+      "question": "A television uses 5 W when it is left on standby. It is on standby for 20 hours a day. How much electrical energy is wasted in 30 days?",
+      "choices": [
+        "30 kWh",
+        "3 000 kWh",
+        "0.1 kWh",
+        "3 kWh"
+      ],
+      "answer": "D",
+      "explanation": "Energy = 0.005 kW × 20 h × 30 = 3 kWh. Switching off at the socket saves this energy.",
+      "diagram": false
     }
   ]
 }
