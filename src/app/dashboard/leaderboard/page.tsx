@@ -10,6 +10,7 @@ import {
   type LeaderboardPeriod,
 } from "@/lib/leaderboard";
 import { weekStartKey } from "@/lib/check-in";
+import { PetArt } from "@/components/pet-art";
 import { CelebratingPet } from "@/components/pet-decor";
 import { getShownLooks } from "@/lib/study-pet.server";
 import { isStaff, visibleCentreIds } from "@/lib/permissions";
@@ -236,8 +237,8 @@ export default async function LeaderboardPage({
   // Filter by rank, not by position, so students tied for 10th all stay on
   // the board rather than one of them being cut off arbitrarily.
   const top10 = ranked.filter((s) => s.rank <= 10);
-  // First place shows its owner's pet, so everyone tied there needs theirs read.
-  const winnerPets = await getShownLooks(top10.filter((s) => s.rank === 1).map((s) => s.id));
+  // Everyone on the board has their own pet beside their name.
+  const pets = await getShownLooks(top10.map((s) => s.id));
   const me = ranked.find((s) => s.id === userId);
   const meInTop10 = !!me && me.rank <= 10;
   const tenth = top10[top10.length - 1];
@@ -344,11 +345,11 @@ export default async function LeaderboardPage({
         <ol className="flex flex-col gap-2">
           {top10.map((student) => {
             const isMe = student.id === userId;
-            const winnerPet = winnerPets.get(student.id);
+            const pet = pets.get(student.id);
             return (
               <li
                 key={student.id}
-                className={`flex items-center gap-4 rounded-xl border p-4 shadow-sm ${
+                className={`flex items-center gap-2 rounded-xl border p-4 shadow-sm sm:gap-4 ${
                   ROW_STYLES[student.rank] ?? "border-gray-200 bg-white"
                 } ${isMe ? "ring-2 ring-sky-300" : ""}`}
               >
@@ -370,13 +371,14 @@ export default async function LeaderboardPage({
                   <p className="text-xs text-gray-500">{student.grade ?? t.noGrade}</p>
                 </div>
 
-                {/* Wrapper carries the responsive visibility: CelebratingPet sets
-                    its own display class, which would otherwise win over ours. */}
-                {winnerPet && (
-                  <div className="hidden shrink-0 sm:block">
-                    <CelebratingPet look={winnerPet} />
-                  </div>
-                )}
+                {/* First place celebrates. The rest are happy too, whatever
+                    their mood on the pet page: being on the board is good news. */}
+                {pet &&
+                  (student.rank === 1 ? (
+                    <CelebratingPet look={pet} className="mr-2 shrink-0 sm:mr-0" size="h-12 w-12 sm:h-16 sm:w-16" />
+                  ) : (
+                    <PetArt look={{ ...pet, mood: "happy" }} className="h-10 w-10 shrink-0 sm:h-12 sm:w-12" />
+                  ))}
 
                 <Score student={student} metric={metric} period={period} t={t} />
               </li>
