@@ -51,7 +51,7 @@ export default async function AdminStudentDetailPage({
   const actorName = (id: string | null, name: string | null) =>
     id !== null && hidden.has(id) ? HIDDEN_ACTOR_NAME : name;
 
-  const [balance, adjustments, redemptions, submissions, answerResets] = await Promise.all([
+  const [balance, adjustments, redemptions, submissions, answerResets, liveResults] = await Promise.all([
     getStudentBalance(id),
     prisma.pointAdjustment.findMany({
       where: { studentId: id },
@@ -82,7 +82,24 @@ export default async function AdminStudentDetailPage({
       orderBy: { ranAt: "desc" },
       take: 20,
     }),
+    prisma.liveResult.findMany({
+      where: { studentId: id },
+      orderBy: { playedAt: "desc" },
+      take: 50,
+    }),
   ]);
+  // Games are deleted after a month; the results outlive them. Only those
+  // still there can be opened.
+  const gamesLeft = new Set(
+    liveResults.length === 0
+      ? []
+      : (
+          await prisma.liveQuiz.findMany({
+            where: { id: { in: liveResults.map((r) => r.quizId) } },
+            select: { id: true },
+          })
+        ).map((g) => g.id)
+  );
 
   const setIds = Array.from(new Set(submissions.map((s) => s.question.questionSet.id)));
   const setTotals = await prisma.questionSet.findMany({
@@ -242,6 +259,46 @@ export default async function AdminStudentDetailPage({
           ))}
           {progress.length === 0 && (
             <p className="text-sm text-gray-500">Hasn&apos;t started any question set yet.</p>
+          )}
+        </ul>
+      </div>
+
+      <div className="mb-8">
+        <h2 className="mb-3 font-medium">Live quizzes</h2>
+        <ul className="flex flex-col gap-2">
+          {liveResults.map((r) => (
+            <li key={r.id} className="rounded-md border border-gray-200 bg-white px-3 py-2 text-sm">
+              <div className="flex items-center justify-between gap-3">
+                {gamesLeft.has(r.quizId) ? (
+                  <Link href={`/admin/live/${r.quizId}/results`} className="font-medium hover:underline">
+                    {r.title}
+                  </Link>
+                ) : (
+                  <span className="font-medium">{r.title}</span>
+                )}
+                <span className="shrink-0 text-xs text-gray-400">
+                  {r.playedAt.toLocaleDateString("en-GB", {
+                    day: "numeric",
+                    month: "short",
+                    year: "numeric",
+                    timeZone: "Asia/Kuala_Lumpur",
+                  })}
+                </span>
+              </div>
+              <div className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-gray-600">
+                <span className="text-green-700">
+                  {r.correct} / {r.total} correct
+                </span>
+                <span>
+                  Place {r.rank} of {r.players}
+                </span>
+                <span>Score {r.score.toLocaleString("en-GB")}</span>
+                {r.playedAs !== student.name && <span className="text-gray-400">Played as {r.playedAs}</span>}
+              </div>
+            </li>
+          ))}
+          {liveResults.length === 0 && (
+            <p className="text-sm text-gray-500">No live quizzes played while logged in yet.</p>
           )}
         </ul>
       </div>

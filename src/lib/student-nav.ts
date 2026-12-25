@@ -41,6 +41,7 @@ export function studentNavGroups(
       items: [
         item("/dashboard/sets", t.mySets, t.hintSets, "learn"),
         item("/dashboard/bots", t.quizBots, t.hintBots, "learn"),
+        item("/dashboard/live", t.liveQuizzes, t.hintLive, "compete"),
         item("/dashboard/simulations", t.simulations, t.hintSimulations, "explore"),
         item("/dashboard/papers", t.pastPapers, t.hintLibrary, "explore"),
       ],

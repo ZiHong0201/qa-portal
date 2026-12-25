@@ -1,7 +1,8 @@
 import { defineText } from "@/lib/i18n";
 
-// The live quiz on a player's phone (/play): joining with a code and a name,
-// the game screens, and the errors the join and answer routes send back.
+// The live quiz on a player's phone (/play): joining with a code, logged in
+// or as a guest, the game screens, and the errors the join and answer routes
+// send back. Also the student's page of past results (/dashboard/live).
 // The question and its choices stay as written.
 
 /** "1st", "2nd", "23rd" - English only; Chinese says 第 n 名. */
@@ -39,6 +40,25 @@ export const liveText = defineText({
     joining: "Joining…",
     join: "Join",
     playing: (n: number) => `${n} playing`,
+
+    // Log in, or carry on as a guest.
+    howToJoin: "How do you want to join?",
+    logIn: "Log in",
+    logInHint: "Your result is saved",
+    asGuest: "Continue as guest",
+    asGuestHint: "Your result is not saved",
+    back: "Back",
+    loggedInAs: (name: string) => `You're logged in as ${name}. Your result will be saved.`,
+    notYou: "Not you? Log in",
+    guestNote: "You're joining as a guest, so your result will not be saved.",
+    guestStaff: "Results are saved for student accounts only, so you're joining as a guest.",
+    nameOnScreen: "Name on the big screen",
+    elsewhereTitle: "You're playing on another device",
+    elsewhereBody: "You joined this quiz again somewhere else. Carry on there, or play here instead.",
+    playHere: "Play here",
+    savedToAccount: "Saved to your account",
+    seeMyResults: "See my live quizzes",
+    guestNotSaved: "You played as a guest, so this result is not saved.",
 
     youreIn: "You're in!",
     lookForName: "Look for your name on the screen.",
@@ -86,6 +106,18 @@ export const liveText = defineText({
     errRemoved: "The host removed you from this quiz.",
     errClosed: "That question is closed.",
     errNotOption: "That is not one of the options.",
+    errLoggedOut: "You are no longer logged in. Go back and log in again, or continue as a guest.",
+    errElsewhere: "You are playing on another device.",
+
+    // The student's own page of results.
+    myTitle: "Live quizzes",
+    myIntro: "Your results from quizzes you joined logged in, newest first.",
+    myNone: "No results yet. Log in when you join a live quiz and your result shows up here.",
+    joinOne: "Join a live quiz",
+    correctOf: (n: number, of: number) => `${n} / ${of} correct`,
+    placeOf: (n: number, of: number) => `${ordinal(n)} of ${of}`,
+    // Not "pts": here it would read as portal points, which a quiz never adds.
+    score: "score",
   },
   zh: {
     metaJoin: "加入测验 – Mr Tan",
@@ -114,6 +146,24 @@ export const liveText = defineText({
     joining: "正在加入…",
     join: "加入",
     playing: (n: number) => `${n} 人参与中`,
+
+    howToJoin: "你想怎样加入？",
+    logIn: "登录",
+    logInHint: "成绩会保存",
+    asGuest: "以访客身份加入",
+    asGuestHint: "成绩不会保存",
+    back: "返回",
+    loggedInAs: (name: string) => `你已登录为 ${name}，成绩会保存到你的账号。`,
+    notYou: "不是你？重新登录",
+    guestNote: "你将以访客身份加入，成绩不会保存。",
+    guestStaff: "只有学生账号会保存成绩，所以你将以访客身份加入。",
+    nameOnScreen: "大屏幕上显示的名字",
+    elsewhereTitle: "你正在另一台设备上参加",
+    elsewhereBody: "你在别的设备上重新加入了这场测验。请在那边继续，或改在这里参加。",
+    playHere: "在这里参加",
+    savedToAccount: "已保存到你的账号",
+    seeMyResults: "查看我的现场测验",
+    guestNotSaved: "你是以访客身份参加的，这次成绩没有保存。",
 
     youreIn: "你已加入！",
     lookForName: "在屏幕上找找你的名字吧。",
@@ -159,5 +209,15 @@ export const liveText = defineText({
     errRemoved: "主持人已把你移出这场测验。",
     errClosed: "这一题已经截止。",
     errNotOption: "这不是其中一个选项。",
+    errLoggedOut: "你已登出。请返回重新登录，或以访客身份加入。",
+    errElsewhere: "你正在另一台设备上参加。",
+
+    myTitle: "现场测验",
+    myIntro: "你登录后参加的测验成绩，最新的在最上面。",
+    myNone: "还没有成绩。下次加入现场测验时先登录，成绩就会显示在这里。",
+    joinOne: "加入现场测验",
+    correctOf: (n: number, of: number) => `答对 ${n} / ${of} 题`,
+    placeOf: (n: number, of: number) => `第 ${n} 名 / 共 ${of} 人`,
+    score: "得分",
   },
 });

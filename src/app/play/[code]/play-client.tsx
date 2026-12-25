@@ -4,7 +4,6 @@ import { useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import {
   CHOICE_STYLES,
-  NAME_MAX_LENGTH,
   PLAYER_POLL_MS,
   type LiveState,
   rankIn,
@@ -17,10 +16,12 @@ import { liveText } from "@/lib/text/live";
 import { ChoiceText, QuestionText } from "@/components/question-text";
 import { MusicButton } from "@/components/music-button";
 import { useQuizMusic } from "@/lib/use-quiz-music";
+import { JoinForm, type Viewer } from "./join-form";
+import { Card, Screen } from "./screen";
 
 /**
- * A player's phone. No account: the name typed here and a token handed back
- * by the server are kept in this browser, so a refresh or a dropped
+ * A player's phone. Guest or logged in, the token handed back when they join
+ * is kept in this browser with their name, so a refresh or a dropped
  * connection puts the player straight back where they were.
  */
 
@@ -29,6 +30,8 @@ type Identity = {
   participantId: string;
   token: string;
   name: string;
+  /** Joined logged in, so the result is kept. Missing on older joins: a guest. */
+  account?: boolean;
   /** Server time of joining, to ignore lobby lists older than the join. */
   joinedAt: number;
 };
@@ -54,7 +57,7 @@ function write(key: string, value: unknown) {
 
 const noopSubscribe = () => () => {};
 
-export function PlayClient({ code }: { code: string }) {
+export function PlayClient({ code, viewer }: { code: string; viewer: Viewer }) {
   const { state, missing, offset } = useLiveState(code, PLAYER_POLL_MS);
   const now = useServerNow(offset);
   const t = liveText[useUiLang()];
@@ -71,6 +74,8 @@ export function PlayClient({ code }: { code: string }) {
     typeof window === "undefined" ? {} : (read<Record<number, string>>(`${idKey}:answers`) ?? {})
   );
   const [kicked, setKicked] = useState(false);
+  // The same student has since joined on another phone.
+  const [elsewhere, setElsewhere] = useState(false);
   const [answerError, setAnswerError] = useState<string | null>(null);
   const [sending, setSending] = useState(false);
 
@@ -107,7 +112,24 @@ export function PlayClient({ code }: { code: string }) {
     setIdentity(null);
     setAnswers({});
     setKicked(false);
+    setElsewhere(false);
   };
+
+  if (me && elsewhere) {
+    return (
+      <Screen tone="slate">
+        <Card>
+          <h1 className="text-xl font-bold text-gray-900">{t.elsewhereTitle}</h1>
+          <p className="mt-2 text-sm text-gray-500">{t.elsewhereBody}</p>
+          {state.phase !== "FINISHED" && (
+            <button onClick={forget} className="mt-4 font-medium text-sky-700 underline">
+              {t.playHere}
+            </button>
+          )}
+        </Card>
+      </Screen>
+    );
+  }
 
   if (removed) {
     return (
@@ -138,14 +160,17 @@ export function PlayClient({ code }: { code: string }) {
     }
     return (
       <JoinForm
+        // Logging in, or in as someone else, starts the card afresh.
+        key={viewer.kind === "student" ? viewer.id : viewer.kind}
         code={code}
         state={state}
-        onJoined={(id) => {
+        viewer={viewer}
+        onJoined={({ answers: given, ...id }) => {
           const full = { ...id, joinedAt: Date.now() + offset };
           write(idKey, full);
-          write(`${idKey}:answers`, {});
+          write(`${idKey}:answers`, given);
           setIdentity(full);
-          setAnswers({});
+          setAnswers(given);
         }}
       />
     );
@@ -182,6 +207,7 @@ export function PlayClient({ code }: { code: string }) {
       if (res.ok) return;
       const body = (await res.json().catch(() => ({}))) as { error?: string };
       if (res.status === 403) setKicked(true);
+      if (res.status === 401) setElsewhere(true);
       undo();
       setAnswerError(body.error ?? t.answerFailed);
     } catch {
@@ -202,76 +228,6 @@ export function PlayClient({ code }: { code: string }) {
       error={answerError}
       onAnswer={submit}
     />
-  );
-}
-
-function JoinForm({
-  code,
-  state,
-  onJoined,
-}: {
-  code: string;
-  state: LiveState;
-  onJoined: (id: Omit<Identity, "joinedAt">) => void;
-}) {
-  const t = liveText[useUiLang()];
-  const [name, setName] = useState("");
-  const [error, setError] = useState<string | null>(null);
-  const [busy, setBusy] = useState(false);
-
-  return (
-    <Screen tone="sky">
-      <Card>
-        <p className="text-xs font-semibold tracking-wide text-sky-600 uppercase">{t.liveQuiz}</p>
-        <h1 className="mt-1 text-xl font-bold text-gray-900">{state.title}</h1>
-        {state.phase !== "LOBBY" && (
-          <p className="mt-2 rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-800">{t.lateJoin}</p>
-        )}
-        <form
-          className="mt-5 flex flex-col gap-3"
-          onSubmit={async (e) => {
-            e.preventDefault();
-            if (busy) return;
-            setBusy(true);
-            setError(null);
-            try {
-              const res = await fetch(`/api/live/${code}/join`, {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ name }),
-              });
-              const body = await res.json().catch(() => ({}));
-              if (!res.ok) setError(body.error ?? t.joinFailed);
-              else onJoined(body);
-            } catch {
-              setError(t.joinOffline);
-            } finally {
-              setBusy(false);
-            }
-          }}
-        >
-          <input
-            value={name}
-            onChange={(e) => setName(e.target.value)}
-            maxLength={NAME_MAX_LENGTH}
-            autoFocus
-            autoComplete="nickname"
-            placeholder={t.yourName}
-            aria-label={t.yourName}
-            className="w-full rounded-2xl border-2 border-sky-200 px-4 py-3 text-center text-xl text-sky-950 outline-none focus:border-sky-500"
-          />
-          {error && <p className="text-sm text-rose-600">{error}</p>}
-          <button
-            type="submit"
-            disabled={busy || !name.trim()}
-            className="rounded-2xl bg-sky-600 py-3 text-lg font-semibold text-white shadow-sm hover:bg-sky-700 disabled:opacity-40"
-          >
-            {busy ? t.joining : t.join}
-          </button>
-        </form>
-        <p className="mt-3 text-xs text-gray-400">{t.playing(state.players)}</p>
-      </Card>
-    </Screen>
   );
 }
 
@@ -523,6 +479,16 @@ function Game({
               </ol>
             </details>
           )}
+          {me.account ? (
+            <div className="mt-4 rounded-xl bg-emerald-50 px-3 py-2 text-sm text-emerald-800">
+              <p className="font-semibold">✓ {t.savedToAccount}</p>
+              <Link href="/dashboard/live" className="font-medium underline">
+                {t.seeMyResults}
+              </Link>
+            </div>
+          ) : (
+            <p className="mt-4 text-xs text-gray-500">{t.guestNotSaved}</p>
+          )}
           <p className="mt-4 text-xs text-gray-400">{t.thanks}</p>
         </Card>
       </Screen>
@@ -536,39 +502,6 @@ function Game({
       <Spinner />
     </Screen>
   );
-}
-
-const TONES = {
-  sky: "from-sky-500 to-indigo-600",
-  indigo: "from-indigo-600 to-violet-700",
-  emerald: "from-emerald-500 to-teal-600",
-  rose: "from-rose-500 to-orange-500",
-  amber: "from-amber-400 to-orange-500",
-  slate: "from-slate-600 to-slate-800",
-} as const;
-
-function Screen({
-  tone,
-  align = "center",
-  children,
-}: {
-  tone: keyof typeof TONES;
-  align?: "center" | "top";
-  children: React.ReactNode;
-}) {
-  return (
-    <main
-      className={`flex min-h-dvh flex-col bg-gradient-to-b px-4 py-5 transition-colors ${TONES[tone]} ${
-        align === "center" ? "justify-center" : ""
-      }`}
-    >
-      <div className="mx-auto w-full max-w-md">{children}</div>
-    </main>
-  );
-}
-
-function Card({ children }: { children: React.ReactNode }) {
-  return <div className="rounded-3xl bg-white p-6 text-center shadow-xl">{children}</div>;
 }
 
 function Spinner() {

@@ -11,7 +11,7 @@ export function DeleteGameButton({ quizId, title }: { quizId: string; title: str
       type="button"
       disabled={pending}
       onClick={() => {
-        if (confirm(`Delete "${title}" and everyone's results from it? This cannot be undone.`)) {
+        if (confirm(`Delete "${title}" and everyone's results from it, including those saved on students' accounts? This cannot be undone.`)) {
           start(() => deleteLiveQuiz(quizId));
         }
       }}

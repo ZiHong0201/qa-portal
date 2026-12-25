@@ -1,16 +1,35 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { auth } from "@/auth";
 import { getUiLang } from "@/lib/i18n.server";
+import { NAME_MAX_LENGTH, cleanName } from "@/lib/live";
 import { liveText } from "@/lib/text/live";
 import { PlayClient } from "./play-client";
+import type { Viewer } from "./join-form";
 
 export async function generateMetadata(): Promise<Metadata> {
   return { title: liveText[await getUiLang()].metaLive };
+}
+
+/** Who is holding the phone, as far as joining a game goes. */
+async function getViewer(): Promise<Viewer> {
+  const session = await auth();
+  if (!session) return { kind: "nobody" };
+  // Results are kept for students only. Staff and parents play as guests.
+  if (session.user.role !== "STUDENT") return { kind: "other" };
+  const name = session.user.name ?? "";
+  return {
+    kind: "student",
+    id: session.user.id,
+    name,
+    // What the big screen would show: their name, cut to what a game allows.
+    playName: Array.from(cleanName(name)).slice(0, NAME_MAX_LENGTH).join("").trim(),
+  };
 }
 
 /** A game, reached by scanning the host's QR code or typing its code. Public. */
 export default async function PlayCodePage({ params }: PageProps<"/play/[code]">) {
   const { code } = await params;
   if (!/^\d{6}$/.test(code)) notFound();
-  return <PlayClient code={code} />;
+  return <PlayClient code={code} viewer={await getViewer()} />;
 }

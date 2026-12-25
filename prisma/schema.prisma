@@ -192,6 +192,7 @@ model User {
   questClaims   ClassQuestClaim[] @relation("StudentQuestClaims")
   botQuestions  BotQuestion[]     @relation("StudentBotQuestions")
   minigamePlays MinigamePlay[]    @relation("StudentMinigamePlays")
+  liveResults   LiveResult[]      @relation("StudentLiveResults")
 
   // Parents only - the students they see at /parent.
   children ParentChild[] @relation("ParentChildren")
@@ -1235,9 +1236,10 @@ model PortalReset {
 
 // ---------------------------------------------------------------------------
 // Live quiz: a host-run, Kahoot-style game anyone can join by scanning a QR
-// code and typing a name. Deliberately separate from Submission and the
-// points economy - the players are members of the public with no account, and
-// a game played in a hall should not move anyone's marks or scoreboard place.
+// code. A player chooses to log in, and the result is kept on their account
+// (LiveResult), or to join as a guest with just a name. Deliberately separate
+// from Submission and the points economy: a game played in a hall should not
+// move anyone's marks or scoreboard place.
 // ---------------------------------------------------------------------------
 
 enum LiveQuizStatus {
@@ -1294,6 +1296,10 @@ model LiveParticipant {
   // and confuse everyone reading the scoreboard.
   nameKey String
 
+  // The account they joined with; null for a guest. A plain column, so that
+  // deleting a student does not change a game others played in.
+  studentId String?
+
   // What the player's phone proves it is them with. Only the hash is kept, so
   // reading the table does not let anyone answer as someone else.
   tokenHash String @unique
@@ -1307,6 +1313,8 @@ model LiveParticipant {
   answers LiveAnswer[]
 
   @@unique([quizId, nameKey])
+  // One player per account: a second phone carries on as the same player.
+  @@unique([quizId, studentId])
 }
 
 model LiveAnswer {
@@ -1326,6 +1334,32 @@ model LiveAnswer {
   // database, not just hidden by the phone.
   @@unique([participantId, questionIndex])
   @@index([quizId, questionIndex])
+}
+
+// What a student keeps from a live quiz they played logged in. Written when
+// the game ends (saveLiveResults) and standing on its own, since the game is
+// deleted after LIVE_RETENTION_DAYS: quizId is a plain column, there so a
+// game cannot be saved twice and so staff can open it while it still exists.
+model LiveResult {
+  id        String @id @default(cuid())
+  student   User   @relation("StudentLiveResults", fields: [studentId], references: [id], onDelete: Cascade)
+  studentId String
+  quizId    String
+
+  title    String
+  // The name on the big screen, which the student may have changed.
+  playedAs String
+  score    Int
+  rank     Int
+  // Everyone in the game, guests included: "3rd of 24".
+  players  Int
+  correct  Int
+  // Questions actually asked, fewer than the set's if the host ended early.
+  total    Int
+  playedAt DateTime
+
+  @@unique([quizId, studentId])
+  @@index([studentId, playedAt])
 }
 
 // ---------------------------------------------------------------------------

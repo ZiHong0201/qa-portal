@@ -113,7 +113,8 @@ export default async function LiveQuizzesPage() {
         )}
         <p className="mt-2 text-xs text-gray-400">
           Games and the names players typed are deleted {LIVE_RETENTION_DAYS} days after they were
-          created.
+          created. Students who joined logged in keep their own result, on their account and on
+          their page under Students.
         </p>
       </section>
     </div>

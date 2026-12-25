@@ -7,6 +7,7 @@ import { redirect } from "next/navigation";
 import { requireStaff } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { logActivity } from "@/lib/activity.server";
+import { saveLiveResults } from "@/lib/live.server";
 import { LEAD_IN_MS, LIVE_RETENTION_DAYS, SECONDS_CHOICES } from "@/lib/live";
 import type { FormState } from "./auth";
 
@@ -180,6 +181,9 @@ export async function finishQuiz(quizId: string) {
     const quiz = await prisma.liveQuiz.findUnique({ where: { id: quizId }, select: { title: true } });
     await logActivity(session, "live.end", `Ended live quiz "${quiz?.title ?? quizId}"`, quizId);
   }
+  // Even when the game was already over: if saving failed the first time,
+  // pressing the button again puts it right.
+  await saveLiveResults(quizId);
   revalidatePath("/admin/live");
 }
 
@@ -196,7 +200,7 @@ export async function removePlayer(quizId: string, participantId: string) {
   if (count === 1) {
     const player = await prisma.liveParticipant.findUnique({
       where: { id: participantId },
-      select: { name: true, quiz: { select: { title: true } } },
+      select: { name: true, studentId: true, quiz: { select: { title: true } } },
     });
     await logActivity(
       session,
@@ -204,11 +208,19 @@ export async function removePlayer(quizId: string, participantId: string) {
       `Removed player "${player?.name ?? "?"}" from live quiz "${player?.quiz.title ?? quizId}"`,
       quizId
     );
+    // Removed after the game ended: the result goes too.
+    if (player?.studentId) await prisma.liveResult.deleteMany({ where: { quizId, studentId: player.studentId } });
   }
 }
 
+/**
+ * Deletes a game and everything from it, the results on students' accounts
+ * included: a teacher deleting one means it should not count, a practice run
+ * usually. (The daily clean-up of old games keeps those results.)
+ */
 export async function deleteLiveQuiz(quizId: string) {
   const session = await requireStaff();
+  await prisma.liveResult.deleteMany({ where: { quizId } });
   const deleted = await prisma.liveQuiz
     .delete({ where: { id: quizId }, select: { title: true } })
     .catch(() => undefined);

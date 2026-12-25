@@ -11,10 +11,12 @@ import {
   nameKeyOf,
   phaseOf,
   pointsFor,
+  withRanks,
   type LiveStanding,
   type LiveState,
 } from "@/lib/live";
 import type { UiLang } from "@/lib/i18n";
+import { suspendedError } from "@/lib/suspension";
 import { liveText } from "@/lib/text/live";
 
 /**
@@ -26,9 +28,12 @@ import { liveText } from "@/lib/text/live";
  * would run their queries one at a time. Each path is written to need as few
  * round trips as possible, using batches - several statements, one request.
  *
- * Players have no account. A phone is identified by a random token handed
- * out at join and kept in the browser; only its hash is stored, so the table
- * holding it cannot be used to answer as someone else.
+ * A phone is identified by a random token handed out at join and kept in the
+ * browser; only its hash is stored, so the table holding it cannot be used to
+ * answer as someone else. That is the same for a guest and for a student who
+ * joined logged in: the account is checked once, at join, and what it adds is
+ * where the result is saved (saveLiveResults). Which players have an account
+ * is never part of the state phones poll, which is public.
  */
 
 export function hashToken(token: string): string {
@@ -211,11 +216,33 @@ async function buildLiveState(code: string): Promise<LiveState | null> {
 /* -------------------------------- join -------------------------------- */
 
 export type JoinResult =
-  | { ok: true; quizId: string; participantId: string; token: string; name: string }
+  | {
+      ok: true;
+      quizId: string;
+      participantId: string;
+      token: string;
+      name: string;
+      /** Answers already given, when a student carries on from another phone. */
+      answers: Record<number, string>;
+    }
   | { ok: false; status: number; error: string };
 
-/** Errors come back in the player's language; English unless told otherwise. */
-export async function joinQuiz(code: string, rawName: unknown, lang: UiLang = "en"): Promise<JoinResult> {
+/**
+ * Joins a game: as a guest, or - given `studentId`, which the caller must have
+ * taken from the session - as that student.
+ *
+ * A student is one player per game. Joining again (another phone, a cleared
+ * browser) carries on as the same player with the score so far, and the phone
+ * they left stops being able to answer.
+ *
+ * Errors come back in the player's language; English unless told otherwise.
+ */
+export async function joinQuiz(
+  code: string,
+  rawName: unknown,
+  lang: UiLang = "en",
+  studentId: string | null = null
+): Promise<JoinResult> {
   const t = liveText[lang];
   const nameTaken = t.errNameTaken;
   const name = typeof rawName === "string" ? cleanName(rawName) : "";
@@ -228,7 +255,7 @@ export async function joinQuiz(code: string, rawName: unknown, lang: UiLang = "e
   const db = liveDb();
   // The game, how full it is, and whether the name is free - one request.
   const latest = `(SELECT id FROM LiveQuiz WHERE code = ? ORDER BY createdAt DESC LIMIT 1)`;
-  const [quizRes, countRes, takenRes] = await db.batch(
+  const [quizRes, countRes, takenRes, mineRes, accountRes] = await db.batch(
     [
       { sql: QUIZ_BY_CODE, args: [code] },
       {
@@ -239,6 +266,12 @@ export async function joinQuiz(code: string, rawName: unknown, lang: UiLang = "e
         sql: `SELECT 1 FROM LiveParticipant WHERE nameKey = ? AND quizId = ${latest}`,
         args: [nameKey, code],
       },
+      // Nobody, for a guest: nothing equals NULL.
+      {
+        sql: `SELECT id, name, removed FROM LiveParticipant WHERE studentId = ? AND quizId = ${latest}`,
+        args: [studentId, code],
+      },
+      { sql: `SELECT suspendedAt FROM User WHERE id = ?`, args: [studentId] },
     ],
     "read"
   );
@@ -248,6 +281,27 @@ export async function joinQuiz(code: string, rawName: unknown, lang: UiLang = "e
   // Joining late is allowed - the player starts from the next question -
   // because in a hall of a hundred someone always arrives after the start.
   if (quiz.status === "FINISHED") return { ok: false, status: 410, error: t.errFinished };
+
+  if (accountRes.rows[0]?.suspendedAt) return { ok: false, status: 403, error: suspendedError(lang) };
+
+  const mine = mineRes.rows[0];
+  if (mine) {
+    if (Number(mine.removed) === 1) return { ok: false, status: 403, error: t.errRemoved };
+    const token = randomBytes(24).toString("base64url");
+    const participantId = String(mine.id);
+    const [, answersRes] = await db.batch(
+      [
+        { sql: `UPDATE LiveParticipant SET tokenHash = ? WHERE id = ?`, args: [hashToken(token), participantId] },
+        { sql: `SELECT questionIndex, choiceId FROM LiveAnswer WHERE participantId = ?`, args: [participantId] },
+      ],
+      "write"
+    );
+    const answers = Object.fromEntries(
+      answersRes.rows.map((r) => [Number(r.questionIndex), String(r.choiceId)])
+    );
+    return { ok: true, quizId: quiz.id, participantId, token, name: String(mine.name), answers };
+  }
+
   // A removed name is refused with the same words as a taken one: telling
   // someone the host removed that exact name only invites a variation of it.
   if (takenRes.rows.length > 0) return { ok: false, status: 409, error: nameTaken };
@@ -259,17 +313,20 @@ export async function joinQuiz(code: string, rawName: unknown, lang: UiLang = "e
   const participantId = randomUUID();
   try {
     await db.execute({
-      sql: `INSERT INTO LiveParticipant (id, quizId, name, nameKey, tokenHash, score, removed, joinedAt)
-            VALUES (?, ?, ?, ?, ?, 0, 0, ?)`,
-      args: [participantId, quiz.id, name, nameKey, hashToken(token), isoNow()],
+      sql: `INSERT INTO LiveParticipant (id, quizId, name, nameKey, studentId, tokenHash, score, removed, joinedAt)
+            VALUES (?, ?, ?, ?, ?, ?, 0, 0, ?)`,
+      args: [participantId, quiz.id, name, nameKey, studentId, hashToken(token), isoNow()],
     });
   } catch (e) {
     // Two people typing the same name in the same second: the unique index
     // decides, and the second is told the same thing as above.
-    if (isUniqueViolation(e)) return { ok: false, status: 409, error: nameTaken };
-    throw e;
+    if (!isUniqueViolation(e)) throw e;
+    // The same student on two phones in the same second: the first is in, so
+    // this one carries on as that player.
+    if (studentId && /studentId/.test((e as Error).message)) return joinQuiz(code, rawName, lang, studentId);
+    return { ok: false, status: 409, error: nameTaken };
   }
-  return { ok: true, quizId: quiz.id, participantId, token, name };
+  return { ok: true, quizId: quiz.id, participantId, token, name, answers: {} };
 }
 
 /* ------------------------------- answer ------------------------------- */
@@ -306,6 +363,9 @@ export async function recordAnswer(
 
   const quiz = toQuiz(quizRes.rows[0]);
   const player = playerRes.rows[0];
+  // A token nobody holds: this student has since joined on another phone. 401,
+  // so the phone can say that rather than that the host removed them.
+  if (quiz && !player) return { ok: false, status: 401, error: t.errElsewhere };
   if (!quiz || !player || String(player.quizId) !== quiz.id) {
     return { ok: false, status: 403, error: t.errNotIn };
   }
@@ -367,6 +427,70 @@ export async function recordAnswer(
   return { ok: true };
 }
 
+/* ------------------------------- results ------------------------------ */
+
+/**
+ * Keeps each logged-in player's result on their account. Guests are counted
+ * in the places but have nothing saved.
+ *
+ * Safe to run again: a result already saved is left as it is. That lets the
+ * daily clean-up run it once more on every game it is about to delete, which
+ * catches games the host never closed.
+ */
+export async function saveLiveResults(quizId: string): Promise<void> {
+  const quiz = await prisma.liveQuiz.findUnique({
+    where: { id: quizId },
+    select: { title: true, questionIds: true, currentIndex: true, startsAt: true, finishedAt: true, createdAt: true },
+  });
+  if (!quiz) return;
+  // How many questions opened. Ending the game in a question's get-ready
+  // seconds means that one was never asked.
+  const opened = quiz.startsAt && quiz.startsAt <= (quiz.finishedAt ?? new Date());
+  const asked = Math.min(quiz.currentIndex + (opened ? 1 : 0), (JSON.parse(quiz.questionIds) as string[]).length);
+  if (asked <= 0) return;
+
+  const players = withRanks(
+    await prisma.liveParticipant.findMany({
+      where: { quizId, removed: false },
+      orderBy: [{ score: "desc" }, { joinedAt: "asc" }],
+      select: { id: true, name: true, score: true, studentId: true },
+    })
+  );
+  const studentIds = players.flatMap((p) => p.studentId ?? []);
+  if (studentIds.length === 0) return;
+
+  const [right, accounts] = await Promise.all([
+    prisma.liveAnswer.groupBy({ by: ["participantId"], where: { quizId, correct: true }, _count: { _all: true } }),
+    // An account deleted since the game has nowhere to keep a result.
+    prisma.user.findMany({ where: { id: { in: studentIds } }, select: { id: true } }),
+  ]);
+  const correctOf = new Map(right.map((r) => [r.participantId, r._count._all]));
+  const exists = new Set(accounts.map((a) => a.id));
+  const playedAt = quiz.createdAt.toISOString().replace("Z", "+00:00");
+
+  const inserts = players
+    .filter((p) => p.studentId && exists.has(p.studentId))
+    .map((p) => ({
+      sql: `INSERT OR IGNORE INTO LiveResult
+              (id, studentId, quizId, title, playedAs, score, rank, players, correct, total, playedAt)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      args: [
+        randomUUID(),
+        p.studentId,
+        quizId,
+        quiz.title,
+        p.name,
+        p.score,
+        p.rank,
+        players.length,
+        correctOf.get(p.id) ?? 0,
+        asked,
+        playedAt,
+      ],
+    }));
+  if (inserts.length > 0) await liveDb().batch(inserts, "write");
+}
+
 /* ------------------------------ retention ----------------------------- */
 
 /**
@@ -376,9 +500,25 @@ export async function recordAnswer(
  * Counted from creation, not from finishing, so a game a host never closed -
  * the laptop shut mid-quiz - is cleared on the same schedule instead of being
  * kept forever because it never reached FINISHED.
+ *
+ * Results of players who were logged in are saved first and stay. A game
+ * whose results cannot be saved is left for the next day's run.
  */
 export async function deleteOldLiveQuizzes(): Promise<number> {
   const cutoff = new Date(Date.now() - LIVE_RETENTION_DAYS * 24 * 60 * 60 * 1000);
-  const { count } = await prisma.liveQuiz.deleteMany({ where: { createdAt: { lt: cutoff } } });
+  const withAccounts = await prisma.liveQuiz.findMany({
+    where: { createdAt: { lt: cutoff }, participants: { some: { studentId: { not: null } } } },
+    select: { id: true },
+  });
+  const unsaved: string[] = [];
+  for (const { id } of withAccounts) {
+    await saveLiveResults(id).catch((e) => {
+      console.error("live results not saved:", id, e instanceof Error ? e.message : e);
+      unsaved.push(id);
+    });
+  }
+  const { count } = await prisma.liveQuiz.deleteMany({
+    where: { createdAt: { lt: cutoff }, id: { notIn: unsaved } },
+  });
   return count;
 }

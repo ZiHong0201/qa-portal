@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { CHOICE_STYLES, withRanks } from "@/lib/live";
+import { currentVisibleStudentsWhere } from "@/lib/permissions";
 
 /**
  * Every player against every question: what each person chose, whether it
@@ -31,7 +32,7 @@ export default async function LiveResultsPage({ params }: PageProps<"/admin/live
     prisma.liveParticipant.findMany({
       where: { quizId: id, removed: false },
       orderBy: [{ score: "desc" }, { joinedAt: "asc" }],
-      select: { id: true, name: true, score: true },
+      select: { id: true, name: true, score: true, studentId: true },
     }),
     prisma.liveAnswer.findMany({
       where: { quizId: id, participant: { removed: false } },
@@ -55,6 +56,20 @@ export default async function LiveResultsPage({ params }: PageProps<"/admin/live
       },
     }),
   ]);
+
+  // Whose account each logged-in player is - by name only for students this
+  // teacher may see. Another centre's student shows as "Student account".
+  const accountIds = players.flatMap((p) => p.studentId ?? []);
+  const accountName = new Map(
+    accountIds.length === 0
+      ? []
+      : (
+          await prisma.user.findMany({
+            where: { AND: [{ id: { in: accountIds } }, await currentVisibleStudentsWhere()] },
+            select: { id: true, name: true },
+          })
+        ).map((u) => [u.id, u.name])
+  );
 
   // In play order, which is the order of the stored ids - not the database's.
   const byId = new Map(questions.map((q) => [q.id, q]));
@@ -141,6 +156,20 @@ export default async function LiveResultsPage({ params }: PageProps<"/admin/live
                   </td>
                   <td className="sticky left-8 max-w-[12rem] truncate bg-white px-3 py-1.5 font-medium">
                     {p.name}
+                    <span className="block truncate text-xs font-normal text-gray-400">
+                      {!p.studentId ? (
+                        "Guest"
+                      ) : accountName.has(p.studentId) ? (
+                        <Link
+                          href={`/admin/students/${p.studentId}`}
+                          className="text-sky-700 hover:underline"
+                        >
+                          {accountName.get(p.studentId)}
+                        </Link>
+                      ) : (
+                        "Student account"
+                      )}
+                    </span>
                   </td>
                   <td className="px-3 py-1.5 text-right font-semibold tabular-nums">
                     {p.score.toLocaleString()}

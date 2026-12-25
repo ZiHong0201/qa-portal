@@ -67,6 +67,14 @@ export function LinkIcon({ href, size = 18 }: { href: string; size?: number }) {
           <path d="M9.5 13v.5M14.5 13v.5M10 16.5h4" />
         </svg>
       );
+    case "/dashboard/live":
+    case "/admin/live":
+      return (
+        <svg {...common}>
+          {/* a lightning bolt: the quiz answered against the clock */}
+          <path d="M13 3 5 13.5h6L10 21l9-11h-6.5z" />
+        </svg>
+      );
     case "/dashboard/simulations":
     case "/admin/simulations":
       return (

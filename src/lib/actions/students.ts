@@ -225,6 +225,7 @@ export async function deleteStudent(studentId: string) {
     // Check-ins block the delete otherwise: their foreign key restricts.
     prisma.checkIn.deleteMany({ where: { studentId } }),
     prisma.studentSubject.deleteMany({ where: { studentId } }),
+    prisma.liveResult.deleteMany({ where: { studentId } }),
     // Their feedback is kept: the database unlinks it from the account.
     prisma.user.delete({ where: { id: studentId } }),
   ]);

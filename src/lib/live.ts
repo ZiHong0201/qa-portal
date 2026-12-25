@@ -36,10 +36,10 @@ export const ALL_ANSWERED_GRACE_MS = 3_000;
 export const NAME_MAX_LENGTH = 20;
 
 /**
- * Days a finished game is kept before it is deleted, players and all. The
- * players are members of the public who typed a name to join a game in a
- * hall; there is no reason to hold that for longer than it takes to look back
- * at the results.
+ * Days a finished game is kept before it is deleted, players and all. Guests
+ * are members of the public who typed a name to join a game in a hall; there
+ * is no reason to hold that for longer than it takes to look back at the
+ * results. Students who joined logged in keep their own result (LiveResult).
  */
 export const LIVE_RETENTION_DAYS = 30;
 export const MAX_PLAYERS = 200;
