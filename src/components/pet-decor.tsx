@@ -2,24 +2,31 @@
 
 import { PetArt, type PetExpression } from "@/components/pet-art";
 import { usePetLook } from "@/components/pet-look";
+import type { PetLook } from "@/lib/study-pet";
 
 /**
  * The student's pet cheering, for finishing a set and for first place on the
  * board. Always happy here, whatever its mood on the pet page - this is a
  * celebration.
+ *
+ * It is the viewer's own pet unless `look` says whose to draw: first place on
+ * the board belongs to whoever is there, not to whoever is looking.
  */
 export function CelebratingPet({
+  look: given,
   className,
   // The default matches the inline banners; the completion overlay passes a
   // bigger pair so the pet is the centrepiece there.
   size = "h-16 w-16",
   sparkleSize = "text-base",
 }: {
+  look?: PetLook;
   className?: string;
   size?: string;
   sparkleSize?: string;
 }) {
-  const look = usePetLook();
+  const own = usePetLook();
+  const look = given ?? own;
   return (
     <div className={`relative inline-block ${className ?? ""}`}>
       {[

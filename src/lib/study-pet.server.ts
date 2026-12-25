@@ -7,7 +7,9 @@ import {
   HUNGER_BLOCK_MINUTES,
   HUNGER_FULL_MINUTES,
   feed,
+  shownLookOf,
   toMinutes,
+  type PetLook,
   type PetRow,
 } from "@/lib/study-pet";
 
@@ -110,6 +112,39 @@ export async function getPetRow(studentId: string): Promise<StoredPet | null> {
     }),
   ]);
   return row && { ...row, inUse: inUse.map((p) => p.item), collected };
+}
+
+/**
+ * The pet each of these students has on show, by student id. Anyone who has
+ * not picked an egg yet is left out.
+ */
+export async function getShownLooks(studentIds: string[]): Promise<Map<string, PetLook>> {
+  if (studentIds.length === 0) return new Map();
+  const [rows, inUse, collected] = await Promise.all([
+    prisma.studyPet.findMany({
+      where: { ownerId: { in: studentIds } },
+      select: { ...PET_ROW_SELECT, ownerId: true },
+    }),
+    prisma.petPurchase.findMany({
+      where: { studentId: { in: studentIds }, keptItem: { not: null }, inUse: true },
+      select: { studentId: true, item: true },
+    }),
+    prisma.collectedPet.findMany({
+      where: { ownerId: { in: studentIds } },
+      select: { id: true, ownerId: true, species: true, rare: true },
+    }),
+  ]);
+  const today = dayKey();
+  const looks = new Map<string, PetLook>();
+  for (const row of rows) {
+    const look = shownLookOf(
+      { ...row, inUse: inUse.filter((p) => p.studentId === row.ownerId).map((p) => p.item) },
+      collected.find((c) => c.id === row.shownId && c.ownerId === row.ownerId) ?? null,
+      today
+    );
+    if (look) looks.set(row.ownerId, look);
+  }
+  return looks;
 }
 
 /** A fresh egg's rarity, rolled once when the row is first created. */

@@ -11,6 +11,7 @@ import {
 } from "@/lib/leaderboard";
 import { weekStartKey } from "@/lib/check-in";
 import { CelebratingPet } from "@/components/pet-decor";
+import { getShownLooks } from "@/lib/study-pet.server";
 import { isStaff, visibleCentreIds } from "@/lib/permissions";
 import { centresWithin, getCentres } from "@/lib/centres";
 import { getUiLang } from "@/lib/i18n.server";
@@ -235,6 +236,8 @@ export default async function LeaderboardPage({
   // Filter by rank, not by position, so students tied for 10th all stay on
   // the board rather than one of them being cut off arbitrarily.
   const top10 = ranked.filter((s) => s.rank <= 10);
+  // First place shows its owner's pet, so everyone tied there needs theirs read.
+  const winnerPets = await getShownLooks(top10.filter((s) => s.rank === 1).map((s) => s.id));
   const me = ranked.find((s) => s.id === userId);
   const meInTop10 = !!me && me.rank <= 10;
   const tenth = top10[top10.length - 1];
@@ -341,6 +344,7 @@ export default async function LeaderboardPage({
         <ol className="flex flex-col gap-2">
           {top10.map((student) => {
             const isMe = student.id === userId;
+            const winnerPet = winnerPets.get(student.id);
             return (
               <li
                 key={student.id}
@@ -368,9 +372,9 @@ export default async function LeaderboardPage({
 
                 {/* Wrapper carries the responsive visibility: CelebratingPet sets
                     its own display class, which would otherwise win over ours. */}
-                {student.rank === 1 && (
+                {winnerPet && (
                   <div className="hidden shrink-0 sm:block">
-                    <CelebratingPet />
+                    <CelebratingPet look={winnerPet} />
                   </div>
                 )}
 
