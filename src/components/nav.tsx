@@ -15,6 +15,7 @@ import { currentVisibleStudentsWhere, isSuperAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { ReplyChip } from "@/components/feedback-reply-badge";
 import { MarkedChip } from "@/components/marked-badge";
+import { NewSetsChip } from "@/components/new-sets-badge";
 import { viewerBase } from "@/lib/front-door.server";
 import { getTheme } from "@/lib/theme.server";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -94,6 +95,8 @@ export async function Nav() {
   let newMarks = 0;
   // Feedback the teacher has replied to since the student last looked: the 💬 chip.
   let newReplies = 0;
+  // Sets released since the student last looked: the 📚 chip.
+  let newSets = 0;
   // A student's pages in their three menus; null for staff and parents,
   // who keep the plain row of links.
   let groups: StudentNavGroup[] | null = null;
@@ -130,6 +133,7 @@ export async function Nav() {
     streak = nav.checkInStreak;
     newMarks = nav.newMarks;
     newReplies = nav.newReplies;
+    newSets = nav.newSets;
     brand = await brandForCentreId(nav.centreId);
     groups = studentNavGroups(t, base, nav);
     tour = hasIntroTour(brand);
@@ -214,7 +218,9 @@ export async function Nav() {
 
         <Link
           href={isStaff ? "/admin" : isParent ? "/parent" : `${base}/dashboard`}
-          className="shrink-0 leading-tight font-semibold whitespace-nowrap text-sky-950"
+          // On a student's phone this holds the space, so the bar stays put when a
+          // chip goes from under the student's eyes.
+          className={`shrink-0 leading-tight font-semibold whitespace-nowrap text-sky-950 ${groups ? "mr-auto md:mr-0" : ""}`}
         >
           {brand.name}
           <br />
@@ -226,20 +232,29 @@ export async function Nav() {
         {/* Phone, students: the Day / Night switch, so the bar stays one tidy
           row. Their points are on the home wallet card and the account sheet. */}
         {groups && newMarks > 0 && (
-          <MarkedChip count={newMarks} href={`${base}/dashboard/marked`} className="ml-auto md:hidden" />
+          <MarkedChip count={newMarks} href={`${base}/dashboard/marked`} className="md:hidden" />
         )}
         {groups && newReplies > 0 && (
           <ReplyChip
             count={newReplies}
             href={`${base}/dashboard/feedback`}
             brand={brand.key}
-            className={`md:hidden ${newMarks > 0 ? "" : "ml-auto"}`}
+            className="md:hidden"
+          />
+        )}
+        {/* A narrow phone has room for one chip, and news of their own work comes
+          first; the home page banner still tells them about new sets. */}
+        {groups && newSets > 0 && newMarks === 0 && newReplies === 0 && (
+          <NewSetsChip
+            count={newSets}
+            href={`${base}/dashboard/sets/new`}
+            className="md:hidden"
           />
         )}
         {balance !== null && (
           <ThemeToggle
             initial={theme}
-            className={`md:hidden ${groups && (newMarks > 0 || newReplies > 0) ? "" : "ml-auto"}`}
+            className={`md:hidden ${groups ? "" : "ml-auto"}`}
           />
         )}
         {/* Phone: the language switch sits at the right end of the bar. */}
@@ -264,6 +279,7 @@ export async function Nav() {
               <StudentMenus homeHref={`${base}/dashboard`} groups={groups} />
             </div>
             <div className="ml-auto hidden items-center gap-2 md:flex">
+              <NewSetsChip count={newSets} href={`${base}/dashboard/sets/new`} />
               <MarkedChip count={newMarks} href={`${base}/dashboard/marked`} />
               <ReplyChip count={newReplies} href={`${base}/dashboard/feedback`} brand={brand.key} />
               <StreakChip days={streak} />

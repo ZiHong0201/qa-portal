@@ -4,6 +4,8 @@ import { prisma } from "@/lib/prisma";
 import { themeFor } from "@/components/subject-art";
 import { getUiLang } from "@/lib/i18n.server";
 import { setsText } from "@/lib/text/sets";
+import { newSetsText } from "@/lib/text/new-sets";
+import { newSetsSince } from "@/lib/new-sets";
 import { viewerBase } from "@/lib/front-door.server";
 import { parseExamPaper, type ExamPaper } from "@/lib/exam-paper";
 import { PressFeedback } from "@/components/press-feedback";
@@ -31,6 +33,8 @@ type Row = {
   total: number;
   got: number;
   totalMarks: number;
+  /** Released lately: tagged New until they start it. */
+  isNew: boolean;
 };
 
 function paperKey(paper: ExamPaper | null): PaperKey {
@@ -52,7 +56,10 @@ export default async function StudentSetsPage({
   const session = await auth();
   const base = await viewerBase();
   const userId = session!.user.id;
-  const t = setsText[await getUiLang()];
+  const lang = await getUiLang();
+  const t = setsText[lang];
+  const newTag = newSetsText[lang].newTag;
+  const newSince = newSetsSince(new Date());
 
   const student = await prisma.user.findUnique({
     where: { id: userId },
@@ -82,6 +89,7 @@ export default async function StudentSetsPage({
       subject: true,
       paper: true,
       isReleased: true,
+      releasedAt: true,
       questions: {
         where: { isActive: true },
         select: {
@@ -112,6 +120,7 @@ export default async function StudentSetsPage({
       total,
       got: set.questions.reduce((sum, q) => sum + (q.submissions[0]?.pointsAwarded ?? 0), 0),
       totalMarks: set.questions.reduce((sum, q) => sum + q.points, 0),
+      isNew: state === "new" && total > 0 && !!set.releasedAt && set.releasedAt > newSince,
     };
   });
 
@@ -295,7 +304,7 @@ export default async function StudentSetsPage({
       )}
       <ul className="flex flex-col gap-2">
         {sortRows(list).map((r) => (
-          <SetRow key={r.id} row={r} base={base} t={t} bar={themeFor(subject).bar} />
+          <SetRow key={r.id} row={r} base={base} t={t} newTag={newTag} bar={themeFor(subject).bar} />
         ))}
       </ul>
       {list.length === 0 && (
@@ -333,11 +342,13 @@ function SetRow({
   row: r,
   base,
   t,
+  newTag,
   bar,
 }: {
   row: Row;
   base: string;
   t: (typeof setsText)["en"];
+  newTag: string;
   bar: string;
 }) {
   if (r.state === "soon") {
@@ -355,7 +366,9 @@ function SetRow({
       ? { text: `${r.got}/${r.totalMarks}`, cls: "bg-green-100 text-green-700" }
       : r.state === "progress"
         ? { text: `${r.answered}/${r.total}`, cls: "bg-sky-100 text-sky-800" }
-        : { text: t.startBadge, cls: "bg-gray-100 text-gray-600" };
+        : r.isNew
+          ? { text: newTag, cls: "bg-emerald-600 text-white" }
+          : { text: t.startBadge, cls: "bg-gray-100 text-gray-600" };
   return (
     <li>
       <Link

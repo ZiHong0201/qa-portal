@@ -133,6 +133,11 @@ model User {
   // staff page sends them to /account to do so. A reset link clears it too.
   mustChangePassword Boolean @default(false)
 
+  // Students only - when they last opened their new sets page. Sets released
+  // since then are what the badge on their bar counts; null means never, and
+  // counts from when the account was made.
+  setsSeenAt DateTime?
+
   // The portal owner's own account: an ADMIN that can do everything any admin
   // can, in every centre, but that the centres' own staff never see - not in
   // the staff list, not by id, not as the name on something it did - and so
@@ -464,6 +469,9 @@ model QuestionSet {
   // it or answer its questions until a teacher releases it. Sets made before
   // this column existed count as released; new sets start unreleased.
   isReleased    Boolean  @default(true)
+  // When a teacher last released it, which is what tells students there is
+  // something new. Null for sets released before this was kept.
+  releasedAt    DateTime?
   // Where the set sits among its subject's sets, lowest first. Teachers
   // arrange it with the up/down buttons in /admin/sets; students' lists
   // follow it. Ties (e.g. a set a script created with the default) fall

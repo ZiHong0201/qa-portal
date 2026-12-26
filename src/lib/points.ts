@@ -94,6 +94,8 @@ type BalanceRow = {
   newMarks?: number | bigint | null;
   // Feedback the teacher has answered since the student last looked.
   newReplies?: number | bigint | null;
+  // Sets released for them since they last looked, not started yet.
+  newSets?: number | bigint | null;
 };
 
 const n = (v: number | bigint | null | undefined) => Number(v ?? 0);
@@ -145,6 +147,14 @@ async function balanceRow(
         WHERE studentId = ${studentId} AND markUnseen = 1) AS newMarks,
       (SELECT COUNT(*) FROM Feedback
         WHERE studentId = ${studentId} AND replyUnseen = 1) AS newReplies,
+      (SELECT COUNT(*) FROM QuestionSet s JOIN User u ON u.id = ${studentId}
+        WHERE s.isActive = 1 AND s.isReleased = 1
+          AND julianday(s.releasedAt) > julianday(COALESCE(u.setsSeenAt, u.createdAt))
+          AND EXISTS (SELECT 1 FROM QuestionSetGrade g WHERE g.questionSetId = s.id AND g.grade = u.grade)
+          AND EXISTS (SELECT 1 FROM StudentSubject j WHERE j.studentId = u.id AND j.subject = s.subject)
+          AND EXISTS (SELECT 1 FROM Question q WHERE q.questionSetId = s.id AND q.isActive = 1)
+          AND NOT EXISTS (SELECT 1 FROM Question q JOIN Submission a ON a.questionId = q.id
+            WHERE q.questionSetId = s.id AND a.studentId = u.id)) AS newSets,
       p.element AS petElement,
       p.species AS petSpecies,
       p.evolvedAt AS petEvolvedAt,
@@ -282,6 +292,8 @@ export const getStudentNav = cache(
     newMarks: number;
     /** Feedback the teacher has replied to that the student has not opened yet. */
     newReplies: number;
+    /** Sets released for the student since they last looked, not started yet. */
+    newSets: number;
   }> => {
     const row = await balanceRow(studentId);
     const pet = petOf(row);
@@ -292,6 +304,7 @@ export const getStudentNav = cache(
       checkInStreak: liveStreak(row.lastCheckIn),
       newMarks: n(row.newMarks),
       newReplies: n(row.newReplies),
+      newSets: n(row.newSets),
       pet: pet.look,
       petNews: pet.news,
       // Open unless an admin closed it, as isFeedbackEnabled reads it.

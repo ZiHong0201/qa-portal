@@ -22,6 +22,7 @@ import { getStudentTimetable } from "@/lib/timetable.server";
 import { formatTime, upcomingOrder, WEEKDAYS_SHORT, type TimetableSlot } from "@/lib/timetable";
 import type { UiLang } from "@/lib/i18n";
 import { markedText } from "@/lib/text/marked";
+import { newSetsText } from "@/lib/text/new-sets";
 import { feedbackTextFor } from "@/lib/text/feedback";
 import { brandForCentreId } from "@/lib/brand.server";
 import { PetArt } from "@/components/pet-art";
@@ -78,6 +79,7 @@ export default async function DashboardPage() {
   // Above everything, the wallet included: the one thing on this page that
   // is about work the student already handed in.
   const marked = nav.newMarks > 0 && <MarkedBanner count={nav.newMarks} base={base} lang={lang} />;
+  const newSets = nav.newSets > 0 && <NewSetsBanner count={nav.newSets} base={base} lang={lang} />;
   const petNews = nav.petNews && <PetBanner news={nav.petNews} base={base} />;
   const subjectNames = (student?.subjects.map((s) => s.subject) ?? []).sort();
 
@@ -184,6 +186,7 @@ export default async function DashboardPage() {
       <PhoneGreeting state={checkIn} greeting={t.welcomeBack(firstName)} />
 
       {marked}
+      {newSets}
       {petNews}
       {launcher}
 
@@ -316,6 +319,31 @@ function MarkedBanner({ count, base, lang }: { count: number; base: string; lang
         <span className="block text-sm text-red-700">{t.bannerAction}</span>
       </span>
       <span className="shrink-0 text-red-700" aria-hidden="true">
+        →
+      </span>
+    </Link>
+  );
+}
+
+/** "Your teacher has released N new sets", leading to the list of them. */
+function NewSetsBanner({ count, base, lang }: { count: number; base: string; lang: UiLang }) {
+  const t = newSetsText[lang];
+  return (
+    <Link
+      href={`${base}/dashboard/sets/new`}
+      className="flex items-center gap-3 rounded-2xl border-2 border-emerald-300 bg-emerald-50 px-4 py-3 shadow-sm transition-colors hover:bg-emerald-100"
+    >
+      <span className="relative text-2xl" aria-hidden>
+        📚
+        <span className="absolute -top-1 -right-2 inline-flex min-w-[1.25rem] items-center justify-center rounded-full bg-red-600 px-1 text-[11px] leading-5 font-bold text-white">
+          {count > 99 ? "99+" : count}
+        </span>
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block font-bold text-emerald-900">{t.bannerTitle(count)}</span>
+        <span className="block text-sm text-emerald-800">{t.bannerAction}</span>
+      </span>
+      <span className="shrink-0 text-emerald-800" aria-hidden="true">
         →
       </span>
     </Link>

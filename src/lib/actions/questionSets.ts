@@ -167,7 +167,15 @@ export async function toggleQuestionSetActive(setId: string, isActive: boolean) 
 export async function toggleQuestionSetReleased(setId: string, isReleased: boolean) {
   const { session, set } = await requireSetAccess(setId);
   if (!set) return;
-  await prisma.questionSet.update({ where: { id: setId }, data: { isReleased } });
+  await prisma.questionSet.update({
+    where: { id: setId },
+    data: {
+      isReleased,
+      // Tells the set's students about it (getStudentNav counts from this).
+      // Only on a real release: a second click does not announce it again.
+      ...(isReleased && !set.isReleased && { releasedAt: new Date() }),
+    },
+  });
   await logActivity(
     session,
     isReleased ? "set.release" : "set.unrelease",
