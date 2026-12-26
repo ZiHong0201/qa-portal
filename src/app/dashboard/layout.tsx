@@ -6,6 +6,7 @@ import { auth } from "@/auth";
 import { Nav } from "@/components/nav";
 import { PetCompanion } from "@/components/pet-companion";
 import { InstallBanner } from "@/components/pwa";
+import { PushSync } from "@/components/push-notices";
 import { QuestionHintProvider } from "@/components/question-hint-context";
 import { AnnouncementBar } from "@/components/announcement-bar";
 import { PopupAds } from "@/components/popup-ads";
@@ -94,6 +95,7 @@ export default async function DashboardLayout({
               {children}
             </div>
             <PetCompanion />
+            {session && isStudent && <PushSync userId={session.user.id} />}
             {/* The walk through the home page, for students of a centre that has it. */}
             {session && nav && hasIntroTour(await brandForCentreId(nav.centreId)) && (
               <IntroTour userId={session.user.id} homePath={`${await viewerBase()}/dashboard`} />

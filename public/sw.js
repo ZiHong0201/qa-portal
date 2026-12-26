@@ -87,3 +87,43 @@ self.addEventListener("fetch", (event) => {
     );
   }
 });
+
+// A pop-up from the portal: a new set is out. What it says is written by
+// src/lib/push.server.ts.
+self.addEventListener("push", (event) => {
+  let message = {};
+  try {
+    message = event.data?.json() ?? {};
+  } catch {
+    // Something must still be shown: browsers withdraw push from a site that
+    // receives one and stays silent.
+  }
+  event.waitUntil(showNewSets(message));
+});
+
+// One pop-up, kept up to date, however many sets go out together. Those that
+// follow within minutes change it without a sound; one that comes later, with
+// the last still unread, alerts again.
+const QUIET_MS = 10 * 60 * 1000;
+
+async function showNewSets(message) {
+  const tag = "new-sets";
+  const [unread] = await self.registration.getNotifications({ tag }).catch(() => []);
+  const at = Date.now();
+  await self.registration.showNotification(message.title || "New set released", {
+    body: message.body || "",
+    icon: message.icon || "/icons/icon-192.png",
+    tag,
+    renotify: !!unread && at - (unread.data?.at ?? 0) > QUIET_MS,
+    data: { url: message.url || "/dashboard/sets/new", at },
+  });
+}
+
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  const url = new URL(event.notification.data?.url || "/", self.location.origin);
+  if (url.origin !== self.location.origin) return;
+  // A window of its own rather than taking over an open one, where the
+  // student may be halfway through an answer.
+  event.waitUntil(self.clients.openWindow(url.href));
+});

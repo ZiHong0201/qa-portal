@@ -25,6 +25,7 @@ import { markedText } from "@/lib/text/marked";
 import { newSetsText } from "@/lib/text/new-sets";
 import { feedbackTextFor } from "@/lib/text/feedback";
 import { brandForCentreId } from "@/lib/brand.server";
+import { PushBanner } from "@/components/push-notices";
 import { PetArt } from "@/components/pet-art";
 import { petText } from "@/lib/text/pet";
 import { DEFAULT_LOOK } from "@/lib/study-pet";
@@ -187,6 +188,7 @@ export default async function DashboardPage() {
 
       {marked}
       {newSets}
+      <PushBanner />
       {petNews}
       {launcher}
 

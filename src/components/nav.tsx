@@ -97,6 +97,8 @@ export async function Nav() {
   let newReplies = 0;
   // Sets released since the student last looked: the 📚 chip.
   let newSets = 0;
+  // Sets the student has still to finish: the number on the My Sets icon.
+  let unfinishedSets = 0;
   // A student's pages in their three menus; null for staff and parents,
   // who keep the plain row of links.
   let groups: StudentNavGroup[] | null = null;
@@ -134,6 +136,7 @@ export async function Nav() {
     newMarks = nav.newMarks;
     newReplies = nav.newReplies;
     newSets = nav.newSets;
+    unfinishedSets = nav.unfinishedSets;
     brand = await brandForCentreId(nav.centreId);
     groups = studentNavGroups(t, base, nav);
     tour = hasIntroTour(brand);
@@ -307,7 +310,13 @@ export async function Nav() {
             <StudentBottomTabs
               tabs={[
                 { href: `${base}/dashboard`, page: "/dashboard", label: t.home },
-                { href: `${base}/dashboard/sets`, page: "/dashboard/sets", label: t.mySets },
+                {
+                  href: `${base}/dashboard/sets`,
+                  page: "/dashboard/sets",
+                  label: t.mySets,
+                  badge: unfinishedSets,
+                  badgeLabel: t.unfinishedSets(unfinishedSets),
+                },
                 { href: `${base}/dashboard/bots`, page: "/dashboard/bots", label: t.quizBots },
                 { href: `${base}/dashboard/leaderboard`, page: "/dashboard/leaderboard", label: t.ranking },
                 { href: `${base}/dashboard/pet`, page: "/dashboard/pet", label: t.myPet },

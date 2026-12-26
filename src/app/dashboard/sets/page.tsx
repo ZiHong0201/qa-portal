@@ -8,6 +8,7 @@ import { newSetsText } from "@/lib/text/new-sets";
 import { newSetsSince } from "@/lib/new-sets";
 import { viewerBase } from "@/lib/front-door.server";
 import { parseExamPaper, type ExamPaper } from "@/lib/exam-paper";
+import { PushSwitch } from "@/components/push-notices";
 import { PressFeedback } from "@/components/press-feedback";
 import { PRESSABLE } from "@/lib/pressable";
 
@@ -196,6 +197,7 @@ export default async function StudentSetsPage({
             );
           })}
         </div>
+        <PushSwitch />
       </div>
     );
   }

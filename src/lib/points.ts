@@ -1,6 +1,7 @@
 import { cache } from "react";
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@/generated/prisma/client";
+import { SET_IS_NEW, SET_IS_OPEN } from "@/lib/new-sets.server";
 import { FEEDBACK_ENABLED_KEY } from "@/lib/feedback";
 import { RECORDINGS_ENABLED_KEY, recordingsSwitchedOn } from "@/lib/recordings";
 import { MINIGAME_ENABLED_KEY, minigameSwitchedOn } from "@/lib/minigame";
@@ -94,8 +95,9 @@ type BalanceRow = {
   newMarks?: number | bigint | null;
   // Feedback the teacher has answered since the student last looked.
   newReplies?: number | bigint | null;
-  // Sets released for them since they last looked, not started yet.
-  newSets?: number | bigint | null;
+  // Of the sets open to them, "unfinished|new": those with a question still to
+  // answer, and those released since they last looked and not started yet.
+  openSets?: string | null;
 };
 
 const n = (v: number | bigint | null | undefined) => Number(v ?? 0);
@@ -147,14 +149,13 @@ async function balanceRow(
         WHERE studentId = ${studentId} AND markUnseen = 1) AS newMarks,
       (SELECT COUNT(*) FROM Feedback
         WHERE studentId = ${studentId} AND replyUnseen = 1) AS newReplies,
-      (SELECT COUNT(*) FROM QuestionSet s JOIN User u ON u.id = ${studentId}
-        WHERE s.isActive = 1 AND s.isReleased = 1
-          AND julianday(s.releasedAt) > julianday(COALESCE(u.setsSeenAt, u.createdAt))
-          AND EXISTS (SELECT 1 FROM QuestionSetGrade g WHERE g.questionSetId = s.id AND g.grade = u.grade)
-          AND EXISTS (SELECT 1 FROM StudentSubject j WHERE j.studentId = u.id AND j.subject = s.subject)
-          AND EXISTS (SELECT 1 FROM Question q WHERE q.questionSetId = s.id AND q.isActive = 1)
-          AND NOT EXISTS (SELECT 1 FROM Question q JOIN Submission a ON a.questionId = q.id
-            WHERE q.questionSetId = s.id AND a.studentId = u.id)) AS newSets,
+      -- One pass over the sets for both counts: a new set is an unfinished one.
+      (SELECT COUNT(*) || '|' || COALESCE(SUM(${SET_IS_NEW}), 0)
+        FROM User u JOIN QuestionSet s ON ${SET_IS_OPEN}
+        WHERE u.id = ${studentId}
+          AND EXISTS (SELECT 1 FROM Question q WHERE q.questionSetId = s.id AND q.isActive = 1
+            AND NOT EXISTS (SELECT 1 FROM Submission a WHERE a.questionId = q.id AND a.studentId = u.id))
+      ) AS openSets,
       p.element AS petElement,
       p.species AS petSpecies,
       p.evolvedAt AS petEvolvedAt,
@@ -294,9 +295,12 @@ export const getStudentNav = cache(
     newReplies: number;
     /** Sets released for the student since they last looked, not started yet. */
     newSets: number;
+    /** Sets open to the student with a question still to answer: the number on My Sets. */
+    unfinishedSets: number;
   }> => {
     const row = await balanceRow(studentId);
     const pet = petOf(row);
+    const [unfinishedSets, newSets] = (row.openSets ?? "0|0").split("|").map(Number);
     return {
       balance: toBalance(row),
       centreId: row.centreId ?? null,
@@ -304,7 +308,8 @@ export const getStudentNav = cache(
       checkInStreak: liveStreak(row.lastCheckIn),
       newMarks: n(row.newMarks),
       newReplies: n(row.newReplies),
-      newSets: n(row.newSets),
+      newSets,
+      unfinishedSets,
       pet: pet.look,
       petNews: pet.news,
       // Open unless an admin closed it, as isFeedbackEnabled reads it.

@@ -199,6 +199,9 @@ model User {
   minigamePlays MinigamePlay[]    @relation("StudentMinigamePlays")
   liveResults   LiveResult[]      @relation("StudentLiveResults")
 
+  // Students only - the phones and browsers that get their pop-ups.
+  pushSubscriptions PushSubscription[] @relation("UserPushSubscriptions")
+
   // Parents only - the students they see at /parent.
   children ParentChild[] @relation("ParentChildren")
   // Students only - their parents' accounts.
@@ -1687,6 +1690,27 @@ enum FeedbackStatus {
   SEEN
   TRYING // "Will try"
   DONE
+}
+
+// A phone or browser that shows a student a pop-up when a set is released (see
+// lib/push.server.ts). One row per device, moved to whichever student last
+// used the portal on it. endpoint, p256dh and auth are what the browser hands
+// over: where to send, and the keys only that browser can read it with.
+model PushSubscription {
+  id String @id @default(cuid())
+
+  user   User   @relation("UserPushSubscriptions", fields: [userId], references: [id], onDelete: Cascade)
+  userId String
+
+  endpoint String @unique
+  p256dh   String
+  auth     String
+  // The language to write in, as picked on that device: "en" or "zh".
+  lang     String @default("en")
+
+  createdAt DateTime @default(now())
+
+  @@index([userId])
 }
 
 // Portal-wide switches an admin flips, one value per key. "feedbackEnabled"

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { LinkIcon } from "@/components/nav-drawer";
+import { CountBadge, LinkIcon } from "@/components/nav-drawer";
 import { useUiLang } from "@/components/ui-language";
 import { shellText } from "@/lib/text/shell";
 import { tourText } from "@/lib/text/tour";
@@ -23,11 +23,31 @@ const TONES: Record<NavTone, string> = {
 };
 
 /** A page's icon on its coloured square, as the menus and the home grid draw it. */
-export function NavTileIcon({ item, size = "md" }: { item: Pick<StudentNavItem, "page" | "tone">; size?: "md" | "lg" }) {
+export function NavTileIcon({
+  item,
+  size = "md",
+}: {
+  item: Pick<StudentNavItem, "page" | "tone" | "badge" | "badgeLabel">;
+  size?: "md" | "lg";
+}) {
   const box = size === "lg" ? "h-12 w-12 rounded-2xl" : "h-10 w-10 rounded-xl";
   return (
-    <span className={`flex shrink-0 items-center justify-center ${box} ${TONES[item.tone]}`}>
+    <span className={`relative flex shrink-0 items-center justify-center ${box} ${TONES[item.tone]}`}>
       <LinkIcon href={item.page} size={size === "lg" ? 24 : 20} />
+      <IconBadge count={item.badge} label={item.badgeLabel} className="-top-1.5 -right-1.5" />
+    </span>
+  );
+}
+
+/** The number in a red circle on the corner of an icon; the icon's box is `relative`. */
+function IconBadge({ count = 0, label, className }: { count?: number; label?: string; className: string }) {
+  if (count <= 0) return null;
+  return (
+    <span className={`absolute flex ${className}`}>
+      <span aria-hidden className="flex">
+        <CountBadge count={count} className="ring-2 ring-white" />
+      </span>
+      <span className="sr-only">{label}</span>
     </span>
   );
 }
@@ -207,6 +227,7 @@ export function StudentMenus({
       {groups.filter((g) => g.key !== "me").map((group) => {
         const isOpen = open === group.key;
         const active = group.items.some((i) => isCurrentPage(pathname, i.href, i.page));
+        const badged = group.items.find((i) => !!i.badge);
         if (group.key === "pet") {
           return (
             <Link key={group.key} href={group.items[0].href} className={tab(active)} aria-current={active ? "page" : undefined}>
@@ -225,6 +246,11 @@ export function StudentMenus({
               className={tab(active, isOpen)}
             >
               {group.label}
+              {badged && (
+                <span title={badged.badgeLabel} className="flex">
+                  <CountBadge count={badged.badge!} />
+                </span>
+              )}
               <svg
                 viewBox="0 0 24 24"
                 width={14}
@@ -267,11 +293,13 @@ export function StreakChip({ days }: { days: number }) {
   );
 }
 
+type BottomTab = { href: string; page: string; label: string; badge?: number; badgeLabel?: string };
+
 /**
  * Phone: the five most-used pages as tabs along the bottom, in reach of a
  * thumb. Everything else is on the home page's tile grid and in the menu.
  */
-export function StudentBottomTabs({ tabs }: { tabs: { href: string; page: string; label: string }[] }) {
+export function StudentBottomTabs({ tabs }: { tabs: BottomTab[] }) {
   const pathname = usePathname();
   return (
     <nav
@@ -294,8 +322,9 @@ export function StudentBottomTabs({ tabs }: { tabs: { href: string; page: string
                 active ? "text-sky-700" : "text-slate-500"
               }`}
             >
-              <span className={`rounded-full px-3 py-0.5 ${active ? "bg-sky-100" : ""}`}>
+              <span className={`relative rounded-full px-3 py-0.5 ${active ? "bg-sky-100" : ""}`}>
                 <LinkIcon href={tab.page} size={22} />
+                <IconBadge count={tab.badge} label={tab.badgeLabel} className="-top-1 left-7" />
               </span>
               <span className="max-w-full truncate px-1">{tab.label}</span>
             </Link>

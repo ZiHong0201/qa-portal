@@ -18,6 +18,10 @@ export type StudentNavItem = {
   /** One short line under the label in the desktop menu. */
   hint: string;
   tone: NavTone;
+  /** A red circle with this number on the icon; none at 0. */
+  badge?: number;
+  /** The badge in words, for a screen reader. */
+  badgeLabel?: string;
 };
 
 export type StudentNavGroup = { key: "learn" | "rewards" | "pet" | "me"; label: string; items: StudentNavItem[] };
@@ -25,7 +29,7 @@ export type StudentNavGroup = { key: "learn" | "rewards" | "pet" | "me"; label: 
 export function studentNavGroups(
   t: ShellText,
   base: string,
-  flags: { feedbackEnabled: boolean; recordingsEnabled: boolean; minigameEnabled: boolean }
+  flags: { feedbackEnabled: boolean; recordingsEnabled: boolean; minigameEnabled: boolean; unfinishedSets: number }
 ): StudentNavGroup[] {
   const item = (page: string, label: string, hint: string, tone: NavTone): StudentNavItem => ({
     href: `${base}${page}`,
@@ -39,7 +43,11 @@ export function studentNavGroups(
       key: "learn",
       label: t.learn,
       items: [
-        item("/dashboard/sets", t.mySets, t.hintSets, "learn"),
+        {
+          ...item("/dashboard/sets", t.mySets, t.hintSets, "learn"),
+          badge: flags.unfinishedSets,
+          badgeLabel: t.unfinishedSets(flags.unfinishedSets),
+        },
         item("/dashboard/bots", t.quizBots, t.hintBots, "learn"),
         item("/dashboard/live", t.liveQuizzes, t.hintLive, "compete"),
         item("/dashboard/simulations", t.simulations, t.hintSimulations, "explore"),

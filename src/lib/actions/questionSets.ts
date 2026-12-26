@@ -3,10 +3,12 @@
 import { z } from "zod";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
+import { after } from "next/server";
 import { requireSetAccess, requireStaff, requireSubjectAccess } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { parseExamPaper } from "@/lib/exam-paper";
 import { logActivity } from "@/lib/activity.server";
+import { pushNewSet } from "@/lib/push.server";
 import type { FormState } from "./auth";
 
 
@@ -182,6 +184,8 @@ export async function toggleQuestionSetReleased(setId: string, isReleased: boole
     `${isReleased ? "Released" : "Unreleased"} set "${set.title}" (${set.subject})`,
     setId
   );
+  // The pop-ups go out once the teacher has their page back.
+  if (isReleased && !set.isReleased) after(() => pushNewSet(setId));
   revalidatePath("/admin/sets");
   revalidatePath(`/admin/sets/${setId}`);
 }
