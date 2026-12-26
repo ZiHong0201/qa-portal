@@ -46,9 +46,3 @@ export async function savePushSubscription(subscription: unknown, lang: string):
   }
   return true;
 }
-
-export async function removePushSubscription(endpoint: string): Promise<void> {
-  const userId = await studentId();
-  if (!userId || typeof endpoint !== "string") return;
-  await prisma.pushSubscription.deleteMany({ where: { endpoint, userId } });
-}

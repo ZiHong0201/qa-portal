@@ -6,7 +6,7 @@ import { auth } from "@/auth";
 import { Nav } from "@/components/nav";
 import { PetCompanion } from "@/components/pet-companion";
 import { InstallBanner } from "@/components/pwa";
-import { PushSync } from "@/components/push-notices";
+import { PushBanner, PushSync } from "@/components/push-notices";
 import { QuestionHintProvider } from "@/components/question-hint-context";
 import { AnnouncementBar } from "@/components/announcement-bar";
 import { PopupAds } from "@/components/popup-ads";
@@ -91,6 +91,7 @@ export default async function DashboardLayout({
             <Nav />
             {/* Extra room at the bottom on a phone for a student's tab bar. */}
             <div className={`mx-auto max-w-4xl px-4 py-8 ${isStudent ? "pb-28 md:pb-8" : ""}`}>
+              {isStudent && <PushBanner />}
               <InstallBanner />
               {children}
             </div>

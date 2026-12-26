@@ -1,9 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { useUiLang } from "@/components/ui-language";
 import { pushText } from "@/lib/text/push";
-import { getPushKey, removePushSubscription, savePushSubscription } from "@/lib/actions/push";
+import { getPushKey, savePushSubscription } from "@/lib/actions/push";
 
 // Turning on pop-ups for new sets, on this phone or browser. The browser keeps
 // the real switch (its permission and its subscription); the server only holds
@@ -12,6 +13,7 @@ import { getPushKey, removePushSubscription, savePushSubscription } from "@/lib/
 type PushState = "checking" | "unsupported" | "iphone" | "blocked" | "off" | "on";
 
 const DISMISS_KEY = "push-banner-dismissed";
+const PUT_OFF_MS = 3 * 24 * 60 * 60 * 1000;
 const SYNC_KEY = "push-synced";
 
 function readState(): Exclude<PushState, "checking" | "off" | "on"> | "ask" {
@@ -86,25 +88,7 @@ function usePush() {
     }
   }, [lang]);
 
-  const turnOff = useCallback(async () => {
-    setBusy(true);
-    setFailed(false);
-    try {
-      const subscription = await currentSubscription();
-      if (subscription) {
-        // The browser first: once that is off nothing can arrive, whatever the server holds.
-        await subscription.unsubscribe();
-        await removePushSubscription(subscription.endpoint).catch(() => {});
-      }
-      setState("off");
-    } catch {
-      setFailed(true);
-    } finally {
-      setBusy(false);
-    }
-  }, []);
-
-  return { state, busy, failed, turnOn, turnOff };
+  return { state, busy, failed, turnOn };
 }
 
 /**
@@ -129,92 +113,89 @@ export function PushSync({ userId }: { userId: string }) {
   return null;
 }
 
-/** On the home page of a phone, until they turn pop-ups on or say not now. */
+/** The pages the banner heads: home, My sets and the new sets page - never over a question. */
+const BANNER_PAGES = /\/dashboard(\/sets(\/new)?)?$/;
+
+/**
+ * At the very top of the page, above everything else, until the student turns
+ * pop-ups on. Closing it only puts it off for a few days.
+ */
 export function PushBanner() {
   const t = pushText[useUiLang()];
+  const pathname = usePathname();
   const { state, busy, failed, turnOn } = usePush();
   const [dismissed, setDismissed] = useState(false);
 
   // Off is only known in the browser, after the first check, so this never
   // differs from what the server drew.
-  if (state !== "off" || dismissed || wasDismissed()) return null;
-  if (!window.matchMedia("(pointer: coarse)").matches) return null;
+  if (state !== "off" || dismissed || !BANNER_PAGES.test(pathname) || putOffLately()) return null;
 
   return (
-    <div className="rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3">
-      <div className="flex items-center gap-3">
-        <span aria-hidden className="text-2xl">
-          🔔
-        </span>
-        <p className="min-w-0 flex-1 text-sm font-semibold text-emerald-900">{t.bannerTitle}</p>
+    <section className="relative mb-4 rounded-2xl bg-gradient-to-br from-emerald-600 to-teal-700 p-4 text-white shadow-md">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+        <div className="flex min-w-0 flex-1 items-center gap-3 pr-8 sm:pr-0">
+          <span aria-hidden className="text-3xl">
+            🔔
+          </span>
+          <div className="min-w-0">
+            <h2 className="text-lg leading-tight font-bold">{t.bannerTitle}</h2>
+            <p className="mt-0.5 text-sm text-emerald-50">{t.bannerText}</p>
+          </div>
+        </div>
         <button
           type="button"
           onClick={turnOn}
           disabled={busy}
-          className="shrink-0 rounded-lg bg-emerald-700 px-3 py-1.5 text-sm font-semibold text-white hover:bg-emerald-800 disabled:opacity-60"
+          className="w-full shrink-0 rounded-xl bg-amber-300 px-5 py-2.5 font-bold text-amber-950 shadow-sm hover:bg-amber-200 active:scale-[0.98] disabled:opacity-70 sm:mr-8 sm:w-auto"
         >
           {busy ? t.turningOn : t.turnOn}
         </button>
-        <button
-          type="button"
-          aria-label={t.notNow}
-          onClick={() => {
-            setDismissed(true);
-            try {
-              localStorage.setItem(DISMISS_KEY, "1");
-            } catch {
-              // It simply returns next visit.
-            }
-          }}
-          className="shrink-0 rounded-lg px-2 py-1.5 text-sm text-emerald-800 hover:bg-emerald-100"
-        >
-          ✕
-        </button>
       </div>
-      {failed && <p className="mt-2 text-sm text-red-700">{t.failed}</p>}
-    </div>
+      <button
+        type="button"
+        aria-label={t.notNow}
+        onClick={() => {
+          setDismissed(true);
+          try {
+            localStorage.setItem(DISMISS_KEY, String(Date.now()));
+          } catch {
+            // It simply returns next visit.
+          }
+        }}
+        className="absolute top-2 right-2 rounded-lg px-2.5 py-1.5 text-sm text-emerald-50 hover:bg-white/15"
+      >
+        ✕
+      </button>
+      {failed && <p className="mt-2 text-sm font-semibold text-amber-200">{t.failed}</p>}
+    </section>
   );
 }
 
-function wasDismissed(): boolean {
+function putOffLately(): boolean {
   try {
-    return localStorage.getItem(DISMISS_KEY) === "1";
+    return Date.now() - Number(localStorage.getItem(DISMISS_KEY) ?? 0) < PUT_OFF_MS;
   } catch {
     return false;
   }
 }
 
-/** The lasting switch, on My sets and the new sets page. */
-export function PushSwitch() {
+/**
+ * On My sets and the new sets page, for a device where the banner's button
+ * cannot work yet: what to do first. Nothing once pop-ups are on.
+ */
+export function PushHelp() {
   const t = pushText[useUiLang()];
-  const { state, busy, failed, turnOn, turnOff } = usePush();
-  if (state === "checking" || state === "unsupported") return null;
+  const { state } = usePush();
+  if (state !== "blocked" && state !== "iphone") return null;
   return (
-    <section className="mt-8 rounded-xl border border-gray-200 bg-white px-4 py-3">
-      <div className="flex items-center gap-3">
-        <span aria-hidden className="text-xl">
-          🔔
-        </span>
-        <div className="min-w-0 flex-1">
-          <h2 className="text-sm font-semibold text-gray-900">{t.switchTitle}</h2>
-          <p className="text-xs text-gray-500">{t[state]}</p>
-        </div>
-        {(state === "on" || state === "off") && (
-          <button
-            type="button"
-            onClick={state === "on" ? turnOff : turnOn}
-            disabled={busy}
-            className={`shrink-0 rounded-lg px-3 py-1.5 text-sm font-semibold disabled:opacity-60 ${
-              state === "on"
-                ? "border border-gray-300 text-gray-700 hover:bg-gray-50"
-                : "bg-sky-600 text-white hover:bg-sky-700"
-            }`}
-          >
-            {state === "on" ? t.turnOff : busy ? t.turningOn : t.turnOn}
-          </button>
-        )}
+    <section className="mb-4 flex items-center gap-3 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3">
+      <span aria-hidden className="text-xl">
+        🔔
+      </span>
+      <div className="min-w-0 flex-1">
+        <h2 className="text-sm font-semibold text-amber-950">{t.helpTitle}</h2>
+        <p className="text-xs text-amber-900">{t[state]}</p>
       </div>
-      {failed && <p className="mt-2 text-sm text-red-700">{t.failed}</p>}
     </section>
   );
 }

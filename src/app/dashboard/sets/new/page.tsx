@@ -3,7 +3,7 @@ import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { themeFor } from "@/components/subject-art";
 import { MarkNewSetsSeen } from "@/components/new-sets-badge";
-import { PushSwitch } from "@/components/push-notices";
+import { PushHelp } from "@/components/push-notices";
 import { PressFeedback } from "@/components/press-feedback";
 import { PRESSABLE } from "@/lib/pressable";
 import { getUiLang } from "@/lib/i18n.server";
@@ -65,6 +65,7 @@ export default async function NewSetsPage() {
   return (
     <div className="mx-auto max-w-2xl">
       <MarkNewSetsSeen shownAt={now.toISOString()} />
+      <PushHelp />
       <h1 className="mb-1 text-2xl font-bold text-sky-950">{t.title}</h1>
       <p className="mb-6 text-sm text-gray-500">{t.intro}</p>
 
@@ -110,7 +111,6 @@ export default async function NewSetsPage() {
       >
         {t.allSets} →
       </Link>
-      <PushSwitch />
     </div>
   );
 }

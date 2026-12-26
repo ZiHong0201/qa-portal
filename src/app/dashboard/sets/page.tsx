@@ -8,7 +8,7 @@ import { newSetsText } from "@/lib/text/new-sets";
 import { newSetsSince } from "@/lib/new-sets";
 import { viewerBase } from "@/lib/front-door.server";
 import { parseExamPaper, type ExamPaper } from "@/lib/exam-paper";
-import { PushSwitch } from "@/components/push-notices";
+import { PushHelp } from "@/components/push-notices";
 import { PressFeedback } from "@/components/press-feedback";
 import { PRESSABLE } from "@/lib/pressable";
 
@@ -149,6 +149,7 @@ export default async function StudentSetsPage({
     const inProgress = rows.filter((r) => r.state === "progress").slice(0, 3);
     return (
       <div>
+        <PushHelp />
         <h1 className="mb-4 text-2xl font-bold text-sky-950">{t.mySets}</h1>
         {inProgress.length > 0 && (
           <>
@@ -197,7 +198,6 @@ export default async function StudentSetsPage({
             );
           })}
         </div>
-        <PushSwitch />
       </div>
     );
   }
