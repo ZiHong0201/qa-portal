@@ -6,6 +6,8 @@ import { canEditSubject, currentEditableSubjects } from "@/lib/permissions";
 import { deleteQuestion, toggleQuestionActive } from "@/lib/actions/questions";
 import { toggleQuestionSetReleased } from "@/lib/actions/questionSets";
 import { deleteStructuredQuestion } from "@/lib/actions/structured";
+import { DeadlineForm } from "./deadline-form";
+import { formatDue } from "@/lib/deadline";
 import { ExplanationEditor } from "./explanation-editor";
 import { BetaBadge } from "@/components/beta-badge";
 import { paperLabel, parseExamPaper } from "@/lib/exam-paper";
@@ -51,15 +53,22 @@ export default async function AdminSetDetailPage({
 
   return (
     <div>
-      <div className="mb-1 flex items-center justify-between">
+      <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
         <div>
           <Link href="/admin/sets" className="text-sm text-blue-600 hover:underline">
             &larr; All sets
           </Link>
           <h1 className="mt-1 text-2xl font-bold">{set.title}</h1>
         </div>
-        {canEdit && (
-          <div className="flex gap-2">
+        <div className="flex flex-wrap justify-end gap-2">
+          <Link
+            href={`/admin/sets/${set.id}/results`}
+            className="rounded-md border border-sky-300 px-4 py-2 text-sky-700 hover:bg-sky-50"
+          >
+            Results
+          </Link>
+          {canEdit && (
+          <>
             <form action={toggleQuestionSetReleased.bind(null, set.id, !set.isReleased)}>
               <SubmitButton
                 pendingText="..."
@@ -96,8 +105,9 @@ export default async function AdminSetDetailPage({
             >
               + Add question
             </Link>
-          </div>
-        )}
+          </>
+          )}
+        </div>
       </div>
       {!canEdit && (
         <p className="mb-2 rounded-md bg-gray-50 px-3 py-2 text-sm text-gray-600">
@@ -117,6 +127,11 @@ export default async function AdminSetDetailPage({
         {set.questions.length} question
         {set.questions.length === 1 ? "" : "s"} · {totalMarks} marks total
       </p>
+      {canEdit ? (
+        <DeadlineForm setId={set.id} dueAt={set.dueAt} />
+      ) : (
+        set.dueAt && <p className="mb-2 text-sm text-gray-500">Deadline: {formatDue(set.dueAt)}</p>
+      )}
       {set.simulationUrl && (
         <p className="mb-2 text-sm text-gray-500">
           Simulation:{" "}

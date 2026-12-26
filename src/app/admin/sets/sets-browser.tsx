@@ -10,6 +10,7 @@ import {
 } from "@/lib/actions/questionSets";
 import { SubmitButton } from "@/components/submit-button";
 import { canEditSubject } from "@/lib/subject-access";
+import { formatDue } from "@/lib/deadline";
 import { paperLabel, parseExamPaper } from "@/lib/exam-paper";
 
 export type BrowsableSet = {
@@ -18,6 +19,7 @@ export type BrowsableSet = {
   subject: string;
   isActive: boolean;
   isReleased: boolean;
+  dueAt: Date | null;
   paper: string | null;
   grades: { grade: string }[];
   _count: { questions: number };
@@ -189,6 +191,7 @@ export function SetsBrowser({
                     {set.grades.map((g) => g.grade).join(", ") || "No grades"} · {set.subject} ·{" "}
                     {set._count.questions} question
                     {set._count.questions === 1 ? "" : "s"}
+                    {set.dueAt && ` · due ${formatDue(set.dueAt)}`}
                   </p>
                 </div>
                 <div className="flex shrink-0 items-center gap-2 text-sm">
@@ -208,6 +211,12 @@ export function SetsBrowser({
                       {set.isReleased ? "Released" : "Not released"}
                     </span>
                   )}
+                  <Link
+                    href={`/admin/sets/${set.id}/results`}
+                    className="text-blue-600 hover:underline"
+                  >
+                    Results
+                  </Link>
                   {canEdit ? (
                     <>
                       <Link

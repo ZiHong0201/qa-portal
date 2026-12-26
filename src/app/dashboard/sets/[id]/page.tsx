@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { isQuestionLanguage } from "@/lib/bilingual";
+import { formatDue } from "@/lib/deadline";
 import { getUiLang } from "@/lib/i18n.server";
 import { setsText } from "@/lib/text/sets";
 import { FlashcardDeck, type FlashcardQuestion } from "./flashcard-deck";
@@ -18,7 +19,8 @@ export default async function StudentSetPage({
   const session = await auth();
   const base = await viewerBase();
   const userId = session!.user.id;
-  const t = setsText[await getUiLang()];
+  const lang = await getUiLang();
+  const t = setsText[lang];
 
   const student = await prisma.user.findUnique({
     where: { id: userId },
@@ -88,6 +90,9 @@ export default async function StudentSetPage({
     };
   });
 
+  const unfinished = cards.some((c) => !c.submission);
+  const overdue = unfinished && set.dueAt !== null && set.dueAt < new Date();
+
   // Back to the list this set sits in: its subject, paper and Bahagian.
   const paper = parseExamPaper(set.paper);
   const backQuery = new URLSearchParams({
@@ -111,6 +116,19 @@ export default async function StudentSetPage({
       </Link>
       <h1 className="mt-2 mb-1 text-2xl font-bold text-sky-950">{set.title}</h1>
       {set.description && <p className="mb-4 text-sky-700/80">{set.description}</p>}
+
+      {set.dueAt && unfinished && (
+        <p
+          className={`mb-4 rounded-lg px-3 py-2 text-sm ${
+            overdue ? "bg-red-50 text-red-700" : "bg-sky-100/60 text-sky-800"
+          }`}
+        >
+          <span className="font-medium">
+            {(overdue ? t.overdue : t.due)(formatDue(set.dueAt, lang))}
+          </span>
+          {overdue && <span className="block">{t.overdueHelp}</span>}
+        </p>
+      )}
 
       {set.isReleased && set.simulationUrl && (
         <div className="mb-6 overflow-hidden rounded-xl border border-sky-200 bg-white shadow-sm">

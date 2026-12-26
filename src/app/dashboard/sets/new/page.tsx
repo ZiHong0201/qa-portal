@@ -7,6 +7,8 @@ import { PushHelp } from "@/components/push-notices";
 import { PressFeedback } from "@/components/press-feedback";
 import { PRESSABLE } from "@/lib/pressable";
 import { getUiLang } from "@/lib/i18n.server";
+import { formatDue } from "@/lib/deadline";
+import { setsText } from "@/lib/text/sets";
 import { dateLocale } from "@/lib/i18n";
 import { newSetsSince } from "@/lib/new-sets";
 import { newSetsText } from "@/lib/text/new-sets";
@@ -51,6 +53,7 @@ export default async function NewSetsPage() {
           title: true,
           subject: true,
           releasedAt: true,
+          dueAt: true,
           // One answered question is enough to know they have started it.
           questions: {
             where: { submissions: { some: { studentId: userId } } },
@@ -94,6 +97,11 @@ export default async function NewSetsPage() {
                     })
                   )}
                 </span>
+                {s.dueAt && (
+                  <span className="mt-0.5 block text-xs font-medium text-gray-700">
+                    {setsText[lang].due(formatDue(s.dueAt, lang))}
+                  </span>
+                )}
               </span>
               {s.releasedAt! > newSince && s.questions.length === 0 && (
                 <span className="shrink-0 rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">

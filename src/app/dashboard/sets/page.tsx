@@ -2,6 +2,8 @@ import Link from "next/link";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { themeFor } from "@/components/subject-art";
+import { formatDue } from "@/lib/deadline";
+import type { UiLang } from "@/lib/i18n";
 import { getUiLang } from "@/lib/i18n.server";
 import { setsText } from "@/lib/text/sets";
 import { newSetsText } from "@/lib/text/new-sets";
@@ -36,6 +38,7 @@ type Row = {
   totalMarks: number;
   /** Released lately: tagged New until they start it. */
   isNew: boolean;
+  dueAt: Date | null;
 };
 
 function paperKey(paper: ExamPaper | null): PaperKey {
@@ -60,7 +63,8 @@ export default async function StudentSetsPage({
   const lang = await getUiLang();
   const t = setsText[lang];
   const newTag = newSetsText[lang].newTag;
-  const newSince = newSetsSince(new Date());
+  const now = new Date();
+  const newSince = newSetsSince(now);
 
   const student = await prisma.user.findUnique({
     where: { id: userId },
@@ -91,6 +95,7 @@ export default async function StudentSetsPage({
       paper: true,
       isReleased: true,
       releasedAt: true,
+      dueAt: true,
       questions: {
         where: { isActive: true },
         select: {
@@ -122,6 +127,7 @@ export default async function StudentSetsPage({
       got: set.questions.reduce((sum, q) => sum + (q.submissions[0]?.pointsAwarded ?? 0), 0),
       totalMarks: set.questions.reduce((sum, q) => sum + q.points, 0),
       isNew: state === "new" && total > 0 && !!set.releasedAt && set.releasedAt > newSince,
+      dueAt: set.dueAt,
     };
   });
 
@@ -146,11 +152,35 @@ export default async function StudentSetsPage({
 
   // ---- Top: continue + subjects -------------------------------------------
   if (!subject) {
+    // Unfinished sets with a deadline, the most urgent first.
+    const due = rows
+      .filter((r) => r.dueAt && r.total > 0 && (r.state === "progress" || r.state === "new"))
+      .sort((a, b) => a.dueAt!.getTime() - b.dueAt!.getTime())
+      .slice(0, 5);
     const inProgress = rows.filter((r) => r.state === "progress").slice(0, 3);
     return (
       <div>
         <PushHelp />
         <h1 className="mb-4 text-2xl font-bold text-sky-950">{t.mySets}</h1>
+        {due.length > 0 && (
+          <>
+            <SectionLabel>{t.dueTitle}</SectionLabel>
+            <ul className="mb-6 flex flex-col gap-2">
+              {due.map((r) => (
+                <SetRow
+                  key={r.id}
+                  row={r}
+                  base={base}
+                  t={t}
+                  newTag={newTag}
+                  bar={themeFor(r.subject).bar}
+                  lang={lang}
+                  now={now}
+                />
+              ))}
+            </ul>
+          </>
+        )}
         {inProgress.length > 0 && (
           <>
             <SectionLabel>{t.continueTitle}</SectionLabel>
@@ -306,7 +336,16 @@ export default async function StudentSetsPage({
       )}
       <ul className="flex flex-col gap-2">
         {sortRows(list).map((r) => (
-          <SetRow key={r.id} row={r} base={base} t={t} newTag={newTag} bar={themeFor(subject).bar} />
+          <SetRow
+            key={r.id}
+            row={r}
+            base={base}
+            t={t}
+            newTag={newTag}
+            bar={themeFor(subject).bar}
+            lang={lang}
+            now={now}
+          />
         ))}
       </ul>
       {list.length === 0 && (
@@ -346,12 +385,16 @@ function SetRow({
   t,
   newTag,
   bar,
+  lang,
+  now,
 }: {
   row: Row;
   base: string;
   t: (typeof setsText)["en"];
   newTag: string;
   bar: string;
+  lang: UiLang;
+  now: Date;
 }) {
   if (r.state === "soon") {
     return (
@@ -380,6 +423,13 @@ function SetRow({
         <PressFeedback />
         <span className="min-w-0 flex-1">
           <span className="line-clamp-2 block font-medium text-gray-900">{r.title}</span>
+          {r.dueAt && r.state !== "done" && (
+            <span
+              className={`mt-0.5 block text-xs ${r.dueAt < now ? "font-medium text-red-700" : "text-gray-500"}`}
+            >
+              {(r.dueAt < now ? t.overdue : t.due)(formatDue(r.dueAt, lang))}
+            </span>
+          )}
           {r.state === "progress" && (
             <span className="mt-1.5 block h-1 w-28 overflow-hidden rounded-full bg-gray-100">
               <span

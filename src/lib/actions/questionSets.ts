@@ -9,6 +9,8 @@ import { prisma } from "@/lib/prisma";
 import { parseExamPaper } from "@/lib/exam-paper";
 import { logActivity } from "@/lib/activity.server";
 import { pushNewSet } from "@/lib/push.server";
+import { localInputToDate } from "@/lib/announcements";
+import { formatDue } from "@/lib/deadline";
 import type { FormState } from "./auth";
 
 
@@ -188,6 +190,32 @@ export async function toggleQuestionSetReleased(setId: string, isReleased: boole
   if (isReleased && !set.isReleased) after(() => pushNewSet(setId));
   revalidatePath("/admin/sets");
   revalidatePath(`/admin/sets/${setId}`);
+}
+
+async function changeDeadline(setId: string, dueAt: Date | null) {
+  const { session, set } = await requireSetAccess(setId);
+  if (!set) return;
+  await prisma.questionSet.update({ where: { id: setId }, data: { dueAt } });
+  await logActivity(
+    session,
+    "set.deadline",
+    dueAt
+      ? `Set the deadline of "${set.title}" (${set.subject}) to ${formatDue(dueAt)}`
+      : `Removed the deadline of "${set.title}" (${set.subject})`,
+    setId
+  );
+  revalidatePath("/admin/sets");
+  revalidatePath(`/admin/sets/${setId}`);
+}
+
+export async function saveSetDeadline(setId: string, formData: FormData) {
+  // Both boxes are required, so an unreadable date never comes from the form.
+  const dueAt = localInputToDate(`${formData.get("dueDate")}T${formData.get("dueTime")}`);
+  if (dueAt) await changeDeadline(setId, dueAt);
+}
+
+export async function clearSetDeadline(setId: string) {
+  await changeDeadline(setId, null);
 }
 
 /**

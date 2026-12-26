@@ -475,6 +475,10 @@ model QuestionSet {
   // When a teacher last released it, which is what tells students there is
   // something new. Null for sets released before this was kept.
   releasedAt    DateTime?
+  // When students should have finished it, or null for no deadline. It does
+  // not close the set: later answers still count and show as late to staff
+  // (src/lib/deadline.ts).
+  dueAt         DateTime?
   // Where the set sits among its subject's sets, lowest first. Teachers
   // arrange it with the up/down buttons in /admin/sets; students' lists
   // follow it. Ties (e.g. a set a script created with the default) fall
