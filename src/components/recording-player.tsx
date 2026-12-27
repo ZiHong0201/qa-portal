@@ -23,15 +23,17 @@ const OVERSCAN_PX = 400;
 /** The least height Drive's player is laid out at with a mouse; a smaller one cuts its buttons off. */
 const MIN_FRAME_PX = 300;
 /**
- * The height it is laid out at on a phone or tablet, whatever its size and
- * whatever way it is held, then scaled to fit. An iPhone stacks the buttons in
- * two rows, with play and pause in the lower one, which falls below a frame
- * that is not this tall.
+ * On a phone or tablet Drive's buttons are made for fingers and stacked in two
+ * rows, which crowds the picture. The frame is laid out larger than the picture
+ * and shrunk onto it, so they come out at this share of their size.
  */
-const TOUCH_FRAME_PX = 460;
-/** The strips of that frame that can hold controls: the time bar, and the two rows of buttons. */
+const TOUCH_SCALE = 0.6;
+/** But never laid out less tall than this: the lower row, with play and pause, would fall below it. */
+const TOUCH_MIN_FRAME_PX = 460;
+/** The top of that frame, which holds the time bar. */
 const TOUCH_TOP_PX = 110;
-const TOUCH_CONTROLS_PX = 200;
+/** How much of its bottom can hold the two rows of buttons, which sit further apart the taller it is. */
+const touchControlsPx = (frameHeight: number) => frameHeight * 0.6 - 60;
 /** On an iPhone the time bar runs along the top of that frame, and ends this far down: nothing of ours may lie above it. */
 const TIME_BAR_END_PX = 27;
 /** Where the logo goes, in the frame's own pixels: over the whole of Drive's icon, or below the time bar that runs behind it. */
@@ -146,7 +148,7 @@ export function RecordingPlayer({
       const { width: w, height: h } = entry.contentRect;
       if (w === 0 || h === 0) return;
       const height = Math.min(h, (w * 9) / 16);
-      const scale = touch ? height / TOUCH_FRAME_PX : Math.min(1, height / MIN_FRAME_PX);
+      const scale = touch ? Math.min(TOUCH_SCALE, height / TOUCH_MIN_FRAME_PX) : Math.min(1, height / MIN_FRAME_PX);
       setFit({ width: (height * 16) / 9, height, scale, touch, above: (h - height) / 2 });
     });
     observer.observe(el);
@@ -318,7 +320,7 @@ export function RecordingPlayer({
                   controls === "hidden"
                     ? { top: 0, bottom: 0 }
                     : fit?.touch
-                      ? { top: TOUCH_TOP_PX * scale, bottom: TOUCH_CONTROLS_PX * scale }
+                      ? { top: TOUCH_TOP_PX * scale, bottom: touchControlsPx(fit.height / scale) * scale }
                       : { top: 0, bottom: CONTROLS_PX * scale }
                 }
                 onClick={tapPicture}
