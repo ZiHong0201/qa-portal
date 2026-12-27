@@ -20,17 +20,23 @@ const SETTLE_MS = 2_500;
 const RETRY_MS = 10_000;
 /** How far the frame reaches past the picture, above and below, while its controls are hidden. */
 const OVERSCAN_PX = 400;
+/** The least height Drive's player is laid out at with a mouse; a smaller one cuts its buttons off. */
+const MIN_FRAME_PX = 300;
 /**
- * The height Drive's player is laid out at on a phone, whatever way it is held,
- * then scaled to fit. Any less cuts its buttons off, and at a wide phone's own
- * width they spread out over the picture.
+ * The height it is laid out at on a phone or tablet, whatever its size and
+ * whatever way it is held, then scaled to fit. An iPhone stacks the buttons in
+ * two rows, with play and pause in the lower one, which falls below a frame
+ * that is not this tall.
  */
-const PHONE_FRAME_PX = 300;
+const TOUCH_FRAME_PX = 460;
+/** The strips of that frame that can hold controls: the time bar, and the two rows of buttons. */
+const TOUCH_TOP_PX = 110;
+const TOUCH_CONTROLS_PX = 225;
 
 /**
  * - start: nothing over the frame, so its own play button can be pressed
  * - hidden: only the picture
- * - shown: Drive's controls at the bottom; a tap above them hides them
+ * - shown: Drive's controls; a tap on the picture between or above them hides them
  * - menu: a control was pressed, so nothing covers the menu it may have opened
  */
 type Controls = "start" | "hidden" | "shown" | "menu";
@@ -89,7 +95,7 @@ export function RecordingPlayer({
   const [buttonSpot, setButtonSpot] = useState({ x: 50, y: 60 });
   const [controls, setControls] = useState<Controls>("start");
   // The picture's size and how the frame is scaled onto it; null until measured.
-  const [fit, setFit] = useState<{ width: number; height: number; scale: number } | null>(null);
+  const [fit, setFit] = useState<{ width: number; height: number; scale: number; touch: boolean } | null>(null);
   const [isFull, setIsFull] = useState(false);
   // iPhones have no full screen for anything but a bare video, which would
   // leave the watermark behind. The box fills the page there instead.
@@ -130,13 +136,13 @@ export function RecordingPlayer({
   useEffect(() => {
     const el = area.current;
     if (!el || typeof ResizeObserver === "undefined") return;
-    const phone = window.matchMedia("(pointer: coarse)").matches;
+    const touch = window.matchMedia("(pointer: coarse)").matches;
     const observer = new ResizeObserver(([entry]) => {
       const { width: w, height: h } = entry.contentRect;
       if (w === 0 || h === 0) return;
       const height = Math.min(h, (w * 9) / 16);
-      const scale = phone || height < PHONE_FRAME_PX ? height / PHONE_FRAME_PX : 1;
-      setFit({ width: (height * 16) / 9, height, scale });
+      const scale = touch ? height / TOUCH_FRAME_PX : Math.min(1, height / MIN_FRAME_PX);
+      setFit({ width: (height * 16) / 9, height, scale, touch });
     });
     observer.observe(el);
     return () => observer.disconnect();
@@ -294,8 +300,14 @@ export function RecordingPlayer({
             )}
             {(controls === "hidden" || controls === "shown") && (
               <div
-                className="absolute inset-x-0 top-0"
-                style={{ bottom: controls === "shown" ? CONTROLS_PX * scale : 0 }}
+                className="absolute inset-x-0"
+                style={
+                  controls === "hidden"
+                    ? { top: 0, bottom: 0 }
+                    : fit?.touch
+                      ? { top: TOUCH_TOP_PX * scale, bottom: TOUCH_CONTROLS_PX * scale }
+                      : { top: 0, bottom: CONTROLS_PX * scale }
+                }
                 onClick={tapPicture}
               />
             )}
