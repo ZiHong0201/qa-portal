@@ -15,7 +15,7 @@ import { dateLocale } from "@/lib/i18n";
 import { liveText } from "@/lib/text/live";
 import { ChoiceText, QuestionText } from "@/components/question-text";
 import { MusicButton } from "@/components/music-button";
-import { useQuizMusic } from "@/lib/use-quiz-music";
+import { useAnswerSound, useQuizMusic } from "@/lib/use-quiz-music";
 import { JoinForm, type Viewer } from "./join-form";
 import { Card, Screen } from "./screen";
 
@@ -254,6 +254,14 @@ function Game({
   // Music only while a question is open for answers; quiet while waiting.
   const answering = state.phase === "QUESTION" && !!state.question && (state.endsAt ?? 0) > now;
   const music = useQuizMusic("player", answering);
+  // A cheer or a sad trombone as the answer is revealed; nothing for someone
+  // who did not answer.
+  const reveal = state.phase === "REVEAL" ? state.reveal : null;
+  useAnswerSound(
+    music.on,
+    reveal ? `${state.quizId}:${state.index}` : null,
+    reveal && chosen ? (chosen === reveal.correctChoiceId ? "right" : "wrong") : null
+  );
   const header = (
     <div className="mb-3 flex items-center justify-between gap-3 text-sm text-white/90">
       <span className="min-w-0 truncate font-medium">{me.name}</span>

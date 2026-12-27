@@ -1,12 +1,14 @@
 "use client";
 
-import { useEffect, useSyncExternalStore } from "react";
+import { useEffect, useRef, useSyncExternalStore } from "react";
 import { MUSIC_SAMPLE_RATE, renderQuizMusic } from "@/lib/quiz-music";
+import { SOUND_SAMPLE_RATE, renderQuizSound, type QuizSound } from "@/lib/quiz-sounds";
 
 /**
  * Plays the live quiz's background music (see quiz-music.ts) on a loop while
  * a question is open, and remembers on this device whether the player wants
- * it.
+ * it. On a player's phone the same switch covers the cheer or the sad
+ * trombone when the answer is revealed (quiz-sounds.ts).
  *
  * Browsers will not play sound until the page has been tapped. So the first
  * tap anywhere (joining, say) quietly unlocks sound for later; and music that
@@ -22,6 +24,8 @@ export type MusicRole = "player" | "host";
 const VOLUME = 0.22;
 const FADE_IN_SEC = 0.5;
 const FADE_OUT_SEC = 0.3;
+/** Over in two seconds and meant to be noticed, so louder than the music. */
+const SOUND_VOLUME = 0.55;
 
 /** Marks the music button, so the tap-to-start listener leaves its taps to it. */
 export const MUSIC_BUTTON_ATTR = "data-quiz-music-button";
@@ -43,6 +47,9 @@ let unlocked = false;
 /** Music is switched on, so the first tap should unlock sound. */
 let primed = false;
 const statusListeners = new Set<() => void>();
+/** Right / wrong sounds playing now. Audio stays awake until they are done. */
+const playingSounds = new Set<AudioBufferSourceNode>();
+const soundSamples: Partial<Record<QuizSound, Float32Array<ArrayBuffer>>> = {};
 
 function setStatus(next: MusicStatus) {
   if (status === next) return;
@@ -188,14 +195,66 @@ function stop() {
     gain.gain.linearRampToValueAtTime(0, t + FADE_OUT_SEC);
     s.stop(t + FADE_OUT_SEC + 0.05);
   }
+  setStatus("off");
+  // Rest once faded, so an idle player does not keep the speaker awake.
+  setTimeout(rest, (FADE_OUT_SEC + 0.1) * 1000);
+}
+
+/** Puts audio to sleep, unless something is playing or due to. */
+function rest() {
+  if (wanted || playingSounds.size > 0) return;
   // Let the phone go back to treating sound as it normally does.
   const session = audioSession();
   if (session) session.type = "auto";
-  setStatus("off");
-  // Suspend once faded, so an idle player does not keep the speaker awake.
-  setTimeout(() => {
-    if (!wanted && c && c.state === "running") void c.suspend();
-  }, (FADE_OUT_SEC + 0.1) * 1000);
+  if (ctx?.state === "running") void ctx.suspend();
+}
+
+/**
+ * Plays the right or wrong sound once, now. Silent if this page has never
+ * been tapped, since the browser would refuse it: better no sound than one
+ * that turns up late, over the next question.
+ */
+function playSound(sound: QuizSound) {
+  const c = ctx;
+  if (!c || !unlocked || document.hidden) return;
+  const session = audioSession();
+  if (session) session.type = "playback";
+  const data = (soundSamples[sound] ??= renderQuizSound(sound));
+  const buffer = c.createBuffer(1, data.length, SOUND_SAMPLE_RATE);
+  buffer.copyToChannel(data, 0);
+  const node = c.createBufferSource();
+  const volume = c.createGain();
+  volume.gain.value = SOUND_VOLUME;
+  node.buffer = buffer;
+  node.connect(volume);
+  volume.connect(c.destination);
+  playingSounds.add(node);
+  node.onended = () => {
+    playingSounds.delete(node);
+    rest();
+  };
+  const begin = () => {
+    if (playingSounds.has(node)) node.start();
+  };
+  if (c.state === "running") begin();
+  else {
+    c.resume().then(begin, () => {
+      playingSounds.delete(node);
+    });
+  }
+}
+
+/** Drops any right / wrong sound at once: switched off, or the page hidden. */
+function stopSounds() {
+  for (const node of playingSounds) {
+    node.onended = null;
+    try {
+      node.stop();
+    } catch {
+      /* not started yet, and now never will be */
+    }
+  }
+  playingSounds.clear();
 }
 
 function prime() {
@@ -212,8 +271,10 @@ function unprime() {
 if (typeof document !== "undefined") {
   document.addEventListener("visibilitychange", () => {
     if (!ctx) return;
-    if (document.hidden) void ctx.suspend();
-    else if (wanted) void ctx.resume().then(sync, () => {});
+    if (document.hidden) {
+      stopSounds();
+      void ctx.suspend();
+    } else if (wanted) void ctx.resume().then(sync, () => {});
   });
 }
 
@@ -299,4 +360,26 @@ export function useQuizMusic(role: MusicRole, active: boolean) {
 
   const shown: MusicStatus = !on ? "off" : active ? current : "idle";
   return { status: shown, on, toggle };
+}
+
+/**
+ * Plays the right or wrong sound when an answer is revealed, if sound is
+ * switched `on` (from useQuizMusic). `moment` names the reveal - a different
+ * value for each question - so it plays once however often the page redraws,
+ * and not again when sound is switched on part-way through.
+ */
+export function useAnswerSound(on: boolean, moment: string | null, sound: QuizSound | null) {
+  const last = useRef<string | null>(null);
+
+  useEffect(() => {
+    if (moment === null || moment === last.current) return;
+    last.current = moment;
+    if (on && sound) playSound(sound);
+  }, [on, moment, sound]);
+
+  useEffect(() => {
+    if (on) return;
+    stopSounds();
+    rest();
+  }, [on]);
 }
