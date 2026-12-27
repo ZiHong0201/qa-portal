@@ -102,16 +102,13 @@ export function LinkIcon({ href, size = 18 }: { href: string; size?: number }) {
         </svg>
       );
     case "/dashboard/recordings":
-      // The 🎥 the recordings themselves are listed with, rather than a line
-      // icon, so the menu entry and the page match. Sized to the 18px icons.
+    case "/admin/recordings":
       return (
-        <span
-          aria-hidden
-          style={{ width: size, height: size, fontSize: Math.round(size * 0.83) }}
-          className="inline-flex items-center justify-center leading-none"
-        >
-          🎥
-        </span>
+        <svg {...common}>
+          {/* a video camera */}
+          <rect x="3" y="6.5" width="12" height="11" rx="2" />
+          <path d="M15 10.8 21 7.5v9l-6-3.3" />
+        </svg>
       );
     case "/dashboard/leaderboard":
       return (

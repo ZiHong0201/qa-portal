@@ -6,6 +6,7 @@ import { dateLocale } from "@/lib/i18n";
 import { viewerBase } from "@/lib/front-door.server";
 import { rewardsText } from "@/lib/text/rewards";
 import { recordingsForStudent } from "@/lib/recordings.server";
+import { LinkIcon } from "@/components/nav-drawer";
 import { RecordingButton } from "./recording-button";
 
 /**
@@ -79,8 +80,11 @@ export default async function RecordingsPage(props: PageProps<"/dashboard/record
             }`}
           >
             <div>
-              <p className="font-medium">
-                🎥 {r.lesson}
+              <p className="flex flex-wrap items-center font-medium">
+                <span className="mr-1.5 text-sky-600">
+                  <LinkIcon href="/dashboard/recordings" />
+                </span>
+                {r.lesson}
                 {r.isLatest && (
                   <span className="ml-2 rounded-full bg-sky-100 px-2 py-0.5 text-xs font-medium text-sky-700">
                     {t.latestBadge}
