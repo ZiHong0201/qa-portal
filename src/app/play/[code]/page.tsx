@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { auth } from "@/auth";
 import { getUiLang } from "@/lib/i18n.server";
 import { NAME_MAX_LENGTH, cleanName } from "@/lib/live";
+import { viewerBase } from "@/lib/front-door.server";
 import { liveText } from "@/lib/text/live";
 import { PlayClient } from "./play-client";
 import type { Viewer } from "./join-form";
@@ -31,5 +32,9 @@ async function getViewer(): Promise<Viewer> {
 export default async function PlayCodePage({ params }: PageProps<"/play/[code]">) {
   const { code } = await params;
   if (!/^\d{6}$/.test(code)) notFound();
-  return <PlayClient code={code} viewer={await getViewer()} />;
+  const [viewer, base] = await Promise.all([getViewer(), viewerBase()]);
+  // The student's own centre's address in full: from the bare /dashboard/live
+  // the dashboard layout redirects, and a redirect there in the middle of a
+  // click leaves the browser on a blank page, asking again and again.
+  return <PlayClient code={code} viewer={viewer} resultsHref={`${base}/dashboard/live`} />;
 }

@@ -57,7 +57,16 @@ function write(key: string, value: unknown) {
 
 const noopSubscribe = () => () => {};
 
-export function PlayClient({ code, viewer }: { code: string; viewer: Viewer }) {
+export function PlayClient({
+  code,
+  viewer,
+  resultsHref,
+}: {
+  code: string;
+  viewer: Viewer;
+  /** The student's saved results, at their own centre's address. */
+  resultsHref: string;
+}) {
   const { state, missing, offset } = useLiveState(code, PLAYER_POLL_MS);
   const now = useServerNow(offset);
   const t = liveText[useUiLang()];
@@ -227,6 +236,7 @@ export function PlayClient({ code, viewer }: { code: string; viewer: Viewer }) {
       sending={sending}
       error={answerError}
       onAnswer={submit}
+      resultsHref={resultsHref}
     />
   );
 }
@@ -239,6 +249,7 @@ function Game({
   sending,
   error,
   onAnswer,
+  resultsHref,
 }: {
   state: LiveState;
   now: number;
@@ -247,6 +258,7 @@ function Game({
   sending: boolean;
   error: string | null;
   onAnswer: (index: number, choiceId: string) => void;
+  resultsHref: string;
 }) {
   const lang = useUiLang();
   const t = liveText[lang];
@@ -482,7 +494,7 @@ function Game({
           {me.account ? (
             <div className="mt-4 rounded-xl bg-emerald-50 px-3 py-2 text-sm text-emerald-800">
               <p className="font-semibold">✓ {t.savedToAccount}</p>
-              <Link href="/dashboard/live" className="font-medium underline">
+              <Link href={resultsHref} className="font-medium underline">
                 {t.seeMyResults}
               </Link>
             </div>
