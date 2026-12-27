@@ -10,8 +10,30 @@ const LOG_OUT_PATH = "/api/recordings/log-out";
 const WATERMARK_MOVE_MS = 6_000;
 /** Height of the strip at the bottom of Drive's player that holds its controls. */
 const CONTROLS_PX = 120;
-/** How long the video itself can be clicked after a click on the shield or the controls. */
-const LIFT_MS = 8_000;
+/** How long the controls stay up when left alone. */
+const CONTROLS_MS = 6_000;
+/** How long the whole frame can be clicked after a click on the controls, for the menus that open over the picture. */
+const MENU_MS = 10_000;
+/** From the click that starts the video to its controls being hidden. */
+const SETTLE_MS = 2_500;
+/** A tap this soon after that click may mean the video never started, so it uncovers the frame again. */
+const RETRY_MS = 10_000;
+/** How far the frame reaches past the picture, above and below, while its controls are hidden. */
+const OVERSCAN_PX = 400;
+/**
+ * The height Drive's player is laid out at on a phone, whatever way it is held,
+ * then scaled to fit. Any less cuts its buttons off, and at a wide phone's own
+ * width they spread out over the picture.
+ */
+const PHONE_FRAME_PX = 300;
+
+/**
+ * - start: nothing over the frame, so its own play button can be pressed
+ * - hidden: only the picture
+ * - shown: Drive's controls at the bottom; a tap above them hides them
+ * - menu: a control was pressed, so nothing covers the menu it may have opened
+ */
+type Controls = "start" | "hidden" | "shown" | "menu";
 
 /** Logs out and stays on the page, which says why before the student leaves it. */
 async function logOutNow(to: string): Promise<void> {
@@ -34,7 +56,9 @@ const anywhere = () => ({ x: Math.random() * 100, y: Math.random() * 100 });
  *
  * The frame is another site's, so the page cannot pause the video or tell
  * whether it is playing. A check therefore covers it, and a missed one takes
- * the frame away.
+ * the frame away. Nor can it hide Drive's controls, which stay up once tapped:
+ * instead the frame is made taller than the picture, so that they and the
+ * "open in a new window" button at its top fall outside what is shown.
  */
 export function RecordingPlayer({
   src,
@@ -51,6 +75,7 @@ export function RecordingPlayer({
 }) {
   const t = rewardsText[useUiLang()].gift;
   const box = useRef<HTMLDivElement>(null);
+  const area = useRef<HTMLDivElement>(null);
   const frame = useRef<HTMLIFrameElement>(null);
   const tapButton = useRef<HTMLButtonElement>(null);
   const watch = useRef<WatchState>(startWatching());
@@ -59,7 +84,9 @@ export function RecordingPlayer({
   const [secondsLeft, setSecondsLeft] = useState(0);
   const [spot, setSpot] = useState({ x: 50, y: 12 });
   const [buttonSpot, setButtonSpot] = useState({ x: 50, y: 60 });
-  const [shielded, setShielded] = useState(false);
+  const [controls, setControls] = useState<Controls>("start");
+  // The picture's size and how the frame is scaled onto it; null until measured.
+  const [fit, setFit] = useState<{ width: number; height: number; scale: number } | null>(null);
   const [isFull, setIsFull] = useState(false);
   // iPhones have no full screen for anything but a bare video, which would
   // leave the watermark behind. The box fills the page there instead.
@@ -96,34 +123,70 @@ export function RecordingPlayer({
     };
   }, []);
 
-  // With a mouse, a clear shield lies over the picture so a right click lands
-  // on the portal's page and not in Drive's. Drive's own controls stay
-  // uncovered at the bottom, and a click on either lifts the shield for a
-  // moment, for the menus that open over the picture. Focus is then brought
-  // back too, since keys pressed inside the frame never reach this page.
-  const liftedUntil = useRef(0);
+  // The largest 16:9 picture that fits, so the frame shows no bars of its own.
   useEffect(() => {
-    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
-    let started = false;
+    const el = area.current;
+    if (!el || typeof ResizeObserver === "undefined") return;
+    const phone = window.matchMedia("(pointer: coarse)").matches;
+    const observer = new ResizeObserver(([entry]) => {
+      const { width: w, height: h } = entry.contentRect;
+      if (w === 0 || h === 0) return;
+      const height = Math.min(h, (w * 9) / 16);
+      const scale = phone || height < PHONE_FRAME_PX ? height / PHONE_FRAME_PX : 1;
+      setFit({ width: (height * 16) / 9, height, scale });
+    });
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  // Drive's controls. A clear layer over the picture takes taps, so one shows
+  // the controls and the next hides them, and a right click lands on the
+  // portal's page and not in Drive's. Taps inside the frame are only noticed as
+  // the focus moving there, so it is brought back afterwards for the next one -
+  // and because keys pressed inside the frame never reach this page.
+  const controlsNow = useRef<Controls>("start");
+  const changeAt = useRef(Infinity);
+  const startedAt = useRef(0);
+  const mouseInFrame = useRef(false);
+  const showControls = useCallback((next: Controls, forMs = Infinity) => {
+    controlsNow.current = next;
+    changeAt.current = Date.now() + forMs;
+    setControls(next);
+  }, []);
+  useEffect(() => {
     let wasInside = false;
     const timer = setInterval(() => {
       const now = Date.now();
       const inside = frame.current !== null && document.activeElement === frame.current;
       if (inside && !wasInside) {
-        // The first click is the one that starts the video.
-        liftedUntil.current = started ? now + LIFT_MS : now;
-        started = true;
+        if (controlsNow.current === "start") {
+          startedAt.current = now;
+          changeAt.current = now + SETTLE_MS;
+        } else {
+          showControls("menu", MENU_MS);
+        }
       }
       wasInside = inside;
-      const lifted = !started || now < liftedUntil.current;
-      setShielded(!lifted);
-      if (inside && !lifted) {
+      if (now < changeAt.current) return;
+      if (mouseInFrame.current && controlsNow.current !== "start") {
+        changeAt.current = now + 1_000;
+        return;
+      }
+      showControls("hidden");
+      mouseInFrame.current = false;
+      if (inside) {
         box.current?.focus({ preventScroll: true });
         wasInside = false;
       }
     }, 250);
     return () => clearInterval(timer);
-  }, []);
+  }, [showControls]);
+
+  function tapPicture() {
+    if (controlsNow.current === "shown") showControls("hidden");
+    else if (Date.now() - startedAt.current < RETRY_MS) showControls("start");
+    else showControls("shown", CONTROLS_MS);
+  }
 
   // Right click, the developer tools' shortcuts, save, print and view source.
   useEffect(() => {
@@ -172,6 +235,8 @@ export function RecordingPlayer({
 
   const button = "rounded-md bg-sky-600 px-4 py-2.5 text-base font-medium text-white hover:bg-sky-700";
   const big = isFull || fills;
+  const scale = fit?.scale ?? 1;
+  const overscan = controls === "hidden" ? OVERSCAN_PX : 0;
 
   return (
     <div
@@ -179,11 +244,12 @@ export function RecordingPlayer({
       tabIndex={-1}
       className={`flex flex-col overflow-hidden bg-black outline-none select-none ${fills ? "fixed inset-0 z-[1000]" : "relative rounded-lg"}`}
     >
-      {/* Drive's player is never shorter than 300px: any less, as on a phone held
-        upright, and the bottom of its controls is cut off. */}
-      <div className={`relative w-full overflow-hidden ${big ? "min-h-0 flex-1" : "aspect-video min-h-[300px]"}`}>
+      <div
+        ref={area}
+        className={`relative flex w-full items-center justify-center overflow-hidden ${big ? "min-h-0 flex-1" : "aspect-video"}`}
+      >
         {phase !== "out" && (
-          <>
+          <div className="relative overflow-hidden" style={fit ? { width: fit.width, height: fit.height } : { width: "100%", height: "100%" }}>
             <p className="absolute inset-0 flex items-center justify-center text-sm text-gray-400">{t.loadingVideo}</p>
             {/* No pop-ups, so Drive's "open in a new window" button goes nowhere;
               no full screen of its own, which would leave the watermark and the
@@ -196,19 +262,32 @@ export function RecordingPlayer({
               sandbox="allow-scripts allow-same-origin"
               referrerPolicy="no-referrer"
               inert={phase === "checking"}
-              className="absolute inset-0 h-full w-full border-0"
+              onPointerEnter={(e) => {
+                mouseInFrame.current = e.pointerType === "mouse";
+              }}
+              onPointerLeave={() => {
+                mouseInFrame.current = false;
+              }}
+              className="absolute left-0 max-w-none origin-top-left border-0"
+              style={{
+                top: -overscan * scale,
+                width: `${100 / scale}%`,
+                height: `calc(${100 / scale}% + ${2 * overscan}px)`,
+                transform: `scale(${scale})`,
+              }}
             />
-            {/* Over that button, on every device. */}
-            <div className="absolute top-0 right-0 h-16 w-20" />
-            {shielded && (
+            {/* Hides that button while the top of the frame is in view. */}
+            {controls !== "hidden" && (
+              <div
+                className="absolute rounded-md bg-black"
+                style={{ top: 6 * scale, right: 10 * scale, width: 52 * scale, height: 52 * scale }}
+              />
+            )}
+            {(controls === "hidden" || controls === "shown") && (
               <div
                 className="absolute inset-x-0 top-0"
-                style={{ bottom: CONTROLS_PX }}
-                onPointerDown={(e) => {
-                  if (e.button !== 0) return;
-                  liftedUntil.current = Date.now() + LIFT_MS;
-                  setShielded(false);
-                }}
+                style={{ bottom: controls === "shown" ? CONTROLS_PX * scale : 0 }}
+                onClick={tapPicture}
               />
             )}
             <p
@@ -223,7 +302,18 @@ export function RecordingPlayer({
             >
               {watermark}
             </p>
-          </>
+          </div>
+        )}
+
+        {/* In full screen there is nothing but the picture until it is tapped. */}
+        {big && !(controls === "hidden" && phase === "watching") && (
+          <button
+            type="button"
+            onClick={toggleFull}
+            className="absolute top-2 right-2 z-10 rounded-md border border-gray-600 bg-gray-900 px-3 py-1.5 text-xs text-gray-100 hover:bg-gray-800"
+          >
+            {t.exitFullScreen}
+          </button>
         )}
 
         {phase === "checking" && (
@@ -270,16 +360,18 @@ export function RecordingPlayer({
         )}
       </div>
 
-      <div className="flex shrink-0 items-center justify-between gap-3 bg-gray-900 px-3 py-2 text-xs text-gray-300">
-        <span>{t.playerNote}</span>
-        <button
-          type="button"
-          onClick={toggleFull}
-          className="shrink-0 rounded-md border border-gray-600 px-3 py-1.5 text-gray-100 hover:bg-gray-800"
-        >
-          {big ? t.exitFullScreen : t.fullScreen}
-        </button>
-      </div>
+      {!big && (
+        <div className="flex shrink-0 items-center justify-between gap-3 bg-gray-900 px-3 py-2 text-xs text-gray-300">
+          <span>{t.playerNote}</span>
+          <button
+            type="button"
+            onClick={toggleFull}
+            className="shrink-0 rounded-md border border-gray-600 px-3 py-1.5 text-gray-100 hover:bg-gray-800"
+          >
+            {t.fullScreen}
+          </button>
+        </div>
+      )}
     </div>
   );
 }
