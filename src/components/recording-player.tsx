@@ -31,7 +31,12 @@ const MIN_FRAME_PX = 300;
 const TOUCH_FRAME_PX = 460;
 /** The strips of that frame that can hold controls: the time bar, and the two rows of buttons. */
 const TOUCH_TOP_PX = 110;
-const TOUCH_CONTROLS_PX = 225;
+const TOUCH_CONTROLS_PX = 200;
+/** On an iPhone the time bar runs along the top of that frame, and ends this far down: nothing of ours may lie above it. */
+const TIME_BAR_END_PX = 27;
+/** Where the logo goes, in the frame's own pixels: over the whole of Drive's icon, or below the time bar that runs behind it. */
+const LOGO = { top: 6, right: 10, size: 52 };
+const LOGO_BELOW_BAR = { top: TIME_BAR_END_PX, right: 16, size: 40 };
 
 /**
  * - start: nothing over the frame, so its own play button can be pressed
@@ -95,7 +100,7 @@ export function RecordingPlayer({
   const [buttonSpot, setButtonSpot] = useState({ x: 50, y: 60 });
   const [controls, setControls] = useState<Controls>("start");
   // The picture's size and how the frame is scaled onto it; null until measured.
-  const [fit, setFit] = useState<{ width: number; height: number; scale: number; touch: boolean } | null>(null);
+  const [fit, setFit] = useState<{ width: number; height: number; scale: number; touch: boolean; above: number } | null>(null);
   const [isFull, setIsFull] = useState(false);
   // iPhones have no full screen for anything but a bare video, which would
   // leave the watermark behind. The box fills the page there instead.
@@ -142,7 +147,7 @@ export function RecordingPlayer({
       if (w === 0 || h === 0) return;
       const height = Math.min(h, (w * 9) / 16);
       const scale = touch ? height / TOUCH_FRAME_PX : Math.min(1, height / MIN_FRAME_PX);
-      setFit({ width: (height * 16) / 9, height, scale, touch });
+      setFit({ width: (height * 16) / 9, height, scale, touch, above: (h - height) / 2 });
     });
     observer.observe(el);
     return () => observer.disconnect();
@@ -246,6 +251,9 @@ export function RecordingPlayer({
   const big = isFull || fills;
   const scale = fit?.scale ?? 1;
   const overscan = controls === "hidden" ? OVERSCAN_PX : 0;
+  const logoSpot = fit?.touch && controls !== "start" ? LOGO_BELOW_BAR : LOGO;
+  // Above the picture when there is room there, else below the time bar.
+  const exitTop = fit?.touch && fit.above < 48 ? fit.above + (TIME_BAR_END_PX + 18) * scale : 8;
 
   return (
     <div
@@ -290,7 +298,12 @@ export function RecordingPlayer({
             {controls !== "hidden" && (
               <div
                 className={`absolute overflow-hidden rounded-md ${logo ? "bg-white" : "bg-black"}`}
-                style={{ top: 6 * scale, right: 10 * scale, width: 52 * scale, height: 52 * scale }}
+                style={{
+                  top: logoSpot.top * scale,
+                  right: logoSpot.right * scale,
+                  width: logoSpot.size * scale,
+                  height: logoSpot.size * scale,
+                }}
               >
                 {logo && (
                   // eslint-disable-next-line @next/next/no-img-element -- a small file of the portal's own
@@ -331,7 +344,8 @@ export function RecordingPlayer({
           <button
             type="button"
             onClick={toggleFull}
-            className="absolute top-2 left-2 z-10 rounded-md border border-gray-600 bg-gray-900 px-3 py-1.5 text-xs text-gray-100 hover:bg-gray-800"
+            style={{ top: exitTop }}
+            className="absolute left-2 z-10 rounded-md border border-gray-600 bg-gray-900 px-3 py-1.5 text-xs text-gray-100 hover:bg-gray-800"
           >
             {t.exitFullScreen}
           </button>
