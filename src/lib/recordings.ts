@@ -54,6 +54,43 @@ export function isWatchable(deletesOn: string, today: string): boolean {
   return today < deletesOn;
 }
 
+/**
+ * Days after the class that a recording with a Drive video can be watched.
+ * Drive keeps it for good, so this is the portal's own limit.
+ */
+export const DRIVE_WATCH_DAYS = 30;
+
+/**
+ * The first day a recording can no longer be watched: when Zoom deletes it, or
+ * DRIVE_WATCH_DAYS after the class if it has a Drive video, whichever is later.
+ */
+export function goneOn(r: { day: string; deletesOn: string; driveFileId: string | null }): string {
+  if (!r.driveFileId) return r.deletesOn;
+  const drive = addDays(r.day, DRIVE_WATCH_DAYS);
+  return drive > r.deletesOn ? drive : r.deletesOn;
+}
+
+/** What moves across a recording while it plays: whose lesson, and who is watching. */
+export function recordingWatermark(name: string): string {
+  return `Mr Tan Physics-${name}`;
+}
+
+/**
+ * The file id in a Google Drive link, or null if it is not a link to a file:
+ * https://drive.google.com/file/d/<id>/view, or ...open?id=<id>.
+ */
+export function driveFileIdFrom(link: string): string | null {
+  let url: URL;
+  try {
+    url = new URL(link.trim());
+  } catch {
+    return null;
+  }
+  if (url.protocol !== "https:" || url.hostname !== "drive.google.com") return null;
+  const id = /^\/file\/(?:u\/\d+\/)?d\/([^/]+)/.exec(url.pathname)?.[1] ?? url.searchParams.get("id");
+  return id && /^[\w-]{20,100}$/.test(id) ? id : null;
+}
+
 /** The portal's grade name for a CSV "form" number: 2 -> "Form 2". */
 export function gradeForForm(form: number): string {
   return `Form ${form}`;

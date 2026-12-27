@@ -7,7 +7,7 @@ export type RecordingStatus = "live" | "off" | "gone";
 const STATUS_LABELS: Record<RecordingStatus, string> = {
   live: "Students can see it",
   off: "Switched off",
-  gone: "Deleted by Zoom",
+  gone: "No longer watchable",
 };
 
 /**

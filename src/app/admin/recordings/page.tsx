@@ -5,7 +5,7 @@ import { auth } from "@/auth";
 import { canEditSubject, editableSubjects, isAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { dayKey } from "@/lib/check-in";
-import { isWatchable, newerFirst } from "@/lib/recordings";
+import { DRIVE_WATCH_DAYS, goneOn, isWatchable, newerFirst } from "@/lib/recordings";
 import {
   getRecordingsEnabled,
   getRecordingPrices,
@@ -20,6 +20,7 @@ import { AddLinkForm } from "./add-link-form";
 import { getGradeNames } from "@/lib/grades";
 import { PriceForm } from "./price-form";
 import { MakeKeyForm } from "./make-key-form";
+import { DriveVideoForm } from "./drive-video-form";
 import { RecordingFilters, type RecordingStatus } from "./recording-filters";
 
 const when = (d: string | Date) =>
@@ -60,6 +61,7 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
         startTime: true,
         minutes: true,
         deletesOn: true,
+        driveFileId: true,
         enabled: true,
         uploadedById: true,
         uploadedBy: { select: { name: true } },
@@ -99,7 +101,7 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
   const mySubjects = await editableSubjects(session!);
   const linkSubjects = subjects.map((s) => s.name).filter((s) => canEditSubject(mySubjects, s));
   const statusOf = (r: (typeof recordings)[number]): RecordingStatus =>
-    !isWatchable(r.deletesOn, today) ? "gone" : r.enabled ? "live" : "off";
+    !isWatchable(goneOn(r), today) ? "gone" : r.enabled ? "live" : "off";
 
   // The list's filters, read from the address so a filtered view can be
   // bookmarked or shared. Each is offered only with values that occur.
@@ -140,8 +142,9 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
       <h1 className="mb-1 text-2xl font-bold">Class recordings</h1>
       <p className="mb-4 max-w-2xl text-sm text-gray-600">
         Zoom recordings for {centre.name} students. A student sees the recordings of their own form
-        and subject: the latest costs {prices.latest} points, older ones {prices.older}, and each can
-        be watched until Zoom deletes it.
+        and subject: the latest costs {prices.latest} points, older ones {prices.older}. Each opens in
+        Zoom until Zoom deletes it; give it a Drive video in the list below and it plays inside the
+        portal instead, for {DRIVE_WATCH_DAYS} days after the class.
       </p>
 
       {centres.length > 1 && (
@@ -336,6 +339,7 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
               <th className="px-3 py-2">Date</th>
               <th className="px-3 py-2">Length</th>
               <th className="px-3 py-2">Zoom deletes</th>
+              <th className="px-3 py-2">Drive video</th>
               <th className="px-3 py-2">Sent by</th>
               <th className="px-3 py-2 text-right">Exchanges</th>
               <th className="px-3 py-2 text-right">Points</th>
@@ -344,7 +348,8 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
           </thead>
           <tbody>
             {shown.map((r) => {
-              const live = isWatchable(r.deletesOn, today);
+              const live = isWatchable(goneOn(r), today);
+              const inZoom = isWatchable(r.deletesOn, today);
               return (
                 <tr
                   key={r.id}
@@ -360,7 +365,10 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
                   <td className="px-3 py-2">{r.minutes} min</td>
                   <td className="px-3 py-2 whitespace-nowrap">
                     {shortDay(r.deletesOn)}
-                    {!live && " (gone)"}
+                    {!inZoom && " (gone)"}
+                  </td>
+                  <td className="px-3 py-2">
+                    <DriveVideoForm recordingId={r.id} lesson={r.lesson} hasVideo={r.driveFileId !== null} />
                   </td>
                   <td className="px-3 py-2 text-gray-600">{r.uploadedBy?.name ?? "—"}</td>
                   <td className="px-3 py-2 text-right">{r._count.purchases}</td>
@@ -385,14 +393,14 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
             })}
             {recordings.length > 0 && shown.length === 0 && (
               <tr>
-                <td colSpan={9} className="px-3 py-6 text-center text-gray-500">
+                <td colSpan={10} className="px-3 py-6 text-center text-gray-500">
                   No recordings match these filters.
                 </td>
               </tr>
             )}
             {recordings.length === 0 && (
               <tr>
-                <td colSpan={9} className="px-3 py-6 text-center text-gray-500">
+                <td colSpan={10} className="px-3 py-6 text-center text-gray-500">
                   No recordings for {centre.name} yet. They appear here once a teacher sends some,
                   or you add them above.
                 </td>

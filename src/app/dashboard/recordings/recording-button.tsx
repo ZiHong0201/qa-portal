@@ -1,37 +1,40 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState } from "react";
 import { exchangeForRecording } from "@/lib/actions/recordings";
 import { useUiLang } from "@/components/ui-language";
 import { rewardsText } from "@/lib/text/rewards";
 
 /**
- * Exchange points for a recording, or - once exchanged - open it. The link
- * comes from the server only after the exchange, so it is never in the page
- * for a student who has not paid.
+ * Exchange points for a recording, or - once exchanged - open it: in the
+ * portal's player, or in Zoom. A Zoom link comes from the server only after
+ * the exchange, so it is never in the page for a student who has not paid.
  */
 export function RecordingButton({
   recordingId,
   cost,
   canAfford,
-  shareLink,
+  watch,
 }: {
   recordingId: string;
   cost: number;
   canAfford: boolean;
-  shareLink: string | null;
+  /** Where to watch it: a page of the portal, or its Zoom link. Null until exchanged for. */
+  watch: { href: string } | { zoom: string } | null;
 }) {
   const [state, formAction, pending] = useActionState(exchangeForRecording.bind(null, recordingId), {});
   const t = rewardsText[useUiLang()].gift;
 
-  if (shareLink) {
-    return (
-      <a
-        href={shareLink}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="self-start rounded-md bg-emerald-600 px-3 py-1.5 text-sm whitespace-nowrap text-white hover:bg-emerald-700"
-      >
+  if (watch) {
+    const look =
+      "self-start rounded-md bg-emerald-600 px-3 py-1.5 text-sm whitespace-nowrap text-white hover:bg-emerald-700";
+    return "href" in watch ? (
+      <Link href={watch.href} className={look}>
+        ▶ {t.watchRecording}
+      </Link>
+    ) : (
+      <a href={watch.zoom} target="_blank" rel="noopener noreferrer" className={look}>
         ▶ {t.watchRecording}
       </a>
     );

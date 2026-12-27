@@ -1,6 +1,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import type { Session } from "next-auth";
 import { auth } from "@/auth";
 import { isSuspended, suspendedError } from "@/lib/suspension";
 import { getUiLang } from "@/lib/i18n.server";
@@ -9,16 +10,18 @@ import { prisma } from "@/lib/prisma";
 import { logActivity } from "@/lib/activity.server";
 import { canEditSubject, editableSubjects, isAdmin, isStaff } from "@/lib/permissions";
 import {
+  checkDriveFile,
   createUploadKey,
   exchangeRecording,
   importRecordingsCsv,
   recordingCentresFor,
   revokeUploadKey,
   saveRecordingPrices,
+  setDriveVideo,
   setRecordingEnabled,
   setRecordingsEnabled,
 } from "@/lib/recordings.server";
-import { MAX_RECORDING_PRICE, classNameFor } from "@/lib/recordings";
+import { MAX_RECORDING_PRICE, classNameFor, driveFileIdFrom } from "@/lib/recordings";
 
 export type RecordingExchangeState = { error?: string; success?: string; link?: string };
 
@@ -197,6 +200,67 @@ export async function switchRecording(recordingId: string, on: boolean): Promise
     );
   }
   refresh();
+}
+
+/**
+ * Gives a recording its Google Drive video, so students watch it in the
+ * portal's player. The file has to be open to anyone with the link, or Drive's
+ * player shows nothing, and have downloading turned off: both are checked as a
+ * visitor would find them, and a file that fails is not saved.
+ */
+export async function saveDriveVideo(
+  recordingId: string,
+  _prev: { error?: string; success?: string },
+  formData: FormData
+): Promise<{ error?: string; success?: string }> {
+  const session = await auth();
+  const centres = await recordingCentresFor(session);
+  if (centres.length === 0) return { error: NOT_YOURS };
+
+  const link = formData.get("driveLink");
+  const fileId = typeof link === "string" ? driveFileIdFrom(link) : null;
+  if (!fileId) return { error: "Paste the video's own Drive link, starting https://drive.google.com/file/d/" };
+
+  const { opens, downloads } = await checkDriveFile(fileId);
+  if (opens === false) {
+    return { error: "Drive won't open this video for students. In Drive, share it with Anyone with the link, as Viewer." };
+  }
+  if (downloads === true) {
+    return { error: "Students could download this video. In Drive's share settings, turn off download for viewers first." };
+  }
+
+  if (!(await setDriveVideo(recordingId, fileId, centres.map((c) => c.id)))) return { error: NOT_YOURS };
+  await logDriveVideo(session, recordingId, "Set the Drive video of");
+  refresh();
+  return {
+    success:
+      opens === null || downloads === null
+        ? "Saved, but its sharing could not be checked. Try Preview."
+        : "Saved. Students watch it in the portal.",
+  };
+}
+
+/** Takes a recording's Drive video away: it opens in Zoom again. */
+export async function removeDriveVideo(recordingId: string): Promise<void> {
+  const session = await auth();
+  const centres = await recordingCentresFor(session);
+  if (!(await setDriveVideo(recordingId, null, centres.map((c) => c.id)))) throw new Error(NOT_YOURS);
+  await logDriveVideo(session, recordingId, "Removed the Drive video of");
+  refresh();
+}
+
+async function logDriveVideo(session: Session | null, recordingId: string, did: string) {
+  if (!session) return;
+  const r = await prisma.classRecording.findUnique({
+    where: { id: recordingId },
+    select: { lesson: true, grade: true, subject: true },
+  });
+  await logActivity(
+    session,
+    "recording.update",
+    `${did} recording "${r?.lesson ?? recordingId}"${r ? ` (${r.grade} ${r.subject})` : ""}`,
+    recordingId
+  );
 }
 
 export type UploadKeyState = { error?: string; key?: string; teacher?: string };

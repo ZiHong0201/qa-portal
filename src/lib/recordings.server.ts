@@ -7,6 +7,7 @@ import { isStaff, visibleCentreIds } from "@/lib/permissions";
 import { dayKey } from "@/lib/check-in";
 import { getStudentBalance } from "@/lib/points";
 import {
+  goneOn,
   isWatchable,
   newerFirst,
   parseRecordingsCsv,
@@ -377,11 +378,17 @@ export type StudentRecording = {
   day: string;
   startTime: string;
   minutes: number;
-  deletesOn: string;
+  /** The first day it can no longer be watched. */
+  goneOn: string;
   isLatest: boolean;
   cost: number;
-  /** Set only once they have exchanged for it, and only while Zoom has it. */
+  /**
+   * Set only once they have exchanged for it, only while Zoom has it, and only
+   * when it is not played in the portal.
+   */
   shareLink: string | null;
+  /** Watched in the portal's player, at /dashboard/recordings/<id>. */
+  inPortal: boolean;
   purchased: boolean;
 };
 
@@ -442,6 +449,7 @@ export async function recordingsForStudent(
         minutes: true,
         deletesOn: true,
         shareLink: true,
+        driveFileId: true,
         purchases: { where: { studentId }, select: { id: true } },
       },
     }),
@@ -451,7 +459,7 @@ export async function recordingsForStudent(
   const today = dayKey();
 
   const recordings = all
-    .filter((r) => isWatchable(r.deletesOn, today))
+    .filter((r) => isWatchable(goneOn(r), today))
     .sort(newerFirst)
     .map((r) => {
       const purchased = r.purchases.length > 0;
@@ -463,10 +471,11 @@ export async function recordingsForStudent(
         day: r.day,
         startTime: r.startTime,
         minutes: r.minutes,
-        deletesOn: r.deletesOn,
+        goneOn: goneOn(r),
         isLatest,
         cost: recordingCost(isLatest, prices),
-        shareLink: purchased ? r.shareLink : null,
+        shareLink: purchased && !r.driveFileId ? r.shareLink : null,
+        inPortal: r.driveFileId !== null,
         purchased,
       };
     });
@@ -504,7 +513,7 @@ export async function exchangeRecording(
     return { ok: false, reason: "unavailable" };
   }
   if (!recording.enabled || !(await getRecordingsEnabled(recording.centreId))) return { ok: false, reason: "closed" };
-  if (!isWatchable(recording.deletesOn, dayKey())) return { ok: false, reason: "deleted" };
+  if (!isWatchable(goneOn(recording), dayKey())) return { ok: false, reason: "deleted" };
 
   const [siblings, prices] = await Promise.all([
     prisma.classRecording.findMany({
@@ -540,4 +549,103 @@ export async function exchangeRecording(
     throw e;
   }
   return { ok: true, cost, lesson: recording.lesson };
+}
+
+// ---------------------------------------------------------------------------
+// The portal's own player, for recordings with a Drive video.
+//
+// Drive's player only plays on another site if the file is open to anyone with
+// the link, so the link is kept out of the page: the player's frame points at
+// /api/recordings/<id>/video, which checks who is asking each time and only
+// then sends the frame on to Drive.
+// ---------------------------------------------------------------------------
+
+export type PortalVideo = { id: string; lesson: string; subject: string; day: string; driveFileId: string };
+
+/**
+ * The video, if this student may watch it now: they exchanged for it, it is
+ * still switched on for their centre, and its time is not up.
+ */
+export async function videoForStudent(studentId: string, recordingId: string): Promise<PortalVideo | null> {
+  const r = await prisma.classRecording.findFirst({
+    where: { id: recordingId, enabled: true, driveFileId: { not: null }, purchases: { some: { studentId } } },
+  });
+  if (!r?.driveFileId || !isWatchable(goneOn(r), dayKey())) return null;
+  // Their own class still: a student who changed centre or form loses it here
+  // as they do on the list.
+  const student = await loadStudent(studentId);
+  const classes = student && classesOf(student);
+  if (!classes || classes.centreId !== r.centreId || classes.grade !== r.grade || !classes.subject.in.includes(r.subject)) {
+    return null;
+  }
+  if (!(await getRecordingsEnabled(r.centreId))) return null;
+  return { id: r.id, lesson: r.lesson, subject: r.subject, day: r.day, driveFileId: r.driveFileId };
+}
+
+/** The video for staff trying the player out, at one of their own centres. */
+export async function videoForStaff(session: Session | null, recordingId: string): Promise<PortalVideo | null> {
+  const centres = await recordingCentresFor(session);
+  if (centres.length === 0) return null;
+  const r = await prisma.classRecording.findFirst({
+    where: { id: recordingId, centreId: { in: centres.map((c) => c.id) }, driveFileId: { not: null } },
+    select: { id: true, lesson: true, subject: true, day: true, driveFileId: true },
+  });
+  return r?.driveFileId ? { ...r, driveFileId: r.driveFileId } : null;
+}
+
+/** Sets or clears one recording's Drive video. False if it is not at `centreIds`. */
+export async function setDriveVideo(recordingId: string, fileId: string | null, centreIds: string[]): Promise<boolean> {
+  const { count } = await prisma.classRecording.updateMany({
+    where: { id: recordingId, centreId: { in: centreIds } },
+    data: { driveFileId: fileId },
+  });
+  return count === 1;
+}
+
+const DRIVE_TIMEOUT_MS = 8000;
+
+/**
+ * What a visitor who is not signed in to Google can do with a Drive file: open
+ * it, and download it. Null where Drive's answer could not be read.
+ */
+export async function checkDriveFile(fileId: string): Promise<{ opens: boolean | null; downloads: boolean | null }> {
+  const ask = (url: string) =>
+    fetch(url, {
+      redirect: "manual",
+      cache: "no-store",
+      headers: { "Accept-Language": "en" },
+      signal: AbortSignal.timeout(DRIVE_TIMEOUT_MS),
+    });
+
+  let opens: boolean | null = null;
+  try {
+    const res = await ask(drivePreviewUrl(fileId));
+    await res.body?.cancel();
+    if (res.status === 200) opens = true;
+    // A private file asks the visitor to sign in; a wrong id is not found.
+    else if (res.status === 404 || res.status === 401 || res.status === 403) opens = false;
+    else if ((res.headers.get("location") ?? "").includes("accounts.google.com")) opens = false;
+  } catch {}
+  if (opens === false) return { opens, downloads: null };
+
+  let downloads: boolean | null = null;
+  try {
+    const res = await ask(`https://drive.usercontent.google.com/download?id=${fileId}&export=download`);
+    if (res.headers.get("content-disposition")?.startsWith("attachment")) {
+      await res.body?.cancel();
+      downloads = true;
+    } else if ((res.headers.get("content-type") ?? "").includes("text/html")) {
+      const page = await res.text();
+      if (/given you permission to download|Can.{1,6}t download file/i.test(page)) downloads = false;
+      else if (/Download anyway|Virus scan warning/i.test(page)) downloads = true;
+    } else {
+      await res.body?.cancel();
+    }
+  } catch {}
+  return { opens, downloads };
+}
+
+/** Drive's own player for a file, made to sit in another page. */
+export function drivePreviewUrl(fileId: string): string {
+  return `https://drive.google.com/file/d/${fileId}/preview`;
 }

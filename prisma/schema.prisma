@@ -1123,6 +1123,11 @@ model ClassRecording {
   // exchanged, and an exchange for it stops showing the link, from then on.
   deletesOn String
 
+  // Its video in Google Drive, if an admin gave one: students then watch it in
+  // the portal's own player rather than in Zoom, and for longer - see
+  // goneOn in lib/recordings.ts.
+  driveFileId String?
+
   // Switched off by an admin on /admin/recordings: hidden from every student,
   // including any who already paid for it, until switched back on. There is
   // also a switch for the whole feature, in PortalSetting.

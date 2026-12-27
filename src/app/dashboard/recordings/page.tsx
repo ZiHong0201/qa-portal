@@ -3,14 +3,16 @@ import { auth } from "@/auth";
 import { getStudentBalance } from "@/lib/points";
 import { getUiLang } from "@/lib/i18n.server";
 import { dateLocale } from "@/lib/i18n";
+import { viewerBase } from "@/lib/front-door.server";
 import { rewardsText } from "@/lib/text/rewards";
 import { previousDayKey } from "@/lib/check-in";
 import { recordingsForStudent } from "@/lib/recordings.server";
 import { RecordingButton } from "./recording-button";
 
 /**
- * Class recordings: the Zoom recordings of the student's own classes, paid for
- * with the same points as the gift exchange. Only YH Ideal Academy has them,
+ * Class recordings: the recordings of the student's own classes, paid for with
+ * the same points as the gift exchange. One with a Drive video opens in the
+ * portal's own player (./[id]), the rest in Zoom. Only YH Ideal Academy has them,
  * so only its students have the link here; anyone else reaching the page
  * finds it empty. With the feature switched off on /admin/recordings, the
  * link goes and the page says so.
@@ -24,9 +26,10 @@ export default async function RecordingsPage(props: PageProps<"/dashboard/record
   const lang = await getUiLang();
   const t = rewardsText[lang].gift;
 
-  const [balance, { recordings, prices, open }] = await Promise.all([
+  const [balance, { recordings, prices, open }, base] = await Promise.all([
     getStudentBalance(userId),
     recordingsForStudent(userId),
+    viewerBase(),
   ]);
   const subjects = [...new Set(recordings.map((r) => r.subject))].sort();
   const asked = (await props.searchParams).subject;
@@ -86,13 +89,15 @@ export default async function RecordingsPage(props: PageProps<"/dashboard/record
                 )}
               </p>
               <p className="text-sm text-gray-500">{t.recordingWhen(shortDay(r.day), r.startTime, r.minutes)}</p>
-              <p className="text-xs text-gray-400">{t.watchUntil(shortDay(previousDayKey(r.deletesOn)))}</p>
+              <p className="text-xs text-gray-400">{t.watchUntil(shortDay(previousDayKey(r.goneOn)))}</p>
             </div>
             <RecordingButton
               recordingId={r.id}
               cost={r.cost}
               canAfford={balance.balance >= r.cost}
-              shareLink={r.shareLink}
+              watch={
+                !r.purchased ? null : r.inPortal ? { href: `${base}/dashboard/recordings/${r.id}` } : r.shareLink ? { zoom: r.shareLink } : null
+              }
             />
           </li>
         ))}
