@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { SantaHat } from "@/components/santa-hat";
 import { CHRISTMAS_2026, inSeason } from "@/lib/seasons";
-import { auth, signOut } from "@/auth";
+import { auth } from "@/auth";
 import { getStudentNav } from "@/lib/points";
 import { canManageRecordings } from "@/lib/recordings.server";
-import { SubmitButton } from "@/components/submit-button";
+import { LogOutForm } from "@/components/log-out-form";
 import { CountBadge, NavDrawer, type NavLink } from "@/components/nav-drawer";
 import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
@@ -188,20 +188,14 @@ export async function Nav() {
   const width = isStaff ? "max-w-screen-2xl" : "max-w-5xl";
 
   const logOut = (
-    <form
-      action={async () => {
-        "use server";
-        // Back to their own brand's front door - its admin login for staff.
-        await signOut({ redirectTo: isStaff ? staffLoginPath(brand) : brand.signedOutHome });
-      }}
+    <LogOutForm
+      // Back to their own brand's front door - its admin login for staff.
+      to={isStaff ? staffLoginPath(brand) : brand.signedOutHome}
+      pendingText={t.loggingOut}
+      buttonClassName="w-full rounded-lg border border-sky-200 px-3 py-2 text-sm font-medium text-sky-700 hover:bg-sky-50 md:w-auto md:py-1.5"
     >
-      <SubmitButton
-        pendingText={t.loggingOut}
-        className="w-full rounded-lg border border-sky-200 px-3 py-2 text-sm font-medium text-sky-700 hover:bg-sky-50 md:w-auto md:py-1.5"
-      >
-        {t.logOut}
-      </SubmitButton>
-    </form>
+      {t.logOut}
+    </LogOutForm>
   );
 
   return (
