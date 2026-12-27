@@ -255,13 +255,13 @@ export function RecordingPlayer({
           <div className="relative overflow-hidden" style={fit ? { width: fit.width, height: fit.height } : { width: "100%", height: "100%" }}>
             <p className="absolute inset-0 flex items-center justify-center text-sm text-gray-400">{t.loadingVideo}</p>
             {/* No pop-ups, so Drive's "open in a new window" button goes nowhere;
-              no full screen of its own, which would leave the watermark and the
-              checks behind. */}
+              no full screen or picture-in-picture of its own, which would leave
+              the watermark and the checks behind. */}
             <iframe
               ref={frame}
               src={src}
               title={title}
-              allow="autoplay; encrypted-media; fullscreen 'none'"
+              allow="autoplay; encrypted-media; fullscreen 'none'; picture-in-picture 'none'"
               sandbox="allow-scripts allow-same-origin"
               referrerPolicy="no-referrer"
               inert={phase === "checking"}
