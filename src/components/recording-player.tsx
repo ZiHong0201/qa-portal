@@ -64,12 +64,15 @@ export function RecordingPlayer({
   src,
   title,
   watermark,
+  logo,
   logoutTo,
 }: {
   /** The portal's own address for the video, never Drive's. */
   src: string;
   title: string;
   watermark: string;
+  /** The centre's logo, a square image; null leaves its spot black. */
+  logo: string | null;
   /** Where logging out lands. Null for staff trying it out: nobody is logged out. */
   logoutTo: string | null;
 }) {
@@ -276,12 +279,18 @@ export function RecordingPlayer({
                 transform: `scale(${scale})`,
               }}
             />
-            {/* Hides that button while the top of the frame is in view. */}
+            {/* The centre's logo, on a solid square: hides that button, and takes
+              its taps, while the top of the frame is in view. */}
             {controls !== "hidden" && (
               <div
-                className="absolute rounded-md bg-black"
+                className={`absolute overflow-hidden rounded-md ${logo ? "bg-white" : "bg-black"}`}
                 style={{ top: 6 * scale, right: 10 * scale, width: 52 * scale, height: 52 * scale }}
-              />
+              >
+                {logo && (
+                  // eslint-disable-next-line @next/next/no-img-element -- a small file of the portal's own
+                  <img src={logo} alt="" draggable={false} className="h-full w-full object-contain" />
+                )}
+              </div>
             )}
             {(controls === "hidden" || controls === "shown") && (
               <div
@@ -310,7 +319,7 @@ export function RecordingPlayer({
           <button
             type="button"
             onClick={toggleFull}
-            className="absolute top-2 right-2 z-10 rounded-md border border-gray-600 bg-gray-900 px-3 py-1.5 text-xs text-gray-100 hover:bg-gray-800"
+            className="absolute top-2 left-2 z-10 rounded-md border border-gray-600 bg-gray-900 px-3 py-1.5 text-xs text-gray-100 hover:bg-gray-800"
           >
             {t.exitFullScreen}
           </button>
