@@ -213,7 +213,7 @@ export function RecordingPlayer({
             )}
             <p
               aria-hidden
-              className="pointer-events-none absolute max-w-full truncate px-2 text-sm font-semibold text-white/60 transition-[left,top,transform] ease-linear [text-shadow:0_0_3px_rgb(0_0_0/0.9)] sm:text-base"
+              className="pointer-events-none absolute max-w-full truncate px-2 text-sm font-semibold text-white/25 transition-[left,top,transform] ease-linear [text-shadow:0_0_2px_rgb(0_0_0/0.35)] sm:text-base"
               style={{
                 left: `${spot.x}%`,
                 top: `${spot.y}%`,

@@ -1184,6 +1184,11 @@ model RecordingPurchase {
   recordingId String
 
   cost      Int
+  // The last day they can watch it, "YYYY-MM-DD": the centre's number of days
+  // after the exchange, unless a teacher moved it for them. Null on exchanges
+  // from before there was a due date - see watchUntilOf in lib/recordings.ts.
+  watchUntil String?
+
   createdAt DateTime @default(now())
 
   @@unique([studentId, recordingId]) // paying twice for one recording is refused

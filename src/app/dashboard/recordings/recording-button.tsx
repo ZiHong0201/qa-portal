@@ -23,7 +23,7 @@ export function RecordingButton({
   /** Where to watch it: a page of the portal, or its Zoom link. Null until exchanged for. */
   watch: { href: string } | { zoom: string } | null;
 }) {
-  const [state, formAction, pending] = useActionState(exchangeForRecording.bind(null, recordingId), {});
+  const [state, formAction, pending] = useActionState(exchangeForRecording, {});
   const t = rewardsText[useUiLang()].gift;
 
   if (watch) {
@@ -42,6 +42,9 @@ export function RecordingButton({
 
   return (
     <form action={formAction} className="flex flex-col items-end gap-1">
+      {/* A field rather than .bind(): with a bound action, a form sent before
+          the page's script has loaded kept the server rendering for ever. */}
+      <input type="hidden" name="recordingId" value={recordingId} />
       {state.error && <p className="max-w-[14rem] text-right text-xs text-red-700">{state.error}</p>}
       {state.success && <p className="max-w-[14rem] text-right text-xs text-green-700">{state.success}</p>}
       <button
@@ -49,7 +52,7 @@ export function RecordingButton({
         disabled={pending || !canAfford || !!state.success}
         className="rounded-md bg-sky-600 px-3 py-1.5 text-sm whitespace-nowrap text-white hover:bg-sky-700 disabled:cursor-not-allowed disabled:opacity-40"
       >
-        {pending ? t.exchanging : canAfford ? `${t.exchange} · ${t.cost(cost)}` : t.notEnoughPoints}
+        {pending ? t.exchanging : cost === 0 ? t.freeExchange : canAfford ? `${t.exchange} · ${t.cost(cost)}` : t.notEnoughPoints}
       </button>
     </form>
   );

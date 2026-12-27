@@ -10,28 +10,29 @@ import { prisma } from "@/lib/prisma";
 import { logActivity } from "@/lib/activity.server";
 import { canEditSubject, editableSubjects, isAdmin, isStaff } from "@/lib/permissions";
 import {
+  addFreeStudent,
   checkDriveFile,
   createUploadKey,
   exchangeRecording,
   importRecordingsCsv,
   recordingCentresFor,
+  removeFreeStudent,
   revokeUploadKey,
   saveRecordingPrices,
+  saveWatchDays,
   setDriveVideo,
   setRecordingEnabled,
   setRecordingsEnabled,
+  setWatchUntil,
 } from "@/lib/recordings.server";
-import { MAX_RECORDING_PRICE, classNameFor, driveFileIdFrom } from "@/lib/recordings";
+import { MAX_RECORDING_PRICE, MAX_WATCH_DAYS, classNameFor, driveFileIdFrom } from "@/lib/recordings";
 
 export type RecordingExchangeState = { error?: string; success?: string; link?: string };
 
 /** A student spending points to watch one class recording. */
 export async function exchangeForRecording(
-  recordingId: string,
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   _prev: RecordingExchangeState,
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  _formData: FormData
+  formData: FormData
 ): Promise<RecordingExchangeState> {
   const lang = await getUiLang();
   const t = rewardsText[lang].gift;
@@ -39,7 +40,7 @@ export async function exchangeForRecording(
   if (!session || session.user.role !== "STUDENT") return { error: t.mustBeStudent };
   if (await isSuspended(session.user.id)) return { error: suspendedError(lang) };
 
-  const result = await exchangeRecording(session.user.id, recordingId);
+  const result = await exchangeRecording(session.user.id, String(formData.get("recordingId") ?? ""));
   if (!result.ok) {
     const why = {
       unavailable: t.recordingUnavailable,
@@ -131,7 +132,7 @@ export async function uploadRecordingsCsv(
   };
 }
 
-/** The admin page's price form: what a centre's latest and older recordings cost. */
+/** The admin page's price form: what a centre's recordings cost, and how long an exchange lasts. */
 export async function updateRecordingPrices(
   _prev: { error?: string; success?: string },
   formData: FormData
@@ -150,18 +151,72 @@ export async function updateRecordingPrices(
     return { error: `Enter whole numbers of points from 0 to ${MAX_RECORDING_PRICE.toLocaleString("en")}.` };
   }
 
+  const days = Number(formData.get("days"));
+  if (!Number.isInteger(days) || days < 1 || days > MAX_WATCH_DAYS) {
+    return { error: `Enter a whole number of days from 1 to ${MAX_WATCH_DAYS}.` };
+  }
+
   await saveRecordingPrices(centre.id, { latest, older });
+  await saveWatchDays(centre.id, days);
   const session = await auth();
   if (session) {
     await logActivity(
       session,
       "recording.update",
-      `Set recording prices for ${centre.name}: latest ${latest} points, older ${older}`,
+      `Set recording prices for ${centre.name}: latest ${latest} points, older ${older}, ${days} days to watch`,
       centre.id
     );
   }
   refresh();
-  return { success: `Saved: latest ${latest} points, older ${older}.` };
+  return { success: `Saved: latest ${latest} points, older ${older}, ${days} days to watch.` };
+}
+
+/** Makes recordings free for one student at the centre, by their login email. */
+export async function makeFreeForStudent(
+  _prev: { error?: string; success?: string },
+  formData: FormData
+): Promise<{ error?: string; success?: string }> {
+  const centre = await adminCentre(formData.get("centreId"));
+  if (!centre) return { error: ADMINS_ONLY };
+  const email = String(formData.get("email") ?? "").trim().toLowerCase();
+  const student = email ? await addFreeStudent(centre.id, email) : null;
+  if (!student) return { error: `No student at ${centre.name} logs in with that email.` };
+  const session = await auth();
+  if (session) {
+    await logActivity(session, "recording.update", `Made recordings free for ${student.name} at ${centre.name}`, student.id);
+  }
+  refresh();
+  return { success: `Free for ${student.name} from now on.` };
+}
+
+/** Back to the usual price for that student. What they already have stays theirs. */
+export async function endFreeForStudent(centreId: string, studentId: string): Promise<void> {
+  const centre = await adminCentre(centreId);
+  if (!centre) throw new Error(ADMINS_ONLY);
+  await removeFreeStudent(centre.id, studentId);
+  const session = await auth();
+  if (session) await logActivity(session, "recording.update", `Ended free recordings for a student at ${centre.name}`, studentId);
+  refresh();
+}
+
+/** Moves the day one student's exchange can be watched until. */
+export async function changeDueDate(
+  _prev: { error?: string; success?: string },
+  formData: FormData
+): Promise<{ error?: string; success?: string }> {
+  const session = await auth();
+  const centres = await recordingCentresFor(session);
+  if (centres.length === 0) return { error: NOT_YOURS };
+  const day = formData.get("watchUntil");
+  if (typeof day !== "string" || !DAY.test(day)) return { error: "Choose a date." };
+  const changed = await setWatchUntil(String(formData.get("purchaseId") ?? ""), day, centres.map((c) => c.id));
+  if (!changed) return { error: NOT_YOURS };
+  if (session) {
+    await logActivity(session, "recording.update", `Set ${changed.student}'s due date for "${changed.lesson}" to ${day}`, changed.recordingId);
+  }
+  revalidatePath(`/admin/recordings/${changed.recordingId}`);
+  revalidatePath("/dashboard", "layout");
+  return { success: "Saved." };
 }
 
 /**

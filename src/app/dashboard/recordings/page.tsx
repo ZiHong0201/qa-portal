@@ -5,7 +5,6 @@ import { getUiLang } from "@/lib/i18n.server";
 import { dateLocale } from "@/lib/i18n";
 import { viewerBase } from "@/lib/front-door.server";
 import { rewardsText } from "@/lib/text/rewards";
-import { previousDayKey } from "@/lib/check-in";
 import { recordingsForStudent } from "@/lib/recordings.server";
 import { RecordingButton } from "./recording-button";
 
@@ -26,7 +25,7 @@ export default async function RecordingsPage(props: PageProps<"/dashboard/record
   const lang = await getUiLang();
   const t = rewardsText[lang].gift;
 
-  const [balance, { recordings, prices, open }, base] = await Promise.all([
+  const [balance, { recordings, prices, free, open }, base] = await Promise.all([
     getStudentBalance(userId),
     recordingsForStudent(userId),
     viewerBase(),
@@ -53,7 +52,7 @@ export default async function RecordingsPage(props: PageProps<"/dashboard/record
       <p className="mb-3 text-sm text-gray-500">{t.youHave(balance.balance)}</p>
       {open && (
         <p className="mb-6 rounded-lg border border-sky-100 bg-sky-50 px-3 py-2 text-sm text-sky-900">
-          {t.recordingsNote(prices.latest, prices.older)}
+          {free ? t.recordingsFree : t.recordingsNote(prices.latest, prices.older)}
         </p>
       )}
 
@@ -89,16 +88,16 @@ export default async function RecordingsPage(props: PageProps<"/dashboard/record
                 )}
               </p>
               <p className="text-sm text-gray-500">{t.recordingWhen(shortDay(r.day), r.startTime, r.minutes)}</p>
-              <p className="text-xs text-gray-400">{t.watchUntil(shortDay(previousDayKey(r.goneOn)))}</p>
+              <p className="text-xs text-gray-400">{(r.ended ? t.watchEnded : r.purchased ? t.watchUntil : t.watchUntilIfNow)(shortDay(r.watchUntil))}</p>
             </div>
-            <RecordingButton
+            {!r.ended && <RecordingButton
               recordingId={r.id}
               cost={r.cost}
-              canAfford={balance.balance >= r.cost}
+              canAfford={r.cost === 0 || balance.balance >= r.cost}
               watch={
                 !r.purchased ? null : r.inPortal ? { href: `${base}/dashboard/recordings/${r.id}` } : r.shareLink ? { zoom: r.shareLink } : null
               }
-            />
+            />}
           </li>
         ))}
         {recordings.length === 0 && <p className="text-gray-500">{open ? t.noRecordings : t.recordingsClosed}</p>}

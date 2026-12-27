@@ -5,10 +5,12 @@ import { auth } from "@/auth";
 import { canEditSubject, editableSubjects, isAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { dayKey } from "@/lib/check-in";
-import { DRIVE_WATCH_DAYS, goneOn, isWatchable, newerFirst } from "@/lib/recordings";
+import { DRIVE_OFFER_DAYS, goneOn, isWatchable, newerFirst } from "@/lib/recordings";
 import {
   getRecordingsEnabled,
   getRecordingPrices,
+  getFreeStudents,
+  getWatchDays,
   lastImport,
   recordingCentresFor,
   sharedTokenEnabled,
@@ -19,6 +21,7 @@ import { UploadForm } from "./upload-form";
 import { AddLinkForm } from "./add-link-form";
 import { getGradeNames } from "@/lib/grades";
 import { PriceForm } from "./price-form";
+import { FreeStudentsForm } from "./free-students-form";
 import { MakeKeyForm } from "./make-key-form";
 import { DriveVideoForm } from "./drive-video-form";
 import { RecordingFilters, type RecordingStatus } from "./recording-filters";
@@ -49,7 +52,7 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
   const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v) ?? "";
   const centre = centres.find((c) => c.id === one(params.centre)) ?? centres[0];
 
-  const [recordings, last, prices, featureOn, teachers, subjects, grades] = await Promise.all([
+  const [recordings, last, prices, featureOn, teachers, subjects, grades, watchDays, freeStudents] = await Promise.all([
     prisma.classRecording.findMany({
       where: { centreId: centre.id },
       select: {
@@ -92,6 +95,8 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
     // For the prompt a teacher's AI works from: the exact names the import matches.
     prisma.subject.findMany({ orderBy: { name: "asc" }, select: { name: true } }),
     getGradeNames(),
+    getWatchDays(centre.id),
+    getFreeStudents(centre.id),
   ]);
   recordings.sort(newerFirst);
 
@@ -144,7 +149,7 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
         Zoom recordings for {centre.name} students. A student sees the recordings of their own form
         and subject: the latest costs {prices.latest} points, older ones {prices.older}. Each opens in
         Zoom until Zoom deletes it; give it a Drive video in the list below and it plays inside the
-        portal instead, for {DRIVE_WATCH_DAYS} days after the class.
+        portal instead, and can be exchanged for until {DRIVE_OFFER_DAYS} days after the class.
       </p>
 
       {centres.length > 1 && (
@@ -199,8 +204,10 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
 
       {admin && (
         <section className="mb-6 rounded-lg border border-gray-200 bg-white p-4">
-          <h2 className="mb-3 font-medium">Points per recording</h2>
-          <PriceForm prices={prices} centreId={centre.id} />
+          <h2 className="mb-3 font-medium">Points and due date</h2>
+          <PriceForm prices={prices} days={watchDays} centreId={centre.id} />
+          <h3 className="mt-5 mb-1 text-sm font-medium">Free for these students</h3>
+          <FreeStudentsForm centreId={centre.id} students={freeStudents} />
         </section>
       )}
 
@@ -371,7 +378,15 @@ export default async function RecordingsAdminPage(props: PageProps<"/admin/recor
                     <DriveVideoForm recordingId={r.id} lesson={r.lesson} hasVideo={r.driveFileId !== null} />
                   </td>
                   <td className="px-3 py-2 text-gray-600">{r.uploadedBy?.name ?? "—"}</td>
-                  <td className="px-3 py-2 text-right">{r._count.purchases}</td>
+                  <td className="px-3 py-2 text-right">
+                    {r._count.purchases === 0 ? (
+                      0
+                    ) : (
+                      <Link href={`/admin/recordings/${r.id}`} className="text-sky-700 hover:underline" title="Who, and until when">
+                        {r._count.purchases}
+                      </Link>
+                    )}
+                  </td>
                   <td className="px-3 py-2 text-right">{r.purchases.reduce((sum, p) => sum + p.cost, 0)}</td>
                   <td className="px-3 py-2 text-right">
                     <form action={switchRecording.bind(null, r.id, !r.enabled)}>
