@@ -179,7 +179,9 @@ export function RecordingPlayer({
       tabIndex={-1}
       className={`flex flex-col overflow-hidden bg-black outline-none select-none ${fills ? "fixed inset-0 z-[1000]" : "relative rounded-lg"}`}
     >
-      <div className={`relative w-full overflow-hidden ${big ? "min-h-0 flex-1" : "aspect-video min-h-56"}`}>
+      {/* Drive's player is never shorter than 300px: any less, as on a phone held
+        upright, and the bottom of its controls is cut off. */}
+      <div className={`relative w-full overflow-hidden ${big ? "min-h-0 flex-1" : "aspect-video min-h-[300px]"}`}>
         {phase !== "out" && (
           <>
             <p className="absolute inset-0 flex items-center justify-center text-sm text-gray-400">{t.loadingVideo}</p>
