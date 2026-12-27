@@ -28,8 +28,14 @@ const MIN_FRAME_PX = 300;
  * and shrunk onto it, so they come out at this share of their size.
  */
 const TOUCH_SCALE = 0.6;
-/** But never laid out less tall than this: the lower row, with play and pause, would fall below it. */
-const TOUCH_MIN_FRAME_PX = 460;
+/** But never laid out narrower than this, so on a phone held upright they come out smaller still. */
+const TOUCH_MIN_WIDTH_PX = 818;
+/**
+ * And made taller than the picture where that would be less tall than this, so
+ * the buttons have as much room upright as sideways. The area's own height,
+ * further down, leaves room for it: 700 * 0.6 = 420px, and 700 / 818 = 85.6%.
+ */
+const TOUCH_MIN_HEIGHT_PX = 700;
 /** The top of that frame, which holds the time bar. */
 const TOUCH_TOP_PX = 110;
 /** How much of its bottom can hold the two rows of buttons, which sit further apart the taller it is. */
@@ -101,7 +107,7 @@ export function RecordingPlayer({
   const [spot, setSpot] = useState({ x: 50, y: 12 });
   const [buttonSpot, setButtonSpot] = useState({ x: 50, y: 60 });
   const [controls, setControls] = useState<Controls>("start");
-  // The picture's size and how the frame is scaled onto it; null until measured.
+  // The size of what is shown and how the frame is scaled onto it; null until measured.
   const [fit, setFit] = useState<{ width: number; height: number; scale: number; touch: boolean; above: number } | null>(null);
   const [isFull, setIsFull] = useState(false);
   // iPhones have no full screen for anything but a bare video, which would
@@ -139,7 +145,7 @@ export function RecordingPlayer({
     };
   }, []);
 
-  // The largest 16:9 picture that fits, so the frame shows no bars of its own.
+  // The largest 16:9 picture that fits.
   useEffect(() => {
     const el = area.current;
     if (!el || typeof ResizeObserver === "undefined") return;
@@ -147,9 +153,11 @@ export function RecordingPlayer({
     const observer = new ResizeObserver(([entry]) => {
       const { width: w, height: h } = entry.contentRect;
       if (w === 0 || h === 0) return;
-      const height = Math.min(h, (w * 9) / 16);
-      const scale = touch ? Math.min(TOUCH_SCALE, height / TOUCH_MIN_FRAME_PX) : Math.min(1, height / MIN_FRAME_PX);
-      setFit({ width: (height * 16) / 9, height, scale, touch, above: (h - height) / 2 });
+      const picture = Math.min(h, (w * 9) / 16);
+      const width = (picture * 16) / 9;
+      const scale = touch ? Math.min(TOUCH_SCALE, width / TOUCH_MIN_WIDTH_PX) : Math.min(1, picture / MIN_FRAME_PX);
+      const height = touch ? Math.min(h, Math.max(picture, TOUCH_MIN_HEIGHT_PX * scale)) : picture;
+      setFit({ width, height, scale, touch, above: (h - height) / 2 });
     });
     observer.observe(el);
     return () => observer.disconnect();
@@ -261,11 +269,11 @@ export function RecordingPlayer({
     <div
       ref={box}
       tabIndex={-1}
-      className={`flex flex-col overflow-hidden bg-black outline-none select-none ${fills ? "fixed inset-0 z-[1000]" : "relative rounded-lg"}`}
+      className={`@container flex flex-col overflow-hidden bg-black outline-none select-none ${fills ? "fixed inset-0 z-[1000]" : "relative rounded-lg"}`}
     >
       <div
         ref={area}
-        className={`relative flex w-full items-center justify-center overflow-hidden ${big ? "min-h-0 flex-1" : "aspect-video"}`}
+        className={`relative flex w-full items-center justify-center overflow-hidden ${big ? "min-h-0 flex-1" : "aspect-video pointer-coarse:h-[max(56.25cqw,min(420px,85.6cqw))]"}`}
       >
         {phase !== "out" && (
           <div className="relative overflow-hidden" style={fit ? { width: fit.width, height: fit.height } : { width: "100%", height: "100%" }}>
@@ -326,18 +334,21 @@ export function RecordingPlayer({
                 onClick={tapPicture}
               />
             )}
-            <p
-              aria-hidden
-              className="pointer-events-none absolute max-w-full truncate px-2 text-sm font-semibold text-white/25 transition-[left,top,transform] ease-linear [text-shadow:0_0_2px_rgb(0_0_0/0.35)] sm:text-base"
-              style={{
-                left: `${spot.x}%`,
-                top: `${spot.y}%`,
-                transform: `translate(-${spot.x}%, -${spot.y}%)`,
-                transitionDuration: `${WATERMARK_MOVE_MS}ms`,
-              }}
-            >
-              {watermark}
-            </p>
+            {/* The picture itself: with a taller frame, the name must not wander off it. */}
+            <div className="pointer-events-none absolute inset-x-0 top-1/2 aspect-video -translate-y-1/2">
+              <p
+                aria-hidden
+                className="absolute max-w-full truncate px-2 text-sm font-semibold text-white/25 transition-[left,top,transform] ease-linear [text-shadow:0_0_2px_rgb(0_0_0/0.35)] sm:text-base"
+                style={{
+                  left: `${spot.x}%`,
+                  top: `${spot.y}%`,
+                  transform: `translate(-${spot.x}%, -${spot.y}%)`,
+                  transitionDuration: `${WATERMARK_MOVE_MS}ms`,
+                }}
+              >
+                {watermark}
+              </p>
+            </div>
           </div>
         )}
 
