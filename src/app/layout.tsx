@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ServiceWorkerRegistrar } from "@/components/pwa";
+import { LoggedOutGuard } from "@/components/log-out-form";
 import { NavigationProgress } from "@/components/navigation-progress";
 import { UpdateWatcher } from "@/components/update-watcher";
 import { UiLangProvider } from "@/components/ui-language";
@@ -52,6 +53,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <ThemeSync theme={theme} />
         <ServiceWorkerRegistrar />
         <UpdateWatcher />
+        <LoggedOutGuard />
         {/* Reads the search params, so it needs its own boundary or every
           page would wait on them. */}
         <Suspense fallback={null}>

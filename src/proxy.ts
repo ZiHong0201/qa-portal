@@ -12,6 +12,7 @@ import {
 } from "@/lib/front-door";
 import { MAINTENANCE_PATH, maintenanceDoor, openDuringMaintenance } from "@/lib/maintenance";
 import { getMaintenanceState } from "@/lib/maintenance.server";
+import { renewsLogin, withoutSessionCookies } from "@/lib/session-cookies";
 
 /**
  * Maintenance mode (lib/maintenance.ts): everything but the staff side shows
@@ -42,7 +43,12 @@ async function underMaintenance(req: NextRequest): Promise<NextResponse | null> 
 export default async function proxy(req: NextRequest, event: NextFetchEvent) {
   // Next calls a proxy with (request, event); auth() is typed for route
   // handlers but passes the event through untouched, as before this wrapper.
-  return (await underMaintenance(req)) ?? withAuth(req, event as unknown as Parameters<typeof withAuth>[1]);
+  const closed = await underMaintenance(req);
+  if (closed) return closed;
+  const res = await withAuth(req, event as unknown as Parameters<typeof withAuth>[1]);
+  // auth() renews the login on every reply. Only opening a page may, or a
+  // reply that arrives late brings back a login that has just been ended.
+  return res instanceof Response && !renewsLogin(req) ? withoutSessionCookies(res) : res;
 }
 
 const withAuth = auth((req) => {

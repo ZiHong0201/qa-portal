@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { auth, signOut } from "@/auth";
+import { auth } from "@/auth";
 import { guardFeesPage } from "./guard";
-import { SubmitButton } from "@/components/submit-button";
+import { LogOutForm } from "@/components/log-out-form";
 import { PAYMENT_SITE_NAME, portalHref } from "@/lib/fees";
 
 export const metadata: Metadata = {
@@ -49,16 +49,13 @@ export default async function PaymentLayout({ children }: { children: React.Reac
             <Link href="/account" className="text-teal-200 hover:text-white hover:underline" title="Change password">
               {session.user.name}
             </Link>
-            <form
-              action={async () => {
-                "use server";
-                await signOut({ redirectTo: "/login" });
-              }}
+            <LogOutForm
+              to="/login"
+              pendingText="Logging out…"
+              buttonClassName="rounded-md border border-teal-500 px-2.5 py-1 hover:bg-teal-700"
             >
-              <SubmitButton pendingText="Logging out…" className="rounded-md border border-teal-500 px-2.5 py-1 hover:bg-teal-700">
-                Log out
-              </SubmitButton>
-            </form>
+              Log out
+            </LogOutForm>
           </div>
         </div>
       </header>

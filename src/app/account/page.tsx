@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
-import { auth, signOut } from "@/auth";
+import { auth } from "@/auth";
 import { isPaymentHost } from "@/lib/fees";
 import { getUiLang } from "@/lib/i18n.server";
 import { prisma } from "@/lib/prisma";
@@ -14,7 +14,7 @@ import { keepToOwnAddress, viewerHome } from "@/lib/front-door.server";
 import { AuthCard } from "@/components/auth-card";
 import { ChangePasswordForm } from "@/components/password-forms";
 import { NameForm } from "./name-form";
-import { SubmitButton } from "@/components/submit-button";
+import { LogOutForm } from "@/components/log-out-form";
 
 // The tab title and icon in the viewer's brand, as on the dashboard.
 export async function generateMetadata(): Promise<Metadata> {
@@ -70,20 +70,14 @@ export default async function AccountPage() {
       <ChangePasswordForm lang={lang} firstLogin={firstLogin} />
       {firstLogin ? (
         // Nowhere to go back to until the password is theirs: only out.
-        <form
-          action={async () => {
-            "use server";
-            await signOut({ redirectTo: signedOutHome });
-          }}
+        <LogOutForm
+          to={signedOutHome}
+          pendingText={shellText[lang].loggingOut}
           className="mt-4 text-center"
+          buttonClassName="text-sm font-medium text-sky-700 hover:underline"
         >
-          <SubmitButton
-            pendingText={shellText[lang].loggingOut}
-            className="text-sm font-medium text-sky-700 hover:underline"
-          >
-            {shellText[lang].logOut}
-          </SubmitButton>
-        </form>
+          {shellText[lang].logOut}
+        </LogOutForm>
       ) : (
         <Link href={back} className="mt-4 block text-center text-sm font-medium text-sky-700 hover:underline">
           {t.back}
