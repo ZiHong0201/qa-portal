@@ -237,7 +237,7 @@ function ActionSheet({
         {(canUp || canDown) && (
           <div className="mb-3 grid grid-cols-2 gap-2">
             {(["up", "down"] as const).map((direction) => (
-              <form key={direction} action={moveQuestionSet.bind(null, set.id, folderGrade, direction, kind)}>
+              <form key={direction} action={moveQuestionSet.bind(null, set.id, folderGrade, direction, kind, false)}>
                 {!(direction === "up" ? canUp : canDown) ? (
                   <span aria-hidden="true" className={`${TILE} opacity-40 hover:bg-gray-100`}>
                     <Icon d={ICON[direction]} className="text-gray-600" />

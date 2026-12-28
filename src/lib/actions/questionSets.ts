@@ -258,7 +258,9 @@ export async function moveQuestionSet(
   grade: string | null,
   direction: "up" | "down",
   /** The open tab, so the set moves past its neighbour there; null for all. */
-  kind: SetKind | null = null
+  kind: SetKind | null = null,
+  /** Only past sets of the same exam paper, where the list keeps the papers apart. */
+  withinPaper = false
 ) {
   const { set } = await requireSetAccess(setId);
   if (!set) return;
@@ -266,14 +268,16 @@ export async function moveQuestionSet(
   const subjectSets = await prisma.questionSet.findMany({
     where: { subject: set.subject },
     orderBy: [{ position: "asc" }, { createdAt: "desc" }, { id: "desc" }],
-    select: { id: true, title: true, position: true, grades: { select: { grade: true } } },
+    select: { id: true, title: true, position: true, paper: true, grades: { select: { grade: true } } },
   });
   // The order the page lists them in, so "up" means up on screen.
   const folder = inChapterOrder(
     subjectSets.filter(
       (s) =>
         (grade === null ? s.grades.length === 0 : s.grades.some((g) => g.grade === grade)) &&
-        (kind === null || setKind(s.title) === kind)
+        (kind === null || setKind(s.title) === kind) &&
+        // A form's button adds its FormData here, so only a real true counts.
+        (withinPaper !== true || s.paper === set.paper)
     ),
     () => grade
   );

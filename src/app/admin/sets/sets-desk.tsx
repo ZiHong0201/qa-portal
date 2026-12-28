@@ -10,7 +10,7 @@ import {
 } from "@/lib/actions/questionSets";
 import { canEditSubject } from "@/lib/subject-access";
 import { formatDue } from "@/lib/deadline";
-import { paperLabel, parseExamPaper } from "@/lib/exam-paper";
+import { PAPER_GROUPS, paperGroup, paperLabel, parseExamPaper, type PaperGroup } from "@/lib/exam-paper";
 import { chapterFolders, type ChapterFolder } from "@/lib/set-chapters";
 import { SET_KINDS, SET_KIND_LABEL, setKind, type SetKind } from "@/lib/set-kind";
 import { canSwap, inChapterOrder } from "@/lib/set-order";
@@ -35,11 +35,13 @@ type Place = {
   kind: SetKind | null;
   show: Show;
   chapter: string | null;
+  /** One exam paper of the chapter, or null for the whole chapter. */
+  paper: PaperGroup | null;
   set: string | null;
 };
 
 const PLACE_KEY = "adminSetsPlace";
-const START: Place = { subject: null, grade: null, kind: null, show: "all", chapter: null, set: null };
+const START: Place = { subject: null, grade: null, kind: null, show: "all", chapter: null, paper: null, set: null };
 
 function readPlace(): Place {
   try {
@@ -49,6 +51,18 @@ function readPlace(): Place {
     return START;
   }
 }
+
+const PAPER: Record<PaperGroup, { name: string; heading: string }> = {
+  "1": { name: "Paper 1", heading: "Paper 1 (MCQ)" },
+  "2": { name: "Paper 2", heading: "Paper 2 (Subjective)" },
+  none: { name: "Not marked", heading: "Not marked Paper 1 or 2" },
+};
+
+/** Paper 1's sets, then Paper 2's by Bahagian, as students see them; each keeps its order. */
+const byPaper = (sets: BrowsableSet[]) => {
+  const place = (s: BrowsableSet) => parseExamPaper(s.paper) ?? "none";
+  return [...sets].sort((a, b) => (place(a) < place(b) ? -1 : place(a) > place(b) ? 1 : 0));
+};
 
 /** Students can open it. */
 const isOut = (set: BrowsableSet) => set.isActive && set.isReleased;
@@ -250,29 +264,58 @@ export function SetsDesk({
   const grade = grades.find((g) => g.label === place.grade) ?? grades[0];
   const folder = inChapterOrder(setsInFolder(inSubject, grade.grade), () => grade.grade);
 
+  // Where a form has more than one exam paper, each chapter lists its own.
+  const splitPapers = new Set(folder.map((s) => paperGroup(s.paper))).size > 1;
+
   const kinds = SET_KINDS.map((k) => ({
     value: k as SetKind | null,
     label: SET_KIND_LABEL[k],
     count: folder.filter((s) => setKind(s.title) === k).length,
   })).filter((k) => k.count > 0);
   const kind = kinds.length > 1 && kinds.some((k) => k.value === place.kind) ? place.kind : null;
-  const listed = kind === null ? folder : folder.filter((s) => setKind(s.title) === kind);
+  const ofKind = kind === null ? folder : folder.filter((s) => setKind(s.title) === kind);
 
   const show: Show = place.show in SHOW ? place.show : "all";
   const has = SHOW[show].has;
-  const allChapters = chapterFolders(listed, grade.grade);
+  const allChapters = chapterFolders(ofKind, grade.grade).map((c) => ({ ...c, sets: byPaper(c.sets) }));
+  const listed = allChapters.flatMap((c) => c.sets);
   // The open chapter stays when its last waiting paper has just gone out.
   const chapters = allChapters.filter((c) => c.key === place.chapter || c.sets.some(has));
   const chapter: ChapterFolder<BrowsableSet> | undefined =
     chapters.find((c) => c.key === place.chapter) ?? chapters[0];
-  const papers = chapter?.sets.filter(has) ?? [];
-  const open = chapter?.sets.find((s) => s.id === place.set) ?? papers[0];
+  const paper =
+    splitPapers && chapter?.key === place.chapter && chapter?.sets.some((s) => paperGroup(s.paper) === place.paper)
+      ? place.paper
+      : null;
+  const inPart = chapter?.sets.filter((s) => paper === null || paperGroup(s.paper) === paper) ?? [];
+  const papers = inPart.filter(has);
+  const open = inPart.find((s) => s.id === place.set) ?? papers[0];
+  const partName = chapter && [chapter.label, paper && PAPER[paper].name].filter(Boolean).join(" · ");
 
   const at = open ? listed.indexOf(open) : -1;
   const previous = at > 0 ? listed.slice(0, at).findLast(has) : undefined;
   const next = at >= 0 ? listed.slice(at + 1).find(has) : undefined;
   const chapterWith = (set: BrowsableSet) => allChapters.find((c) => c.sets.includes(set));
-  const openSet = (set: BrowsableSet) => go({ chapter: chapterWith(set)?.key ?? null, set: set.id });
+  // Previous and next can lead out of Paper 1 into Paper 2; the list follows.
+  const openSet = (set: BrowsableSet) =>
+    go({ chapter: chapterWith(set)?.key ?? null, paper: paper && paperGroup(set.paper), set: set.id });
+
+  /** The heading a paper is listed under, or "" where what is picked already says it all. */
+  const headingOf = (set: BrowsableSet) =>
+    [
+      splitPapers && paper === null && PAPER[paperGroup(set.paper)].heading,
+      kind === null && kinds.length > 1 && SET_KIND_LABEL[setKind(set.title)],
+    ]
+      .filter(Boolean)
+      .join(" · ");
+  // The headings say which paper; only Paper 2's Bahagian is left to tell.
+  const paperNote = (set: BrowsableSet) => {
+    const own = parseExamPaper(set.paper);
+    if (!own) return null;
+    return splitPapers ? (own === "P1" ? null : `Bahagian ${own.slice(2)}`) : paperLabel(own);
+  };
+  const canMove = (a: BrowsableSet | undefined, b: BrowsableSet | undefined) =>
+    a?.paper === b?.paper && canSwap(a, b, grade.grade);
 
   const canTick = (set: BrowsableSet) => canEdit && set.isActive && !set.isReleased;
   const ticked = folder.filter((s) => ticks.has(s.id) && canTick(s));
@@ -281,9 +324,14 @@ export function SetsDesk({
 
   const openId = open?.id;
   const chapterKey = chapter?.key;
-  /** The open chapter, if it has papers under the filter about to be picked. */
-  const stay = (match: (set: BrowsableSet) => boolean) =>
-    chapterKey && inChapter(folder, chapterKey, grade.grade).some(match) ? chapterKey : null;
+  /** The open chapter, and its open exam paper, if they have papers under the filter about to be picked. */
+  const stay = (match: (set: BrowsableSet) => boolean) => {
+    const left = chapterKey ? inChapter(folder, chapterKey, grade.grade).filter(match) : [];
+    return {
+      chapter: left.length > 0 ? (chapterKey ?? null) : null,
+      paper: left.some((s) => paperGroup(s.paper) === paper) ? paper : null,
+    };
+  };
 
   // In braces: newer Chromes return a promise here, which React would take
   // for the effect's clean-up and crash on calling.
@@ -364,7 +412,7 @@ export function SetsDesk({
         closeMenus();
         if (name === subject) return;
         setTicks(new Set());
-        go({ subject: name, kind: null, chapter: null, set: null });
+        go({ subject: name, kind: null, chapter: null, paper: null, set: null });
       }}
       className={`${MENU_ITEM} justify-between ${name === subject ? "bg-sky-50 font-semibold !text-sky-800" : ""}`}
     >
@@ -398,7 +446,7 @@ export function SetsDesk({
           current={grade.label}
           onSelect={(label) => {
             setTicks(new Set());
-            go({ subject, grade: label, chapter: null, set: null });
+            go({ subject, grade: label, chapter: null, paper: null, set: null });
           }}
         />
         {(editable === null || editable.length > 0) && (
@@ -421,7 +469,7 @@ export function SetsDesk({
                 subject,
                 grade: grade.label,
                 kind: value,
-                chapter: stay((s) => has(s) && (value === null || setKind(s.title) === value)),
+                ...stay((s) => has(s) && (value === null || setKind(s.title) === value)),
                 set: null,
               })
             }
@@ -436,7 +484,13 @@ export function SetsDesk({
             options={(Object.keys(SHOW) as Show[]).map((value) => ({ value, label: SHOW[value].label }))}
             current={show}
             onSelect={(value) =>
-              go({ subject, grade: grade.label, show: value, chapter: stay(SHOW[value].has), set: null })
+              go({
+                subject,
+                grade: grade.label,
+                show: value,
+                ...stay((s) => ofKind.includes(s) && SHOW[value].has(s)),
+                set: null,
+              })
             }
           />
         </div>
@@ -465,13 +519,21 @@ export function SetsDesk({
           <ul className="relative min-h-0 flex-1 overflow-y-auto">
             {chapters.map((c) => {
               const isOpen = c.key === chapterKey;
+              const isPicked = isOpen && paper === null;
+              const parts = !splitPapers
+                ? []
+                : PAPER_GROUPS.map((group) => ({
+                    group,
+                    sets: c.sets.filter((s) => paperGroup(s.paper) === group),
+                    picked: isOpen && paper === group,
+                  })).filter((p) => p.picked || p.sets.some(has));
               return (
                 <li key={c.key} ref={isOpen ? openChapter : undefined} className="border-b border-gray-100">
                   <button
                     type="button"
-                    aria-current={isOpen || undefined}
-                    onClick={() => go({ subject, grade: grade.label, chapter: c.key, set: null })}
-                    className={`w-full px-3 py-2 text-left ${isOpen ? "bg-sky-50 text-sky-800" : "hover:bg-gray-50"}`}
+                    aria-current={isPicked || undefined}
+                    onClick={() => go({ subject, grade: grade.label, chapter: c.key, paper: null, set: null })}
+                    className={`w-full px-3 py-2 text-left ${isPicked ? "bg-sky-50" : "hover:bg-gray-50"} ${isOpen ? "text-sky-800" : ""}`}
                   >
                     {c.topic && (
                       <span className={`block text-xs font-medium ${isOpen ? "" : "text-gray-500"}`}>{c.label}</span>
@@ -481,6 +543,29 @@ export function SetsDesk({
                     </span>
                     <span className={`mt-0.5 block text-xs ${isOpen ? "" : "text-gray-500"}`}>{releasedCount(c.sets)}</span>
                   </button>
+                  {parts.length > 0 && (
+                    <ul aria-label={`Papers of ${c.label}`} className="pb-1.5">
+                      {parts.map((p) => (
+                        <li key={p.group}>
+                          <button
+                            type="button"
+                            aria-current={p.picked || undefined}
+                            onClick={() =>
+                              go({ subject, grade: grade.label, chapter: c.key, paper: p.group, set: null })
+                            }
+                            className={`flex w-full items-baseline justify-between gap-2 py-1.5 pr-3 pl-6 text-left ${
+                              p.picked ? "bg-sky-50 text-sky-800" : "hover:bg-gray-50"
+                            }`}
+                          >
+                            <span className={`text-sm ${p.picked ? "font-semibold" : ""}`}>{PAPER[p.group].name}</span>
+                            <span className={`text-xs ${p.picked ? "" : "text-gray-500"}`}>
+                              {p.sets.filter(isOut).length} of {p.sets.length} released
+                            </span>
+                          </button>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </li>
               );
             })}
@@ -493,7 +578,7 @@ export function SetsDesk({
               <Tick
                 checked={tickedHere === tickable.length}
                 some={tickedHere > 0}
-                label={`Tick every paper of ${chapter?.label} that is not released`}
+                label={`Tick every paper of ${partName} that is not released`}
                 onChange={() =>
                   setTicks((was) => {
                     const now = new Set(was);
@@ -506,24 +591,23 @@ export function SetsDesk({
                 }
               />
             )}
-            <h2 className="min-w-0 flex-1 truncate text-sm font-semibold">{chapter?.label ?? "Papers"}</h2>
-            {chapter && <span className="text-xs text-gray-500">{releasedCount(chapter.sets)}</span>}
+            <h2 className="min-w-0 flex-1 truncate text-sm font-semibold">{partName ?? "Papers"}</h2>
+            {chapter && <span className="text-xs text-gray-500">{releasedCount(inPart)}</span>}
           </div>
-          {/* The key starts each chapter's list at its top. */}
-          <ul key={`${subject}|${grade.label}|${chapterKey}`} className="relative min-h-0 flex-1 overflow-y-auto">
+          {/* The key starts each list at its top. */}
+          <ul key={`${subject}|${grade.label}|${chapterKey}|${paper}`} className="relative min-h-0 flex-1 overflow-y-auto">
             {papers.map((set, i) => {
               const isOpen = set.id === openId;
-              const ownKind = setKind(set.title);
+              const heading = headingOf(set);
               const topic = chapterTopic(set.title);
-              const paper = parseExamPaper(set.paper);
               const forms = set.grades.map((g) => g.grade);
               return (
                 <li key={set.id} ref={isOpen ? openPaper : undefined} className="border-b border-gray-100">
-                  {kind === null && kinds.length > 1 && (i === 0 || setKind(papers[i - 1].title) !== ownKind) && (
-                    <p className="flex justify-between border-b border-gray-100 bg-gray-50 px-3 py-1.5 text-xs font-semibold text-gray-600">
-                      {SET_KIND_LABEL[ownKind]}
-                      <span className="font-normal text-gray-500">
-                        {count(papers.filter((s) => setKind(s.title) === ownKind).length, "paper")}
+                  {heading && (i === 0 || headingOf(papers[i - 1]) !== heading) && (
+                    <p className="flex justify-between gap-2 border-b border-gray-100 bg-gray-50 px-3 py-1.5 text-xs font-semibold text-gray-600">
+                      {heading}
+                      <span className="shrink-0 font-normal text-gray-500">
+                        {papers.filter((s) => headingOf(s) === heading).length}
                       </span>
                     </p>
                   )}
@@ -559,9 +643,9 @@ export function SetsDesk({
                       <span className="block text-xs text-gray-500">
                         {[
                           count(set._count.questions, "question"),
-                          paper && paperLabel(paper),
+                          paperNote(set),
                           forms.length > 1 && formsOf([set]),
-                          topic && topic !== chapter?.topic && topic,
+                          topic && topic !== chapter?.topic && topic !== nameInChapter(set.title) && topic,
                           set.dueAt && `due ${formatDue(set.dueAt)}`,
                         ]
                           .filter(Boolean)
@@ -658,6 +742,7 @@ export function SetsDesk({
                 <h2 className="mt-0.5 text-lg leading-snug font-bold break-words">{nameInChapter(open.title)}</h2>
                 <p className="text-sm text-gray-500">
                   {count(open._count.questions, "question")} ·{" "}
+                  {parseExamPaper(open.paper) && `${paperLabel(parseExamPaper(open.paper)!)} · `}
                   {!open.isActive
                     ? "Inactive: students don't see it"
                     : open.isReleased
@@ -743,17 +828,16 @@ export function SetsDesk({
           {(["up", "down"] as const).map((direction) => {
             const can =
               direction === "up"
-                ? canSwap(listed[menuAt - 1], menuSet, grade.grade)
-                : canSwap(menuSet, listed[menuAt + 1], grade.grade);
-            const canEither =
-              canSwap(listed[menuAt - 1], menuSet, grade.grade) || canSwap(menuSet, listed[menuAt + 1], grade.grade);
+                ? canMove(listed[menuAt - 1], menuSet)
+                : canMove(menuSet, listed[menuAt + 1]);
+            const canEither = canMove(listed[menuAt - 1], menuSet) || canMove(menuSet, listed[menuAt + 1]);
             return (
               canEither && (
                 <button
                   key={direction}
                   type="button"
                   disabled={!can || pending}
-                  onClick={() => run([menuSet.id], () => moveQuestionSet(menuSet.id, grade.grade, direction, kind))}
+                  onClick={() => run([menuSet.id], () => moveQuestionSet(menuSet.id, grade.grade, direction, kind, true))}
                   className={MENU_ITEM}
                 >
                   {direction === "up" ? "Move up" : "Move down"}

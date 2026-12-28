@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { paperLabel, parseExamPaper } from "@/lib/exam-paper";
 import { nameInChapter } from "@/lib/set-title";
 import type { BrowsableSet } from "./set-folders";
 
@@ -56,7 +57,14 @@ export function ReleaseDialog({
           <li key={set.id} className="px-4 py-2.5">
             <p className="text-sm font-semibold">{nameInChapter(set.title)}</p>
             <p className="text-xs text-gray-500">
-              {[chapterLabel(set), formsOf([set]) || "No form", `${set._count.questions} questions`].join(" · ")}
+              {[
+                chapterLabel(set),
+                parseExamPaper(set.paper) && paperLabel(parseExamPaper(set.paper)!),
+                formsOf([set]) || "No form",
+                `${set._count.questions} questions`,
+              ]
+                .filter(Boolean)
+                .join(" · ")}
             </p>
             {activeQuestions(set) === 0 && (
               <p className="text-xs font-medium text-amber-700">No active questions yet, so students will find it empty.</p>

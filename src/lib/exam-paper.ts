@@ -29,3 +29,12 @@ export function paperLabel(paper: ExamPaper, lang: UiLang = "en"): string {
   const h = paperHeading(paper, lang);
   return h.section ? `${h.paper} · ${h.section}` : h.paper;
 }
+
+/** Paper 1 or Paper 2, whatever its Bahagian; "none" for a set not marked as either. */
+export type PaperGroup = "1" | "2" | "none";
+export const PAPER_GROUPS: PaperGroup[] = ["1", "2", "none"];
+
+export function paperGroup(value: unknown): PaperGroup {
+  const paper = parseExamPaper(value);
+  return paper === null ? "none" : paper === "P1" ? "1" : "2";
+}
