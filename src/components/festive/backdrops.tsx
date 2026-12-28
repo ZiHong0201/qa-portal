@@ -83,7 +83,10 @@ export function PortalBackdrop({ look }: { look: Look }) {
             </div>
           )}
           {art.corner && <Corners art={art.corner} width="w-28 xl:w-40 2xl:w-56" className="hidden lg:block" />}
-          <Scatter {...art.scatter.page} pictures={look.pictures} move={look.move} seed={20261224} />
+          {/* Fainter by night: a gold star passing behind pale words hid them. */}
+          <div className="absolute inset-0 dark:opacity-45">
+            <Scatter {...art.scatter.page} pictures={look.pictures} move={look.move} seed={20261224} />
+          </div>
         </div>
         {/* In the page's own top margin, so it never crosses a word, and it
           scrolls away with the page. */}

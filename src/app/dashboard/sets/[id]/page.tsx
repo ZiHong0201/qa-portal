@@ -128,7 +128,7 @@ export default async function StudentSetPage({
         )}
         {set.description && (
           // Folded, so the question is on the first screen of a phone.
-          <details className="mt-1 text-sm text-sky-700/80">
+          <details className="mt-1 text-sm text-sky-700">
             <summary className="inline-block cursor-pointer py-1 font-medium text-sky-600">{t.aboutSet}</summary>
             <p>{set.description}</p>
           </details>
@@ -174,7 +174,7 @@ export default async function StudentSetPage({
           }
         />
       ) : (
-        <p className="text-sky-700/70">{t.noQuestions}</p>
+        <p className="text-sky-700">{t.noQuestions}</p>
       )}
     </div>
   );

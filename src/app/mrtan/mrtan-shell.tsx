@@ -110,7 +110,7 @@ export async function MrTanShell({
               <LoginImages images={images} tone="dark" className="mb-5 lg:hidden" imgClassName="max-h-[25dvh]" />
             )}
             <h2 className="text-3xl font-extrabold text-white md:text-4xl">{heading}</h2>
-            {intro && <p className="mt-1 text-sm text-sky-100">{intro}</p>}
+            {intro && <p className="mt-1 text-sm text-white">{intro}</p>}
             <div className="mt-5 rounded-3xl bg-white p-6 shadow-[0_12px_32px_rgba(15,23,60,0.25)]">{children}</div>
           </div>
           {images.length > 0 && (

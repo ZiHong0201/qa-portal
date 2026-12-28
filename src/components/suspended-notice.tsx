@@ -40,7 +40,7 @@ export async function SuspendedNotice({
         <div className="mt-5 rounded-2xl bg-rose-50 px-4 py-3 text-left">
           <p className="text-xs font-semibold tracking-wide text-rose-700 uppercase">{t.suspendedReason}</p>
           <p className="mt-1 whitespace-pre-wrap text-gray-900">{suspension.reason}</p>
-          <p className="mt-2 text-xs text-rose-700/70">
+          <p className="mt-2 text-xs text-rose-700">
             {t.suspendedSince(
               suspension.since.toLocaleDateString(dateLocale(lang), {
                 day: "numeric",

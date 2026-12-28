@@ -93,7 +93,13 @@ export const setsText = defineText({
     takeYourTime: "Take your time reading this — press Next when you're ready.",
     previous: "Previous",
     next: "Next",
-    answerFirst: "Answer this question before moving on",
+    answerFirst: "Answer this question first, then Next opens.",
+    lastCard: "This is the last question.",
+    enlarge: "Tap to enlarge",
+    closePicture: "Close",
+    zoomIn: "Bigger",
+    zoomOut: "Fit to screen",
+    pickHere: "Your answer",
 
     // Answer form
     typeYourAnswer: "Type your answer",
@@ -228,7 +234,13 @@ export const setsText = defineText({
     takeYourTime: "慢慢看清楚，准备好了再按「下一题」。",
     previous: "上一题",
     next: "下一题",
-    answerFirst: "先回答这一题才能继续",
+    answerFirst: "先回答这一题，才能按「下一题」。",
+    lastCard: "这是最后一题。",
+    enlarge: "点一下放大",
+    closePicture: "关闭",
+    zoomIn: "再放大",
+    zoomOut: "适合屏幕",
+    pickHere: "你的答案",
 
     // Answer form
     typeYourAnswer: "输入你的答案",

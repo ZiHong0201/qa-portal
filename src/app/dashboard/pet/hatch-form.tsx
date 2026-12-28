@@ -29,7 +29,7 @@ export function HatchForm() {
       <button
         type="submit"
         disabled={pending}
-        className="rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 px-4 py-2.5 font-semibold text-white shadow transition-all hover:from-amber-400 hover:to-orange-400 disabled:opacity-50"
+        className="rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 px-4 py-2.5 font-semibold text-[#461901] shadow transition-all hover:from-amber-400 hover:to-orange-400 disabled:opacity-50"
       >
         {pending ? t.hatching : t.hatch}
       </button>

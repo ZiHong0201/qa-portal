@@ -15,7 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function PlayPage() {
   const t = liveText[await getUiLang()];
   return (
-    <main className="relative flex min-h-dvh flex-col items-center justify-center bg-gradient-to-b from-sky-500 to-indigo-600 px-4">
+    <main className="relative flex min-h-dvh flex-col items-center justify-center bg-gradient-to-b from-sky-600 to-indigo-600 px-4">
       {/* Here rather than in the game itself, where it would only distract. */}
       <LanguageToggle className="absolute top-4 right-4" />
       <div className="w-full max-w-sm rounded-3xl bg-white p-6 text-center shadow-xl">
@@ -23,7 +23,7 @@ export default async function PlayPage() {
         <p className="mt-1 text-sm text-gray-500">{t.typeCode}</p>
         <CodeEntry />
       </div>
-      <p className="mt-6 text-xs text-white/70">{t.footer}</p>
+      <p className="mt-6 text-xs text-white">{t.footer}</p>
     </main>
   );
 }

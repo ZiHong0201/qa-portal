@@ -29,7 +29,7 @@ export function MarkedChip({ count, href, className = "" }: { count: number; hre
       href={href}
       title={t.chipLabel(count)}
       aria-label={t.chipLabel(count)}
-      className={`relative inline-flex items-center gap-1 rounded-full bg-red-500 px-2.5 py-1 text-sm font-bold whitespace-nowrap text-white shadow-sm ring-2 ring-red-200 hover:bg-red-600 ${className}`}
+      className={`relative inline-flex items-center gap-1 rounded-full bg-red-600 px-2.5 py-1 text-sm font-bold whitespace-nowrap text-white shadow-sm ring-2 ring-red-200 hover:bg-red-600 ${className}`}
     >
       <span aria-hidden>📝</span>
       <span className="hidden lg:inline">{t.chipShort}</span>

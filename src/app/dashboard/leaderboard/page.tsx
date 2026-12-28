@@ -397,7 +397,7 @@ export default async function LeaderboardPage({
               {me.name}
               <span className="ml-2 text-xs font-normal text-sky-600">{t.you}</span>
             </p>
-            <p className="text-xs text-sky-700/70">
+            <p className="text-xs text-sky-700">
               {metric === "points"
                 ? t.behindPoints((tenth.points - me.points).toLocaleString())
                 : metric === "streak"

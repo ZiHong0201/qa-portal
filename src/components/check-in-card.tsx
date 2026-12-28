@@ -99,7 +99,7 @@ export function CheckInCard({ state }: { state: CheckInState }) {
 
       <div className="relative flex items-center justify-between gap-4">
         <div className="min-w-0">
-          <p className="text-xs font-semibold tracking-wide text-sky-200 uppercase">{t.dailyCheckIn}</p>
+          <p className="text-xs font-semibold tracking-wide text-white uppercase">{t.dailyCheckIn}</p>
           <p className="mt-1 text-xl font-bold">
             {streak > 0 ? t.streakInARow(streak) : t.startStreak}
           </p>
@@ -108,14 +108,14 @@ export function CheckInCard({ state }: { state: CheckInState }) {
             <StreakDots streak={streak} dayTitle={t.dayOfWeek} />
           </div>
 
-          {error && <p className="mt-2 text-sm font-medium text-amber-200">{error}</p>}
+          {error && <p className="mt-2 text-sm font-medium text-white">{error}</p>}
         </div>
 
         <div className="shrink-0">
           {claimed ? (
-            <div className="flex flex-col items-center rounded-xl bg-white/15 px-5 py-3 text-center ring-1 ring-white/30">
+            <div className="flex flex-col items-center rounded-xl bg-black/15 px-5 py-3 text-center ring-1 ring-white/30">
               <span className="text-2xl">✓</span>
-              <span className="text-xs font-semibold text-sky-100">{t.doneToday}</span>
+              <span className="text-xs font-semibold text-white">{t.doneToday}</span>
             </div>
           ) : (
             <button

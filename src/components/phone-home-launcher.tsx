@@ -37,19 +37,19 @@ export function PhoneHomeLauncher({
         {/* Tilted over the top-left corner; the label moves over to make room. */}
         {christmas && <SantaHat id="wallet-hat" className="absolute -top-[30px] -left-4 w-14 -rotate-[22deg]" />}
         <div className={`min-w-0 ${christmas ? "pl-[30px]" : ""}`}>
-          <p className="text-xs text-sky-100">{t.yourPoints}</p>
+          <p className="text-xs text-white">{t.yourPoints}</p>
           <p className="text-2xl font-bold tracking-tight">{balance.toLocaleString()}</p>
         </div>
         <div className="flex shrink-0 gap-2">
           <Link
             href={`${base}/dashboard/catalogue`}
-            className="rounded-xl bg-white/15 px-3 py-1.5 text-sm font-semibold ring-1 ring-white/25 active:scale-[0.98]"
+            className="rounded-xl bg-black/15 px-3 py-1.5 text-sm font-semibold ring-1 ring-white/25 active:scale-[0.98]"
           >
             🎁 {t.redeem}
           </Link>
           <Link
             href={`${base}/dashboard/leaderboard`}
-            className="rounded-xl bg-white/15 px-3 py-1.5 text-sm font-semibold ring-1 ring-white/25 active:scale-[0.98]"
+            className="rounded-xl bg-black/15 px-3 py-1.5 text-sm font-semibold ring-1 ring-white/25 active:scale-[0.98]"
           >
             🏆 {t.ranking}
           </Link>

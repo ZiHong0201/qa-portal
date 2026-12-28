@@ -54,11 +54,11 @@ export default async function GiftExchangePage() {
             🎁
           </span>
           <div className="min-w-0">
-            <span className="inline-block rounded-full bg-white/20 px-2.5 py-0.5 text-xs font-semibold">
+            <span className="inline-block rounded-full bg-black/20 px-2.5 py-0.5 text-xs font-semibold">
               {t.comingSoon}
             </span>
             <h2 className="mt-1.5 text-lg leading-snug font-bold">{t.comingSoonTitle}</h2>
-            <p className="mt-0.5 text-sm text-sky-100">
+            <p className="mt-0.5 text-sm text-white">
               {items.length === 0 ? t.comingSoonHelpNoGifts : t.comingSoonHelp}
             </p>
           </div>

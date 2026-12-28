@@ -70,7 +70,7 @@ export function JoinForm({
               className="rounded-2xl bg-sky-600 px-4 py-3 text-white shadow-sm hover:bg-sky-700"
             >
               <span className="block text-lg font-semibold">{t.logIn}</span>
-              <span className="block text-sm text-sky-100">{t.logInHint}</span>
+              <span className="block text-sm text-white">{t.logInHint}</span>
             </button>
             <button
               type="button"

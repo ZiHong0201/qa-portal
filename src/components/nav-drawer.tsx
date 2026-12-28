@@ -295,7 +295,7 @@ export function NavDrawer({
                   <BrandLogo brand={brand} size={44} className="rounded-xl ring-2 ring-white/40" />
                   <div className="min-w-0">
                     <p className="truncate font-semibold">{userName}</p>
-                    <p className="text-xs text-sky-100">
+                    <p className="text-xs text-white">
                       {brand.portalName[lang]}
                     </p>
                   </div>
@@ -322,9 +322,9 @@ export function NavDrawer({
               </div>
 
               {balance !== null && (
-                <p className="mt-4 inline-flex items-baseline gap-1 rounded-full bg-white/15 px-3 py-1 text-sm ring-1 ring-white/25">
+                <p className="mt-4 inline-flex items-baseline gap-1 rounded-full bg-black/15 px-3 py-1 text-sm ring-1 ring-white/25">
                   <span className="font-bold">{balance.toLocaleString()}</span>
-                  <span className="text-xs text-sky-100">{t.points}</span>
+                  <span className="text-xs text-white">{t.points}</span>
                 </p>
               )}
             </div>

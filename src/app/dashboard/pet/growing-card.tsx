@@ -78,7 +78,7 @@ export function GrowingCard({
           <button
             type="submit"
             disabled={pending}
-            className="w-full rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 px-4 py-2.5 font-semibold text-white shadow hover:from-amber-400 hover:to-orange-400 disabled:opacity-50"
+            className="w-full rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 px-4 py-2.5 font-semibold text-[#461901] shadow hover:from-amber-400 hover:to-orange-400 disabled:opacity-50"
           >
             {pending ? t.evolving : t.evolve}
           </button>

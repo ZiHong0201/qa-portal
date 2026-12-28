@@ -22,6 +22,8 @@ export function AnswerForm({
   answerMode = "TEXT",
   studentId,
   choices,
+  picked,
+  onPick,
   onSubmitted,
   onPendingChange,
 }: {
@@ -37,6 +39,9 @@ export function AnswerForm({
    */
   type: "MULTIPLE_CHOICE" | "FREE_RESPONSE";
   choices: Choice[];
+  /** The ticked option, held by the deck so the enlarged picture can tick it too. */
+  picked: string | null;
+  onPick: (choiceId: string) => void;
   onSubmitted: (result: NonNullable<SubmitAnswerState["result"]>) => void;
   /**
    * Reports whether a submission is in flight. The deck uses it to hold the
@@ -139,7 +144,15 @@ export function AnswerForm({
                 className="col-span-full grid grid-cols-subgrid items-center rounded-lg border border-sky-100 py-2.5 transition-colors hover:border-sky-300 hover:bg-sky-50"
               >
                 <span className="flex items-center justify-center px-3">
-                  <input type="radio" name="choiceId" value={c.id} required className="accent-sky-600" />
+                  <input
+                    type="radio"
+                    name="choiceId"
+                    value={c.id}
+                    checked={picked === c.id}
+                    onChange={() => onPick(c.id)}
+                    required
+                    className="shrink-0 accent-sky-600"
+                  />
                 </span>
                 {table.rows[i].map((cell, j) => (
                   <span key={j} className="border-l border-sky-100 px-3">
@@ -157,7 +170,15 @@ export function AnswerForm({
               key={c.id}
               className="flex items-center gap-2 rounded-lg border border-sky-100 px-3 py-2.5 transition-colors hover:border-sky-300 hover:bg-sky-50"
             >
-              <input type="radio" name="choiceId" value={c.id} required className="accent-sky-600" />
+              <input
+                    type="radio"
+                    name="choiceId"
+                    value={c.id}
+                    checked={picked === c.id}
+                    onChange={() => onPick(c.id)}
+                    required
+                    className="shrink-0 accent-sky-600"
+                  />
               {c.text}
             </label>
           ))}
@@ -242,7 +263,7 @@ function PhotoPicker({
               <button
                 type="button"
                 onClick={() => remove(url)}
-                className="absolute top-1 right-1 rounded-full bg-white/90 px-2 py-0.5 text-xs font-medium text-rose-700 shadow hover:bg-white"
+                className="absolute top-1 right-1 rounded-full bg-white px-2 py-0.5 text-xs font-medium text-rose-700 shadow hover:bg-white"
               >
                 {t.removePhoto}
               </button>

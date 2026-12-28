@@ -8,8 +8,9 @@
 // colour tints - the sky-50 card, the amber-100 badge - become grey with a
 // hint of their colour rather than a deep saturated block. Deep colour
 // shades used as text become their pale twins, so links and labels stay
-// readable. Colours keep 400-600 as they are: those are the buttons, badges
-// and links, which read well on both backgrounds and carry white text.
+// readable. As fills - buttons, badges, bars - 400-600 are the same day and
+// night; as text, 500 and 600 have their own colour for each (see "Readable
+// middle shades" below).
 //
 // Re-run after upgrading Tailwind: node scripts/generate-dark-theme.mjs
 import fs from "fs";
@@ -113,15 +114,111 @@ for (const [hue, shades] of Object.entries(value)) {
   }
 }
 
+// ---------------------------------------------------------------------------
+// Readable middle shades, day and night.
+//
+// Tailwind's 500 and 600 are too pale to write with, or to write on in white:
+// sky-600 gives 4.0:1 against white, emerald-600 3.7:1, gray-400 2.6:1, where
+// small text needs 4.5:1 (WCAG 2.2, 1.4.3). One colour also cannot be both a
+// link on a white card and the same link on a charcoal one. So:
+//  - fills: each 600 is darkened just enough to carry white text;
+//  - text: 500 and 600 (and grey 400) get their own colours, darkened by day
+//    and lightened by night just enough to read on every ground they meet:
+//    cards, the page, pale tints, and the festive washes behind a page.
+// Each keeps its hue, so a blue link is still that blue.
+const AA = 4.55;
+const oklab = (c) => {
+  const m = /^color-mix\(in oklab, (oklch\([^)]*\)) ([\d.]+)%, (oklch\([^)]*\))\)$/.exec(c);
+  if (m) {
+    const [a, b, p] = [oklab(m[1]), oklab(m[3]), m[2] / 100];
+    return a.map((v, i) => v * p + b[i] * (1 - p));
+  }
+  const [l, chroma, hue] = c.match(/[\d.]+/g).map(Number);
+  const h = (hue * Math.PI) / 180;
+  return [l / 100, chroma * Math.cos(h), chroma * Math.sin(h)];
+};
+// Linear sRGB, clipped to what a screen can show.
+const linear = ([L, a, b]) => {
+  const l = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3;
+  const m = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3;
+  const s = (L - 0.0894841775 * a - 1.291485548 * b) ** 3;
+  return [
+    4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s,
+    -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s,
+    -0.0041960863 * l - 0.7034186147 * m + 1.707614701 * s,
+  ].map((v) => Math.min(1, Math.max(0, v)));
+};
+const toLinear = (v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4);
+const toGamma = (v) => (v <= 0.0031308 ? v * 12.92 : 1.055 * v ** (1 / 2.4) - 0.055);
+const lum = ([r, g, b]) => 0.2126 * r + 0.7152 * g + 0.0722 * b;
+const contrast = (x, y) => (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
+const lumOf = (c) => lum(linear(oklab(c)));
+/** A see-through wash (0-255 rgb, opacity) over a colour, as a browser paints it. */
+const washed = (c, rgb, alpha) =>
+  lum(linear(oklab(c)).map((v, i) => toLinear((rgb[i] / 255) * alpha + toGamma(v) * (1 - alpha))));
+
+// The strongest wash of each festive design (components/festive/designs.tsx).
+const WASHES = [
+  [[56, 189, 248], 0.14], [[129, 140, 248], 0.13], [[244, 63, 94], 0.16],
+  [[16, 185, 129], 0.17], [[37, 99, 235], 0.14], [[168, 85, 247], 0.16],
+];
+const WHITE = "oklch(100% 0 0)";
+
+/** `color` moved in lightness, and only as far as it must, until it reads on every ground. */
+function readable(color, grounds, step) {
+  const [l, c, h] = color.match(/[\d.]+/g).map(Number);
+  let light = l;
+  const at = () => `oklch(${+light.toFixed(1)}% ${c} ${h ?? 0})`;
+  while (light > 0 && light < 100 && grounds.some((g) => contrast(lumOf(at()), g) < AA)) light += step;
+  return at();
+}
+
+const theme2 = [];
+const nightText = [];
+const dayText = [];
+for (const [hue, shades] of Object.entries(value)) {
+  const neutral = NEUTRALS.has(hue);
+  if (!neutral && shades[600]) {
+    theme2.push(`  --color-${hue}-600: ${readable(shades[600], [lumOf(WHITE)], -0.1)};`);
+  }
+  const pale = value.gray[50];
+  const dayGrounds = [
+    lumOf(WHITE), lumOf(pale), lumOf(shades[50]),
+    ...(neutral ? [lumOf(shades[100])] : []),
+    ...WASHES.map(([rgb, alpha]) => washed(pale, rgb, alpha)),
+  ];
+  const night = (shade) =>
+    neutral ? grey(GREY[shade]) : `color-mix(in oklab, ${shades[TINT_MIX[shade][0]]} ${TINT_MIX[shade][1]}%, ${grey(GREY[shade])})`;
+  // By night the washes are laid at 60% of their strength.
+  const nightGrounds = [
+    lumOf(grey(17)), lumOf(grey(21)), lumOf(night(50)), lumOf(night(100)),
+    ...WASHES.map(([rgb, alpha]) => washed(grey(GREY[50]), rgb, alpha * 0.6)),
+  ];
+  for (const shade of neutral ? ["400", "500"] : ["500", "600"]) {
+    if (!shades[shade]) continue;
+    const byDay = readable(shades[shade], dayGrounds, -0.1);
+    const byNight = readable(neutral ? grey(GREY[shade]) : shades[400], nightGrounds, 0.1);
+    theme2.push(`  --text-color-${hue}-${shade}: ${byDay};`);
+    nightText.push(`  --text-color-${hue}-${shade}: ${byNight};`);
+    dayText.push(`  --text-color-${hue}-${shade}: ${byDay};`);
+  }
+}
+
 const css = `/* Generated by scripts/generate-dark-theme.mjs - edit that, not this. */
+@theme {
+${theme2.join("\n")}
+}
+
 html[data-theme="dark"] {
 ${lines.join("\n")}
+${nightText.join("\n")}
 }
 
 ${fills.join("\n")}
 
 html[data-theme="dark"] .text-white {
 ${day.join("\n")}
+${dayText.join("\n")}
 }
 html[data-theme="dark"] .text-white :is(.bg-white, .${esc("hover:bg-white")}:hover) {
   background-color: #fff;

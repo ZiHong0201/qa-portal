@@ -55,7 +55,7 @@ export default async function StudentSimulationPage({
       </p>
       <h1 className="mb-1 text-2xl font-bold text-sky-950">{simulation.title}</h1>
       {simulation.description && (
-        <p className="mb-4 whitespace-pre-line text-sky-700/80">{simulation.description}</p>
+        <p className="mb-4 whitespace-pre-line text-sky-700">{simulation.description}</p>
       )}
 
       <SimulationPlayer

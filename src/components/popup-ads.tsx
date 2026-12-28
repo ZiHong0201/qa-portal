@@ -174,7 +174,7 @@ function Card({
         type="button"
         onClick={onClose}
         aria-label={closeLabel}
-        className="absolute top-2 right-2 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/50 text-xl leading-none text-white transition-colors hover:bg-black/70"
+        className="absolute top-2 right-2 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/65 text-xl leading-none text-white transition-colors hover:bg-black/70"
       >
         &times;
       </button>

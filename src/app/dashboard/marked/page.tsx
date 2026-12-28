@@ -76,7 +76,7 @@ export default async function MarkedAnswersPage() {
               <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
                 <p className="min-w-0 text-sm font-semibold text-sky-900">
                   {s.markUnseen && (
-                    <span className="mr-2 rounded-full bg-red-500 px-2 py-0.5 text-xs font-bold text-white">
+                    <span className="mr-2 rounded-full bg-red-600 px-2 py-0.5 text-xs font-bold text-white">
                       {t.newTag}
                     </span>
                   )}

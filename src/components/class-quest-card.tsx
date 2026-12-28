@@ -25,11 +25,11 @@ function QuestRow({ quest }: { quest: StudentQuest }) {
   }
 
   return (
-    <div className="rounded-xl bg-white/10 p-4 ring-1 ring-white/20">
+    <div className="rounded-xl bg-black/10 p-4 ring-1 ring-white/20">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0">
           <p className="text-lg font-bold">{quest.title}</p>
-          <p className="text-xs text-emerald-100">
+          <p className="text-xs text-emerald-50">
             {quest.subject ? t.questSubjectOnly(quest.subject) : t.questAnySubject}
             {quest.bonusPoints > 0 && <> · {t.questBonus(quest.bonusPoints)}</>}
           </p>
@@ -37,7 +37,7 @@ function QuestRow({ quest }: { quest: StudentQuest }) {
         <div className="shrink-0">
           {quest.complete && quest.bonusPoints > 0 ? (
             claimed ? (
-              <span className="rounded-lg bg-white/15 px-3 py-1.5 text-sm font-semibold">✓ {t.questClaimed}</span>
+              <span className="rounded-lg bg-black/20 px-3 py-1.5 text-sm font-semibold">✓ {t.questClaimed}</span>
             ) : quest.myCount > 0 ? (
               <button
                 type="button"
@@ -48,10 +48,10 @@ function QuestRow({ quest }: { quest: StudentQuest }) {
                 {pending ? t.questClaiming : t.questClaim(quest.bonusPoints)}
               </button>
             ) : (
-              <span className="text-xs text-emerald-100">{t.questJoinToClaim}</span>
+              <span className="text-xs text-emerald-50">{t.questJoinToClaim}</span>
             )
           ) : (
-            <span className="rounded-lg bg-white/15 px-3 py-1.5 text-xs font-semibold">
+            <span className="rounded-lg bg-black/20 px-3 py-1.5 text-xs font-semibold">
               {quest.complete ? t.questDone : t.questDaysLeft(quest.daysLeft)}
             </span>
           )}
@@ -70,7 +70,7 @@ function QuestRow({ quest }: { quest: StudentQuest }) {
           {t.questMine(quest.myCount)} · {t.questClassmates(others)}
         </span>
       </div>
-      {error && <p className="mt-2 text-sm font-medium text-amber-200">{error}</p>}
+      {error && <p className="mt-2 text-sm font-medium text-white">{error}</p>}
     </div>
   );
 }
@@ -81,13 +81,13 @@ export function ClassQuestCard({ quests }: { quests: StudentQuest[] }) {
   return (
     <section className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-emerald-600 to-teal-700 p-5 text-white shadow-md">
       <div className="pointer-events-none absolute -bottom-12 -left-10 h-40 w-40 rounded-full bg-white/10" />
-      <p className="relative text-xs font-semibold tracking-wide text-emerald-200 uppercase">🤝 {t.classQuest}</p>
+      <p className="relative text-xs font-semibold tracking-wide text-white uppercase">🤝 {t.classQuest}</p>
       <div className="relative mt-3 flex flex-col gap-3">
         {quests.map((q) => (
           <QuestRow key={q.id} quest={q} />
         ))}
       </div>
-      <p className="relative mt-3 text-xs text-emerald-100/80">{t.questRules}</p>
+      <p className="relative mt-3 text-xs text-white">{t.questRules}</p>
     </section>
   );
 }

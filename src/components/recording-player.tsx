@@ -277,7 +277,7 @@ export function RecordingPlayer({
       >
         {phase !== "out" && (
           <div className="relative overflow-hidden" style={fit ? { width: fit.width, height: fit.height } : { width: "100%", height: "100%" }}>
-            <p className="absolute inset-0 flex items-center justify-center text-sm text-gray-400">{t.loadingVideo}</p>
+            <p className="absolute inset-0 flex items-center justify-center text-sm text-white/80">{t.loadingVideo}</p>
             {/* No pop-ups, so Drive's "open in a new window" button goes nowhere;
               no full screen or picture-in-picture of its own, which would leave
               the watermark and the checks behind. */}
@@ -358,7 +358,7 @@ export function RecordingPlayer({
             type="button"
             onClick={toggleFull}
             style={{ top: exitTop }}
-            className="absolute left-2 z-10 rounded-md border border-gray-600 bg-gray-900 px-3 py-1.5 text-xs text-gray-100 hover:bg-gray-800"
+            className="absolute left-2 z-10 rounded-md border border-gray-600 bg-gray-900 px-3 py-1.5 text-xs text-white hover:bg-gray-800"
           >
             {t.exitFullScreen}
           </button>
@@ -409,12 +409,12 @@ export function RecordingPlayer({
       </div>
 
       {!big && (
-        <div className="flex shrink-0 items-center justify-between gap-3 bg-gray-900 px-3 py-2 text-xs text-gray-300">
-          <span>{t.playerNote}</span>
+        <div className="flex shrink-0 items-center justify-between gap-3 bg-gray-900 px-3 py-2 text-xs text-white">
+          <span className="opacity-85">{t.playerNote}</span>
           <button
             type="button"
             onClick={toggleFull}
-            className="shrink-0 rounded-md border border-gray-600 px-3 py-1.5 text-gray-100 hover:bg-gray-800"
+            className="shrink-0 rounded-md border border-gray-600 px-3 py-1.5 hover:bg-gray-800"
           >
             {t.fullScreen}
           </button>

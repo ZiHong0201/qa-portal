@@ -95,9 +95,9 @@ export function SetCompleteCelebration({
         <div className="mt-4 rounded-2xl bg-sky-50 px-4 py-3">
           <p className="text-3xl font-bold text-sky-700">
             {marksObtained}
-            <span className="text-lg font-medium text-sky-400"> / {totalMarks}</span>
+            <span className="text-lg font-medium text-sky-600"> / {totalMarks}</span>
           </p>
-          <p className="text-xs font-medium tracking-wide text-sky-500 uppercase">{t.marksPct(pct)}</p>
+          <p className="text-xs font-medium tracking-wide text-sky-600 uppercase">{t.marksPct(pct)}</p>
         </div>
 
         <button

@@ -25,6 +25,9 @@
   --foreground: #171717;
   /* A card: what bg-white draws. Night makes it a step lighter than the page. */
   --surface: #ffffff;
+  /* A button that can't be pressed yet: a flat grey plate, and its words. */
+  --off: #e5e7eb;
+  --off-text: #4a5565;
   color-scheme: light;
 }
 
@@ -34,6 +37,8 @@ html[data-theme="dark"] {
   --background: oklch(17% 0 0);
   --foreground: oklch(94% 0 0);
   --surface: oklch(21% 0 0);
+  --off: oklch(31% 0 0);
+  --off-text: oklch(78% 0 0);
   color-scheme: dark;
 }
 
@@ -50,6 +55,9 @@ html[data-theme="dark"] :is(.bg-white, .hover\:bg-white:hover) {
 html[data-theme="dark"] .bg-white\/95 {
   background-color: color-mix(in oklab, var(--surface) 95%, transparent);
 }
+html[data-theme="dark"] .bg-white\/80 {
+  background-color: color-mix(in oklab, var(--surface) 80%, transparent);
+}
 html[data-theme="dark"] .bg-white\/70 {
   background-color: color-mix(in oklab, var(--surface) 70%, transparent);
 }
@@ -61,6 +69,33 @@ html[data-theme="dark"] .via-white {
 }
 html[data-theme="dark"] .to-white {
   --tw-gradient-to: var(--surface);
+}
+
+/*
+ * A button that can't be pressed says so with a flat grey plate, not by
+ * fading. Fading takes the words with it: "Next" at 40% was 1.8:1 against its
+ * card, so a student couldn't read the button they were waiting for. Goes by
+ * the disabled:opacity-* class buttons already carry, so every one of them
+ * follows, and those that are only a line of text get no plate. Buttons whose
+ * colour means something while disabled (a live quiz's answers) don't carry
+ * the class and are left alone. Unlayered, so it wins over the utilities.
+ */
+:is(button, select):is(
+    [class*="disabled:opacity-40"],
+    [class*="disabled:opacity-50"],
+    [class*="disabled:opacity-60"]
+  ):disabled {
+  opacity: 1;
+  color: var(--off-text);
+  box-shadow: none;
+}
+:is(button, select):is(
+    [class*="disabled:opacity-40"],
+    [class*="disabled:opacity-50"],
+    [class*="disabled:opacity-60"]
+  ):is([class*="bg-"], [class*="border"]):disabled {
+  background: var(--off);
+  border-color: transparent;
 }
 
 @theme inline {

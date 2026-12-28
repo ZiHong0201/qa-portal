@@ -139,7 +139,7 @@ export function PushBanner() {
           </span>
           <div className="min-w-0">
             <h2 className="text-lg leading-tight font-bold">{t.bannerTitle}</h2>
-            <p className="mt-0.5 text-sm text-emerald-50">{t.bannerText}</p>
+            <p className="mt-0.5 text-sm text-white">{t.bannerText}</p>
           </div>
         </div>
         <button
@@ -166,7 +166,7 @@ export function PushBanner() {
       >
         ✕
       </button>
-      {failed && <p className="mt-2 text-sm font-semibold text-amber-200">{t.failed}</p>}
+      {failed && <p className="mt-2 text-sm font-semibold text-white">{t.failed}</p>}
     </section>
   );
 }

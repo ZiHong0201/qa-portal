@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { AnswerForm } from "./answer-form";
+import { QuestionPicture } from "./question-picture";
 import { CelebratingPet, PetFace } from "@/components/pet-decor";
 import { SetCompleteCelebration } from "@/components/set-complete-celebration";
 import { useQuestionHint } from "@/components/question-hint-context";
@@ -191,6 +192,9 @@ export function FlashcardDeck({
   // True while an answer is being submitted; navigation is held until it
   // lands, so the result can never be stranded on the server (see AnswerForm).
   const [submitting, setSubmitting] = useState(false);
+  // The option ticked but not yet submitted, by question. Held here so it can
+  // be ticked under the question or from its enlarged picture.
+  const [picks, setPicks] = useState<Record<string, string>>({});
 
   const total = cards.length;
   const safeIndex = Math.min(index, total - 1);
@@ -205,6 +209,17 @@ export function FlashcardDeck({
     correctAnswerText: q.correctAnswerText && pickChoice(q.correctAnswerText, language),
     explanation: q.explanation && pickBody(q.explanation, language),
   };
+
+  const picked = picks[q.id] ?? null;
+  const pick = (choiceId: string) => setPicks((p) => ({ ...p, [q.id]: choiceId }));
+  const pictureAnswer =
+    !submission && !submitting && q.type === "MULTIPLE_CHOICE"
+      ? { choices: view.choices, picked, onPick: pick }
+      : undefined;
+
+  const isLast = safeIndex === total - 1;
+  // Why Next is greyed out, in words under it: a phone never shows a tooltip.
+  const nextNote = !submission ? (isLast ? null : t.answerFirst) : isLast ? t.lastCard : null;
 
   const { setHint } = useQuestionHint();
   useEffect(() => {
@@ -305,13 +320,7 @@ export function FlashcardDeck({
               />
             )}
             {q.stem.diagramUrl && (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                {...blockingHandlers()}
-                src={q.stem.diagramUrl}
-                alt={t.diagramAlt}
-                className="max-w-full rounded-md border border-sky-200"
-              />
+              <QuestionPicture src={q.stem.diagramUrl} alt={t.diagramAlt} answer={pictureAnswer} />
             )}
           </div>
         )}
@@ -332,13 +341,7 @@ export function FlashcardDeck({
           <AiNotice />
         </QuestionText>
         {q.diagramUrl && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            {...blockingHandlers()}
-            src={q.diagramUrl}
-            alt={t.diagramAlt}
-            className="mb-3 max-w-full rounded-md border border-sky-200"
-          />
+          <QuestionPicture src={q.diagramUrl} alt={t.diagramAlt} answer={pictureAnswer} className="mb-3" />
         )}
 
         {submission?.photos && submission.photos.length > 0 && (
@@ -388,7 +391,7 @@ export function FlashcardDeck({
                 <p className="whitespace-pre-wrap">{submission.teacherComment}</p>
               </div>
             )}
-            {submission.byAi && <p className="mt-2 text-xs text-sky-900/70">{t.byAi}</p>}
+            {submission.byAi && <p className="mt-2 text-xs text-sky-900/80">{t.byAi}</p>}
             {submission.status !== "PENDING" && (
               <div className="mt-2 border-t border-sky-200 pt-2 text-sm text-sky-900/80">
                 <div>
@@ -411,6 +414,8 @@ export function FlashcardDeck({
             answerMode={q.answerMode ?? "TEXT"}
             studentId={studentId}
             choices={view.choices}
+            picked={picked}
+            onPick={pick}
             onSubmitted={(result) => handleSubmitted(q.id, result)}
             onPendingChange={setSubmitting}
           />
@@ -450,13 +455,18 @@ export function FlashcardDeck({
           onClick={() => {
             setIndex((i) => Math.min(total - 1, i + 1));
           }}
-          disabled={safeIndex === total - 1 || !submission || submitting}
-          title={!submission ? t.answerFirst : undefined}
+          disabled={isLast || !submission || submitting}
+          aria-describedby={nextNote ? "next-note" : undefined}
           className="rounded-lg border border-sky-200 px-4 py-2 font-medium text-sky-700 hover:bg-sky-50 disabled:cursor-not-allowed disabled:opacity-40"
         >
           {t.next} &rarr;
         </button>
       </div>
+      {nextNote && (
+        <p id="next-note" className="mt-1.5 text-right text-sm text-gray-600">
+          {nextNote}
+        </p>
+      )}
     </div>
   );
 }
