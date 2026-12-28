@@ -8,6 +8,7 @@ import {
 } from "@/lib/actions/submissions";
 import { MAX_ANSWER_PHOTOS, needsPhoto, needsText, type AnswerMode } from "@/lib/answer-photos";
 import { uploadAnswerPhoto } from "@/lib/answer-photos-upload";
+import { PhotoCheck } from "./photo-check";
 import { useIntegrityTracker, blockingHandlers } from "@/lib/integrity";
 import { useUiLang } from "@/components/ui-language";
 import { setsText } from "@/lib/text/sets";
@@ -176,9 +177,10 @@ export function AnswerForm({
 /**
  * Photos of the student's working on paper, up to MAX_ANSWER_PHOTOS pages.
  *
- * Each photo is shrunk on the phone and uploaded as soon as it is picked, so
- * pressing Submit only sends the addresses. A photo removed before submitting
- * is deleted from storage straight away.
+ * Each photo is cropped and made black and white on the phone, and uploaded
+ * once the student has checked it, so pressing Submit only sends the
+ * addresses. A photo removed before submitting is deleted from storage
+ * straight away.
  */
 function PhotoPicker({
   studentId,
@@ -196,22 +198,24 @@ function PhotoPicker({
   const t = setsText[useUiLang()];
   const inputRef = useRef<HTMLInputElement>(null);
   const [progress, setProgress] = useState<number | null>(null);
-  const [error, setError] = useState<string | null>(null);
+  /** The photo just taken, while the student checks how it was cropped. */
+  const [checking, setChecking] = useState<File | null>(null);
+  /** A checked scan that didn't upload, kept so it needn't be taken again. */
+  const [unsent, setUnsent] = useState<Blob | null>(null);
 
-  async function pick(file: File | undefined) {
-    if (!file) return;
-    setError(null);
+  async function send(scan: Blob) {
+    setChecking(null);
+    setUnsent(null);
     setProgress(0);
     onUploadingChange(true);
     try {
-      const url = await uploadAnswerPhoto(file, studentId, questionId, setProgress);
+      const url = await uploadAnswerPhoto(scan, studentId, questionId, setProgress);
       onChange([...photos, url]);
     } catch {
-      setError(t.photoUploadFailed);
+      setUnsent(scan);
     } finally {
       setProgress(null);
       onUploadingChange(false);
-      if (inputRef.current) inputRef.current.value = "";
     }
   }
 
@@ -270,9 +274,36 @@ function PhotoPicker({
         type="file"
         accept="image/*"
         className="hidden"
-        onChange={(e) => void pick(e.target.files?.[0])}
+        onChange={(e) => {
+          const file = e.target.files?.[0];
+          e.target.value = ""; // so the same photo can be picked again
+          if (!file) return;
+          setUnsent(null);
+          setChecking(file);
+        }}
       />
-      {error && <p className="text-sm text-rose-700">{error}</p>}
+      {checking && (
+        <PhotoCheck
+          // A retake starts over rather than showing the last photo's crop.
+          key={`${checking.name} ${checking.lastModified} ${checking.size}`}
+          file={checking}
+          onUse={(scan) => void send(scan)}
+          onRetake={setChecking}
+          onClose={() => setChecking(null)}
+        />
+      )}
+      {unsent && (
+        <p className="flex flex-wrap items-center gap-2 text-sm text-rose-700">
+          {t.photoUploadFailed}
+          <button
+            type="button"
+            onClick={() => void send(unsent)}
+            className="rounded-lg border border-rose-300 px-3 py-1 font-medium hover:bg-rose-50"
+          >
+            {t.photoTryAgain}
+          </button>
+        </p>
+      )}
       <p className="text-xs text-gray-500">{t.photoHelp(MAX_ANSWER_PHOTOS)}</p>
     </div>
   );

@@ -1,14 +1,15 @@
 // Photos of a student's written working (a Maths solution on paper), sent as
 // the answer to a PHOTO or BOTH question. Shared by the browser and server.
 //
-// The photos go from the phone straight to the portal's public Blob store
-// (see api/answer-photos/upload), shrunk first so they upload quickly on weak
-// mobile data. They are kept only until a month after the answer is marked.
+// Each photo is cropped to the page and made black and white on the phone (see
+// photo-scan.ts), then goes straight to the portal's public Blob store (see
+// api/answer-photos/upload). They are kept only until a month after the answer
+// is marked.
 
 export const ANSWER_PHOTO_FOLDER = "answers";
 export const MAX_ANSWER_PHOTOS = 3;
-/** After shrinking a photo is ~200-400 KB; this only stops a raw upload. */
-export const MAX_ANSWER_PHOTO_BYTES = 3 * 1024 * 1024;
+/** A scan is usually 20-60 KB; this only stops a raw photo. */
+export const MAX_ANSWER_PHOTO_BYTES = 1024 * 1024;
 /** Days after marking that a photo is deleted. */
 export const ANSWER_PHOTO_RETENTION_DAYS = 30;
 
@@ -28,8 +29,8 @@ export const needsPhoto = (mode: AnswerMode) => mode !== "TEXT";
 export const needsText = (mode: AnswerMode) => mode !== "PHOTO";
 
 /** The Blob pathname a student's photo for a question is uploaded under. */
-export function answerPhotoPath(studentId: string, questionId: string): string {
-  return `${ANSWER_PHOTO_FOLDER}/${studentId}/${questionId}.jpg`;
+export function answerPhotoPath(studentId: string, questionId: string, type: "png" | "jpg"): string {
+  return `${ANSWER_PHOTO_FOLDER}/${studentId}/${questionId}.${type}`;
 }
 
 /**
@@ -50,8 +51,8 @@ export function isOwnAnswerPhotoUrl(url: string, studentId: string, questionId?:
   const prefix = `/${ANSWER_PHOTO_FOLDER}/${studentId}/`;
   if (!parsed.pathname.startsWith(prefix)) return false;
   if (questionId === undefined) return true;
-  // "<questionId>-<random suffix>.jpg": the id must be whole, not the start
+  // "<questionId>-<random suffix>.png": the id must be whole, not the start
   // of a longer one.
   const file = parsed.pathname.slice(prefix.length);
-  return file.startsWith(`${questionId}-`) || file === `${questionId}.jpg`;
+  return file.startsWith(`${questionId}-`) || file === `${questionId}.png` || file === `${questionId}.jpg`;
 }

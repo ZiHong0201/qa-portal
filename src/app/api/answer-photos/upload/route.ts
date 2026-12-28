@@ -10,7 +10,7 @@ import { ANSWER_PHOTO_FOLDER, MAX_ANSWER_PHOTO_BYTES } from "@/lib/answer-photos
  *
  * Browser-to-Blob rather than through a server action: Vercel refuses request
  * bodies over about 4.5 MB, and uploads sent this way cost no data transfer.
- * The token only allows a JPEG under answers/<their own id>/<question id>,
+ * The token only allows a PNG or JPEG under answers/<their own id>/<question id>,
  * for a question that asks for a photo. Which photos end up in the answer is
  * checked again when it is submitted.
  */
@@ -27,7 +27,7 @@ export async function POST(request: Request): Promise<Response> {
         if (!session || session.user.role === "PARENT") throw new Error("Log in to upload.");
         if (await isSuspended(session.user.id)) throw new Error("Your account is suspended.");
 
-        const match = new RegExp(`^${ANSWER_PHOTO_FOLDER}/([^/]+)/([^/.]+)\\.jpg$`).exec(pathname);
+        const match = new RegExp(`^${ANSWER_PHOTO_FOLDER}/([^/]+)/([^/.]+)\\.(png|jpg)$`).exec(pathname);
         if (!match || match[1] !== session.user.id) throw new Error("Upload refused.");
 
         const question = await prisma.question.findUnique({
@@ -51,7 +51,7 @@ export async function POST(request: Request): Promise<Response> {
         }
 
         return {
-          allowedContentTypes: ["image/jpeg"],
+          allowedContentTypes: [match[3] === "png" ? "image/png" : "image/jpeg"],
           maximumSizeInBytes: MAX_ANSWER_PHOTO_BYTES,
           // A retake must never overwrite the photo another tab still shows.
           addRandomSuffix: true,
