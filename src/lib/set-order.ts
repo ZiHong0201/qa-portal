@@ -38,6 +38,12 @@ function placeOf(title: string, grade: string | null): Place {
   return { loose: 1, form: 0, chapter: 0, section: 0, kind: 0 };
 }
 
+/** The form and chapter a title names, or null for one that names no chapter. */
+export function chapterOf(title: string, grade: string | null): { form: number; chapter: number } | null {
+  const { loose, form, chapter } = placeOf(title, grade);
+  return loose ? null : { form, chapter };
+}
+
 const KEYS = ["loose", "form", "chapter", "kind", "section"] as const;
 
 /** Whether the title's own number settles the order: "Past Year Set 2". */

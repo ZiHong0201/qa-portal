@@ -15,7 +15,7 @@ import { paperLabel, parseExamPaper } from "@/lib/exam-paper";
 import { SET_KIND_LABEL, setKind, type SetKind } from "@/lib/set-kind";
 import { canSwap } from "@/lib/set-order";
 import { chapterRuns, setTitleParts, type SetTitleParts } from "@/lib/set-title";
-import type { BrowsableSet } from "./sets-browser";
+import type { BrowsableSet } from "./set-folders";
 
 // The list of one folder on a phone or an upright tablet, where a set's name
 // and its seven buttons and labels do not fit side by side. Sets fold under

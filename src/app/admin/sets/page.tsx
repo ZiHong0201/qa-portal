@@ -10,7 +10,7 @@ export default async function AdminSetsPage() {
       orderBy: [{ position: "asc" }, { createdAt: "desc" }],
       include: {
         _count: { select: { questions: true } },
-        questions: { select: { _count: { select: { submissions: true } } } },
+        questions: { select: { isActive: true, _count: { select: { submissions: true } } } },
         grades: true,
       },
     }),
@@ -19,8 +19,9 @@ export default async function AdminSetsPage() {
 
   return (
     <div>
-      <div className="mb-3 flex items-center justify-between gap-3 lg:mb-6">
-        <h1 className="text-xl font-bold lg:text-2xl">Question sets</h1>
+      {/* On a computer SetsDesk has these on the same row as its subject and form. */}
+      <div className={`mb-3 flex items-center justify-between gap-3 ${sets.length > 0 ? "lg:hidden" : ""}`}>
+        <h1 className="text-xl font-bold">Question sets</h1>
         {(editable === null || editable.length > 0) && (
           <Link
             href="/admin/sets/new"

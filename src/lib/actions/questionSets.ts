@@ -10,7 +10,7 @@ import { parseExamPaper } from "@/lib/exam-paper";
 import { setKind, type SetKind } from "@/lib/set-kind";
 import { canSwap, inChapterOrder } from "@/lib/set-order";
 import { logActivity } from "@/lib/activity.server";
-import { pushNewSet } from "@/lib/push.server";
+import { pushNewSets } from "@/lib/push.server";
 import { localInputToDate } from "@/lib/announcements";
 import { formatDue } from "@/lib/deadline";
 import type { FormState } from "./auth";
@@ -170,28 +170,53 @@ export async function toggleQuestionSetActive(setId: string, isActive: boolean) 
   revalidatePath(`/admin/sets/${setId}`);
 }
 
-export async function toggleQuestionSetReleased(setId: string, isReleased: boolean) {
-  const { session, set } = await requireSetAccess(setId);
-  if (!set) return;
-  await prisma.questionSet.update({
-    where: { id: setId },
+const releaseSchema = z.array(z.string().min(1)).min(1).max(300);
+
+/**
+ * Releases or locks sets, several at once from the computer layout of
+ * /admin/sets. Returns the ids it changed, which is what Undo there locks
+ * again: a set that was already released is not among them.
+ */
+export async function setQuestionSetsReleased(setIds: string[], isReleased: boolean): Promise<string[]> {
+  const ids = releaseSchema.parse(setIds);
+  await requireStaff();
+  const sets = await prisma.questionSet.findMany({
+    where: { id: { in: ids }, isReleased: !isReleased },
+    select: { id: true, title: true, subject: true },
+  });
+  if (sets.length === 0) return [];
+  // All or none: one set of another teacher's subject refuses the lot.
+  const session = await requireSubjectAccess(...new Set(sets.map((s) => s.subject)));
+
+  const changed = sets.map((s) => s.id);
+  await prisma.questionSet.updateMany({
+    where: { id: { in: changed } },
     data: {
       isReleased,
-      // Tells the set's students about it (getStudentNav counts from this).
+      // Tells the sets' students about them (getStudentNav counts from this).
       // Only on a real release: a second click does not announce it again.
-      ...(isReleased && !set.isReleased && { releasedAt: new Date() }),
+      ...(isReleased && { releasedAt: new Date() }),
     },
   });
-  await logActivity(
-    session,
-    isReleased ? "set.release" : "set.unrelease",
-    `${isReleased ? "Released" : "Unreleased"} set "${set.title}" (${set.subject})`,
-    setId
-  );
-  // The pop-ups go out once the teacher has their page back.
-  if (isReleased && !set.isReleased) after(() => pushNewSet(setId));
+  // The log and the pop-ups are written once the teacher has their page back.
+  after(async () => {
+    for (const set of sets) {
+      await logActivity(
+        session,
+        isReleased ? "set.release" : "set.unrelease",
+        `${isReleased ? "Released" : "Unreleased"} set "${set.title}" (${set.subject})`,
+        set.id
+      );
+    }
+    if (isReleased) await pushNewSets(changed);
+  });
   revalidatePath("/admin/sets");
-  revalidatePath(`/admin/sets/${setId}`);
+  for (const id of changed) revalidatePath(`/admin/sets/${id}`);
+  return changed;
+}
+
+export async function toggleQuestionSetReleased(setId: string, isReleased: boolean) {
+  await setQuestionSetsReleased([setId], isReleased);
 }
 
 async function changeDeadline(setId: string, dueAt: Date | null) {

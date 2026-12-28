@@ -1,4 +1,5 @@
 import { generateVAPIDKeys, sendNotification } from "web-push";
+import { Prisma } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import { brandForCentreName } from "@/lib/brand";
 import { PORTAL_ORIGIN } from "@/lib/fees";
@@ -53,31 +54,33 @@ type Target = {
   centreName: string | null;
   /** New sets waiting for this student, the one just released included. */
   waiting: number | bigint;
+  /** One of the sets just released that is for this student. */
+  title: string;
+  subject: string;
 };
 
 /**
- * Tells the students a set is for that it is out. Never throws: a set is
- * released whether or not the pop-ups go through, and the badge on the
- * student's bar says the same thing anyway.
+ * Tells the students some sets are for that they are out: one pop-up each,
+ * however many were released together. Never throws: a set is released whether
+ * or not the pop-ups go through, and the badge on the student's bar says the
+ * same thing anyway.
  */
-export async function pushNewSet(setId: string): Promise<void> {
+export async function pushNewSets(setIds: string[]): Promise<void> {
+  if (setIds.length === 0) return;
   try {
-    const set = await prisma.questionSet.findUnique({
-      where: { id: setId },
-      select: { title: true, subject: true },
-    });
-    if (!set) return;
     const targets = await prisma.$queryRaw<Target[]>`
       SELECT p.id, p.endpoint, p.p256dh, p.auth, p.lang, c.name AS centreName,
+        MIN(s.title) AS title, MIN(s.subject) AS subject,
         (SELECT COUNT(*) FROM QuestionSet s WHERE ${SET_IS_OPEN} AND ${SET_IS_NEW}
           AND EXISTS (SELECT 1 FROM Question q WHERE q.questionSetId = s.id AND q.isActive = 1)) AS waiting
       FROM PushSubscription p
         JOIN User u ON u.id = p.userId
-        JOIN QuestionSet s ON s.id = ${setId}
+        JOIN QuestionSet s ON s.id IN (${Prisma.join(setIds)})
         LEFT JOIN Centre c ON c.id = u.centreId
       WHERE u.role = 'STUDENT' AND u.suspendedAt IS NULL
         AND ${SET_IS_OPEN} AND ${SET_IS_NEW}
-        AND EXISTS (SELECT 1 FROM Question q WHERE q.questionSetId = s.id AND q.isActive = 1)`;
+        AND EXISTS (SELECT 1 FROM Question q WHERE q.questionSetId = s.id AND q.isActive = 1)
+      GROUP BY p.id`;
     if (targets.length === 0) return;
 
     const vapidDetails = { subject: PORTAL_ORIGIN, ...(await vapidKeys()) };
@@ -89,8 +92,8 @@ export async function pushNewSet(setId: string): Promise<void> {
       const brand = brandForCentreName(target.centreName);
       const waiting = Number(target.waiting);
       const message = {
-        title: waiting > 1 ? t.manyTitle(waiting) : t.oneTitle(set.subject),
-        body: waiting > 1 ? t.manyBody(set.title) : set.title,
+        title: waiting > 1 ? t.manyTitle(waiting) : t.oneTitle(target.subject),
+        body: waiting > 1 ? t.manyBody(target.title) : target.title,
         icon: brand.icons.tab,
         url: `${brand.loginPath}/dashboard/sets/new`,
       };
@@ -116,7 +119,7 @@ export async function pushNewSet(setId: string): Promise<void> {
     }
 
     if (gone.length > 0) await prisma.pushSubscription.deleteMany({ where: { id: { in: gone } } });
-    console.log(`Push for set ${setId}: ${targets.length - failed - gone.length} sent, ${failed} failed, ${gone.length} gone`);
+    console.log(`Push for set ${setIds.join(", ")}: ${targets.length - failed - gone.length} sent, ${failed} failed, ${gone.length} gone`);
   } catch (error) {
     console.error("Push for a new set failed", error);
   }

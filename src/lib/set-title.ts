@@ -90,3 +90,15 @@ export function chapterLabel(parts: SetTitleParts, subject: string, grade: strin
     ? `${parts.course} · ${parts.chapter}`
     : parts.chapter;
 }
+
+const COURSE = /^.*?\b(?:form|tingkatan)\s*\d\s+[—–-]\s+/i;
+
+/** "Cell Division", also from a title that stops there: "Biology Form 4 — Chapter 6: Cell Division". */
+export function chapterTopic(title: string): string | null {
+  return setTitleParts(title)?.topic ?? CHAPTER.exec(title.trim())?.[3] ?? null;
+}
+
+/** What to call a set listed under its chapter: "Past Year Set 1 (DLP)", or as much of the title as is its own. */
+export function nameInChapter(title: string): string {
+  return setTitleParts(title)?.name ?? CHAPTER.exec(title.trim())?.[3] ?? title.replace(COURSE, "");
+}
