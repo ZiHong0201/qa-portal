@@ -175,6 +175,9 @@ function Tick({
   );
 }
 
+const inChapter = (sets: BrowsableSet[], key: string, grade: string | null) =>
+  chapterFolders(sets, grade).find((c) => c.key === key)?.sets ?? [];
+
 /** Lets the panes end at the bottom of the window, each scrolling by itself. */
 function useFillWindow() {
   const ref = useRef<HTMLDivElement>(null);
@@ -274,6 +277,10 @@ export function SetsDesk({
 
   const openId = open?.id;
   const chapterKey = chapter?.key;
+  /** The open chapter, if it has papers under the filter about to be picked. */
+  const stay = (match: (set: BrowsableSet) => boolean) =>
+    chapterKey && inChapter(folder, chapterKey, grade.grade).some(match) ? chapterKey : null;
+
   useEffect(() => openPaper.current?.scrollIntoView({ block: "nearest" }), [openId]);
   useEffect(() => openChapter.current?.scrollIntoView({ block: "nearest" }), [chapterKey]);
 
@@ -297,6 +304,7 @@ export function SetsDesk({
       try {
         await change();
       } catch {
+        setAsking(false);
         setNotice({ text: "That did not go through. Check your internet, reload the page and try again.", bad: true });
       }
     });
@@ -305,6 +313,8 @@ export function SetsDesk({
   const setReleased = (chosen: BrowsableSet[], released: boolean) => {
     const what = chosen.length === 1 ? nameInChapter(chosen[0].title) : `${chosen.length} papers`;
     const forms = formsOf(chosen);
+    // The paper being read stays open even when "Not released" stops listing it.
+    if (open && chosen.includes(open)) openSet(open);
     run(
       chosen.map((s) => s.id),
       async () => {
@@ -396,7 +406,15 @@ export function SetsDesk({
             label="Kind of set"
             options={[{ value: null as SetKind | null, label: "All", count: folder.length }, ...kinds]}
             current={kind}
-            onSelect={(value) => go({ subject, grade: grade.label, kind: value, set: null })}
+            onSelect={(value) =>
+              go({
+                subject,
+                grade: grade.label,
+                kind: value,
+                chapter: stay((s) => has(s) && (value === null || setKind(s.title) === value)),
+                set: null,
+              })
+            }
           />
         ) : (
           <span />
@@ -407,7 +425,9 @@ export function SetsDesk({
             label="Show"
             options={(Object.keys(SHOW) as Show[]).map((value) => ({ value, label: SHOW[value].label }))}
             current={show}
-            onSelect={(value) => go({ subject, grade: grade.label, show: value, chapter: chapterKey ?? null, set: null })}
+            onSelect={(value) =>
+              go({ subject, grade: grade.label, show: value, chapter: stay(SHOW[value].has), set: null })
+            }
           />
         </div>
       </div>
@@ -423,7 +443,7 @@ export function SetsDesk({
 
       <div
         ref={panes}
-        className="grid grid-cols-[minmax(13rem,2fr)_minmax(20rem,3fr)_minmax(0,6.5fr)] grid-rows-[minmax(0,1fr)] overflow-hidden rounded-xl border border-gray-200 bg-white"
+        className="grid grid-cols-[minmax(13rem,2.4fr)_minmax(20rem,3.4fr)_minmax(0,6fr)] grid-rows-[minmax(0,1fr)] overflow-hidden rounded-xl border border-gray-200 bg-white"
       >
         <section aria-label="Chapters" className="flex min-h-0 min-w-0 flex-col border-r border-gray-200">
           <div className="flex h-12 shrink-0 items-center justify-between gap-2 border-b border-gray-200 px-3">
