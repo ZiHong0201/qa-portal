@@ -11,7 +11,7 @@ import { getUiLang } from "@/lib/i18n.server";
 import { shellText } from "@/lib/text/shell";
 import { BRANDS, hasIntroTour } from "@/lib/brand";
 import { brandForCentreId, brandForParent, brandForStaff, staffLoginPath } from "@/lib/brand.server";
-import { currentVisibleStudentsWhere, isSuperAdmin } from "@/lib/permissions";
+import { currentVisibleCentreIds, currentVisibleStudentsWhere, isSuperAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { ReplyChip } from "@/components/feedback-reply-badge";
 import { MarkedChip } from "@/components/marked-badge";
@@ -160,15 +160,21 @@ export async function Nav() {
     if (nav.minigameEnabled) links = [...links, { href: `${base}/dashboard/game`, label: t.dailyGame }];
   }
 
-  // Staff: answers waiting to be marked, as a red count on the Review link.
-  // The same students the Review page lists, so the two always agree.
+  // Staff: what is waiting on a page, as a red count on its link - answers to
+  // mark on Review, account requests to approve on Students. Each counts what
+  // that page lists for them, so the two always agree.
   if (isStaff) {
-    const pending = await prisma.submission.count({
-      where: { status: "PENDING", student: await currentVisibleStudentsWhere() },
-    });
-    if (pending > 0) {
-      links = links.map((l) => (l.href === "/admin/review" ? { ...l, badge: pending } : l));
-    }
+    const visibleCentres = await currentVisibleCentreIds();
+    const [toMark, toApprove] = await Promise.all([
+      prisma.submission.count({
+        where: { status: "PENDING", student: await currentVisibleStudentsWhere() },
+      }),
+      prisma.accountRequest.count({
+        where: visibleCentres === null ? {} : { centreId: { in: visibleCentres } },
+      }),
+    ]);
+    const waiting: Record<string, number> = { "/admin/review": toMark, "/admin/students": toApprove };
+    links = links.map((l) => (waiting[l.href] ? { ...l, badge: waiting[l.href] } : l));
   }
 
   // Everyone can change their own password; on a phone it is in the menu.
