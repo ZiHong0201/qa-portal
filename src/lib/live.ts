@@ -140,6 +140,8 @@ export type LiveState = {
   question: {
     body: string;
     diagramUrl: string | null;
+    /** Written in Malay and English, so a phone can show just one of them. */
+    bilingual: boolean;
     choices: LiveChoice[];
   } | null;
   answered: number;
@@ -149,16 +151,45 @@ export type LiveState = {
   standings: LiveStanding[] | null;
 };
 
-/** Kahoot-ish colours, so "the red one" means the same on every phone and the projector. */
+/** A question a player got wrong or left, for looking back at after the game. */
+export type LiveMissed = {
+  /** 0-based, as played. */
+  index: number;
+  body: string;
+  diagramUrl: string | null;
+  bilingual: boolean;
+  choices: LiveChoice[];
+  correctChoiceId: string | null;
+  /** What the player chose; null for no answer. */
+  chosenId: string | null;
+};
+
+/**
+ * True when the options are only "A", "B", "C", "D": the real options are in
+ * the question's picture, and one row of big letters says all there is to say.
+ */
+export function letterOnly(choices: { text: string }[]): boolean {
+  return (
+    choices.length > 1 &&
+    choices.length <= 5 &&
+    choices.every((c, i) => c.text.trim().toUpperCase() === CHOICE_STYLES[i].letter)
+  );
+}
+
+/**
+ * Kahoot-ish colours, so "the red one" means the same on every phone and the
+ * projector. The 600 shades, because the options are written on them in white,
+ * and white on the lighter ones is hard to read at the back of a room.
+ */
 export const CHOICE_STYLES = [
-  { letter: "A", bg: "bg-rose-500", hover: "hover:bg-rose-600", soft: "bg-rose-100", text: "text-rose-700" },
-  { letter: "B", bg: "bg-sky-500", hover: "hover:bg-sky-600", soft: "bg-sky-100", text: "text-sky-700" },
-  { letter: "C", bg: "bg-amber-500", hover: "hover:bg-amber-600", soft: "bg-amber-100", text: "text-amber-700" },
-  { letter: "D", bg: "bg-emerald-500", hover: "hover:bg-emerald-600", soft: "bg-emerald-100", text: "text-emerald-700" },
-  { letter: "E", bg: "bg-violet-500", hover: "hover:bg-violet-600", soft: "bg-violet-100", text: "text-violet-700" },
-  { letter: "F", bg: "bg-orange-500", hover: "hover:bg-orange-600", soft: "bg-orange-100", text: "text-orange-700" },
-  { letter: "G", bg: "bg-teal-500", hover: "hover:bg-teal-600", soft: "bg-teal-100", text: "text-teal-700" },
-  { letter: "H", bg: "bg-fuchsia-500", hover: "hover:bg-fuchsia-600", soft: "bg-fuchsia-100", text: "text-fuchsia-700" },
+  { letter: "A", bg: "bg-rose-600", hover: "hover:bg-rose-700", soft: "bg-rose-100", text: "text-rose-700" },
+  { letter: "B", bg: "bg-sky-600", hover: "hover:bg-sky-700", soft: "bg-sky-100", text: "text-sky-700" },
+  { letter: "C", bg: "bg-amber-600", hover: "hover:bg-amber-700", soft: "bg-amber-100", text: "text-amber-700" },
+  { letter: "D", bg: "bg-emerald-600", hover: "hover:bg-emerald-700", soft: "bg-emerald-100", text: "text-emerald-700" },
+  { letter: "E", bg: "bg-violet-600", hover: "hover:bg-violet-700", soft: "bg-violet-100", text: "text-violet-700" },
+  { letter: "F", bg: "bg-orange-600", hover: "hover:bg-orange-700", soft: "bg-orange-100", text: "text-orange-700" },
+  { letter: "G", bg: "bg-teal-600", hover: "hover:bg-teal-700", soft: "bg-teal-100", text: "text-teal-700" },
+  { letter: "H", bg: "bg-fuchsia-600", hover: "hover:bg-fuchsia-700", soft: "bg-fuchsia-100", text: "text-fuchsia-700" },
 ] as const;
 
 /**

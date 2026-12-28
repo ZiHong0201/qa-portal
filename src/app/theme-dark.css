@@ -777,6 +777,7 @@ html[data-theme="dark"] :is(.bg-taupe-950, .hover\:bg-taupe-950:hover) { backgro
 html[data-theme="dark"] .from-taupe-950 { --tw-gradient-from: oklch(25% 0 0); }
 html[data-theme="dark"] .via-taupe-950 { --tw-gradient-via: oklch(25% 0 0); }
 html[data-theme="dark"] .to-taupe-950 { --tw-gradient-to: oklch(25% 0 0); }
+html[data-theme="dark"] .bg-indigo-950\/95 { background-color: color-mix(in oklab, oklch(25.7% 0.09 281.288) 95%, transparent); }
 html[data-theme="dark"] .bg-sky-950\/40 { background-color: color-mix(in oklab, oklch(29.3% 0.066 243.157) 40%, transparent); }
 html[data-theme="dark"] .bg-slate-900\/30 { background-color: color-mix(in oklab, oklch(29% 0 0) 30%, transparent); }
 html[data-theme="dark"] .bg-slate-900\/40 { background-color: color-mix(in oklab, oklch(29% 0 0) 40%, transparent); }

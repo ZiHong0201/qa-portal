@@ -5,12 +5,20 @@ import { NAME_MAX_LENGTH, type LiveState } from "@/lib/live";
 import { LanguageToggle, useUiLang } from "@/components/ui-language";
 import { LoginForm } from "@/app/login/login-form";
 import { liveText } from "@/lib/text/live";
+import type { QuestionLanguage } from "@/lib/bilingual";
 import { Card, Screen } from "./screen";
 
 /** Who this browser is logged in as. Worked out on the server (page.tsx). */
 export type Viewer =
   | { kind: "nobody" }
-  | { kind: "student"; id: string; name: string; playName: string }
+  | {
+      kind: "student";
+      id: string;
+      name: string;
+      playName: string;
+      /** How they read bilingual questions in the practice sets, if they chose. */
+      questionLanguage: QuestionLanguage | null;
+    }
   /** Staff or a parent: no results are kept for them, so they play as guests. */
   | { kind: "other" };
 

@@ -271,3 +271,17 @@ export async function getAnswerBreakdown(quizId: string, index: number): Promise
   const answered = new Set(answers.map((a) => a.participantId));
   return { byChoice, unanswered: players.filter((p) => !answered.has(p.id)) };
 }
+
+/**
+ * Who has not answered the open question yet - for the host, to call on them
+ * by name. Names only: what the others chose stays unseen until the reveal.
+ */
+export async function getStillToAnswer(quizId: string, index: number): Promise<string[]> {
+  await requireStaff();
+  const players = await prisma.liveParticipant.findMany({
+    where: { quizId, removed: false, answers: { none: { questionIndex: index } } },
+    orderBy: { name: "asc" },
+    select: { name: true },
+  });
+  return players.map((p) => p.name);
+}

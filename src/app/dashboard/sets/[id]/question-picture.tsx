@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { ChoiceText } from "@/components/question-text";
 import { useUiLang } from "@/components/ui-language";
@@ -25,13 +25,19 @@ export function QuestionPicture({
   src,
   alt,
   className = "",
+  compact = false,
   answer,
+  aside,
 }: {
   src: string;
   alt: string;
   className?: string;
+  /** Smaller, where long options have to fit under it too (the live quiz). */
+  compact?: boolean;
   /** Left out once answered, and for a written question. */
   answer?: PictureAnswer;
+  /** Shown at the top of the enlarged picture: the live quiz's clock. */
+  aside?: ReactNode;
 }) {
   const t = setsText[useUiLang()];
   const [open, setOpen] = useState(false);
@@ -54,7 +60,9 @@ export function QuestionPicture({
         <img
           src={src}
           alt=""
-          className="block h-auto max-h-[max(15rem,42svh)] w-auto max-w-full rounded-md border border-sky-200 object-contain sm:max-h-[max(15rem,50svh)]"
+          className={`block h-auto w-auto max-w-full rounded-md border border-sky-200 object-contain ${
+            compact ? "max-h-[max(9rem,22svh)]" : "max-h-[max(15rem,42svh)] sm:max-h-[max(15rem,50svh)]"
+          }`}
         />
       </button>
       <button
@@ -69,7 +77,7 @@ export function QuestionPicture({
       </button>
       {/* On <body>, so the card's own animation can't clip or shift it. */}
       {open &&
-        createPortal(<PictureViewer src={src} alt={alt} answer={answer} onClose={close} />, document.body)}
+        createPortal(<PictureViewer src={src} alt={alt} answer={answer} aside={aside} onClose={close} />, document.body)}
     </div>
   );
 }
@@ -79,11 +87,13 @@ export function PictureViewer({
   src,
   alt,
   answer,
+  aside,
   onClose,
 }: {
   src: string;
   alt: string;
   answer?: PictureAnswer;
+  aside?: ReactNode;
   onClose: () => void;
 }) {
   const t = setsText[useUiLang()];
@@ -131,6 +141,7 @@ export function PictureViewer({
           <ZoomIcon />
           {bigger ? t.zoomOut : t.zoomIn}
         </button>
+        {aside}
         <button
           ref={closeButton}
           type="button"

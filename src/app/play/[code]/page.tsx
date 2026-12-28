@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { auth } from "@/auth";
+import { isQuestionLanguage } from "@/lib/bilingual";
+import { prisma } from "@/lib/prisma";
 import { getUiLang } from "@/lib/i18n.server";
 import { NAME_MAX_LENGTH, cleanName } from "@/lib/live";
 import { viewerBase } from "@/lib/front-door.server";
@@ -19,10 +21,15 @@ async function getViewer(): Promise<Viewer> {
   // Results are kept for students only. Staff and parents play as guests.
   if (session.user.role !== "STUDENT") return { kind: "other" };
   const name = session.user.name ?? "";
+  const kept = await prisma.user.findUnique({
+    where: { id: session.user.id },
+    select: { questionLanguage: true },
+  });
   return {
     kind: "student",
     id: session.user.id,
     name,
+    questionLanguage: isQuestionLanguage(kept?.questionLanguage) ? kept.questionLanguage : null,
     // What the big screen would show: their name, cut to what a game allows.
     playName: Array.from(cleanName(name)).slice(0, NAME_MAX_LENGTH).join("").trim(),
   };

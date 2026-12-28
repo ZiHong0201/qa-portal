@@ -1,9 +1,9 @@
 "use client";
 
-import { useState, useSyncExternalStore } from "react";
+import { useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import {
-  CHOICE_STYLES,
+  ANSWER_GRACE_MS,
   PLAYER_POLL_MS,
   type LiveState,
   rankIn,
@@ -13,10 +13,24 @@ import { secondsUntil, useLiveState, useServerNow } from "@/lib/use-live-state";
 import { useUiLang } from "@/components/ui-language";
 import { dateLocale } from "@/lib/i18n";
 import { liveText } from "@/lib/text/live";
-import { ChoiceText, QuestionText } from "@/components/question-text";
+import { QuestionText } from "@/components/question-text";
 import { MusicButton } from "@/components/music-button";
 import { useAnswerSound, useQuizMusic } from "@/lib/use-quiz-music";
+import { useAnswerSender, type PendingAnswer } from "@/lib/use-answer-sender";
+import { useKeepAwake } from "@/lib/use-keep-awake";
+import type { QuestionLanguage } from "@/lib/bilingual";
 import { JoinForm, type Viewer } from "./join-form";
+import {
+  AnswerCompare,
+  ClockRing,
+  LanguagePills,
+  LivePicture,
+  LostBanner,
+  OptionButtons,
+  inLanguage,
+  useQuestionLanguage,
+} from "./question-parts";
+import { Review } from "./review";
 import { Card, Screen } from "./screen";
 
 /**
@@ -67,7 +81,7 @@ export function PlayClient({
   /** The student's saved results, at their own centre's address. */
   resultsHref: string;
 }) {
-  const { state, missing, offset } = useLiveState(code, PLAYER_POLL_MS);
+  const { state, missing, offset, lost } = useLiveState(code, PLAYER_POLL_MS);
   const now = useServerNow(offset);
   const t = liveText[useUiLang()];
 
@@ -79,16 +93,42 @@ export function PlayClient({
   const [identity, setIdentity] = useState<Identity | null>(() =>
     typeof window === "undefined" ? null : read<Identity>(idKey)
   );
+  // Only answers the server has taken; one still on its way is `sender.pending`.
   const [answers, setAnswers] = useState<Record<number, string>>(() =>
     typeof window === "undefined" ? {} : (read<Record<number, string>>(`${idKey}:answers`) ?? {})
   );
+  const latest = useRef<Record<number, string> | null>(null);
   const [kicked, setKicked] = useState(false);
   // The same student has since joined on another phone.
   const [elsewhere, setElsewhere] = useState(false);
-  const [answerError, setAnswerError] = useState<string | null>(null);
-  const [sending, setSending] = useState(false);
+  // Named by question, so it never shows over the next one.
+  const [answerError, setAnswerError] = useState<{ index: number; text: string } | null>(null);
+  const keep = (next: Record<number, string>) => {
+    latest.current = next;
+    write(`${idKey}:answers`, next);
+    setAnswers(next);
+  };
+  const sender = useAnswerSender(code, {
+    delivered: ({ index, choiceId }) => keep({ ...(latest.current ?? answers), [index]: choiceId }),
+    refused: ({ index }, status, message) => {
+      if (status === 403) setKicked(true);
+      if (status === 401) setElsewhere(true);
+      setAnswerError({ index, text: message ?? (status === null ? t.answerOffline : t.answerFailed) });
+    },
+  });
+  const [language, setLanguage] = useQuestionLanguage(viewer.kind === "student" ? viewer.questionLanguage : null);
 
-  if (!hydrated || (!state && !missing)) return <Screen tone="sky"><Spinner /></Screen>;
+  const playing = !!state && !!identity && identity.quizId === state.quizId && state.phase !== "FINISHED";
+  useKeepAwake(playing, state ? `${state.phase}:${state.index}` : "");
+
+  if (!hydrated || (!state && !missing)) {
+    return (
+      <Screen tone="sky">
+        <Spinner />
+        {hydrated && lost && <LostBanner answerWaiting={false} />}
+      </Screen>
+    );
+  }
 
   if (missing || !state) {
     return (
@@ -119,6 +159,7 @@ export function PlayClient({
     write(idKey, null);
     write(`${idKey}:answers`, null);
     setIdentity(null);
+    latest.current = {};
     setAnswers({});
     setKicked(false);
     setElsewhere(false);
@@ -177,54 +218,26 @@ export function PlayClient({
         onJoined={({ answers: given, ...id }) => {
           const full = { ...id, joinedAt: Date.now() + offset };
           write(idKey, full);
-          write(`${idKey}:answers`, given);
+          keep(given);
           setIdentity(full);
-          setAnswers(given);
         }}
       />
     );
   }
 
-  // Answers can be changed until the question closes. One at a time,
-  // though: two changes in flight could reach the server in the wrong order
-  // and leave it holding the answer the player had already moved away from.
-  const submit = async (index: number, choiceId: string) => {
-    if (sending || answers[index] === choiceId) return;
+  // Answers can be changed until the question closes. The sender keeps at it
+  // through a dropped connection for as long as the server would still take it.
+  const pending = sender.pending;
+  const submit = (index: number, choiceId: string) => {
+    const now = pending?.index === index ? pending.choiceId : answers[index];
+    if (now === choiceId) return;
     setAnswerError(null);
-    const previous = answers[index];
-    const next = { ...answers, [index]: choiceId };
-    setAnswers(next);
-    write(`${idKey}:answers`, next);
-    setSending(true);
-
-    // On failure, go back to whatever the server still holds: the previous
-    // answer if there was one, none if this was the first.
-    const undo = () => {
-      const rest = { ...next };
-      if (previous) rest[index] = previous;
-      else delete rest[index];
-      setAnswers(rest);
-      write(`${idKey}:answers`, rest);
-    };
-
-    try {
-      const res = await fetch(`/api/live/${code}/answer`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ token: me.token, index, choiceId }),
-      });
-      if (res.ok) return;
-      const body = (await res.json().catch(() => ({}))) as { error?: string };
-      if (res.status === 403) setKicked(true);
-      if (res.status === 401) setElsewhere(true);
-      undo();
-      setAnswerError(body.error ?? t.answerFailed);
-    } catch {
-      undo();
-      setAnswerError(t.answerOffline);
-    } finally {
-      setSending(false);
-    }
+    sender.send({
+      token: me.token,
+      index,
+      choiceId,
+      until: (state.endsAt ?? 0) - offset + ANSWER_GRACE_MS,
+    });
   };
 
   return (
@@ -232,9 +245,13 @@ export function PlayClient({
       state={state}
       now={now}
       me={me}
+      code={code}
       chosen={answers[state.index] ?? null}
-      sending={sending}
-      error={answerError}
+      pending={pending?.index === state.index ? pending : null}
+      lost={lost || sender.retrying}
+      error={answerError?.index === state.index ? answerError.text : null}
+      language={language}
+      onLanguage={setLanguage}
       onAnswer={submit}
       resultsHref={resultsHref}
     />
@@ -245,18 +262,28 @@ function Game({
   state,
   now,
   me,
+  code,
   chosen,
-  sending,
+  pending,
+  lost,
   error,
+  language,
+  onLanguage,
   onAnswer,
   resultsHref,
 }: {
   state: LiveState;
   now: number;
   me: Identity;
+  code: string;
+  /** What the server has as this player's answer. */
   chosen: string | null;
-  sending: boolean;
+  /** A newer choice still on its way there. */
+  pending: PendingAnswer | null;
+  lost: boolean;
   error: string | null;
+  language: QuestionLanguage;
+  onLanguage: (lang: QuestionLanguage) => void;
   onAnswer: (index: number, choiceId: string) => void;
   resultsHref: string;
 }) {
@@ -269,17 +296,22 @@ function Game({
   // A cheer or a sad trombone as the answer is revealed; nothing for someone
   // who did not answer.
   const reveal = state.phase === "REVEAL" ? state.reveal : null;
+  const mine = state.standings?.find((s) => s.id === me.participantId);
+  // Points mean the right answer is on record, even if the reply that said so
+  // was lost on the way back to this phone.
+  const right = !!reveal && ((mine?.gained ?? 0) > 0 || (!!chosen && chosen === reveal.correctChoiceId));
   useAnswerSound(
     music.on,
     reveal ? `${state.quizId}:${state.index}` : null,
-    reveal && chosen ? (chosen === reveal.correctChoiceId ? "right" : "wrong") : null
+    right ? "right" : reveal && chosen ? "wrong" : null
   );
+  const banner = lost ? <LostBanner answerWaiting={!!pending} /> : null;
   const header = (
     <div className="mb-3 flex items-center justify-between gap-3 text-sm text-white/90">
       <span className="min-w-0 truncate font-medium">{me.name}</span>
       <span className="flex shrink-0 items-center gap-3">
         {state.index >= 0 && (
-          <span>
+          <span className="whitespace-nowrap">
             {state.index + 1} / {state.total}
           </span>
         )}
@@ -304,6 +336,7 @@ function Game({
           <p className="mt-6 text-sm text-gray-400">{t.waiting(state.players)}</p>
           <PulseDots />
         </Card>
+        {banner}
       </Screen>
     );
   }
@@ -321,6 +354,7 @@ function Game({
           </p>
           <p className="mt-2 text-gray-500">{t.getReady}</p>
         </Card>
+        {banner}
       </Screen>
     );
   }
@@ -328,124 +362,106 @@ function Game({
   if (state.phase === "QUESTION" && state.question) {
     const total = state.secondsPerQuestion * 1000;
     const left = Math.max(0, (state.endsAt ?? now) - now);
+    const seconds = secondsUntil(state.endsAt, now);
     // The phone locks at the deadline by its corrected clock. The server takes
     // answers a moment longer, but a button that still works after the
     // countdown shows 0 would look like a bug.
     const timeUp = left <= 0;
-    // Still tappable after choosing - a different option replaces the answer
-    // until the clock runs out. Only time, or an answer still being sent,
-    // locks the buttons.
-    const locked = timeUp || sending;
+    const question = inLanguage(state.question, language);
+    const picked = pending?.choiceId ?? chosen;
+    const pick = (choiceId: string) => onAnswer(state.index, choiceId);
 
     return (
       <Screen tone="indigo" align="top">
         {header}
-        <div className="mb-3 h-2 w-full overflow-hidden rounded-full bg-white/25">
-          <div
-            className="h-full rounded-full bg-white transition-[width] duration-200 ease-linear"
-            style={{ width: `${(left / total) * 100}%` }}
-          />
+        <div className="mb-3 flex items-center gap-3 text-white">
+          <ClockRing seconds={seconds} fraction={left / total} />
+          <div className="min-w-0 flex-1 text-sm leading-tight">
+            <p className="font-semibold">{t.secondsLeft(seconds)}</p>
+            <p>{t.answeredCount(state.answered, state.players)}</p>
+          </div>
+          {question.bilingual && <LanguagePills value={language} onChange={onLanguage} />}
         </div>
         <div className="rounded-2xl bg-white p-4 shadow-lg">
-          <div className="mb-2 flex items-center justify-between text-xs text-gray-400">
-            <span>{secondsUntil(state.endsAt, now)}s</span>
-            <span>{t.answeredCount(state.answered, state.players)}</span>
-          </div>
           <QuestionText
-            text={state.question.body}
-            className="max-h-[45dvh] overflow-y-auto text-gray-900"
+            text={question.body}
+            className="max-h-[45dvh] overflow-y-auto text-[1.05rem] leading-snug font-medium text-gray-900"
             tableClassName="text-sm"
           />
-          {state.question.diagramUrl && (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={state.question.diagramUrl}
-              alt={t.diagramAlt}
-              className="mt-3 max-w-full rounded-md border border-gray-200"
+          {question.diagramUrl && (
+            <LivePicture
+              // Starts closed for each question, whatever the last one's was.
+              key={state.index}
+              src={question.diagramUrl}
+              choices={question.choices}
+              answer={timeUp ? undefined : { choices: question.choices, picked, onPick: pick }}
+              clock={<ClockRing small seconds={seconds} fraction={left / total} />}
             />
           )}
         </div>
 
-        <div className="mt-3 flex flex-col gap-2">
-          {state.question.choices.map((c, i) => {
-            const style = CHOICE_STYLES[i % CHOICE_STYLES.length];
-            const isMine = chosen === c.id;
-            return (
-              <button
-                key={c.id}
-                disabled={locked}
-                onClick={() => onAnswer(state.index, c.id)}
-                className={`flex items-center gap-3 rounded-2xl px-4 py-3 text-left text-white shadow-md transition-all ${style.bg} ${
-                  isMine ? "ring-4 ring-white" : chosen || timeUp ? "opacity-40" : ""
-                } ${locked ? "" : `${style.hover} active:scale-[0.98]`}`}
-              >
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/25 font-bold">
-                  {style.letter}
-                </span>
-                <ChoiceText text={c.text} className="font-medium" />
-              </button>
-            );
-          })}
-        </div>
+        <OptionButtons choices={question.choices} chosen={picked} timeUp={timeUp} onPick={pick} />
 
-        <p className="mt-3 text-center text-sm text-white/90" role="status">
+        <p className={`mt-3 text-center text-sm text-white ${banner ? "pb-20" : ""}`} role="status">
           {error ??
             (timeUp
-              ? chosen
-                ? t.timeUpAnswered
+              ? picked
+                ? pending
+                  ? t.sending
+                  : t.timeUpAnswered
                 : t.timeUp
-              : chosen
-                ? t.answerIn
-                : "")}
+              : pending
+                ? t.sending
+                : picked
+                  ? t.answerIn
+                  : "")}
         </p>
+        {banner}
       </Screen>
     );
   }
 
   if (state.phase === "REVEAL" && state.reveal && state.standings) {
-    const correctId = state.reveal.correctChoiceId;
-    const right = !!chosen && chosen === correctId;
-    const mine = state.standings.find((s) => s.id === me.participantId);
     const rank = rankIn(state.standings, me.participantId);
-    const correctIndex = state.question?.choices.findIndex((c) => c.id === correctId) ?? -1;
-    const correctText = correctIndex >= 0 ? state.question!.choices[correctIndex].text : null;
+    const place = mine && rank && (
+      <p className="mt-4 rounded-xl bg-gray-50 px-3 py-2 text-gray-700">
+        <span className="font-semibold">{t.rank(rank)}</span>
+        {t.outOf(state.standings.length)} · {num(mine.score)} {t.pts}
+      </p>
+    );
 
     return (
       <Screen tone={right ? "emerald" : "rose"}>
         {header}
         <Card>
-          <div className="text-5xl">{right ? "🎉" : chosen ? "✗" : "⏱"}</div>
-          <h1 className="mt-2 text-2xl font-bold text-gray-900">
+          <div className="text-4xl">{right ? "🎉" : chosen ? "✗" : "⏱"}</div>
+          <h1 className="mt-1 text-2xl font-bold text-gray-900">
             {right ? t.correct : chosen ? t.notThisTime : t.noAnswer}
           </h1>
           {right && mine?.gained ? (
             <p className="mt-1 text-3xl font-bold text-emerald-600">+{num(mine.gained)}</p>
           ) : null}
-          {!right && correctText && (
-            <div className="mt-2 text-sm text-gray-600">
-              {t.answerWas}{" "}
-              <span className="font-semibold">
-                {CHOICE_STYLES[correctIndex % CHOICE_STYLES.length].letter}.{" "}
-                <ChoiceText text={correctText} className="inline-block align-middle" />
-              </span>
+          {!right && error && <p className="mt-1 text-sm text-gray-600">{error}</p>}
+          {!right && state.question && (
+            <div className="mt-3">
+              <AnswerCompare
+                question={inLanguage(state.question, language)}
+                chosenId={chosen}
+                correctId={state.reveal.correctChoiceId}
+              />
             </div>
           )}
-          {mine && rank && (
-            <p className="mt-5 rounded-xl bg-gray-50 px-3 py-2 text-gray-700">
-              <span className="font-semibold">{t.rank(rank)}</span>
-              {t.outOf(state.standings.length)} · {num(mine.score)} {t.pts}
-            </p>
-          )}
-          <p className="mt-4 text-xs text-gray-400">
+          {place}
+          <p className="mt-3 text-xs text-gray-400">
             {state.index + 1 >= state.total ? t.finalComing : t.nextComing}
           </p>
         </Card>
+        {banner}
       </Screen>
     );
   }
 
   if (state.phase === "FINISHED" && state.standings) {
-    const mine = state.standings.find((s) => s.id === me.participantId);
     const rank = rankIn(state.standings, me.participantId);
     return (
       <Screen tone="amber">
@@ -499,6 +515,7 @@ function Game({
               </ol>
             </details>
           )}
+          <Review code={code} token={me.token} language={language} />
           {me.account ? (
             <div className="mt-4 rounded-xl bg-emerald-50 px-3 py-2 text-sm text-emerald-800">
               <p className="font-semibold">✓ {t.savedToAccount}</p>
@@ -520,6 +537,7 @@ function Game({
     <Screen tone="indigo">
       {header}
       <Spinner />
+      {banner}
     </Screen>
   );
 }

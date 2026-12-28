@@ -12,6 +12,7 @@ import {
   phaseOf,
   pointsFor,
   withRanks,
+  type LiveMissed,
   type LiveStanding,
   type LiveState,
 } from "@/lib/live";
@@ -50,10 +51,11 @@ type QuizRow = {
   currentIndex: number;
   startsAt: Date | null;
   endsAt: Date | null;
+  finishedAt: Date | null;
 };
 
 // The most recent game with this code - codes are reused once a game is old.
-const QUIZ_BY_CODE = `SELECT id, code, title, questionIds, secondsPerQuestion, status, currentIndex, startsAt, endsAt
+const QUIZ_BY_CODE = `SELECT id, code, title, questionIds, secondsPerQuestion, status, currentIndex, startsAt, endsAt, finishedAt
   FROM LiveQuiz WHERE code = ? ORDER BY createdAt DESC LIMIT 1`;
 
 function toQuiz(row: Row | undefined): QuizRow | null {
@@ -68,6 +70,7 @@ function toQuiz(row: Row | undefined): QuizRow | null {
     currentIndex: Number(row.currentIndex),
     startsAt: row.startsAt ? new Date(String(row.startsAt)) : null,
     endsAt: row.endsAt ? new Date(String(row.endsAt)) : null,
+    finishedAt: row.finishedAt ? new Date(String(row.finishedAt)) : null,
   };
 }
 
@@ -131,7 +134,10 @@ async function buildLiveState(code: string): Promise<LiveState | null> {
   ];
   if (asking) {
     statements.push(
-      { key: "question", sql: `SELECT body, diagramUrl FROM Question WHERE id = ?`, args: [questionId!] },
+      { key: "question", sql: `SELECT q.body AS body, q.diagramUrl AS diagramUrl, s.bilingual AS bilingual
+              FROM Question q JOIN QuestionSet s ON s.id = q.questionSetId WHERE q.id = ?`,
+        args: [questionId!],
+      },
       {
         key: "choices",
         sql: `SELECT id, text, isCorrect FROM Choice WHERE questionId = ? ORDER BY "order"`,
@@ -192,6 +198,7 @@ async function buildLiveState(code: string): Promise<LiveState | null> {
       ? {
           body: String(questionRow.body),
           diagramUrl: questionRow.diagramUrl ? String(questionRow.diagramUrl) : null,
+          bilingual: Number(questionRow.bilingual) === 1,
           // isCorrect never leaves the server before time is up.
           choices: choices.map(({ id, text }) => ({ id, text })),
         }
@@ -427,7 +434,92 @@ export async function recordAnswer(
   return { ok: true };
 }
 
+/* ------------------------------- review ------------------------------- */
+
+export type ReviewResult = { ok: true; asked: number; missed: LiveMissed[] } | { ok: false; status: number; error: string };
+
+/**
+ * The questions a player got wrong or did not answer, once the game is over.
+ *
+ * Only then: during the game the right answers belong to each question's own
+ * reveal. The phone proves who it is with its token, as it does to answer, so
+ * nobody reads another player's answers.
+ */
+export async function missedQuestions(code: string, token: unknown, lang: UiLang = "en"): Promise<ReviewResult> {
+  const t = liveText[lang];
+  if (typeof token !== "string") return { ok: false, status: 400, error: t.errBadRequest };
+
+  const db = liveDb();
+  const [quizRes, playerRes, answerRes] = await db.batch(
+    [
+      { sql: QUIZ_BY_CODE, args: [code] },
+      { sql: `SELECT quizId, removed FROM LiveParticipant WHERE tokenHash = ?`, args: [hashToken(token)] },
+      {
+        sql: `SELECT a.questionIndex AS questionIndex, a.choiceId AS choiceId, a.correct AS correct
+              FROM LiveAnswer a JOIN LiveParticipant p ON p.id = a.participantId WHERE p.tokenHash = ?`,
+        args: [hashToken(token)],
+      },
+    ],
+    "read"
+  );
+  const quiz = toQuiz(quizRes.rows[0]);
+  const player = playerRes.rows[0];
+  if (!quiz || !player || String(player.quizId) !== quiz.id || Number(player.removed) === 1) {
+    return { ok: false, status: 403, error: t.errNotIn };
+  }
+  if (quiz.status !== "FINISHED") return { ok: false, status: 409, error: t.errNotFinished };
+
+  const given = new Map(answerRes.rows.map((r) => [Number(r.questionIndex), r]));
+  // Ending the game in a question's get-ready seconds means nobody saw it.
+  const asked = quiz.questionIds.slice(0, askedCount(quiz));
+  const wrong = asked.flatMap((id, index) => (Number(given.get(index)?.correct ?? 0) === 1 ? [] : [{ id, index }]));
+  if (wrong.length === 0) return { ok: true, asked: asked.length, missed: [] };
+
+  const marks = wrong.map(() => "?").join(", ");
+  const args = wrong.map((w) => w.id);
+  const [questionRes, choiceRes] = await db.batch(
+    [
+      {
+        sql: `SELECT q.id AS id, q.body AS body, q.diagramUrl AS diagramUrl, s.bilingual AS bilingual
+              FROM Question q JOIN QuestionSet s ON s.id = q.questionSetId WHERE q.id IN (${marks})`,
+        args,
+      },
+      {
+        sql: `SELECT id, questionId, text, isCorrect FROM Choice WHERE questionId IN (${marks}) ORDER BY "order"`,
+        args,
+      },
+    ],
+    "read"
+  );
+  const questionOf = new Map(questionRes.rows.map((r) => [String(r.id), r]));
+  const missed = wrong.flatMap(({ id, index }): LiveMissed[] => {
+    const q = questionOf.get(id);
+    if (!q) return []; // deleted since
+    const choices = choiceRes.rows.filter((r) => String(r.questionId) === id);
+    const chosen = given.get(index);
+    return [
+      {
+        index,
+        body: String(q.body),
+        diagramUrl: q.diagramUrl ? String(q.diagramUrl) : null,
+        bilingual: Number(q.bilingual) === 1,
+        choices: choices.map((c) => ({ id: String(c.id), text: String(c.text) })),
+        correctChoiceId: choices.filter((c) => Number(c.isCorrect) === 1).map((c) => String(c.id))[0] ?? null,
+        chosenId: chosen ? String(chosen.choiceId) : null,
+      },
+    ];
+  });
+  return { ok: true, asked: asked.length, missed };
+}
+
 /* ------------------------------- results ------------------------------ */
+
+/** How many of a game's questions actually opened. */
+function askedCount(quiz: { currentIndex: number; startsAt: Date | null; finishedAt: Date | null; questionIds: string[] }) {
+  const opened = quiz.startsAt && quiz.startsAt <= (quiz.finishedAt ?? new Date());
+  return Math.max(0, Math.min(quiz.currentIndex + (opened ? 1 : 0), quiz.questionIds.length));
+}
+
 
 /**
  * Keeps each logged-in player's result on their account. Guests are counted
@@ -443,10 +535,7 @@ export async function saveLiveResults(quizId: string): Promise<void> {
     select: { title: true, questionIds: true, currentIndex: true, startsAt: true, finishedAt: true, createdAt: true },
   });
   if (!quiz) return;
-  // How many questions opened. Ending the game in a question's get-ready
-  // seconds means that one was never asked.
-  const opened = quiz.startsAt && quiz.startsAt <= (quiz.finishedAt ?? new Date());
-  const asked = Math.min(quiz.currentIndex + (opened ? 1 : 0), (JSON.parse(quiz.questionIds) as string[]).length);
+  const asked = askedCount({ ...quiz, questionIds: JSON.parse(quiz.questionIds) as string[] });
   if (asked <= 0) return;
 
   const players = withRanks(

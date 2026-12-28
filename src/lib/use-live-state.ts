@@ -1,7 +1,13 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { fetchWithTimeout } from "@/lib/fetch-timeout";
 import type { LiveState } from "@/lib/live";
+
+/** A poll takes well under a second; one still going after this is stuck. */
+const POLL_TIMEOUT_MS = 4_000;
+/** Failed polls in a row before saying so. One is only a blip, unless it hung. */
+const LOST_AFTER = 2;
 
 /**
  * Polls a live quiz's state.
@@ -13,7 +19,8 @@ import type { LiveState } from "@/lib/live";
  * the route handler.
  *
  * Paused while the page is hidden, so a phone in a pocket stops asking, and
- * re-asked the moment it is looked at again.
+ * re-asked the moment it is looked at again. A poll that hangs is dropped and
+ * asked again, and `lost` says when the connection seems to have gone.
  */
 export function useLiveState(code: string, intervalMs: number) {
   const [state, setState] = useState<LiveState | null>(null);
@@ -22,35 +29,48 @@ export function useLiveState(code: string, intervalMs: number) {
   // wrong, and the countdown has to agree with the deadline the server
   // enforces, not with whatever the phone believes the time is.
   const [offset, setOffset] = useState(0);
-  const inFlight = useRef(false);
+  const [lost, setLost] = useState(false);
+  const current = useRef<AbortController | null>(null);
+  const failures = useRef(0);
 
   const load = useCallback(
-    async (bypassCache = false) => {
-      if (inFlight.current) return;
-      inFlight.current = true;
+    // "fresh" steps around the one-second CDN cache, for the moment right
+    // after the host has changed something. "now" and "fresh" both replace a
+    // poll already under way, which may be stuck or about to be out of date.
+    async (how: "poll" | "now" | "fresh" = "poll") => {
+      if (current.current) {
+        if (how === "poll") return;
+        current.current.abort();
+      }
+      const mine = new AbortController();
+      current.current = mine;
       try {
         const sent = Date.now();
-        // A unique query string steps around the one-second CDN cache, for
-        // the moment right after the host has changed something.
-        const url = `/api/live/${code}${bypassCache ? `?fresh=${sent}` : ""}`;
-        const res = await fetch(url, { cache: "no-store" });
+        const url = `/api/live/${code}${how === "fresh" ? `?fresh=${sent}` : ""}`;
+        const res = await fetchWithTimeout(url, { cache: "no-store" }, POLL_TIMEOUT_MS, mine);
         const received = Date.now();
+        if (current.current !== mine) return; // replaced meanwhile
         if (res.status === 404) {
           setMissing(true);
-          return;
+        } else {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const data = (await res.json()) as LiveState;
+          // `Age` says how long the CDN had been holding this copy, so the
+          // server's clock reading inside it is that much older than it looks.
+          const age = Number(res.headers.get("age") ?? 0) * 1000;
+          setOffset(data.serverNow + age - (sent + received) / 2);
+          setMissing(false);
+          setState(data);
         }
-        if (!res.ok) return; // a blip; the next poll will try again
-        const data = (await res.json()) as LiveState;
-        // `Age` says how long the CDN had been holding this copy, so the
-        // server's clock reading inside it is that much older than it looks.
-        const age = Number(res.headers.get("age") ?? 0) * 1000;
-        setOffset(data.serverNow + age - (sent + received) / 2);
-        setMissing(false);
-        setState(data);
+        failures.current = 0;
+        setLost(false);
       } catch {
-        // Offline for a moment. Keep showing the last state rather than an error.
+        // Offline for a moment. Keep showing the last state, and ask again.
+        if (current.current !== mine) return;
+        failures.current += mine.signal.aborted ? LOST_AFTER : 1;
+        if (failures.current >= LOST_AFTER) setLost(true);
       } finally {
-        inFlight.current = false;
+        if (current.current === mine) current.current = null;
       }
     },
     [code]
@@ -62,18 +82,26 @@ export function useLiveState(code: string, intervalMs: number) {
     const timer = setInterval(() => {
       if (!document.hidden) void load();
     }, intervalMs);
-    const onVisible = () => {
-      if (!document.hidden) void load();
+    const wake = () => {
+      if (!document.hidden) void load("now");
     };
-    document.addEventListener("visibilitychange", onVisible);
+    const onOffline = () => setLost(true);
+    document.addEventListener("visibilitychange", wake);
+    window.addEventListener("online", wake);
+    window.addEventListener("offline", onOffline);
     return () => {
       clearTimeout(first);
       clearInterval(timer);
-      document.removeEventListener("visibilitychange", onVisible);
+      document.removeEventListener("visibilitychange", wake);
+      window.removeEventListener("online", wake);
+      window.removeEventListener("offline", onOffline);
+      current.current?.abort();
+      current.current = null;
     };
   }, [load, intervalMs]);
 
-  return { state, missing, offset, refresh: () => load(true) };
+  const refresh = useCallback(() => load("fresh"), [load]);
+  return { state, missing, offset, lost, refresh };
 }
 
 /** The server's idea of now, ticking, corrected by the measured offset. */

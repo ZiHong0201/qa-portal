@@ -1,31 +1,20 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { getAnswerBreakdown, type AnswerBreakdown } from "@/lib/actions/live";
 import { CHOICE_STYLES, type LiveChoice } from "@/lib/live";
 
 const SHOW_KEY = "live:showNames";
 
 /**
- * Who chose which option, by name - on the host screen once a question has
- * been revealed.
+ * Whether the host wants names shown once a question is revealed.
  *
  * Off until the host turns it on, and remembered after that. The host screen
  * is usually the projector, and a hall of a hundred reading which named
  * classmates got it wrong is a different thing from the host checking at
  * their own desk. One click either way.
  */
-export function AnswerBreakdownPanel({
-  quizId,
-  index,
-  choices,
-  correctChoiceId,
-}: {
-  quizId: string;
-  index: number;
-  choices: LiveChoice[];
-  correctChoiceId: string | null;
-}) {
+export function useShowNames() {
   const [show, setShow] = useState(() => {
     try {
       return typeof window !== "undefined" && localStorage.getItem(SHOW_KEY) === "1";
@@ -33,20 +22,6 @@ export function AnswerBreakdownPanel({
       return false;
     }
   });
-  // Keyed by question, so moving on never shows the last question's names.
-  const [data, setData] = useState<{ index: number; breakdown: AnswerBreakdown } | null>(null);
-
-  useEffect(() => {
-    if (!show || data?.index === index) return;
-    let cancelled = false;
-    void getAnswerBreakdown(quizId, index).then((breakdown) => {
-      if (!cancelled) setData({ index, breakdown });
-    });
-    return () => {
-      cancelled = true;
-    };
-  }, [show, quizId, index, data?.index]);
-
   const toggle = () => {
     const next = !show;
     setShow(next);
@@ -56,22 +31,56 @@ export function AnswerBreakdownPanel({
       /* the toggle still works for this page */
     }
   };
+  return [show, toggle] as const;
+}
+
+/** Who chose which option, by name - on the host screen once revealed. */
+export function AnswerBreakdownPanel({
+  quizId,
+  index,
+  choices,
+  correctChoiceId,
+  bringIntoView,
+}: {
+  quizId: string;
+  index: number;
+  choices: LiveChoice[];
+  correctChoiceId: string | null;
+  /**
+   * Scroll to the names once loaded: the host just asked for them. Not when
+   * they were already switched on, where the answer should be seen first.
+   */
+  bringIntoView: boolean;
+}) {
+  // Keyed by question, so moving on never shows the last question's names.
+  const [data, setData] = useState<{ index: number; breakdown: AnswerBreakdown } | null>(null);
+
+  useEffect(() => {
+    if (data?.index === index) return;
+    let cancelled = false;
+    void getAnswerBreakdown(quizId, index).then((breakdown) => {
+      if (!cancelled) setData({ index, breakdown });
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [quizId, index, data?.index]);
+
+  const panel = useRef<HTMLDivElement>(null);
+  const shown = data?.index === index;
+  useEffect(() => {
+    if (shown && bringIntoView) panel.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }, [shown, bringIntoView]);
 
   const breakdown = data?.index === index ? data.breakdown : null;
 
   return (
-    <div>
-      <button
-        onClick={toggle}
-        className="rounded-lg bg-white/10 px-3 py-1.5 text-sm text-white/80 hover:bg-white/20"
-      >
-        {show ? "Hide who answered what" : "Show who answered what"}
-      </button>
+    // Clear of the bar along the bottom when it is scrolled to.
+    <div ref={panel} className="scroll-mb-28">
+      {!breakdown && <p className="text-sm text-white/70">Loading…</p>}
 
-      {show && !breakdown && <p className="mt-3 text-sm text-white/60">Loading…</p>}
-
-      {show && breakdown && (
-        <div className="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+      {breakdown && (
+        <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
           {choices.map((c, i) => {
             const style = CHOICE_STYLES[i % CHOICE_STYLES.length];
             const people = breakdown.byChoice[c.id] ?? [];
@@ -106,7 +115,7 @@ export function AnswerBreakdownPanel({
 }
 
 function Names({ names }: { names: string[] }) {
-  if (names.length === 0) return <p className="text-xs text-white/40">Nobody</p>;
+  if (names.length === 0) return <p className="text-xs text-white/70">Nobody</p>;
   return (
     // Scrolls rather than grows: a hundred names under one option would
     // otherwise push the Next button off the bottom of the screen.
