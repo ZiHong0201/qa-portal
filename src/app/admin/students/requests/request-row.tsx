@@ -4,6 +4,7 @@ import { startTransition, useActionState } from "react";
 import { approveRequest, rejectRequest } from "@/lib/actions/account-requests";
 import { SubmitButton } from "@/components/submit-button";
 import type { CentreOption } from "@/lib/centres";
+import { useBulk } from "./request-list";
 
 export function RequestRow({
   request,
@@ -28,14 +29,25 @@ export function RequestRow({
   allowNoCentre: boolean;
 }) {
   const [state, formAction, pending] = useActionState(approveRequest.bind(null, request.id), {});
+  const bulk = useBulk(request.id);
+  const error = state.error ?? bulk.error;
 
   return (
-    <div className="rounded-lg border border-gray-200 bg-white p-4">
+    <div className={`rounded-lg border bg-white p-4 ${bulk.selected ? "border-sky-400" : "border-gray-200"}`}>
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
-        <div>
-          <p className="font-medium">{request.email}</p>
-          <p className="text-xs text-gray-500">Asked {request.createdAt}</p>
-        </div>
+        {/* Chooses this request for "Approve selected" (see request-list). */}
+        <label className="flex cursor-pointer items-baseline gap-3">
+          <input
+            type="checkbox"
+            checked={bulk.selected}
+            onChange={(e) => bulk.setSelected(e.target.checked)}
+            aria-label={`Select the request from ${request.email}`}
+          />
+          <span>
+            <span className="block font-medium">{request.email}</span>
+            <span className="block text-xs text-gray-500">Asked {request.createdAt}</span>
+          </span>
+        </label>
         <form
           action={rejectRequest.bind(null, request.id)}
           onSubmit={(e) => {
@@ -56,6 +68,8 @@ export function RequestRow({
           and unticked every subject, so trying again started from scratch. On
           success the row leaves the list anyway. */}
       <form
+        // How "Approve selected" finds this row's form (see request-list).
+        data-approve-request={request.id}
         onSubmit={(e) => {
           e.preventDefault();
           const data = new FormData(e.currentTarget);
@@ -63,7 +77,7 @@ export function RequestRow({
         }}
         className="flex flex-col gap-3"
       >
-        {state.error && <p className="rounded-md bg-red-50 px-3 py-2 text-sm text-red-700">{state.error}</p>}
+        {error && <p className="rounded-md bg-red-50 px-3 py-2 text-sm text-red-700">{error}</p>}
         <div className="flex flex-wrap gap-3">
           <div className="min-w-48 flex-1">
             <label className="mb-1 block text-sm font-medium" htmlFor={`name-${request.id}`}>

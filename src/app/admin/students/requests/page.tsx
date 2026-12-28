@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { getGradeNames } from "@/lib/grades";
 import { getSubjectNames } from "@/lib/subjects";
 import { RequestRow } from "./request-row";
+import { RequestList } from "./request-list";
 import { getCentres, centresWithin } from "@/lib/centres";
 import { currentVisibleCentreIds } from "@/lib/permissions";
 
@@ -81,7 +82,7 @@ export default async function AccountRequestsPage({
       ) : requests.length === 0 ? (
         <p className="rounded-lg border border-gray-200 bg-white p-4 text-sm text-gray-500">No requests waiting.</p>
       ) : (
-        <div className="flex flex-col gap-3">
+        <RequestList ids={requests.map((r) => r.id)}>
           {requests.map((r) => (
             <RequestRow
               key={r.id}
@@ -101,7 +102,7 @@ export default async function AccountRequestsPage({
               allowNoCentre={visible === null}
             />
           ))}
-        </div>
+        </RequestList>
       )}
     </div>
   );
