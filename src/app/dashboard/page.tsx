@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CHRISTMAS_2026, inSeason } from "@/lib/seasons";
+import { getLook } from "@/lib/seasons.server";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { getCheckInState } from "@/lib/check-in.server";
@@ -23,6 +23,7 @@ import { formatTime, upcomingOrder, WEEKDAYS_SHORT, type TimetableSlot } from "@
 import type { UiLang } from "@/lib/i18n";
 import { markedText } from "@/lib/text/marked";
 import { newSetsText } from "@/lib/text/new-sets";
+import { inChapterOrder } from "@/lib/set-order";
 import { feedbackTextFor } from "@/lib/text/feedback";
 import { brandForCentreId } from "@/lib/brand.server";
 import { PetArt } from "@/components/pet-art";
@@ -43,13 +44,14 @@ export default async function DashboardPage() {
   const userId = session!.user.id;
   const firstName = session!.user.name?.split(" ")[0] ?? t.fallbackName;
 
-  const [student, nav] = await Promise.all([
+  const [student, nav, look] = await Promise.all([
     prisma.user.findUnique({
       where: { id: userId },
       select: { grade: true, subjects: { select: { subject: true } } },
     }),
     // Already fetched by the layout this request, so the switch costs nothing.
     getStudentNav(userId),
+    getLook(),
   ]);
   // On a phone the home page opens with the points wallet and every page as
   // a tile; the bar's menus do that job on a computer.
@@ -59,7 +61,7 @@ export default async function DashboardPage() {
       base={base}
       balance={nav.balance.balance}
       groups={studentNavGroups(shellText[lang], base, nav)}
-      christmas={inSeason(CHRISTMAS_2026)}
+      christmas={look.key === "christmas"}
     />
   );
   // A reply from the teacher takes the banner's place, and shows even while
@@ -130,14 +132,14 @@ export default async function DashboardPage() {
     getStudentTimetable({ centreId: nav.centreId ?? null, grade: student.grade, subjects: subjectNames }),
   ]);
 
-  const setProgress = sets.map((set) => {
+  const setProgress = inChapterOrder(sets, () => student.grade).map((set) => {
     const total = set.questions.length;
     const answered = set.questions.filter((q) => q.submissions.length > 0).length;
     return { ...set, total, answered, complete: total > 0 && answered === total };
   });
 
   // Prefer the set they're partway through; otherwise the first untouched one
-  // in the order teachers arranged.
+  // in chapter order.
   const inProgress = setProgress.filter((s) => s.answered > 0 && !s.complete);
   const nextUp =
     inProgress.sort((a, b) => b.answered / b.total - a.answered / a.total)[0] ??

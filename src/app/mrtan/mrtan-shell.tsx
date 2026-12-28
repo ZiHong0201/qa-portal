@@ -1,9 +1,9 @@
 import { LanguageToggle } from "@/components/ui-language";
 import { LoginImages } from "@/components/login-images";
 import { SantaHat } from "@/components/santa-hat";
-import { Snowfall } from "@/components/snowfall";
-import { BRANDS, brandLogo } from "@/lib/brand";
-import { CHRISTMAS_2026, inSeason } from "@/lib/seasons";
+import { LoginBackdrop, LoginGarland } from "@/components/festive/backdrops";
+import { BRANDS } from "@/lib/brand";
+import { getLook } from "@/lib/seasons.server";
 import type { UiLang } from "@/lib/i18n";
 import type { LivePopupAd } from "@/lib/announcements.server";
 
@@ -13,10 +13,10 @@ const brand = BRANDS.mrtan;
  * Mr Tan's front door, laid out like YH Ideal's (YhShell) in Mr Tan's own
  * sky-to-indigo: his portrait large on white at the left, the form on a white
  * card over the gradient at the right. On a phone the portrait becomes a band
- * across the top, curving into the form below it. Over Christmas
- * (lib/seasons) the portrait wears a Santa hat and snow falls on the gradient.
+ * across the top, curving into the form below it. The day's design
+ * (lib/seasons) sits on the gradient; at Christmas the portrait wears a Santa hat too.
  */
-export function MrTanShell({
+export async function MrTanShell({
   lang,
   heading,
   intro,
@@ -33,8 +33,9 @@ export function MrTanShell({
   images?: LivePopupAd[];
   children: React.ReactNode;
 }) {
-  const logo = brandLogo(brand);
-  const christmas = inSeason(CHRISTMAS_2026);
+  const { logo } = brand;
+  const look = await getLook();
+  const christmas = look.key === "christmas";
   return (
     <main className="relative flex min-h-dvh flex-col bg-gradient-to-br from-sky-600 to-indigo-600 md:flex-row">
       <aside className="relative z-10 flex flex-col items-center bg-white px-6 pt-16 pb-16 text-center md:w-[46%] md:max-w-2xl md:justify-center md:px-14 md:py-16">
@@ -44,6 +45,8 @@ export function MrTanShell({
           <span className="absolute -top-24 -left-20 h-72 w-72 rounded-full bg-sky-500/[0.05]" />
           <span className="absolute -bottom-32 left-1/3 hidden h-96 w-96 rounded-full bg-indigo-500/[0.05] md:block" />
         </div>
+
+        <LoginGarland look={look} className="md:hidden" />
 
         {showLanguage && (
           <div className="absolute top-4 right-4 md:hidden">
@@ -95,9 +98,9 @@ export function MrTanShell({
       </aside>
 
       <section className="relative flex flex-1 flex-col items-center justify-center px-4 pt-14 pb-8 md:px-10 md:py-12">
-        {christmas && <Snowfall />}
+        <LoginBackdrop look={look} />
         {showLanguage && (
-          <div className="absolute top-5 right-5 hidden md:block">
+          <div className="absolute top-5 right-5 z-30 hidden md:block">
             <LanguageToggle />
           </div>
         )}
@@ -115,6 +118,7 @@ export function MrTanShell({
           )}
         </div>
       </section>
+      <LoginGarland look={look} className="z-20 hidden md:block" />
     </main>
   );
 }

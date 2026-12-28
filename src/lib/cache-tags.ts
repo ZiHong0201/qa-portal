@@ -9,4 +9,6 @@ export const CACHE_TAGS = {
   announcements: "announcements",
   // Grade and subject names, the options on most admin forms.
   masterData: "master-data",
+  // The background designs (lib/seasons), read by every page.
+  looks: "background-designs",
 } as const;

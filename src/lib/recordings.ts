@@ -54,6 +54,63 @@ export function isWatchable(deletesOn: string, today: string): boolean {
   return today < deletesOn;
 }
 
+/**
+ * Days after the class that a recording with a Drive video can be exchanged
+ * for. Drive keeps it for good, so this is the portal's own limit.
+ */
+export const DRIVE_OFFER_DAYS = 30;
+
+/** Days a student has to watch a recording after exchanging for it, unless an admin sets another number. */
+export const DEFAULT_WATCH_DAYS = 10;
+export const MAX_WATCH_DAYS = 365;
+
+/** The last day an exchange can be watched, whatever happens to the video. */
+export function watchUntilOf(purchase: { watchUntil: string | null; day: string }): string {
+  return purchase.watchUntil ?? addDays(purchase.day, DEFAULT_WATCH_DAYS);
+}
+
+/**
+ * The last day a recording can really be watched: the student's due date, or
+ * the day before Zoom deletes it if that is sooner and Zoom is all there is.
+ */
+export function lastWatchDay(r: { deletesOn: string; driveFileId: string | null }, due: string): string {
+  if (r.driveFileId) return due;
+  const zoom = addDays(r.deletesOn, -1);
+  return zoom < due ? zoom : due;
+}
+
+/**
+ * The first day a recording can no longer be exchanged for: when Zoom deletes
+ * it, or DRIVE_OFFER_DAYS after the class if it has a Drive video, whichever is
+ * later. Someone who exchanged for a Drive video keeps it until their due date.
+ */
+export function goneOn(r: { day: string; deletesOn: string; driveFileId: string | null }): string {
+  if (!r.driveFileId) return r.deletesOn;
+  const drive = addDays(r.day, DRIVE_OFFER_DAYS);
+  return drive > r.deletesOn ? drive : r.deletesOn;
+}
+
+/** What moves across a recording while it plays: whose lesson, and who is watching. */
+export function recordingWatermark(name: string): string {
+  return `Mr Tan Physics-${name}`;
+}
+
+/**
+ * The file id in a Google Drive link, or null if it is not a link to a file:
+ * https://drive.google.com/file/d/<id>/view, or ...open?id=<id>.
+ */
+export function driveFileIdFrom(link: string): string | null {
+  let url: URL;
+  try {
+    url = new URL(link.trim());
+  } catch {
+    return null;
+  }
+  if (url.protocol !== "https:" || url.hostname !== "drive.google.com") return null;
+  const id = /^\/file\/(?:u\/\d+\/)?d\/([^/]+)/.exec(url.pathname)?.[1] ?? url.searchParams.get("id");
+  return id && /^[\w-]{20,100}$/.test(id) ? id : null;
+}
+
 /** The portal's grade name for a CSV "form" number: 2 -> "Form 2". */
 export function gradeForForm(form: number): string {
   return `Form ${form}`;

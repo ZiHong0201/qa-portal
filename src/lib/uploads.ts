@@ -11,7 +11,7 @@ const MAX_SIZE_BYTES = 5 * 1024 * 1024;
 
 async function saveImage(
   file: File,
-  folder: "questions" | "catalogue" | "popups"
+  folder: "questions" | "catalogue" | "popups" | "backgrounds"
 ): Promise<string> {
   const ext = ALLOWED_TYPES[file.type];
   if (!ext) {
@@ -53,5 +53,16 @@ export function savePopupImage(file: File) {
 }
 
 export function deletePopupImage(url: string | null | undefined) {
+  return deleteImage(url);
+}
+
+/** A picture for the background designs, already shrunk in the browser (lib/picture-cutout). */
+export async function saveBackgroundPicture(file: File) {
+  // Every student loads these on every page, so an unshrunk one is refused.
+  if (file.size > 200 * 1024) throw new Error("That picture was not made small enough. Choose it again.");
+  return saveImage(file, "backgrounds");
+}
+
+export function deleteBackgroundPicture(url: string) {
   return deleteImage(url);
 }

@@ -1,17 +1,17 @@
 import Link from "next/link";
 import { SantaHat } from "@/components/santa-hat";
-import { CHRISTMAS_2026, inSeason } from "@/lib/seasons";
-import { auth, signOut } from "@/auth";
+import { getLook } from "@/lib/seasons.server";
+import { auth } from "@/auth";
 import { getStudentNav } from "@/lib/points";
 import { canManageRecordings } from "@/lib/recordings.server";
-import { SubmitButton } from "@/components/submit-button";
+import { LogOutForm } from "@/components/log-out-form";
 import { CountBadge, NavDrawer, type NavLink } from "@/components/nav-drawer";
 import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { shellText } from "@/lib/text/shell";
-import { BRANDS, hasIntroTour } from "@/lib/brand";
+import { brandInLook, BRANDS, hasIntroTour } from "@/lib/brand";
 import { brandForCentreId, brandForParent, brandForStaff, staffLoginPath } from "@/lib/brand.server";
-import { currentVisibleStudentsWhere, isSuperAdmin } from "@/lib/permissions";
+import { currentVisibleCentreIds, currentVisibleStudentsWhere, isSuperAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { ReplyChip } from "@/components/feedback-reply-badge";
 import { MarkedChip } from "@/components/marked-badge";
@@ -86,7 +86,7 @@ export async function Nav() {
   const isParent = role === "PARENT";
 
   const lang = isStaff ? "en" : await getUiLang();
-  const [base, theme] = await Promise.all([viewerBase(), getTheme()]);
+  const [base, theme, look] = await Promise.all([viewerBase(), getTheme(), getLook()]);
   const t = shellText[lang];
 
   let balance: number | null = null;
@@ -160,15 +160,21 @@ export async function Nav() {
     if (nav.minigameEnabled) links = [...links, { href: `${base}/dashboard/game`, label: t.dailyGame }];
   }
 
-  // Staff: answers waiting to be marked, as a red count on the Review link.
-  // The same students the Review page lists, so the two always agree.
+  // Staff: what is waiting on a page, as a red count on its link - answers to
+  // mark on Review, account requests to approve on Students. Each counts what
+  // that page lists for them, so the two always agree.
   if (isStaff) {
-    const pending = await prisma.submission.count({
-      where: { status: "PENDING", student: await currentVisibleStudentsWhere() },
-    });
-    if (pending > 0) {
-      links = links.map((l) => (l.href === "/admin/review" ? { ...l, badge: pending } : l));
-    }
+    const visibleCentres = await currentVisibleCentreIds();
+    const [toMark, toApprove] = await Promise.all([
+      prisma.submission.count({
+        where: { status: "PENDING", student: await currentVisibleStudentsWhere() },
+      }),
+      prisma.accountRequest.count({
+        where: visibleCentres === null ? {} : { centreId: { in: visibleCentres } },
+      }),
+    ]);
+    const waiting: Record<string, number> = { "/admin/review": toMark, "/admin/students": toApprove };
+    links = links.map((l) => (waiting[l.href] ? { ...l, badge: waiting[l.href] } : l));
   }
 
   // Everyone can change their own password; on a phone it is in the menu.
@@ -182,20 +188,14 @@ export async function Nav() {
   const width = isStaff ? "max-w-screen-2xl" : "max-w-5xl";
 
   const logOut = (
-    <form
-      action={async () => {
-        "use server";
-        // Back to their own brand's front door - its admin login for staff.
-        await signOut({ redirectTo: isStaff ? staffLoginPath(brand) : brand.signedOutHome });
-      }}
+    <LogOutForm
+      // Back to their own brand's front door - its admin login for staff.
+      to={isStaff ? staffLoginPath(brand) : brand.signedOutHome}
+      pendingText={t.loggingOut}
+      buttonClassName="w-full rounded-lg border border-sky-200 px-3 py-2 text-sm font-medium text-sky-700 hover:bg-sky-50 md:w-auto md:py-1.5"
     >
-      <SubmitButton
-        pendingText={t.loggingOut}
-        className="w-full rounded-lg border border-sky-200 px-3 py-2 text-sm font-medium text-sky-700 hover:bg-sky-50 md:w-auto md:py-1.5"
-      >
-        {t.logOut}
-      </SubmitButton>
-    </form>
+      {t.logOut}
+    </LogOutForm>
   );
 
   return (
@@ -212,7 +212,7 @@ export async function Nav() {
             base={base}
             userName={session.user.name ?? ""}
             balance={balance}
-            brand={brand}
+            brand={brandInLook(brand, look.key)}
           >
             <ThemeToggle initial={theme} label className="mb-2" />
             {logOut}
@@ -290,8 +290,8 @@ export async function Nav() {
                 data-tour="points"
                 className="relative inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-sm font-semibold whitespace-nowrap text-amber-800 ring-1 ring-amber-100"
               >
-                {/* Over Christmas (lib/seasons) the coin wears a Santa hat. */}
-                {inSeason(CHRISTMAS_2026) && (
+                {/* While the portal wears Christmas (lib/seasons) the coin wears a Santa hat. */}
+                {look.key === "christmas" && (
                   <SantaHat id="coin-hat" className="absolute -top-4 -left-2 w-[30px] -rotate-[22deg]" />
                 )}
                 <span aria-hidden>🪙</span>

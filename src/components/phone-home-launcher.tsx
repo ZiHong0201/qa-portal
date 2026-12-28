@@ -21,7 +21,7 @@ export function PhoneHomeLauncher({
   base: string;
   balance: number;
   groups: StudentNavGroup[];
-  /** Over Christmas (lib/seasons) the wallet wears a Santa hat. */
+  /** While the portal wears Christmas (lib/seasons) the wallet wears a Santa hat. */
   christmas?: boolean;
 }) {
   const t = shellText[lang];

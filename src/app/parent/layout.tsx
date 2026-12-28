@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
-import { auth, signOut } from "@/auth";
+import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { shellText } from "@/lib/text/shell";
-import { SubmitButton } from "@/components/submit-button";
+import { LogOutForm } from "@/components/log-out-form";
 import { Nav } from "@/components/nav";
 import { InstallBanner } from "@/components/pwa";
 import { UiLangProvider } from "@/components/ui-language";
@@ -43,20 +43,14 @@ export default async function ParentLayout({ children }: { children: React.React
       <div className="flex min-h-screen items-center justify-center bg-slate-50 p-6" style={ACCENTS[brand.key]}>
         <div className="max-w-sm rounded-3xl bg-white p-6 text-center shadow-sm ring-1 ring-black/5">
           <p className="text-gray-700">{t.accountRemoved}</p>
-          <form
-            action={async () => {
-              "use server";
-              await signOut({ redirectTo: brand.signedOutHome });
-            }}
+          <LogOutForm
+            to={brand.signedOutHome}
+            pendingText={shellText[lang].loggingOut}
             className="mt-4"
+            buttonClassName="rounded-xl bg-(--pa) px-4 py-2 font-semibold text-white"
           >
-            <SubmitButton
-              pendingText={shellText[lang].loggingOut}
-              className="rounded-xl bg-(--pa) px-4 py-2 font-semibold text-white"
-            >
-              {shellText[lang].logOut}
-            </SubmitButton>
-          </form>
+            {shellText[lang].logOut}
+          </LogOutForm>
         </div>
       </div>
     );

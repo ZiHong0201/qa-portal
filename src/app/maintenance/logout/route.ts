@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { FRONT_DOORS, isFrontDoorSlug } from "@/lib/front-door";
-import { SESSION_COOKIES } from "@/lib/maintenance";
+import { clearSessionCookies } from "@/lib/session-cookies";
 
 // The maintenance page's log-out button. A plain form post rather than a
 // server action: a server action posts back to the address in the bar
@@ -15,10 +15,6 @@ export async function POST(req: NextRequest) {
 
   // 303: the browser follows with a GET, landing on the maintenance notice.
   const res = NextResponse.redirect(new URL(path, req.nextUrl), 303);
-  for (const { name } of req.cookies.getAll()) {
-    // A large session is split into session-token.0, .1...
-    if (!SESSION_COOKIES.some((prefix) => name.startsWith(prefix))) continue;
-    res.cookies.set(name, "", { path: "/", maxAge: 0, secure: name.startsWith("__Secure-"), httpOnly: true, sameSite: "lax" });
-  }
+  clearSessionCookies(req, res);
   return res;
 }

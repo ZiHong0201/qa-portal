@@ -5,7 +5,7 @@ import { checkPasswordThrottled } from "@/lib/login-limit.server";
 import { logLogin, noteSeen } from "@/lib/activity.server";
 import type { Role } from "@/generated/prisma/client";
 
-export const { handlers, auth, signIn, signOut, unstable_update: updateSession } = NextAuth({
+export const { handlers, auth, signIn, unstable_update: updateSession } = NextAuth({
   session: { strategy: "jwt" },
   pages: { signIn: "/login" },
   providers: [

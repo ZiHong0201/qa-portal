@@ -4,6 +4,7 @@ import { LIVE_RETENTION_DAYS, phaseOf } from "@/lib/live";
 import { getGradeNames } from "@/lib/grades";
 import { NewLiveQuizForm } from "./new-live-quiz-form";
 import { DeleteGameButton } from "./delete-game-button";
+import { inChapterOrder } from "@/lib/set-order";
 
 const PHASE_LABEL = {
   LOBBY: "Waiting for players",
@@ -44,7 +45,12 @@ export default async function LiveQuizzesPage() {
     getGradeNames(),
   ]);
 
-  const playable = sets
+  // By subject as fetched, and within it by chapter: by title alone, chapter
+  // 10 would come before chapter 2.
+  const playable = Array.from(new Set(sets.map((s) => s.subject)))
+    .flatMap((subject) =>
+      inChapterOrder(sets.filter((s) => s.subject === subject), (s) => s.grades[0]?.grade ?? null)
+    )
     .filter((s) => s._count.questions > 0)
     .map((s) => ({
       id: s.id,

@@ -1,5 +1,4 @@
-import { signOut } from "@/auth";
-import { SubmitButton } from "@/components/submit-button";
+import { LogOutForm } from "@/components/log-out-form";
 import type { Suspension } from "@/lib/points";
 import { dateLocale } from "@/lib/i18n";
 import { getUiLang } from "@/lib/i18n.server";
@@ -56,20 +55,14 @@ export async function SuspendedNotice({
         <p className="mt-5 text-sm text-gray-600">{t.suspendedContact}</p>
         <p className="text-xs text-gray-400">{t.suspendedContactSub}</p>
 
-        <form
+        <LogOutForm
+          to="/"
+          pendingText={t.loggingOut}
           className="mt-6"
-          action={async () => {
-            "use server";
-            await signOut({ redirectTo: "/" });
-          }}
+          buttonClassName="rounded-lg border border-gray-200 px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50"
         >
-          <SubmitButton
-            pendingText={t.loggingOut}
-            className="rounded-lg border border-gray-200 px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50"
-          >
-            {t.logOut}
-          </SubmitButton>
-        </form>
+          {t.logOut}
+        </LogOutForm>
       </div>
     </main>
   );

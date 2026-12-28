@@ -7,7 +7,9 @@ import { isStaff, visibleCentreIds } from "@/lib/permissions";
 import { dayKey } from "@/lib/check-in";
 import { getStudentBalance } from "@/lib/points";
 import {
+  goneOn,
   isWatchable,
+  lastWatchDay,
   newerFirst,
   parseRecordingsCsv,
   recordingCost,
@@ -15,6 +17,10 @@ import {
   MAX_RECORDING_PRICE,
   RECORDINGS_ENABLED_KEY,
   recordingsSwitchedOn,
+  watchUntilOf,
+  addDays,
+  DEFAULT_WATCH_DAYS,
+  MAX_WATCH_DAYS,
   type ParsedCsv,
   type RecordingPrices,
 } from "@/lib/recordings";
@@ -341,6 +347,59 @@ export async function saveRecordingPrices(centreId: string, prices: RecordingPri
   });
 }
 
+// How many days a student has to watch after an exchange. Kept on each
+// exchange as its due date, so a new number applies from then on.
+const WATCH_DAYS_KEY = "recordings.watchDays";
+
+export async function getWatchDays(centreId: string): Promise<number> {
+  const n = Number((await centreSettings(centreId, [WATCH_DAYS_KEY])).get(WATCH_DAYS_KEY));
+  return Number.isInteger(n) && n >= 1 && n <= MAX_WATCH_DAYS ? n : DEFAULT_WATCH_DAYS;
+}
+
+export async function saveWatchDays(centreId: string, days: number): Promise<void> {
+  await saveCentreSettings(centreId, { [WATCH_DAYS_KEY]: String(days) });
+}
+
+// Students at the centre whose recordings cost nothing - a test account, say.
+const FREE_STUDENTS_KEY = "recordings.freeStudents";
+
+async function freeStudentIds(centreId: string): Promise<string[]> {
+  const raw = (await centreSettings(centreId, [FREE_STUDENTS_KEY])).get(FREE_STUDENTS_KEY);
+  try {
+    const ids: unknown = JSON.parse(raw ?? "[]");
+    return Array.isArray(ids) ? ids.filter((v): v is string => typeof v === "string") : [];
+  } catch {
+    return [];
+  }
+}
+
+export async function getFreeStudents(centreId: string): Promise<{ id: string; name: string; email: string }[]> {
+  const ids = await freeStudentIds(centreId);
+  if (ids.length === 0) return [];
+  return prisma.user.findMany({
+    where: { id: { in: ids }, role: "STUDENT", centreId },
+    orderBy: { name: "asc" },
+    select: { id: true, name: true, email: true },
+  });
+}
+
+/** Makes recordings free for one of the centre's students, by login email, or null if there is none. */
+export async function addFreeStudent(centreId: string, email: string): Promise<{ id: string; name: string } | null> {
+  const student = await prisma.user.findFirst({
+    where: { email, role: "STUDENT", centreId },
+    select: { id: true, name: true },
+  });
+  if (!student) return null;
+  const ids = await freeStudentIds(centreId);
+  await saveCentreSettings(centreId, { [FREE_STUDENTS_KEY]: JSON.stringify([...new Set([...ids, student.id])]) });
+  return student;
+}
+
+export async function removeFreeStudent(centreId: string, studentId: string): Promise<void> {
+  const ids = await freeStudentIds(centreId);
+  await saveCentreSettings(centreId, { [FREE_STUDENTS_KEY]: JSON.stringify(ids.filter((id) => id !== studentId)) });
+}
+
 // On/off: one switch for a centre's whole feature, and one on each recording.
 // Off hides from every student, paid or not; nothing is deleted, so switching
 // back on restores it exactly.
@@ -377,11 +436,19 @@ export type StudentRecording = {
   day: string;
   startTime: string;
   minutes: number;
-  deletesOn: string;
+  /** The last day they can watch it - for one not exchanged for yet, if they did so today. */
+  watchUntil: string;
+  /** Exchanged for, and that day has passed. */
+  ended: boolean;
   isLatest: boolean;
   cost: number;
-  /** Set only once they have exchanged for it, and only while Zoom has it. */
+  /**
+   * Set only once they have exchanged for it, only while they may watch it, and
+   * only when it is not played in the portal.
+   */
   shareLink: string | null;
+  /** Watched in the portal's player, at /dashboard/recordings/<id>. */
+  inPortal: boolean;
   purchased: boolean;
 };
 
@@ -420,15 +487,14 @@ function latestIds(all: { id: string; subject: string; day: string; startTime: s
  */
 export async function recordingsForStudent(
   studentId: string
-): Promise<{ recordings: StudentRecording[]; prices: RecordingPrices; open: boolean }> {
+): Promise<{ recordings: StudentRecording[]; prices: RecordingPrices; free: boolean; open: boolean }> {
   const student = await loadStudent(studentId);
   const classes = student && classesOf(student);
-  if (!classes) return { recordings: [], prices: DEFAULT_RECORDING_PRICES, open: true };
-  if (!(await getRecordingsEnabled(classes.centreId))) {
-    return { recordings: [], prices: DEFAULT_RECORDING_PRICES, open: false };
-  }
+  const none = { recordings: [], prices: DEFAULT_RECORDING_PRICES, free: false };
+  if (!classes) return { ...none, open: true };
+  if (!(await getRecordingsEnabled(classes.centreId))) return { ...none, open: false };
 
-  const [all, prices] = await Promise.all([
+  const [all, prices, days, freeIds] = await Promise.all([
     prisma.classRecording.findMany({
       // A recording switched off is as if it did not exist, so the latest of
       // a class is the newest one still on.
@@ -442,19 +508,30 @@ export async function recordingsForStudent(
         minutes: true,
         deletesOn: true,
         shareLink: true,
-        purchases: { where: { studentId }, select: { id: true } },
+        driveFileId: true,
+        purchases: { where: { studentId }, select: { watchUntil: true, createdAt: true } },
       },
     }),
     getRecordingPrices(classes.centreId),
+    getWatchDays(classes.centreId),
+    freeStudentIds(classes.centreId),
   ]);
+  const free = freeIds.includes(studentId);
   const latest = latestIds(all);
   const today = dayKey();
 
   const recordings = all
-    .filter((r) => isWatchable(r.deletesOn, today))
+    .map((r) => {
+      const [mine] = r.purchases;
+      const due = mine ? watchUntilOf({ watchUntil: mine.watchUntil, day: dayKey(mine.createdAt) }) : addDays(today, days);
+      return { ...r, purchased: !!mine, watchUntil: lastWatchDay(r, due) };
+    })
+    // Still on offer, or theirs to watch for a while yet.
+    .filter((r) => isWatchable(goneOn(r), today) || (r.purchased && today <= r.watchUntil))
     .sort(newerFirst)
     .map((r) => {
-      const purchased = r.purchases.length > 0;
+      const { purchased, watchUntil } = r;
+      const ended = purchased && today > watchUntil;
       const isLatest = latest.has(r.id);
       return {
         id: r.id,
@@ -463,14 +540,16 @@ export async function recordingsForStudent(
         day: r.day,
         startTime: r.startTime,
         minutes: r.minutes,
-        deletesOn: r.deletesOn,
+        watchUntil,
+        ended,
         isLatest,
-        cost: recordingCost(isLatest, prices),
-        shareLink: purchased ? r.shareLink : null,
+        cost: free ? 0 : recordingCost(isLatest, prices),
+        shareLink: purchased && !ended && !r.driveFileId ? r.shareLink : null,
+        inPortal: r.driveFileId !== null,
         purchased,
       };
     });
-  return { recordings, prices, open: true };
+  return { recordings, prices, free, open: true };
 }
 
 /** An exchange turned down for a reason the student should be told. */
@@ -504,16 +583,19 @@ export async function exchangeRecording(
     return { ok: false, reason: "unavailable" };
   }
   if (!recording.enabled || !(await getRecordingsEnabled(recording.centreId))) return { ok: false, reason: "closed" };
-  if (!isWatchable(recording.deletesOn, dayKey())) return { ok: false, reason: "deleted" };
+  if (!isWatchable(goneOn(recording), dayKey())) return { ok: false, reason: "deleted" };
 
-  const [siblings, prices] = await Promise.all([
+  const [siblings, prices, days, freeIds] = await Promise.all([
     prisma.classRecording.findMany({
       where: { centreId: recording.centreId, grade: recording.grade, subject: recording.subject, enabled: true },
       select: { id: true, subject: true, day: true, startTime: true },
     }),
     getRecordingPrices(recording.centreId),
+    getWatchDays(recording.centreId),
+    freeStudentIds(recording.centreId),
   ]);
-  const cost = recordingCost(latestIds(siblings).has(recording.id), prices);
+  const cost = freeIds.includes(studentId) ? 0 : recordingCost(latestIds(siblings).has(recording.id), prices);
+  const watchUntil = addDays(dayKey(), days);
 
   try {
     await prisma.$transaction(async (tx) => {
@@ -522,7 +604,8 @@ export async function exchangeRecording(
         select: { id: true },
       });
       if (already) throw new RecordingRefused("already");
-      await tx.recordingPurchase.create({ data: { studentId, recordingId, cost } });
+      await tx.recordingPurchase.create({ data: { studentId, recordingId, cost, watchUntil } });
+      if (cost === 0) return;
       const { balance } = await getStudentBalance(studentId, tx);
       if (balance < 0) throw new RecordingRefused("cannotAfford");
     });
@@ -540,4 +623,143 @@ export async function exchangeRecording(
     throw e;
   }
   return { ok: true, cost, lesson: recording.lesson };
+}
+
+// ---------------------------------------------------------------------------
+// The portal's own player, for recordings with a Drive video.
+//
+// Drive's player only plays on another site if the file is open to anyone with
+// the link, so the link is kept out of the page: the player's frame points at
+// /api/recordings/<id>/video, which checks who is asking each time and only
+// then sends the frame on to Drive.
+// ---------------------------------------------------------------------------
+
+export type PortalVideo = { id: string; lesson: string; subject: string; day: string; driveFileId: string };
+
+/**
+ * The video, if this student may watch it now: they exchanged for it, their
+ * due date has not passed, and it is still switched on for their centre.
+ */
+export async function videoForStudent(studentId: string, recordingId: string): Promise<PortalVideo | null> {
+  const r = await prisma.classRecording.findFirst({
+    where: { id: recordingId, enabled: true, driveFileId: { not: null } },
+    include: { purchases: { where: { studentId } } },
+  });
+  const mine = r?.purchases[0];
+  if (!r?.driveFileId || !mine) return null;
+  if (dayKey() > watchUntilOf({ watchUntil: mine.watchUntil, day: dayKey(mine.createdAt) })) return null;
+  // Their own class still: a student who changed centre or form loses it here
+  // as they do on the list.
+  const student = await loadStudent(studentId);
+  const classes = student && classesOf(student);
+  if (!classes || classes.centreId !== r.centreId || classes.grade !== r.grade || !classes.subject.in.includes(r.subject)) {
+    return null;
+  }
+  if (!(await getRecordingsEnabled(r.centreId))) return null;
+  return { id: r.id, lesson: r.lesson, subject: r.subject, day: r.day, driveFileId: r.driveFileId };
+}
+
+/** One recording at these centres, with who exchanged for it, for its admin page. */
+export async function recordingWithExchanges(session: Session | null, recordingId: string) {
+  const centres = await recordingCentresFor(session);
+  if (centres.length === 0) return null;
+  const r = await prisma.classRecording.findFirst({
+    where: { id: recordingId, centreId: { in: centres.map((c) => c.id) } },
+    select: {
+      id: true,
+      lesson: true,
+      centreId: true,
+      purchases: {
+        orderBy: { createdAt: "desc" },
+        select: { id: true, watchUntil: true, createdAt: true, student: { select: { name: true } } },
+      },
+    },
+  });
+  if (!r) return null;
+  return {
+    ...r,
+    purchases: r.purchases.map((p) => {
+      const day = dayKey(p.createdAt);
+      return { id: p.id, student: p.student.name, day, watchUntil: watchUntilOf({ watchUntil: p.watchUntil, day }) };
+    }),
+  };
+}
+
+/** Moves one exchange's due date. Null if it is not at `centreIds`. */
+export async function setWatchUntil(purchaseId: string, day: string, centreIds: string[]) {
+  const p = await prisma.recordingPurchase.findFirst({
+    where: { id: purchaseId, recording: { centreId: { in: centreIds } } },
+    select: { recordingId: true, student: { select: { name: true } }, recording: { select: { lesson: true } } },
+  });
+  if (!p) return null;
+  await prisma.recordingPurchase.update({ where: { id: purchaseId }, data: { watchUntil: day } });
+  return { recordingId: p.recordingId, student: p.student.name, lesson: p.recording.lesson };
+}
+
+/** The video for staff trying the player out, at one of their own centres. */
+export async function videoForStaff(session: Session | null, recordingId: string): Promise<PortalVideo | null> {
+  const centres = await recordingCentresFor(session);
+  if (centres.length === 0) return null;
+  const r = await prisma.classRecording.findFirst({
+    where: { id: recordingId, centreId: { in: centres.map((c) => c.id) }, driveFileId: { not: null } },
+    select: { id: true, lesson: true, subject: true, day: true, driveFileId: true },
+  });
+  return r?.driveFileId ? { ...r, driveFileId: r.driveFileId } : null;
+}
+
+/** Sets or clears one recording's Drive video. False if it is not at `centreIds`. */
+export async function setDriveVideo(recordingId: string, fileId: string | null, centreIds: string[]): Promise<boolean> {
+  const { count } = await prisma.classRecording.updateMany({
+    where: { id: recordingId, centreId: { in: centreIds } },
+    data: { driveFileId: fileId },
+  });
+  return count === 1;
+}
+
+const DRIVE_TIMEOUT_MS = 8000;
+
+/**
+ * What a visitor who is not signed in to Google can do with a Drive file: open
+ * it, and download it. Null where Drive's answer could not be read.
+ */
+export async function checkDriveFile(fileId: string): Promise<{ opens: boolean | null; downloads: boolean | null }> {
+  const ask = (url: string) =>
+    fetch(url, {
+      redirect: "manual",
+      cache: "no-store",
+      headers: { "Accept-Language": "en" },
+      signal: AbortSignal.timeout(DRIVE_TIMEOUT_MS),
+    });
+
+  let opens: boolean | null = null;
+  try {
+    const res = await ask(drivePreviewUrl(fileId));
+    await res.body?.cancel();
+    if (res.status === 200) opens = true;
+    // A private file asks the visitor to sign in; a wrong id is not found.
+    else if (res.status === 404 || res.status === 401 || res.status === 403) opens = false;
+    else if ((res.headers.get("location") ?? "").includes("accounts.google.com")) opens = false;
+  } catch {}
+  if (opens === false) return { opens, downloads: null };
+
+  let downloads: boolean | null = null;
+  try {
+    const res = await ask(`https://drive.usercontent.google.com/download?id=${fileId}&export=download`);
+    if (res.headers.get("content-disposition")?.startsWith("attachment")) {
+      await res.body?.cancel();
+      downloads = true;
+    } else if ((res.headers.get("content-type") ?? "").includes("text/html")) {
+      const page = await res.text();
+      if (/given you permission to download|Can.{1,6}t download file/i.test(page)) downloads = false;
+      else if (/Download anyway|Virus scan warning/i.test(page)) downloads = true;
+    } else {
+      await res.body?.cancel();
+    }
+  } catch {}
+  return { opens, downloads };
+}
+
+/** Drive's own player for a file, made to sit in another page. */
+export function drivePreviewUrl(fileId: string): string {
+  return `https://drive.google.com/file/d/${fileId}/preview`;
 }

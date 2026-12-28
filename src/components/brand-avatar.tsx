@@ -1,4 +1,4 @@
-import { BRANDS, type Brand, brandLogo } from "@/lib/brand";
+import { BRANDS, type Brand } from "@/lib/brand";
 
 /**
  * A brand's logo: Mr Tan's portrait, or a centre's own. A centre with no logo
@@ -19,8 +19,7 @@ export function BrandLogo({
   size: number;
   className?: string;
 }) {
-  // A holiday logo in its season (lib/brand), the usual one otherwise.
-  const logo = brandLogo(brand);
+  const { logo } = brand;
   if (!logo) {
     return (
       <span

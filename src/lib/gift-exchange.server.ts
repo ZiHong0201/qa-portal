@@ -2,6 +2,7 @@ import { prisma } from "@/lib/prisma";
 import { getStudentBalance } from "@/lib/points";
 import type { UiLang } from "@/lib/i18n";
 import { shownAtCentre } from "@/lib/centres";
+import { giftExchangeKey, giftExchangeSwitchedOn } from "@/lib/gift-exchange";
 import { rewardsText } from "@/lib/text/rewards";
 
 /**
@@ -11,6 +12,25 @@ import { rewardsText } from "@/lib/text/rewards";
  * the who-is-asking checks (logged in, a student, not suspended) and this
  * holds the rules - which also lets the rules be tested on their own.
  */
+
+/** Whether students at this centre (null: no centre yet) can exchange right now. */
+export async function isGiftExchangeOpen(centreId: string | null): Promise<boolean> {
+  const row = await prisma.portalSetting.findUnique({ where: { key: giftExchangeKey(centreId) } });
+  return giftExchangeSwitchedOn(row?.value);
+}
+
+/** The same for several centres at once, in the order given - for the admin page. */
+export async function giftExchangeStates(centreIds: (string | null)[]): Promise<boolean[]> {
+  const rows = await prisma.portalSetting.findMany({ where: { key: { in: centreIds.map(giftExchangeKey) } } });
+  const stored = new Map(rows.map((r) => [r.key, r.value]));
+  return centreIds.map((id) => giftExchangeSwitchedOn(stored.get(giftExchangeKey(id))));
+}
+
+export async function setGiftExchangeOpen(centreId: string | null, open: boolean): Promise<void> {
+  const key = giftExchangeKey(centreId);
+  const value = String(open);
+  await prisma.portalSetting.upsert({ where: { key }, create: { key, value }, update: { value } });
+}
 
 /** A gift exchange turned down for a reason the student should be told. */
 class ExchangeRefused extends Error {}
@@ -29,6 +49,11 @@ export async function exchangeGift(
   // Only a gift offered at the student's own centre: one kept to another
   // centre is, as far as this student goes, not there.
   const student = await prisma.user.findUnique({ where: { id: studentId }, select: { centreId: true } });
+  // Checked here and not only on the page, so a page left open from before the
+  // exchange closed cannot still spend points.
+  if (!(await isGiftExchangeOpen(student?.centreId ?? null))) {
+    return { error: t.exchangeClosed };
+  }
   const item = await prisma.catalogueItem.findFirst({
     where: { id: itemId, ...shownAtCentre(student?.centreId ?? null) },
   });

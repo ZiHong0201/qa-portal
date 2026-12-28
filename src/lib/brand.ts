@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { UiLang } from "@/lib/i18n";
-import { CHRISTMAS_2026, inSeason, type Season } from "@/lib/seasons";
+import type { LookKey } from "@/lib/seasons";
 
 // Who the portal says it is. Mr Tan's own students, and everyone without a
 // centre, see Mr Tan; a centre listed here gets its own name and logo on its
@@ -32,10 +32,10 @@ export type Brand = {
    * draws a round badge of `initials` until a logo is supplied. */
   logo: { small: string; large: string } | null;
   /**
-   * Holiday versions of the logo, each shown in place of `logo` for its
-   * season only (lib/seasons). brandLogo() picks the one that applies.
+   * Holiday versions of the logo, each shown in place of `logo` while the
+   * portal wears that design (lib/seasons). brandInLook() swaps them in.
    */
-  seasonalLogos?: (Season & { small: string; large: string; wordmark?: string })[];
+  seasonalLogos?: Partial<Record<LookKey, { small: string; large: string; wordmark?: string }>>;
   /** The whole logo, name and all, for the brand's own login page (YhShell). */
   wordmark?: string;
   initials: string;
@@ -84,15 +84,14 @@ export const BRANDS: Record<BrandKey, Brand> = {
     // "IDEAL ACADEMY" to read. Cut from assets/brands/ by
     // scripts/make-yhideal-logos.py, like the icons below.
     logo: { small: "/brands/yhideal-logo-small.png", large: "/brands/yhideal-logo-large.png" },
-    // The Christmas logo the centre sent, for 23-26 Dec.
-    seasonalLogos: [
-      {
-        ...CHRISTMAS_2026,
+    // The Christmas logo the centre sent.
+    seasonalLogos: {
+      christmas: {
         small: "/brands/yhideal-logo-christmas-small.png",
         large: "/brands/yhideal-logo-christmas-large.png",
         wordmark: "/brands/yhideal-logo-full-christmas.webp",
       },
-    ],
+    },
     wordmark: "/brands/yhideal-logo-full.webp",
     initials: "YH",
     // The logo's navy, for anywhere the initials are drawn as text.
@@ -106,14 +105,11 @@ export const BRANDS: Record<BrandKey, Brand> = {
   },
 };
 
-/** The logo to draw right now: a holiday one while its season runs, else the usual. */
-export function brandLogo(brand: Brand, now: number = Date.now()): { small: string; large: string } | null {
-  return brand.seasonalLogos?.find((l) => inSeason(l, now)) ?? brand.logo;
-}
-
-/** The whole logo to draw right now, holiday or usual; null for a brand without one. */
-export function brandWordmark(brand: Brand, now: number = Date.now()): string | null {
-  return brand.seasonalLogos?.find((l) => inSeason(l, now))?.wordmark ?? brand.wordmark ?? null;
+/** The brand as it looks in this design: with its holiday logo, if it has one for it. */
+export function brandInLook(brand: Brand, look: LookKey): Brand {
+  const holiday = brand.seasonalLogos?.[look];
+  if (!holiday) return brand;
+  return { ...brand, logo: holiday, wordmark: holiday.wordmark ?? brand.wordmark };
 }
 
 /**

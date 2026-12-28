@@ -28,6 +28,7 @@ import { PetItemsForm } from "./pet-items-form";
 import { PetCollectionForm } from "./pet-collection-form";
 import { getPetCollection, getPetPricing } from "@/lib/pet-house.server";
 import { dayKey } from "@/lib/check-in";
+import { MasterDataTabs } from "./tabs";
 
 export default async function MasterDataPage() {
   // Checked here as well as in the layout: Next renders the two side by side,
@@ -72,7 +73,7 @@ export default async function MasterDataPage() {
 
   return (
     <div>
-      <h1 className="mb-1 text-2xl font-bold">Master data</h1>
+      <MasterDataTabs current="General" />
       <p className="mb-6 text-sm text-gray-500">
         Manage the grades, subjects and centres available when creating question sets and student
         accounts.

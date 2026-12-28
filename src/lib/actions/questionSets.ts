@@ -7,6 +7,8 @@ import { after } from "next/server";
 import { requireSetAccess, requireStaff, requireSubjectAccess } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { parseExamPaper } from "@/lib/exam-paper";
+import { setKind, type SetKind } from "@/lib/set-kind";
+import { canSwap, inChapterOrder } from "@/lib/set-order";
 import { logActivity } from "@/lib/activity.server";
 import { pushNewSet } from "@/lib/push.server";
 import { localInputToDate } from "@/lib/announcements";
@@ -223,12 +225,15 @@ export async function clearSetDeadline(setId: string) {
  * /admin/sets: its subject and `grade` (null for sets with no grade). The
  * position is kept across the whole subject, since a set can sit in several
  * grade folders, so the set moves to just past its neighbour in the folder
- * and the subject's sets are renumbered 0, 1, 2... in that order.
+ * and the subject's sets are renumbered 0, 1, 2... in that order. Chapters
+ * keep their own order whatever the position (src/lib/set-order.ts).
  */
 export async function moveQuestionSet(
   setId: string,
   grade: string | null,
-  direction: "up" | "down"
+  direction: "up" | "down",
+  /** The open tab, so the set moves past its neighbour there; null for all. */
+  kind: SetKind | null = null
 ) {
   const { set } = await requireSetAccess(setId);
   if (!set) return;
@@ -236,14 +241,20 @@ export async function moveQuestionSet(
   const subjectSets = await prisma.questionSet.findMany({
     where: { subject: set.subject },
     orderBy: [{ position: "asc" }, { createdAt: "desc" }, { id: "desc" }],
-    select: { id: true, position: true, grades: { select: { grade: true } } },
+    select: { id: true, title: true, position: true, grades: { select: { grade: true } } },
   });
-  const folder = subjectSets.filter((s) =>
-    grade === null ? s.grades.length === 0 : s.grades.some((g) => g.grade === grade)
+  // The order the page lists them in, so "up" means up on screen.
+  const folder = inChapterOrder(
+    subjectSets.filter(
+      (s) =>
+        (grade === null ? s.grades.length === 0 : s.grades.some((g) => g.grade === grade)) &&
+        (kind === null || setKind(s.title) === kind)
+    ),
+    () => grade
   );
   const from = folder.findIndex((s) => s.id === setId);
   const to = direction === "up" ? from - 1 : from + 1;
-  if (from < 0 || to < 0 || to >= folder.length) return;
+  if (from < 0 || !canSwap(folder[from], folder[to], grade)) return;
 
   const order = subjectSets.map((s) => s.id).filter((id) => id !== setId);
   const neighbourAt = order.indexOf(folder[to].id);
