@@ -61,6 +61,22 @@ html[data-theme="dark"] .bg-white\/80 {
 html[data-theme="dark"] .bg-white\/70 {
   background-color: color-mix(in oklab, var(--surface) 70%, transparent);
 }
+/* The same, where a class only applies from (or up to) a screen width. */
+@media (width >= 40rem) {
+  html[data-theme="dark"] .sm\:to-white {
+    --tw-gradient-to: var(--surface);
+  }
+}
+@media (width >= 64rem) {
+  html[data-theme="dark"] .lg\:bg-white {
+    background-color: var(--surface);
+  }
+}
+@media (width < 48rem) {
+  html[data-theme="dark"] .max-md\:bg-white {
+    background-color: var(--surface);
+  }
+}
 html[data-theme="dark"] .from-white {
   --tw-gradient-from: var(--surface);
 }
@@ -96,6 +112,12 @@ html[data-theme="dark"] .to-white {
   ):is([class*="bg-"], [class*="border"]):disabled {
   background: var(--off);
   border-color: transparent;
+}
+
+/* On a coloured banner, which keeps its day colours by night, so does the plate. */
+html[data-theme="dark"] .text-white :is(button, select) {
+  --off: #e5e7eb;
+  --off-text: #4a5565;
 }
 
 @theme inline {
