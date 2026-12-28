@@ -61,10 +61,12 @@ export default async function DashboardLayout({
   // Staff see their own centres' notices; the super admin, all of them.
   const staffCentres = session && !isStudent && isStaff(session) ? await visibleCentreIds(session) : null;
   const viewer = nav ? { centreId: nav.centreId } : staffCentres ? { centreIds: staffCentres } : "all";
-  const [announcements, popupAds, look] = await Promise.all([
+  // The brand: for the icon on the add-to-phone banner. The nav's cached query again.
+  const [announcements, popupAds, look, brand] = await Promise.all([
     getLiveAnnouncements(viewer),
     getLivePopupAds(viewer),
     getLook(),
+    viewerBrand(),
   ]);
 
   // A student still on the password they were given sets their own before
@@ -96,7 +98,7 @@ export default async function DashboardLayout({
             {/* Extra room at the bottom on a phone for a student's tab bar. */}
             <div className={`mx-auto max-w-4xl px-4 py-8 ${isStudent ? "pb-28 md:pb-8" : ""}`}>
               {isStudent && <PushBanner />}
-              <InstallBanner />
+              <InstallBanner icon={brand.icons.apple} />
               {children}
             </div>
             <PetCompanion />

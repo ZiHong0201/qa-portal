@@ -1,10 +1,12 @@
 import type { Session } from "next-auth";
+import { cookies } from "next/headers";
 import { auth } from "@/auth";
 import { visibleCentreIds } from "@/lib/permissions";
 import { getCentres } from "@/lib/centres";
 import { getStudentNav } from "@/lib/points";
 import { BRANDS, type Brand, brandForCentreName } from "@/lib/brand";
 import { prisma } from "@/lib/prisma";
+import { FRONT_DOORS, FRONT_DOOR_COOKIE, isFrontDoorSlug } from "@/lib/front-door";
 
 /** The brand for a student at this centre (none: Mr Tan). */
 export async function brandForCentreId(centreId: string | null | undefined): Promise<Brand> {
@@ -25,6 +27,19 @@ export async function viewerBrand(): Promise<Brand> {
   if (session && session.user.role !== "STUDENT") return brandForStaff(session);
   if (session?.user.role !== "STUDENT") return BRANDS.mrtan;
   return brandForCentreId((await getStudentNav(session.user.id)).centreId);
+}
+
+/**
+ * The brand for a page that sets none of its own (forgot-password, /play, a
+ * wrong address...): the viewer's when logged in; logged out, that of the
+ * centre's door this browser last came through (/yhidealacademy...), so a
+ * YH Ideal student who adds the portal to their phone from such a page gets
+ * their centre's name and icon, not Mr Tan's.
+ */
+export async function fallbackBrand(): Promise<Brand> {
+  if (await auth()) return viewerBrand();
+  const door = (await cookies()).get(FRONT_DOOR_COOKIE)?.value;
+  return isFrontDoorSlug(door) ? brandForCentreName(FRONT_DOORS[door].centreName) : BRANDS.mrtan;
 }
 
 /**
