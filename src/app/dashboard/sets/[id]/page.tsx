@@ -9,6 +9,7 @@ import { setsText } from "@/lib/text/sets";
 import { FlashcardDeck, type FlashcardQuestion } from "./flashcard-deck";
 import { viewerBase } from "@/lib/front-door.server";
 import { parseExamPaper } from "@/lib/exam-paper";
+import { chapterLabel, setTitleParts } from "@/lib/set-title";
 
 export default async function StudentSetPage({
   params,
@@ -90,6 +91,7 @@ export default async function StudentSetPage({
     };
   });
 
+  const parts = setTitleParts(set.title);
   const unfinished = cards.some((c) => !c.submission);
   const overdue = unfinished && set.dueAt !== null && set.dueAt < new Date();
 
@@ -107,28 +109,38 @@ export default async function StudentSetPage({
       : `${set.subject} · ${t.paper2} · ${t.section(paper.slice(2))}`;
 
   return (
-    <div className="mx-auto max-w-2xl rounded-2xl border border-sky-100 bg-gradient-to-b from-sky-50 to-white p-6 shadow-sm">
-      <Link
-        href={`${base}/dashboard/sets?${backQuery}`}
-        className="text-sm font-medium text-sky-600 hover:text-sky-800 hover:underline"
-      >
-        &larr; {backLabel}
-      </Link>
-      <h1 className="mt-2 mb-1 text-2xl font-bold text-sky-950">{set.title}</h1>
-      {set.description && <p className="mb-4 text-sky-700/80">{set.description}</p>}
-
-      {set.dueAt && unfinished && (
-        <p
-          className={`mb-4 rounded-lg px-3 py-2 text-sm ${
-            overdue ? "bg-red-50 text-red-700" : "bg-sky-100/60 text-sky-800"
-          }`}
+    <div className="mx-auto max-w-2xl sm:rounded-2xl sm:border sm:border-sky-100 sm:bg-gradient-to-b sm:from-sky-50 sm:to-white sm:p-6 sm:shadow-sm">
+      <header className="mb-3 sm:mb-4">
+        <Link
+          href={`${base}/dashboard/sets?${backQuery}`}
+          className="text-sm font-medium text-sky-600 hover:text-sky-800 hover:underline"
         >
-          <span className="font-medium">
-            {(overdue ? t.overdue : t.due)(formatDue(set.dueAt, lang))}
-          </span>
-          {overdue && <span className="block">{t.overdueHelp}</span>}
-        </p>
-      )}
+          &larr; {backLabel}
+        </Link>
+        <h1 className="mt-2 text-xl leading-snug font-bold break-words text-sky-950 sm:text-2xl">
+          {parts?.name ?? set.title}
+        </h1>
+        {parts && (
+          <p className="text-sm text-sky-800">
+            {chapterLabel(parts, set.subject, student.grade)} · {parts.topic}
+          </p>
+        )}
+        {set.description && (
+          // Folded, so the question is on the first screen of a phone.
+          <details className="mt-1 text-sm text-sky-700/80">
+            <summary className="inline-block cursor-pointer py-1 font-medium text-sky-600">{t.aboutSet}</summary>
+            <p>{set.description}</p>
+          </details>
+        )}
+        {set.dueAt && unfinished && (
+          <p className={`mt-1 text-sm ${overdue ? "text-red-700" : "text-sky-800"}`}>
+            <span className="font-medium">
+              {(overdue ? t.overdue : t.due)(formatDue(set.dueAt, lang))}
+            </span>
+            {overdue && <span className="block">{t.overdueHelp}</span>}
+          </p>
+        )}
+      </header>
 
       {set.isReleased && set.simulationUrl && (
         <div className="mb-6 overflow-hidden rounded-xl border border-sky-200 bg-white shadow-sm">

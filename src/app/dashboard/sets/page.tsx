@@ -13,18 +13,19 @@ import { parseExamPaper, type ExamPaper } from "@/lib/exam-paper";
 import { PushHelp } from "@/components/push-notices";
 import { PressFeedback } from "@/components/press-feedback";
 import { PRESSABLE } from "@/lib/pressable";
+import { chapterGroups, chapterLabel, setTitleParts } from "@/lib/set-title";
 
 // The student's sets, one step at a time: subject, then paper (Paper 1 or
 // Paper 2), then for Paper 2 its Bahagian. Each step is its own address
 // (?subject=&paper=&section=), so the back button walks back up. A step with
-// only one choice is skipped. Rows are a title and one tag: sets in progress
-// first, then not started, then done, then those not released yet.
+// only one choice is skipped. The sets themselves fold under their chapter:
+// chapters with something to do are open, and everything not released yet is
+// in one fold at the end, since a subject can have 180 sets with 5 released.
 
 type PaperKey = "P1" | "P2" | "other";
 const SECTIONS = ["A", "B", "C"] as const;
 type Section = (typeof SECTIONS)[number];
 type State = "progress" | "new" | "done" | "soon";
-const STATE_ORDER: Record<State, number> = { progress: 0, new: 1, done: 2, soon: 3 };
 
 type Row = {
   id: string;
@@ -46,10 +47,7 @@ function paperKey(paper: ExamPaper | null): PaperKey {
   return paper ? "P2" : "other";
 }
 
-function sortRows(rows: Row[]) {
-  // Array.sort is stable, so each group keeps the teacher's order.
-  return [...rows].sort((a, b) => STATE_ORDER[a.state] - STATE_ORDER[b.state]);
-}
+const toDo = (r: Row) => r.state === "progress" || r.state === "new";
 
 export default async function StudentSetsPage({
   searchParams,
@@ -154,10 +152,11 @@ export default async function StudentSetsPage({
   if (!subject) {
     // Unfinished sets with a deadline, the most urgent first.
     const due = rows
-      .filter((r) => r.dueAt && r.total > 0 && (r.state === "progress" || r.state === "new"))
+      .filter((r) => r.dueAt && r.total > 0 && toDo(r))
       .sort((a, b) => a.dueAt!.getTime() - b.dueAt!.getTime())
       .slice(0, 5);
-    const inProgress = rows.filter((r) => r.state === "progress").slice(0, 3);
+    // A started set with a deadline is already above.
+    const inProgress = rows.filter((r) => r.state === "progress" && !due.includes(r)).slice(0, 3);
     return (
       <div>
         <PushHelp />
@@ -176,6 +175,7 @@ export default async function StudentSetsPage({
                   bar={themeFor(r.subject).bar}
                   lang={lang}
                   now={now}
+                  where={whereOf(r, student.grade, true)}
                 />
               ))}
             </ul>
@@ -186,24 +186,17 @@ export default async function StudentSetsPage({
             <SectionLabel>{t.continueTitle}</SectionLabel>
             <ul className="mb-6 flex flex-col gap-2">
               {inProgress.map((r) => (
-                <li key={r.id}>
-                  <Link
-                    href={`${base}/dashboard/sets/${r.id}`}
-                    className={`${PRESSABLE} flex items-center justify-between gap-3 rounded-xl border border-sky-200 bg-sky-50 px-4 py-3 hover:border-sky-300`}
-                  >
-                    <PressFeedback />
-                    <span className="min-w-0">
-                      <span className="block truncate font-medium text-sky-900">{r.title}</span>
-                      <span className="block text-xs text-sky-700">
-                        {r.subject}
-                        {r.paper && ` · ${paperName(paperKey(r.paper))}`} · {r.answered}/{r.total}
-                      </span>
-                    </span>
-                    <span aria-hidden="true" className="text-lg text-sky-600">
-                      ▶
-                    </span>
-                  </Link>
-                </li>
+                <SetRow
+                  key={r.id}
+                  row={r}
+                  base={base}
+                  t={t}
+                  newTag={newTag}
+                  bar={themeFor(r.subject).bar}
+                  lang={lang}
+                  now={now}
+                  where={whereOf(r, student.grade, true)}
+                />
               ))}
             </ul>
           </>
@@ -221,9 +214,20 @@ export default async function StudentSetsPage({
                 className={`${PRESSABLE} block rounded-xl border border-gray-200 bg-white p-4 ${theme.ring}`}
               >
                 <PressFeedback />
-                <span className={`mb-2 block h-1.5 w-8 rounded-full ${theme.bar}`} aria-hidden="true" />
                 <span className="block font-semibold text-gray-900">{name}</span>
-                <span className="block text-xs text-gray-500">{t.setsDone(done, mine.length)}</span>
+                <span className="block text-xs text-gray-500">
+                  {mine.length === 0
+                    ? t.nothingYet
+                    : done === mine.length
+                      ? `✓ ${t.allDone}`
+                      : t.toDo(mine.length - done)}
+                </span>
+                <span className="mt-2 block h-1.5 overflow-hidden rounded-full bg-gray-100">
+                  <span
+                    className={`block h-full rounded-full ${theme.bar}`}
+                    style={{ width: `${mine.length ? (done / mine.length) * 100 : 0}%` }}
+                  />
+                </span>
               </Link>
             );
           })}
@@ -334,20 +338,12 @@ export default async function StudentSetsPage({
       {tabs.length === 1 && section && (
         <p className="mb-3 text-sm font-semibold text-sky-700">{t.section(section)}</p>
       )}
-      <ul className="flex flex-col gap-2">
-        {sortRows(list).map((r) => (
-          <SetRow
-            key={r.id}
-            row={r}
-            base={base}
-            t={t}
-            newTag={newTag}
-            bar={themeFor(subject).bar}
-            lang={lang}
-            now={now}
-          />
-        ))}
-      </ul>
+      <ChapterList
+        rows={list}
+        subject={subject}
+        grade={student.grade}
+        row={{ base, t, newTag, bar: themeFor(subject).bar, lang, now }}
+      />
       {list.length === 0 && (
         <p className="text-gray-500">{t.noSets(student.grade, subject)}</p>
       )}
@@ -379,6 +375,138 @@ function Breadcrumb({ crumbs }: { crumbs: { label: string; href?: string }[] }) 
   );
 }
 
+/** The line under a set's name: its subject (outside that subject's own list), chapter and topic. */
+function whereOf(r: Row, grade: string | null, withSubject: boolean): string | undefined {
+  const parts = setTitleParts(r.title);
+  if (!parts) return withSubject ? r.subject : undefined;
+  const label = chapterLabel(parts, r.subject, grade);
+  return `${withSubject && !label.startsWith(r.subject) ? `${r.subject} · ` : ""}${label} · ${parts.topic}`;
+}
+
+const FOLD_SUMMARY =
+  "flex cursor-pointer list-none items-center gap-3 px-4 py-3 select-none [&::-webkit-details-marker]:hidden";
+
+function Chevron() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      width={20}
+      height={20}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      className="shrink-0 text-gray-400 transition-transform group-open/fold:rotate-180"
+    >
+      <path d="M6 9l6 6 6-6" />
+    </svg>
+  );
+}
+
+type RowProps = Omit<Parameters<typeof SetRow>[0], "row" | "where" | "inFold">;
+
+function ChapterList({
+  rows,
+  subject,
+  grade,
+  row,
+}: {
+  rows: Row[];
+  subject: string;
+  grade: string;
+  row: RowProps;
+}) {
+  const { t } = row;
+  const items = chapterGroups(rows).map((item) =>
+    "sets" in item ? item : { key: item.set.id, parts: item.parts, sets: [item.set] }
+  );
+  const isOpen = (r: Row) => r.state !== "soon";
+  const current = items.filter((i) => i.sets.some(isOpen));
+  const later = items.filter((i) => !i.sets.some(isOpen));
+  // Open where the student is, or else the first chapter with work in it.
+  const busy = current.filter((i) => i.sets.some((r) => r.state === "progress" || r.isNew));
+  const expanded = new Set(busy.length > 0 ? busy : current.filter((i) => i.sets.some(toDo)).slice(0, 1));
+
+  return (
+    <div className="flex flex-col gap-2.5">
+      {current.map((item) => {
+        const { parts, sets } = item;
+        if (sets.length === 1 || !parts) {
+          return (
+            <ul key={item.key}>
+              <SetRow {...row} row={sets[0]} where={whereOf(sets[0], grade, false)} />
+            </ul>
+          );
+        }
+        const open = sets.filter(isOpen);
+        const done = open.filter((r) => r.state === "done").length;
+        const soon = sets.length - open.length;
+        return (
+          <details
+            key={item.key}
+            open={expanded.has(item)}
+            className="group/fold overflow-hidden rounded-xl border border-gray-200 bg-white"
+          >
+            <summary className={FOLD_SUMMARY}>
+              <span className="min-w-0 flex-1">
+                <span className="block text-xs font-medium text-sky-700">
+                  {chapterLabel(parts, subject, grade)}
+                </span>
+                <span className="block leading-snug font-semibold text-gray-900">{parts.topic}</span>
+                <span className={`mt-0.5 block text-xs ${done === open.length ? "font-medium text-green-700" : "text-gray-500"}`}>
+                  {done === open.length ? `✓ ${t.allDone}` : t.chapterDone(done, open.length)}
+                </span>
+              </span>
+              <Chevron />
+            </summary>
+            <ul>
+              {open.map((r) => (
+                <SetRow key={r.id} {...row} row={r} inFold />
+              ))}
+              {soon > 0 && (
+                <li className="border-t border-gray-100 px-4 py-2.5 text-sm text-gray-500">🔒 {t.moreSoon(soon)}</li>
+              )}
+            </ul>
+          </details>
+        );
+      })}
+      {later.length > 0 && (
+        <details
+          open={current.length === 0}
+          className="group/fold overflow-hidden rounded-xl border border-dashed border-gray-300 bg-gray-50"
+        >
+          <summary className={FOLD_SUMMARY}>
+            <span className="min-w-0 flex-1">
+              <span className="block font-semibold text-gray-600">🔒 {t.comingSoon}</span>
+              <span className="mt-0.5 block text-xs text-gray-500">
+                {t.setsTotal(later.reduce((n, i) => n + i.sets.length, 0))} · {t.comingSoonHelp}
+              </span>
+            </span>
+            <Chevron />
+          </summary>
+          <ul>
+            {later.map(({ key, parts, sets }) => (
+              <li key={key} className="flex items-center justify-between gap-3 border-t border-gray-200 px-4 py-2.5">
+                <span className="min-w-0 text-sm text-gray-600">
+                  {parts && (
+                    <span className="block text-xs text-gray-500">{chapterLabel(parts, subject, grade)}</span>
+                  )}
+                  {!parts ? sets[0].title : sets.length > 1 ? parts.topic : `${parts.topic}, ${parts.name}`}
+                </span>
+                {sets.length > 1 && (
+                  <span className="shrink-0 text-xs text-gray-500">{t.setsTotal(sets.length)}</span>
+                )}
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </div>
+  );
+}
+
 function SetRow({
   row: r,
   base,
@@ -387,6 +515,8 @@ function SetRow({
   bar,
   lang,
   now,
+  where,
+  inFold = false,
 }: {
   row: Row;
   base: string;
@@ -395,20 +525,13 @@ function SetRow({
   bar: string;
   lang: UiLang;
   now: Date;
+  /** Its chapter and so on, under the name; its fold says that already. */
+  where?: string;
+  inFold?: boolean;
 }) {
-  if (r.state === "soon") {
-    return (
-      <li className="flex items-center justify-between gap-3 rounded-xl border border-dashed border-gray-200 bg-gray-50 px-4 py-3">
-        <span className="line-clamp-2 min-w-0 text-gray-400">{r.title}</span>
-        <span className="shrink-0 rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-medium text-amber-700">
-          {t.soonBadge}
-        </span>
-      </li>
-    );
-  }
   const tag =
     r.state === "done"
-      ? { text: `${r.got}/${r.totalMarks}`, cls: "bg-green-100 text-green-700" }
+      ? { text: `✓ ${r.got}/${r.totalMarks}`, cls: "bg-green-100 text-green-700" }
       : r.state === "progress"
         ? { text: `${r.answered}/${r.total}`, cls: "bg-sky-100 text-sky-800" }
         : r.isNew
@@ -418,11 +541,19 @@ function SetRow({
     <li>
       <Link
         href={`${base}/dashboard/sets/${r.id}`}
-        className={`${PRESSABLE} flex items-center justify-between gap-3 rounded-xl border border-gray-200 bg-white px-4 py-3 hover:border-sky-300`}
+        className={`${PRESSABLE} flex min-h-12 items-center justify-between gap-3 bg-white px-4 ${
+          inFold
+            ? "border-t border-gray-100 py-2.5 hover:bg-sky-50"
+            : "rounded-xl border border-gray-200 py-3 hover:border-sky-300"
+        }`}
       >
         <PressFeedback />
         <span className="min-w-0 flex-1">
-          <span className="line-clamp-2 block font-medium text-gray-900">{r.title}</span>
+          {/* The end of the title is what tells two sets apart, so it goes first. */}
+          <span className="block font-medium break-words text-gray-900">
+            {setTitleParts(r.title)?.name ?? r.title}
+          </span>
+          {where && <span className="block truncate text-xs text-gray-500">{where}</span>}
           {r.dueAt && r.state !== "done" && (
             <span
               className={`mt-0.5 block text-xs ${r.dueAt < now ? "font-medium text-red-700" : "text-gray-500"}`}

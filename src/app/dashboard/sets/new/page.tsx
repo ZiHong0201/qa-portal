@@ -6,6 +6,7 @@ import { MarkNewSetsSeen } from "@/components/new-sets-badge";
 import { PushHelp } from "@/components/push-notices";
 import { PressFeedback } from "@/components/press-feedback";
 import { PRESSABLE } from "@/lib/pressable";
+import { setTitleParts } from "@/lib/set-title";
 import { getUiLang } from "@/lib/i18n.server";
 import { formatDue } from "@/lib/deadline";
 import { setsText } from "@/lib/text/sets";
@@ -23,6 +24,16 @@ const SHOWN = 100;
  * on what they have seen: recording the visit re-renders the page, and a set
  * must not vanish while they are reading it.
  */
+function ChapterLine({ title }: { title: string }) {
+  const parts = setTitleParts(title);
+  if (!parts) return null;
+  return (
+    <span className="mt-0.5 block truncate text-xs text-gray-500">
+      {parts.chapter} · {parts.topic}
+    </span>
+  );
+}
+
 export default async function NewSetsPage() {
   const [session, lang, base] = await Promise.all([auth(), getUiLang(), viewerBase()]);
   const t = newSetsText[lang];
@@ -85,7 +96,10 @@ export default async function NewSetsPage() {
             >
               <PressFeedback />
               <span className="min-w-0 flex-1">
-                <span className="line-clamp-2 block font-medium text-gray-900">{s.title}</span>
+                <span className="block font-medium break-words text-gray-900">
+                  {setTitleParts(s.title)?.name ?? s.title}
+                </span>
+                <ChapterLine title={s.title} />
                 <span className="mt-0.5 block text-xs text-gray-500">
                   <span className={`font-semibold ${themeFor(s.subject).text}`}>{s.subject}</span>
                   {` · ${t.questions(s._count.questions)} · `}

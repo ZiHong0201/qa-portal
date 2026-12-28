@@ -56,3 +56,37 @@ export function chapterRuns<T extends { title: string }>(
     key !== null && parts && sets.length > 1 ? { key, parts, sets } : { set: sets[0], parts }
   );
 }
+
+export type ChapterGroup<T> = { key: string; parts: SetTitleParts; sets: T[] };
+
+/**
+ * A student's list by chapter: every set of a chapter in one group, wherever
+ * it stands in the list, so its past-year and practice sets sit together.
+ * Groups and the sets in them keep the teacher's order. A chapter with one
+ * set, or a title that names no chapter, is a set on its own.
+ */
+export function chapterGroups<T extends { title: string }>(
+  sets: T[]
+): (ChapterGroup<T> | { set: T; parts: SetTitleParts | null })[] {
+  const groups = new Map<string, { parts: SetTitleParts | null; sets: T[] }>();
+  for (const [i, set] of sets.entries()) {
+    const parts = setTitleParts(set.title);
+    const key = parts
+      ? [parts.course, parts.chapter, parts.topic].join("|").toLowerCase()
+      : `set ${i}`;
+    const group = groups.get(key);
+    if (group) group.sets.push(set);
+    else groups.set(key, { parts, sets: [set] });
+  }
+  return Array.from(groups, ([key, { parts, sets }]) =>
+    parts && sets.length > 1 ? { key, parts, sets } : { set: sets[0], parts }
+  );
+}
+
+/** "Chapter 2", or "Physics Form 4 · Chapter 2" in another course's list. */
+export function chapterLabel(parts: SetTitleParts, subject: string, grade: string | null): string {
+  const here = `${subject} ${grade ?? ""}`.trim().toLowerCase();
+  return parts.course && parts.course.toLowerCase() !== here
+    ? `${parts.course} · ${parts.chapter}`
+    : parts.chapter;
+}

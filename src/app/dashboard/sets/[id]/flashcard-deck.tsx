@@ -274,7 +274,7 @@ export function FlashcardDeck({
           <TimingSummary cards={cards} />
         </>
       ) : (
-        <p className="mb-6 inline-flex items-center rounded-full bg-sky-100 px-3 py-1 text-sm font-medium text-sky-800">
+        <p className="mb-3 inline-flex items-center rounded-full bg-sky-100 px-3 py-1 sm:mb-6 text-sm font-medium text-sky-800">
           {t.answeredOf(answered, total)}
         </p>
       )}
