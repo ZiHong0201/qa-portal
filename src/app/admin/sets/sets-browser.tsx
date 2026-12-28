@@ -12,6 +12,7 @@ import { SubmitButton } from "@/components/submit-button";
 import { canEditSubject } from "@/lib/subject-access";
 import { formatDue } from "@/lib/deadline";
 import { paperLabel, parseExamPaper } from "@/lib/exam-paper";
+import { SET_KINDS, SET_KIND_LABEL, setKind, type SetKind } from "@/lib/set-kind";
 
 export type BrowsableSet = {
   id: string;
@@ -80,6 +81,38 @@ function Breadcrumb({ crumbs }: { crumbs: { label: string; onClick?: () => void 
   );
 }
 
+// Past Year, Practice and other sets in one folder, each with its count, so
+// none is missed below a long run of another kind.
+function KindTabs({
+  tabs,
+  current,
+  onSelect,
+}: {
+  tabs: { kind: SetKind | null; label: string; count: number }[];
+  current: SetKind | null;
+  onSelect: (kind: SetKind | null) => void;
+}) {
+  return (
+    <div className="mb-4 flex flex-wrap gap-2" role="group" aria-label="Kind of set">
+      {tabs.map(({ kind, label, count }) => (
+        <button
+          key={label}
+          type="button"
+          aria-pressed={kind === current}
+          onClick={() => onSelect(kind)}
+          className={`rounded-full border px-4 py-2 text-sm font-medium ${
+            kind === current
+              ? "border-sky-600 bg-sky-600 text-white"
+              : "border-gray-200 bg-white text-gray-700 hover:border-sky-300"
+          }`}
+        >
+          {label} <span className={kind === current ? "text-white" : "text-gray-500"}>{count}</span>
+        </button>
+      ))}
+    </div>
+  );
+}
+
 export function SetsBrowser({
   sets,
   editable,
@@ -90,6 +123,7 @@ export function SetsBrowser({
 }) {
   const [subject, setSubject] = useState<string | null>(null);
   const [grade, setGrade] = useState<string | null>(null);
+  const [pickedKind, setPickedKind] = useState<SetKind | null>(null);
 
   const subjects = Array.from(new Set(sets.map((s) => s.subject))).sort();
 
@@ -123,7 +157,10 @@ export function SetsBrowser({
               g === NO_GRADE ? s.grades.length === 0 : s.grades.some((sg) => sg.grade === g)
             ).length,
           }))}
-          onSelect={setGrade}
+          onSelect={(g) => {
+            setGrade(g);
+            setPickedKind(null);
+          }}
         />
       </div>
     );
@@ -133,26 +170,48 @@ export function SetsBrowser({
     grade === NO_GRADE ? s.grades.length === 0 : s.grades.some((sg) => sg.grade === grade)
   );
 
+  const kinds = SET_KINDS.map((k) => ({
+    kind: k,
+    label: SET_KIND_LABEL[k],
+    count: setsInGrade.filter((s) => setKind(s.title) === k).length,
+  })).filter((t) => t.count > 0);
+  // A folder without the picked kind (say, its last one was renamed) shows all.
+  const kind = kinds.length > 1 && kinds.some((t) => t.kind === pickedKind) ? pickedKind : null;
+  const shown = kind === null ? setsInGrade : setsInGrade.filter((s) => setKind(s.title) === kind);
+
   return (
     <div>
       <Breadcrumb
         crumbs={[
-          { label: "All subjects", onClick: () => setSubject(null) },
+          {
+            label: "All subjects",
+            onClick: () => {
+              setSubject(null);
+              setGrade(null);
+            },
+          },
           { label: subject, onClick: () => setGrade(null) },
           { label: grade },
         ]}
       />
+      {kinds.length > 1 && (
+        <KindTabs
+          tabs={[{ kind: null, label: "All", count: setsInGrade.length }, ...kinds]}
+          current={kind}
+          onSelect={setPickedKind}
+        />
+      )}
       <ul className="flex flex-col gap-3">
-        {setsInGrade.map((set, index) => {
+        {shown.map((set, index) => {
           const folderGrade = grade === NO_GRADE ? null : grade;
           const submissionCount = set.questions.reduce((n, q) => n + q._count.submissions, 0);
           const canEdit = canEditSubject(editable, set.subject);
           return (
             <li key={set.id} className="rounded-lg border border-gray-200 bg-white p-4">
               <div className="flex items-start justify-between gap-4">
-                {canEdit && setsInGrade.length > 1 && (
+                {canEdit && shown.length > 1 && (
                   <div className="flex shrink-0 flex-col">
-                    <form action={moveQuestionSet.bind(null, set.id, folderGrade, "up")}>
+                    <form action={moveQuestionSet.bind(null, set.id, folderGrade, "up", kind)}>
                       <SubmitButton
                         pendingText="…"
                         aria-label={`Move ${set.title} up`}
@@ -164,13 +223,13 @@ export function SetsBrowser({
                         ↑
                       </SubmitButton>
                     </form>
-                    <form action={moveQuestionSet.bind(null, set.id, folderGrade, "down")}>
+                    <form action={moveQuestionSet.bind(null, set.id, folderGrade, "down", kind)}>
                       <SubmitButton
                         pendingText="…"
                         aria-label={`Move ${set.title} down`}
                         title="Move down"
                         className={`rounded px-1.5 text-gray-500 hover:bg-gray-100 hover:text-sky-700 ${
-                          index === setsInGrade.length - 1 ? "invisible" : ""
+                          index === shown.length - 1 ? "invisible" : ""
                         }`}
                       >
                         ↓
@@ -253,7 +312,7 @@ export function SetsBrowser({
             </li>
           );
         })}
-        {setsInGrade.length === 0 && <p className="text-gray-500">No question sets here.</p>}
+        {shown.length === 0 && <p className="text-gray-500">No question sets here.</p>}
       </ul>
     </div>
   );

@@ -7,6 +7,7 @@ import { after } from "next/server";
 import { requireSetAccess, requireStaff, requireSubjectAccess } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { parseExamPaper } from "@/lib/exam-paper";
+import { setKind, type SetKind } from "@/lib/set-kind";
 import { logActivity } from "@/lib/activity.server";
 import { pushNewSet } from "@/lib/push.server";
 import { localInputToDate } from "@/lib/announcements";
@@ -228,7 +229,9 @@ export async function clearSetDeadline(setId: string) {
 export async function moveQuestionSet(
   setId: string,
   grade: string | null,
-  direction: "up" | "down"
+  direction: "up" | "down",
+  /** The open tab, so the set moves past its neighbour there; null for all. */
+  kind: SetKind | null = null
 ) {
   const { set } = await requireSetAccess(setId);
   if (!set) return;
@@ -236,10 +239,12 @@ export async function moveQuestionSet(
   const subjectSets = await prisma.questionSet.findMany({
     where: { subject: set.subject },
     orderBy: [{ position: "asc" }, { createdAt: "desc" }, { id: "desc" }],
-    select: { id: true, position: true, grades: { select: { grade: true } } },
+    select: { id: true, title: true, position: true, grades: { select: { grade: true } } },
   });
-  const folder = subjectSets.filter((s) =>
-    grade === null ? s.grades.length === 0 : s.grades.some((g) => g.grade === grade)
+  const folder = subjectSets.filter(
+    (s) =>
+      (grade === null ? s.grades.length === 0 : s.grades.some((g) => g.grade === grade)) &&
+      (kind === null || setKind(s.title) === kind)
   );
   const from = folder.findIndex((s) => s.id === setId);
   const to = direction === "up" ? from - 1 : from + 1;
