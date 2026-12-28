@@ -13,6 +13,7 @@ import { parseExamPaper, type ExamPaper } from "@/lib/exam-paper";
 import { PushHelp } from "@/components/push-notices";
 import { PressFeedback } from "@/components/press-feedback";
 import { PRESSABLE } from "@/lib/pressable";
+import { inChapterOrder } from "@/lib/set-order";
 import { chapterGroups, chapterLabel, setTitleParts } from "@/lib/set-title";
 
 // The student's sets, one step at a time: subject, then paper (Paper 1 or
@@ -104,7 +105,7 @@ export default async function StudentSetsPage({
     },
   });
 
-  const rows: Row[] = sets.map((set) => {
+  const rows: Row[] = inChapterOrder(sets, () => student.grade).map((set) => {
     const total = set.questions.length;
     const answered = set.questions.filter((q) => q.submissions.length > 0).length;
     const state: State = !set.isReleased

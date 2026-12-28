@@ -23,6 +23,7 @@ import { formatTime, upcomingOrder, WEEKDAYS_SHORT, type TimetableSlot } from "@
 import type { UiLang } from "@/lib/i18n";
 import { markedText } from "@/lib/text/marked";
 import { newSetsText } from "@/lib/text/new-sets";
+import { inChapterOrder } from "@/lib/set-order";
 import { feedbackTextFor } from "@/lib/text/feedback";
 import { brandForCentreId } from "@/lib/brand.server";
 import { PetArt } from "@/components/pet-art";
@@ -130,14 +131,14 @@ export default async function DashboardPage() {
     getStudentTimetable({ centreId: nav.centreId ?? null, grade: student.grade, subjects: subjectNames }),
   ]);
 
-  const setProgress = sets.map((set) => {
+  const setProgress = inChapterOrder(sets, () => student.grade).map((set) => {
     const total = set.questions.length;
     const answered = set.questions.filter((q) => q.submissions.length > 0).length;
     return { ...set, total, answered, complete: total > 0 && answered === total };
   });
 
   // Prefer the set they're partway through; otherwise the first untouched one
-  // in the order teachers arranged.
+  // in chapter order.
   const inProgress = setProgress.filter((s) => s.answered > 0 && !s.complete);
   const nextUp =
     inProgress.sort((a, b) => b.answered / b.total - a.answered / a.total)[0] ??

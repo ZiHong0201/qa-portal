@@ -13,6 +13,7 @@ import { canEditSubject } from "@/lib/subject-access";
 import { formatDue } from "@/lib/deadline";
 import { paperLabel, parseExamPaper } from "@/lib/exam-paper";
 import { SET_KINDS, SET_KIND_LABEL, setKind, type SetKind } from "@/lib/set-kind";
+import { canSwap, inChapterOrder } from "@/lib/set-order";
 import { SetsPhoneList } from "./sets-phone-list";
 import { SubjectAccessNote } from "./subject-access-note";
 
@@ -29,8 +30,9 @@ export type BrowsableSet = {
   questions: { _count: { submissions: number } }[];
 };
 
-// Sets arrive sorted by position (see /admin/sets/page.tsx), the order
-// students see them in, so each folder lists them in that order too.
+// Sets arrive sorted by position (see /admin/sets/page.tsx), the order the
+// staff gave them. Each folder lists them by chapter (lib/set-order), as the
+// students' pages do.
 
 const NO_GRADE = "No grade assigned";
 
@@ -211,8 +213,12 @@ export function SetsBrowser({
     );
   }
 
-  const setsInGrade = setsInSubject.filter((s) =>
-    grade === NO_GRADE ? s.grades.length === 0 : s.grades.some((sg) => sg.grade === grade)
+  const folderGrade = grade === NO_GRADE ? null : grade;
+  const setsInGrade = inChapterOrder(
+    setsInSubject.filter((s) =>
+      grade === NO_GRADE ? s.grades.length === 0 : s.grades.some((sg) => sg.grade === grade)
+    ),
+    () => folderGrade
   );
 
   const kinds = SET_KINDS.map((k) => ({
@@ -251,7 +257,7 @@ export function SetsBrowser({
       {!wide ? (
         <SetsPhoneList
           sets={shown}
-          folderGrade={grade === NO_GRADE ? null : grade}
+          folderGrade={folderGrade}
           kind={kind}
           mixedKinds={kind === null && kinds.length > 1}
           editable={editable}
@@ -259,7 +265,8 @@ export function SetsBrowser({
       ) : (
         <ul className="flex flex-col gap-3">
           {shown.map((set, index) => {
-            const folderGrade = grade === NO_GRADE ? null : grade;
+            const canUp = canSwap(shown[index - 1], set, folderGrade);
+            const canDown = canSwap(set, shown[index + 1], folderGrade);
             const submissionCount = set.questions.reduce((n, q) => n + q._count.submissions, 0);
             const canEdit = canEditSubject(editable, set.subject);
             return (
@@ -273,7 +280,7 @@ export function SetsBrowser({
                           aria-label={`Move ${set.title} up`}
                           title="Move up"
                           className={`rounded px-1.5 text-gray-500 hover:bg-gray-100 hover:text-sky-700 ${
-                            index === 0 ? "invisible" : ""
+                            !canUp ? "invisible" : ""
                           }`}
                         >
                           ↑
@@ -285,7 +292,7 @@ export function SetsBrowser({
                           aria-label={`Move ${set.title} down`}
                           title="Move down"
                           className={`rounded px-1.5 text-gray-500 hover:bg-gray-100 hover:text-sky-700 ${
-                            index === shown.length - 1 ? "invisible" : ""
+                            !canDown ? "invisible" : ""
                           }`}
                         >
                           ↓

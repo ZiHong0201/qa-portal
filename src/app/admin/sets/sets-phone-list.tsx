@@ -13,6 +13,7 @@ import { canEditSubject } from "@/lib/subject-access";
 import { formatDue } from "@/lib/deadline";
 import { paperLabel, parseExamPaper } from "@/lib/exam-paper";
 import { SET_KIND_LABEL, setKind, type SetKind } from "@/lib/set-kind";
+import { canSwap } from "@/lib/set-order";
 import { chapterRuns, setTitleParts, type SetTitleParts } from "@/lib/set-title";
 import type { BrowsableSet } from "./sets-browser";
 
@@ -129,15 +130,16 @@ function ActionSheet({
   set,
   folderGrade,
   kind,
-  isFirst,
-  isLast,
+  canUp,
+  canDown,
   onClose,
 }: {
   set: BrowsableSet;
   folderGrade: string | null;
   kind: SetKind | null;
-  isFirst: boolean;
-  isLast: boolean;
+  /** Whether there is a neighbour in its chapter it can change places with. */
+  canUp: boolean;
+  canDown: boolean;
   onClose: () => void;
 }) {
   const panel = useRef<HTMLDivElement>(null);
@@ -232,14 +234,14 @@ function ActionSheet({
         </div>
 
         {/* The sheet stays open after a move, so a set can go several places. */}
-        {!(isFirst && isLast) && (
+        {(canUp || canDown) && (
           <div className="mb-3 grid grid-cols-2 gap-2">
             {(["up", "down"] as const).map((direction) => (
               <form key={direction} action={moveQuestionSet.bind(null, set.id, folderGrade, direction, kind)}>
-                {(direction === "up" ? isFirst : isLast) ? (
-                  <span className={`${TILE} opacity-40 hover:bg-gray-100`}>
+                {!(direction === "up" ? canUp : canDown) ? (
+                  <span aria-hidden="true" className={`${TILE} opacity-40 hover:bg-gray-100`}>
                     <Icon d={ICON[direction]} className="text-gray-600" />
-                    {direction === "up" ? "Already first" : "Already last"}
+                    {direction === "up" ? "Move up" : "Move down"}
                   </span>
                 ) : (
                   <SubmitButton pendingText="Moving…" className={`${TILE} w-full`}>
@@ -420,8 +422,8 @@ export function SetsPhoneList({
           set={sets[menuIndex]}
           folderGrade={folderGrade}
           kind={kind}
-          isFirst={menuIndex === 0}
-          isLast={menuIndex === sets.length - 1}
+          canUp={canSwap(sets[menuIndex - 1], sets[menuIndex], folderGrade)}
+          canDown={canSwap(sets[menuIndex], sets[menuIndex + 1], folderGrade)}
           onClose={() => {
             setMenuId(null);
             menuButton.current?.focus();
