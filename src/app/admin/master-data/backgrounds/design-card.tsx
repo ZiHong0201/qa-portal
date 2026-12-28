@@ -60,6 +60,7 @@ export function DesignCard({
   const [until, setUntil] = useState(days?.until ?? "");
   const [occasion, setOccasion] = useState(ownName);
   const [pictures, setPictures] = useState<Picture[]>(settings.pictures.map((url) => ({ url })));
+  const [note, setNote] = useState<{ text: string; bad?: boolean } | null>(null);
   // When what is saved changes, the card shows that.
   const saved = JSON.stringify([settings, normal, ownName, days]);
   const [seen, setSeen] = useState(saved);
@@ -71,10 +72,10 @@ export function DesignCard({
     setFrom(days?.from ?? "");
     setUntil(days?.until ?? "");
     setOccasion(ownName);
+    setNote(null);
     setPictures(settings.pictures.map((url) => ({ url })));
   }
   const [cutOut, setCutOut] = useState(true);
-  const [note, setNote] = useState<{ text: string; bad?: boolean } | null>(null);
   const [preparing, setPreparing] = useState(false);
   const picker = useRef<HTMLInputElement>(null);
   const files = useRef<HTMLInputElement>(null);
