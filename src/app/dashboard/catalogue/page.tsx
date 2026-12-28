@@ -6,6 +6,7 @@ import { getUiLang } from "@/lib/i18n.server";
 import { dateLocale } from "@/lib/i18n";
 import { rewardsText } from "@/lib/text/rewards";
 import { shownAtCentre } from "@/lib/centres";
+import { isGiftExchangeOpen } from "@/lib/gift-exchange.server";
 
 export default async function GiftExchangePage() {
   const session = await auth();
@@ -16,7 +17,7 @@ export default async function GiftExchangePage() {
   // The gifts offered at the student's own centre, and those for every centre.
   // The layout has already read the student's nav, so this costs nothing.
   const { centreId } = await getStudentNav(userId);
-  const [balance, items, redemptions] = await Promise.all([
+  const [balance, items, redemptions, open] = await Promise.all([
     getStudentBalance(userId),
     prisma.catalogueItem.findMany({
       where: { isActive: true, ...shownAtCentre(centreId) },
@@ -27,6 +28,7 @@ export default async function GiftExchangePage() {
       orderBy: { createdAt: "desc" },
       include: { catalogueItem: { select: { name: true } } },
     }),
+    isGiftExchangeOpen(centreId),
   ]);
 
   // Rejected exchanges were refunded and do not use up a limit.
@@ -46,8 +48,26 @@ export default async function GiftExchangePage() {
         </span>
       </div>
 
+      {!open && (
+        <section className="mb-5 flex items-center gap-4 rounded-2xl bg-gradient-to-br from-sky-600 to-indigo-700 p-4 text-white shadow-md sm:p-5">
+          <span className="text-4xl sm:text-5xl" aria-hidden="true">
+            🎁
+          </span>
+          <div className="min-w-0">
+            <span className="inline-block rounded-full bg-white/20 px-2.5 py-0.5 text-xs font-semibold">
+              {t.comingSoon}
+            </span>
+            <h2 className="mt-1.5 text-lg leading-snug font-bold">{t.comingSoonTitle}</h2>
+            <p className="mt-0.5 text-sm text-sky-100">
+              {items.length === 0 ? t.comingSoonHelpNoGifts : t.comingSoonHelp}
+            </p>
+          </div>
+        </section>
+      )}
+
       {items.length === 0 ? (
-        <p className="mb-8 text-gray-500">{t.noGifts}</p>
+        // Closed with nothing listed yet: the banner has already said so.
+        open && <p className="mb-8 text-gray-500">{t.noGifts}</p>
       ) : (
         <ul className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
           {items.map((item) => {
@@ -87,12 +107,19 @@ export default async function GiftExchangePage() {
                   )}
                 </p>
                 <div className="mt-auto pt-2">
-                  <RedeemButton
-                    itemId={item.id}
-                    cost={item.cost}
-                    balance={balance.balance}
-                    blocked={outOfStock ? t.outOfStock : atLimit ? t.limitReached : null}
-                  />
+                  {open ? (
+                    <RedeemButton
+                      itemId={item.id}
+                      cost={item.cost}
+                      balance={balance.balance}
+                      blocked={outOfStock ? t.outOfStock : atLimit ? t.limitReached : null}
+                    />
+                  ) : (
+                    // The price to save up for, with nothing to press.
+                    <p className="rounded-md bg-gray-100 px-3 py-1.5 text-center text-sm font-medium text-gray-600">
+                      {t.price(item.cost)}
+                    </p>
+                  )}
                 </div>
               </li>
             );

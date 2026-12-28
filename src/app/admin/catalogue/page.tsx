@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
-import { deleteCatalogueItem, toggleCatalogueItemActive } from "@/lib/actions/catalogue";
+import { deleteCatalogueItem, switchGiftExchange, toggleCatalogueItemActive } from "@/lib/actions/catalogue";
 import { SubmitButton } from "@/components/submit-button";
 import { AddStockForm } from "./add-stock-form";
 import { PendingGifts } from "./pending-gifts";
-import { centreLabel, getCentres } from "@/lib/centres";
+import { centreLabel, centresWithin, getCentres } from "@/lib/centres";
+import { giftExchangeStates } from "@/lib/gift-exchange.server";
 import {
   canManageCentreKept,
   centreKeptWithin,
@@ -75,6 +76,14 @@ export default async function AdminGiftExchangePage() {
     getCentres(),
   ]);
 
+  // The centres whose exchange this admin opens and closes. The students with
+  // no centre yet are the super admin's, and get a row of their own.
+  const switches: { id: string | null; name: string }[] = [
+    ...centresWithin(centres, visible),
+    ...(visible === null ? [{ id: null, name: centres.length > 0 ? "Students with no centre" : "All students" }] : []),
+  ];
+  const openStates = await giftExchangeStates(switches.map((s) => s.id));
+
   // By centre, then grade, then name - the order the gifts are handed out in:
   // each centre's are taken there.
   const pendingRows = pending
@@ -104,6 +113,42 @@ export default async function AdminGiftExchangePage() {
           + New gift
         </Link>
       </div>
+
+      {switches.length > 0 && (
+        <section className="mb-6 rounded-lg border border-gray-200 bg-white p-4">
+          <h2 className="font-medium">&ldquo;Coming soon&rdquo; banner</h2>
+          <p className="text-sm text-gray-600">
+            While it is on, students see the banner and the gifts but cannot exchange. Turn it off to open the gift
+            exchange. Gifts already exchanged are not affected.
+          </p>
+          <ul className="mt-3 divide-y divide-gray-100 border-t border-gray-100">
+            {switches.map((s, i) => {
+              const open = openStates[i];
+              return (
+                <li key={s.id ?? "none"} className="flex items-center justify-between gap-3 py-3 last:pb-0">
+                  <div className="min-w-0">
+                    <p className="font-medium">{s.name}</p>
+                    <p className={`text-sm ${open ? "text-emerald-700" : "text-amber-700"}`}>
+                      {open ? "Off · exchange is open" : "On · exchange is closed"}
+                    </p>
+                  </div>
+                  <form action={switchGiftExchange.bind(null, s.id, !open)} className="shrink-0">
+                    <SubmitButton
+                      pendingText="Switching…"
+                      aria-label={`Turn banner ${open ? "on" : "off"} for ${s.name}`}
+                      className={`rounded-md px-4 py-2 text-sm font-medium text-white ${
+                        open ? "bg-amber-700 hover:bg-amber-800" : "bg-emerald-600 hover:bg-emerald-700"
+                      }`}
+                    >
+                      {open ? "Turn banner on" : "Turn banner off"}
+                    </SubmitButton>
+                  </form>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
 
       <PendingGifts
         pending={pendingRows}

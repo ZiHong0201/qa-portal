@@ -15,7 +15,7 @@ import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { isSuspended, suspendedError } from "@/lib/suspension";
 import { saveCatalogueImage, deleteCatalogueImage } from "@/lib/uploads";
-import { exchangeGift, rejectExchange } from "@/lib/gift-exchange.server";
+import { exchangeGift, rejectExchange, setGiftExchangeOpen } from "@/lib/gift-exchange.server";
 import { getUiLang } from "@/lib/i18n.server";
 import { rewardsText } from "@/lib/text/rewards";
 import type { FormState } from "./auth";
@@ -197,6 +197,34 @@ export async function deleteCatalogueItem(itemId: string) {
   await deleteCatalogueImage(item.imageUrl);
   await logActivity(session, "gift.delete", `Deleted gift "${item.name}"`, itemId);
   revalidatePath("/admin/catalogue");
+}
+
+/**
+ * Opens the gift exchange for one centre's students, or puts the "Coming soon"
+ * banner back over it. Null is the students with no centre yet, who, like
+ * whatever goes to every centre, are the super admin's alone. Exchanges already
+ * made are untouched either way: they stay on the list to deliver or reject.
+ */
+export async function switchGiftExchange(centreId: string | null, open: boolean): Promise<void> {
+  const session = await requireAdmin();
+  if (!canManageCentreKept(await visibleCentreIds(session), centreId === null ? [] : [centreId])) {
+    throw new Error("Forbidden");
+  }
+  const centre =
+    centreId === null ? null : await prisma.centre.findUnique({ where: { id: centreId }, select: { name: true } });
+  if (centreId !== null && !centre) throw new Error("That centre no longer exists.");
+
+  await setGiftExchangeOpen(centreId, open === true);
+  await logActivity(
+    session,
+    "gift.update",
+    `${open === true ? "Opened the gift exchange" : "Turned on the gift exchange's Coming soon banner"} for ${
+      centre?.name ?? "students with no centre"
+    }`,
+    centreId
+  );
+  revalidatePath("/admin/catalogue");
+  revalidatePath("/dashboard/catalogue");
 }
 
 export type RedeemState = { error?: string; success?: string };
