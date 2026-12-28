@@ -17,9 +17,10 @@ import {
   needsPhoto,
   needsText,
 } from "@/lib/answer-photos";
-import { photoDeleteAfter } from "@/lib/answer-photos.server";
+import { type Mark, markLabel, saveFirstMark } from "@/lib/marking.server";
 import type { FormState } from "./auth";
 import { logActivity } from "@/lib/activity.server";
+import type { AutoNote } from "@/lib/auto-mark";
 import type { Session } from "next-auth";
 
 /**
@@ -218,9 +219,6 @@ export async function deleteDraftAnswerPhoto(url: string): Promise<void> {
 
 const MAX_TEACHER_COMMENT = 1000;
 
-/** A verdict on a written answer, as a marking form sends it. */
-type Mark = { decision: "APPROVED" | "REJECTED"; points: number; comment: string | null };
-
 /**
  * The verdict, marks and comment a marking form sent, with the marks clamped
  * to what the question is worth. A rejected answer is worth nothing, whatever
@@ -238,11 +236,6 @@ function readMark(formData: FormData, maxPoints: number): Mark | null {
   const comment =
     String(formData.get("comment") ?? "").trim().slice(0, MAX_TEACHER_COMMENT) || null;
   return { decision, points, comment };
-}
-
-/** "3/4" or "wrong (0/4)", for the activity log and the marking page. */
-function markLabel(decision: string, points: number, max: number): string {
-  return decision === "APPROVED" ? `${points}/${max}` : `wrong (0/${max})`;
 }
 
 /** What a marking action reports back to the marking page. */
@@ -305,31 +298,7 @@ export async function reviewSubmission(
   const mark = readMark(formData, max);
   if (!mark) return { ok: false, error: "Choose Approve or Reject." };
 
-  const markedAt = new Date();
-  // Updates only while the answer is still pending, so of two marks racing
-  // the second finds nothing to change instead of overwriting the first.
-  const [updated] = await prisma.$transaction([
-    prisma.submission.updateMany({
-      where: { id: submission.id, status: "PENDING" },
-      data: {
-        status: mark.decision,
-        pointsAwarded: mark.points,
-        reviewedAt: markedAt,
-        reviewerId: session.user.id,
-        teacherComment: mark.comment,
-        // Shows the student a "marked" badge until they open their marks.
-        markUnseen: true,
-      },
-    }),
-    // Photos of the working are kept for a month after marking, so the
-    // student can look back at them with their marks, then deleted by the
-    // daily cron (lib/answer-photos.server).
-    prisma.submissionPhoto.updateMany({
-      where: { submissionId: submission.id },
-      data: { deleteAfter: photoDeleteAfter(markedAt) },
-    }),
-  ]);
-  if (updated.count === 0) return { ok: false, error: ALREADY_MARKED };
+  if (!(await saveFirstMark(submission, mark, session.user.id))) return { ok: false, error: ALREADY_MARKED };
 
   const label = markLabel(mark.decision, mark.points, max);
   await logActivity(
@@ -338,12 +307,6 @@ export async function reviewSubmission(
     `Marked ${submission.student.name}'s answer in "${submission.question.questionSet.title}" ${mark.decision === "APPROVED" ? `(${label})` : label}`,
     submission.studentId
   );
-
-  // An approved answer grows the pet on the day it is marked, which is the
-  // day the student learns it counted.
-  if (mark.decision === "APPROVED") {
-    after(() => recordCorrectAnswer(submission.studentId));
-  }
 
   revalidateMarks();
   return {
@@ -399,6 +362,8 @@ export async function remarkSubmission(
       reviewedAt: new Date(),
       reviewerId: session.user.id,
       teacherComment: mark.comment,
+      // The teacher's mark now, whoever gave the first one.
+      autoMarked: false,
       // The student is told again, so they see the corrected mark rather
       // than remembering the wrong one.
       markUnseen: true,
@@ -459,6 +424,10 @@ export async function undoReview(submissionId: string): Promise<MarkResult> {
         reviewerId: null,
         teacherComment: null,
         markUnseen: false,
+        autoMarked: false,
+        // A mark of Claude's that a teacher undid is theirs to give, not
+        // something for the button to mark the same way again.
+        ...(submission.autoMarked ? { autoNote: JSON.stringify({ why: "You undid Claude's mark." } satisfies AutoNote) } : {}),
       },
     }),
     // Back to waiting for a mark, so the working is kept until it gets one.

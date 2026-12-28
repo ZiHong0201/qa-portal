@@ -37,6 +37,7 @@ export default async function MarkedAnswersPage() {
       pointsAwarded: true,
       answerText: true,
       teacherComment: true,
+      autoMarked: true,
       reviewedAt: true,
       markUnseen: true,
       _count: { select: { photos: true } },
@@ -110,10 +111,12 @@ export default async function MarkedAnswersPage() {
 
               {s.teacherComment && (
                 <div className="mt-3 rounded-md border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
-                  <p className="mb-0.5 text-xs font-semibold text-amber-800">{t.teacherComment}</p>
+                  <p className="mb-0.5 text-xs font-semibold text-amber-800">{s.autoMarked ? t.comment : t.teacherComment}</p>
                   <p className="whitespace-pre-wrap">{s.teacherComment}</p>
                 </div>
               )}
+
+              {s.autoMarked && <p className="mt-2 text-xs text-gray-500">{t.byAi}</p>}
 
               <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-gray-500">
                 <span>

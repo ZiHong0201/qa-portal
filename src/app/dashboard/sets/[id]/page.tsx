@@ -83,6 +83,7 @@ export default async function StudentSetPage({
             secondsTaken: submission.secondsTaken,
             photos: submission.photos.map((p) => p.url),
             teacherComment: submission.teacherComment,
+            byAi: submission.autoMarked,
           }
         : null,
       correctAnswerText: submission ? (q.choices.find((c) => c.isCorrect)?.text ?? null) : null,

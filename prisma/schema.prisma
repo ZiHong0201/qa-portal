@@ -741,6 +741,15 @@ model Submission {
   // bar and home page, so they learn their work came back without a message.
   markUnseen Boolean @default(false)
 
+  // Marking by Claude, from the button on the marking page (lib/auto-mark).
+  // autoCheckedAt: when it took this answer, so none is paid for twice.
+  // autoMarked: the mark is Claude's; cleared once a teacher changes it.
+  // autoNote: for an answer it left to the teacher, why, and the mark and
+  // comment it would suggest (JSON, AutoNote in lib/auto-mark).
+  autoCheckedAt DateTime?
+  autoMarked    Boolean   @default(false)
+  autoNote      String?
+
   // Photos of the student's working, for a PHOTO or BOTH question.
   photos SubmissionPhoto[]
 

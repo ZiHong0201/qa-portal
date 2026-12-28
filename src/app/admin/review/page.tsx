@@ -2,8 +2,16 @@ import { prisma } from "@/lib/prisma";
 import { currentVisibleCentreIds, studentsIn } from "@/lib/permissions";
 import { classKey, classLabel, classSubmissionWhere, reviewClasses } from "./classes.server";
 import { CHECK_IN_TIME_ZONE } from "@/lib/check-in";
-import { MarkingToasts, MarkForm, RemarkForm } from "./marking";
+import { ClaudeMarkButton, MarkingToasts, MarkForm, RemarkForm } from "./marking";
+import { auth } from "@/auth";
+import { parseAutoNote } from "@/lib/auto-mark";
+import { notYetChecked } from "@/lib/auto-mark.server";
+import { isSuperAdmin } from "@/lib/permissions";
+import { Prisma } from "@/generated/prisma/client";
 import Link from "next/link";
+
+/** Marking with Claude runs from this page, a few answers to a request. */
+export const maxDuration = 300;
 
 /**
  * Answers shown at once. A page of 20 reads ~20 rows through the
@@ -19,6 +27,22 @@ const PAGE_SIZE = 20;
  */
 const RECENT_COUNT = 15;
 const RECENT_DAYS = 7;
+/** Claude's own marks have a longer list: a teacher has not seen those yet. */
+const CLAUDE_COUNT = 100;
+
+const recentMark = {
+  id: true,
+  status: true,
+  pointsAwarded: true,
+  teacherComment: true,
+  reviewedAt: true,
+  answerText: true,
+  reviewer: { select: { name: true } },
+  student: { select: { name: true } },
+  question: { select: { body: true, partLabel: true, points: true, explanation: true } },
+  _count: { select: { photos: true } },
+} satisfies Prisma.SubmissionSelect;
+type RecentMark = Prisma.SubmissionGetPayload<{ select: typeof recentMark }>;
 
 function recentSince(): Date {
   return new Date(Date.now() - RECENT_DAYS * 86_400_000);
@@ -71,32 +95,31 @@ export default async function ReviewPage({
     return qs ? `/admin/review?${qs}` : "/admin/review";
   };
 
-  const [recent, rows] = await Promise.all([
+  // AND, not a spread: the class filter has its own `student` part, which
+  // would otherwise replace the visibility one.
+  const mine: Prisma.SubmissionWhereInput = { AND: [{ student: visible }, inClass] };
+  const recently = (autoMarked: boolean | undefined, take: number) =>
     prisma.submission.findMany({
       // Newest marks first, through the reviewedAt index, so only a handful of
       // rows are read. Only written answers ever get a reviewedAt.
       where: {
         reviewedAt: { gte: recentSince() },
         status: { in: ["APPROVED", "REJECTED"] },
-        // AND, not a spread: the class filter has its own `student` part,
-        // which would otherwise replace the visibility one.
-        AND: [{ student: visible }, inClass],
+        autoMarked,
+        AND: [mine],
       },
-      select: {
-        id: true,
-        status: true,
-        pointsAwarded: true,
-        teacherComment: true,
-        reviewedAt: true,
-        answerText: true,
-        reviewer: { select: { name: true } },
-        student: { select: { name: true } },
-        question: { select: { body: true, partLabel: true, points: true } },
-        _count: { select: { photos: true } },
-      },
+      select: recentMark,
       orderBy: { reviewedAt: "desc" },
-      take: RECENT_COUNT,
-    }),
+      take,
+    });
+  // Marking with Claude is the super admin's alone, notes and list included.
+  // Other staff see its marks among the recent ones, like any other.
+  const canAskClaude = await isSuperAdmin(await auth());
+
+  const [recent, byClaude, forClaude, rows] = await Promise.all([
+    recently(canAskClaude ? false : undefined, RECENT_COUNT),
+    canAskClaude ? recently(true, CLAUDE_COUNT) : [],
+    canAskClaude ? prisma.submission.count({ where: { AND: [mine, notYetChecked()] } }) : 0,
     prisma.submission.findMany({
       where: { status: "PENDING", AND: [{ student: visible }, inClass] },
       include: {
@@ -195,6 +218,10 @@ export default async function ReviewPage({
           That class has nothing left to mark.
         </p>
       )}
+      {/* Keyed by class, so a finished run's note does not follow to another. */}
+      {canAskClaude && (
+        <ClaudeMarkButton key={chosen?.key ?? "all"} classKey={chosen?.key ?? null} waiting={forClaude} />
+      )}
       {pending.length === 0 && (
         <p className="text-gray-500">
           {page > 1
@@ -215,7 +242,9 @@ export default async function ReviewPage({
         </span>
       </h2>
       <ul className="flex flex-col gap-4">
-        {g.items.map((s) => (
+        {g.items.map((s) => {
+          const note = canAskClaude ? parseAutoNote(s.autoNote) : null;
+          return (
           <li key={s.id} className="rounded-lg border border-gray-200 bg-white p-4">
             <p className="text-sm text-gray-500">
               {/* Only the last line of the body: a reading-comprehension
@@ -293,11 +322,29 @@ export default async function ReviewPage({
                 <span className="font-medium">Scheme:</span> {schemeNote(s.question.explanation)}
               </p>
             )}
-            <MarkForm submissionId={s.id} maxPoints={s.question.points} />
+            {note && (
+              <p className="mb-3 rounded-md border border-violet-200 bg-violet-50 px-3 py-2 text-sm text-violet-950">
+                <span className="font-medium">Claude left this for you:</span> {note.why}
+                {note.points !== undefined && (
+                  <span className="mt-0.5 block text-violet-800">
+                    It would give {note.points}/{s.question.points}. That is filled in below, so change it if you disagree.
+                  </span>
+                )}
+              </p>
+            )}
+            <MarkForm
+              // Starts again from Claude's suggestion when one arrives.
+              key={s.autoNote ?? ""}
+              submissionId={s.id}
+              maxPoints={s.question.points}
+              points={note?.points}
+              comment={note?.comment}
+            />
             </div>
             </div>
           </li>
-        ))}
+          );
+        })}
       </ul>
       </section>
       ))}
@@ -322,6 +369,17 @@ export default async function ReviewPage({
           verdict, marks or comment, or send the answer back to be marked
           again. The student's points follow, since every total is summed
           from the answers when it is shown. */}
+      {byClaude.length > 0 && (
+        <section className="mt-10">
+          <h2 className="mb-1 text-lg font-semibold">Marked by Claude</h2>
+          <p className="mb-4 text-sm text-gray-500">
+            {byClaude.length === CLAUDE_COUNT ? `The last ${CLAUDE_COUNT} marks` : "Every mark"} it gave in the past{" "}
+            {RECENT_DAYS} days. Open one to check it. If you change it, the student&apos;s points are
+            corrected and they are told.
+          </p>
+          <MarkList marks={byClaude} />
+        </section>
+      )}
       {recent.length > 0 && (
         <section className="mt-10">
           <h2 className="mb-1 text-lg font-semibold">Recently marked</h2>
@@ -329,62 +387,74 @@ export default async function ReviewPage({
             The last {RECENT_COUNT} marks from the past {RECENT_DAYS} days. Open one to change it;
             the student&apos;s points are corrected and they are told the mark changed.
           </p>
-          <ul className="flex flex-col gap-2">
-            {recent.map((r) => (
-              <li key={r.id} className="rounded-lg border border-gray-200 bg-white px-4 py-2.5">
-                <details>
-                  <summary className="cursor-pointer text-sm">
-                    <span
-                      className={`font-semibold ${
-                        r.status === "APPROVED" ? "text-green-700" : "text-red-700"
-                      }`}
-                    >
-                      {r.status === "APPROVED"
-                        ? `${r.pointsAwarded}/${r.question.points}`
-                        : `Wrong (0/${r.question.points})`}
-                    </span>{" "}
-                    · {r.student.name} ·{" "}
-                    {r.question.partLabel && (
-                      <span className="font-semibold text-gray-700">{r.question.partLabel} </span>
-                    )}
-                    <span className="text-gray-600">&ldquo;{stemOf(r.question.body, 80)}&rdquo;</span>
-                    <span className="text-gray-400">
-                      {" "}
-                      · {r.reviewer?.name ?? "staff"},{" "}
-                      {r.reviewedAt!.toLocaleString("en-GB", {
-                        day: "numeric",
-                        month: "short",
-                        hour: "2-digit",
-                        minute: "2-digit",
-                        timeZone: CHECK_IN_TIME_ZONE,
-                      })}
-                    </span>
-                  </summary>
-                  {r.answerText && (
-                    <p className="mt-2 whitespace-pre-wrap rounded-md bg-gray-50 p-3 text-sm">
-                      {r.answerText}
-                    </p>
-                  )}
-                  {r._count.photos > 0 && (
-                    <p className="mt-2 text-xs text-gray-500">
-                      {r._count.photos} photo{r._count.photos === 1 ? "" : "s"} of working -
-                      undo the mark to see them in the pending list.
-                    </p>
-                  )}
-                  <RemarkForm
-                    submissionId={r.id}
-                    maxPoints={r.question.points}
-                    // A rejected answer turned right usually deserves full
-                    // marks, not the 0 it was given.
-                    points={r.status === "APPROVED" ? r.pointsAwarded : r.question.points}
-                    comment={r.teacherComment}
-                  />
-                </details>
-              </li>
-            ))}
-          </ul>
+          <MarkList marks={recent} />
         </section>
       )}
     </MarkingToasts>
+  );
+}
+
+/** Marks already given, each opening to the answer and a form to change it. */
+function MarkList({ marks }: { marks: RecentMark[] }) {
+  return (
+    <ul className="flex flex-col gap-2">
+      {marks.map((r) => (
+        <li key={r.id} className="rounded-lg border border-gray-200 bg-white px-4 py-2.5">
+          <details>
+            <summary className="cursor-pointer text-sm">
+              <span
+                className={`font-semibold ${
+                  r.status === "APPROVED" ? "text-green-700" : "text-red-700"
+                }`}
+              >
+                {r.status === "APPROVED"
+                  ? `${r.pointsAwarded}/${r.question.points}`
+                  : `Wrong (0/${r.question.points})`}
+              </span>{" "}
+              · {r.student.name} ·{" "}
+              {r.question.partLabel && (
+                <span className="font-semibold text-gray-700">{r.question.partLabel} </span>
+              )}
+              <span className="text-gray-600">&ldquo;{stemOf(r.question.body, 80)}&rdquo;</span>
+              <span className="text-gray-400">
+                {" "}
+                · {r.reviewer?.name ?? "staff"},{" "}
+                {r.reviewedAt!.toLocaleString("en-GB", {
+                  day: "numeric",
+                  month: "short",
+                  hour: "2-digit",
+                  minute: "2-digit",
+                  timeZone: CHECK_IN_TIME_ZONE,
+                })}
+              </span>
+            </summary>
+            {r.answerText && (
+              <p className="mt-2 whitespace-pre-wrap rounded-md bg-gray-50 p-3 text-sm">
+                {r.answerText}
+              </p>
+            )}
+            {r.question.explanation && (
+              <p className="mt-2 whitespace-pre-wrap rounded-md border border-sky-100 bg-sky-50 px-3 py-2 text-sm text-sky-900">
+                <span className="font-medium">Scheme:</span> {schemeNote(r.question.explanation)}
+              </p>
+            )}
+            {r._count.photos > 0 && (
+              <p className="mt-2 text-xs text-gray-500">
+                {r._count.photos} photo{r._count.photos === 1 ? "" : "s"} of working -
+                undo the mark to see them in the pending list.
+              </p>
+            )}
+            <RemarkForm
+              submissionId={r.id}
+              maxPoints={r.question.points}
+              // A rejected answer turned right usually deserves full
+              // marks, not the 0 it was given.
+              points={r.status === "APPROVED" ? r.pointsAwarded : r.question.points}
+              comment={r.teacherComment}
+            />
+          </details>
+        </li>
+      ))}
+    </ul>
   );
 }

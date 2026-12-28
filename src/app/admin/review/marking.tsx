@@ -7,6 +7,7 @@ import {
   undoReview,
   type MarkResult,
 } from "@/lib/actions/submissions";
+import { markWithClaude } from "@/lib/actions/auto-mark";
 import { SubmitButton } from "@/components/submit-button";
 
 /** How long the Undo stays offered after a mark. */
@@ -149,14 +150,25 @@ function MarkFields({
 }
 
 /** Marks a pending answer, then offers to undo it for a few seconds. */
-export function MarkForm({ submissionId, maxPoints }: { submissionId: string; maxPoints: number }) {
+export function MarkForm({
+  submissionId,
+  maxPoints,
+  points,
+  comment,
+}: {
+  submissionId: string;
+  maxPoints: number;
+  /** What Claude would give, for an answer it left to the teacher. */
+  points?: number;
+  comment?: string;
+}) {
   const show = useContext(ToastContext);
   return (
     <form
       action={async (formData) => show(await reviewSubmission(submissionId, formData), true)}
       className="flex flex-col gap-2"
     >
-      <MarkFields maxPoints={maxPoints} points={maxPoints} />
+      <MarkFields maxPoints={maxPoints} points={points ?? maxPoints} comment={comment} />
     </form>
   );
 }
@@ -194,6 +206,78 @@ export function RemarkForm({
       >
         {undoing ? "Sending back…" : "Undo this mark (back to pending)"}
       </button>
+    </div>
+  );
+}
+
+const answers = (n: number) => `${n} answer${n === 1 ? "" : "s"}`;
+
+/**
+ * Has Claude mark the waiting answers it is sure of, a few at a time until
+ * none are left, and leave the rest here for the teacher. Works while the
+ * page is open; whatever was marked before it was closed stays marked.
+ */
+export function ClaudeMarkButton({ classKey, waiting }: { classKey: string | null; waiting: number }) {
+  const [run, setRun] = useState<{ marked: number; left: number; cost: number; going: boolean; error?: string } | null>(null);
+  const stop = useRef(false);
+
+  async function start() {
+    stop.current = false;
+    const sum = { marked: 0, left: 0, cost: 0 };
+    setRun({ ...sum, going: true });
+    let error: string | undefined;
+    for (;;) {
+      let r;
+      try {
+        r = await markWithClaude(classKey);
+      } catch {
+        error = "The connection dropped. Press the button again to carry on.";
+        break;
+      }
+      sum.marked += r.marked;
+      sum.left += r.left;
+      sum.cost += r.cost;
+      error = r.error;
+      // Nothing moved: another tab has the last few, or none are left.
+      if (error || stop.current || r.remaining === 0 || r.marked + r.left === 0) break;
+      setRun({ ...sum, going: true });
+    }
+    setRun({ ...sum, going: false, error });
+  }
+
+  const going = run?.going ?? false;
+  if (waiting === 0 && !run) return null;
+  return (
+    <div className="mb-6 rounded-lg border border-violet-200 bg-violet-50 p-4">
+      {(going || waiting > 0) && (
+        <div className="flex flex-wrap items-center gap-3">
+          <button
+            type="button"
+            onClick={start}
+            disabled={going}
+            className="min-h-11 rounded-md bg-violet-700 px-4 py-2 text-sm font-semibold text-white hover:bg-violet-800 disabled:cursor-not-allowed disabled:opacity-50"
+          >
+            {going ? "Claude is marking…" : `Ask Claude to mark ${answers(waiting)}`}
+          </button>
+          {going && (
+            <button
+              type="button"
+              onClick={() => (stop.current = true)}
+              className="min-h-11 rounded-md border border-violet-300 bg-white px-4 py-2 text-sm text-violet-900 hover:bg-violet-100"
+            >
+              Stop
+            </button>
+          )}
+        </div>
+      )}
+      <p role="status" aria-live="polite" className="text-sm text-violet-950 not-first:mt-2">
+        {!run
+          ? "Each answer is checked twice. Students see their marks at once, and anything Claude is not sure of stays here for you."
+          : `${going ? "Keep this page open. So far: " : ""}${answers(run.marked)} marked, ${run.left} left for you.${
+              run.cost > 0 ? ` Used about US$${run.cost.toFixed(2)} of API credits.` : ""
+            }`}
+      </p>
+      {run?.error && <p className="mt-1 text-sm font-medium text-red-700">{run.error}</p>}
     </div>
   );
 }
