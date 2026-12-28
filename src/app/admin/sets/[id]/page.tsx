@@ -12,7 +12,29 @@ import { ExplanationEditor } from "./explanation-editor";
 import { BetaBadge } from "@/components/beta-badge";
 import { paperLabel, parseExamPaper } from "@/lib/exam-paper";
 import { SubmitButton } from "@/components/submit-button";
+import { setTitleParts } from "@/lib/set-title";
 import { ChoiceText, QuestionText } from "@/components/question-text";
+
+function ActivePill({ isActive, className }: { isActive: boolean; className: string }) {
+  return (
+    <span
+      className={`rounded-full px-2 py-1 text-xs font-medium ${
+        isActive ? "bg-green-100 text-green-700" : "bg-gray-100 text-gray-500"
+      } ${className}`}
+    >
+      {isActive ? "Active" : "Inactive"}
+    </span>
+  );
+}
+
+const ACTION = "flex items-center justify-center rounded-md px-2 py-2.5 md:inline-block md:px-4 md:py-2";
+// One question's buttons: a row of their own under it on a phone, beside it
+// from md up.
+const QUESTION_ACTIONS =
+  "flex shrink-0 items-center gap-2 text-sm max-md:w-full max-md:border-t max-md:border-gray-100 max-md:pt-3";
+const QUESTION_ACTION = "max-md:block max-md:w-full max-md:rounded-lg max-md:py-2.5 max-md:text-center max-md:font-medium";
+const PLAIN_ACTION = `${QUESTION_ACTION} text-blue-600 hover:underline max-md:bg-gray-100 max-md:text-gray-900`;
+const RED_ACTION = `${QUESTION_ACTION} text-red-600 hover:underline max-md:bg-red-50`;
 
 export default async function AdminSetDetailPage({
   params,
@@ -42,6 +64,7 @@ export default async function AdminSetDetailPage({
   ]);
   if (!set) notFound();
   const canEdit = canEditSubject(editable, set.subject);
+  const parts = setTitleParts(set.title);
 
   const totalMarks = set.questions.reduce((sum, q) => sum + q.points, 0);
   // Whether each structured question's parts have answers, which decides
@@ -55,53 +78,82 @@ export default async function AdminSetDetailPage({
     <div>
       <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <Link href="/admin/sets" className="text-sm text-blue-600 hover:underline">
+          <Link
+            href="/admin/sets"
+            className="inline-block py-1.5 text-sm text-blue-600 hover:underline md:inline md:py-0"
+          >
             &larr; All sets
           </Link>
-          <h1 className="mt-1 text-2xl font-bold">{set.title}</h1>
+          <h1 className="mt-1 text-xl leading-snug font-bold break-words md:text-2xl md:leading-8">
+            {parts ? (
+              <>
+                {/* The same words in both; a phone sets the start on a line of its own. */}
+                <span className="block text-sm font-medium text-sky-700 md:hidden">
+                  {parts.course && `${parts.course} · `}
+                  {parts.chapter}
+                </span>
+                <span className="md:hidden">
+                  {parts.topic}, {parts.name}
+                </span>
+                <span className="hidden md:inline">{set.title}</span>
+              </>
+            ) : (
+              set.title
+            )}
+          </h1>
         </div>
-        <div className="flex flex-wrap justify-end gap-2">
+        {/* Two even columns on a phone, the two most used first. */}
+        <div
+          className={`w-full gap-2 text-center text-sm font-medium md:flex md:w-auto md:flex-wrap md:justify-end md:text-base md:font-normal ${
+            canEdit ? "grid grid-cols-2" : "flex"
+          }`}
+        >
           <Link
             href={`/admin/sets/${set.id}/results`}
-            className="rounded-md border border-sky-300 px-4 py-2 text-sky-700 hover:bg-sky-50"
+            className={`${ACTION} border border-sky-300 text-sky-700 hover:bg-sky-50 ${canEdit ? "order-3 md:order-none" : ""}`}
           >
             Results
           </Link>
           {canEdit && (
           <>
-            <form action={toggleQuestionSetReleased.bind(null, set.id, !set.isReleased)}>
+            <form
+              action={toggleQuestionSetReleased.bind(null, set.id, !set.isReleased)}
+              className="order-1 md:order-none"
+            >
               <SubmitButton
                 pendingText="..."
-                className={
+                className={`${ACTION} w-full ${
                   set.isReleased
-                    ? "rounded-md border border-gray-300 px-4 py-2 hover:bg-gray-50"
-                    : "rounded-md bg-amber-500 px-4 py-2 text-white hover:bg-amber-600"
-                }
+                    ? "border border-gray-300 hover:bg-gray-50"
+                    : "bg-amber-500 text-white hover:bg-amber-600"
+                }`}
               >
                 {set.isReleased ? "Unrelease" : "Release to students"}
               </SubmitButton>
             </form>
             <Link
               href={`/admin/sets/${set.id}/edit`}
-              className="rounded-md border border-gray-300 px-4 py-2 hover:bg-gray-50"
+              className={`${ACTION} order-4 border border-gray-300 hover:bg-gray-50 md:order-none`}
             >
               Edit set
             </Link>
             <Link
               href={`/admin/sets/${set.id}/import`}
-              className="rounded-md border border-gray-300 px-4 py-2 hover:bg-gray-50"
+              className={`${ACTION} order-6 border border-gray-300 hover:bg-gray-50 md:order-none`}
             >
-              Import from exam paper
+              Import <span className="hidden md:inline">from </span>exam paper
             </Link>
             <Link
               href={`/admin/sets/${set.id}/structured/new`}
-              className="rounded-md border border-sky-300 px-4 py-2 text-sky-700 hover:bg-sky-50"
+              className={`${ACTION} order-5 border border-sky-300 text-sky-700 hover:bg-sky-50 md:order-none`}
+              aria-label="Add a structured question"
             >
-              + Structured question <BetaBadge className="ml-1" />
+              + Structured <span className="hidden md:inline">question </span>
+              <BetaBadge className="ml-1" />
             </Link>
             <Link
               href={`/admin/sets/${set.id}/questions/new`}
-              className="rounded-md bg-sky-600 px-4 py-2 text-white hover:bg-sky-700"
+              className={`${ACTION} order-2 bg-sky-600 text-white hover:bg-sky-700 md:order-none`}
             >
               + Add question
             </Link>
@@ -158,14 +210,14 @@ export default async function AdminSetDetailPage({
           {q.stem && q.stemId !== set.questions[i - 1]?.stemId && (
             // The shared top of a structured question, above its first part.
             <li className="-mb-2 rounded-t-lg border border-b-0 border-sky-200 bg-sky-50 p-4">
-              <div className="flex items-start justify-between gap-4">
-                <div className="flex gap-3">
+              <div className="flex items-start justify-between gap-4 max-md:flex-col">
+                <div className="flex min-w-0 gap-3 max-md:flex-col">
                   {q.stem.diagramUrl && (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img
                       src={q.stem.diagramUrl}
                       alt=""
-                      className="h-24 w-auto max-w-48 shrink-0 rounded-md border border-sky-200 bg-white object-contain"
+                      className="h-24 w-auto max-w-48 shrink-0 rounded-md border border-sky-200 bg-white object-contain max-md:self-start"
                     />
                   )}
                   <div>
@@ -180,16 +232,16 @@ export default async function AdminSetDetailPage({
                   </div>
                 </div>
                 {canEdit && (
-                  <div className="flex shrink-0 items-center gap-2 text-sm">
+                  <div className={`${QUESTION_ACTIONS} max-md:border-sky-200`}>
                     <Link
                       href={`/admin/sets/${set.id}/structured/${q.stemId}/edit`}
-                      className="text-blue-600 hover:underline"
+                      className={`${PLAIN_ACTION} max-md:flex-1 max-md:bg-white`}
                     >
                       Edit parts
                     </Link>
                     {!stemAnswered.get(q.stemId!) && (
-                      <form action={deleteStructuredQuestion.bind(null, q.stemId!)}>
-                        <SubmitButton pendingText="Deleting…" className="text-red-600 hover:underline">
+                      <form action={deleteStructuredQuestion.bind(null, q.stemId!)} className="max-md:flex-1">
+                        <SubmitButton pendingText="Deleting…" className={RED_ACTION}>
                           Delete all
                         </SubmitButton>
                       </form>
@@ -201,24 +253,27 @@ export default async function AdminSetDetailPage({
           )}
           <li
             className={`rounded-lg border bg-white p-4 ${
-              q.stemId ? "ml-6 border-sky-200" : "border-gray-200"
+              q.stemId ? "ml-3 border-sky-200 md:ml-6" : "border-gray-200"
             }`}
           >
-            <div className="flex items-start justify-between gap-4">
-              <div className="flex gap-3">
+            <div className="flex items-start justify-between gap-4 max-md:flex-col max-md:gap-3">
+              <div className="flex min-w-0 gap-3 max-md:w-full max-md:flex-col">
                 {q.diagramUrl && (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
                     src={q.diagramUrl}
                     alt=""
-                    className="h-16 w-auto max-w-32 shrink-0 rounded-md border border-gray-200 object-contain"
+                    className="h-16 w-auto max-w-32 shrink-0 rounded-md border border-gray-200 object-contain max-md:h-28 max-md:max-w-full max-md:self-start"
                   />
                 )}
-                <div>
-                  <p className="text-xs font-medium text-gray-400">
-                    Question {i + 1}
-                    {q.stemId && <> · part {q.partLabel || "—"}</>}
-                  </p>
+                <div className="min-w-0">
+                  <div className="flex items-center justify-between gap-2">
+                    <p className="text-xs font-medium text-gray-400">
+                      Question {i + 1}
+                      {q.stemId && <> · part {q.partLabel || "—"}</>}
+                    </p>
+                    <ActivePill isActive={q.isActive} className="md:hidden" />
+                  </div>
                   <QuestionText text={q.body} className="font-medium" tableClassName="text-sm" />
                   <p className="text-sm text-gray-500">
                     {q.points} marks · {q._count.submissions} submission
@@ -247,32 +302,26 @@ export default async function AdminSetDetailPage({
                   )}
                 </div>
               </div>
-              <div className="flex shrink-0 items-center gap-2 text-sm">
-                <span
-                  className={`rounded-full px-2 py-1 text-xs font-medium ${
-                    q.isActive ? "bg-green-100 text-green-700" : "bg-gray-100 text-gray-500"
-                  }`}
-                >
-                  {q.isActive ? "Active" : "Inactive"}
-                </span>
+              <div className={`${QUESTION_ACTIONS} ${canEdit ? "" : "max-md:hidden"}`}>
+                <ActivePill isActive={q.isActive} className="max-md:hidden" />
                 {canEdit && (
                   <>
                     <Link
                       href={`/admin/sets/${set.id}/questions/${q.id}/edit`}
-                      className="text-blue-600 hover:underline"
+                      className={`${PLAIN_ACTION} max-md:flex-1`}
                     >
                       Edit
                     </Link>
-                    <form action={toggleQuestionActive.bind(null, q.id, !q.isActive)}>
-                      <SubmitButton pendingText="..." className="text-blue-600 hover:underline">
+                    <form action={toggleQuestionActive.bind(null, q.id, !q.isActive)} className="max-md:flex-1">
+                      <SubmitButton pendingText="..." className={PLAIN_ACTION}>
                         {q.isActive ? "Deactivate" : "Activate"}
                       </SubmitButton>
                     </form>
                   </>
                 )}
                 {canEdit && q._count.submissions === 0 && (
-                  <form action={deleteQuestion.bind(null, q.id)}>
-                    <SubmitButton pendingText="Deleting…" className="text-red-600 hover:underline">
+                  <form action={deleteQuestion.bind(null, q.id)} className="max-md:flex-1">
+                    <SubmitButton pendingText="Deleting…" className={RED_ACTION}>
                       Delete
                     </SubmitButton>
                   </form>

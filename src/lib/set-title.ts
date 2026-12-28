@@ -1,0 +1,58 @@
+// The parts of an imported set's title, for the phone list in /admin/sets:
+// "Biology Form 4 — Chapter 2: Cell Division, Past Year Set 1 (DLP)" is long
+// for a phone, and every set of a chapter repeats all of it but the end.
+export type SetTitleParts = {
+  /** "Biology Form 4", or "" when the title starts at the chapter. */
+  course: string;
+  /** "Chapter 2", or "Bab 2". */
+  chapter: string;
+  /** "Cell Division" */
+  topic: string;
+  /** "Past Year Set 1 (DLP)" */
+  name: string;
+};
+
+const CHAPTER = /^(?:(.*?)\s+[—–-]\s+)?((?:Chapter|Bab)\s+\d+)\s*:\s*(.+)$/i;
+// Topics have commas of their own ("Support, Movement and Growth"), so the
+// set's own name starts at the first comma that one of these words follows.
+const SET_NAME = /,\s+(?=(?:past[\s-]?years?|practice|exam|trial|set|subtopic|paper|section|bahagian|quiz)\b)/i;
+
+/** Null for a title that names no chapter, or no set within it. */
+export function setTitleParts(title: string): SetTitleParts | null {
+  const match = CHAPTER.exec(title.trim());
+  if (!match) return null;
+  const [, course = "", chapter, rest] = match;
+  const comma = SET_NAME.exec(rest);
+  if (!comma) return null;
+  return {
+    course,
+    chapter,
+    topic: rest.slice(0, comma.index),
+    name: rest.slice(comma.index + comma[0].length),
+  };
+}
+
+export type ChapterRun<T> = { key: string; parts: SetTitleParts; sets: T[] };
+
+/**
+ * Folds neighbouring sets of one chapter together, leaving the order alone:
+ * it is the order students see. `split` keeps apart sets that should not share
+ * a fold, e.g. a chapter's past-year sets and its practice sets. A set that
+ * is on its own comes back unfolded.
+ */
+export function chapterRuns<T extends { title: string }>(
+  sets: T[],
+  split: (set: T) => string = () => ""
+): (ChapterRun<T> | { set: T; parts: SetTitleParts | null })[] {
+  const runs: { key: string | null; parts: SetTitleParts | null; sets: T[] }[] = [];
+  for (const set of sets) {
+    const parts = setTitleParts(set.title);
+    const key = parts && [parts.course, parts.chapter, parts.topic, split(set)].join("|").toLowerCase();
+    const last = runs.at(-1);
+    if (key !== null && last?.key === key) last.sets.push(set);
+    else runs.push({ key, parts, sets: [set] });
+  }
+  return runs.map(({ key, parts, sets }) =>
+    key !== null && parts && sets.length > 1 ? { key, parts, sets } : { set: sets[0], parts }
+  );
+}

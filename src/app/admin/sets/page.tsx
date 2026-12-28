@@ -19,8 +19,8 @@ export default async function AdminSetsPage() {
 
   return (
     <div>
-      <div className="mb-6 flex items-center justify-between">
-        <h1 className="text-2xl font-bold">Question sets</h1>
+      <div className="mb-3 flex items-center justify-between gap-3 lg:mb-6">
+        <h1 className="text-xl font-bold lg:text-2xl">Question sets</h1>
         {(editable === null || editable.length > 0) && (
           <Link
             href="/admin/sets/new"
@@ -30,9 +30,11 @@ export default async function AdminSetsPage() {
           </Link>
         )}
       </div>
-      <SubjectAccessNote editable={editable} />
       {sets.length === 0 ? (
-        <p className="text-gray-500">No question sets yet.</p>
+        <>
+          <SubjectAccessNote editable={editable} />
+          <p className="text-gray-500">No question sets yet.</p>
+        </>
       ) : (
         <SetsBrowser sets={sets} editable={editable} />
       )}
