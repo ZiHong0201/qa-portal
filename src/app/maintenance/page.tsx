@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
-import { BRANDS, type Brand, brandInLook } from "@/lib/brand";
+import { BRANDS, type Brand, brandInLook, brandMetadata } from "@/lib/brand";
 import { getLook } from "@/lib/seasons.server";
 import { FRONT_DOORS, isFrontDoorSlug } from "@/lib/front-door";
 import { MAINTENANCE_PATH, SESSION_COOKIES, formatMaintenanceUntil } from "@/lib/maintenance";
@@ -13,21 +13,21 @@ import { MaintenanceArt } from "@/components/maintenance-art";
 // (lib/seasons), which falls back to the calendar's - no session check, no
 // brand lookup. The brand comes from the address or the front-door cookie.
 
-export const metadata: Metadata = {
-  title: "Under maintenance · 系统维护中",
-  robots: { index: false },
-};
-
 function brandOfDoor(door: string | undefined): { slug: string; brand: Brand; path: string } {
   const slug = isFrontDoorSlug(door) ? door : "mrtan";
   return { slug, brand: slug === "yhidealacademy" ? BRANDS.yhideal : BRANDS.mrtan, path: FRONT_DOORS[slug].path };
 }
 
-export default async function MaintenancePage({
-  searchParams,
-}: {
-  searchParams: Promise<{ door?: string }>;
-}) {
+type Props = { searchParams: Promise<{ door?: string }> };
+
+// The icon and name by the address, like the page itself: on a first visit
+// there is no front-door cookie yet for the root layout to go by.
+export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
+  const { brand } = brandOfDoor((await searchParams).door);
+  return { ...brandMetadata(brand), title: "Under maintenance · 系统维护中", robots: { index: false } };
+}
+
+export default async function MaintenancePage({ searchParams }: Props) {
   const [{ door }, jar, state] = await Promise.all([searchParams, cookies(), getMaintenanceState()]);
   const { slug, brand, path } = brandOfDoor(door);
   // Signed in, as far as a cookie can tell without asking the database: enough

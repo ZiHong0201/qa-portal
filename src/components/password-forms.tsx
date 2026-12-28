@@ -324,7 +324,16 @@ export function WelcomeForm({
   );
 }
 
-export function ResetPasswordForm({ token, lang }: { token: string; lang: UiLang }) {
+export function ResetPasswordForm({
+  token,
+  lang,
+  loginHref = "/login",
+}: {
+  token: string;
+  lang: UiLang;
+  /** The account's own centre's login page, for a browser that has not been there before. */
+  loginHref?: string;
+}) {
   const t = authText[lang];
   const [state, action, pending] = useActionState(resetForgottenPassword.bind(null, token), {});
   const [password, setPassword] = useState("");
@@ -333,7 +342,7 @@ export function ResetPasswordForm({ token, lang }: { token: string; lang: UiLang
     return (
       <div className="flex flex-col gap-4">
         <Notice state={state} />
-        <Link href="/login" className={`${BUTTON} text-center`}>
+        <Link href={loginHref} className={`${BUTTON} text-center`}>
           {t.logIn}
         </Link>
       </div>

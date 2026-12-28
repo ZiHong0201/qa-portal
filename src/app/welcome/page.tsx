@@ -3,8 +3,8 @@ import Link from "next/link";
 import { AuthCard } from "@/components/auth-card";
 import { WelcomeForm } from "@/components/password-forms";
 import { YhShell } from "@/app/yhidealacademy/yh-shell";
-import { BRANDS, brandMetadata } from "@/lib/brand";
-import { brandForCentreId } from "@/lib/brand.server";
+import { brandMetadata } from "@/lib/brand";
+import { brandForCentreId, fallbackBrand } from "@/lib/brand.server";
 import { getUiLang } from "@/lib/i18n.server";
 import { checkResetToken, resetTokenOwner } from "@/lib/password.server";
 import { authText } from "@/lib/text/auth";
@@ -13,7 +13,7 @@ type Props = { searchParams: Promise<{ token?: string }> };
 
 async function brandFor(token: string) {
   const owner = await resetTokenOwner(token);
-  return { owner, brand: owner ? await brandForCentreId(owner.centreId) : BRANDS.mrtan };
+  return { owner, brand: owner ? await brandForCentreId(owner.centreId) : await fallbackBrand() };
 }
 
 // The token is in this page's address; no link out of it may carry it to

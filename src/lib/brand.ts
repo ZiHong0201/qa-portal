@@ -115,8 +115,8 @@ export function brandInLook(brand: Brand, look: LookKey): Brand {
 /**
  * A page's tab title, tab icon, and the name and icon it gets on a home
  * screen, in this brand. The manifest is what Android reads; the apple-*
- * tags are what an iPhone reads. Both must be set here: a page that inherits
- * the root layout's gets Mr Tan's face and name on the student's phone.
+ * tags are what an iPhone reads. A page that sets none inherits the root
+ * layout's: the viewer's own brand, or their front door's (fallbackBrand).
  */
 export function brandMetadata(brand: Brand): Metadata {
   return {

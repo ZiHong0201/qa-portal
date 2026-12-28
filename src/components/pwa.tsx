@@ -272,13 +272,10 @@ export function InstallButton({ className }: { className?: string }) {
 
 /**
  * The dismissable banner shown inside the app, for anyone who didn't install
- * from the front page. A parent's pages pass their centre's icon and their
- * own heading.
+ * from the front page. The icon is the viewer's own brand's, the one their
+ * phone will be given; a parent's pages pass their own heading too.
  */
-export function InstallBanner({
-  icon = "/icons/icon-192.png",
-  title,
-}: { icon?: string; title?: string } = {}) {
+export function InstallBanner({ icon, title }: { icon: string; title?: string }) {
   const t = homeText[useUiLang()];
   const { promptEvent, iosNeedsHint, installed, handheld, install } =
     useInstallState();
