@@ -118,8 +118,8 @@ export default async function AdminGiftExchangePage() {
         <section className="mb-6 rounded-lg border border-gray-200 bg-white p-4">
           <h2 className="font-medium">&ldquo;Coming soon&rdquo; banner</h2>
           <p className="text-sm text-gray-600">
-            While it is on, students see the banner and the gifts but cannot exchange. Turn it off to open the gift
-            exchange. Gifts already exchanged are not affected.
+            While it is on, students see the banner and the gifts, without prices, and cannot exchange. Turn it off to
+            show the prices and open the gift exchange. Gifts already exchanged are not affected.
           </p>
           <ul className="mt-3 divide-y divide-gray-100 border-t border-gray-100">
             {switches.map((s, i) => {

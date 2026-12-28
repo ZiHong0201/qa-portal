@@ -115,9 +115,10 @@ export default async function GiftExchangePage() {
                       blocked={outOfStock ? t.outOfStock : atLimit ? t.limitReached : null}
                     />
                   ) : (
-                    // The price to save up for, with nothing to press.
+                    // No price until it opens: a high one worries students
+                    // while there is nothing they can do about it yet.
                     <p className="rounded-md bg-gray-100 px-3 py-1.5 text-center text-sm font-medium text-gray-600">
-                      {t.price(item.cost)}
+                      {t.comingSoon}
                     </p>
                   )}
                 </div>
