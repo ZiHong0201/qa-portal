@@ -116,7 +116,9 @@ function PictureViewer({
       role="dialog"
       aria-modal="true"
       aria-label={alt}
-      className="fixed inset-0 z-50 flex flex-col bg-white pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)] select-none"
+      className="fixed inset-0 z-50 flex flex-col bg-white select-none"
+      // Clear of a phone's notch and home bar.
+      style={{ paddingTop: "env(safe-area-inset-top)", paddingBottom: "env(safe-area-inset-bottom)" }}
       {...blockingHandlers()}
     >
       <div className="flex shrink-0 items-center justify-between gap-2 border-b border-sky-100 px-3 py-2">
