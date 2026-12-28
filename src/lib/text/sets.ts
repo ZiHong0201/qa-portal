@@ -79,14 +79,18 @@ export const setsText = defineText({
     humanTime: humanTimeEn,
     timingSummary: (total: string, average: string) =>
       `How long you took · ${total} in total, ${average} on average`,
-    slowest: (n: number, time: string) =>
+    slowest: (n: string, time: string) =>
       `Your slowest was question ${n} at ${time}. Taking longer is not a bad thing - it usually means you were working it through.`,
-    questionShort: (n: number) => `Q${n}`,
+    questionShort: (n: string) => `Q${n}`,
     questionLanguage: "Question language",
     questionLanguageLabels: LANGUAGE_LABELS as Record<QuestionLanguage, string>,
     setCompleted: (got: number, total: number) =>
       `You've completed this set. Marks obtained: ${got} / ${total}`,
-    cardOf: (n: number, total: number, marks: number) => `Card ${n} of ${total} · ${marks} marks`,
+    setSent: (waiting: number, answers: number, got: number) =>
+      waiting === answers
+        ? "You've sent every answer. Your teacher will mark them."
+        : `You've sent every answer. Marks so far: ${got}. Still waiting for your teacher: ${waiting}.`,
+    cardOf: (n: number, total: number, marks: number) => `Card ${n} of ${total} · ${marks} mark${marks === 1 ? "" : "s"}`,
     diagramAlt: "Diagram for this question",
     betaHint: "A new kind of question, still being tried out. Tell your teacher if something looks wrong.",
     correctAnswer: "Correct answer:",
@@ -104,16 +108,13 @@ export const setsText = defineText({
     // Answer form
     typeYourAnswer: "Type your answer",
     typeFinalAnswer: "Type your final answer",
-    addPhoto: "Take a photo of your working",
     addAnotherPhoto: "Add another page",
-    photoHelp: (max: number) =>
-      `Write your working on paper, then take a photo of the whole page (up to ${max} pages). It is cropped and made black and white for you, and you check it before it is sent.`,
     uploadingPhoto: (pct: number) => `Uploading… ${pct}%`,
     removePhoto: "Remove",
     photoUploadFailed: "The photo didn't upload. Check your connection and try again.",
     photoTryAgain: "Try again",
     photoCheckTitle: "Check your photo",
-    photoCheckHelp: "Is all your working there, and easy to read?",
+    photoCheckHelp: "Are all your answers there, and easy to read?",
     photoNoPage: "We couldn't find the edges of your page, so the whole photo is kept.",
     photoCleaning: "Cropping your photo…",
     photoUnreadable: "This photo couldn't be opened. Take it again, or choose a different one.",
@@ -129,11 +130,55 @@ export const setsText = defineText({
     photoCropDone: "Done",
     photoCropCancel: "Cancel",
     photoCorner: (n: number) => ["Top left corner", "Top right corner", "Bottom right corner", "Bottom left corner"][n],
-    yourWorking: "Your working",
     photosRemoved: "Your photos were deleted a month after marking.",
-    photoAlt: (n: number) => `Photo ${n} of your working`,
-    writtenHelp:
-      "Type your answer in your own words - pasting is turned off. Your teacher marks this one, so it will not be graded straight away.",
+    photoAlt: (n: number) => `Photo ${n} of your answers`,
+    // A written question: on paper, or typed
+    questionsNav: "Questions",
+    questionN: (n: number) => `Question ${n}`,
+    questionSent: (n: number) => `Question ${n}, sent`,
+    marksN: (n: number) => `${n} mark${n === 1 ? "" : "s"}`,
+    recommended: "Recommended",
+    paperTitle: "Answer on paper, then take a photo",
+    paperHelp: (max: number) =>
+      `Write all your answers on paper, with (a), (b)(i) and so on beside each one. Then take a photo of the page, up to ${max} pages. You check it before it is sent.`,
+    paperHelpOne: (max: number) =>
+      `Write your answer on paper, then take a photo of the page, up to ${max} pages. You check it before it is sent.`,
+    takeAnswerPhoto: "Take a photo of your answers",
+    takePhoto: "Take a photo",
+    doneWriting: "Finished writing?",
+    onComputer: "On a computer? Open this question on your phone to take the photo, or choose a picture you already have.",
+    typeInstead: "I'd rather type my answers",
+    paperInstead: "Answer on paper instead",
+    typeThisPart: "Type this part instead",
+    paperOnly: "Show your working on paper for this part.",
+    diagram: "Diagram",
+    partsReady: (n: number, total: number) => `${n} of ${total} ready`,
+    savedHere: "Saved on this device",
+    checkAndSend: "Check & send",
+    nothingYetToSend: "Take a photo of your answers first, or type one.",
+    sendTitle: (n: number) => `Send Question ${n}?`,
+    tickOnPaper: (pages: number) =>
+      `Keep a tick on each part that is on your ${pages === 1 ? "photo" : `${pages} photos`}.`,
+    cantChange: "You can't change an answer after you send it.",
+    partTyped: "Typed",
+    partOnPaper: "On your photo",
+    partNotOnPaper: "Not on your photo",
+    partEmpty: "Empty",
+    partNeedsPhoto: "Needs a photo of your working",
+    partNeedsText: "Type your final answer too",
+    goToPart: "Go to it",
+    goBack: "Go back",
+    sending: "Sending...",
+    sendAnswers: (n: number) => `Send ${n} answer${n === 1 ? "" : "s"}`,
+    restStaysOpen: (n: number) =>
+      n === 1 ? "1 part stays open for you to send later." : `${n} parts stay open for you to send later.`,
+    sendFailed: "That didn't go through. Your answers are still here, so check your connection and try again.",
+    waitingForTeacher: "Waiting for your teacher",
+    yourPaper: "Your answers on paper",
+    yourAnswer: "Your answer",
+    onYourPaper: "On your photo above.",
+    modelAnswer: "Model answer",
+
     submitting: "Submitting...",
     submitAnswer: "Submit answer",
 
@@ -143,6 +188,8 @@ export const setsText = defineText({
     close: "Close",
     marksPct: (pct: number) => `marks · ${pct}%`,
     nice: "Nice!",
+    praiseSent: "Every answer is sent. You'll see your marks here once your teacher has marked them.",
+    waitingForMarks: (n: number) => `${n} answer${n === 1 ? "" : "s"} waiting for marks`,
     // Grading bands, so the message matches how the student actually did
     // instead of cheering identically for 10% and 100%.
     praise: (pct: number): string => {
@@ -221,12 +268,16 @@ export const setsText = defineText({
     humanTime: humanTimeZh,
     timingSummary: (total: string, average: string) =>
       `作答用时 · 共 ${total}，平均每题 ${average}`,
-    slowest: (n: number, time: string) =>
+    slowest: (n: string, time: string) =>
       `用时最长的是第 ${n} 题（${time}）。慢一点不是坏事，通常代表你在认真思考。`,
-    questionShort: (n: number) => `Q${n}`,
+    questionShort: (n: string) => `Q${n}`,
     questionLanguage: "题目语言",
     questionLanguageLabels: { ms: "BM", en: "BI", both: "双语" },
     setCompleted: (got: number, total: number) => `你已完成这份练习。得分：${got} / ${total}`,
+    setSent: (waiting: number, answers: number, got: number) =>
+      waiting === answers
+        ? "你已提交全部答案，等待老师批改。"
+        : `你已提交全部答案。目前得 ${got} 分，还有 ${waiting} 个答案等待批改。`,
     cardOf: (n: number, total: number, marks: number) => `题卡 ${n} / ${total} · ${marks} 分`,
     diagramAlt: "本题附图",
     betaHint: "新题型，仍在试用中。如果有什么不对劲，请告诉老师。",
@@ -245,15 +296,13 @@ export const setsText = defineText({
     // Answer form
     typeYourAnswer: "输入你的答案",
     typeFinalAnswer: "输入你的最终答案",
-    addPhoto: "拍下你的解题过程",
     addAnotherPhoto: "再加一页",
-    photoHelp: (max: number) => `先在纸上写出解题过程，再把整页拍下来（最多 ${max} 页）。照片会自动裁剪并变成黑白，你检查过后才会送出。`,
     uploadingPhoto: (pct: number) => `上传中… ${pct}%`,
     removePhoto: "删除",
     photoUploadFailed: "照片没有上传成功。请检查网络后再试。",
     photoTryAgain: "再试一次",
     photoCheckTitle: "检查照片",
-    photoCheckHelp: "解题过程都在里面吗？看得清楚吗？",
+    photoCheckHelp: "答案都在里面吗？看得清楚吗？",
     photoNoPage: "找不到纸的边缘，所以保留了整张照片。",
     photoCleaning: "正在裁剪照片…",
     photoUnreadable: "这张照片打不开。请重新拍，或选另一张。",
@@ -269,10 +318,52 @@ export const setsText = defineText({
     photoCropDone: "完成",
     photoCropCancel: "取消",
     photoCorner: (n: number) => ["左上角", "右上角", "右下角", "左下角"][n],
-    yourWorking: "你的解题过程",
     photosRemoved: "照片已在批改一个月后删除。",
-    photoAlt: (n: number) => `你的解题过程第 ${n} 张`,
-    writtenHelp: "请用自己的话作答，不能粘贴。这题由老师批改，所以不会马上有分数。",
+    photoAlt: (n: number) => `你的答案第 ${n} 张照片`,
+    // A written question: on paper, or typed
+    questionsNav: "题目",
+    questionN: (n: number) => `第 ${n} 题`,
+    questionSent: (n: number) => `第 ${n} 题，已提交`,
+    marksN: (n: number) => `${n} 分`,
+    recommended: "推荐",
+    paperTitle: "写在纸上，再拍照",
+    paperHelp: (max: number) =>
+      `把所有答案写在纸上，每个答案旁边写上 (a)、(b)(i) 等题号，再把整页拍下来（最多 ${max} 页）。你检查过后才会送出。`,
+    paperHelpOne: (max: number) => `把答案写在纸上，再把整页拍下来（最多 ${max} 页）。你检查过后才会送出。`,
+    takeAnswerPhoto: "拍下你的答案",
+    takePhoto: "拍照",
+    doneWriting: "写好了吗？",
+    onComputer: "正在用电脑？请用手机打开这一题来拍照，或选一张已经拍好的照片。",
+    typeInstead: "我想打字作答",
+    paperInstead: "改为写在纸上",
+    typeThisPart: "这一题改为打字",
+    paperOnly: "这一题请在纸上写出解题过程。",
+    diagram: "附图",
+    partsReady: (n: number, total: number) => `${total} 题中 ${n} 题已准备好`,
+    savedHere: "已保存在这台设备",
+    checkAndSend: "检查并提交",
+    nothingYetToSend: "请先拍下你的答案，或打字作答。",
+    sendTitle: (n: number) => `提交第 ${n} 题？`,
+    tickOnPaper: () => "照片里有的题目，请保留打勾。",
+    cantChange: "提交后就不能再更改答案。",
+    partTyped: "已打字",
+    partOnPaper: "在照片里",
+    partNotOnPaper: "不在照片里",
+    partEmpty: "还没作答",
+    partNeedsPhoto: "需要拍下解题过程",
+    partNeedsText: "还需要输入最终答案",
+    goToPart: "去作答",
+    goBack: "返回",
+    sending: "正在提交…",
+    sendAnswers: (n: number) => `提交 ${n} 个答案`,
+    restStaysOpen: (n: number) => `还有 ${n} 题没提交，之后可以再交。`,
+    sendFailed: "没有提交成功。你的答案还在，请检查网络后再试。",
+    waitingForTeacher: "等待老师批改",
+    yourPaper: "你写在纸上的答案",
+    yourAnswer: "你的答案",
+    onYourPaper: "在上面的照片里。",
+    modelAnswer: "参考答案",
+
     submitting: "正在提交…",
     submitAnswer: "提交答案",
 
@@ -282,6 +373,8 @@ export const setsText = defineText({
     close: "关闭",
     marksPct: (pct: number) => `分 · ${pct}%`,
     nice: "太棒了！",
+    praiseSent: "全部答案已提交。老师批改后，你会在这里看到分数。",
+    waitingForMarks: (n: number) => `${n} 个答案等待批改`,
     praise: (pct: number): string => {
       if (pct === 100) return "满分！每一题都答对了。";
       if (pct >= 80) return "非常棒，这是很好的成绩！";

@@ -74,7 +74,8 @@ export function QuestionPicture({
   );
 }
 
-function PictureViewer({
+/** The picture filling the screen, with the options along the bottom when it has any. */
+export function PictureViewer({
   src,
   alt,
   answer,

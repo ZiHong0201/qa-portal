@@ -41,7 +41,7 @@ export default async function StudentSetPage({
             where: { studentId: userId },
             include: { photos: { orderBy: { order: "asc" }, select: { url: true } } },
           },
-          stem: { select: { body: true, diagramUrl: true } },
+          stem: { select: { id: true, body: true, diagramUrl: true } },
         },
       },
       grades: true,
@@ -81,19 +81,24 @@ export default async function StudentSetPage({
             // Held back until the whole set is done - a timer on screen while
             // you are still thinking is pressure, not feedback.
             secondsTaken: submission.secondsTaken,
+            answerText: submission.answerText,
             photos: submission.photos.map((p) => p.url),
             teacherComment: submission.teacherComment,
             byAi: submission.autoMarked,
           }
         : null,
       correctAnswerText: submission ? (q.choices.find((c) => c.isCorrect)?.text ?? null) : null,
-      explanation: submission ? q.explanation : null,
+      // A written answer waiting for its mark doesn't get the model answer yet:
+      // the other parts may still be open.
+      explanation: submission && submission.status !== "PENDING" ? q.explanation : null,
       hints: [q.hint1, q.hint2].filter((h): h is string => !!h),
     };
   });
 
   const parts = setTitleParts(set.title);
   const unfinished = cards.some((c) => !c.submission);
+  // Written questions have their diagram beside their parts on a wide screen.
+  const wide = cards.some((c) => c.type === "FREE_RESPONSE" && c.stem);
   const overdue = unfinished && set.dueAt !== null && set.dueAt < new Date();
 
   // Back to the list this set sits in: its subject, paper and Bahagian.
@@ -110,7 +115,9 @@ export default async function StudentSetPage({
       : `${set.subject} · ${t.paper2} · ${t.section(paper.slice(2))}`;
 
   return (
-    <div className="mx-auto max-w-2xl sm:rounded-2xl sm:border sm:border-sky-100 sm:bg-gradient-to-b sm:from-sky-50 sm:to-white sm:p-6 sm:shadow-sm">
+    <div
+      className={`${wide ? "lg:-mx-12 xl:-mx-32" : "mx-auto max-w-2xl"} sm:rounded-2xl sm:border sm:border-sky-100 sm:bg-gradient-to-b sm:from-sky-50 sm:to-white sm:shadow-sm ${wide ? "sm:p-4 lg:p-6" : "sm:p-6"}`}
+    >
       <header className="mb-3 sm:mb-4">
         <Link
           href={`${base}/dashboard/sets?${backQuery}`}

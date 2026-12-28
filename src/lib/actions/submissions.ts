@@ -11,7 +11,10 @@ import { setsText } from "@/lib/text/sets";
 import { Prisma } from "@/generated/prisma/client";
 import { recordCorrectAnswer } from "@/lib/study-pet.server";
 import { del } from "@vercel/blob";
+import { randomUUID } from "crypto";
+import { z } from "zod";
 import {
+  answerWith,
   isOwnAnswerPhotoUrl,
   MAX_ANSWER_PHOTOS,
   needsPhoto,
@@ -21,6 +24,7 @@ import { type Mark, markLabel, saveFirstMark } from "@/lib/marking.server";
 import type { FormState } from "./auth";
 import { logActivity } from "@/lib/activity.server";
 import type { AutoNote } from "@/lib/auto-mark";
+import type { IntegritySignals } from "@/lib/integrity";
 import type { Session } from "next-auth";
 
 /**
@@ -66,9 +70,9 @@ export type SubmitAnswerState = FormState & {
  * for a teacher rather than anything the portal acts on automatically. Values
  * are clamped so a bad or hostile number cannot poison the admin view.
  */
-function readSignals(formData: FormData) {
-  const num = (key: string, max: number) => {
-    const raw = Number(formData.get(key));
+function clampSignals(read: (key: keyof IntegritySignals) => unknown) {
+  const num = (key: keyof IntegritySignals, max: number) => {
+    const raw = Number(read(key));
     if (!Number.isFinite(raw) || raw < 0) return 0;
     return Math.min(Math.round(raw), max);
   };
@@ -97,7 +101,7 @@ export async function submitAnswer(
   if (session.user.role === "PARENT") return { error: t.mustLogIn };
   if (await isSuspended(session.user.id)) return { error: suspendedError(lang) };
 
-  const signals = readSignals(formData);
+  const signals = clampSignals((key) => formData.get(key));
 
   const question = await prisma.question.findUnique({
     where: { id: questionId },
@@ -155,7 +159,8 @@ export async function submitAnswer(
   }
 
   // A written answer: typed, photos of the working on paper, or both,
-  // depending on what the question asks for.
+  // depending on what the question asks for. The page now sends these through
+  // submitWrittenAnswers; this stays for a page left open from before that.
   const mode = question.answerMode;
   const rawText = formData.get("answerText");
   const answerText = typeof rawText === "string" ? rawText.trim() : "";
@@ -201,6 +206,145 @@ export async function submitAnswer(
       explanation: null,
       photoUrls,
     },
+  };
+}
+
+/** A written answer as saved, for the page to show in place of its answer box. */
+export type SentAnswer = {
+  status: string;
+  pointsAwarded: number;
+  answerText: string | null;
+  photos: string[];
+};
+
+export type SendWrittenState = { error: string } | { sent: Record<string, SentAnswer> };
+
+const WrittenInput = z.object({
+  answers: z
+    .array(z.object({ questionId: z.string(), text: z.string(), paper: z.boolean() }))
+    .min(1)
+    .max(50),
+  photoUrls: z.array(z.string()).max(MAX_ANSWER_PHOTOS),
+  signals: z.record(z.string(), z.unknown()),
+});
+
+/**
+ * Sends a student's answers to one written question: every part they have
+ * done, each typed or on the photos of their paper (`paper`). Each part is
+ * still an answer of its own, marked on its own; the photos are on every part
+ * they hold.
+ *
+ * All or nothing, so a failure never leaves the student guessing which parts
+ * went. A part that was already sent, by another tab or by a press whose reply
+ * was lost on the way, comes back as it was saved: sending again is safe.
+ */
+export async function submitWrittenAnswers(input: z.input<typeof WrittenInput>): Promise<SendWrittenState> {
+  const lang = await getUiLang();
+  const t = setsText[lang];
+  const session = await auth();
+  if (!session || session.user.role === "PARENT") return { error: t.mustLogIn };
+  const studentId = session.user.id;
+  if (await isSuspended(studentId)) return { error: suspendedError(lang) };
+
+  const parsed = WrittenInput.safeParse(input);
+  if (!parsed.success) return { error: t.questionUnavailable };
+  const { answers, signals } = parsed.data;
+  const photoUrls = [...new Set(parsed.data.photoUrls)];
+  const ids = answers.map((a) => a.questionId);
+
+  const questions = await prisma.question.findMany({
+    where: { id: { in: ids }, isActive: true, type: "FREE_RESPONSE", questionSet: { isActive: true } },
+    select: { id: true, stemId: true, answerMode: true, points: true, questionSet: { select: { isReleased: true } } },
+  });
+  const byId = new Map(questions.map((q) => [q.id, q]));
+  const stemId = questions[0]?.stemId ?? null;
+  // The parts of one question, or a question that stands alone.
+  if (byId.size !== ids.length || (ids.length > 1 && !(stemId && questions.every((q) => q.stemId === stemId)))) {
+    return { error: t.questionUnavailable };
+  }
+  if (questions.some((q) => !q.questionSet.isReleased)) return { error: t.setNotReleased };
+
+  if (photoUrls.length > 0) {
+    // Taken for this question: a photo is stored under the first part that
+    // was open when it was taken, whichever parts it holds.
+    const parts = stemId
+      ? (await prisma.question.findMany({ where: { stemId }, select: { id: true } })).map((q) => q.id)
+      : ids;
+    if (photoUrls.some((url) => !parts.some((id) => isOwnAnswerPhotoUrl(url, studentId, id)))) {
+      return { error: t.photoProblem };
+    }
+  }
+
+  const ready = answers.map((a) => ({
+    ...a,
+    uses: answerWith(byId.get(a.questionId)!.answerMode, a.text, a.paper && photoUrls.length > 0),
+  }));
+  if (ready.some((a) => !a.uses)) return { error: photoUrls.length > 0 ? t.enterAnswer : t.addPhotoFirst };
+
+  // The time on the page is shared out by marks, so a set's total stays true.
+  // Paper answers record nothing: the phone is put down to write, which would
+  // read as leaving the question.
+  const { secondsTaken, ...away } = clampSignals((key) => signals[key]);
+  const allMarks = questions.reduce((sum, q) => sum + q.points, 0) || 1;
+
+  const alreadySent = () =>
+    prisma.submission.findMany({
+      where: { studentId, questionId: { in: ids } },
+      select: {
+        questionId: true,
+        status: true,
+        pointsAwarded: true,
+        answerText: true,
+        photos: { orderBy: { order: "asc" }, select: { url: true } },
+      },
+    });
+
+  for (let tries = 0; ; tries++) {
+    const had = new Set((await alreadySent()).map((s) => s.questionId));
+    const fresh = ready.filter((a) => !had.has(a.questionId));
+    const now = Date.now();
+    const rows = fresh.map((a, i) => ({
+      id: randomUUID(),
+      questionId: a.questionId,
+      studentId,
+      answerText: a.uses!.text ? a.text.trim() : null,
+      status: "PENDING" as const,
+      pointsAwarded: 0,
+      // A moment apart, so the marking page keeps the parts in order.
+      createdAt: new Date(now + i),
+      ...(a.uses!.photo
+        ? {}
+        : { secondsTaken: Math.round((secondsTaken * byId.get(a.questionId)!.points) / allMarks), ...away }),
+    }));
+    const photos = fresh.flatMap((a, i) =>
+      a.uses!.photo ? photoUrls.map((url, order) => ({ url, order, submissionId: rows[i].id })) : []
+    );
+    try {
+      if (rows.length > 0) {
+        await prisma.$transaction([
+          prisma.submission.createMany({ data: rows }),
+          ...(photos.length > 0 ? [prisma.submissionPhoto.createMany({ data: photos })] : []),
+        ]);
+      }
+      break;
+    } catch (error) {
+      // Another tab sent one of them in between: look again, once.
+      if (tries > 0 || !isDuplicateSubmission(error)) throw error;
+    }
+  }
+
+  return {
+    sent: Object.fromEntries(
+      (await alreadySent()).map((s) => [
+        s.questionId,
+        {
+          status: s.status,
+          pointsAwarded: s.pointsAwarded,
+          answerText: s.answerText,
+          photos: s.photos.map((p) => p.url),
+        },
+      ])
+    ),
   };
 }
 

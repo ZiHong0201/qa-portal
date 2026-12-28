@@ -30,10 +30,13 @@ function makeConfetti(count: number): ConfettiPiece[] {
 export function SetCompleteCelebration({
   marksObtained,
   totalMarks,
+  waiting = 0,
   onClose,
 }: {
   marksObtained: number;
   totalMarks: number;
+  /** Written answers a teacher has yet to mark: there is no score to show until then. */
+  waiting?: number;
   onClose: () => void;
 }) {
   const t = setsText[useUiLang()];
@@ -90,14 +93,20 @@ export function SetCompleteCelebration({
         </div>
 
         <h2 className="text-2xl font-bold text-sky-950">{t.setCompleteTitle}</h2>
-        <p className="mt-1 text-sm text-gray-500">{t.praise(pct)}</p>
+        <p className="mt-1 text-sm text-gray-500">{waiting > 0 ? t.praiseSent : t.praise(pct)}</p>
 
         <div className="mt-4 rounded-2xl bg-sky-50 px-4 py-3">
-          <p className="text-3xl font-bold text-sky-700">
-            {marksObtained}
-            <span className="text-lg font-medium text-sky-600"> / {totalMarks}</span>
-          </p>
-          <p className="text-xs font-medium tracking-wide text-sky-600 uppercase">{t.marksPct(pct)}</p>
+          {waiting > 0 ? (
+            <p className="font-semibold text-sky-800">{t.waitingForMarks(waiting)}</p>
+          ) : (
+            <>
+              <p className="text-3xl font-bold text-sky-700">
+                {marksObtained}
+                <span className="text-lg font-medium text-sky-600"> / {totalMarks}</span>
+              </p>
+              <p className="text-xs font-medium tracking-wide text-sky-600 uppercase">{t.marksPct(pct)}</p>
+            </>
+          )}
         </div>
 
         <button

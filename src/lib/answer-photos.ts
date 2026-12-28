@@ -1,5 +1,6 @@
-// Photos of a student's written working (a Maths solution on paper), sent as
-// the answer to a PHOTO or BOTH question. Shared by the browser and server.
+// Photos of a student's answers written on paper. Any written question can be
+// answered this way, and one photo can hold the answers to every part of a
+// structured question. Shared by the browser and server.
 //
 // Each photo is cropped to the page and made black and white on the phone (see
 // photo-scan.ts), then goes straight to the portal's public Blob store (see
@@ -16,7 +17,7 @@ export const ANSWER_PHOTO_RETENTION_DAYS = 30;
 export type AnswerMode = "TEXT" | "PHOTO" | "BOTH";
 
 export const ANSWER_MODES: { value: AnswerMode; label: string; note: string }[] = [
-  { value: "TEXT", label: "Typed", note: "Student types the answer" },
+  { value: "TEXT", label: "Typed", note: "Student answers on paper and takes a photo, or types" },
   { value: "PHOTO", label: "Photo of working", note: "Student photographs their working on paper" },
   { value: "BOTH", label: "Typed + photo", note: "Final answer typed, working as a photo" },
 ];
@@ -27,6 +28,19 @@ export function parseAnswerMode(value: unknown): AnswerMode {
 
 export const needsPhoto = (mode: AnswerMode) => mode !== "TEXT";
 export const needsText = (mode: AnswerMode) => mode !== "PHOTO";
+
+/**
+ * What a written answer is made of, or null while something is missing. A
+ * TEXT question takes either: typed words, or the student's paper. When both
+ * are there the typed answer is the one that counts, so a photo taken for the
+ * other parts isn't sent with a part that was typed.
+ */
+export function answerWith(mode: AnswerMode, text: string, paper: boolean): { text: boolean; photo: boolean } | null {
+  const typed = text.trim().length > 0;
+  if (mode === "PHOTO") return paper ? { text: false, photo: true } : null;
+  if (mode === "BOTH") return typed && paper ? { text: true, photo: true } : null;
+  return typed ? { text: true, photo: false } : paper ? { text: false, photo: true } : null;
+}
 
 /** The Blob pathname a student's photo for a question is uploaded under. */
 export function answerPhotoPath(studentId: string, questionId: string, type: "png" | "jpg"): string {

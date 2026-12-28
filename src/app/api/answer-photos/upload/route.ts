@@ -11,7 +11,7 @@ import { ANSWER_PHOTO_FOLDER, MAX_ANSWER_PHOTO_BYTES } from "@/lib/answer-photos
  * Browser-to-Blob rather than through a server action: Vercel refuses request
  * bodies over about 4.5 MB, and uploads sent this way cost no data transfer.
  * The token only allows a PNG or JPEG under answers/<their own id>/<question id>,
- * for a question that asks for a photo. Which photos end up in the answer is
+ * for a written question. Which photos end up in the answer is
  * checked again when it is submitted.
  */
 export async function POST(request: Request): Promise<Response> {
@@ -34,7 +34,6 @@ export async function POST(request: Request): Promise<Response> {
           where: { id: match[2] },
           select: {
             type: true,
-            answerMode: true,
             isActive: true,
             questionSet: { select: { isActive: true, isReleased: true } },
           },
@@ -44,8 +43,7 @@ export async function POST(request: Request): Promise<Response> {
           !question.isActive ||
           !question.questionSet.isActive ||
           !question.questionSet.isReleased ||
-          question.type !== "FREE_RESPONSE" ||
-          question.answerMode === "TEXT"
+          question.type !== "FREE_RESPONSE"
         ) {
           throw new Error("This question doesn't take photos.");
         }

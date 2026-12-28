@@ -789,6 +789,9 @@ model SubmissionPhoto {
 
   @@index([submissionId])
   @@index([deleteAfter])
+  // One photo of a whole question is on the answer to each of its parts, so
+  // before a photo is deleted the other answers it is on are looked up.
+  @@index([url])
 }
 
 // ---------------------------------------------------------------------------

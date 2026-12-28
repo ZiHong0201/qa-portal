@@ -711,3 +711,24 @@ select {
     animation: none;
   }
 }
+
+/*
+ * A written question's own bar (camera, how much is ready, send) stays in
+ * reach at the bottom while the parts scroll: above a phone's tabs, and clear
+ * of an iPhone's home bar. The pet in the corner moves up off it.
+ */
+.answer-bar {
+  position: sticky;
+  bottom: calc(4.25rem + env(safe-area-inset-bottom));
+}
+html[data-answer-bar] .pet-companion {
+  bottom: calc(9.5rem + env(safe-area-inset-bottom));
+}
+@media (min-width: 48rem) {
+  .answer-bar {
+    bottom: 1rem;
+  }
+  html[data-answer-bar] .pet-companion {
+    bottom: 6rem;
+  }
+}

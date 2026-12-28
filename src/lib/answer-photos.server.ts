@@ -14,8 +14,11 @@ export function photoDeleteAfter(markedAt = new Date()): Date {
 /**
  * Deletes answer photos whose month after marking is up, and photos whose
  * answer was deleted (cleared by a teacher, or the yearly reset): the blob
- * first, then the row. Both lookups are indexed, so only the photos due are
+ * first, then the row. Every lookup is indexed, so only the photos due are
  * read, never the whole table.
+ *
+ * A photo of a whole question is on the answer to each of its parts, which may
+ * be marked on different days: the blob goes with the last of them.
  */
 export async function deleteExpiredAnswerPhotos(now = new Date()): Promise<number> {
   let deleted = 0;
@@ -26,9 +29,22 @@ export async function deleteExpiredAnswerPhotos(now = new Date()): Promise<numbe
       take: BATCH,
     });
     if (due.length === 0) break;
+    const stillUsed = new Set(
+      (
+        await prisma.submissionPhoto.findMany({
+          where: {
+            url: { in: [...new Set(due.map((p) => p.url))] },
+            submissionId: { not: null },
+            OR: [{ deleteAfter: null }, { deleteAfter: { gt: now } }],
+          },
+          select: { url: true },
+        })
+      ).map((p) => p.url)
+    );
+    const gone = [...new Set(due.map((p) => p.url))].filter((url) => !stillUsed.has(url));
     // A blob already gone is fine; anything else stops the run so the rows
     // stay and the next day's run tries again.
-    await del(due.map((p) => p.url));
+    if (gone.length > 0) await del(gone);
     await prisma.submissionPhoto.deleteMany({ where: { id: { in: due.map((p) => p.id) } } });
     deleted += due.length;
     if (due.length < BATCH) break;
