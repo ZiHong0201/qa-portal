@@ -15,7 +15,7 @@ export type Verdict = {
   sure: boolean;
   /** Why it is not sure, for the teacher. Empty when sure. */
   doubt: string;
-  /** For the student. Empty when the answer earns every mark. */
+  /** For the student, in Chinese. Empty when the answer earns every mark. */
   comment: string;
   misspelled: { wrote: string; correct: string }[];
 };
@@ -51,7 +51,7 @@ function commentOf(v: Verdict, max: number): string | null {
   const parts = [v.comment.trim()];
   // Nothing was left to take a mark from, so don't say one was taken.
   if (v.misspelled.length > 0 && v.marks > 0) {
-    parts.push(`One mark off for spelling: ${v.misspelled.map((m) => m.correct.trim()).join(", ")}.`);
+    parts.push(`拼写错误扣 1 分，正确拼法：${v.misspelled.map((m) => m.correct.trim()).join("、")}。`);
   }
   return parts.filter(Boolean).join(" ").slice(0, 1000) || null;
 }
@@ -109,7 +109,7 @@ The teacher's earlier marks
 
 The comment
 - Leave "comment" empty when the answer earns every mark.
-- Otherwise write one or two short sentences to the student, in the language they answered in: what is right, then exactly what is missing or wrong. Be kind and plain. Do not mention the marking scheme, points like "M1", these rules, or spelling, which is added separately.
+- Otherwise write one or two short sentences to the student in simplified Chinese, whatever language they answered in: what is right, then exactly what is missing or wrong. Keep key terms in the language of the marking scheme, such as "photoreceptors", because the student must write them that way in the exam. Be kind and plain. Do not mention the marking scheme, points like "M1", these rules, or spelling, which is added separately.
 - "doubt" is one short sentence in English for the teacher, saying what you are unsure about. Leave it empty when you are sure.`;
 
 export const LOOKS = {
