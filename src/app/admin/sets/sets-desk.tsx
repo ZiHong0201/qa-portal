@@ -285,8 +285,14 @@ export function SetsDesk({
   const stay = (match: (set: BrowsableSet) => boolean) =>
     chapterKey && inChapter(folder, chapterKey, grade.grade).some(match) ? chapterKey : null;
 
-  useEffect(() => openPaper.current?.scrollIntoView({ block: "nearest" }), [openId]);
-  useEffect(() => openChapter.current?.scrollIntoView({ block: "nearest" }), [chapterKey]);
+  // In braces: newer Chromes return a promise here, which React would take
+  // for the effect's clean-up and crash on calling.
+  useEffect(() => {
+    openPaper.current?.scrollIntoView({ block: "nearest" });
+  }, [openId]);
+  useEffect(() => {
+    openChapter.current?.scrollIntoView({ block: "nearest" });
+  }, [chapterKey]);
 
   useEffect(() => {
     if (!notice) return;
