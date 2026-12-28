@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CHRISTMAS_2026, inSeason } from "@/lib/seasons";
+import { getLook } from "@/lib/seasons.server";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { getCheckInState } from "@/lib/check-in.server";
@@ -44,13 +44,14 @@ export default async function DashboardPage() {
   const userId = session!.user.id;
   const firstName = session!.user.name?.split(" ")[0] ?? t.fallbackName;
 
-  const [student, nav] = await Promise.all([
+  const [student, nav, look] = await Promise.all([
     prisma.user.findUnique({
       where: { id: userId },
       select: { grade: true, subjects: { select: { subject: true } } },
     }),
     // Already fetched by the layout this request, so the switch costs nothing.
     getStudentNav(userId),
+    getLook(),
   ]);
   // On a phone the home page opens with the points wallet and every page as
   // a tile; the bar's menus do that job on a computer.
@@ -60,7 +61,7 @@ export default async function DashboardPage() {
       base={base}
       balance={nav.balance.balance}
       groups={studentNavGroups(shellText[lang], base, nav)}
-      christmas={inSeason(CHRISTMAS_2026)}
+      christmas={look.key === "christmas"}
     />
   );
   // A reply from the teacher takes the banner's place, and shows even while

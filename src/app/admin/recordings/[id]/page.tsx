@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { auth } from "@/auth";
 import { RecordingPlayer } from "@/components/recording-player";
-import { brandLogo } from "@/lib/brand";
+import { brandInLook } from "@/lib/brand";
+import { getLook } from "@/lib/seasons.server";
 import { brandForCentreId } from "@/lib/brand.server";
 import { recordingWatermark } from "@/lib/recordings";
 import { recordingWithExchanges, videoForStaff } from "@/lib/recordings.server";
@@ -39,7 +40,7 @@ export default async function RecordingAdminPage(props: PageProps<"/admin/record
                 src={`/api/recordings/${video.id}/video`}
                 title={video.lesson}
                 watermark={recordingWatermark(session?.user.name ?? "")}
-                logo={brandLogo(await brandForCentreId(recording.centreId))?.small ?? null}
+                logo={brandInLook(await brandForCentreId(recording.centreId), (await getLook()).key).logo?.small ?? null}
                 logoutTo={null}
               />
             </>

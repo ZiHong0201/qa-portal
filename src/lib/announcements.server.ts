@@ -13,6 +13,7 @@ import {
 import { centreForLink } from "@/lib/centres";
 import type { FrontDoorSlug } from "@/lib/front-door";
 import { seasonalNotices } from "@/lib/seasons";
+import { getLook } from "@/lib/seasons.server";
 
 export type LiveAnnouncement = { id: string; message: string };
 
@@ -127,13 +128,13 @@ export async function getLivePopupAds(viewer: NoticeViewer): Promise<LivePopupAd
 /** The notices on screen right now for `viewer`, oldest first. */
 export async function getLiveAnnouncements(viewer: NoticeViewer): Promise<LiveAnnouncement[]> {
   const now = Date.now();
-  const { announcements } = await getSwitchedOn();
+  const [{ announcements }, look] = await Promise.all([getSwitchedOn(), getLook()]);
   return [
     ...announcements
       .filter((a) => showsInBar(a.placement) && isLive(a, now) && shownTo(viewer, a.centreIds))
       .map(({ id, message }) => ({ id, message })),
     // Holiday wishes (lib/seasons), to everyone, after the admins' notices.
-    ...seasonalNotices(now),
+    ...seasonalNotices(look.key),
   ];
 }
 
@@ -151,9 +152,10 @@ export async function getLoginPageContent(
   door: FrontDoorSlug
 ): Promise<{ notices: LiveAnnouncement[]; images: LivePopupAd[] }> {
   const now = Date.now();
-  const [{ announcements, popupAds, loginSwitches }, centre] = await Promise.all([
+  const [{ announcements, popupAds, loginSwitches }, centre, look] = await Promise.all([
     getSwitchedOn(),
     centreForLink(door),
+    getLook(),
   ]);
   const viewer = { centreId: centre?.id ?? null };
   return {
@@ -162,7 +164,7 @@ export async function getLoginPageContent(
           ...announcements
             .filter((a) => showsOnLogin(a.placement) && isLive(a, now) && shownTo(viewer, a.centreIds))
             .map(({ id, message }) => ({ id, message })),
-          ...seasonalNotices(now),
+          ...seasonalNotices(look.key),
         ]
       : [],
     images: loginSwitches.image

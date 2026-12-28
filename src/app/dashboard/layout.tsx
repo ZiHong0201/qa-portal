@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { PortalSnow } from "@/components/portal-snow";
-import { CHRISTMAS_2026, inSeason } from "@/lib/seasons";
+import { PortalBackdrop } from "@/components/festive/backdrops";
+import { getLook } from "@/lib/seasons.server";
 import { redirect } from "next/navigation";
 import { auth } from "@/auth";
 import { Nav } from "@/components/nav";
@@ -61,7 +61,11 @@ export default async function DashboardLayout({
   // Staff see their own centres' notices; the super admin, all of them.
   const staffCentres = session && !isStudent && isStaff(session) ? await visibleCentreIds(session) : null;
   const viewer = nav ? { centreId: nav.centreId } : staffCentres ? { centreIds: staffCentres } : "all";
-  const [announcements, popupAds] = await Promise.all([getLiveAnnouncements(viewer), getLivePopupAds(viewer)]);
+  const [announcements, popupAds, look] = await Promise.all([
+    getLiveAnnouncements(viewer),
+    getLivePopupAds(viewer),
+    getLook(),
+  ]);
 
   // A student still on the password they were given sets their own before
   // anything else. Read in the same cached query as the nav, so it costs
@@ -81,14 +85,14 @@ export default async function DashboardLayout({
     <UiLangProvider lang={lang}>
       <PetLookProvider value={nav?.pet ?? null}>
         <QuestionHintProvider>
-          {/* isolate: the Christmas snow (PortalSnow) sits behind the cards but
+          {/* isolate: the day's design (PortalBackdrop) sits behind the cards but
             above this grey. */}
           <div className="isolate min-h-screen bg-gray-50">
-            {inSeason(CHRISTMAS_2026) && <PortalSnow />}
             {/* Above the sticky nav, so the ticker scrolls away once read rather
               than holding a strip of every screen for the rest of the session. */}
             <AnnouncementBar announcements={announcements} />
             <Nav />
+            <PortalBackdrop look={look} />
             {/* Extra room at the bottom on a phone for a student's tab bar. */}
             <div className={`mx-auto max-w-4xl px-4 py-8 ${isStudent ? "pb-28 md:pb-8" : ""}`}>
               {isStudent && <PushBanner />}

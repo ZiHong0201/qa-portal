@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { SantaHat } from "@/components/santa-hat";
-import { CHRISTMAS_2026, inSeason } from "@/lib/seasons";
+import { getLook } from "@/lib/seasons.server";
 import { auth } from "@/auth";
 import { getStudentNav } from "@/lib/points";
 import { canManageRecordings } from "@/lib/recordings.server";
@@ -9,7 +9,7 @@ import { CountBadge, NavDrawer, type NavLink } from "@/components/nav-drawer";
 import { LanguageToggle } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { shellText } from "@/lib/text/shell";
-import { BRANDS, hasIntroTour } from "@/lib/brand";
+import { brandInLook, BRANDS, hasIntroTour } from "@/lib/brand";
 import { brandForCentreId, brandForParent, brandForStaff, staffLoginPath } from "@/lib/brand.server";
 import { currentVisibleCentreIds, currentVisibleStudentsWhere, isSuperAdmin } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
@@ -86,7 +86,7 @@ export async function Nav() {
   const isParent = role === "PARENT";
 
   const lang = isStaff ? "en" : await getUiLang();
-  const [base, theme] = await Promise.all([viewerBase(), getTheme()]);
+  const [base, theme, look] = await Promise.all([viewerBase(), getTheme(), getLook()]);
   const t = shellText[lang];
 
   let balance: number | null = null;
@@ -212,7 +212,7 @@ export async function Nav() {
             base={base}
             userName={session.user.name ?? ""}
             balance={balance}
-            brand={brand}
+            brand={brandInLook(brand, look.key)}
           >
             <ThemeToggle initial={theme} label className="mb-2" />
             {logOut}
@@ -290,8 +290,8 @@ export async function Nav() {
                 data-tour="points"
                 className="relative inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-sm font-semibold whitespace-nowrap text-amber-800 ring-1 ring-amber-100"
               >
-                {/* Over Christmas (lib/seasons) the coin wears a Santa hat. */}
-                {inSeason(CHRISTMAS_2026) && (
+                {/* While the portal wears Christmas (lib/seasons) the coin wears a Santa hat. */}
+                {look.key === "christmas" && (
                   <SantaHat id="coin-hat" className="absolute -top-4 -left-2 w-[30px] -rotate-[22deg]" />
                 )}
                 <span aria-hidden>🪙</span>

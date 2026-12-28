@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
-import { BRANDS, type Brand, brandLogo } from "@/lib/brand";
+import { BRANDS, type Brand, brandInLook } from "@/lib/brand";
+import { getLook } from "@/lib/seasons.server";
 import { FRONT_DOORS, isFrontDoorSlug } from "@/lib/front-door";
 import { MAINTENANCE_PATH, SESSION_COOKIES, formatMaintenanceUntil } from "@/lib/maintenance";
 import { getMaintenanceState } from "@/lib/maintenance.server";
 import { MaintenanceArt } from "@/components/maintenance-art";
 
 // Shown in place of every student and parent page while maintenance mode is on
-// (lib/maintenance.ts). The only database read is the switch, which falls back
-// to its last answer if the database is down - no session check, no brand
-// lookup. The brand comes from the address or the front-door cookie instead.
+// (lib/maintenance.ts). The only database reads are the switch, which falls
+// back to its last answer if the database is down, and the day's design
+// (lib/seasons), which falls back to the calendar's - no session check, no
+// brand lookup. The brand comes from the address or the front-door cookie.
 
 export const metadata: Metadata = {
   title: "Under maintenance · 系统维护中",
@@ -35,7 +37,7 @@ export default async function MaintenancePage({
   const on = state.on;
   // The super admin's own words, shown as typed in place of the usual message.
   const reason = on ? state.reason : null;
-  const logo = brandLogo(brand);
+  const { logo } = brandInLook(brand, (await getLook()).key);
 
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-b from-sky-50 to-white px-5 py-10">

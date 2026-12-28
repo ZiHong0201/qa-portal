@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { auth } from "@/auth";
 import { RecordingPlayer } from "@/components/recording-player";
-import { brandLogo } from "@/lib/brand";
+import { brandInLook } from "@/lib/brand";
+import { getLook } from "@/lib/seasons.server";
 import { viewerBrand } from "@/lib/brand.server";
 import { viewerBase } from "@/lib/front-door.server";
 import { getUiLang } from "@/lib/i18n.server";
@@ -16,7 +17,7 @@ export default async function RecordingPage(props: PageProps<"/dashboard/recordi
   const session = await auth();
   const lang = await getUiLang();
   const t = rewardsText[lang].gift;
-  const [video, brand] = await Promise.all([videoForStudent(session!.user.id, id), viewerBrand()]);
+  const [video, brand, look] = await Promise.all([videoForStudent(session!.user.id, id), viewerBrand(), getLook()]);
 
   return (
     <div>
@@ -38,7 +39,7 @@ export default async function RecordingPage(props: PageProps<"/dashboard/recordi
             src={`/api/recordings/${video.id}/video`}
             title={video.lesson}
             watermark={recordingWatermark(session!.user.name ?? "")}
-            logo={brandLogo(brand)?.small ?? null}
+            logo={brandInLook(brand, look.key).logo?.small ?? null}
             logoutTo={brand.signedOutHome}
           />
         </>

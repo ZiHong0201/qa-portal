@@ -1,10 +1,10 @@
 import { Nunito, ZCOOL_QingKe_HuangYou } from "next/font/google";
 import { LanguageToggle } from "@/components/ui-language";
-import { BRANDS, brandWordmark } from "@/lib/brand";
-import { CHRISTMAS_2026, inSeason } from "@/lib/seasons";
+import { BRANDS, brandInLook } from "@/lib/brand";
+import { getLook } from "@/lib/seasons.server";
 import type { UiLang } from "@/lib/i18n";
 import { LoginImages } from "@/components/login-images";
-import { Snowfall } from "@/components/snowfall";
+import { LoginBackdrop, LoginGarland } from "@/components/festive/backdrops";
 import type { LivePopupAd } from "@/lib/announcements.server";
 
 // YH Ideal's own front door, made to look like yhidealacademy.com rather than
@@ -17,15 +17,13 @@ import type { LivePopupAd } from "@/lib/announcements.server";
 const display = ZCOOL_QingKe_HuangYou({ weight: "400", subsets: ["latin"], variable: "--font-yh-display" });
 const body = Nunito({ subsets: ["latin"], variable: "--font-yh-body" });
 
-const brand = BRANDS.yhideal;
-
 /**
  * A split page: the centre's whole logo on white at the left, on the ground
  * it was drawn for, and the page's form on a white card over navy at the
  * right. On a phone the logo becomes a band across the top, curving into the
  * form below it.
  */
-export function YhShell({
+export async function YhShell({
   lang,
   heading,
   intro,
@@ -39,8 +37,10 @@ export function YhShell({
   images?: LivePopupAd[];
   children: React.ReactNode;
 }) {
-  const wordmark = brandWordmark(brand);
-  const christmas = inSeason(CHRISTMAS_2026);
+  // The day's design (lib/seasons), and the logo that goes with it.
+  const look = await getLook();
+  const brand = brandInLook(BRANDS.yhideal, look.key);
+  const { wordmark } = brand;
   return (
     <main
       className={`${display.variable} ${body.variable} relative flex min-h-dvh flex-col bg-[#1B2B4B] font-[family-name:var(--font-yh-body)] md:flex-row`}
@@ -54,6 +54,8 @@ export function YhShell({
           <span className="absolute -top-24 -left-20 h-72 w-72 rounded-full bg-[#1B2B4B]/[0.04]" />
           <span className="absolute -bottom-32 left-1/3 h-96 w-96 rounded-full bg-[#1B2B4B]/[0.035]" />
         </div>
+
+        <LoginGarland look={look} className="md:hidden" />
 
         <div className="absolute top-4 right-4 md:hidden">
           <LanguageToggle />
@@ -96,9 +98,8 @@ export function YhShell({
       </aside>
 
       <section className="relative flex flex-1 flex-col items-center justify-center px-4 pt-4 pb-8 md:px-10 md:py-12">
-        {/* Snow on the navy side over Christmas (lib/seasons). */}
-        {christmas && <Snowfall />}
-        <div className="absolute top-5 right-5 hidden md:block">
+        <LoginBackdrop look={look} />
+        <div className="absolute top-5 right-5 z-30 hidden md:block">
           <LanguageToggle />
         </div>
         <div className="relative flex w-full max-w-sm items-center justify-center gap-12 lg:max-w-4xl">
@@ -119,6 +120,7 @@ export function YhShell({
           )}
         </div>
       </section>
+      <LoginGarland look={look} className="z-20 hidden md:block" />
     </main>
   );
 }
