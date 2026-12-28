@@ -108,6 +108,7 @@ export const authText = defineText({
     validEmail: "Enter a valid email.",
     validParentEmail: "Enter a valid email for your parent.",
     parentEmailSame: "Your parent's email must be different from yours.",
+    requestsFull: "Too many requests are waiting right now, so yours was not sent. Try again tomorrow.",
     requestSent:
       "Request sent. Once your teacher approves it, you will get an email with a link to verify your account - check the spam folder too.",
   },
@@ -203,6 +204,7 @@ export const authText = defineText({
     validEmail: "请输入有效的电邮。",
     validParentEmail: "请输入家长的有效电邮。",
     parentEmailSame: "家长的电邮不能和你的一样。",
+    requestsFull: "目前等待批准的申请太多，你的申请没有送出。请明天再试。",
     requestSent: "申请已送出。老师批准后，你会收到一封电邮，里面有验证账号的链接，也记得查看垃圾邮件。",
   },
 });

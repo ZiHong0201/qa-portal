@@ -6,6 +6,7 @@ import { RequestRow } from "./request-row";
 import { RequestList } from "./request-list";
 import { getCentres, centresWithin } from "@/lib/centres";
 import { currentVisibleCentreIds } from "@/lib/permissions";
+import { getAutoApprove } from "@/lib/auto-approve.server";
 
 const asked = (d: Date) =>
   d.toLocaleString("en-GB", {
@@ -27,7 +28,7 @@ export default async function AccountRequestsPage({
   // A teacher sees the requests naming one of their centres; everything else
   // waits for an admin, who sees them all.
   const visible = await currentVisibleCentreIds();
-  const [requests, grades, subjects, allCentres] = await Promise.all([
+  const [requests, grades, subjects, allCentres, autoApprove] = await Promise.all([
     prisma.accountRequest.findMany({
       where: visible === null ? {} : { centreId: { in: visible } },
       orderBy: { createdAt: "asc" },
@@ -35,6 +36,7 @@ export default async function AccountRequestsPage({
     getGradeNames(),
     getSubjectNames(),
     getCentres(),
+    getAutoApprove(),
   ]);
   const centres = centresWithin(allCentres, visible);
 
@@ -69,6 +71,13 @@ export default async function AccountRequestsPage({
         link works for 7 days; after that they can use &ldquo;Forgot password?&rdquo; on the login page. With a parent&apos;s
         email, the parent gets a parent account too (or, already having one, the student is added to it) and an email
         about it.
+        {autoApprove.on && (
+          <>
+            {" "}
+            New requests are approved automatically, up to {autoApprove.perDay} students a day; the ones listed here are
+            waiting for you, or for the next day.
+          </>
+        )}
       </p>
 
       {grades.length === 0 || subjects.length === 0 ? (

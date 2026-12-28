@@ -16,8 +16,8 @@ import {
   unknownPasswordHash,
 } from "@/lib/parents.server";
 
-/** Waiting requests at once; past this the form quietly stops taking more. */
-const MAX_PENDING = 100;
+/** Waiting requests at once; past this the form says it is full, so nobody waits for an email that will not come. */
+const MAX_PENDING = 1000;
 
 // One schema per language, so its messages come back in the visitor's.
 const requestSchemaIn = (t: (typeof authText)[UiLang]) =>
@@ -64,7 +64,9 @@ export async function requestAccount(
   if (grades.length > 0 && !grades.includes(input.grade)) return { error: authText[lang].selectGrade };
   const centreId = centre?.id ?? null;
   const grade = input.grade || null;
-  if (!user && pending < MAX_PENDING) {
+  // Said to everyone alike, so it gives away nothing about the email.
+  if (pending >= MAX_PENDING) return { error: authText[lang].requestsFull };
+  if (!user) {
     // Asking twice keeps the first request rather than failing on the unique email.
     await prisma.accountRequest.upsert({
       where: { email },

@@ -26,6 +26,8 @@ import {
 import { MaintenanceScheduleForm } from "./maintenance-schedule-form";
 import { PetItemsForm } from "./pet-items-form";
 import { PetCollectionForm } from "./pet-collection-form";
+import { AutoApproveForm } from "./auto-approve-form";
+import { approvedToday, autoApprovePausedToday, getAutoApprove, missingDefaultSubjects } from "@/lib/auto-approve.server";
 import { getPetCollection, getPetPricing } from "@/lib/pet-house.server";
 import { dayKey } from "@/lib/check-in";
 import { MasterDataTabs } from "./tabs";
@@ -34,7 +36,7 @@ export default async function MasterDataPage() {
   // Checked here as well as in the layout: Next renders the two side by side,
   // so the layout's redirect alone would still send this page's data along.
   if (!(await isSuperAdmin(await auth()))) redirect("/admin");
-  const [grades, subjects, centres, gameOn, maintenance, petPricing, petCollection] = await Promise.all([
+  const [grades, subjects, centres, gameOn, maintenance, petPricing, petCollection, autoApprove, approved, paused, missing] = await Promise.all([
     prisma.grade.findMany({ orderBy: [{ order: "asc" }, { name: "asc" }] }),
     prisma.subject.findMany({ orderBy: { name: "asc" } }),
     prisma.centre.findMany({
@@ -49,6 +51,10 @@ export default async function MasterDataPage() {
     getMaintenanceState(),
     getPetPricing(),
     getPetCollection(),
+    getAutoApprove(),
+    approvedToday(),
+    autoApprovePausedToday(),
+    missingDefaultSubjects(),
   ]);
   const backAt = formatMaintenanceUntil(maintenance.until);
 
@@ -242,6 +248,7 @@ export default async function MasterDataPage() {
         </form>
       </div>
 
+      <AutoApproveForm settings={autoApprove} approvedToday={approved} paused={paused} missing={missing} />
       <PetItemsForm pricing={petPricing} today={dayKey()} />
       <PetCollectionForm collection={petCollection} />
 

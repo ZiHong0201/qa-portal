@@ -1,18 +1,21 @@
 "use server";
 
 import { headers } from "next/headers";
+import { after } from "next/server";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { canAssignCentre, requireStaff, visibleCentreIds } from "@/lib/permissions";
+import { canAssignCentre, requireStaff, requireSuperAdmin, visibleCentreIds } from "@/lib/permissions";
 import { prisma } from "@/lib/prisma";
 import { type Result, authLang, resetLinkOrigin } from "@/lib/password.server";
 import { approveAccountRequest, rejectAccountRequest, requestAccount } from "@/lib/account-request.server";
 import { logActivity } from "@/lib/activity.server";
+import { autoApproveWaiting, saveAutoApprove } from "@/lib/auto-approve.server";
+import { MAX_PER_DAY, validPerDay } from "@/lib/auto-approve";
 
 const text = (v: FormDataEntryValue | null) => (typeof v === "string" ? v : "");
 
 export async function requestStudentAccount(_prev: Result, formData: FormData): Promise<Result> {
-  return requestAccount(
+  const result = await requestAccount(
     {
       name: text(formData.get("name")),
       email: text(formData.get("email")),
@@ -22,6 +25,40 @@ export async function requestStudentAccount(_prev: Result, formData: FormData): 
     },
     await authLang()
   );
+  if (result.success) {
+    const h = await headers();
+    const origin = resetLinkOrigin(h.get("host"), h.get("x-forwarded-proto"));
+    // After the answer has gone, so it takes no longer for a new email than
+    // for one with an account. A few at a time: the morning run has the rest.
+    after(async () => {
+      try {
+        await autoApproveWaiting(origin, 5);
+      } catch (e) {
+        console.error("automatic approval failed:", e instanceof Error ? e.message : e);
+      }
+    });
+  }
+  return result;
+}
+
+/**
+ * The switch for automatic approval, and how many a day. The same for every
+ * centre, so it is the super admin's.
+ */
+export async function setAutoApprove(_prev: Result, formData: FormData): Promise<Result> {
+  const session = await requireSuperAdmin();
+  const on = formData.get("on") === "on";
+  const perDay = validPerDay(Number(text(formData.get("perDay"))));
+  if (perDay === null) return { error: `Enter a number from 1 to ${MAX_PER_DAY}.` };
+  await saveAutoApprove({ on, perDay });
+  await logActivity(
+    session,
+    "account-request.auto-switch",
+    on ? `Automatic approval on, up to ${perDay} students a day` : "Turned automatic approval off"
+  );
+  revalidatePath("/admin/master-data");
+  revalidatePath("/admin/students/requests");
+  return { success: "Saved." };
 }
 
 /**
@@ -101,7 +138,11 @@ export async function approveRequests(items: BulkApproveItem[]): Promise<BulkApp
   const session = await requireStaff();
   const visible = await visibleCentreIds(session);
   const out: BulkApproveResult = { approved: [], errors: {} };
-  if (!Array.isArray(items) || items.length === 0 || items.length > 100) return out;
+  if (!Array.isArray(items) || items.length === 0) return out;
+  if (items.length > 100) {
+    for (const item of items) out.errors[String(item.id)] = "Approve at most 100 at a time.";
+    return out;
+  }
   const h = await headers();
   const origin = resetLinkOrigin(h.get("host"), h.get("x-forwarded-proto"));
 
