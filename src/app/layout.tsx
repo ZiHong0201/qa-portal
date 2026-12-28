@@ -10,6 +10,8 @@ import { UiLangProvider } from "@/components/ui-language";
 import { getUiLang } from "@/lib/i18n.server";
 import { getTheme } from "@/lib/theme.server";
 import { ThemeSync } from "@/components/theme-sync";
+import { brandMetadata } from "@/lib/brand";
+import { fallbackBrand } from "@/lib/brand.server";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -21,22 +23,17 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  title: "Mr Tan – Exercise Portal",
-  description: "Answer questions and earn credit.",
-  // Declared at the root so the portal is installable for students and
-  // admins alike. start_url is "/", which redirects by role, so each of them
-  // opens the app on their own home page.
-  manifest: "/manifest.webmanifest",
-  appleWebApp: { capable: true, title: "Mr Tan", statusBarStyle: "default" },
-  // Both listed explicitly: declaring an `icons` object at all stops Next
-  // auto-emitting the link for a file-based src/app/icon.png, so the tab icon
-  // has to be named here too or the browser falls back to nothing.
-  icons: {
-    icon: [{ url: "/icons/icon-192.png", type: "image/png" }],
-    apple: "/icons/apple-touch-icon.png",
-  },
-};
+// Declared at the root so the portal is installable for students and admins
+// alike, from any page. The name and icon a phone gives it are the brand's:
+// the viewer's own, or the one whose door this browser came through
+// (fallbackBrand), so a page with no metadata of its own never hands a YH
+// Ideal student Mr Tan's. Pages that know their brand better set their own.
+export async function generateMetadata(): Promise<Metadata> {
+  return {
+    ...brandMetadata(await fallbackBrand()),
+    description: "Answer questions and earn credit.",
+  };
+}
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
   const [lang, theme] = await Promise.all([getUiLang(), getTheme()]);
