@@ -178,7 +178,11 @@ function Tick({
 const inChapter = (sets: BrowsableSet[], key: string, grade: string | null) =>
   chapterFolders(sets, grade).find((c) => c.key === key)?.sets ?? [];
 
-/** Lets the panes end at the bottom of the window, each scrolling by itself. */
+/**
+ * Lets the panes end at the bottom of the window, each scrolling by itself.
+ * Each is also `relative`: the text only screen readers get is placed
+ * absolutely, and would otherwise stretch the page instead of its pane.
+ */
 function useFillWindow() {
   const ref = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
@@ -452,7 +456,7 @@ export function SetsDesk({
               {listed.filter(isOut).length} of {listed.length} released
             </span>
           </div>
-          <ul className="min-h-0 flex-1 overflow-y-auto">
+          <ul className="relative min-h-0 flex-1 overflow-y-auto">
             {chapters.map((c) => {
               const isOpen = c.key === chapterKey;
               return (
@@ -500,7 +504,7 @@ export function SetsDesk({
             {chapter && <span className="text-xs text-gray-500">{releasedCount(chapter.sets)}</span>}
           </div>
           {/* The key starts each chapter's list at its top. */}
-          <ul key={`${subject}|${grade.label}|${chapterKey}`} className="min-h-0 flex-1 overflow-y-auto">
+          <ul key={`${subject}|${grade.label}|${chapterKey}`} className="relative min-h-0 flex-1 overflow-y-auto">
             {papers.map((set, i) => {
               const isOpen = set.id === openId;
               const ownKind = setKind(set.title);
@@ -693,7 +697,7 @@ export function SetsDesk({
                   {canEdit && <DotsButton label={`More for ${open.title}, open now`} onOpen={(...from) => openSetMenu(open, ...from)} />}
                 </div>
               </div>
-              <div key={open.id} className="@container min-h-0 flex-1 overflow-y-auto">
+              <div key={open.id} className="@container relative min-h-0 flex-1 overflow-y-auto">
                 <SetQuestions setId={open.id} />
               </div>
             </>
