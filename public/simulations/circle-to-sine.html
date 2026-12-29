@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Circle to sine graph</title>
+<meta name="claude:search" content="An interactive physics simulation that shows how a point moving round a circle draws a sine graph. Play it or drag the dot, change the radius and the turning speed, and read the amplitude, period and frequency from the displacement-time graph. Works on phones, in English, Malay and Chinese. Also called circular motion to sinusoidal wave, or unit circle animation.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17102a);--ink:light-dark(#21143d,#f4effc);--soft:light-dark(#5d5273,#c0b5d6);--line:light-dark(#d9d0e6,#43365f);--panel:light-dark(#f6f1fb,#231939);--pink:light-dark(#c8106a,#ff79b8);--blue:light-dark(#2a5fc0,#8fb8ff);--good:light-dark(#0b6b3a,#7fe0a8);--bad:light-dark(#a8261a,#ffa394);--scene:light-dark(#fdfcf8,#1d1433)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+header{background:#2f1763;color:#fff;padding:12px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+h1{font-size:clamp(23px,5vw,34px);line-height:1.1;margin:0;font-weight:800}
+h2{font-size:21px;line-height:1.2;margin:0 0 10px;font-weight:800}
+button{font:inherit;color:inherit;min-height:44px;border-radius:10px;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
+#langs{display:flex;gap:4px}
+#langs button{background:none;border:1px solid #8d78c4;color:#fff;padding:0 13px}
+#langs button[aria-pressed=true]{background:#fff;color:#2f1763;font-weight:800;border-color:#fff}
+main{max-width:1160px;margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#lab,#quiz{grid-column:1/-1}
+#box{background:var(--scene);overflow:hidden}
+#scene{display:block;width:100%;user-select:none;-webkit-user-select:none}
+#scene text{font:600 13px Figtree,"PingFang SC","Noto Sans SC",sans-serif;fill:var(--soft)}
+#scene .g{stroke:var(--line);fill:none}#scene .ax{stroke:var(--ink);fill:none;stroke-width:1.5}
+#scene .ring{fill:none;stroke:var(--soft);stroke-width:1.5}
+#scene .one{fill:none;stroke:var(--pink);stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round}
+#scene .more{fill:none;stroke:var(--blue);stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round}
+#scene .last{fill:none;stroke:var(--soft);stroke-width:1.8;stroke-dasharray:5 5}
+#scene .link{fill:none;stroke:var(--ink);stroke-dasharray:2 4;stroke-width:1.3}
+#scene .h{fill:none;stroke:var(--good);stroke-width:3}
+#scene .mk{fill:none;stroke:var(--ink);stroke-width:1.6}
+#scene text.k{fill:var(--ink);font-weight:800}#scene text.hk{fill:var(--good);font-weight:800}
+#tags text{paint-order:stroke;stroke:var(--scene);stroke-width:5px;stroke-linejoin:round}
+#dot{cursor:grab;touch-action:none;outline-offset:-6px}#dot:active{cursor:grabbing}
+#read{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:0;background:var(--panel);border-block:1px solid var(--line)}
+#read div{padding:9px 8px 8px 14px}#read dt{font-size:13.5px;line-height:1.25;color:var(--soft);font-weight:600}
+#read dd{margin:2px 0 0;font-size:19px;line-height:1.2;font-weight:800;font-variant-numeric:tabular-nums}
+#act{padding:14px 16px 16px;background:#2f1763;color:#fff}
+#msg{margin:0 0 12px;min-height:2.8em;font-weight:600;font-size:17px;line-height:1.4}
+.row{display:flex;gap:10px}
+#play{flex:1.6;background:#ff4fa0;color:#2a0b22;border:0;font-weight:800;min-height:56px}
+#again{flex:1;background:#fff;color:#2f1763;border:0;font-weight:800;min-height:56px}
+#set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 26px;margin-top:12px}
+#set label{display:block;font-weight:600}#set span{display:flex;justify-content:space-between;gap:8px;line-height:1.3}
+#set output{font-weight:800;text-align:right}
+input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:#ff4fa0;color-scheme:dark;cursor:pointer;touch-action:pan-y}
+section{padding:20px max(20px,2vw)}
+#res{border-left:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:8px 4px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.25;height:38px}
+th{font-weight:600;color:var(--soft);vertical-align:bottom}th:first-child,td:first-child{text-align:left}
+#map th,#map td{text-align:left;padding-right:10px}#map td:last-child{font-weight:600}
+#sum{margin:14px 0 0;font-size:17px;font-weight:600}#sum b{display:block;font-size:21px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--good)}
+.hint{color:var(--soft);font-size:15px;margin:10px 0 0}
+#find{margin:12px 0 0;font-weight:600;min-height:3em}
+#quiz{background:var(--panel)}
+#qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+#qs p{font-weight:600;margin:0 0 10px}
+#qs button{display:block;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);padding:9px 13px;margin-bottom:8px;line-height:1.35}
+#qs button.y{border:2px solid var(--good);color:var(--good);font-weight:600}
+#qs button.n{border:2px solid var(--bad);color:var(--bad)}
+#qs .why{font-weight:400;min-height:1em;margin:4px 0 0}
+.embed h1{display:none}.embed header{justify-content:flex-end}
+@media(max-width:700px){main{grid-template-columns:minmax(0,1fr)}#read{grid-template-columns:repeat(3,minmax(0,1fr))}#set,#qs{grid-template-columns:minmax(0,1fr)}#res{border-left:0;border-top:1px solid var(--line)}header{padding-block:8px}#msg{min-height:4.2em}}
+</style>
+</head>
+<body>
+<header><h1 data-t="title"></h1><div id="langs" role="group" aria-label="Language"><button id="l-en" lang="en">EN</button><button id="l-ms" lang="ms">BM</button><button id="l-zh" lang="zh">中文</button></div></header>
+<main>
+<div id="lab">
+<div id="box"><svg id="scene" role="group" aria-labelledby="sceneT"><title id="sceneT"></title><g id="back"></g><g id="live"></g><g id="tags"></g><circle id="dot" r="26" fill="transparent"/></svg></div>
+<dl id="read"></dl>
+<div id="act"><p id="msg" aria-live="polite"></p>
+<div class="row"><button id="play"></button><button id="again" data-t="again"></button></div>
+<div id="set">
+<label><span><b data-t="time"></b><output id="o-t" for="s-t"></output></span><input id="s-t" type="range" min="0" max="8" step="0.05"></label>
+<label><span><b data-t="radius"></b><output id="o-a" for="s-a"></output></span><input id="s-a" type="range" min="1" max="4" step="1"></label>
+<label><span><b data-t="speed"></b><output id="o-v" for="s-v"></output></span><input id="s-v" type="range" min="0" max="4" step="1"></label>
+</div></div>
+</div>
+<section><h2 data-t="match"></h2><table id="map"><thead><tr><th data-t="onC"></th><th data-t="onG"></th></tr></thead><tbody id="mb"></tbody></table><p id="sum"><span data-t="rule"></span><b id="calc"></b></p></section>
+<section id="res"><h2 data-t="results"></h2><table><thead><tr><th data-t="hA"></th><th data-t="hN"></th><th data-t="hT"></th><th data-t="hF"></th></tr></thead><tbody id="tb"></tbody></table><p id="find"></p></section>
+<section id="quiz"><h2 data-t="check"></h2><div id="qs"></div><p class="hint" data-t="note"></p></section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const T={
+en:{title:"Circle to sine graph",play:"Play",pause:"Pause",again:"Start again",time:"Time",radius:"Radius",speed:"Turning speed",one:p=>`1 turn in ${p} s`,
+y:"Displacement (cm)",x:"Time (s)",turns:"Full turns",last:"last graph",wave:"one period",
+r:["Time","Angle turned","Displacement","Amplitude A","Period T","Frequency f"],
+start:"Press Play, or drag the dot round the circle, to draw the graph.",
+q:["The point rises to the top, so the graph rises to its crest.","The point comes back to the centre line, so the graph falls back to zero.","The point goes down to the bottom, so the graph falls to its trough.","The point comes back to where it started, so the graph returns to zero."],
+full:p=>`One full turn gives one complete wave. The time it took is the period, T = ${p} s.`,
+count:"Count the turns. Each full turn draws one complete wave.",
+end:(n,p,f)=>`${n} ${n===1?"turn":"turns"} in 8 s, so T = 8 ÷ ${n} = ${p} s and f = 1 ÷ ${p} = ${f} Hz.`,
+match:"What the circle becomes",onC:"On the circle",onG:"On the graph",
+map:[["Height above or below the centre","Displacement"],["Radius","Amplitude, A"],["One full turn","One complete wave"],["Time for one full turn","Period, T"],["Turns in one second","Frequency, f"]],
+rule:"Displacement = radius × sin (angle turned)",
+results:"Your results",hA:"Radius (cm)",hN:"Turns in 8 s",hT:"Period T (s)",hF:"Frequency f (Hz)",
+f0:"Let the time reach 8 s to fill in a row. Then change the speed or the radius and try again.",fT:"Turning faster makes the period shorter and the frequency higher.",fA:"A bigger radius gives a bigger amplitude, but the period stays the same.",
+check:"Check yourself",note:"This is a model. The point turns at a steady speed and nothing slows it down, so every wave has the same height.",
+Q:[["The point takes 2 s to go round once. What is the period of the graph?",["1 s","2 s","4 s"],1,"The time for one full turn is the period."],["The radius is doubled, but the speed of turning stays the same. What happens to the graph?",["Amplitude doubles, period stays the same","Amplitude stays the same, period doubles","Both double"],0,"The radius sets the amplitude. Only the turning speed changes the period."],["A graph shows 4 complete waves in 8 s. What is the frequency?",["0.5 Hz","2 Hz","32 Hz"],0,"T = 8 ÷ 4 = 2 s, so f = 1 ÷ 2 = 0.5 Hz."]],yes:"Correct. ",no:"Not this one. "},
+ms:{title:"Bulatan kepada graf sinus",play:"Main",pause:"Jeda",again:"Mula semula",time:"Masa",radius:"Jejari",speed:"Kelajuan putaran",one:p=>`1 putaran dalam ${p} s`,
+y:"Sesaran (cm)",x:"Masa (s)",turns:"Putaran lengkap",last:"graf tadi",wave:"satu tempoh",
+r:["Masa","Sudut diputar","Sesaran","Amplitud A","Tempoh T","Frekuensi f"],
+start:"Tekan Main, atau seret titik mengelilingi bulatan, untuk melukis graf.",
+q:["Titik naik ke bahagian paling atas, jadi graf naik ke puncak.","Titik kembali ke garis tengah, jadi graf turun semula ke sifar.","Titik turun ke bahagian paling bawah, jadi graf turun ke lembangan.","Titik kembali ke tempat mula, jadi graf kembali ke sifar."],
+full:p=>`Satu putaran lengkap menghasilkan satu gelombang lengkap. Masa yang diambil ialah tempoh, T = ${p} s.`,
+count:"Kira putarannya. Setiap putaran lengkap melukis satu gelombang lengkap.",
+end:(n,p,f)=>`${n} putaran dalam 8 s, jadi T = 8 ÷ ${n} = ${p} s dan f = 1 ÷ ${p} = ${f} Hz.`,
+match:"Daripada bulatan kepada graf",onC:"Pada bulatan",onG:"Pada graf",
+map:[["Tinggi di atas atau di bawah pusat","Sesaran"],["Jejari","Amplitud, A"],["Satu putaran lengkap","Satu gelombang lengkap"],["Masa bagi satu putaran lengkap","Tempoh, T"],["Bilangan putaran dalam satu saat","Frekuensi, f"]],
+rule:"Sesaran = jejari × sin (sudut diputar)",
+results:"Keputusan anda",hA:"Jejari (cm)",hN:"Putaran dalam 8 s",hT:"Tempoh T (s)",hF:"Frekuensi f (Hz)",
+f0:"Biarkan masa mencapai 8 s untuk mengisi satu baris. Kemudian ubah kelajuan atau jejari dan cuba lagi.",fT:"Putaran yang lebih laju menjadikan tempoh lebih pendek dan frekuensi lebih tinggi.",fA:"Jejari yang lebih besar memberi amplitud yang lebih besar, tetapi tempoh tidak berubah.",
+check:"Uji diri anda",note:"Ini ialah model. Titik berputar dengan kelajuan tetap dan tiada apa-apa yang memperlahankannya, jadi setiap gelombang sama tinggi.",
+Q:[["Titik mengambil 2 s untuk satu putaran lengkap. Berapakah tempoh graf itu?",["1 s","2 s","4 s"],1,"Masa bagi satu putaran lengkap ialah tempoh."],["Jejari digandakan dua kali, tetapi kelajuan putaran tidak berubah. Apakah yang berlaku kepada graf?",["Amplitud menjadi dua kali ganda, tempoh tidak berubah","Amplitud tidak berubah, tempoh menjadi dua kali ganda","Kedua-duanya menjadi dua kali ganda"],0,"Jejari menentukan amplitud. Hanya kelajuan putaran mengubah tempoh."],["Satu graf menunjukkan 4 gelombang lengkap dalam 8 s. Berapakah frekuensinya?",["0.5 Hz","2 Hz","32 Hz"],0,"T = 8 ÷ 4 = 2 s, jadi f = 1 ÷ 2 = 0.5 Hz."]],yes:"Betul. ",no:"Bukan yang ini. "},
+zh:{title:"从圆到正弦曲线",play:"播放",pause:"暂停",again:"重新开始",time:"时间",radius:"半径",speed:"转动快慢",one:p=>`${p} s 转一圈`,
+y:"位移 (cm)",x:"时间 (s)",turns:"已转整圈",last:"上一条曲线",wave:"一个周期",
+r:["时间","转过的角度","位移","振幅 A","周期 T","频率 f"],
+start:"按“播放”，或拖动圆上的点，就会画出曲线。",
+q:["点升到最高处，所以曲线升到波峰。","点回到中线，所以曲线降回零。","点降到最低处，所以曲线降到波谷。","点回到起点，所以曲线回到零。"],
+full:p=>`转完一整圈，就画出一个完整的波。所用的时间就是周期，T = ${p} s。`,
+count:"数一数转了几圈。每转一整圈，就画出一个完整的波。",
+end:(n,p,f)=>`8 s 内转了 ${n} 圈，所以 T = 8 ÷ ${n} = ${p} s，f = 1 ÷ ${p} = ${f} Hz。`,
+match:"圆怎样变成曲线",onC:"在圆上",onG:"在曲线上",
+map:[["在圆心上方或下方的高度","位移"],["半径","振幅 A"],["转一整圈","一个完整的波"],["转一整圈的时间","周期 T"],["一秒内转的圈数","频率 f"]],
+rule:"位移 = 半径 × sin（转过的角度）",
+results:"你的结果",hA:"半径 (cm)",hN:"8 s 内的圈数",hT:"周期 T (s)",hF:"频率 f (Hz)",
+f0:"让时间走到 8 s，就会填好一行。然后改变快慢或半径，再试一次。",fT:"转得越快，周期越短，频率越高。",fA:"半径越大，振幅越大，但周期不变。",
+check:"考考自己",note:"这是一个模型。点以固定的快慢转动，没有东西让它慢下来，所以每个波都一样高。",
+Q:[["点转一整圈需要 2 s。曲线的周期是多少？",["1 s","2 s","4 s"],1,"转一整圈的时间就是周期。"],["半径变成两倍，但转动快慢不变。曲线会怎样？",["振幅变成两倍，周期不变","振幅不变，周期变成两倍","两者都变成两倍"],0,"半径决定振幅，只有转动快慢会改变周期。"],["曲线图在 8 s 内有 4 个完整的波。频率是多少？",["0.5 Hz","2 Hz","32 Hz"],0,"T = 8 ÷ 4 = 2 s，所以 f = 1 ÷ 2 = 0.5 Hz。"]],yes:"答对了。",no:"不是这个。"}};
+// Time for one turn, slowest first. Each gives a period and a frequency that are easy to read.
+const PER=[8,5,4,2,1],END=8,MAX=4,TAU=2*Math.PI;
+// a: radius in cm. v: which speed. t: seconds so far. prev: the graph before the last change.
+let S={lang:"en",a:3,v:2,t:1.5,used:false,prev:null,runs:[],ans:[null,null,null]};
+// Inside the portal: its page has the title, the language and the Day / Night choice.
+const at=new URLSearchParams(location.search),root=document.documentElement;
+if(T[at.get("lang")])S.lang=at.get("lang");
+if(at.has("embed")){root.classList.add("embed");try{const top=parent.document.documentElement,follow=()=>root.dataset.theme=top.dataset.theme||"light";follow();new MutationObserver(follow).observe(top,{attributes:true,attributeFilter:["data-theme"]})}catch{}}
+// The same key as the Neutralisation lab, so a student picks the language once.
+try{const l=localStorage.getItem("neutral-lang");if(T[l])S.lang=l}catch{}
+const E=1e-6,P=()=>PER[S.v],turns=()=>S.t/P(),fix=(n,d)=>{const s=n.toFixed(d);return(+s===0?s.replace("-",""):s).replace("-","−")},num=n=>String(+n.toFixed(3));
+let G={};
+function size(){
+ const W=Math.max(280,Math.round($("box").clientWidth||360)),s=Math.min(38,W*.34/8),r=MAX*s,cx=14+r,gx=cx+r+50,top=36;
+ G={W,s,cx,cy:top+r,r,gx,k:(W-gx-16)/END,top,bot:top+2*r,H:Math.round(top+2*r+48)};
+ $("scene").setAttribute("viewBox",`0 0 ${W} ${G.H}`);$("scene").setAttribute("height",G.H);
+}
+const X=t=>G.gx+t*G.k,Y=y=>G.cy-y*G.s,o=n=>n.toFixed(1);
+const wave=(a,p,from,to)=>{const n=Math.max(1,Math.ceil((to-from)/p*48));let d="";for(let i=0;i<=n;i++){const t=from+(to-from)*i/n;d+=(i?"L":"M")+o(X(t))+" "+o(Y(a*Math.sin(TAU*t/p)))}return d};
+const arc=(r,a)=>{if(a<.002)return"";const e=Math.min(a,TAU-.001);return`M${o(G.cx+r)} ${o(G.cy)}A${o(r)} ${o(r)} 0 ${e>Math.PI?1:0} 0 ${o(G.cx+r*Math.cos(e))} ${o(G.cy-r*Math.sin(e))}`};
+function back(){
+ const t=T[S.lang];let g="",w="";
+ for(const y of[-4,-2,0,2,4])g+=`<path class="g" d="M${o(X(0))} ${o(Y(y))}H${o(X(END))}"/>`,w+=`<text x="${o(X(0)-7)}" y="${o(Y(y)+4.5)}" text-anchor="end">${fix(y,0)}</text>`;
+ for(let s=0;s<=END;s++)g+=`<path class="g" d="M${o(X(s))} ${G.top}V${o(G.bot)}"/>`,w+=`<text x="${o(X(s))}" y="${o(G.bot+17)}" text-anchor="middle">${s}</text>`;
+ g+=`<path class="g" d="M${o(G.cx-G.r-6)} ${o(G.cy)}H${o(G.cx+G.r+4)}" stroke-dasharray="4 4"/><path class="ax" d="M${o(X(0))} ${G.top-4}V${o(G.bot)}M${o(X(0))} ${o(G.cy)}H${o(X(END)+6)}"/>`;
+ w+=`<text transform="translate(${o(X(0)-31)} ${o(G.cy)}) rotate(-90)" text-anchor="middle">${t.y}</text><text x="${o(X(END/2))}" y="${o(G.bot+37)}" text-anchor="middle">${t.x}</text>`;
+ $("back").innerHTML=g;$("tags").innerHTML=w;$("sceneT").textContent=t.title;
+}
+function draw(){
+ const t=T[S.lang],p=P(),n=turns(),whole=Math.floor(n+E),part=Math.max(0,n-whole),a=n*TAU,y=S.a*Math.sin(a),px=G.cx+S.a*G.s*Math.cos(a),py=Y(y),R=S.a*G.s,done=S.t>=END-E;
+ // A finished turn shows as a whole ring until the next one starts.
+ const ring=whole>0&&part<E?TAU:part*TAU,later=whole>0&&!(whole===1&&part<E);
+ let g=S.prev?`<path class="last" d="${wave(S.prev.a,PER[S.prev.v],0,END)}"/><path class="last" d="M${o(G.cx-G.r)} ${o(G.bot+32.5)}h22"/><text x="${o(G.cx-G.r+28)}" y="${o(G.bot+37)}">${t.last}</text>`:"";
+ g+=`<text x="${o(G.cx-G.r)}" y="18">${t.turns}: <tspan style="fill:var(--ink);font-weight:800">${whole}</tspan></text>`;
+ // The circle
+ g+=`<circle class="ring" cx="${o(G.cx)}" cy="${o(G.cy)}" r="${o(R)}"/><path class="${later?"more":"one"}" d="${arc(R,ring)}"/>`;
+ g+=`<path class="mk" d="M${o(G.cx)} ${o(G.cy)}L${o(px)} ${o(py)}"/><path class="mk" style="stroke-width:1.2" d="${arc(Math.min(13,R*.45),part*TAU)}"/><path class="h" d="M${o(px)} ${o(G.cy)}V${o(py)}"/><circle cx="${o(G.cx)}" cy="${o(G.cy)}" r="3" style="fill:var(--ink)"/>`;
+ // The graph
+ if(S.t>0)g+=`<path class="one" d="${wave(S.a,p,0,Math.min(S.t,p))}"/>`;
+ if(S.t>p+E)g+=`<path class="more" d="${wave(S.a,p,p,S.t)}"/>`;
+ g+=`<path class="link" d="M${o(px)} ${o(py)}H${o(X(S.t))}"/><path class="h" d="M${o(X(S.t))} ${o(G.cy)}V${o(py)}"/>`;
+ if(n>.25-E&&G.k*p>30){const x=X(p/4);g+=`<path class="mk" d="M${o(x)} ${o(G.cy)}V${o(Y(S.a)+3)}m-3.5 5l3.5 -5l3.5 5"/>`;g+=G.k*p>110?`<text class="k" x="${o(x+6)}" y="${o(Y(S.a/2)+5)}">A</text>`:`<text class="k" x="${o(x)}" y="${o(G.cy+15)}" text-anchor="middle">A</text>`}
+ if(n>1-E){const x0=X(0),x1=X(p),u=G.top-10,long=G.k*p>150;g+=`<path class="mk" d="M${o(x1)} ${u-6}V${o(G.cy)}" stroke-dasharray="3 3"/><path class="mk" d="M${o(x0+1)} ${u}H${o(x1-1)}M${o(x0+6)} ${u-4}l-5 4l5 4M${o(x1-6)} ${u-4}l5 4l-5 4"/>`;
+  const s=`T = ${p} s`+(long?` (${t.wave})`:"");g+=G.k*p>62?`<text class="k" x="${o((x0+x1)/2)}" y="${u-7}" text-anchor="middle">${s}</text>`:`<text class="k" x="${o(x1+7)}" y="${u+3}">${s}</text>`}
+ const c=later?"var(--blue)":"var(--pink)";
+ g+=`<circle cx="${o(X(S.t))}" cy="${o(py)}" r="5.5" style="fill:${c};stroke:var(--scene);stroke-width:2"/><circle cx="${o(px)}" cy="${o(py)}" r="10" style="fill:${c};stroke:var(--scene);stroke-width:2.5"/>`;
+ $("live").innerHTML=g;$("dot").setAttribute("cx",o(px));$("dot").setAttribute("cy",o(py));
+ // Words and numbers
+ const f=num(1/p),deg=Math.round(n*360);
+ [fix(S.t,1)+" s",deg+"°",fix(y,1)+" cm",S.a+" cm",p+" s",f+" Hz"].forEach((v,i)=>{const e=$("r"+i);if(e.textContent!==v)e.textContent=v});
+ const m=!S.used||!S.t?t.start:done?t.end(num(END/p),p,f):on&&p<4?t.count:whole===1&&part<.25?t.full(p):t.q[part<E&&whole?3:Math.min(3,Math.floor(part*4-E))]??t.q[0];
+ if($("msg").textContent!==m)$("msg").textContent=m;
+ $("play").textContent=on?t.pause:t.play;
+ $("s-t").value=S.t;$("o-t").textContent=fix(S.t,1)+" s";$("s-t").setAttribute("aria-valuetext",fix(S.t,1)+" s");
+ $("s-a").value=S.a;$("o-a").textContent=S.a+" cm";$("s-a").setAttribute("aria-valuetext",S.a+" cm");
+ $("s-v").value=S.v;$("o-v").textContent=t.one(p);$("s-v").setAttribute("aria-valuetext",t.one(p));
+ $("calc").textContent=`${S.a} × sin ${deg}° = ${fix(y,1)} cm`;
+}
+function table(){
+ const t=T[S.lang],n=Math.max(3,S.runs.length);
+ $("tb").innerHTML=[...Array(n)].map((_,k)=>{const r=S.runs[k];return"<tr>"+(r?[r.a,num(END/PER[r.v]),PER[r.v],num(1/PER[r.v])].map(x=>`<td>${x}</td>`).join(""):"<td></td>".repeat(4))+"</tr>"}).join("");
+ const some=q=>S.runs.some(x=>S.runs.some(z=>q(x,z)));
+ $("find").textContent=[some((x,z)=>x.v!==z.v)&&t.fT,some((x,z)=>x.v===z.v&&x.a!==z.a)&&t.fA].filter(Boolean).join(S.lang==="zh"?"":" ")||t.f0;
+}
+function quiz(){
+ const t=T[S.lang];
+ $("qs").innerHTML=t.Q.map((q,k)=>`<div><p>${q[0]}</p>${q[1].map((x,n)=>`<button id="q${k}-${n}" class="${S.ans[k]===n?(n===q[2]?"y":"n"):""}">${x}</button>`).join("")}<p class="why" aria-live="polite">${S.ans[k]===null?"":S.ans[k]===q[2]?t.yes+q[3]:t.no}</p></div>`).join("");
+}
+function words(){
+ const t=T[S.lang];root.lang=S.lang;
+ document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+ for(const l of["en","ms","zh"])$("l-"+l).setAttribute("aria-pressed",l===S.lang);
+ $("read").innerHTML=t.r.map((x,i)=>`<div><dt>${x}</dt><dd id="r${i}"></dd></div>`).join("");
+ $("mb").innerHTML=t.map.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("");
+ size();back();table();quiz();draw();
+}
+$("qs").onclick=e=>{const b=e.target.closest("button");if(!b)return;const[k,n]=b.id.slice(1).split("-").map(Number);S.ans[k]=n;quiz();$(b.id).focus()};
+// A run that reached 8 s goes in the table once, the newest five.
+function record(){if(S.t<END-E||S.runs.some(r=>r.a===S.a&&r.v===S.v))return;S.runs.push({a:S.a,v:S.v});if(S.runs.length>5)S.runs.shift();table()}
+let on=false,was=0;
+function tick(ts){if(!on)return;S.t=Math.min(END,S.t+Math.min(Math.max(ts-was,0),100)/1000);was=ts;if(S.t>=END-E){S.t=END;on=false;record()}draw();if(on)requestAnimationFrame(tick)}
+const stop=()=>{if(on){on=false;draw()}};
+$("play").onclick=()=>{if(on)return stop();if(!S.used||S.t>=END-E)S.t=0;S.used=on=true;was=performance.now();draw();requestAnimationFrame(tick)};
+$("again").onclick=()=>{on=false;S.t=0;S.used=true;draw()};
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stop()});
+$("s-t").oninput=e=>{on=false;S.used=true;S.t=+e.target.value;draw()};$("s-t").onchange=()=>{record();draw()};
+// Changing the radius or the speed redraws the graph at once and keeps the old one, dashed.
+let held=null;
+for(const[id,k]of[["s-a","a"],["s-v","v"]]){
+ $(id).oninput=e=>{held??={a:S.a,v:S.v};S[k]=+e.target.value;S.used=true;S.prev=held.a===S.a&&held.v===S.v?null:held;draw()};
+ $(id).onchange=()=>{held=null;record();draw()};
+}
+// Dragging the dot turns the circle by hand. It winds and unwinds, and stops at 0 s and 8 s.
+const D=$("dot");let drag=false;
+D.onpointerdown=e=>{e.preventDefault();on=false;S.used=drag=true;try{D.setPointerCapture(e.pointerId)}catch{}draw()};
+D.onpointermove=e=>{if(!drag)return;const b=$("scene").getBoundingClientRect(),z=G.W/b.width,dx=(e.clientX-b.left)*z-G.cx,dy=G.cy-(e.clientY-b.top)*z;if(Math.hypot(dx,dy)<8)return;
+ let d=Math.atan2(dy,dx)/TAU-turns();d-=Math.round(d);if(Math.abs(d)>.42)return;S.t=Math.min(END,Math.max(0,(turns()+d)*P()));draw()};
+D.onpointerup=D.onpointercancel=D.onlostpointercapture=()=>{if(drag){drag=false;record();draw()}};
+for(const l of["en","ms","zh"])$("l-"+l).onclick=()=>{S.lang=l;try{localStorage.setItem("neutral-lang",l)}catch{}words()};
+const seen=new ResizeObserver(()=>{if(Math.round($("box").clientWidth)!==G.W){size();back();draw()}});
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+const go=d=>{if(d&&T[d.lang]&&Array.isArray(d.runs))S={...S,...d};words();seen.observe($("box"))};
+h?.ready?h.ready(go):go(h?.data);
+}
+</script>
+</body>
+</html>

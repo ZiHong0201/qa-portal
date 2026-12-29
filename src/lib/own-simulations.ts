@@ -9,6 +9,8 @@ export type OwnSimulation = {
   title: string;
   description: string;
   grade: string;
+  /** Later forms that revise it. Their page names the form its chapter is from. */
+  alsoFor?: string[];
   subject: string;
   chapter: string;
   topicCode: string;
@@ -29,9 +31,32 @@ export const OWN_SIMULATIONS: OwnSimulation[] = [
     file: "/simulations/neutralisation.html",
     thumbnail: "/simulations/neutralisation.webp",
   },
+  {
+    id: "circle-to-sine",
+    title: "Circle to sine graph",
+    description: "Turn a point round a circle and watch it draw a sine graph. One full turn is one period.",
+    grade: "Form 4",
+    alsoFor: ["Form 5"],
+    subject: "Physics",
+    chapter: "Chapter 5: Waves",
+    topicCode: "5.1",
+    file: "/simulations/circle-to-sine.html",
+    thumbnail: "/simulations/circle-to-sine.webp",
+  },
 ];
 
-/** The ones a student may open: their grade, in one of their subjects - the same rule as question sets. */
+/**
+ * The ones a student may open: their grade's, and any a later form revises, in
+ * one of their subjects. A Form 5 student sees "Form 4 Chapter 5: Waves", as
+ * their own Chapter 5 is another one.
+ */
 export function ownSimulationsFor(grade: string | null | undefined, subjects: string[]): OwnSimulation[] {
-  return OWN_SIMULATIONS.filter((s) => s.grade === grade && subjects.includes(s.subject));
+  if (!grade) return [];
+  return OWN_SIMULATIONS.filter((s) => subjects.includes(s.subject)).flatMap((s) =>
+    s.grade === grade
+      ? [s]
+      : s.alsoFor?.includes(grade)
+        ? [{ ...s, chapter: `${s.grade} ${s.chapter}` }]
+        : [],
+  );
 }
