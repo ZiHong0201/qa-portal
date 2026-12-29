@@ -364,22 +364,23 @@ export async function deleteDraftAnswerPhoto(url: string): Promise<void> {
 const MAX_TEACHER_COMMENT = 1000;
 
 /**
- * The verdict, marks and comment a marking form sent, with the marks clamped
- * to what the question is worth. A rejected answer is worth nothing, whatever
- * the marks box said.
+ * The marks and comment a marking form sent, with the marks clamped to what
+ * the question is worth. The marks settle the verdict, the same way Claude's
+ * do: 0 is REJECTED ("Not accepted"), anything more is APPROVED. So 0 never
+ * reaches the student as "Approved!" or counts as a right answer.
  */
 function readMark(formData: FormData, maxPoints: number): Mark | null {
-  const decision = formData.get("decision");
-  if (decision !== "APPROVED" && decision !== "REJECTED") return null;
-  const rawPoints = Number(formData.get("points"));
-  const points =
-    decision === "APPROVED"
-      ? Math.min(Math.max(Number.isFinite(rawPoints) ? Math.round(rawPoints) : 0, 0), maxPoints)
-      : 0;
+  // A page left open from before still has a Reject button, which means 0
+  // whatever its marks box says.
+  const rejected = formData.get("decision") === "REJECTED";
+  const raw = String(formData.get("points") ?? "").trim();
+  const typed = rejected ? 0 : raw === "" ? NaN : Number(raw);
+  if (!Number.isFinite(typed)) return null;
+  const points = Math.min(Math.max(Math.round(typed), 0), maxPoints);
   // Optional note to the student, shown with their marks.
   const comment =
     String(formData.get("comment") ?? "").trim().slice(0, MAX_TEACHER_COMMENT) || null;
-  return { decision, points, comment };
+  return { decision: points > 0 ? "APPROVED" : "REJECTED", points, comment };
 }
 
 /** What a marking action reports back to the marking page. */
@@ -440,7 +441,7 @@ export async function reviewSubmission(
 
   const max = submission.question.points;
   const mark = readMark(formData, max);
-  if (!mark) return { ok: false, error: "Choose Approve or Reject." };
+  if (!mark) return { ok: false, error: "Choose the marks first." };
 
   if (!(await saveFirstMark(submission, mark, session.user.id))) return { ok: false, error: ALREADY_MARKED };
 
@@ -484,7 +485,7 @@ export async function remarkSubmission(
 
   const max = submission.question.points;
   const mark = readMark(formData, max);
-  if (!mark) return { ok: false, error: "Choose Approve or Reject." };
+  if (!mark) return { ok: false, error: "Choose the marks first." };
 
   const changed =
     mark.decision !== submission.status ||

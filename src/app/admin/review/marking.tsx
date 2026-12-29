@@ -1,6 +1,7 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useRef, useState, useTransition } from "react";
+import { useFormStatus } from "react-dom";
 import {
   remarkSubmission,
   reviewSubmission,
@@ -8,7 +9,7 @@ import {
   type MarkResult,
 } from "@/lib/actions/submissions";
 import { markWithClaude } from "@/lib/actions/auto-mark";
-import { SubmitButton } from "@/components/submit-button";
+import { markedText } from "@/lib/text/marked";
 
 /** How long the Undo stays offered after a mark. */
 const UNDO_SECONDS = 10;
@@ -97,16 +98,30 @@ export function MarkingToasts({ children }: { children: React.ReactNode }) {
   );
 }
 
-/** The comment box, marks and verdict buttons, shared by both forms. */
+/** Up to this many marks, each one is a button; past it, a box to type in. */
+const MOST_MARK_BUTTONS = 10;
+
+/**
+ * The comment box, the marks and one Marked button, shared by both forms.
+ *
+ * The marks alone say whether the answer was accepted: 0 is "Not accepted",
+ * anything more is accepted. There used to be an Approve and a Reject beside
+ * the marks, which could disagree with them - Approve on 0 told the student
+ * "Approved!", and Reject on 2 threw the 2 away.
+ */
 function MarkFields({
   maxPoints,
-  points,
+  points: initial,
   comment,
 }: {
   maxPoints: number;
   points: number;
   comment?: string | null;
 }) {
+  // null while the typed box is empty: there is nothing to save yet.
+  const [points, setPoints] = useState<number | null>(initial);
+  const t = markedText.en;
+  const none = points === 0;
   return (
     <>
       <textarea
@@ -118,34 +133,79 @@ function MarkFields({
         aria-label="Comment for the student"
         className="w-full rounded-md border border-gray-300 px-2 py-1.5 text-sm"
       />
-      <div className="flex items-center gap-3">
-        <input
-          type="number"
-          name="points"
-          min={0}
-          max={maxPoints}
-          defaultValue={points}
-          aria-label="Marks"
-          className="w-20 rounded-md border border-gray-300 px-2 py-1"
-        />
-        <SubmitButton
-          name="decision"
-          value="APPROVED"
-          pendingText="..."
-          className="rounded-md bg-green-600 px-3 py-1.5 text-sm text-white hover:bg-green-700"
-        >
-          Approve
-        </SubmitButton>
-        <SubmitButton
-          name="decision"
-          value="REJECTED"
-          pendingText="..."
-          className="rounded-md bg-red-600 px-3 py-1.5 text-sm text-white hover:bg-red-700"
-        >
-          Reject
-        </SubmitButton>
+      {/* A hidden field carries the marks, so the form being reset after a
+          failed save cannot send a different number from the one shown. */}
+      <input type="hidden" name="points" value={points ?? ""} />
+      {maxPoints <= MOST_MARK_BUTTONS ? (
+        <div role="group" aria-label="Marks" className="flex flex-wrap items-center gap-2">
+          <span className="mr-1 text-sm font-medium text-gray-700">Marks</span>
+          {Array.from({ length: maxPoints + 1 }, (_, n) => (
+            <button
+              key={n}
+              type="button"
+              aria-pressed={points === n}
+              aria-label={`${n} out of ${maxPoints}`}
+              onClick={() => setPoints(n)}
+              className={`h-11 min-w-11 rounded-md border px-3 text-base font-semibold ${
+                points === n
+                  ? "border-sky-700 bg-sky-700 text-white"
+                  : "border-gray-300 bg-white text-gray-700 hover:border-sky-400"
+              }`}
+            >
+              {n}
+            </button>
+          ))}
+        </div>
+      ) : (
+        <label className="flex items-center gap-2 text-sm font-medium text-gray-700">
+          Marks
+          <input
+            type="number"
+            inputMode="numeric"
+            min={0}
+            max={maxPoints}
+            value={points ?? ""}
+            onChange={(e) => {
+              const n = e.target.valueAsNumber;
+              setPoints(Number.isFinite(n) ? Math.min(Math.max(Math.round(n), 0), maxPoints) : null);
+            }}
+            className="h-11 w-24 rounded-md border border-gray-300 px-2 text-base font-normal"
+          />
+          <span className="font-normal text-gray-500">out of {maxPoints}</span>
+        </label>
+      )}
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <MarkedButton ready={points !== null} />
+        {points !== null && (
+          // The same words and colours as the student's Marked answers page.
+          <p className="flex items-center gap-2 text-sm text-gray-600">
+            Student sees
+            <span
+              className={`rounded-full px-3 py-1 text-sm font-bold ${
+                none ? "bg-rose-50 text-rose-700" : "bg-emerald-50 text-emerald-700"
+              }`}
+            >
+              {none ? `${t.wrong} · ` : ""}
+              {t.marks(points, maxPoints)}
+            </span>
+          </p>
+        )}
       </div>
     </>
+  );
+}
+
+/** The one button: gives the answer the marks picked above it. */
+function MarkedButton({ ready }: { ready: boolean }) {
+  const { pending } = useFormStatus();
+  return (
+    <button
+      type="submit"
+      disabled={pending || !ready}
+      className="min-h-11 rounded-md bg-green-600 px-6 py-2 text-sm font-semibold text-white hover:bg-green-700 disabled:cursor-not-allowed disabled:opacity-50 max-sm:w-full"
+    >
+      {pending ? "Saving…" : "Marked"}
+    </button>
   );
 }
 

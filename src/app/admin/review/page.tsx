@@ -327,7 +327,7 @@ export default async function ReviewPage({
                 <span className="font-medium">Claude left this for you:</span> {note.why}
                 {note.points !== undefined && (
                   <span className="mt-0.5 block text-violet-800">
-                    It would give {note.points}/{s.question.points}. That is filled in below, so change it if you disagree.
+                    It would give {note.points}/{s.question.points}. That is picked below, so tap another mark if you disagree.
                   </span>
                 )}
               </p>
@@ -366,7 +366,7 @@ export default async function ReviewPage({
       )}
 
       {/* Where a wrong mark is put right after the Undo has gone: change the
-          verdict, marks or comment, or send the answer back to be marked
+          marks or comment, or send the answer back to be marked
           again. The student's points follow, since every total is summed
           from the answers when it is shown. */}
       {byClaude.length > 0 && (
@@ -447,9 +447,9 @@ function MarkList({ marks }: { marks: RecentMark[] }) {
             <RemarkForm
               submissionId={r.id}
               maxPoints={r.question.points}
-              // A rejected answer turned right usually deserves full
-              // marks, not the 0 it was given.
-              points={r.status === "APPROVED" ? r.pointsAwarded : r.question.points}
+              // Starts from the mark as it stands, 0 included, so opening
+              // one to fix its comment cannot raise the marks.
+              points={r.pointsAwarded}
               comment={r.teacherComment}
             />
           </details>
