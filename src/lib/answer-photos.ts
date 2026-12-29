@@ -3,7 +3,7 @@
 // structured question. Shared by the browser and server.
 //
 // Each photo is cropped to the page and made black and white on the phone (see
-// photo-scan.ts), then goes straight to the portal's public Blob store (see
+// photo-scan.ts), then the portal saves it in its public Blob store (see
 // api/answer-photos/upload). They are kept only until a month after the answer
 // is marked.
 
@@ -40,6 +40,13 @@ export function answerWith(mode: AnswerMode, text: string, paper: boolean): { te
   if (mode === "PHOTO") return paper ? { text: false, photo: true } : null;
   if (mode === "BOTH") return typed && paper ? { text: true, photo: true } : null;
   return typed ? { text: true, photo: false } : paper ? { text: false, photo: true } : null;
+}
+
+/** What a photo file really is, by its first bytes; null for anything but a PNG or JPEG. */
+export function answerPhotoType(bytes: Uint8Array): "png" | "jpg" | null {
+  const starts = (...first: number[]) => first.every((b, i) => bytes[i] === b);
+  if (starts(0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a)) return "png";
+  return starts(0xff, 0xd8, 0xff) ? "jpg" : null;
 }
 
 /** The Blob pathname a student's photo for a question is uploaded under. */

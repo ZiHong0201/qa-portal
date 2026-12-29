@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import { deleteDraftAnswerPhoto } from "@/lib/actions/submissions";
 import { MAX_ANSWER_PHOTOS } from "@/lib/answer-photos";
-import { uploadAnswerPhoto } from "@/lib/answer-photos-upload";
+import { UploadError, type UploadProblem, uploadAnswerPhoto } from "@/lib/answer-photos-upload";
 import { useUiLang } from "@/components/ui-language";
 import { setsText } from "@/lib/text/sets";
 import { PhotoCheck } from "./photo-check";
@@ -21,13 +21,11 @@ import { PhotoCheck } from "./photo-check";
  * `dialogs` must be on the page once.
  */
 export function useAnswerPhotos({
-  studentId,
   questionId,
   photos,
   onAdd,
   onRemove,
 }: {
-  studentId: string;
   /** The photo is stored under this question. */
   questionId: string;
   photos: string[];
@@ -39,16 +37,16 @@ export function useAnswerPhotos({
   /** The photo just taken, while the student checks how it was cropped. */
   const [checking, setChecking] = useState<File | null>(null);
   /** A checked scan that didn't upload, kept so it needn't be taken again. */
-  const [unsent, setUnsent] = useState<Blob | null>(null);
+  const [unsent, setUnsent] = useState<{ scan: Blob; problem: UploadProblem } | null>(null);
 
   async function send(scan: Blob) {
     setChecking(null);
     setUnsent(null);
     setProgress(0);
     try {
-      onAdd(await uploadAnswerPhoto(scan, studentId, questionId, setProgress));
-    } catch {
-      setUnsent(scan);
+      onAdd(await uploadAnswerPhoto(scan, questionId, setProgress));
+    } catch (error) {
+      setUnsent({ scan, problem: error instanceof UploadError ? error.problem : "portal" });
     } finally {
       setProgress(null);
     }
@@ -59,7 +57,9 @@ export function useAnswerPhotos({
     /** Percent uploaded, or null. */
     progress,
     full: photos.length >= MAX_ANSWER_PHOTOS,
-    retry: unsent ? () => void send(unsent) : null,
+    retry: unsent ? () => void send(unsent.scan) : null,
+    /** Why the last one didn't upload. */
+    problem: unsent?.problem ?? null,
     remove: (url: string) => {
       onRemove(url);
       void deleteDraftAnswerPhoto(url);
@@ -129,7 +129,7 @@ export function PhotoStrip({ photos, camera }: { photos: string[]; camera: Answe
       )}
       {camera.retry && (
         <p role="alert" className="flex flex-wrap items-center gap-2 text-sm text-rose-700">
-          {t.photoUploadFailed}
+          {t.photoUploadFailed[camera.problem ?? "portal"]}
           <button
             type="button"
             onClick={camera.retry}

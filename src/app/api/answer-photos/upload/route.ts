@@ -1,64 +1,66 @@
-import { handleUpload, type HandleUploadBody } from "@vercel/blob/client";
+import { put } from "@vercel/blob";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { isSuspended } from "@/lib/suspension";
-import { ANSWER_PHOTO_FOLDER, MAX_ANSWER_PHOTO_BYTES } from "@/lib/answer-photos";
+import { answerPhotoPath, answerPhotoType, MAX_ANSWER_PHOTO_BYTES } from "@/lib/answer-photos";
+
+const refuse = (error: string, status: number) => Response.json({ error }, { status });
 
 /**
- * Hands a student's browser a short-lived token to upload one photo of their
- * working straight to Blob.
+ * Takes one photo of a student's working, as the body of the request, and
+ * saves it in Blob under answers/<their own id>/<question id>.
  *
- * Browser-to-Blob rather than through a server action: Vercel refuses request
- * bodies over about 4.5 MB, and uploads sent this way cost no data transfer.
- * The token only allows a PNG or JPEG under answers/<their own id>/<question id>,
- * for a written question. Which photos end up in the answer is
- * checked again when it is submitted.
+ * Through the server, not straight from the browser to Blob: handing a browser
+ * its own upload token needs BLOB_READ_WRITE_TOKEN, which the live site does
+ * not have (its public store is connected by BLOB_STORE_ID alone). A scan is
+ * 20-60 KB, far under Vercel's 4.5 MB limit on a request.
+ *
+ * Which photos end up in the answer is checked again when it is submitted.
  */
 export async function POST(request: Request): Promise<Response> {
-  const body = (await request.json().catch(() => null)) as HandleUploadBody | null;
-  if (!body) return Response.json({ error: "Bad request." }, { status: 400 });
+  const session = await auth();
+  if (!session) return refuse("Log in to upload.", 401);
+  const studentId = session.user.id;
+  if (session.user.role === "PARENT" || (await isSuspended(studentId))) return refuse("Upload refused.", 403);
+
+  const question = await prisma.question.findUnique({
+    where: { id: new URL(request.url).searchParams.get("question") ?? "" },
+    select: {
+      id: true,
+      type: true,
+      isActive: true,
+      questionSet: { select: { isActive: true, isReleased: true } },
+    },
+  });
+  if (
+    !question ||
+    !question.isActive ||
+    !question.questionSet.isActive ||
+    !question.questionSet.isReleased ||
+    question.type !== "FREE_RESPONSE"
+  ) {
+    return refuse("This question doesn't take photos.", 403);
+  }
+
+  // Checked before reading it, then again on what really arrived.
+  if (Number(request.headers.get("content-length")) > MAX_ANSWER_PHOTO_BYTES) return refuse("Too big.", 413);
+  const photo = Buffer.from(await request.arrayBuffer());
+  if (photo.length > MAX_ANSWER_PHOTO_BYTES) return refuse("Too big.", 413);
+  // By its first bytes, not by what the browser calls it: the store is public.
+  const type = answerPhotoType(photo);
+  if (!type) return refuse("Not a PNG or JPEG.", 415);
 
   try {
-    const result = await handleUpload({
-      body,
-      request,
-      onBeforeGenerateToken: async (pathname) => {
-        const session = await auth();
-        if (!session || session.user.role === "PARENT") throw new Error("Log in to upload.");
-        if (await isSuspended(session.user.id)) throw new Error("Your account is suspended.");
-
-        const match = new RegExp(`^${ANSWER_PHOTO_FOLDER}/([^/]+)/([^/.]+)\\.(png|jpg)$`).exec(pathname);
-        if (!match || match[1] !== session.user.id) throw new Error("Upload refused.");
-
-        const question = await prisma.question.findUnique({
-          where: { id: match[2] },
-          select: {
-            type: true,
-            isActive: true,
-            questionSet: { select: { isActive: true, isReleased: true } },
-          },
-        });
-        if (
-          !question ||
-          !question.isActive ||
-          !question.questionSet.isActive ||
-          !question.questionSet.isReleased ||
-          question.type !== "FREE_RESPONSE"
-        ) {
-          throw new Error("This question doesn't take photos.");
-        }
-
-        return {
-          allowedContentTypes: [match[3] === "png" ? "image/png" : "image/jpeg"],
-          maximumSizeInBytes: MAX_ANSWER_PHOTO_BYTES,
-          // A retake must never overwrite the photo another tab still shows.
-          addRandomSuffix: true,
-        };
-      },
+    const blob = await put(answerPhotoPath(studentId, question.id, type), photo, {
+      access: "public",
+      contentType: type === "png" ? "image/png" : "image/jpeg",
+      // A retake must never overwrite the photo another tab still shows.
+      addRandomSuffix: true,
     });
-    return Response.json(result);
+    return Response.json({ url: blob.url });
   } catch (error) {
-    const message = error instanceof Error ? error.message : "Upload refused.";
-    return Response.json({ error: message }, { status: 400 });
+    // In the logs, so a storage problem is found before a student reports it.
+    console.error("Answer photo could not be saved:", error);
+    return refuse("The photo could not be saved.", 502);
   }
 }

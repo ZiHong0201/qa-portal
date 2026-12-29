@@ -67,7 +67,6 @@ export function WrittenQuestion({
   const [showPicture, setShowPicture] = useState(false);
 
   const camera = useAnswerPhotos({
-    studentId,
     questionId: (open[0] ?? parts[0]).id,
     photos: draft.photos,
     onAdd: (url) => {
