@@ -52,7 +52,7 @@ export const tourText = defineText<{
       },
       learn: {
         title: "Everything to practise",
-        body: "Question sets, quiz bots, simulations and past papers all live here.",
+        body: "Question sets, quiz bots, live quizzes and past papers all live here.",
       },
       tabs: {
         title: "Your quick tabs",
@@ -115,7 +115,7 @@ export const tourText = defineText<{
       },
       learn: {
         title: "所有练习都在这里",
-        body: "练习题、问答机器人、模拟实验和历年试卷，都在这里找得到。",
+        body: "练习题、问答机器人、现场测验和历年试卷，都在这里找得到。",
       },
       tabs: {
         title: "快捷标签",

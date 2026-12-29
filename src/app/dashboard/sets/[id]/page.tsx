@@ -10,6 +10,7 @@ import { FlashcardDeck, type FlashcardQuestion } from "./flashcard-deck";
 import { viewerBase } from "@/lib/front-door.server";
 import { parseExamPaper } from "@/lib/exam-paper";
 import { chapterLabel, setTitleParts } from "@/lib/set-title";
+import { SIMULATIONS_ON } from "@/lib/simulations";
 
 export default async function StudentSetPage({
   params,
@@ -150,7 +151,7 @@ export default async function StudentSetPage({
         )}
       </header>
 
-      {set.isReleased && set.simulationUrl && (
+      {SIMULATIONS_ON && set.isReleased && set.simulationUrl && (
         <div className="mb-6 overflow-hidden rounded-xl border border-sky-200 bg-white shadow-sm">
           <p className="border-b border-sky-100 bg-sky-50 px-3 py-2 text-sm font-semibold text-sky-700">
             {t.relatedSimulation}

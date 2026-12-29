@@ -1,6 +1,14 @@
 // The simulation library's plain helpers: PhET addresses and the chapter
 // order. Kept free of server-only imports so the admin form can use them too.
 
+/**
+ * Whether the portal shows simulations at all. Off since 29 Dec 2026: PhET's
+ * current licence is for non-commercial use only. While off, no menu lists
+ * them, their pages go home, and a set does not embed its own. Everything saved is
+ * kept, so turning this back on brings it all back.
+ */
+export const SIMULATIONS_ON: boolean = false;
+
 const PHET_BASE = "https://phet.colorado.edu/sims/html";
 
 /** The English build of a PhET sim. */

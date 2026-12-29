@@ -4,6 +4,7 @@ import { useActionState } from "react";
 import Link from "next/link";
 import type { FormState } from "@/lib/actions/auth";
 import { EXAM_PAPERS, paperLabel } from "@/lib/exam-paper";
+import { SIMULATIONS_ON } from "@/lib/simulations";
 
 export function SetForm({
   action,
@@ -136,23 +137,28 @@ export function SetForm({
           className="w-full rounded-md border border-gray-300 px-3 py-2"
         />
       </div>
-      <div>
-        <label className="mb-1 block text-sm font-medium" htmlFor="simulationUrl">
-          Related simulation URL (optional)
-        </label>
-        <input
-          id="simulationUrl"
-          name="simulationUrl"
-          type="url"
-          placeholder="https://phet.colorado.edu/sims/html/..."
-          defaultValue={initial?.simulationUrl ?? ""}
-          className="w-full rounded-md border border-gray-300 px-3 py-2"
-        />
-        <p className="mt-1 text-xs text-gray-500">
-          Embedded on the set page for students, e.g. a PhET interactive simulation related to
-          this topic. Must be an https:// link.
-        </p>
-      </div>
+      {SIMULATIONS_ON ? (
+        <div>
+          <label className="mb-1 block text-sm font-medium" htmlFor="simulationUrl">
+            Related simulation URL (optional)
+          </label>
+          <input
+            id="simulationUrl"
+            name="simulationUrl"
+            type="url"
+            placeholder="https://phet.colorado.edu/sims/html/..."
+            defaultValue={initial?.simulationUrl ?? ""}
+            className="w-full rounded-md border border-gray-300 px-3 py-2"
+          />
+          <p className="mt-1 text-xs text-gray-500">
+            Embedded on the set page for students, e.g. a PhET interactive simulation related to
+            this topic. Must be an https:// link.
+          </p>
+        </div>
+      ) : (
+        // Kept as it is, so saving the set does not wipe the address.
+        <input type="hidden" name="simulationUrl" value={initial?.simulationUrl ?? ""} />
+      )}
       <label className="flex gap-2 rounded-md border border-gray-300 px-3 py-2">
         <input
           type="checkbox"

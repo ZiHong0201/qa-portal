@@ -14,6 +14,7 @@ import { paperLabel, parseExamPaper } from "@/lib/exam-paper";
 import { SubmitButton } from "@/components/submit-button";
 import { setTitleParts } from "@/lib/set-title";
 import { ChoiceText, QuestionText } from "@/components/question-text";
+import { SIMULATIONS_ON } from "@/lib/simulations";
 
 function ActivePill({ isActive, className }: { isActive: boolean; className: string }) {
   return (
@@ -184,7 +185,7 @@ export default async function AdminSetDetailPage({
       ) : (
         set.dueAt && <p className="mb-2 text-sm text-gray-500">Deadline: {formatDue(set.dueAt)}</p>
       )}
-      {set.simulationUrl && (
+      {SIMULATIONS_ON && set.simulationUrl && (
         <p className="mb-2 text-sm text-gray-500">
           Simulation:{" "}
           <a

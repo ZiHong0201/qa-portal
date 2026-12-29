@@ -19,6 +19,7 @@ import { NewSetsChip } from "@/components/new-sets-badge";
 import { viewerBase } from "@/lib/front-door.server";
 import { getTheme } from "@/lib/theme.server";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { SIMULATIONS_ON } from "@/lib/simulations";
 import { studentNavGroups, type StudentNavGroup } from "@/lib/student-nav";
 import { AccountMenu, AccountSheet, StreakChip, StudentBottomTabs, StudentMenus } from "@/components/student-nav";
 
@@ -31,7 +32,7 @@ const studentLinks = (t: ShellText, base: string): NavLink[] => [
   { href: `${base}/dashboard/sets`, label: t.mySets },
   { href: `${base}/dashboard/bots`, label: t.quizBots },
   { href: `${base}/dashboard/live`, label: t.liveQuizzes },
-  { href: `${base}/dashboard/simulations`, label: t.simulations },
+  ...(SIMULATIONS_ON ? [{ href: `${base}/dashboard/simulations`, label: t.simulations }] : []),
   { href: `${base}/dashboard/papers`, label: t.pastPapers },
   { href: `${base}/dashboard/catalogue`, label: t.giftExchange },
   { href: `${base}/dashboard/leaderboard`, label: t.scoreboard },
@@ -40,7 +41,7 @@ const studentLinks = (t: ShellText, base: string): NavLink[] => [
 // The teaching half of /admin: everything a teacher and an admin both use.
 const STAFF_LINKS: NavLink[] = [
   { href: "/admin/sets", label: "Sets" },
-  { href: "/admin/simulations", label: "Simulations" },
+  ...(SIMULATIONS_ON ? [{ href: "/admin/simulations", label: "Simulations" }] : []),
   { href: "/admin/papers", label: "Library" },
   { href: "/admin/students", label: "Students" },
   { href: "/admin/review", label: "Review" },
@@ -55,7 +56,7 @@ const STAFF_LINKS: NavLink[] = [
 // concatenation of the other two.
 const ADMIN_LINKS: NavLink[] = [
   { href: "/admin/sets", label: "Sets" },
-  { href: "/admin/simulations", label: "Simulations" },
+  ...(SIMULATIONS_ON ? [{ href: "/admin/simulations", label: "Simulations" }] : []),
   { href: "/admin/papers", label: "Library" },
   { href: "/admin/students", label: "Students" },
   { href: "/admin/catalogue", label: "Gift Exchange" },

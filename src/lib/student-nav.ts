@@ -1,3 +1,4 @@
+import { SIMULATIONS_ON } from "@/lib/simulations";
 import { shellText } from "@/lib/text/shell";
 
 // The student's pages, grouped the way the desktop bar's menus and the phone
@@ -50,7 +51,7 @@ export function studentNavGroups(
         },
         item("/dashboard/bots", t.quizBots, t.hintBots, "learn"),
         item("/dashboard/live", t.liveQuizzes, t.hintLive, "compete"),
-        item("/dashboard/simulations", t.simulations, t.hintSimulations, "explore"),
+        ...(SIMULATIONS_ON ? [item("/dashboard/simulations", t.simulations, t.hintSimulations, "explore")] : []),
         item("/dashboard/papers", t.pastPapers, t.hintLibrary, "explore"),
       ],
     },
