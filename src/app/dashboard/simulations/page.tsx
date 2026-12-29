@@ -3,7 +3,8 @@ import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { SubjectArt, themeFor } from "@/components/subject-art";
 import { getUiLang } from "@/lib/i18n.server";
-import { groupByChapter, phetThumbnail } from "@/lib/simulations";
+import { ownSimulationsFor } from "@/lib/own-simulations";
+import { groupByChapter, phetThumbnail, SIMULATIONS_ON } from "@/lib/simulations";
 import { studentSimulationScope } from "@/lib/simulations.server";
 import { simulationsText } from "@/lib/text/simulations";
 import { SimThumbnail } from "@/components/sim-thumbnail";
@@ -34,7 +35,9 @@ export default async function StudentSimulationsPage({
   const activeSubject =
     subjectFilter && scope.subjects.includes(subjectFilter) ? subjectFilter : null;
 
-  const simulations = await prisma.simulation.findMany({
+  const saved = !SIMULATIONS_ON
+    ? []
+    : await prisma.simulation.findMany({
     where: { ...scope.where, ...(activeSubject ? { subject: activeSubject } : {}) },
     orderBy: [{ topicCode: "asc" }, { title: "asc" }],
     select: {
@@ -48,6 +51,15 @@ export default async function StudentSimulationsPage({
       urlMs: true,
     },
   });
+
+  const simulations = [
+    ...ownSimulationsFor(scope.grade, activeSubject ? [activeSubject] : scope.subjects).map((s) => ({
+      ...s,
+      thumb: s.thumbnail as string | null,
+      languages: ["EN", "BM", "中文"],
+    })),
+    ...saved.map((s) => ({ ...s, thumb: phetThumbnail(s.url), languages: s.urlMs ? ["EN", "BM"] : ["EN"] })),
+  ];
 
   // With more than one subject on screen each subject gets its own heading,
   // so "Chapter 1" of Science and of Maths are not run together.
@@ -129,7 +141,6 @@ export default async function StudentSimulationsPage({
                       </h3>
                       <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
                         {items.map((sim) => {
-                          const thumb = phetThumbnail(sim.url);
                           return (
                             <li key={sim.id}>
                               <Link
@@ -142,9 +153,9 @@ export default async function StudentSimulationsPage({
                                   </div>
                                   {/* Over the drawing, which shows again if the
                                     screenshot fails to load. */}
-                                  {thumb && (
+                                  {sim.thumb && (
                                     <SimThumbnail
-                                      src={thumb}
+                                      src={sim.thumb}
                                       className="absolute inset-0 h-full w-full object-cover"
                                     />
                                   )}
@@ -160,14 +171,16 @@ export default async function StudentSimulationsPage({
                                     {sim.topicCode && (
                                       <span className="text-gray-500">{t.topic(sim.topicCode)}</span>
                                     )}
-                                    <span className="ml-auto rounded-full bg-gray-100 px-2 py-0.5 font-semibold text-gray-600">
-                                      EN
+                                    <span className="ml-auto flex gap-1.5">
+                                      {sim.languages.map((l) => (
+                                        <span
+                                          key={l}
+                                          className="rounded-full bg-gray-100 px-2 py-0.5 font-semibold text-gray-600"
+                                        >
+                                          {l}
+                                        </span>
+                                      ))}
                                     </span>
-                                    {sim.urlMs && (
-                                      <span className="rounded-full bg-gray-100 px-2 py-0.5 font-semibold text-gray-600">
-                                        BM
-                                      </span>
-                                    )}
                                   </div>
                                 </div>
                               </Link>

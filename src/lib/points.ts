@@ -1,3 +1,5 @@
+import { ownSimulationsFor } from "@/lib/own-simulations";
+import { SIMULATIONS_ON } from "@/lib/simulations";
 import { cache } from "react";
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@/generated/prisma/client";
@@ -89,6 +91,9 @@ type BalanceRow = {
   hasRecordings?: number | bigint | null;
   centreId?: string | null;
   mustChangePassword?: number | bigint | boolean | null;
+  grade?: string | null;
+  // Their subjects as a JSON array.
+  subjects?: string | null;
   // The latest check-in, as "day|streak", for the streak shown in the bar.
   lastCheckIn?: string | null;
   // Written answers a teacher has marked that the student has not opened yet.
@@ -132,6 +137,8 @@ async function balanceRow(
       (SELECT suspendedAt FROM User WHERE id = ${studentId}) AS suspendedAt,
       (SELECT centreId FROM User WHERE id = ${studentId}) AS centreId,
       (SELECT mustChangePassword FROM User WHERE id = ${studentId}) AS mustChangePassword,
+      (SELECT grade FROM User WHERE id = ${studentId}) AS grade,
+      (SELECT json_group_array(subject) FROM StudentSubject WHERE studentId = ${studentId}) AS subjects,
       (SELECT value FROM PortalSetting WHERE key = ${FEEDBACK_ENABLED_KEY}) AS feedbackSetting,
       (SELECT value FROM PortalSetting WHERE key = ${MINIGAME_ENABLED_KEY}) AS minigameSetting,
       -- The centre's own switch, else the portal-wide one saved before
@@ -282,6 +289,8 @@ export const getStudentNav = cache(
     recordingsEnabled: boolean;
     /** Whether the super admin has switched the daily game on. */
     minigameEnabled: boolean;
+    /** Whether the Simulations page has anything for this student. */
+    simulationsEnabled: boolean;
     suspension: Suspension | null;
     /** Decides the student's scoreboard, gifts and notices. */
     centreId: string | null;
@@ -316,6 +325,8 @@ export const getStudentNav = cache(
       feedbackEnabled: row.feedbackSetting !== "false",
       recordingsEnabled: !!n(row.hasRecordings) && recordingsSwitchedOn(row.recordingsSetting),
       minigameEnabled: minigameSwitchedOn(row.minigameSetting),
+      simulationsEnabled:
+        SIMULATIONS_ON || ownSimulationsFor(row.grade, JSON.parse(row.subjects ?? "[]")).length > 0,
       suspension: row.suspendedAt
         ? { reason: row.suspensionReason ?? "", since: new Date(row.suspendedAt) }
         : null,

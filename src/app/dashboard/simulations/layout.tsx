@@ -1,9 +1,14 @@
 import { redirect } from "next/navigation";
+import { auth } from "@/auth";
 import { viewerBase } from "@/lib/front-door.server";
-import { SIMULATIONS_ON } from "@/lib/simulations";
+import { getStudentNav } from "@/lib/points";
 
-// While simulations are off, an old link or bookmark goes to the home page.
+// A student with no simulations to open has no such page: an old link or
+// bookmark goes to the home page.
 export default async function StudentSimulationsLayout({ children }: { children: React.ReactNode }) {
-  if (!SIMULATIONS_ON) redirect(`${await viewerBase()}/dashboard`);
+  const session = await auth();
+  if (!session || !(await getStudentNav(session.user.id)).simulationsEnabled) {
+    redirect(`${await viewerBase()}/dashboard`);
+  }
   return children;
 }

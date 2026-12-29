@@ -4,7 +4,10 @@ import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { getUiLang } from "@/lib/i18n.server";
 import { studentSimulationScope } from "@/lib/simulations.server";
+import { ownSimulationsFor } from "@/lib/own-simulations";
+import { SIMULATIONS_ON } from "@/lib/simulations";
 import { simulationsText } from "@/lib/text/simulations";
+import { OwnSimulationPlayer } from "./own-simulation-player";
 import { SimulationPlayer } from "./simulation-player";
 import { viewerBase } from "@/lib/front-door.server";
 
@@ -16,10 +19,34 @@ export default async function StudentSimulationPage({
   const { id } = await params;
   const session = await auth();
   const base = await viewerBase();
-  const t = simulationsText[await getUiLang()];
+  const lang = await getUiLang();
+  const t = simulationsText[lang];
 
   const scope = await studentSimulationScope(session!.user.id);
   if (!scope) notFound();
+
+  const own = ownSimulationsFor(scope.grade, scope.subjects).find((s) => s.id === id);
+  if (own) {
+    return (
+      <div>
+        <Link
+          href={`${base}/dashboard/simulations`}
+          className="text-sm font-medium text-sky-600 hover:text-sky-800 hover:underline"
+        >
+          &larr; {t.simulations}
+        </Link>
+        <p className="mt-2 text-xs font-semibold tracking-wide text-sky-600 uppercase">
+          {[own.subject, own.chapter, t.topic(own.topicCode)].join(" · ")}
+        </p>
+        <h1 className="mb-3 text-2xl font-bold text-sky-950">{own.title}</h1>
+        <OwnSimulationPlayer
+          title={own.title}
+          src={`${own.file}?embed&lang=${scope.prefersMalay ? "ms" : lang}`}
+        />
+      </div>
+    );
+  }
+  if (!SIMULATIONS_ON) notFound();
 
   // Looked up within the student's scope, so a link to another grade's or a
   // hidden simulation is simply not found.

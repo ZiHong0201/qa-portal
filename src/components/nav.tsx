@@ -32,7 +32,6 @@ const studentLinks = (t: ShellText, base: string): NavLink[] => [
   { href: `${base}/dashboard/sets`, label: t.mySets },
   { href: `${base}/dashboard/bots`, label: t.quizBots },
   { href: `${base}/dashboard/live`, label: t.liveQuizzes },
-  ...(SIMULATIONS_ON ? [{ href: `${base}/dashboard/simulations`, label: t.simulations }] : []),
   { href: `${base}/dashboard/papers`, label: t.pastPapers },
   { href: `${base}/dashboard/catalogue`, label: t.giftExchange },
   { href: `${base}/dashboard/leaderboard`, label: t.scoreboard },
@@ -152,6 +151,15 @@ export async function Nav() {
       links = [
         ...links.slice(0, at),
         { href: `${base}/dashboard/recordings`, label: t.recordings },
+        ...links.slice(at),
+      ];
+    }
+    // Simulations, for students who have some; after the live quizzes.
+    if (nav.simulationsEnabled) {
+      const at = links.findIndex((l) => l.href === `${base}/dashboard/live`) + 1;
+      links = [
+        ...links.slice(0, at),
+        { href: `${base}/dashboard/simulations`, label: t.simulations },
         ...links.slice(at),
       ];
     }

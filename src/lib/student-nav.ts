@@ -1,4 +1,3 @@
-import { SIMULATIONS_ON } from "@/lib/simulations";
 import { shellText } from "@/lib/text/shell";
 
 // The student's pages, grouped the way the desktop bar's menus and the phone
@@ -30,7 +29,7 @@ export type StudentNavGroup = { key: "learn" | "rewards" | "pet" | "me"; label: 
 export function studentNavGroups(
   t: ShellText,
   base: string,
-  flags: { feedbackEnabled: boolean; recordingsEnabled: boolean; minigameEnabled: boolean; unfinishedSets: number }
+  flags: { feedbackEnabled: boolean; recordingsEnabled: boolean; minigameEnabled: boolean; simulationsEnabled: boolean; unfinishedSets: number }
 ): StudentNavGroup[] {
   const item = (page: string, label: string, hint: string, tone: NavTone): StudentNavItem => ({
     href: `${base}${page}`,
@@ -51,7 +50,7 @@ export function studentNavGroups(
         },
         item("/dashboard/bots", t.quizBots, t.hintBots, "learn"),
         item("/dashboard/live", t.liveQuizzes, t.hintLive, "compete"),
-        ...(SIMULATIONS_ON ? [item("/dashboard/simulations", t.simulations, t.hintSimulations, "explore")] : []),
+        ...(flags.simulationsEnabled ? [item("/dashboard/simulations", t.simulations, t.hintSimulations, "explore")] : []),
         item("/dashboard/papers", t.pastPapers, t.hintLibrary, "explore"),
       ],
     },

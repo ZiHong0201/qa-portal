@@ -732,3 +732,9 @@ html[data-answer-bar] .pet-companion {
     bottom: 6rem;
   }
 }
+
+/* On a phone the corner pet would sit on a simulation's buttons, so it steps
+   out while one is open. */
+body:has(.own-simulation) .pet-companion {
+  display: none;
+}

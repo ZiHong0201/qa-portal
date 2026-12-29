@@ -2,9 +2,10 @@
 // order. Kept free of server-only imports so the admin form can use them too.
 
 /**
- * Whether the portal shows simulations at all. Off since 29 Dec 2026: PhET's
+ * Whether the portal shows saved (PhET) simulations. Off since 29 Dec 2026: PhET's
  * current licence is for non-commercial use only. While off, no menu lists
- * them, their pages go home, and a set does not embed its own. Everything saved is
+ * them, their pages go home, and a set does not embed its own. The portal's own
+ * simulations (lib/own-simulations) show either way. Everything saved is
  * kept, so turning this back on brings it all back.
  */
 export const SIMULATIONS_ON: boolean = false;

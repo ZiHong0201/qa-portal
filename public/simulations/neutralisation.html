@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Neutralisation lab</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17102a);--ink:light-dark(#21143d,#f4effc);--soft:light-dark(#5d5273,#c0b5d6);--line:light-dark(#d9d0e6,#43365f);--panel:light-dark(#f6f1fb,#231939);--pink:light-dark(#c8106a,#ff79b8);--good:light-dark(#0b6b3a,#7fe0a8);--bad:light-dark(#a8261a,#ffa394)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+header{background:#2f1763;color:#fff;padding:12px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+h1{font-size:clamp(23px,5vw,34px);line-height:1.1;margin:0;font-weight:800}
+h2{font-size:21px;line-height:1.2;margin:0 0 10px;font-weight:800}
+button,select{font:inherit;color:inherit;min-height:44px;border-radius:10px}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
+#langs{display:flex;gap:4px}
+#langs button{background:none;border:1px solid #8d78c4;color:#fff;padding:0 13px}
+#langs button[aria-pressed=true]{background:#fff;color:#2f1763;font-weight:800;border-color:#fff}
+main{max-width:1160px;margin:auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+#lab{grid-row:span 3}
+#scene{display:block;width:100%;height:auto;max-height:78vh;background:#fdfcf8}
+#scene text{font:600 13px Figtree,"PingFang SC","Noto Sans SC",sans-serif;fill:#21143d}
+#scene .s{font-size:10.5px;font-weight:600;fill:#5d5273}
+#scene .big{font-size:19px;font-weight:800}
+#liquid,#surf{transition:fill .35s}
+#act{padding:12px 16px 16px;background:#2f1763;color:#fff}
+#msg{margin:0 0 10px;min-height:3em;font-weight:600;font-size:17px;line-height:1.4}
+.row{display:flex;gap:10px}
+#pour{flex:1.5;background:#ff4fa0;color:#2a0b22;border:0;font-weight:800;min-height:56px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none}
+#pour.on{background:#ffa6cf}
+#drop{flex:1;background:#fff;color:#2f1763;border:0;font-weight:800;min-height:56px;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+#new{margin-top:10px;width:100%;background:none;border:1px solid #8d78c4;color:#fff;font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+section{padding:20px max(20px,2vw)}
+section+section{border-top:1px solid var(--line)}
+.set{display:grid;gap:10px}
+.set label{display:grid;grid-template-columns:7.5em 1fr;align-items:center;gap:10px;font-weight:600}
+select{width:100%;background:var(--bg);border:1px solid var(--line);padding:0 10px;font-size:16px}
+#eq{margin:14px 0 0;font-size:17px;font-weight:600}
+#eq small{display:block;font-weight:400;font-size:15px;color:var(--soft)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:8px 4px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.25}
+th:first-child,td:first-child{text-align:left}th{font-weight:600;color:var(--soft);vertical-align:bottom}
+td.p{color:var(--bad)}
+#avg{margin:12px 0;font-size:18px;font-weight:800}
+#rec{background:var(--ink);color:var(--bg);border:0;padding:0 18px;font-weight:800;width:100%}
+.hint{color:var(--soft);font-size:15px;margin:8px 0 0}
+#quiz{grid-column:1/-1;background:var(--panel)}
+#qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+#qs p{font-weight:600;margin:0 0 10px}
+#qs button{display:block;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);padding:9px 13px;margin-bottom:8px;line-height:1.35}
+#qs button.y{border:2px solid var(--good);color:var(--good);font-weight:600}
+#qs button.n{border:2px solid var(--bad);color:var(--bad)}
+#qs .why{font-weight:400;min-height:1em;margin:4px 0 0}
+#sw{transform-origin:200px 290px}
+.swirl #sw{animation:sw .5s ease-in-out infinite alternate}
+@keyframes sw{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+@media(prefers-reduced-motion:reduce){.swirl #sw{animation:none}}
+.embed #scene{max-height:none!important}.embed h1{display:none}.embed header{justify-content:flex-end}.embed #act{position:static!important}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}#scene{max-height:56vh}#qs{grid-template-columns:minmax(0,1fr)}header{padding-block:8px}#act{position:sticky;bottom:0;z-index:2}#lab{display:contents}}
+</style>
+</head>
+<body>
+<header><h1 data-t="title"></h1><div id="langs" role="group" aria-label="Language"><button id="l-en" lang="en">EN</button><button id="l-ms" lang="ms">BM</button><button id="l-zh" lang="zh">中文</button></div></header>
+<main>
+<div id="lab">
+<svg id="scene" viewBox="0 0 400 424" role="img" aria-labelledby="sceneT">
+<title id="sceneT"></title>
+<defs><clipPath id="in"><path d="M184 292V318L122 398Q117 407 128 407H272Q283 407 278 398L216 318V292Z"/></clipPath><clipPath id="bu"><rect x="191" y="8" width="18" height="222"/></clipPath>
+<linearGradient id="gl"><stop offset="0" stop-color="#9db4c4"/><stop offset=".25" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#8aa3b5"/></linearGradient></defs>
+<rect y="408" width="400" height="16" fill="#6a4a3a"/><rect x="42" y="398" width="272" height="11" rx="2" fill="#fff" stroke="#c9c2bb"/>
+<rect x="66" y="20" width="8" height="380" fill="#6b7280"/><rect x="66" y="20" width="3" height="380" fill="#a3aab5"/><rect x="30" y="392" width="92" height="9" rx="2" fill="#4b5563"/>
+<rect x="64" y="112" width="126" height="8" rx="3" fill="#4b5563"/><rect x="182" y="106" width="36" height="20" rx="5" fill="#374151"/>
+<g clip-path="url(#bu)"><rect x="191" y="8" width="18" height="222" fill="#fff" opacity=".7"/><rect id="acid" x="191" width="18" y="20" height="215" fill="#bfe0ef"/></g>
+<rect x="190" y="6" width="20" height="224" fill="url(#gl)" opacity=".45"/><path d="M190 6V230L197 240V262M210 6V230L203 240V262" fill="none" stroke="#5f7687" stroke-width="1.6"/>
+<rect x="197.8" y="236" width="4.4" height="26" fill="#bfe0ef"/>
+<g id="marks"></g>
+<rect x="186" y="238" width="28" height="9" rx="4" fill="#ff4fa0"/><g id="tap" transform="rotate(0 200 242.5)"><rect x="196" y="229" width="8" height="27" rx="4" fill="#c8106a"/></g>
+<rect id="stream" x="198.8" y="262" width="2.4" height="110" fill="#a9d2e6" visibility="hidden"/><circle id="dr" cx="200" cy="268" r="3.4" fill="#8fc3dd" visibility="hidden"/>
+<g id="sw"><g clip-path="url(#in)"><rect id="liquid" x="100" y="350" width="200" height="60"/><ellipse id="surf" cx="200" cy="350" rx="60" ry="4" opacity=".6"/><ellipse id="flash" cx="200" cy="358" rx="24" ry="9" opacity="0"/></g>
+<path d="M182 290V318L119 397Q114 409 128 409H272Q286 409 281 397L218 318V290" fill="none" stroke="#5f7687" stroke-width="2.4" stroke-linejoin="round"/><path d="M178 290H222" stroke="#5f7687" stroke-width="4" stroke-linecap="round"/><path d="M178 332L139 384" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75"/></g>
+<text x="226" y="24" id="tA"></text><text x="226" y="40" class="s" id="tB"></text>
+<g><text x="226" y="84" class="s" id="tR"></text><text x="226" y="106" class="big" id="read"></text><text x="226" y="134" class="s" id="tV"></text><text x="226" y="156" class="big" id="vol"></text></g>
+<text x="172" y="296" text-anchor="end" id="tF"></text><text x="174" y="312" text-anchor="end" class="s" style="font-size:9.8px" id="tI"></text>
+<g id="ph"></g>
+</svg>
+<div id="act"><p id="msg" aria-live="polite"></p><div class="row"><button id="pour" data-t="pour"></button><button id="drop" data-t="drop"></button></div><button id="new" data-t="fresh"></button></div>
+</div>
+<section><h2 data-t="setup"></h2><div class="set"><label><span data-t="acid"></span><select id="s-acid"></select></label><label><span data-t="alk"></span><select id="s-alk"></select></label><label><span data-t="ind"></span><select id="s-ind"></select></label></div><p id="eq"></p></section>
+<section><h2 data-t="results"></h2><table><thead><tr><th data-t="run"></th><th data-t="first"></th><th data-t="last"></th><th data-t="used"></th></tr></thead><tbody id="tb"></tbody></table><p id="avg"></p><button id="rec" data-t="rec"></button><p class="hint" id="rh"></p></section>
+<section id="quiz"><h2 data-t="check"></h2><div id="qs"></div><p class="hint" data-t="note"></p></section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const T={
+en:{title:"Neutralisation lab",pour:"Hold to pour acid",drop:"Add one drop",fresh:"Empty the flask and start a new run",setup:"Choose the solutions",acid:"Acid",alk:"Alkali",ind:"Indicator",results:"Your readings (cm³)",run:"Run",first:"First reading",last:"Final reading",used:"Acid used",rec:"Record this run",check:"Check yourself",bur:"Burette",flask:"Conical flask",read:"Burette reading",vol:"Acid added",water:"water",
+note:"This is a model. Each run needs about 25 cm³ of acid, with small differences like in a real lab.",
+avg:n=>"Average acid used: "+n+" cm³",avg0:"Record three good runs to find the average.",
+rh0:"You can record once the indicator reaches its end point.",rhp:"Past the end point, so it won't count in the average.",rhd:"Recorded. Start a new run.",past:"too much",
+m:{start:"Pour acid into the alkali and watch the indicator.",alk:"The solution is still alkaline. Keep adding acid.",near:"The colour is starting to change. Add one drop at a time.",end:"Stop. The acid has just neutralised the alkali: pH 7.",endmo:"Stop. The indicator has just turned orange. This is the end point.",mo7:"The solution is neutral, but methyl orange hasn't changed yet. Add one more drop.",past:"Too much acid. The solution is now acidic, so start a new run.",empty:"The burette is empty. Start a new run."},
+A:["Hydrochloric acid","Sulphuric acid","Nitric acid"],B:["Sodium hydroxide","Potassium hydroxide"],I:["Phenolphthalein","Methyl orange","Universal indicator"],
+S:[["sodium chloride","potassium chloride"],["sodium sulphate","potassium sulphate"],["sodium nitrate","potassium nitrate"]],
+Q:[["What forms when an acid neutralises an alkali?",["Salt and water","Salt and hydrogen","Only water"],0,"Every acid and alkali pair gives a salt and water."],["Why do we add one drop at a time near the end?",["To warm the flask","So we don't pass the end point","To make the salt dissolve"],1,"One extra drop can already make the solution acidic."],["A bee sting is acidic. What can ease it?",["Vinegar","Lemon juice","Baking soda paste"],2,"Baking soda is alkaline, so it neutralises the acid."]],yes:"Correct. ",no:"Not this one. "},
+ms:{title:"Makmal peneutralan",pour:"Tekan lama untuk tuang asid",drop:"Tambah setitik",fresh:"Kosongkan kelalang dan mulakan semula",setup:"Pilih larutan",acid:"Asid",alk:"Alkali",ind:"Penunjuk",results:"Bacaan anda (cm³)",run:"Ujian",first:"Bacaan awal",last:"Bacaan akhir",used:"Asid diguna",rec:"Rekod ujian ini",check:"Uji diri anda",bur:"Buret",flask:"Kelalang kon",read:"Bacaan buret",vol:"Asid ditambah",water:"air",
+note:"Ini ialah model. Setiap ujian memerlukan kira-kira 25 cm³ asid, dengan sedikit perbezaan seperti di makmal sebenar.",
+avg:n=>"Purata asid diguna: "+n+" cm³",avg0:"Rekod tiga ujian yang baik untuk mencari purata.",
+rh0:"Anda boleh merekod apabila penunjuk mencapai takat akhir.",rhp:"Melebihi takat akhir, jadi tidak dikira dalam purata.",rhd:"Sudah direkod. Mulakan ujian baharu.",past:"terlebih",
+m:{start:"Tuang asid ke dalam alkali dan perhatikan penunjuk.",alk:"Larutan masih beralkali. Terus tambah asid.",near:"Warna mula berubah. Tambah setitik demi setitik.",end:"Berhenti. Asid baru sahaja meneutralkan alkali: pH 7.",endmo:"Berhenti. Penunjuk baru bertukar jingga. Inilah takat akhir.",mo7:"Larutan sudah neutral, tetapi metil jingga belum berubah. Tambah setitik lagi.",past:"Asid terlebih. Larutan kini berasid, jadi mulakan ujian baharu.",empty:"Buret sudah kosong. Mulakan ujian baharu."},
+A:["Asid hidroklorik","Asid sulfurik","Asid nitrik"],B:["Natrium hidroksida","Kalium hidroksida"],I:["Fenolftalein","Metil jingga","Penunjuk semesta"],
+S:[["natrium klorida","kalium klorida"],["natrium sulfat","kalium sulfat"],["natrium nitrat","kalium nitrat"]],
+Q:[["Apakah yang terbentuk apabila asid meneutralkan alkali?",["Garam dan air","Garam dan hidrogen","Air sahaja"],0,"Setiap pasangan asid dan alkali menghasilkan garam dan air."],["Mengapakah asid ditambah setitik demi setitik pada akhirnya?",["Untuk memanaskan kelalang","Supaya tidak melebihi takat akhir","Supaya garam larut"],1,"Setitik asid tambahan sudah boleh menjadikan larutan berasid."],["Sengatan lebah bersifat asid. Apakah yang boleh melegakannya?",["Cuka","Jus lemon","Pes serbuk penaik (soda bikarbonat)"],2,"Soda bikarbonat bersifat alkali, jadi ia meneutralkan asid."]],yes:"Betul. ",no:"Bukan yang ini. "},
+zh:{title:"中和作用实验室",pour:"按住倒入酸",drop:"加一滴",fresh:"倒空锥形瓶，重新开始",setup:"选择溶液",acid:"酸",alk:"碱",ind:"指示剂",results:"你的读数 (cm³)",run:"次数",first:"最初读数",last:"最终读数",used:"酸的用量",rec:"记录这一次",check:"考考自己",bur:"滴定管",flask:"锥形瓶",read:"滴定管读数",vol:"已加入的酸",water:"水",
+note:"这是一个模型。每次大约需要 25 cm³ 的酸，会像真实实验一样有小差别。",
+avg:n=>"酸的平均用量："+n+" cm³",avg0:"记录三次成功的结果，算出平均值。",
+rh0:"指示剂到达终点后，就可以记录。",rhp:"已经超过终点，不会算进平均值。",rhd:"已记录。请重新开始下一次。",past:"过量",
+m:{start:"把酸倒入碱中，观察指示剂的颜色。",alk:"溶液还是碱性，继续加酸。",near:"颜色开始改变了，一滴一滴地加。",end:"停！酸刚好把碱中和，pH 7。",endmo:"停！指示剂刚刚变成橙色，这就是终点。",mo7:"溶液已经是中性，但甲基橙还没变色，再加一滴。",past:"酸太多了，溶液变成酸性。请重新开始。",empty:"滴定管空了，请重新开始。"},
+A:["盐酸","硫酸","硝酸"],B:["氢氧化钠","氢氧化钾"],I:["酚酞","甲基橙","通用指示剂"],
+S:[["氯化钠","氯化钾"],["硫酸钠","硫酸钾"],["硝酸钠","硝酸钾"]],
+Q:[["酸和碱中和后，会生成什么？",["盐和水","盐和氢气","只有水"],0,"每一对酸和碱都会生成盐和水。"],["接近终点时，为什么要一滴一滴地加？",["让锥形瓶变热","避免超过终点","让盐溶解"],1,"多一滴酸，溶液就可能变成酸性。"],["蜜蜂的蜇伤是酸性的，可以用什么缓解？",["醋","柠檬汁","小苏打糊"],2,"小苏打是碱性的，可以中和酸。"]],yes:"答对了。",no:"不是这个。"}};
+const F={A:["HCl","H₂SO₄","HNO₃"],E:[["HCl + NaOH → NaCl + H₂O","HCl + KOH → KCl + H₂O"],["H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O","H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O"],["HNO₃ + NaOH → NaNO₃ + H₂O","HNO₃ + KOH → KNO₃ + H₂O"]]};
+const UI=["#c8102e","#d8232a","#e8452c","#f0702a","#f79a28","#fbc52d","#d9d93a","#4caf50","#2f9e6e","#2389a8","#2a6fc0","#3f51b5","#4b3aa5","#5b2a91","#4a1c78"];
+// All volumes are whole tenths of a cm³, so nothing drifts.
+const fresh=()=>({add:0,start:Math.floor(Math.random()*31),need:248+Math.floor(Math.random()*5),done:false});
+let S={lang:"en",a:0,b:0,i:0,runs:[],ans:[null,null,null],...fresh()};
+// Inside the portal: its page has the title, the language and the Day / Night choice.
+const at=new URLSearchParams(location.search),root=document.documentElement;
+if(T[at.get("lang")])S.lang=at.get("lang");
+if(at.has("embed")){root.classList.add("embed");try{const top=parent.document.documentElement,follow=()=>root.dataset.theme=top.dataset.theme||"light";follow();new MutationObserver(follow).observe(top,{attributes:true,attributeFilter:["data-theme"]})}catch{}}
+try{const l=localStorage.getItem("neutral-lang");if(T[l])S.lang=l}catch{}
+const f1=n=>(n/10).toFixed(1);
+const pH=(add,need)=>{const d=add-need;if(!d)return 7;const c=.1*Math.abs(d)/(250+add);return d<0?14+Math.log10(c):-Math.log10(c)};
+const colour=p=>S.i===0?(p<8.2?"rgba(196,222,234,.5)":`rgba(226,20,120,${Math.min(.85,.12+(p-8.2)/4.6).toFixed(2)})`):S.i===1?(p>4.4?"#f7d23a":p>3.1?"#f58a1f":"#e2401b"):UI[Math.round(p)];
+const endAt=()=>S.need+(S.i===1?1:0);
+const full=()=>S.start+S.add>=500;
+const state=()=>{const d=S.add-endAt();return !S.add?"start":d>1?"past":d>=0?"end":full()?"empty":S.i===1&&S.add===S.need?"mo7":d>=-15?"near":"alk"};
+$("marks").innerHTML=[...Array(51)].map((_,n)=>{const y=16+n*4.1,b=n%10===0,m=n%5===0;return `<path d="M191 ${y}H${b?201:m?198:195}" stroke="#33424d" stroke-width="${b?1.2:.7}"/>`+(b?`<text x="186" y="${y+3.5}" class="s" text-anchor="end">${n}</text>`:"")}).join("");
+$("ph").innerHTML=UI.map((c,n)=>`<rect x="350" y="${388-n*25}" width="22" height="25" fill="${c}"/><text x="378" y="${405-n*25}" class="s">${n}</text>`).join("")+`<text x="350" y="30">pH</text><g id="ptr"><path d="M348 0L338 -7V7Z" fill="#21143d"/><text id="pv" x="334" y="5" text-anchor="end" style="font-size:15px;font-weight:800"></text></g>`;
+function draw(){
+ const t=T[S.lang],p=pH(S.add,S.need),r=S.start+S.add,y=16+r*.41,c=colour(p),ly=362-S.add*.055,st=state();
+ $("acid").setAttribute("y",y);$("liquid").setAttribute("y",ly);$("liquid").setAttribute("fill",c);$("surf").setAttribute("cy",ly);$("surf").setAttribute("rx",18+(ly-318)*.78);$("surf").setAttribute("fill",c);
+ $("stream").setAttribute("height",ly-262);$("flash").setAttribute("cy",ly+9);
+ $("read").textContent=f1(r)+" cm³";$("vol").textContent=f1(S.add)+" cm³";
+ $("ptr").setAttribute("transform",`translate(0 ${400.5-p*25})`);$("pv").textContent=p.toFixed(1);
+ $("msg").textContent=st==="end"&&S.i===1?t.m.endmo:st==="end"&&S.add>S.need?t.m.end.replace(/[:：，]\s*pH 7/,""):t.m[st];
+ $("drop").disabled=$("pour").disabled=full()||S.done;
+ const ok=(st==="end"||st==="past")&&!S.done;$("rec").disabled=!ok;$("rh").textContent=S.done?t.rhd:st==="past"?t.rhp:t.rh0;
+}
+function words(){
+ const t=T[S.lang];document.documentElement.lang=S.lang;
+ document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+ for(const l of["en","ms","zh"])$("l-"+l).setAttribute("aria-pressed",l===S.lang);
+ for(const[k,id,v]of[["A","s-acid","a"],["B","s-alk","b"],["I","s-ind","i"]]){$(id).innerHTML=t[k].map((x,n)=>`<option value="${n}">${x}</option>`).join("");$(id).value=S[v]}
+ $("sceneT").textContent=t.title;$("tA").textContent=t.bur;$("tB").textContent=t.A[S.a];$("tR").textContent=t.read;$("tV").textContent=t.vol;$("tF").textContent=t.flask;$("tI").textContent=t.B[S.b];
+ $("eq").innerHTML=`${t.A[S.a]} + ${t.B[S.b].toLowerCase()} → ${t.S[S.a][S.b]} + ${t.water}<small>${F.E[S.a][S.b]}</small>`;
+ table();quiz();draw();
+}
+function table(){
+ const t=T[S.lang],n=Math.max(3,S.runs.length);
+ $("tb").innerHTML=[...Array(n)].map((_,k)=>{const r=S.runs[k];return `<tr><td>${k+1}</td>`+(r?`<td>${f1(r.s)}</td><td>${f1(r.s+r.v)}</td><td class="${r.p?"p":""}">${f1(r.v)}${r.p?" ("+t.past+")":""}</td>`:"<td></td><td></td><td></td>")+"</tr>"}).join("");
+ const g=S.runs.filter(r=>!r.p);$("avg").textContent=g.length>2?t.avg(f1(g.reduce((s,r)=>s+r.v,0)/g.length)):t.avg0;
+}
+function quiz(){
+ const t=T[S.lang];
+ $("qs").innerHTML=t.Q.map((q,k)=>`<div><p>${q[0]}</p>${q[1].map((o,n)=>`<button id="q${k}-${n}" class="${S.ans[k]===n?(n===q[2]?"y":"n"):""}">${o}</button>`).join("")}<p class="why" aria-live="polite">${S.ans[k]===null?"":S.ans[k]===q[2]?t.yes+q[3]:t.no}</p></div>`).join("");
+}
+$("qs").onclick=e=>{const b=e.target.closest("button");if(!b)return;const[k,n]=b.id.slice(1).split("-").map(Number);S.ans[k]=n;quiz();$(b.id).focus()};
+// Pouring
+let on=false,last=0,carry=0;
+function add(n){const w=S.add;S.add=Math.min(S.add+n,500-S.start);
+ if(S.add>w&&endAt()-S.add<25&&S.add<endAt()){const f=$("flash");f.setAttribute("fill",S.i===0?"#f4fafc":S.i===1?"#f58a1f":"#4caf50");f.animate?.([{opacity:.85},{opacity:0}],{duration:650})}
+ draw()}
+function flow(v){on=v;$("pour").classList.toggle("on",v);$("scene").classList.toggle("swirl",v);$("stream").setAttribute("visibility",v?"visible":"hidden");$("tap").setAttribute("transform",`rotate(${v?90:0} 200 242.5)`)}
+function tick(ts){if(!on)return;carry+=Math.min(ts-last,100)*.045;last=ts;const n=Math.floor(carry);if(n){carry-=n;add(n)}if(full())flow(false);else requestAnimationFrame(tick)}
+const begin=()=>{if(on||$("pour").disabled)return;flow(true);last=performance.now();carry=1;requestAnimationFrame(tick)},stop=()=>{if(on)flow(false)};
+const P=$("pour");
+P.onpointerdown=e=>{e.preventDefault();P.focus();try{P.setPointerCapture(e.pointerId)}catch{}begin()};
+P.onpointerup=P.onpointercancel=P.onlostpointercapture=P.onblur=stop;P.oncontextmenu=e=>e.preventDefault();
+P.onkeydown=e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();begin()}};P.onkeyup=stop;addEventListener("visibilitychange",stop);
+$("drop").onclick=()=>{const d=$("dr");d.setAttribute("visibility","visible");const still=matchMedia("(prefers-reduced-motion:reduce)").matches;const a=still?null:d.animate?.([{transform:"none"},{transform:"translateY(76px)"}],{duration:260,easing:"ease-in"});const z=()=>d.setAttribute("visibility","hidden");if(a)a.onfinish=z;else z();add(1)};
+const again=()=>{stop();Object.assign(S,fresh());draw()};
+$("new").onclick=again;
+$("rec").onclick=()=>{S.runs.push({s:S.start,v:S.add,p:state()==="past"});S.done=true;table();draw()};
+for(const[id,k]of[["s-acid","a"],["s-alk","b"],["s-ind","i"]])$(id).onchange=e=>{S[k]=+e.target.value;S.runs=[];again();words()};
+for(const l of["en","ms","zh"])$("l-"+l).onclick=()=>{S.lang=l;try{localStorage.setItem("neutral-lang",l)}catch{}words()};
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+const go=d=>{if(d&&T[d.lang]&&Array.isArray(d.runs))S={...S,...d};words()};
+h?.ready?h.ready(go):go(h?.data);
+}
+</script>
+</body>
+</html>
