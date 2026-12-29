@@ -5,6 +5,7 @@ import { CHECK_IN_TIME_ZONE } from "@/lib/check-in";
 import { ClaudeMarkButton, MarkingToasts, MarkForm, RemarkForm } from "./marking";
 import { auth } from "@/auth";
 import { parseAutoNote } from "@/lib/auto-mark";
+import { parseUndoneMark } from "@/lib/undone-mark";
 import { notYetChecked } from "@/lib/auto-mark.server";
 import { isSuperAdmin } from "@/lib/permissions";
 import { Prisma } from "@/generated/prisma/client";
@@ -244,6 +245,9 @@ export default async function ReviewPage({
       <ul className="flex flex-col gap-4">
         {g.items.map((s) => {
           const note = canAskClaude ? parseAutoNote(s.autoNote) : null;
+          // A mark that was undone comes back as it was, ahead of anything
+          // Claude suggested: the teacher had already been past that.
+          const start = parseUndoneMark(s.undoneMark) ?? note;
           return (
           <li key={s.id} className="rounded-lg border border-gray-200 bg-white p-4">
             <p className="text-sm text-gray-500">
@@ -327,18 +331,19 @@ export default async function ReviewPage({
                 <span className="font-medium">Claude left this for you:</span> {note.why}
                 {note.points !== undefined && (
                   <span className="mt-0.5 block text-violet-800">
-                    It would give {note.points}/{s.question.points}. That is picked below, so tap another mark if you disagree.
+                    It would give {note.points}/{s.question.points}.
+                    {start === note && " That is picked below, so tap another mark if you disagree."}
                   </span>
                 )}
               </p>
             )}
             <MarkForm
-              // Starts again from Claude's suggestion when one arrives.
-              key={s.autoNote ?? ""}
+              // Starts again when Claude's suggestion or an undone mark arrives.
+              key={`${s.autoNote ?? ""}${s.undoneMark ?? ""}`}
               submissionId={s.id}
               maxPoints={s.question.points}
-              points={note?.points}
-              comment={note?.comment}
+              points={start?.points}
+              comment={start?.comment}
             />
             </div>
             </div>

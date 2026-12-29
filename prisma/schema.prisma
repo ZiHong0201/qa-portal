@@ -749,6 +749,10 @@ model Submission {
   autoCheckedAt DateTime?
   autoMarked    Boolean   @default(false)
   autoNote      String?
+  // The marks and comment an undone mark had (JSON, UndoneMark in
+  // lib/undone-mark), to fill in the marking form again. Only while the
+  // answer waits; never sent to the student.
+  undoneMark    String?
 
   // Photos of the student's working, for a PHOTO or BOTH question.
   photos SubmissionPhoto[]

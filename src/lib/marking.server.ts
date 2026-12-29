@@ -28,7 +28,10 @@ export async function saveFirstMark(
         reviewerId,
         teacherComment: mark.comment,
         autoMarked: byClaude,
-        autoNote: null,
+        // Claude's note stays with the answer, out of sight while it is
+        // marked, so that an undo brings it back too.
+        ...(byClaude ? { autoNote: null } : {}),
+        undoneMark: null,
         // Shows the student a "marked" badge until they open their marks.
         markUnseen: true,
       },

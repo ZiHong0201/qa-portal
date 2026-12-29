@@ -120,6 +120,9 @@ function MarkFields({
 }) {
   // null while the typed box is empty: there is nothing to save yet.
   const [points, setPoints] = useState<number | null>(initial);
+  // Held here rather than by the box itself, which React empties when a save
+  // fails: the comment would be lost with it.
+  const [text, setText] = useState(comment ?? "");
   const t = markedText.en;
   const none = points === 0;
   return (
@@ -128,7 +131,8 @@ function MarkFields({
         name="comment"
         rows={2}
         maxLength={1000}
-        defaultValue={comment ?? ""}
+        value={text}
+        onChange={(e) => setText(e.target.value)}
         placeholder="Comment for the student (optional), e.g. Show the formula before substituting."
         aria-label="Comment for the student"
         className="w-full rounded-md border border-gray-300 px-2 py-1.5 text-sm"
@@ -250,9 +254,11 @@ export function RemarkForm({
 }) {
   const show = useContext(ToastContext);
   const [undoing, startUndo] = useTransition();
+  const form = useRef<HTMLFormElement>(null);
   return (
     <div className="mt-2 flex flex-col gap-2">
       <form
+        ref={form}
         action={async (formData) => show(await remarkSubmission(submissionId, formData), false)}
         className="flex flex-col gap-2"
       >
@@ -261,7 +267,11 @@ export function RemarkForm({
       <button
         type="button"
         disabled={undoing}
-        onClick={() => startUndo(async () => show(await undoReview(submissionId), false))}
+        onClick={() => {
+          // With whatever is in the form, saved or not, so none of it is lost.
+          const typed = form.current ? new FormData(form.current) : undefined;
+          startUndo(async () => show(await undoReview(submissionId, typed), false));
+        }}
         className="w-fit text-xs text-gray-500 underline hover:text-gray-800 disabled:cursor-wait disabled:opacity-50"
       >
         {undoing ? "Sending back…" : "Undo this mark (back to pending)"}

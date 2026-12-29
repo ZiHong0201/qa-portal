@@ -24,6 +24,7 @@ import { type Mark, markLabel, saveFirstMark } from "@/lib/marking.server";
 import type { FormState } from "./auth";
 import { logActivity } from "@/lib/activity.server";
 import type { AutoNote } from "@/lib/auto-mark";
+import type { UndoneMark } from "@/lib/undone-mark";
 import type { IntegritySignals } from "@/lib/integrity";
 import type { Session } from "next-auth";
 
@@ -378,9 +379,12 @@ function readMark(formData: FormData, maxPoints: number): Mark | null {
   if (!Number.isFinite(typed)) return null;
   const points = Math.min(Math.max(Math.round(typed), 0), maxPoints);
   // Optional note to the student, shown with their marks.
-  const comment =
-    String(formData.get("comment") ?? "").trim().slice(0, MAX_TEACHER_COMMENT) || null;
+  const comment = readComment(formData) || null;
   return { decision: points > 0 ? "APPROVED" : "REJECTED", points, comment };
+}
+
+function readComment(formData: FormData): string {
+  return String(formData.get("comment") ?? "").trim().slice(0, MAX_TEACHER_COMMENT);
 }
 
 /** What a marking action reports back to the marking page. */
@@ -549,8 +553,12 @@ export async function remarkSubmission(
  *
  * Meant for the moment just after a misclick - the marking page offers it for
  * a few seconds after each mark - but it works on any marked written answer.
+ *
+ * The marks and comment are kept for the marking form, so nothing has to be
+ * written twice. `form` is what the form held when Undo was pressed inside
+ * one, which may have changes that were never saved.
  */
-export async function undoReview(submissionId: string): Promise<MarkResult> {
+export async function undoReview(submissionId: string, form?: FormData): Promise<MarkResult> {
   const session = await requireStaff();
 
   const submission = await findMarkable(submissionId, session);
@@ -558,6 +566,12 @@ export async function undoReview(submissionId: string): Promise<MarkResult> {
   if (submission.status !== "APPROVED" && submission.status !== "REJECTED") {
     return { ok: false, error: "That answer is not marked." };
   }
+
+  const typed = form instanceof FormData && form.has("comment") ? form : null;
+  const undone: UndoneMark = {
+    points: (typed && readMark(typed, submission.question.points)?.points) ?? submission.pointsAwarded,
+    comment: typed ? readComment(typed) : (submission.teacherComment ?? ""),
+  };
 
   const [updated] = await prisma.$transaction([
     prisma.submission.updateMany({
@@ -568,6 +582,7 @@ export async function undoReview(submissionId: string): Promise<MarkResult> {
         reviewedAt: null,
         reviewerId: null,
         teacherComment: null,
+        undoneMark: JSON.stringify(undone),
         markUnseen: false,
         autoMarked: false,
         // A mark of Claude's that a teacher undid is theirs to give, not
@@ -594,7 +609,7 @@ export async function undoReview(submissionId: string): Promise<MarkResult> {
   return {
     ok: true,
     submissionId: submission.id,
-    message: `Undone. ${submission.student.name}'s answer is back in the pending list.`,
+    message: `Undone. ${submission.student.name}'s answer is back in the pending list, with its mark${undone.comment ? " and comment" : ""} still filled in.`,
   };
 }
 

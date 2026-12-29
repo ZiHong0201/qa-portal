@@ -32,6 +32,8 @@ export function notYetChecked(now = new Date()): Prisma.SubmissionWhereInput {
   return {
     status: "PENDING",
     question: { type: "FREE_RESPONSE" },
+    // A mark the teacher undid is half done: theirs to finish.
+    undoneMark: null,
     OR: [
       { autoCheckedAt: null },
       { autoNote: null, autoCheckedAt: { lt: new Date(now.getTime() - CUT_SHORT_MS) } },
