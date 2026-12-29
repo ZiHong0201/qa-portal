@@ -21,11 +21,11 @@ button{cursor:pointer}
 #langs button{background:none;border:1px solid #8d78c4;color:#fff;padding:0 13px}
 #langs button[aria-pressed=true]{background:#fff;color:#2f1763;font-weight:800;border-color:#fff}
 main{max-width:1160px;margin:auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
-#lab{grid-row:span 3}
+#lab{grid-row:span 2}
 #scene{display:block;width:100%;height:auto;max-height:78vh;background:#fdfcf8}
 #scene text{font:600 13px Figtree,"PingFang SC","Noto Sans SC",sans-serif;fill:#21143d}
 #scene .s{font-size:10.5px;font-weight:600;fill:#5d5273}
-#scene .big{font-size:19px;font-weight:800}
+#scene .big{font-size:17px;font-weight:800}
 #liquid,#surf{transition:fill .35s}
 #act{padding:12px 16px 16px;background:#2f1763;color:#fff}
 #msg{margin:0 0 10px;min-height:3em;font-weight:600;font-size:17px;line-height:1.4}
@@ -33,7 +33,9 @@ main{max-width:1160px;margin:auto;display:grid;grid-template-columns:minmax(0,1.
 #pour{flex:1.5;background:#ff4fa0;color:#2a0b22;border:0;font-weight:800;min-height:56px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none}
 #pour.on{background:#ffa6cf}
 #drop{flex:1;background:#fff;color:#2f1763;border:0;font-weight:800;min-height:56px;user-select:none;-webkit-user-select:none;touch-action:manipulation}
-#new{margin-top:10px;width:100%;background:none;border:1px solid #8d78c4;color:#fff;font-weight:600}
+#new,#swap{flex:1;margin-top:10px;background:none;border:1px solid #8d78c4;color:#fff;font-weight:600;line-height:1.2;padding:4px 8px}#swap{flex:1.5}
+#graph{display:block;width:100%;height:auto;max-width:560px}#graph text{font:600 12px Figtree,"PingFang SC","Noto Sans SC",sans-serif;fill:var(--soft)}#graph .g{stroke:var(--line);fill:none}#graph .ax{stroke:var(--ink);fill:none;stroke-width:1.5}#graph .seven{stroke:var(--good);stroke-dasharray:5 4;fill:none}#graph text.np{fill:var(--good)}
+#curve{fill:none;stroke:var(--pink);stroke-width:2.6;stroke-linejoin:round}#xs{fill:none;stroke:var(--ink);stroke-width:1.7}#tip{fill:var(--pink);stroke:var(--bg);stroke-width:2}#npt circle{fill:var(--bg);stroke:var(--good);stroke-width:2.5}#npt path{stroke:var(--good);stroke-dasharray:3 3}#gcap{margin:8px 0 0;min-height:3em;line-height:1.45}
 button:disabled{opacity:.45;cursor:default}
 section{padding:20px max(20px,2vw)}
 section+section{border-top:1px solid var(--line)}
@@ -60,8 +62,10 @@ td.p{color:var(--bad)}
 .swirl #sw{animation:sw .5s ease-in-out infinite alternate}
 @keyframes sw{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
 @media(prefers-reduced-motion:reduce){.swirl #sw{animation:none}}
-.embed #scene{max-height:none!important}.embed h1{display:none}.embed header{justify-content:flex-end}.embed #act{position:static!important}
-@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}#scene{max-height:56vh}#qs{grid-template-columns:minmax(0,1fr)}header{padding-block:8px}#act{position:sticky;bottom:0;z-index:2}#lab{display:contents}}
+.embed #scene{max-height:380px}
+@media(min-width:761px){#res{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);column-gap:32px;align-content:start}#res h2{grid-column:1/-1}#res table{grid-row:span 3}#res #avg{margin-top:4px}#lab{background:#2f1763}}
+.embed h1{display:none}.embed header{justify-content:flex-end}.embed #act{position:static!important}
+@media(max-width:760px){.embed #scene{max-height:none!important}main{grid-template-columns:minmax(0,1fr)}#scene{max-height:56vh}#qs{grid-template-columns:minmax(0,1fr)}header{padding-block:8px}#act{position:sticky;bottom:0;z-index:2}#lab{display:contents}}
 </style>
 </head>
 <body>
@@ -72,7 +76,7 @@ td.p{color:var(--bad)}
 <title id="sceneT"></title>
 <defs><clipPath id="in"><path d="M184 292V318L122 398Q117 407 128 407H272Q283 407 278 398L216 318V292Z"/></clipPath><clipPath id="bu"><rect x="191" y="8" width="18" height="222"/></clipPath>
 <linearGradient id="gl"><stop offset="0" stop-color="#9db4c4"/><stop offset=".25" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#8aa3b5"/></linearGradient></defs>
-<rect y="408" width="400" height="16" fill="#6a4a3a"/><rect x="42" y="398" width="272" height="11" rx="2" fill="#fff" stroke="#c9c2bb"/>
+<rect x="-400" y="408" width="1200" height="16" fill="#6a4a3a"/><rect x="42" y="398" width="272" height="11" rx="2" fill="#fff" stroke="#c9c2bb"/>
 <rect x="66" y="20" width="8" height="380" fill="#6b7280"/><rect x="66" y="20" width="3" height="380" fill="#a3aab5"/><rect x="30" y="392" width="92" height="9" rx="2" fill="#4b5563"/>
 <rect x="64" y="112" width="126" height="8" rx="3" fill="#4b5563"/><rect x="182" y="106" width="36" height="20" rx="5" fill="#374151"/>
 <g clip-path="url(#bu)"><rect x="191" y="8" width="18" height="222" fill="#fff" opacity=".7"/><rect id="acid" x="191" width="18" y="20" height="215" fill="#bfe0ef"/></g>
@@ -88,81 +92,104 @@ td.p{color:var(--bad)}
 <text x="172" y="296" text-anchor="end" id="tF"></text><text x="174" y="312" text-anchor="end" class="s" style="font-size:9.8px" id="tI"></text>
 <g id="ph"></g>
 </svg>
-<div id="act"><p id="msg" aria-live="polite"></p><div class="row"><button id="pour" data-t="pour"></button><button id="drop" data-t="drop"></button></div><button id="new" data-t="fresh"></button></div>
+<div id="act"><p id="msg" aria-live="polite"></p><div class="row"><button id="pour"></button><button id="drop" data-t="drop"></button></div><div class="row"><button id="swap" data-t="swap"></button><button id="new" data-t="fresh"></button></div></div>
 </div>
+<section><h2 data-t="graph"></h2><svg id="graph" viewBox="0 0 400 252" role="img" aria-labelledby="graphT"><title id="graphT"></title><g id="grid"></g><text id="gy" transform="translate(13 110) rotate(-90)" text-anchor="middle">pH</text><text id="gx" x="216" y="246" text-anchor="middle"></text><path id="curve"/><g id="npt"><path/><circle r="5"/><text class="np" id="gn"></text></g><path id="xs"/><circle id="tip" r="5"/></svg><p id="gcap"></p></section>
 <section><h2 data-t="setup"></h2><div class="set"><label><span data-t="acid"></span><select id="s-acid"></select></label><label><span data-t="alk"></span><select id="s-alk"></select></label><label><span data-t="ind"></span><select id="s-ind"></select></label></div><p id="eq"></p></section>
-<section><h2 data-t="results"></h2><table><thead><tr><th data-t="run"></th><th data-t="first"></th><th data-t="last"></th><th data-t="used"></th></tr></thead><tbody id="tb"></tbody></table><p id="avg"></p><button id="rec" data-t="rec"></button><p class="hint" id="rh"></p></section>
+<section id="res"><h2 data-t="results"></h2><table><thead><tr><th data-t="run"></th><th data-t="first"></th><th data-t="last"></th><th id="hu"></th></tr></thead><tbody id="tb"></tbody></table><p id="avg"></p><button id="rec" data-t="rec"></button><p class="hint" id="rh"></p></section>
 <section id="quiz"><h2 data-t="check"></h2><div id="qs"></div><p class="hint" data-t="note"></p></section>
 </main>
 <script>
 {
 const $=i=>document.getElementById(i);
 const T={
-en:{title:"Neutralisation lab",pour:"Hold to pour acid",drop:"Add one drop",fresh:"Empty the flask and start a new run",setup:"Choose the solutions",acid:"Acid",alk:"Alkali",ind:"Indicator",results:"Your readings (cm³)",run:"Run",first:"First reading",last:"Final reading",used:"Acid used",rec:"Record this run",check:"Check yourself",bur:"Burette",flask:"Conical flask",read:"Burette reading",vol:"Acid added",water:"water",
-note:"This is a model. Each run needs about 25 cm³ of acid, with small differences like in a real lab.",
-avg:n=>"Average acid used: "+n+" cm³",avg0:"Record three good runs to find the average.",
-rh0:"You can record once the indicator reaches its end point.",rhp:"Past the end point, so it won't count in the average.",rhd:"Recorded. Start a new run.",past:"too much",
-m:{start:"Pour acid into the alkali and watch the indicator.",alk:"The solution is still alkaline. Keep adding acid.",near:"The colour is starting to change. Add one drop at a time.",end:"Stop. The acid has just neutralised the alkali: pH 7.",endmo:"Stop. The indicator has just turned orange. This is the end point.",mo7:"The solution is neutral, but methyl orange hasn't changed yet. Add one more drop.",past:"Too much acid. The solution is now acidic, so start a new run.",empty:"The burette is empty. Start a new run."},
+en:{title:"Neutralisation lab",pour:["Hold to pour acid","Hold to pour alkali"],swap:"Swap acid and alkali",graph:"pH graph",drop:"Add one drop",fresh:"New run",setup:"Choose the solutions",acid:"Acid",alk:"Alkali",ind:"Indicator",results:"Your readings (cm³)",run:"Run",first:"First reading",last:"Final reading",used:["Acid used","Alkali used"],rec:"Record this run",check:"Check yourself",bur:"Burette",flask:"Conical flask",read:"Burette reading",vol:["Acid added","Alkali added"],water:"water",
+note:"This is a model. Each run needs about 25 cm³ from the burette, with small differences like in a real lab.",
+avg:(n,w)=>"Average "+["acid","alkali"][w]+" used: "+n+" cm³",avg0:"Record three good runs to find the average.",
+rh0:"You can record once the indicator reaches its end point.",rhp:"Past the end point, so it won't count in the average.",rhd:"Recorded. Keep pouring to finish the graph, or start a new run.",past:"too much",
+m:w=>{const[t,f]=w?["alkali","acid"]:["acid","alkali"],was=w?"acidic":"alkaline";return{start:`Pour ${t} into the ${f} and watch the indicator.`,far:`The solution is still ${was}. Keep adding ${t}.`,near:"The colour is starting to change. Add one drop at a time.",end:`Stop. The ${t} has just neutralised the ${f}: pH 7.`,neutral:"The solution is neutral, but the indicator hasn't changed yet. Add one more drop.",one:"One drop past the end point. That is close enough to record.",past:`Too much ${t}. Start a new run, or keep pouring to finish the graph.`,empty:"The burette is empty. Start a new run."}},
+turn:["Stop. The indicator has just turned pink. This is the end point.","Stop. The indicator has just turned orange. This is the end point."],
+gx:["Volume of acid added (cm³)","Volume of alkali added (cm³)"],gn:"Neutralisation point",
+g:w=>{const[t,f]=w?["alkali","acid"]:["acid","alkali"],v=w?"rises":"falls";return{start:`Each × is a pH reading. Pour ${t} to plot the graph.`,flat:`The pH ${v} slowly at first, because there is still a lot of ${f} left.`,steep:`Close to neutralisation, each drop changes the pH a lot, so the line is steep.`,mid:"The steep part passes through pH 7. This is the neutralisation point.",after:`The line flattens again. The solution is now ${w?"alkaline":"acidic"}, and only extra ${t} is being added.`}},
 A:["Hydrochloric acid","Sulphuric acid","Nitric acid"],B:["Sodium hydroxide","Potassium hydroxide"],I:["Phenolphthalein","Methyl orange","Universal indicator"],
 S:[["sodium chloride","potassium chloride"],["sodium sulphate","potassium sulphate"],["sodium nitrate","potassium nitrate"]],
-Q:[["What forms when an acid neutralises an alkali?",["Salt and water","Salt and hydrogen","Only water"],0,"Every acid and alkali pair gives a salt and water."],["Why do we add one drop at a time near the end?",["To warm the flask","So we don't pass the end point","To make the salt dissolve"],1,"One extra drop can already make the solution acidic."],["A bee sting is acidic. What can ease it?",["Vinegar","Lemon juice","Baking soda paste"],2,"Baking soda is alkaline, so it neutralises the acid."]],yes:"Correct. ",no:"Not this one. "},
-ms:{title:"Makmal peneutralan",pour:"Tekan lama untuk tuang asid",drop:"Tambah setitik",fresh:"Kosongkan kelalang dan mulakan semula",setup:"Pilih larutan",acid:"Asid",alk:"Alkali",ind:"Penunjuk",results:"Bacaan anda (cm³)",run:"Ujian",first:"Bacaan awal",last:"Bacaan akhir",used:"Asid diguna",rec:"Rekod ujian ini",check:"Uji diri anda",bur:"Buret",flask:"Kelalang kon",read:"Bacaan buret",vol:"Asid ditambah",water:"air",
-note:"Ini ialah model. Setiap ujian memerlukan kira-kira 25 cm³ asid, dengan sedikit perbezaan seperti di makmal sebenar.",
-avg:n=>"Purata asid diguna: "+n+" cm³",avg0:"Rekod tiga ujian yang baik untuk mencari purata.",
-rh0:"Anda boleh merekod apabila penunjuk mencapai takat akhir.",rhp:"Melebihi takat akhir, jadi tidak dikira dalam purata.",rhd:"Sudah direkod. Mulakan ujian baharu.",past:"terlebih",
-m:{start:"Tuang asid ke dalam alkali dan perhatikan penunjuk.",alk:"Larutan masih beralkali. Terus tambah asid.",near:"Warna mula berubah. Tambah setitik demi setitik.",end:"Berhenti. Asid baru sahaja meneutralkan alkali: pH 7.",endmo:"Berhenti. Penunjuk baru bertukar jingga. Inilah takat akhir.",mo7:"Larutan sudah neutral, tetapi metil jingga belum berubah. Tambah setitik lagi.",past:"Asid terlebih. Larutan kini berasid, jadi mulakan ujian baharu.",empty:"Buret sudah kosong. Mulakan ujian baharu."},
+Q:[["What forms when an acid neutralises an alkali?",["Salt and water","Salt and hydrogen","Only water"],0,"Every acid and alkali pair gives a salt and water."],["Why do we add one drop at a time near the end?",["To warm the flask","So we don't pass the end point","To make the salt dissolve"],1,"One extra drop can already take the solution past neutral."],["A bee sting is acidic. What can ease it?",["Vinegar","Lemon juice","Baking soda paste"],2,"Baking soda is alkaline, so it neutralises the acid."]],yes:"Correct. ",no:"Not this one. "},
+ms:{title:"Makmal peneutralan",pour:["Tekan lama untuk tuang asid","Tekan lama untuk tuang alkali"],swap:"Tukar tempat asid dan alkali",graph:"Graf pH",drop:"Tambah setitik",fresh:"Ujian baharu",setup:"Pilih larutan",acid:"Asid",alk:"Alkali",ind:"Penunjuk",results:"Bacaan anda (cm³)",run:"Ujian",first:"Bacaan awal",last:"Bacaan akhir",used:["Asid diguna","Alkali diguna"],rec:"Rekod ujian ini",check:"Uji diri anda",bur:"Buret",flask:"Kelalang kon",read:"Bacaan buret",vol:["Asid ditambah","Alkali ditambah"],water:"air",
+note:"Ini ialah model. Setiap ujian memerlukan kira-kira 25 cm³ daripada buret, dengan sedikit perbezaan seperti di makmal sebenar.",
+avg:(n,w)=>"Purata "+["asid","alkali"][w]+" diguna: "+n+" cm³",avg0:"Rekod tiga ujian yang baik untuk mencari purata.",
+rh0:"Anda boleh merekod apabila penunjuk mencapai takat akhir.",rhp:"Melebihi takat akhir, jadi tidak dikira dalam purata.",rhd:"Sudah direkod. Teruskan hingga graf lengkap, atau mulakan ujian baharu.",past:"terlebih",
+m:w=>{const[t,f]=w?["alkali","asid"]:["asid","alkali"],was=w?"berasid":"beralkali";return{start:`Tuang ${t} ke dalam ${f} dan perhatikan penunjuk.`,far:`Larutan masih ${was}. Terus tambah ${t}.`,near:"Warna mula berubah. Tambah setitik demi setitik.",end:`Berhenti. ${w?"Alkali":"Asid"} baru sahaja meneutralkan ${f}: pH 7.`,neutral:"Larutan sudah neutral, tetapi penunjuk belum berubah. Tambah setitik lagi.",one:"Setitik melebihi takat akhir. Bacaan ini masih boleh direkod.",past:`${w?"Alkali":"Asid"} terlebih. Mulakan ujian baharu, atau teruskan hingga graf lengkap.`,empty:"Buret sudah kosong. Mulakan ujian baharu."}},
+turn:["Berhenti. Penunjuk baru bertukar merah jambu. Inilah takat akhir.","Berhenti. Penunjuk baru bertukar jingga. Inilah takat akhir."],
+gx:["Isi padu asid ditambah (cm³)","Isi padu alkali ditambah (cm³)"],gn:"Takat peneutralan",
+g:w=>{const[t,f]=w?["alkali","asid"]:["asid","alkali"],v=w?"meningkat":"menurun";return{start:`Setiap × ialah satu bacaan pH. Tuang ${t} untuk memplot graf.`,flat:`pH ${v} perlahan pada mulanya kerana masih banyak ${f} yang tinggal.`,steep:"Berhampiran takat peneutralan, setiap titik banyak mengubah pH, jadi garisan menjadi curam.",mid:"Bahagian curam melalui pH 7. Inilah takat peneutralan.",after:`Garisan menjadi landai semula. Larutan kini ${w?"beralkali":"berasid"}, dan hanya ${t} berlebihan yang ditambah.`}},
 A:["Asid hidroklorik","Asid sulfurik","Asid nitrik"],B:["Natrium hidroksida","Kalium hidroksida"],I:["Fenolftalein","Metil jingga","Penunjuk semesta"],
 S:[["natrium klorida","kalium klorida"],["natrium sulfat","kalium sulfat"],["natrium nitrat","kalium nitrat"]],
-Q:[["Apakah yang terbentuk apabila asid meneutralkan alkali?",["Garam dan air","Garam dan hidrogen","Air sahaja"],0,"Setiap pasangan asid dan alkali menghasilkan garam dan air."],["Mengapakah asid ditambah setitik demi setitik pada akhirnya?",["Untuk memanaskan kelalang","Supaya tidak melebihi takat akhir","Supaya garam larut"],1,"Setitik asid tambahan sudah boleh menjadikan larutan berasid."],["Sengatan lebah bersifat asid. Apakah yang boleh melegakannya?",["Cuka","Jus lemon","Pes serbuk penaik (soda bikarbonat)"],2,"Soda bikarbonat bersifat alkali, jadi ia meneutralkan asid."]],yes:"Betul. ",no:"Bukan yang ini. "},
-zh:{title:"中和作用实验室",pour:"按住倒入酸",drop:"加一滴",fresh:"倒空锥形瓶，重新开始",setup:"选择溶液",acid:"酸",alk:"碱",ind:"指示剂",results:"你的读数 (cm³)",run:"次数",first:"最初读数",last:"最终读数",used:"酸的用量",rec:"记录这一次",check:"考考自己",bur:"滴定管",flask:"锥形瓶",read:"滴定管读数",vol:"已加入的酸",water:"水",
-note:"这是一个模型。每次大约需要 25 cm³ 的酸，会像真实实验一样有小差别。",
-avg:n=>"酸的平均用量："+n+" cm³",avg0:"记录三次成功的结果，算出平均值。",
-rh0:"指示剂到达终点后，就可以记录。",rhp:"已经超过终点，不会算进平均值。",rhd:"已记录。请重新开始下一次。",past:"过量",
-m:{start:"把酸倒入碱中，观察指示剂的颜色。",alk:"溶液还是碱性，继续加酸。",near:"颜色开始改变了，一滴一滴地加。",end:"停！酸刚好把碱中和，pH 7。",endmo:"停！指示剂刚刚变成橙色，这就是终点。",mo7:"溶液已经是中性，但甲基橙还没变色，再加一滴。",past:"酸太多了，溶液变成酸性。请重新开始。",empty:"滴定管空了，请重新开始。"},
+Q:[["Apakah yang terbentuk apabila asid meneutralkan alkali?",["Garam dan air","Garam dan hidrogen","Air sahaja"],0,"Setiap pasangan asid dan alkali menghasilkan garam dan air."],["Mengapakah asid ditambah setitik demi setitik pada akhirnya?",["Untuk memanaskan kelalang","Supaya tidak melebihi takat akhir","Supaya garam larut"],1,"Setitik tambahan sahaja sudah boleh menjadikan larutan melepasi neutral."],["Sengatan lebah bersifat asid. Apakah yang boleh melegakannya?",["Cuka","Jus lemon","Pes serbuk penaik (soda bikarbonat)"],2,"Soda bikarbonat bersifat alkali, jadi ia meneutralkan asid."]],yes:"Betul. ",no:"Bukan yang ini. "},
+zh:{title:"中和作用实验室",pour:["按住倒入酸","按住倒入碱"],swap:"酸碱互换位置",graph:"pH 曲线图",drop:"加一滴",fresh:"重新开始",setup:"选择溶液",acid:"酸",alk:"碱",ind:"指示剂",results:"你的读数 (cm³)",run:"次数",first:"最初读数",last:"最终读数",used:["酸的用量","碱的用量"],rec:"记录这一次",check:"考考自己",bur:"滴定管",flask:"锥形瓶",read:"滴定管读数",vol:["已加入的酸","已加入的碱"],water:"水",
+note:"这是一个模型。每次大约需要从滴定管加入 25 cm³，会像真实实验一样有小差别。",
+avg:(n,w)=>["酸","碱"][w]+"的平均用量："+n+" cm³",avg0:"记录三次成功的结果，算出平均值。",
+rh0:"指示剂到达终点后，就可以记录。",rhp:"已经超过终点，不会算进平均值。",rhd:"已记录。可以继续倒入，把曲线画完，或重新开始。",past:"过量",
+m:w=>{const[t,f]=w?["碱","酸"]:["酸","碱"],was=w?"酸性":"碱性";return{start:`把${t}倒入${f}中，观察指示剂的颜色。`,far:`溶液还是${was}，继续加${t}。`,near:"颜色开始改变了，一滴一滴地加。",end:`停！${t}刚好把${f}中和，pH 7。`,neutral:"溶液已经是中性，但指示剂还没变色，再加一滴。",one:"超过终点一滴，这个读数还可以记录。",past:`${t}太多了。请重新开始，或继续倒入，把曲线画完。`,empty:"滴定管空了，请重新开始。"}},
+turn:["停！指示剂刚刚变成粉红色，这就是终点。","停！指示剂刚刚变成橙色，这就是终点。"],
+gx:["加入的酸的体积 (cm³)","加入的碱的体积 (cm³)"],gn:"中和点",
+g:w=>{const[t,f]=w?["碱","酸"]:["酸","碱"],v=w?"上升":"下降";return{start:`每个 × 是一次 pH 读数。倒入${t}，就会画出曲线。`,flat:`一开始 pH ${v}得很慢，因为还剩下很多${f}。`,steep:"接近中和点时，每一滴都让 pH 改变很多，所以曲线很陡。",mid:"最陡的部分经过 pH 7，这就是中和点。",after:`曲线又变平了。溶液现在是${w?"碱性":"酸性"}，加入的只是过量的${t}。`}},
 A:["盐酸","硫酸","硝酸"],B:["氢氧化钠","氢氧化钾"],I:["酚酞","甲基橙","通用指示剂"],
 S:[["氯化钠","氯化钾"],["硫酸钠","硫酸钾"],["硝酸钠","硝酸钾"]],
-Q:[["酸和碱中和后，会生成什么？",["盐和水","盐和氢气","只有水"],0,"每一对酸和碱都会生成盐和水。"],["接近终点时，为什么要一滴一滴地加？",["让锥形瓶变热","避免超过终点","让盐溶解"],1,"多一滴酸，溶液就可能变成酸性。"],["蜜蜂的蜇伤是酸性的，可以用什么缓解？",["醋","柠檬汁","小苏打糊"],2,"小苏打是碱性的，可以中和酸。"]],yes:"答对了。",no:"不是这个。"}};
+Q:[["酸和碱中和后，会生成什么？",["盐和水","盐和氢气","只有水"],0,"每一对酸和碱都会生成盐和水。"],["接近终点时，为什么要一滴一滴地加？",["让锥形瓶变热","避免超过终点","让盐溶解"],1,"多加一滴，溶液就可能不再是中性。"],["蜜蜂的蜇伤是酸性的，可以用什么缓解？",["醋","柠檬汁","小苏打糊"],2,"小苏打是碱性的，可以中和酸。"]],yes:"答对了。",no:"不是这个。"}};
 const F={A:["HCl","H₂SO₄","HNO₃"],E:[["HCl + NaOH → NaCl + H₂O","HCl + KOH → KCl + H₂O"],["H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O","H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O"],["HNO₃ + NaOH → NaNO₃ + H₂O","HNO₃ + KOH → KNO₃ + H₂O"]]};
 const UI=["#c8102e","#d8232a","#e8452c","#f0702a","#f79a28","#fbc52d","#d9d93a","#4caf50","#2f9e6e","#2389a8","#2a6fc0","#3f51b5","#4b3aa5","#5b2a91","#4a1c78"];
 // All volumes are whole tenths of a cm³, so nothing drifts.
 const fresh=()=>({add:0,start:Math.floor(Math.random()*31),need:248+Math.floor(Math.random()*5),done:false});
-let S={lang:"en",a:0,b:0,i:0,runs:[],ans:[null,null,null],...fresh()};
+let S={lang:"en",w:0,a:0,b:0,i:0,runs:[],ans:[null,null,null],...fresh()};
 // Inside the portal: its page has the title, the language and the Day / Night choice.
 const at=new URLSearchParams(location.search),root=document.documentElement;
 if(T[at.get("lang")])S.lang=at.get("lang");
 if(at.has("embed")){root.classList.add("embed");try{const top=parent.document.documentElement,follow=()=>root.dataset.theme=top.dataset.theme||"light";follow();new MutationObserver(follow).observe(top,{attributes:true,attributeFilter:["data-theme"]})}catch{}}
 try{const l=localStorage.getItem("neutral-lang");if(T[l])S.lang=l}catch{}
 const f1=n=>(n/10).toFixed(1);
-const pH=(add,need)=>{const d=add-need;if(!d)return 7;const c=.1*Math.abs(d)/(250+add);return d<0?14+Math.log10(c):-Math.log10(c)};
-const colour=p=>S.i===0?(p<8.2?"rgba(196,222,234,.5)":`rgba(226,20,120,${Math.min(.85,.12+(p-8.2)/4.6).toFixed(2)})`):S.i===1?(p>4.4?"#f7d23a":p>3.1?"#f58a1f":"#e2401b"):UI[Math.round(p)];
-const endAt=()=>S.need+(S.i===1?1:0);
+// S.w: 0 acid in the burette, 1 alkali in the burette.
+const pH=(add,need)=>{const d=S.w?need-add:add-need;if(!d)return 7;const c=.1*Math.abs(d)/(250+add);return d<0?14+Math.log10(c):-Math.log10(c)};
+const colour=p=>S.i===0?(p<8.2?"rgba(196,222,234,.5)":`rgba(226,20,120,${Math.min(.85,.12+(p-8.2)/4.6).toFixed(2)})`):S.i===1?(p>4.4?"#f7d23a":p>3.5?"#f58a1f":p>3.1?"#e9581c":"#e2401b"):UI[Math.round(p)];
+// The first drop at which each indicator shows its end colour.
+const endAt=()=>S.need+(S.w?[1,-1,0]:[0,1,0])[S.i];
 const full=()=>S.start+S.add>=500;
-const state=()=>{const d=S.add-endAt();return !S.add?"start":d>1?"past":d>=0?"end":full()?"empty":S.i===1&&S.add===S.need?"mo7":d>=-15?"near":"alk"};
+const state=()=>{const d=S.add-endAt();return !S.add?"start":d>1?"past":d>0?"one":d===0?"end":full()?"empty":S.add===S.need?"neutral":d>=-15?"near":"far"};
 $("marks").innerHTML=[...Array(51)].map((_,n)=>{const y=16+n*4.1,b=n%10===0,m=n%5===0;return `<path d="M191 ${y}H${b?201:m?198:195}" stroke="#33424d" stroke-width="${b?1.2:.7}"/>`+(b?`<text x="186" y="${y+3.5}" class="s" text-anchor="end">${n}</text>`:"")}).join("");
-$("ph").innerHTML=UI.map((c,n)=>`<rect x="350" y="${388-n*25}" width="22" height="25" fill="${c}"/><text x="378" y="${405-n*25}" class="s">${n}</text>`).join("")+`<text x="350" y="30">pH</text><g id="ptr"><path d="M348 0L338 -7V7Z" fill="#21143d"/><text id="pv" x="334" y="5" text-anchor="end" style="font-size:15px;font-weight:800"></text></g>`;
+$("ph").innerHTML=UI.map((c,n)=>`<rect x="350" y="${388-n*25}" width="22" height="25" fill="${c}"/><text x="378" y="${405-n*25}" class="s">${n}</text>`).join("")+`<text x="350" y="30">pH</text><g id="ptr"><path d="M348 0L338 -7V7Z" fill="#21143d"/><text id="pv" x="334" y="5" text-anchor="end" style="font-size:14px;font-weight:800"></text></g>`;
+// The graph: the line is every drop so far, a × every 5 cm³ and every 1 cm³ from 20 to 30.
+const X=a=>44+a*.688,Y=p=>206-p*13.6;
+$("grid").innerHTML=[0,2,4,6,8,10,12,14].map(p=>`<path class="g" d="M44 ${Y(p)}H388"/><text x="37" y="${Y(p)+4}" text-anchor="end">${p}</text>`).join("")+[0,100,200,300,400,500].map(v=>`<path class="g" d="M${X(v)} ${Y(14)}V206"/><text x="${X(v)}" y="223" text-anchor="middle">${v/10}</text>`).join("")+`<path class="ax" d="M44 ${Y(14)}V206H388"/><path class="seven" d="M44 ${Y(7)}H388"/>`;
+function plot(t,p){
+ const n=S.add,d=n-S.need,q=k=>`${X(k).toFixed(1)} ${Y(pH(k,S.need)).toFixed(1)}`;let c="M"+q(0),x="";
+ for(let k=0;k<=n;k++){if(k)c+="L"+q(k);if(k%50===0||k>200&&k<300&&k%10===0)x+=`M${q(k)}m-3.5 -3.5l7 7m0 -7l-7 7`}
+ $("curve").setAttribute("d",c);$("xs").setAttribute("d",x);$("tip").setAttribute("cx",X(n));$("tip").setAttribute("cy",Y(p));
+ const g=$("npt");g.style.display=d<0?"none":"";g.children[0].setAttribute("d",`M${X(S.need)} ${Y(7)}V206`);g.children[1].setAttribute("cx",X(S.need));g.children[1].setAttribute("cy",Y(7));$("gn").setAttribute("x",X(S.need)+11);$("gn").setAttribute("y",Y(7)-7);
+ $("gcap").textContent=t.g(S.w)[!n?"start":d<-5?"flat":d<0?"steep":d<6?"mid":"after"];
+}
 function draw(){
  const t=T[S.lang],p=pH(S.add,S.need),r=S.start+S.add,y=16+r*.41,c=colour(p),ly=362-S.add*.055,st=state();
  $("acid").setAttribute("y",y);$("liquid").setAttribute("y",ly);$("liquid").setAttribute("fill",c);$("surf").setAttribute("cy",ly);$("surf").setAttribute("rx",18+(ly-318)*.78);$("surf").setAttribute("fill",c);
  $("stream").setAttribute("height",ly-262);$("flash").setAttribute("cy",ly+9);
  $("read").textContent=f1(r)+" cm³";$("vol").textContent=f1(S.add)+" cm³";
  $("ptr").setAttribute("transform",`translate(0 ${400.5-p*25})`);$("pv").textContent=p.toFixed(1);
- $("msg").textContent=st==="end"&&S.i===1?t.m.endmo:st==="end"&&S.add>S.need?t.m.end.replace(/[:：，]\s*pH 7/,""):t.m[st];
- $("drop").disabled=$("pour").disabled=full()||S.done;
- const ok=(st==="end"||st==="past")&&!S.done;$("rec").disabled=!ok;$("rh").textContent=S.done?t.rhd:st==="past"?t.rhp:t.rh0;
+ $("msg").textContent=st==="end"&&S.add!==S.need?t.turn[S.i]:t.m(S.w)[st];
+ plot(t,p);
+ $("drop").disabled=$("pour").disabled=full();
+ const ok=(st==="end"||st==="one"||st==="past")&&!S.done;$("rec").disabled=!ok;$("rh").textContent=S.done?t.rhd:st==="past"?t.rhp:t.rh0;
 }
 function words(){
  const t=T[S.lang];document.documentElement.lang=S.lang;
  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
  for(const l of["en","ms","zh"])$("l-"+l).setAttribute("aria-pressed",l===S.lang);
  for(const[k,id,v]of[["A","s-acid","a"],["B","s-alk","b"],["I","s-ind","i"]]){$(id).innerHTML=t[k].map((x,n)=>`<option value="${n}">${x}</option>`).join("");$(id).value=S[v]}
- $("sceneT").textContent=t.title;$("tA").textContent=t.bur;$("tB").textContent=t.A[S.a];$("tR").textContent=t.read;$("tV").textContent=t.vol;$("tF").textContent=t.flask;$("tI").textContent=t.B[S.b];
+ $("sceneT").textContent=t.title;$("tA").textContent=t.bur;$("tB").textContent=S.w?t.B[S.b]:t.A[S.a];$("tR").textContent=t.read;$("tV").textContent=t.vol[S.w];$("tF").textContent=t.flask;$("tI").textContent=S.w?t.A[S.a]:t.B[S.b];$("pour").textContent=t.pour[S.w];$("hu").textContent=t.used[S.w];$("gx").textContent=t.gx[S.w];$("gn").textContent=t.gn;$("graphT").textContent=t.graph;
  $("eq").innerHTML=`${t.A[S.a]} + ${t.B[S.b].toLowerCase()} → ${t.S[S.a][S.b]} + ${t.water}<small>${F.E[S.a][S.b]}</small>`;
  table();quiz();draw();
 }
 function table(){
  const t=T[S.lang],n=Math.max(3,S.runs.length);
  $("tb").innerHTML=[...Array(n)].map((_,k)=>{const r=S.runs[k];return `<tr><td>${k+1}</td>`+(r?`<td>${f1(r.s)}</td><td>${f1(r.s+r.v)}</td><td class="${r.p?"p":""}">${f1(r.v)}${r.p?" ("+t.past+")":""}</td>`:"<td></td><td></td><td></td>")+"</tr>"}).join("");
- const g=S.runs.filter(r=>!r.p);$("avg").textContent=g.length>2?t.avg(f1(g.reduce((s,r)=>s+r.v,0)/g.length)):t.avg0;
+ const g=S.runs.filter(r=>!r.p);$("avg").textContent=g.length>2?t.avg(f1(g.reduce((s,r)=>s+r.v,0)/g.length),S.w):t.avg0;
 }
 function quiz(){
  const t=T[S.lang];
@@ -172,7 +199,7 @@ $("qs").onclick=e=>{const b=e.target.closest("button");if(!b)return;const[k,n]=b
 // Pouring
 let on=false,last=0,carry=0;
 function add(n){const w=S.add;S.add=Math.min(S.add+n,500-S.start);
- if(S.add>w&&endAt()-S.add<25&&S.add<endAt()){const f=$("flash");f.setAttribute("fill",S.i===0?"#f4fafc":S.i===1?"#f58a1f":"#4caf50");f.animate?.([{opacity:.85},{opacity:0}],{duration:650})}
+ if(S.add>w&&endAt()-S.add<25&&S.add<endAt()){const f=$("flash");f.setAttribute("fill",S.i===0?(S.w?"#f06aae":"#f4fafc"):S.i===1?"#f58a1f":"#4caf50");f.animate?.([{opacity:.85},{opacity:0}],{duration:650})}
  draw()}
 function flow(v){on=v;$("pour").classList.toggle("on",v);$("scene").classList.toggle("swirl",v);$("stream").setAttribute("visibility",v?"visible":"hidden");$("tap").setAttribute("transform",`rotate(${v?90:0} 200 242.5)`)}
 function tick(ts){if(!on)return;carry+=Math.min(ts-last,100)*.045;last=ts;const n=Math.floor(carry);if(n){carry-=n;add(n)}if(full())flow(false);else requestAnimationFrame(tick)}
@@ -184,6 +211,7 @@ P.onkeydown=e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();begin()}};P.
 $("drop").onclick=()=>{const d=$("dr");d.setAttribute("visibility","visible");const still=matchMedia("(prefers-reduced-motion:reduce)").matches;const a=still?null:d.animate?.([{transform:"none"},{transform:"translateY(76px)"}],{duration:260,easing:"ease-in"});const z=()=>d.setAttribute("visibility","hidden");if(a)a.onfinish=z;else z();add(1)};
 const again=()=>{stop();Object.assign(S,fresh());draw()};
 $("new").onclick=again;
+$("swap").onclick=()=>{S.w=1-S.w;S.runs=[];again();words()};
 $("rec").onclick=()=>{S.runs.push({s:S.start,v:S.add,p:state()==="past"});S.done=true;table();draw()};
 for(const[id,k]of[["s-acid","a"],["s-alk","b"],["s-ind","i"]])$(id).onchange=e=>{S[k]=+e.target.value;S.runs=[];again();words()};
 for(const l of["en","ms","zh"])$("l-"+l).onclick=()=>{S.lang=l;try{localStorage.setItem("neutral-lang",l)}catch{}words()};
