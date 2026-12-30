@@ -1,13 +1,13 @@
 "use client";
 
-import { useActionState, useState } from "react";
+import { useActionState, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { changeMyPassword, forgotPassword, resetForgottenPassword, setWelcomePassword } from "@/lib/actions/password";
-import { requestStudentAccount } from "@/lib/actions/account-requests";
+import { type RequestState, requestStudentAccount } from "@/lib/actions/account-requests";
 import type { UiLang } from "@/lib/i18n";
 import { authText } from "@/lib/text/auth";
-import type { BrandKey } from "@/lib/brand";
+import { BRANDS, type BrandKey } from "@/lib/brand";
 import { FORM_THEMES } from "@/components/form-theme";
 import { LockedEmail } from "@/components/locked-email";
 
@@ -147,6 +147,82 @@ export function ForgotPasswordForm({ lang }: { lang: UiLang }) {
   );
 }
 
+/**
+ * What a student sees once their request has gone. Most are approved within
+ * moments, so it sends them to their email rather than leaving them waiting:
+ * where the link goes, what the email is called, and what to tap in it.
+ */
+function RequestSentPanel({
+  sent,
+  site,
+  lang,
+  loginHref,
+  theme,
+  onAgain,
+}: {
+  sent: NonNullable<RequestState["sent"]>;
+  /** The site's name, as the email's subject gives it. */
+  site: string;
+  lang: UiLang;
+  loginHref: string;
+  theme: BrandKey;
+  onAgain: () => void;
+}) {
+  const t = authText[lang];
+  const th = FORM_THEMES[theme];
+  // The form's button is far down a phone's screen: bring the top of this into
+  // view, or they would land on its last lines.
+  const top = useRef<HTMLDivElement>(null);
+  useEffect(() => top.current?.scrollIntoView({ block: "start" }), []);
+  const dark = theme === "yhideal" ? "bg-[#1B2B4B]" : "bg-gradient-to-br from-sky-600 to-indigo-600";
+  return (
+    <div ref={top} className="flex scroll-mt-8 flex-col gap-4" role="status">
+      <div className="flex flex-col items-center gap-3 text-center">
+        <span className={`flex h-14 w-14 items-center justify-center rounded-full text-white ${dark}`}>
+          <svg aria-hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="h-7 w-7">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m3.5 7 8.5 6 8.5-6" />
+          </svg>
+        </span>
+        <div>
+          <h2 className="text-2xl font-bold text-slate-900">{t.sentTitle[sent.ready]}</h2>
+          <p className="mt-1 text-sm text-slate-600">{t.sentWhen[sent.ready]}</p>
+        </div>
+      </div>
+
+      <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2.5 text-center">
+        <p className="text-sm text-emerald-800">{t.sentTo[sent.ready]}</p>
+        <p className="font-bold break-all text-emerald-950">{sent.email}</p>
+        <button type="button" onClick={onAgain} className="mt-1 py-1 text-sm font-medium text-emerald-800 underline">
+          {t.wrongEmail}
+        </button>
+      </div>
+
+      <ol className="flex flex-col gap-3">
+        {t.sentSteps(site).map((step, i) => (
+          <li key={i} className="flex items-start gap-3 text-slate-800">
+            <span aria-hidden className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-sm font-bold text-white ${dark}`}>
+              {i + 1}
+            </span>
+            <span>{step}</span>
+          </li>
+        ))}
+      </ol>
+
+      <p className="border-t border-slate-200 pt-3 text-sm text-slate-600">
+        {t.sentHelp[sent.ready]}
+        <Link href="/forgot-password" className={`${th.link} underline`}>
+          {t.forgotPassword}
+        </Link>
+        {t.sentHelpEnd[sent.ready]}
+      </p>
+      <Link href={loginHref} className={`text-center text-sm ${th.link}`}>
+        {t.backToLogin}
+      </Link>
+    </div>
+  );
+}
+
 export function RequestAccountForm({
   lang,
   centres,
@@ -172,20 +248,28 @@ export function RequestAccountForm({
 }) {
   const t = authText[lang];
   const th = FORM_THEMES[theme];
-  const [state, action, pending] = useActionState(requestStudentAccount, {});
+  const [state, action, pending] = useActionState<RequestState, FormData>(requestStudentAccount, {});
+  // The answer they went back from, to correct what they typed: the form
+  // shows again, as they left it, until the next answer comes.
+  const [leftBehind, setLeftBehind] = useState<RequestState | null>(null);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [centreId, setCentreId] = useState("");
   const [grade, setGrade] = useState("");
   const [parentEmail, setParentEmail] = useState("");
-  if (state.success) {
+  if (state.sent && state !== leftBehind) {
+    // As brandForCentreId() picks it for the email.
+    const chosen = centre ?? centres.find((c) => c.id === centreId);
+    const brand = Object.values(BRANDS).find((b) => b.centreName !== null && b.centreName === chosen?.name) ?? BRANDS.mrtan;
     return (
-      <div className="flex flex-col gap-4">
-        <Notice state={state} />
-        <Link href={loginHref} className={`text-center text-sm ${th.link}`}>
-          {t.backToLogin}
-        </Link>
-      </div>
+      <RequestSentPanel
+        sent={state.sent}
+        site={brand.siteName}
+        lang={lang}
+        loginHref={loginHref}
+        theme={theme}
+        onAgain={() => setLeftBehind(state)}
+      />
     );
   }
   return (

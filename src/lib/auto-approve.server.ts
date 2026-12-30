@@ -6,6 +6,7 @@ import {
   AUTO_APPROVE_KEY,
   AUTO_APPROVE_SUBJECTS,
   type AutoApproveSettings,
+  type ReadyWhen,
   parseAutoApprove,
   startOfMailDay,
 } from "@/lib/auto-approve";
@@ -40,6 +41,28 @@ export async function approvedToday(now = new Date()): Promise<number> {
   return prisma.activityLog.count({
     where: { action: { in: [BY_TEACHER, BY_PORTAL] }, createdAt: { gte: startOfMailDay(now) } },
   });
+}
+
+/** The waiting requests automatic approval may deal with. */
+const mayApprove = (settings: AutoApproveSettings) => ({
+  createdAt: { gte: new Date(settings.since) },
+  grade: { in: Object.keys(AUTO_APPROVE_SUBJECTS) },
+});
+
+/**
+ * When a request made now, for this grade, will likely be approved. Goes by
+ * the grade and the day's numbers alone, never by the email asked for, so the
+ * page built on it gives away nothing about who has an account.
+ */
+export async function expectedApproval(grade: string, now = new Date()): Promise<ReadyWhen> {
+  const settings = await getAutoApprove();
+  if (!settings.on || !Object.hasOwn(AUTO_APPROVE_SUBJECTS, grade)) return "teacher";
+  const [paused, approved, ahead] = await Promise.all([
+    autoApprovePausedToday(now),
+    approvedToday(now),
+    prisma.accountRequest.count({ where: mayApprove(settings) }),
+  ]);
+  return paused || approved + ahead >= settings.perDay ? "morning" : "soon";
 }
 
 /** An email that could not be sent: the mail day it failed on, and whose it was, to send when that day is over. */
@@ -121,7 +144,7 @@ async function run(portalOrigin: string, atMost: number): Promise<number> {
   if (missed && !(await sendMissed(missed, portalOrigin))) return 0;
 
   const waiting = await prisma.accountRequest.findMany({
-    where: { createdAt: { gte: new Date(settings.since) }, grade: { in: Object.keys(AUTO_APPROVE_SUBJECTS) } },
+    where: mayApprove(settings),
     orderBy: { createdAt: "asc" },
   });
   if (!waiting.length) return 0;

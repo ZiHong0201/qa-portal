@@ -1,4 +1,5 @@
 import { defineText } from "@/lib/i18n";
+import type { ReadyWhen } from "@/lib/auto-approve";
 
 // The login page and its companions - forgot password, reset password,
 // change password, request an account - and the messages their actions send
@@ -109,8 +110,36 @@ export const authText = defineText({
     validParentEmail: "Enter a valid email for your parent.",
     parentEmailSame: "Your parent's email must be different from yours.",
     requestsFull: "Too many requests are waiting right now, so yours was not sent. Try again tomorrow.",
-    requestSent:
-      "Request sent. Once your teacher approves it, you will get an email with a link to verify your account - check the spam folder too.",
+
+    // After the request form is sent (RequestSentPanel). Said the same to
+    // everyone, whether or not the email already has an account, so nothing
+    // here may promise that an email has gone.
+    sentTitle: { soon: "Now check your email", morning: "Request sent", teacher: "Request sent" } as Record<ReadyWhen, string>,
+    sentWhen: {
+      soon: "Your account is usually ready in a few minutes.",
+      morning: "Many students asked today, so your account will usually be ready by 9 in the morning.",
+      teacher: "Your teacher will look at your request first.",
+    } as Record<ReadyWhen, string>,
+    sentTo: {
+      soon: "The link to set your password goes to:",
+      morning: "Once it is ready, the link to set your password goes to:",
+      teacher: "Once it is approved, the link to set your password goes to:",
+    } as Record<ReadyWhen, string>,
+    wrongEmail: "Wrong email? Fill in the form again",
+    // The words to look for are the email's own subject and button
+    // (studentWelcomeEmail in account-emails.ts): change them together.
+    sentSteps: (site: string) => [
+      "Open your email app, such as Gmail.",
+      `Find "verify your ${site} account". Look in Spam too.`,
+      'Tap "Verify your account" and set your password. Then you can log in.',
+    ],
+    // Each followed by the "Forgot password?" link, then sentHelpEnd.
+    sentHelp: {
+      soon: "No email after 10 minutes, or asked before? Get a new link here: ",
+      morning: "Asked before? Your account may be ready already. Get a new link here: ",
+      teacher: "Asked before? Your account may be ready already. Get a new link here: ",
+    } as Record<ReadyWhen, string>,
+    sentHelpEnd: { soon: " Still nothing? Tell your teacher.", morning: "", teacher: "" } as Record<ReadyWhen, string>,
   },
   zh: {
     loginTagline: "登录，继续上次的进度。",
@@ -205,6 +234,30 @@ export const authText = defineText({
     validParentEmail: "请输入家长的有效电邮。",
     parentEmailSame: "家长的电邮不能和你的一样。",
     requestsFull: "目前等待批准的申请太多，你的申请没有送出。请明天再试。",
-    requestSent: "申请已送出。老师批准后，你会收到一封电邮，里面有验证账号的链接，也记得查看垃圾邮件。",
+
+    sentTitle: { soon: "现在请查看你的电邮", morning: "申请已送出", teacher: "申请已送出" },
+    sentWhen: {
+      soon: "你的账号通常几分钟内就会开通。",
+      morning: "今天申请的学生很多，你的账号通常会在早上 9 点前开通。",
+      teacher: "老师会先查看你的申请。",
+    },
+    sentTo: {
+      soon: "设定密码的链接会寄到：",
+      morning: "开通后，设定密码的链接会寄到：",
+      teacher: "批准后，设定密码的链接会寄到：",
+    },
+    wrongEmail: "电邮填错了？重新填写",
+    // In English inside, as the email is.
+    sentSteps: (site: string) => [
+      "打开你的电邮 App，例如 Gmail。",
+      `找标题有“verify your ${site} account”的电邮，也要看看垃圾邮件（Spam）。`,
+      "按“Verify your account”，设定好密码就可以登录。",
+    ],
+    sentHelp: {
+      soon: "等了 10 分钟还没收到，或者以前申请过？请在这里重新拿链接：",
+      morning: "以前申请过？你的账号可能已经开通，请在这里重新拿链接：",
+      teacher: "以前申请过？你的账号可能已经开通，请在这里重新拿链接：",
+    },
+    sentHelpEnd: { soon: " 还是没有？请告诉老师。", morning: "", teacher: "" },
   },
 });

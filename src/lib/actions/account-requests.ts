@@ -9,12 +9,18 @@ import { prisma } from "@/lib/prisma";
 import { type Result, authLang, resetLinkOrigin } from "@/lib/password.server";
 import { approveAccountRequest, rejectAccountRequest, requestAccount } from "@/lib/account-request.server";
 import { logActivity } from "@/lib/activity.server";
-import { autoApproveWaiting, saveAutoApprove } from "@/lib/auto-approve.server";
-import { MAX_PER_DAY, validPerDay } from "@/lib/auto-approve";
+import { autoApproveWaiting, expectedApproval, saveAutoApprove } from "@/lib/auto-approve.server";
+import { MAX_PER_DAY, type ReadyWhen, validPerDay } from "@/lib/auto-approve";
 
 const text = (v: FormDataEntryValue | null) => (typeof v === "string" ? v : "");
 
-export async function requestStudentAccount(_prev: Result, formData: FormData): Promise<Result> {
+/** What the request form gets back: once sent, to which email and when the account is likely ready. */
+export type RequestState = { error?: string; sent?: { email: string; ready: ReadyWhen } };
+
+export async function requestStudentAccount(_prev: RequestState, formData: FormData): Promise<RequestState> {
+  // Asked before the request is saved, so it counts the same requests ahead
+  // whether or not this email is one of them.
+  const ready = await expectedApproval(text(formData.get("grade")));
   const result = await requestAccount(
     {
       name: text(formData.get("name")),
@@ -38,7 +44,8 @@ export async function requestStudentAccount(_prev: Result, formData: FormData): 
       }
     });
   }
-  return result;
+  if (result.error) return { error: result.error };
+  return { sent: { email: text(formData.get("email")).trim(), ready } };
 }
 
 /**

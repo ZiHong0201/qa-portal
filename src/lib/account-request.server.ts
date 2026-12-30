@@ -33,8 +33,8 @@ const requestSchemas = { en: requestSchemaIn(authText.en), zh: requestSchemaIn(a
 /**
  * Records a request for a student account. The answer is the same whether
  * the email is new, already waiting, or already has an account, so the form
- * cannot be used to find out who studies here. Messages are in `lang`,
- * English unless told otherwise.
+ * cannot be used to find out who studies here. Errors are in `lang`, English
+ * unless told otherwise; the page has its own words for a request that went.
  */
 export async function requestAccount(
   input: {
@@ -74,7 +74,7 @@ export async function requestAccount(
       update: {},
     });
   }
-  return { success: authText[lang].requestSent };
+  return { success: "sent" };
 }
 
 

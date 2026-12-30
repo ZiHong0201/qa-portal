@@ -32,6 +32,13 @@ const FIRST_SINCE = "2026-12-28T16:51:00.000Z";
 
 export type AutoApproveSettings = { on: boolean; perDay: number; since: string };
 
+/**
+ * When a student who asks now can expect their account, for the page they see
+ * after asking: within minutes, on the next morning's run once the day's
+ * number is used up, or whenever a teacher gets to it.
+ */
+export type ReadyWhen = "soon" | "morning" | "teacher";
+
 /** Reads the saved setting; on, at the usual number, until someone changes it. */
 export function parseAutoApprove(value: string | null | undefined): AutoApproveSettings {
   const fallback = { on: true, perDay: DEFAULT_PER_DAY, since: FIRST_SINCE };
