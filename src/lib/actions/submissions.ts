@@ -20,7 +20,7 @@ import {
   needsPhoto,
   needsText,
 } from "@/lib/answer-photos";
-import { type Mark, markLabel, saveFirstMark } from "@/lib/marking.server";
+import { type Mark, markLabel, saveFirstMark, saveFirstMarks } from "@/lib/marking.server";
 import type { FormState } from "./auth";
 import { logActivity } from "@/lib/activity.server";
 import type { AutoNote } from "@/lib/auto-mark";
@@ -377,19 +377,28 @@ function readMark(formData: FormData, maxPoints: number): Mark | null {
   const raw = String(formData.get("points") ?? "").trim();
   const typed = rejected ? 0 : raw === "" ? NaN : Number(raw);
   if (!Number.isFinite(typed)) return null;
-  const points = Math.min(Math.max(Math.round(typed), 0), maxPoints);
-  // Optional note to the student, shown with their marks.
-  const comment = readComment(formData) || null;
-  return { decision: points > 0 ? "APPROVED" : "REJECTED", points, comment };
+  return toMark(typed, String(formData.get("comment") ?? ""), maxPoints);
 }
 
-function readComment(formData: FormData): string {
-  return String(formData.get("comment") ?? "").trim().slice(0, MAX_TEACHER_COMMENT);
+function toMark(typed: number, note: string, maxPoints: number): Mark {
+  const points = Math.min(Math.max(Math.round(typed), 0), maxPoints);
+  // Optional note to the student, shown with their marks.
+  return { decision: points > 0 ? "APPROVED" : "REJECTED", points, comment: cleanComment(note) || null };
+}
+
+function cleanComment(note: string): string {
+  return note.trim().slice(0, MAX_TEACHER_COMMENT);
 }
 
 /** What a marking action reports back to the marking page. */
 export type MarkResult =
-  | { ok: true; submissionId: string; message: string }
+  | {
+      ok: true;
+      submissionId: string;
+      /** Every answer marked, when it was a whole question's. */
+      submissionIds?: string[];
+      message: string;
+    }
   | { ok: false; error: string };
 
 /**
@@ -399,9 +408,13 @@ export type MarkResult =
  */
 async function findMarkable(submissionId: string, session: Session) {
   if (typeof submissionId !== "string") return null;
-  return prisma.submission.findFirst({
+  return (await findAllMarkable([submissionId], session))[0] ?? null;
+}
+
+async function findAllMarkable(submissionIds: string[], session: Session) {
+  return prisma.submission.findMany({
     where: {
-      id: submissionId,
+      id: { in: submissionIds },
       student: await visibleStudentsWhere(session),
       question: { type: "FREE_RESPONSE" },
     },
@@ -462,6 +475,56 @@ export async function reviewSubmission(
     ok: true,
     submissionId: submission.id,
     message: `Marked ${submission.student.name}'s answer ${label}.`,
+  };
+}
+
+const PhotoMarks = z
+  .array(z.object({ submissionId: z.string(), points: z.number(), comment: z.string() }))
+  .min(1)
+  .max(50);
+
+/**
+ * Marks the parts of one question that a student answered on the same paper,
+ * all at once: the marking page shows the photo a single time, with one
+ * Marked for everything on it. Each part is still an answer of its own, with
+ * its own marks and comment. A part someone else has marked meanwhile keeps
+ * their mark.
+ */
+export async function reviewPhotoAnswers(input: z.input<typeof PhotoMarks>): Promise<MarkResult> {
+  const session = await requireStaff();
+  const parsed = PhotoMarks.safeParse(input);
+  if (!parsed.success) return { ok: false, error: "Choose the marks first." };
+
+  const found = await findAllMarkable(parsed.data.map((m) => m.submissionId), session);
+  const byId = new Map(found.map((s) => [s.id, s]));
+  if (byId.size !== parsed.data.length) return { ok: false, error: "One of those answers could not be found. Reload the page." };
+  const { student, studentId } = found[0];
+  if (found.some((s) => s.studentId !== studentId)) return { ok: false, error: "Those answers are not one student's." };
+
+  const waiting = parsed.data
+    .map((m) => ({ submission: byId.get(m.submissionId)!, mark: toMark(m.points, m.comment, byId.get(m.submissionId)!.question.points) }))
+    .filter((m) => m.submission.status === "PENDING");
+  const saved = waiting.length > 0 ? new Set(await saveFirstMarks(waiting, session.user.id)) : new Set<string>();
+  const marked = waiting.filter((m) => saved.has(m.submission.id));
+  if (marked.length === 0) return { ok: false, error: "Someone has already marked those answers. Change them under Recently marked." };
+
+  const got = marked.reduce((n, m) => n + m.mark.points, 0);
+  const of = marked.reduce((n, m) => n + m.submission.question.points, 0);
+  const what = `${student.name}'s ${marked.length} answer${marked.length === 1 ? "" : "s"}`;
+  await logActivity(
+    session,
+    got > 0 ? "grading.approve" : "grading.reject",
+    `Marked ${what} on paper in "${marked[0].submission.question.questionSet.title}" (${got}/${of})`,
+    studentId
+  );
+
+  revalidateMarks();
+  const late = parsed.data.length - marked.length;
+  return {
+    ok: true,
+    submissionId: marked[0].submission.id,
+    submissionIds: marked.map((m) => m.submission.id),
+    message: `Marked ${what} ${got}/${of}.${late > 0 ? ` ${late} had already been marked by someone else.` : ""}`,
   };
 }
 
@@ -570,33 +633,10 @@ export async function undoReview(submissionId: string, form?: FormData): Promise
   const typed = form instanceof FormData && form.has("comment") ? form : null;
   const undone: UndoneMark = {
     points: (typed && readMark(typed, submission.question.points)?.points) ?? submission.pointsAwarded,
-    comment: typed ? readComment(typed) : (submission.teacherComment ?? ""),
+    comment: typed ? cleanComment(String(typed.get("comment") ?? "")) : (submission.teacherComment ?? ""),
   };
 
-  const [updated] = await prisma.$transaction([
-    prisma.submission.updateMany({
-      where: { id: submission.id, status: { in: ["APPROVED", "REJECTED"] } },
-      data: {
-        status: "PENDING",
-        pointsAwarded: 0,
-        reviewedAt: null,
-        reviewerId: null,
-        teacherComment: null,
-        undoneMark: JSON.stringify(undone),
-        markUnseen: false,
-        autoMarked: false,
-        // A mark of Claude's that a teacher undid is theirs to give, not
-        // something for the button to mark the same way again.
-        ...(submission.autoMarked ? { autoNote: JSON.stringify({ why: "You undid Claude's mark." } satisfies AutoNote) } : {}),
-      },
-    }),
-    // Back to waiting for a mark, so the working is kept until it gets one.
-    prisma.submissionPhoto.updateMany({
-      where: { submissionId: submission.id },
-      data: { deleteAfter: null },
-    }),
-  ]);
-  if (updated.count === 0) return { ok: false, error: "That answer is not marked." };
+  if ((await sendBack([{ submission, undone }])) === 0) return { ok: false, error: "That answer is not marked." };
 
   await logActivity(
     session,
@@ -611,6 +651,72 @@ export async function undoReview(submissionId: string, form?: FormData): Promise
     submissionId: submission.id,
     message: `Undone. ${submission.student.name}'s answer is back in the pending list, with its mark${undone.comment ? " and comment" : ""} still filled in.`,
   };
+}
+
+/** Undoes the marks one press of Marked gave to a whole question. */
+export async function undoPhotoReview(submissionIds: string[]): Promise<MarkResult> {
+  const session = await requireStaff();
+  const ids = z.array(z.string()).min(1).max(50).safeParse(submissionIds);
+  if (!ids.success) return { ok: false, error: "Those answers could not be found." };
+
+  const marked = (await findAllMarkable(ids.data, session)).filter((s) => s.status === "APPROVED" || s.status === "REJECTED");
+  const count = await sendBack(
+    marked.map((submission) => ({
+      submission,
+      undone: { points: submission.pointsAwarded, comment: submission.teacherComment ?? "" },
+    }))
+  );
+  if (count === 0) return { ok: false, error: "Those answers are not marked." };
+
+  const what = `${marked[0].student.name}'s ${count} answer${count === 1 ? "" : "s"}`;
+  await logActivity(
+    session,
+    "grading.undo",
+    `Undid the marks on ${what} in "${marked[0].question.questionSet.title}"; back in Pending review`,
+    marked[0].studentId
+  );
+
+  revalidateMarks();
+  return {
+    ok: true,
+    submissionId: marked[0].id,
+    message: `Undone. ${what} ${count === 1 ? "is" : "are"} back in the pending list, with the marks and comments still filled in.`,
+  };
+}
+
+/** Puts marked answers back in the pending pile. Returns how many went. */
+async function sendBack(
+  answers: { submission: { id: string; autoMarked: boolean }; undone: UndoneMark }[]
+): Promise<number> {
+  if (answers.length === 0) return 0;
+  const updated = await prisma.$transaction([
+    ...answers.map(({ submission, undone }) =>
+      prisma.submission.updateMany({
+        where: { id: submission.id, status: { in: ["APPROVED", "REJECTED"] } },
+        data: {
+          status: "PENDING",
+          pointsAwarded: 0,
+          reviewedAt: null,
+          reviewerId: null,
+          teacherComment: null,
+          undoneMark: JSON.stringify(undone),
+          markUnseen: false,
+          autoMarked: false,
+          // A mark of Claude's that a teacher undid is theirs to give, not
+          // something for the button to mark the same way again.
+          ...(submission.autoMarked
+            ? { autoNote: JSON.stringify({ why: "You undid Claude's mark." } satisfies AutoNote) }
+            : {}),
+        },
+      })
+    ),
+    // Back to waiting for a mark, so the working is kept until it gets one.
+    prisma.submissionPhoto.updateMany({
+      where: { submissionId: { in: answers.map((a) => a.submission.id) } },
+      data: { deleteAfter: null },
+    }),
+  ]);
+  return updated.slice(0, answers.length).reduce((n, u) => n + (u.count > 0 ? 1 : 0), 0);
 }
 
 /**

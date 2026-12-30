@@ -14,6 +14,7 @@ import { setsText } from "@/lib/text/sets";
 import { useWrittenDraft } from "@/lib/written-draft";
 import { CameraIcon, PhotoStrip, useAnswerPhotos } from "./answer-photos";
 import type { FlashcardQuestion } from "./flashcard-deck";
+import { PhotoExample } from "./photo-example";
 import { PictureViewer, QuestionPicture } from "./question-picture";
 import { type CheckedPart, SendCheck } from "./send-check";
 
@@ -222,6 +223,8 @@ export function WrittenQuestion({
             <p className="mt-1 mb-3 text-sm text-gray-700">
               {alone ? t.paperHelpOne(MAX_ANSWER_PHOTOS) : t.paperHelp(MAX_ANSWER_PHOTOS)}
             </p>
+            {/* Until the first photo is taken: after that it is theirs to look at. */}
+            {draft.photos.length === 0 && <PhotoExample alone={alone} />}
             <div className="flex flex-col gap-2">
               <PhotoStrip photos={draft.photos} camera={camera} />
               {!camera.full && (

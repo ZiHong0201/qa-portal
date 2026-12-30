@@ -733,6 +733,40 @@ html[data-answer-bar] .pet-companion {
   }
 }
 
+/*
+ * Marking a question answered on paper: the photo once, and its parts. Upright
+ * on a phone or tablet the photo stays under the top bar, scrolling on its
+ * own, and the parts go by below it. On a computer, or held sideways, they
+ * are side by side.
+ */
+.paper-photo {
+  position: sticky;
+  top: var(--staff-bar, 4rem);
+  z-index: 10;
+  max-height: 38svh;
+  overflow-y: auto;
+  margin-inline: -1rem;
+  padding: 0.5rem 1rem;
+  border-width: 1px 0;
+  box-shadow: 0 4px 8px -4px rgb(0 0 0 / 0.2);
+}
+@media (min-width: 64rem), (min-width: 40rem) and (orientation: landscape) {
+  .paper-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, min(26rem, 50%));
+    align-items: start;
+    gap: 1.25rem;
+  }
+  .paper-photo {
+    top: calc(var(--staff-bar, 6rem) + 0.5rem);
+    max-height: calc(100svh - var(--staff-bar, 6rem) - 1rem);
+    margin-inline: 0;
+    padding: 0;
+    border-width: 0;
+    box-shadow: none;
+  }
+}
+
 /* On a phone the corner pet would sit on a simulation's buttons, so it steps
    out while one is open. */
 body:has(.own-simulation) .pet-companion {

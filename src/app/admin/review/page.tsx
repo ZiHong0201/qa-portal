@@ -2,7 +2,8 @@ import { prisma } from "@/lib/prisma";
 import { currentVisibleCentreIds, studentsIn } from "@/lib/permissions";
 import { classKey, classLabel, classSubmissionWhere, reviewClasses } from "./classes.server";
 import { CHECK_IN_TIME_ZONE } from "@/lib/check-in";
-import { ClaudeMarkButton, MarkingToasts, MarkForm, RemarkForm } from "./marking";
+import { ClaudeMarkButton, MarkingToasts, MarkForm, type PaperPart, RemarkForm } from "./marking";
+import { PaperCard, StemDetails } from "./paper-card";
 import { auth } from "@/auth";
 import { parseAutoNote } from "@/lib/auto-mark";
 import { parseUndoneMark } from "@/lib/undone-mark";
@@ -44,6 +45,67 @@ const recentMark = {
   _count: { select: { photos: true } },
 } satisfies Prisma.SubmissionSelect;
 type RecentMark = Prisma.SubmissionGetPayload<{ select: typeof recentMark }>;
+
+const waitingAnswer = {
+  question: {
+    include: {
+      stem: { select: { body: true, diagramUrl: true } },
+      questionSet: { select: { subject: true } },
+    },
+  },
+  student: true,
+  photos: { orderBy: { order: "asc" }, select: { url: true } },
+} satisfies Prisma.SubmissionInclude;
+type Waiting = Prisma.SubmissionGetPayload<{ include: typeof waitingAnswer }>;
+
+/**
+ * Oldest first, so nobody's answer waits behind newer ones. The id settles a
+ * tie, so an answer can't fall between two pages.
+ */
+const oldestFirst = [{ createdAt: "asc" }, { id: "asc" }] satisfies Prisma.SubmissionOrderByWithRelationInput[];
+
+/**
+ * The page's answers as cards. The parts of one question that a student
+ * answered on paper share the photo, so they make one card, with the photo on
+ * it once. Any other answer is a card of its own.
+ *
+ * Such a card is never cut in two by the end of a page: it is whole on the
+ * page that has its oldest answer, and not on the next.
+ */
+async function intoCards(rows: Waiting[]): Promise<Waiting[][]> {
+  const keyOf = (s: Waiting) => `${s.studentId} ${s.question.stemId}`;
+  const structured = new Map(rows.filter((s) => s.question.stemId).map((s) => [keyOf(s), s]));
+  if (structured.size === 0) return rows.map((s) => [s]);
+
+  const all = await prisma.submission.findMany({
+    where: {
+      status: "PENDING",
+      OR: [...structured.values()].map((s) => ({ studentId: s.studentId, question: { stemId: s.question.stemId } })),
+    },
+    include: waitingAnswer,
+    orderBy: oldestFirst,
+  });
+  const papers = new Map<string, Waiting[]>();
+  for (const s of all) papers.set(keyOf(s), [...(papers.get(keyOf(s)) ?? []), s]);
+
+  const here = new Set(rows.map((s) => s.id));
+  const cards: Waiting[][] = [];
+  const done = new Set<string>();
+  for (const s of rows) {
+    const key = keyOf(s);
+    const parts = s.question.stemId ? papers.get(key) : undefined;
+    if (!parts || parts.length < 2 || !parts.some((p) => p.photos.length > 0)) {
+      cards.push([s]);
+    } else if (!done.has(key)) {
+      done.add(key);
+      // In the order the paper prints them, whichever was sent first.
+      if (here.has(parts[0].id)) {
+        cards.push(parts.toSorted((a, b) => a.question.createdAt.getTime() - b.question.createdAt.getTime()));
+      }
+    }
+  }
+  return cards;
+}
 
 function recentSince(): Date {
   return new Date(Date.now() - RECENT_DAYS * 86_400_000);
@@ -123,32 +185,23 @@ export default async function ReviewPage({
     canAskClaude ? prisma.submission.count({ where: { AND: [mine, notYetChecked()] } }) : 0,
     prisma.submission.findMany({
       where: { status: "PENDING", AND: [{ student: visible }, inClass] },
-      include: {
-        question: {
-          include: {
-            stem: { select: { body: true, diagramUrl: true } },
-            questionSet: { select: { subject: true } },
-          },
-        },
-        student: true,
-        photos: { orderBy: { order: "asc" }, select: { url: true } },
-      },
-      // Oldest first, so nobody's answer waits behind newer ones.
-      orderBy: { createdAt: "asc" },
+      include: waitingAnswer,
+      orderBy: oldestFirst,
       skip: (page - 1) * PAGE_SIZE,
       // One extra, only to know whether there is a next page.
       take: PAGE_SIZE + 1,
     }),
   ]);
   const hasMore = rows.length > PAGE_SIZE;
-  const pending = rows.slice(0, PAGE_SIZE);
+  const cards = await intoCards(rows.slice(0, PAGE_SIZE));
 
   // The page's answers under a heading per class, classes in the order of the
   // tabs and oldest first within each, so a teacher always knows whose work
   // they are marking. An answer whose class is not in the list (it arrived
   // after the counts were read) still shows, under its own heading.
-  const groups: { key: string; label: string; items: typeof pending }[] = [];
-  for (const s of pending) {
+  const groups: { key: string; label: string; cards: Waiting[][] }[] = [];
+  for (const card of cards) {
+    const s = card[0];
     const key = classKey(s.student.centreId, s.student.grade, s.question.questionSet.subject);
     let group = groups.find((g) => g.key === key);
     if (!group) {
@@ -162,11 +215,11 @@ export default async function ReviewPage({
               grade: s.student.grade,
               subject: s.question.questionSet.subject,
             }),
-        items: [],
+        cards: [],
       };
       groups.push(group);
     }
-    group.items.push(s);
+    group.cards.push(card);
   }
   groups.sort(
     (a, b) => (classOrder.get(a.key) ?? classes.length) - (classOrder.get(b.key) ?? classes.length)
@@ -184,7 +237,7 @@ export default async function ReviewPage({
     }`;
 
   return (
-    <MarkingToasts>
+    <MarkingToasts raised={cards.some((c) => c.length > 1)}>
       <h1 className="mb-1 text-2xl font-bold">
         Pending review{chosen && <span className="text-sky-800"> · {classLabel(chosen)}</span>}
       </h1>
@@ -223,7 +276,7 @@ export default async function ReviewPage({
       {canAskClaude && (
         <ClaudeMarkButton key={chosen?.key ?? "all"} classKey={chosen?.key ?? null} waiting={forClaude} />
       )}
-      {pending.length === 0 && (
+      {cards.length === 0 && (
         <p className="text-gray-500">
           {page > 1
             ? "No more answers on this page."
@@ -239,11 +292,15 @@ export default async function ReviewPage({
       <h2 className="mb-2 flex items-baseline gap-2 text-base font-semibold text-sky-900">
         {g.label}
         <span className="text-xs font-normal text-gray-500">
-          {g.items.length} on this page
+          {g.cards.flat().length} on this page
         </span>
       </h2>
       <ul className="flex flex-col gap-4">
-        {g.items.map((s) => {
+        {g.cards.map((card) => {
+          const [s] = card;
+          if (card.length > 1) {
+            return <PaperCard key={`${s.studentId} ${s.question.stemId}`} {...paperCardProps(card, canAskClaude)} />;
+          }
           const note = canAskClaude ? parseAutoNote(s.autoNote) : null;
           // A mark that was undone comes back as it was, ahead of anything
           // Claude suggested: the teacher had already been past that.
@@ -260,30 +317,7 @@ export default async function ReviewPage({
               )}
               &ldquo;{stemOf(s.question.body)}&rdquo; · up to {s.question.points} marks
             </p>
-            {s.question.stem && (s.question.stem.diagramUrl || s.question.stem.body) && (
-              // The diagram the part refers to: a structured question's answer
-              // often only makes sense next to it ("label X on the diagram").
-              <details className="mt-2 text-sm">
-                <summary className="cursor-pointer text-sky-700">
-                  Show the question&apos;s intro and diagram
-                </summary>
-                <div className="mt-2 flex flex-col gap-2 rounded-md border border-sky-100 bg-sky-50/50 p-3">
-                  {s.question.stem.body && (
-                    <p className="whitespace-pre-wrap text-gray-700">{s.question.stem.body}</p>
-                  )}
-                  {s.question.stem.diagramUrl && (
-                    <a href={s.question.stem.diagramUrl} target="_blank" rel="noreferrer">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src={s.question.stem.diagramUrl}
-                        alt="Diagram"
-                        className="max-h-64 w-auto max-w-full rounded-md border border-sky-200 bg-white"
-                      />
-                    </a>
-                  )}
-                </div>
-              </details>
-            )}
+            <StemDetails stem={s.question.stem} />
             {/* With photos of working, the photos take the wide column and the
                 scheme and marks sit beside them, staying in view while the
                 teacher scrolls down a long solution. */}
@@ -397,6 +431,38 @@ export default async function ReviewPage({
       )}
     </MarkingToasts>
   );
+}
+
+/** What the card for a question answered on paper shows, from its waiting answers. */
+function paperCardProps(parts: Waiting[], notes: boolean) {
+  const { student, question } = parts[0];
+  const photos = [...new Set(parts.flatMap((p) => p.photos.map((photo) => photo.url)))];
+  return {
+    student: student.name,
+    stem: question.stem,
+    photos,
+    parts: parts.map((p): PaperPart => {
+      const note = notes ? parseAutoNote(p.autoNote) : null;
+      const start = parseUndoneMark(p.undoneMark) ?? note;
+      const on = p.photos.map((photo) => photos.indexOf(photo.url) + 1);
+      return {
+        submissionId: p.id,
+        label: p.question.partLabel,
+        question: stemOf(p.question.body, 400),
+        maxPoints: p.question.points,
+        scheme: p.question.explanation ? schemeNote(p.question.explanation) : null,
+        typed: p.answerText,
+        onPhotos: on.length > 0 && on.length < photos.length ? `On photo ${on.join(" and ")}` : null,
+        // That a photo is the teacher's to mark goes without saying here.
+        note:
+          note && (note.points !== undefined || on.length === 0)
+            ? `${note.why}${note.points !== undefined ? ` It would give ${note.points}/${p.question.points}.` : ""}`
+            : null,
+        points: start?.points,
+        comment: start?.comment || undefined,
+      };
+    }),
+  };
 }
 
 /** Marks already given, each opening to the answer and a form to change it. */
