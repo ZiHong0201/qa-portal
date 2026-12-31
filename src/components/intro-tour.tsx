@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { useUiLang } from "@/components/ui-language";
+import { fireworksBusy } from "@/lib/new-year";
 import { tourText } from "@/lib/text/tour";
 
 // A first-visit walk through the student home page, the way apps introduce
@@ -112,8 +113,8 @@ export function IntroTour({ userId, homePath }: { userId: string; homePath: stri
   }, [userId]);
 
   // On the home page: start by itself the first time, or when asked to from
-  // another page. Waits for any pop-up notice to be closed first, so the two
-  // are not on top of each other.
+  // another page. Waits for any pop-up notice to be closed first, and on New
+  // Year's Day for the fireworks, so they are not on top of each other.
   useEffect(() => {
     if (pathname !== homePath) return;
     let pending = false;
@@ -126,7 +127,7 @@ export function IntroTour({ userId, homePath }: { userId: string; homePath: stri
     if (!pending && seen) return;
     let timer: number;
     const tryStart = () => {
-      if (document.querySelector('[role="dialog"]')) {
+      if (fireworksBusy() || document.querySelector('[role="dialog"]')) {
         timer = window.setTimeout(tryStart, 600);
       } else {
         start();

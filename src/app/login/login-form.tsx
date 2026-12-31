@@ -1,12 +1,13 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useEffect } from "react";
 import Link from "next/link";
 import { loginAction } from "@/lib/actions/auth";
 import type { UiLang } from "@/lib/i18n";
 import { authText } from "@/lib/text/auth";
 import type { BrandKey } from "@/lib/brand";
 import { FORM_THEMES } from "@/components/form-theme";
+import { forgetFireworksSeen } from "@/lib/new-year";
 
 /**
  * The language comes from the page rather than useUiLang(), because the page
@@ -25,6 +26,8 @@ export function LoginForm({
   const t = authText[lang];
   const th = FORM_THEMES[theme];
   const [state, formAction, pending] = useActionState(loginAction, {});
+  // Whoever logs in next is greeted afresh on New Year's Day.
+  useEffect(forgetFireworksSeen, []);
 
   return (
     <form action={formAction} className="flex flex-col gap-4">

@@ -24,6 +24,8 @@ import { brandMetadata } from "@/lib/brand";
 import { brandForCentreId, viewerBrand } from "@/lib/brand.server";
 import { hasIntroTour } from "@/lib/brand";
 import { IntroTour } from "@/components/intro-tour";
+import { NewYearFireworks } from "@/components/new-year-fireworks";
+import { newYearsDay } from "@/lib/new-year";
 import { keepToOwnAddress, viewerBase } from "@/lib/front-door.server";
 
 // The tab title and icon (and an iPhone home-screen name and icon) in the
@@ -69,6 +71,8 @@ export default async function DashboardLayout({
     viewerBrand(),
   ]);
 
+  const newYear = nav ? newYearsDay() : null;
+
   // A student still on the password they were given sets their own before
   // anything else. Read in the same cached query as the nav, so it costs
   // nothing; checked before the suspension, which the account page does not
@@ -108,6 +112,7 @@ export default async function DashboardLayout({
               <IntroTour userId={session.user.id} homePath={`${await viewerBase()}/dashboard`} />
             )}
             {session && <PopupAds ads={popupAds} userId={session.user.id} />}
+            {session && newYear && <NewYearFireworks userId={session.user.id} {...newYear} />}
           </div>
         </QuestionHintProvider>
       </PetLookProvider>
