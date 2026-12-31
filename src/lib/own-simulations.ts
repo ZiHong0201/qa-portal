@@ -32,6 +32,18 @@ export const OWN_SIMULATIONS: OwnSimulation[] = [
     thumbnail: "/simulations/neutralisation.webp",
   },
   {
+    id: "motion-graphs",
+    title: "Linear motion graphs",
+    description: "Put a car or a plane in real situations and see the displacement, velocity and acceleration graphs.",
+    grade: "Form 4",
+    alsoFor: ["Form 5"],
+    subject: "Physics",
+    chapter: "Chapter 2: Force and Motion I",
+    topicCode: "2.2",
+    file: "/simulations/motion-graphs.html",
+    thumbnail: "/simulations/motion-graphs.webp",
+  },
+  {
     id: "circle-to-sine",
     title: "Circle to sine graph",
     description: "Turn a point round a circle and watch it draw a sine graph. One full turn is one period.",

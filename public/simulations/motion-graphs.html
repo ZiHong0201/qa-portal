@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Linear motion graphs</title>
+<meta name="claude:search" content="An interactive physics simulation where a car or a plane moves along a straight line and draws its displacement-time, velocity-time and acceleration-time graphs together. Pick a real situation, such as emergency braking or take-off, or set the starting velocity and acceleration, then see the gradient and the area under each graph. Works on phones, in English, Malay and Chinese. Also called kinematics graphs or s-t, v-t and a-t graphs.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17102a);--ink:light-dark(#21143d,#f4effc);--soft:light-dark(#5d5273,#c0b5d6);--line:light-dark(#d9d0e6,#43365f);--panel:light-dark(#f6f1fb,#231939);--pink:light-dark(#c8106a,#ff79b8);--blue:light-dark(#2a5fc0,#8fb8ff);--good:light-dark(#0b6b3a,#7fe0a8);--bad:light-dark(#a8261a,#ffa394);--scene:light-dark(#fdfcf8,#1d1433)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+header{background:#2f1763;color:#fff;padding:12px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+h1{font-size:clamp(23px,5vw,34px);line-height:1.1;margin:0;font-weight:800}
+h2{font-size:21px;line-height:1.2;margin:0 0 10px;font-weight:800}
+button{font:inherit;color:inherit;min-height:44px;border-radius:10px;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
+#langs,#who{display:flex;gap:4px}
+#langs button,#who button{background:none;border:1px solid #8d78c4;color:#fff;padding:0 13px}
+#langs button[aria-pressed=true],#who button[aria-pressed=true]{background:#fff;color:#2f1763;font-weight:800;border-color:#fff}
+main{max-width:1160px;margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#lab,#quiz{grid-column:1/-1}
+#box{background:var(--scene);overflow:hidden}
+#scene{display:block;width:100%;user-select:none;-webkit-user-select:none}
+#scene text{font:600 12.5px Figtree,"PingFang SC","Noto Sans SC",sans-serif;fill:var(--soft)}
+#scene .g{stroke:var(--line);fill:none}#scene .ax{stroke:var(--ink);fill:none;stroke-width:1.5}
+#scene .s{stroke:var(--pink)}#scene .v{stroke:var(--blue)}#scene .a{stroke:var(--good)}
+#scene .tr{fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}#scene .dj{fill:none;stroke-width:1.5;stroke-dasharray:3 4}
+#scene .tan{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:7 4}
+#scene .now{stroke:var(--ink);stroke-width:1.2;stroke-dasharray:2 4;fill:none}
+#scene .ar{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#scene text.k{fill:var(--ink);font-weight:800}#scene text.w{paint-order:stroke;stroke:var(--scene);stroke-width:5px;stroke-linejoin:round}
+#hit{cursor:ew-resize;touch-action:pan-y}
+#pick{display:flex;flex-wrap:wrap;gap:8px;padding:12px 14px;background:var(--panel);}
+#story{margin:0;padding:0 14px 12px;background:var(--panel);border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.4;min-height:3.6em}
+#pick button,#look button{background:var(--bg);border:1px solid var(--line);padding:5px 13px;font-weight:600;line-height:1.2;font-size:15px}
+#pick button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#look{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:0 14px 12px;background:var(--scene)}#look span{font-weight:600;font-size:15px;color:var(--soft)}
+#look button[aria-pressed=true]{border:2px solid var(--ink);font-weight:800}
+#again{flex:1;background:#fff;color:#2f1763;border:0;font-weight:800;min-height:56px}
+#rd td:not(:first-child),#rd th:not(:first-child){text-align:left;padding-left:12px}#rd td:first-child{font-weight:600}
+#sh td,#sh th{text-align:left;padding-right:6px}#sh svg{display:block;width:100%;max-width:92px;height:36px}#sh path{fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}#sh .o{stroke:var(--line);stroke-width:1.3}
+#sh .ps{stroke:var(--pink)}#sh .pv{stroke:var(--blue)}#sh .pa{stroke:var(--good)}#sh tr.on td{background:var(--panel)}#sh tr.on td:first-child{font-weight:800}
+.hint{color:var(--soft);font-size:15px;margin:10px 0 0}#res{border-left:1px solid var(--line)}
+#read{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:0;background:var(--panel);border-block:1px solid var(--line)}
+#read div{padding:9px 8px 8px 14px}#read dt{font-size:13.5px;line-height:1.25;color:var(--soft);font-weight:600}
+#read dd{margin:2px 0 0;font-size:19px;line-height:1.2;font-weight:800;font-variant-numeric:tabular-nums}
+#act{padding:14px 16px 16px;background:#2f1763;color:#fff}
+#msg{margin:12px 0;min-height:2.8em;font-weight:600;font-size:17px;line-height:1.4}
+.row{display:flex;gap:10px}
+#play{flex:1.6;background:#ff4fa0;color:#2a0b22;border:0;font-weight:800;min-height:56px}
+#set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 26px;margin-top:12px}
+#set label{display:block;font-weight:600}#set span{display:flex;justify-content:space-between;gap:8px;line-height:1.3}
+#set output{font-weight:800;text-align:right}
+input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:#ff4fa0;color-scheme:dark;cursor:pointer;touch-action:pan-y}
+section{padding:20px max(20px,2vw)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:8px 4px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.25;height:38px}
+th{font-weight:600;color:var(--soft);vertical-align:bottom}th:first-child,td:first-child{text-align:left}
+#quiz{background:var(--panel)}
+#qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+#qs p{font-weight:600;margin:0 0 10px}
+#qs button{display:block;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);padding:9px 13px;margin-bottom:8px;line-height:1.35}
+#qs button.y{border:2px solid var(--good);color:var(--good);font-weight:600}
+#qs button.n{border:2px solid var(--bad);color:var(--bad)}
+#qs .why{font-weight:400;min-height:1em;margin:4px 0 0}
+.embed h1{display:none}#langs{margin-left:auto}
+@media(max-width:700px){#pick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:10px 12px}#story{padding:0 12px 10px;min-height:4.2em}#langs button,#who button{padding:0 10px}#pick button{font-size:13px;padding:3px 2px}#pick button:last-child{grid-column:span 2}main{grid-template-columns:minmax(0,1fr)}#read{grid-template-columns:repeat(3,minmax(0,1fr))}#set,#qs{grid-template-columns:minmax(0,1fr)}#res{border-left:0;border-top:1px solid var(--line)}header{padding-block:8px}#msg{min-height:4.2em}}
+</style>
+</head>
+<body>
+<header><h1 data-t="title"></h1><div id="who" role="group"><button id="w-c"></button><button id="w-p"></button></div><div id="langs" role="group" aria-label="Language"><button id="l-en" lang="en">EN</button><button id="l-ms" lang="ms">BM</button><button id="l-zh" lang="zh">中文</button></div></header>
+<main>
+<div id="lab">
+<div id="pick" role="group"></div><p id="story"></p>
+<div id="box"><svg id="scene" role="group" aria-labelledby="sceneT"><title id="sceneT"></title><defs><clipPath id="c0"><rect/></clipPath><clipPath id="c1"><rect/></clipPath><clipPath id="c2"><rect/></clipPath></defs><g id="back"></g><g id="live"></g><rect id="hit" fill="transparent"/></svg></div>
+<div id="look" role="group"><span data-t="show"></span><button id="k-g" data-t="grad"></button><button id="k-a" data-t="area"></button></div>
+<div id="act"><div class="row"><button id="play"></button><button id="again" data-t="again"></button></div><p id="msg" aria-live="polite"></p>
+<div id="set">
+<label><span><b data-t="time"></b><output id="o-t" for="s-t"></output></span><input id="s-t" type="range" min="0" max="10" step="0.05"></label>
+<label><span><b data-t="su"></b><output id="o-u" for="s-u"></output></span><input id="s-u" type="range" min="-10" max="20" step="2"></label>
+<label><span><b data-t="sa"></b><output id="o-a" for="s-a"></output></span><input id="s-a" type="range" min="-2" max="2" step="0.5"></label>
+</div></div>
+<dl id="read"></dl>
+</div>
+<section><h2 data-t="hRead"></h2><table id="rd"><thead><tr><th data-t="hG"></th><th data-t="grad"></th><th data-t="hU"></th></tr></thead><tbody id="rb"></tbody></table><p class="hint" data-t="tip"></p></section>
+<section id="res"><h2 data-t="hShape"></h2><table id="sh"><thead><tr><th data-t="hM"></th><th data-t="ss"></th><th data-t="sv"></th><th data-t="sac"></th></tr></thead><tbody id="sb"></tbody></table></section>
+<section id="quiz"><h2 data-t="check"></h2><div id="qs"></div><p class="hint" data-t="note"></p><p class="hint" data-t="src"></p></section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const T={
+en:{title:"Linear motion graphs",play:"Play",pause:"Pause",again:"Start again",time:"Time",su:"Starting velocity",sa:"Acceleration",show:"Show",grad:"Gradient",area:"Area under graph",own:"Your own",
+who:["Car","Plane"],c:["car","plane"],fast:n=>`Shown ${n} times faster than real life.`,M:["At rest","Constant velocity","Speeding up","Slowing down","Turning back"],
+N:[["Traffic lights","Parked","Highway","Overtaking","Emergency brake","Reversing back"],["Take-off","Landing","Taxiing","Cruising","Rejected take-off","Pushback"]],
+st:[["A car leaves one traffic light and stops at the next.", "A car stays parked, 30 m from the starting point.", "A car travels on the highway at a steady 25 m s⁻¹, which is 90 km/h.", "A car at 15 m s⁻¹ speeds up to pass a slower car, then stays at 25 m s⁻¹.", "The driver sees a fallen tree and takes 1 s to react. Then the car brakes hard.", "The driver goes past the shop, stops, and reverses back to it."], ["The plane waits 6 s on the runway, then speeds up until it is ready to lift off.", "The plane touches down at 70 m s⁻¹, brakes, then rolls on slowly.", "The plane moves along the taxiway at a steady 10 m s⁻¹.", "The plane flies level at a steady 250 m s⁻¹, which is 900 km/h.", "A warning light comes on during take-off, so the pilot brakes and stops.", "A truck pushes the plane back from the gate and stops. Then the plane moves forward slowly."]],so:"Set the starting velocity and the acceleration with the sliders below.",
+y:["Displacement (m)","Velocity (m s⁻¹)","Acceleration (m s⁻²)"],x:"Time (s)",g:"gradient",ar:"area",vary:"changes",
+r:["Time","Displacement","Distance","Velocity","Speed","Acceleration"],
+start:"Press Play, or pick a situation, and watch the {c} draw its three graphs.",
+m:{rest:"The {c} is at rest. Its displacement stays the same, so that graph is flat.",con:"Constant velocity. The displacement graph is a straight slope and the velocity graph is flat.",up:"Speeding up. The displacement graph gets steeper and the velocity graph rises.",down:"Slowing down. The displacement graph gets less steep and the velocity graph falls towards zero.",bcon:"Moving back at a constant velocity. The displacement graph slopes down and the velocity is negative.",bup:"Moving back, faster and faster. The displacement falls and the velocity is below zero.",bdown:"Moving back but slowing down. The velocity is negative and rises towards zero.",turn:"The {c} stops for an instant before it changes direction. Velocity is zero, but acceleration is not."},
+hRead:"How to read each graph",hG:"Graph",hU:"Area under it",R:[["Displacement–time","Velocity","Not used"],["Velocity–time","Acceleration","Displacement"],["Acceleration–time","Not used","Change in velocity"]],
+tip:"Below the time axis, the area counts as negative, because the motion is backwards.",
+hShape:"The shape of each motion",hM:"Motion",ss:"s–t",sv:"v–t",sac:"a–t",check:"Check yourself",note:"This is a model with rounded numbers. Everything moves in a straight line, right is positive, and the acceleration changes at once, which a real car or plane can't do.",src:"Source: made for this portal. Topic from the KSSM Form 4 Physics syllabus, 2.2 Linear Motion Graphs.",
+Q:[["A displacement–time graph is a straight line sloping up. How is the car moving?",["It is at rest","At a constant velocity","It is speeding up"],1,"The gradient stays the same, so the velocity stays the same."],["A car goes from 0 to 12 m s⁻¹ in 4 s at a constant acceleration. What is its displacement?",["3 m","24 m","48 m"],1,"Area of the triangle = ½ × 4 × 12 = 24 m."],["A velocity–time graph goes below the time axis. What does this mean?",["The car is slowing down","The car is moving back","The car is behind its starting point"],1,"A negative velocity means the opposite direction. The car can still be ahead of where it started."]],yes:"Correct. ",no:"Not this one. "},
+ms:{title:"Graf gerakan linear",play:"Main",pause:"Jeda",again:"Mula semula",time:"Masa",su:"Halaju awal",sa:"Pecutan",show:"Tunjuk",grad:"Kecerunan",area:"Luas di bawah graf",own:"Pilihan sendiri",
+who:["Kereta","Pesawat"],c:["kereta","pesawat"],fast:n=>`Ditunjukkan ${n} kali lebih laju daripada keadaan sebenar.`,M:["Pegun","Halaju malar","Semakin laju","Semakin perlahan","Berpatah balik"],
+N:[["Lampu isyarat","Parkir","Lebuh raya","Memotong","Brek kecemasan","Undur balik"],["Berlepas","Mendarat","Menyusur","Terbang jelajah","Batal berlepas","Ditolak undur"]],
+st:[["Kereta bergerak dari satu lampu isyarat dan berhenti di lampu yang berikutnya.", "Kereta diparkir, 30 m dari titik mula.", "Kereta bergerak di lebuh raya dengan halaju malar 25 m s⁻¹, iaitu 90 km/j.", "Kereta pada 15 m s⁻¹ memecut untuk memotong kereta yang lebih perlahan, kemudian kekal pada 25 m s⁻¹.", "Pemandu nampak pokok tumbang dan mengambil 1 s untuk bertindak. Kemudian kereta membrek dengan kuat.", "Pemandu terlepas kedai, berhenti, lalu mengundur semula ke kedai itu."], ["Pesawat menunggu 6 s di landasan, kemudian memecut sehingga sedia untuk berlepas.", "Pesawat mencecah landasan pada 70 m s⁻¹, membrek, kemudian bergerak perlahan.", "Pesawat menyusur laluan di lapangan terbang dengan halaju malar 10 m s⁻¹.", "Pesawat terbang mendatar dengan halaju malar 250 m s⁻¹, iaitu 900 km/j.", "Lampu amaran menyala semasa hendak berlepas, jadi juruterbang membrek dan berhenti.", "Sebuah trak menolak pesawat undur dari pintu pelepasan dan berhenti. Kemudian pesawat bergerak perlahan ke hadapan."]],so:"Tetapkan halaju awal dan pecutan dengan gelangsar di bawah.",
+y:["Sesaran (m)","Halaju (m s⁻¹)","Pecutan (m s⁻²)"],x:"Masa (s)",g:"kecerunan",ar:"luas",vary:"berubah",
+r:["Masa","Sesaran","Jarak","Halaju","Laju","Pecutan"],
+start:"Tekan Main, atau pilih satu situasi, dan lihat {c} melukis tiga graf.",
+m:{rest:"{C} pegun. Sesarannya tidak berubah, jadi graf itu mendatar.",con:"Halaju malar. Graf sesaran ialah garis lurus yang condong dan graf halaju mendatar.",up:"Semakin laju. Graf sesaran semakin curam dan graf halaju menaik.",down:"Semakin perlahan. Graf sesaran semakin landai dan graf halaju menurun ke arah sifar.",bcon:"Bergerak balik dengan halaju malar. Graf sesaran menurun dan halaju bernilai negatif.",bup:"Bergerak balik, semakin laju. Sesaran berkurang dan halaju di bawah sifar.",bdown:"Bergerak balik tetapi semakin perlahan. Halaju negatif dan menaik ke arah sifar.",turn:"{C} berhenti seketika sebelum bertukar arah. Halaju sifar, tetapi pecutan bukan sifar."},
+hRead:"Cara membaca setiap graf",hG:"Graf",hU:"Luas di bawahnya",R:[["Sesaran–masa","Halaju","Tidak digunakan"],["Halaju–masa","Pecutan","Sesaran"],["Pecutan–masa","Tidak digunakan","Perubahan halaju"]],
+tip:"Di bawah paksi masa, luas dikira negatif kerana gerakan itu ke belakang.",
+hShape:"Bentuk graf setiap gerakan",hM:"Gerakan",ss:"s–t",sv:"v–t",sac:"a–t",check:"Uji diri anda",note:"Ini ialah model dengan nombor yang dibundarkan. Semua gerakan dalam garis lurus, arah kanan ialah positif, dan pecutan berubah serta-merta, sesuatu yang tidak boleh dilakukan oleh kereta atau pesawat sebenar.",src:"Sumber: dihasilkan untuk portal ini. Topik daripada sukatan Fizik Tingkatan 4 KSSM, 2.2 Graf Gerakan Linear.",
+Q:[["Graf sesaran–masa ialah garis lurus yang menaik. Bagaimanakah kereta itu bergerak?",["Kereta pegun","Dengan halaju malar","Semakin laju"],1,"Kecerunannya tidak berubah, jadi halajunya tidak berubah."],["Kereta bergerak dari 0 hingga 12 m s⁻¹ dalam 4 s dengan pecutan malar. Berapakah sesarannya?",["3 m","24 m","48 m"],1,"Luas segi tiga = ½ × 4 × 12 = 24 m."],["Graf halaju–masa berada di bawah paksi masa. Apakah maksudnya?",["Kereta semakin perlahan","Kereta bergerak balik","Kereta berada di belakang tempat mula"],1,"Halaju negatif bermaksud arah bertentangan. Kereta itu mungkin masih di hadapan tempat mula."]],yes:"Betul. ",no:"Bukan yang ini. "},
+zh:{title:"直线运动图像",play:"播放",pause:"暂停",again:"重新开始",time:"时间",su:"初速度",sa:"加速度",show:"显示",grad:"斜率",area:"图线下的面积",own:"自己设定",
+who:["汽车","飞机"],c:["车子","飞机"],fast:n=>`播放速度是真实的 ${n} 倍。`,M:["静止","匀速","加速","减速","掉头返回"],
+N:[["红绿灯之间","停着","高速公路","超车","紧急刹车","倒车回去"],["起飞","降落","滑行","巡航","中断起飞","推离登机口"]],
+st:[["车子从一个红绿灯出发，在下一个红绿灯停下。", "车子停着不动，离起点 30 m。", "车子在高速公路上以 25 m s⁻¹（90 km/h）匀速行驶。", "车子原本是 15 m s⁻¹，加速超过一辆较慢的车，然后保持 25 m s⁻¹。", "司机看到倒下的树，反应用了 1 s，然后用力刹车。", "司机开过了商店，停下来，再倒车回到商店。"], ["飞机在跑道上等 6 s，然后加速，直到可以离地。", "飞机以 70 m s⁻¹ 着陆，刹车，然后慢慢滑行。", "飞机在滑行道上以 10 m s⁻¹ 匀速前进。", "飞机以 250 m s⁻¹（900 km/h）匀速平飞。", "起飞时警告灯亮起，飞行员刹车停下。", "拖车把飞机从登机口往后推，停下来，然后飞机慢慢向前走。"]],so:"用下面的滑杆设定初速度和加速度。",
+y:["位移 (m)","速度 (m s⁻¹)","加速度 (m s⁻²)"],x:"时间 (s)",g:"斜率",ar:"面积",vary:"会改变",
+r:["时间","位移","路程","速度","速率","加速度"],
+start:"按“播放”，或选一种情况，看{c}画出三条图线。",
+m:{rest:"{C}静止，位移不变，所以位移图线是水平的。",con:"匀速运动。位移图线是一条斜直线，速度图线是水平的。",up:"正在加速。位移图线越来越陡，速度图线上升。",down:"正在减速。位移图线越来越平，速度图线降向零。",bcon:"匀速往回走。位移图线向下倾斜，速度是负数。",bup:"往回走，而且越来越快。位移变小，速度在零以下。",bdown:"往回走，但越来越慢。速度是负数，正升向零。",turn:"{C}在改变方向前停了一瞬间。速度是零，但加速度不是零。"},
+hRead:"怎样看每种图",hG:"图",hU:"图线下的面积",R:[["位移–时间","速度","不使用"],["速度–时间","加速度","位移"],["加速度–时间","不使用","速度的变化"]],
+tip:"在时间轴下方，面积算作负数，因为是在往回走。",
+hShape:"每种运动的图线形状",hM:"运动",ss:"s–t",sv:"v–t",sac:"a–t",check:"考考自己",note:"这是一个模型，数字经过取整。所有运动都沿直线，向右为正。加速度会突然改变，真实的车子和飞机做不到这一点。",src:"来源：为本平台制作。主题取自 KSSM Form 4 Physics 课程，2.2 Linear Motion Graphs。",
+Q:[["位移–时间图是一条向上倾斜的直线。车子怎样运动？",["静止","匀速运动","正在加速"],1,"斜率不变，所以速度不变。"],["车子以固定的加速度，在 4 s 内从 0 加速到 12 m s⁻¹。位移是多少？",["3 m","24 m","48 m"],1,"三角形的面积 = ½ × 4 × 12 = 24 m。"],["速度–时间图线在时间轴下方，这表示什么？",["车子正在减速","车子正往回走","车子在起点的后面"],1,"速度是负数，表示方向相反。车子可能还在起点的前方。"]],yes:"答对了。",no:"不是这个。"}};
+// Each situation: where it starts (m), its starting velocity, then [seconds, acceleration] in turn.
+const MO={c:[[0,0,[[4,2.5],[4,0],[2,-5]]],[30,0,[[10,0]]],[0,25,[[10,0]]],[0,15,[[2,0],[4,2.5],[4,0]]],[0,20,[[1,0],[4,-5],[5,0]]],[0,8,[[2,0],[6,-2],[2,0]]]],
+p:[[0,0,[[6,0],[24,3]]],[0,70,[[2,0],[20,-3],[8,0]]],[0,10,[[30,0]]],[0,250,[[30,0]]],[0,0,[[14,3],[2,0],[7,-6],[7,0]]],[0,0,[[4,-.5],[8,0],[4,.5],[4,0],[4,.5],[6,0]]]]},OWN=6;
+// The five simple motions in the table of shapes.
+const SH=[[30,0,[[10,0]]],[0,6,[[10,0]]],[0,0,[[10,2]]],[0,20,[[10,-2]]],[0,10,[[10,-2]]]];
+// What the sliders can set: starting velocity from, to and step, then acceleration.
+const SL={c:[-10,30,1,-5,5,.5],p:[0,250,10,-3,3,.5]};
+// w: c for car, p for plane. m: which situation, OWN for the sliders, whose values are in own. k: g for gradient, a for area.
+let S={lang:"en",w:"c",m:0,own:{c:[0,2],p:[0,3]},t:5,k:"g",used:false,ans:[null,null,null]};
+// Inside the portal: its page has the title, the language and the Day / Night choice.
+const at=new URLSearchParams(location.search),root=document.documentElement;
+if(T[at.get("lang")])S.lang=at.get("lang");
+if(at.has("embed")){root.classList.add("embed");try{const top=parent.document.documentElement,follow=()=>root.dataset.theme=top.dataset.theme||"light";follow();new MutationObserver(follow).observe(top,{attributes:true,attributeFilter:["data-theme"]})}catch{}}
+// The same key as the other simulations, so a student picks the language once.
+try{const l=localStorage.getItem("neutral-lang");if(T[l])S.lang=l}catch{}
+const E=1e-6,fix=(n,d)=>{const s=n.toFixed(d);return(+s===0?s.replace("-",""):s).replace("-","−")},num=n=>String(+n.toFixed(2)).replace("-","−"),o=n=>n.toFixed(1);
+// A plane doesn't go backwards by itself, so its own motion stops at zero velocity.
+const motion=()=>{if(S.m!==OWN)return MO[S.w][S.m];const[u,a]=S.own[S.w];if(S.w==="c")return[0,u,[[10,a]]];const z=a<0?u/-a:30;return[0,u,z<=0?[[30,0]]:z<30?[[z,a],[30-z,0]]:[[30,a]]]};
+let END=10;
+// The motion cut into stretches of one acceleration: when each starts and what s and v are there.
+const legs=([s,v,L])=>{let t=0;return L.map(([d,a])=>{const g={t0:t,t1:t+d,s,v,a};s+=v*d+a*d*d/2;v+=a*d;t+=d;return g})};
+const where=(L,t)=>{const g=L.find(g=>t<g.t1-E)??L[L.length-1],d=t-g.t0;return{s:g.s+g.v*d+g.a*d*d/2,v:g.v+g.a*d,a:g.a,g}};
+// Distance adds up both ways, so a stretch where the car turns is split at the turn.
+const far=(L,t)=>{let x=0;for(const g of L){const e=Math.min(t,g.t1);if(e<=g.t0)break;const f=d=>g.v*d+g.a*d*d/2,d=e-g.t0,z=g.a?-g.v/g.a:-1;x+=z>0&&z<d?Math.abs(f(z))+Math.abs(f(d)-f(z)):Math.abs(f(d))}return x};
+const scale=(lo,hi,max)=>{lo=Math.min(0,lo)*1.08;hi=Math.max(0,hi)*1.08;if(hi-lo<E)hi=5;for(const p of[1,2,5,10,20,25,50,100,200,250,500,1000,2000,2500,5000,10000]){const a=Math.floor(lo/p+E),b=Math.ceil(hi/p-E);if(b-a<=max)return{lo:a*p,hi:b*p,p}}};
+let G={},L=[];
+function size(){
+ L=legs(motion());END=L[L.length-1].t1;
+ const W=Math.max(280,Math.round($("box").clientWidth||360)),wide=W>640,h=wide?112:90,x0=S.w==="p"?52:44,x1=W-16,top=wide?118:108,gap=h+34;
+ const pts=[...Array(201)].map((_,i)=>where(L,i*END/200)).concat(L.flatMap(l=>[l,{s:l.s+l.v*(l.t1-l.t0)+l.a*(l.t1-l.t0)**2/2,v:l.v+l.a*(l.t1-l.t0)}])),am=Math.max(...L.map(g=>Math.abs(g.a)));
+ const ax=[scale(Math.min(...pts.map(p=>p.s)),Math.max(...pts.map(p=>p.s),S.w+S.m==="p5"?15:0),5),scale(Math.min(...pts.map(p=>p.v)),Math.max(...pts.map(p=>p.v)),4),(([hi,p])=>({lo:-hi,hi,p}))(am>3?[7.5,5]:am>2?[4,2]:am>1?[3,2]:[1.5,1])];
+ G={W,wide,h,am,x0,x1,k:(x1-x0)/END,ax,y0:[0,1,2].map(i=>top+24+i*gap),H:top+24+2*gap+h+42,road:top-36};
+ $("scene").setAttribute("viewBox",`0 0 ${W} ${G.H}`);$("scene").setAttribute("height",G.H);
+ for(let i=0;i<3;i++){const r=$("c"+i).firstChild;r.setAttribute("x",x0);r.setAttribute("y",G.y0[i]-2);r.setAttribute("width",x1-x0+4);r.setAttribute("height",h+4)}
+ const r=$("hit");r.setAttribute("x",x0-8);r.setAttribute("y",G.y0[0]);r.setAttribute("width",x1-x0+20);r.setAttribute("height",2*gap+h);
+}
+const X=t=>G.x0+t*G.k,Y=(i,q)=>G.y0[i]+G.h*(G.ax[i].hi-q)/(G.ax[i].hi-G.ax[i].lo),R=s=>{const a=G.ax[0];return 34+(G.W-68)*(s-a.lo)/(a.hi-a.lo)};
+function back(){
+ const t=T[S.lang];let g="";
+ const A=G.ax[0];g+=place()+`<path class="ax" d="M12 ${G.road}H${G.W-12}"/>`;
+ for(let s=A.lo;s<=A.hi+E;s+=A.p)g+=`<path class="ax" d="M${o(R(s))} ${G.road}v6"/><text x="${o(R(s))}" y="${G.road+20}" text-anchor="middle"${Math.abs(s)<E?' class="k"':""}>${num(s)}${Math.abs(s)<E?" m":""}</text>`;
+ for(let i=0;i<3;i++){const a=G.ax[i],q=a.lo%a.p?[-a.p,0,a.p]:[];if(!q.length)for(let y=a.lo;y<=a.hi+E;y+=a.p)q.push(y);
+  g+=q.map(y=>`<path class="g" d="M${G.x0} ${o(Y(i,y))}H${G.x1}"/><text x="${G.x0-7}" y="${o(Y(i,y)+4.5)}" text-anchor="end">${num(y)}</text>`).join("");
+  for(let s=0;s<=END;s+=END/5)g+=`<path class="g" d="M${o(X(s))} ${G.y0[i]}v${G.h}"/>`;
+  g+=`<path class="ax" d="M${G.x0} ${G.y0[i]}v${G.h}M${G.x0} ${o(Y(i,0))}H${G.x1+4}"/><text x="14" y="${G.y0[i]-12}" style="fill:var(--${["pink","blue","good"][i]});font-weight:800">${t.y[i]}</text>`}
+ const b=G.y0[2]+G.h;for(let s=0;s<=END;s+=END/5)g+=`<text x="${o(X(s))}" y="${b+17}" text-anchor="middle">${s}</text>`;
+ $("back").innerHTML=g+`<text x="${o(X(END/2))}" y="${b+35}" text-anchor="middle">${t.x}</text>`;$("sceneT").textContent=t.title;
+}
+// What stands beside the road or the runway, at s metres and then px pixels on, clear of the car's nose.
+const put=(s,d,px=0)=>`<g transform="translate(${o(R(s)+px)} ${G.road})">${d}</g>`;
+const LIGHT=c=>`<path d="M0 0V-22" style="stroke:var(--soft);stroke-width:2.5"/><rect x="-5.5" y="-44" width="11" height="24" rx="3" style="fill:var(--ink)"/><circle cx="0" cy="-37.5" r="3.6" fill="${c?"#ff4d4d":"#6b5a5a"}"/><circle cx="0" cy="-27" r="3.6" fill="${c?"#4c6657":"#35d07f"}"/>`;
+const TREE=`<path d="M-16 -3H14M-2 -4L-9 -13M4 -4L-1 -12" style="stroke:#8a5a34;stroke-width:5;stroke-linecap:round;fill:none"/><circle cx="17" cy="-9" r="9" fill="#3d9a5f"/><circle cx="25" cy="-5" r="6" fill="#2f8250"/>`;
+const SHOP=`<path d="M-20 0V-24H20V0Z" style="fill:var(--line)"/><path d="M-23 -24L-19 -35H19L23 -24Z" fill="#e8893a"/><path d="M-5 0V-15H6V0Z" style="fill:var(--soft)"/>`;
+const HALL=`<path d="M-30 0V-38H-2L4 -30V0Z" style="fill:var(--line)"/><path d="M-26 -31H-6M-26 -22H-2M-26 -13H-2" style="stroke:var(--soft);stroke-width:3;fill:none"/>`;
+const TOWER=`<path d="M-3 0L-2 -32H4L5 0Z" style="fill:var(--line)"/><path d="M-9 -44H11L8 -32H-6Z" style="fill:var(--soft)"/>`;
+const CLOUD=`<path d="M-24 0a8 8 0 0 1 2 -15a13 13 0 0 1 24 -5a10 10 0 0 1 17 8a7 7 0 0 1 1 12Z" style="fill:var(--line)"/>`;
+const place=()=>{const a=G.ax[0],k=S.w+S.m,at=q=>a.lo+(a.hi-a.lo)*q;
+ return k==="c0"?put(0,LIGHT(0),30)+put(70,LIGHT(1),30):k==="c4"?put(60,TREE,46):k==="c5"?put(20,SHOP):k==="p5"?put(0,HALL,74):k==="p3"?[[.12,-26],[.47,-52],[.84,-20]].map(([q,y])=>`<g transform="translate(${o(R(at(q)))} ${G.road+y})">${CLOUD}</g>`).join(""):S.w==="p"?put(at(.93),TOWER):""};
+const CAR=c=>`<path d="M-23 -8V-16Q-23 -19 -19 -19L-12 -20L-6 -29Q-5 -31 -2 -31H8Q11 -31 12 -29L17 -20L21 -18Q24 -17 24 -13V-8Z" style="fill:var(--${c})"/><path d="M-7 -20L-3 -27H2V-20ZM5 -20V-27H8L12 -20Z" style="fill:var(--scene)"/><circle cx="-13" cy="-7" r="6.5" style="fill:var(--ink)"/><circle cx="13" cy="-7" r="6.5" style="fill:var(--ink)"/><circle cx="-13" cy="-7" r="2.5" style="fill:var(--scene)"/><circle cx="13" cy="-7" r="2.5" style="fill:var(--scene)"/>`;
+const PLANE=air=>`${air?"":`<path d="M-7 -7V-3M20 -7V-3" style="stroke:var(--ink);stroke-width:2"/><circle cx="-7" cy="-3" r="3" style="fill:var(--ink)"/><circle cx="20" cy="-3" r="3" style="fill:var(--ink)"/>`}<path d="M-26 -17L-34 -33H-27L-13 -20Z" style="fill:var(--pink)"/><path d="M-31 -16Q-30 -21 -22 -21H18Q28 -21 33 -13Q30 -7 18 -7H-14Q-26 -8 -31 -16Z" style="fill:var(--pink)"/><path d="M22 -18.5Q27 -17.5 29 -14.5H22Z" style="fill:var(--scene)"/><path d="M-14 -16.5H16" style="stroke:var(--scene);stroke-width:3;stroke-dasharray:3 3.4;fill:none"/><path d="M8 -11.5L-13 -2H-6L16 -11.5Z" style="fill:var(--ink)"/>`;
+const arrow=(x,y,l,c)=>Math.abs(l)<2?"":`<path class="ar ${c}" d="M${o(x)} ${y}h${o(l)}m${l>0?-6:6} -5l${l>0?6:-6} 5l${l>0?-6:6} 5"/>`;
+function draw(){
+ const t=T[S.lang],p=where(L,S.t),q=[p.s,p.v,p.a],n=X(S.t),grad=S.k==="g";let g="";
+ // The car, with its velocity above it and its acceleration above that
+ const x=R(p.s),y=G.road,vm=Math.max(...L.flatMap(l=>[Math.abs(l.v),Math.abs(l.v+l.a*(l.t1-l.t0))]),1),room=G.wide?90:52;
+ const vl=p.v/vm*room,al=p.a/(G.am||1)*room*.8;
+ const lab=(l,yy,s,c)=>Math.abs(l)<2?"":(()=>{const e=x+l,r=l>0?e+7:e-7,w=s.length*6.6,ok=l>0?r+w<G.W-4:r-w>4;return ok?`<text x="${o(r)}" y="${yy+4.5}" text-anchor="${l>0?"start":"end"}" style="fill:var(--${c});font-weight:800">${s}</text>`:`<text x="${o(x+(l>0?-8:8))}" y="${yy+4.5}" text-anchor="${l>0?"end":"start"}" style="fill:var(--${c});font-weight:800">${s}</text>`})();
+ g+=arrow(x,y-60,al,"a")+lab(al,y-60,"a","good")+arrow(x,y-42,vl,"v")+lab(vl,y-42,"v","blue");
+ if(S.w+S.m==="c3")g+=`<g transform="translate(${o(R(20+15*S.t))} ${y})" opacity=".45">${CAR("soft")}</g>`;
+ g+=`<g transform="translate(${o(x)} ${y})">${S.w==="c"?CAR("pink"):PLANE(S.m===3)}<path d="M0 1L-5 9H5Z" style="fill:var(--ink)"/></g>`;
+ // What is under the graph so far
+ const path=i=>{let d="",jump="";L.forEach((l,j)=>{const e=Math.min(S.t,l.t1);if(e<l.t0-E||(j&&e<=l.t0+E))return;const c=i?1:Math.max(1,Math.ceil((e-l.t0)/END*60));const f=w=>{const z=w-l.t0;return i===2?l.a:i?l.v+l.a*z:l.s+l.v*z+l.a*z*z/2};if(j&&i===2)jump+=`M${o(X(l.t0))} ${o(Y(2,L[j-1].a))}V${o(Y(2,l.a))}`;for(let w=0;w<=c;w++){const z=l.t0+(e-l.t0)*w/c;d+=(w||(j&&i<2)?"L":"M")+o(X(z))+" "+o(Y(i,f(z)))}});return[d,jump]};
+ const c=["s","v","a"],col=["pink","blue","good"],P=[0,1,2].map(path);
+ if(!grad&&S.t>0){g+=`<path d="${P[1][0]}V${o(Y(1,0))}H${o(X(0))}Z" style="fill:var(--blue)" opacity=".28"/>`;
+  for(const l of L){const e=Math.min(S.t,l.t1);if(e>l.t0&&l.a)g+=`<path d="M${o(X(l.t0))} ${o(Y(2,0))}V${o(Y(2,l.a))}H${o(X(e))}V${o(Y(2,0))}Z" style="fill:var(--good)" opacity=".28"/>`}}
+ g+=`<path class="now" d="${G.y0.map(y=>`M${o(n)} ${y}v${G.h}`).join("")}"/>`;
+ if(grad)for(const[i,m]of[[0,p.v],[1,p.a]]){const w=END*.18,z=Y(i,q[i]),r=(Y(i,m*w)-Y(i,0));g+=`<path class="tan" clip-path="url(#c${i})" d="M${o(X(S.t-w))} ${o(z-r)}L${o(X(S.t+w))} ${o(z+r)}"/>`}
+ for(let i=0;i<3;i++)g+=(P[i][1]?`<path class="dj ${c[i]}" d="${P[i][1]}"/>`:"")+(S.t>0?`<path class="tr ${c[i]}" d="${P[i][0]}"/>`:"")+`<circle cx="${o(n)}" cy="${o(Y(i,q[i]))}" r="5.5" style="fill:var(--${col[i]});stroke:var(--scene);stroke-width:2"/>`;
+ // The gradient or the area, worked out, at the right of each graph's name
+ const u=["m","m s⁻¹","m s⁻²"],v0=L[0].v,s0=L[0].s,say=(i,s)=>`<text class="k w" x="${G.x1}" y="${G.y0[i]-12}" text-anchor="end">${s}</text>`;
+ g+=grad?say(0,`${t.g} = ${fix(p.v,1)} ${u[1]}`)+say(1,`${t.g} = ${fix(p.a,1)} ${u[2]}`):say(1,`${t.ar} = ${fix(p.s-s0,1)} m`)+say(2,`${t.ar} = ${fix(p.v-v0,1)} ${u[1]}`);
+ $("live").innerHTML=g;
+ // Words and numbers
+ const V=[fix(S.t,1)+" s",fix(p.s,1)+" m",fix(far(L,S.t),1)+" m",fix(p.v,1)+" m s⁻¹",fix(Math.abs(p.v),1)+" m s⁻¹",fix(p.a,1)+" m s⁻²"];
+ V.forEach((w,i)=>{const e=$("r"+i);if(e.textContent!==w)e.textContent=w});
+ // It turns only where the velocity changes sign, not where a journey starts or ends.
+ const turn=p.a&&Math.abs(p.v)<.15&&S.t>.2&&S.t<END-.2&&where(L,S.t-.2).v*where(L,S.t+.2).v<0;
+ const now=Math.abs(p.v)<E?(p.a>0?"up":p.a<0?(S.t>=END-E?"down":"bup"):"rest"):p.v>0?(p.a>0?"up":p.a<0?"down":"con"):p.a<0?"bup":p.a>0?"bdown":"bcon";
+ const cn=t.c[S.w==="c"?0:1],m=(!S.used?t.start:t.m[turn?"turn":now]).replace("{c}",cn).replace("{C}",cn[0].toUpperCase()+cn.slice(1));if($("msg").textContent!==m)$("msg").textContent=m;
+ $("play").textContent=on?t.pause:t.play;
+ const w=motion(),one=w[2].length===1,mine=S.m===OWN?S.own[S.w]:[w[1],one?w[2][0][1]:null],tell=(id,v,w)=>{$("s-"+id).value=v;$("o-"+id).textContent=w;$("s-"+id).setAttribute("aria-valuetext",w)};
+ tell("t",S.t,V[0]);tell("u",mine[0],num(mine[0])+" m s⁻¹");tell("a",mine[1]??0,mine[1]===null?t.vary:num(mine[1])+" m s⁻²");
+ // The table of shapes marks the kind of motion going on now.
+ const row=turn?4:{rest:0,con:1,up:2,down:3}[now]??4;[...$("sb").children].forEach((e,i)=>e.classList.toggle("on",i===row));
+ for(const k of["g","a"])$("k-"+k).setAttribute("aria-pressed",S.k===k);
+}
+// Small drawings of the three graphs for each motion, on one shape of axes.
+const mini=(m,i)=>{const L=legs(SH[m]),f=t=>{const p=where(L,t);return[p.s,p.v,p.a][i]},P=[...Array(41)].map((_,n)=>f(n/4)),lo=[0,m===4?-10:0,m>2?-5:0][i],h=[[60,66,110,110,28][m],m===4||m===1?12:22,5.5][i],y=q=>4+28*(h-q)/(h-lo);let d="";
+ if(i===2)for(const l of L)d+=`${d?"V":"M4 "}${o(y(l.a))}H${o(4+l.t1*8)}`;else P.forEach((q,n)=>d+=(n?"L":"M")+o(4+n*2)+" "+o(y(q)));
+ return`<svg viewBox="0 0 90 36" aria-hidden="true"><path class="o" d="M4 2V34M4 ${o(y(0))}H88"/><path class="${["ps","pv","pa"][i]}" d="${d}"/></svg>`};
+function pick(){
+ const t=T[S.lang];
+const n=S.w==="c"?0:1;
+ $("pick").innerHTML=[...t.N[n],t.own].map((x,i)=>`<button id="m-${i}" aria-pressed="${S.m===i}">${x}</button>`).join("");
+ $("story").textContent=(S.m===OWN?t.so:t.st[n][S.m])+(n?(S.lang==="zh"?"":" ")+t.fast(3):"");
+ ["c","p"].forEach((k,i)=>{$("w-"+k).textContent=t.who[i];$("w-"+k).setAttribute("aria-pressed",S.w===k)});
+ const q=SL[S.w];["u","a"].forEach((k,i)=>["min","max","step"].forEach((a,j)=>$("s-"+k).setAttribute(a,q[i*3+j])));
+}
+function quiz(){
+ const t=T[S.lang];
+ $("qs").innerHTML=t.Q.map((q,k)=>`<div><p>${q[0]}</p>${q[1].map((x,n)=>`<button id="q${k}-${n}" class="${S.ans[k]===n?(n===q[2]?"y":"n"):""}">${x}</button>`).join("")}<p class="why" aria-live="polite">${S.ans[k]===null?"":S.ans[k]===q[2]?t.yes+q[3]:t.no}</p></div>`).join("");
+}
+const again=()=>{size();$("s-t").max=END;$("s-t").step=END/200;back();draw()};
+function words(){
+ const t=T[S.lang];root.lang=S.lang;
+ document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+ for(const l of["en","ms","zh"])$("l-"+l).setAttribute("aria-pressed",l===S.lang);
+ $("read").innerHTML=t.r.map((x,i)=>`<div><dt>${x}</dt><dd id="r${i}"></dd></div>`).join("");
+ $("rb").innerHTML=t.R.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("");
+$("sb").innerHTML=t.M.map((x,m)=>`<tr><td>${x}</td>${[0,1,2].map(i=>`<td>${mini(m,i)}</td>`).join("")}</tr>`).join("");
+ pick();quiz();again();
+}
+$("qs").onclick=e=>{const b=e.target.closest("button");if(!b)return;const[k,n]=b.id.slice(1).split("-").map(Number);S.ans[k]=n;quiz();$(b.id).focus()};
+let on=false,was=0;
+function tick(ts){if(!on)return;S.t=Math.min(END,S.t+Math.min(Math.max(ts-was,0),100)/1000*END/10);was=ts;if(S.t>=END-E){S.t=END;on=false}draw();if(on)requestAnimationFrame(tick)}
+const stop=()=>{if(on){on=false;draw()}},go0=()=>{S.used=on=true;was=performance.now();draw();requestAnimationFrame(tick)};
+$("play").onclick=()=>{if(on)return stop();if(!S.used||S.t>=END-E)S.t=0;go0()};
+$("again").onclick=()=>{on=false;S.t=0;S.used=true;draw()};
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stop()});
+// Picking a situation, or the other vehicle, plays from the start.
+const from0=id=>{const run=on;S.t=0;pick();$(id).focus();size();back();$("s-t").max=END;$("s-t").step=END/200;if(run){S.used=true;draw()}else go0()};
+$("pick").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.m=+b.id.slice(2);from0(b.id)};
+for(const k of["c","p"])$("w-"+k).onclick=()=>{if(S.w===k)return;S.w=k;S.m=0;from0("w-"+k)};
+$("s-t").oninput=e=>{on=false;S.used=true;S.t=+e.target.value;draw()};
+["u","a"].forEach((k,i)=>{$("s-"+k).oninput=e=>{const x=+e.target.value;if(S.m!==OWN){const w=motion();S.own[S.w]=[w[1],w[2].length===1?w[2][0][1]:0];S.m=OWN;S.own[S.w][i]=x;pick()}else S.own[S.w][i]=x;S.used=true;S.t=Math.min(S.t,END);again()}});
+for(const k of["g","a"])$("k-"+k).onclick=()=>{S.k=k;draw()};
+// Sliding a finger sideways on the graphs moves the time. Up and down still scrolls the page.
+const H=$("hit");let drag=false;
+const to=e=>{const b=$("scene").getBoundingClientRect();on=false;S.used=true;S.t=Math.min(END,Math.max(0,((e.clientX-b.left)*G.W/b.width-G.x0)/G.k));draw()};
+H.onpointerdown=e=>{drag=true;try{H.setPointerCapture(e.pointerId)}catch{}};H.onpointermove=e=>{if(drag)to(e)};H.onpointerup=e=>{if(drag){drag=false;to(e)}};H.onpointercancel=H.onlostpointercapture=()=>{drag=false};
+for(const l of["en","ms","zh"])$("l-"+l).onclick=()=>{S.lang=l;try{localStorage.setItem("neutral-lang",l)}catch{}words()};
+const seen=new ResizeObserver(()=>{if(Math.round($("box").clientWidth)!==G.W)again()});
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+const go=d=>{if(d&&T[d.lang]&&d.own)S={...S,...d};words();seen.observe($("box"))};
+h?.ready?h.ready(go):go(h?.data);
+}
+</script>
+</body>
+</html>
