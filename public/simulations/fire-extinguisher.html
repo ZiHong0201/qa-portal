@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fire extinguisher lab</title>
+<meta name="claude:search" content="An interactive science simulation where students choose a fire extinguisher for six burning things, one for each fire class A to F, then use it: pull the pin, aim at the base, squeeze and sweep. The wrong choice shows what goes wrong and why. Covers water, foam, carbon dioxide, dry powder, wet chemical and a fire blanket, with label colours. Works on phones, in English, Malay and Chinese. Also called fire safety, PASS technique or fire triangle practice.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17102a);--ink:light-dark(#21143d,#f4effc);--soft:light-dark(#5d5273,#c0b5d6);--line:light-dark(#d9d0e6,#43365f);--panel:light-dark(#f6f1fb,#231939);--pink:light-dark(#c8106a,#ff79b8);--blue:light-dark(#2a5fc0,#8fb8ff);--good:light-dark(#0b6b3a,#7fe0a8);--bad:light-dark(#a8261a,#ffa394);--scene:light-dark(#fdfcf8,#1d1433)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+header{background:#2f1763;color:#fff;padding:12px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+h1{font-size:clamp(23px,5vw,34px);line-height:1.1;margin:0;font-weight:800}
+h2{font-size:21px;line-height:1.2;margin:0 0 10px;font-weight:800}
+button{font:inherit;color:inherit;min-height:44px;border-radius:10px;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
+.hint{color:var(--soft);font-size:15px;margin:10px 0 0}
+input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:#ff4fa0;color-scheme:dark;cursor:pointer;touch-action:pan-y}
+section{padding:20px max(20px,2vw)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:8px 4px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.25;height:38px}
+th{font-weight:600;color:var(--soft);vertical-align:bottom}th:first-child,td:first-child{text-align:left}
+#quiz{background:var(--panel)}
+#qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+#qs p{font-weight:600;margin:0 0 10px}
+#qs button{display:block;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);padding:9px 13px;margin-bottom:8px;line-height:1.35}
+#qs button.y{border:2px solid var(--good);color:var(--good);font-weight:600}
+#qs button.n{border:2px solid var(--bad);color:var(--bad)}
+#qs .why{font-weight:400;min-height:1em;margin:4px 0 0}
+button:disabled{opacity:.5;cursor:default}
+#langs{display:flex;gap:4px;margin-left:auto}
+#langs button{background:none;border:1px solid #8d78c4;color:#fff;padding:0 13px}
+#langs button[aria-pressed=true]{background:#fff;color:#2f1763;font-weight:800;border-color:#fff}
+main{max-width:1160px;margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#lab,#quiz{grid-column:1/-1}
+#box{background:var(--scene);overflow:hidden;border-bottom:1px solid var(--line)}
+#scene{display:block;width:100%;user-select:none;-webkit-user-select:none}
+#scene text{font:600 12.5px Figtree,"PingFang SC","Noto Sans SC",sans-serif;fill:var(--soft)}
+#scene .ax{stroke:var(--ink);fill:none;stroke-width:1.5}
+#scene text.k{fill:var(--ink);font-weight:800}
+.flick{transform-box:fill-box;transform-origin:50% 100%;animation:fl .7s ease-in-out infinite alternate}
+.flick:nth-child(2){animation-duration:.5s}.flick:nth-child(3){animation-duration:.4s}
+@keyframes fl{from{transform:scale(1,.93)}to{transform:scale(.95,1.06)}}
+@media(prefers-reduced-motion:reduce){.flick{animation:none}}
+.lead{margin:0;padding:12px 14px 0;font-weight:800;background:var(--panel)}
+.pick{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;padding:8px 14px 12px;background:var(--panel)}
+.pick button{background:var(--bg);border:1px solid var(--line);padding:6px 6px;font-weight:600;line-height:1.2;font-size:15px}
+.pick button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#fires b{font-size:19px;font-weight:800;margin-right:7px}
+#tools button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px}#tools svg{flex:none;width:24px;height:40px}
+#story{margin:0;padding:0 14px 12px;background:var(--panel);border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.4;min-height:3.6em}
+#read{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;background:var(--panel);border-block:1px solid var(--line)}
+#read div{padding:9px 6px 8px 14px}#read dt{font-size:13.5px;line-height:1.25;color:var(--soft);font-weight:600}
+#read dd{margin:2px 0 0;font-size:18px;line-height:1.2;font-weight:800;font-variant-numeric:tabular-nums}
+#act{padding:14px 16px 16px;background:#2f1763;color:#fff}
+#msg{margin:0 0 12px;min-height:4.2em;font-weight:600;font-size:17px;line-height:1.4}
+#pass{display:grid;grid-template-columns:1.3fr 1fr 1.3fr 1fr 1fr;gap:10px 16px;align-items:end}
+#pass label{display:block;font-weight:600}#pass span{display:flex;justify-content:space-between;gap:8px;line-height:1.3}#pass output{font-weight:800;text-align:right}
+#pass button,#cover{border:0;font-weight:800;min-height:56px;padding:6px 10px;line-height:1.2;background:#fff;color:#2f1763}
+#pass button i,#pass label i{font-style:normal;font-weight:800;color:#c8106a;margin-right:7px}#pass label i{color:#ff9acb}
+#pass button[aria-pressed=true]{background:#cdbdf0}#pass #sq,#cover{background:#ff4fa0;color:#2a0b22}#pass #sq i{color:#2a0b22}#pass #sq[aria-pressed=true]{background:#ffc4df}
+#cover{width:100%}.row{display:flex;gap:10px;margin-top:12px}
+.row button{flex:1;background:none;border:1px solid #8d78c4;color:#fff;font-weight:600;line-height:1.2;padding:4px 8px}
+[hidden]{display:none!important}
+#grid th,#grid td{text-align:center;padding:7px 2px}#grid th:first-child,#grid td:first-child{text-align:left}#grid td{font-weight:800;font-size:17px}#grid td:first-child{font-size:15px;font-weight:600}
+#grid th{font-size:13px}#grid .y{color:var(--good)}#grid .n{color:var(--bad)}#grid .m{color:var(--blue)}#grid tr.on td{background:var(--panel)}
+#all{background:var(--ink);color:var(--bg);border:0;padding:0 18px;font-weight:800;margin-top:14px;width:100%}
+#kinds td,#kinds th{text-align:left;padding-right:8px}#kinds td:first-child{font-weight:600}
+#kinds u{display:inline-block;width:18px;height:18px;border-radius:4px;border:1px solid var(--soft);vertical-align:-3px;margin-right:7px}
+#res{border-left:1px solid var(--line)}
+.embed h1{display:none}
+@media(max-width:700px){.pick{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px 12px 10px}.pick button{font-size:14px}#tools button{gap:5px;padding:4px}#story{padding:0 12px 10px;min-height:5em}.lead{padding:10px 12px 0}#langs button{padding:0 10px}main{grid-template-columns:minmax(0,1fr)}#pass{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}#pass #dl{grid-column:1/-1}#qs{grid-template-columns:minmax(0,1fr)}#res{border-left:0;border-top:1px solid var(--line)}header{padding-block:8px}#read dd{font-size:16px}#read div{padding-left:10px}#msg{min-height:7em}}
+</style>
+</head>
+<body>
+<header><h1 data-t="title"></h1><div id="langs" role="group" aria-label="Language"><button id="l-en" lang="en">EN</button><button id="l-ms" lang="ms">BM</button><button id="l-zh" lang="zh">中文</button></div></header>
+<main>
+<div id="lab">
+<p class="lead" id="h1" data-t="p1"></p><div class="pick" id="fires" role="group" aria-labelledby="h1"></div><p id="story"></p>
+<div id="box"><svg id="scene" role="img" aria-labelledby="sceneT"><title id="sceneT"></title><g id="back"></g><g id="fl"></g><g id="live"></g></svg></div>
+<p class="lead" id="h2" data-t="p2"></p><div class="pick" id="tools" role="group" aria-labelledby="h2"></div>
+<div id="act"><p id="msg" aria-live="polite"></p>
+<div id="pass">
+<label id="dl"><span><b data-t="dist"></b><output id="o-d" for="s-d"></output></span><input id="s-d" type="range" min="1" max="5" step="0.5"></label>
+<button id="pin"><i>P</i><b data-t="pin"></b></button>
+<label><span><b><i>A</i><b data-t="aim"></b></b><output id="o-a" for="s-a"></output></span><input id="s-a" type="range" min="0" max="100" step="5"></label>
+<button id="sq"><i>S</i><b id="sqt"></b></button>
+<button id="sw"><i>S</i><b data-t="sweep"></b></button>
+</div>
+<button id="cover" data-t="cover" hidden></button>
+<div class="row"><button id="again" data-t="again"></button><button id="leave" data-t="leave"></button></div></div>
+<dl id="read"></dl>
+</div>
+<section><h2 data-t="hGrid"></h2><table id="grid"><thead id="gh"></thead><tbody id="gb"></tbody></table><p class="hint" data-t="key"></p><button id="all"></button></section>
+<section id="res"><h2 data-t="hKind"></h2><table id="kinds"><thead><tr><th data-t="kT"></th><th data-t="kL"></th><th data-t="kH"></th></tr></thead><tbody id="kb"></tbody></table><p class="hint" data-t="tip"></p></section>
+<section id="quiz"><h2 data-t="check"></h2><div id="qs"></div><p class="hint" data-t="note"></p></section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const T={
+en:{title:"Fire extinguisher lab",p1:"1. Pick a fire",p2:"2. Pick what to use",dist:"Distance",pin:"Pull the pin",aim:"Aim",sq:"Squeeze",rel:"Let go",sweep:"Sweep",cover:"Cover the fire",again:"Start again",leave:"Leave and call 999",
+F:["Paper","Kerosene","Cooking gas","Magnesium","Computer","Cooking oil"],
+K:["Water","Foam","CO₂","Dry powder","Wet chemical","Fire blanket"],k:["Water","Foam","CO₂","Powder","Wet","Blanket"],
+st:["Class A, solids that burn, but not metals. A bin of waste paper is on fire.","Class B, liquids that burn. Spilled kerosene is on fire.","Class C, gases. Gas leaking from an LPG cylinder is on fire.","Class D, metals. Magnesium is burning on a laboratory bench.","Class E, electrical appliances. A computer is on fire, and it's still plugged in.","Class F, cooking oil and fat. The oil in a frying pan is on fire."],
+r:["Fire class","Distance","Aiming at","Left inside"],at:["Base","Too high"],none:"–",
+m:{start:"Which one is right for this fire? Pick it above.",ready:"Stand 2 to 3 m away and pull the pin.",pinned:"The pin is out. Aim at the base of the fire, then squeeze.",locked:"The handle won't move. Pull the pin first.",close:"Too close. The heat can burn you, so step back to 2 to 3 m.",far:"Too far. The spray lands before it reaches the fire. Move to 2 to 3 m.",high:"You're spraying the flames, not what is burning. Aim lower, at the base.",still:"Only the middle is going out. Sweep from side to side to reach all of it.",work:"It's working. Keep sweeping until the fire is out.",back:"The fire is growing back. Squeeze again and keep going until it's out.",try:"Spraying. Watch what happens to the fire.",bready:"Hold the blanket in front of you to protect your hands, then cover the fire.",empty:"The extinguisher is empty and the fire is still burning. Leave and call 999, or start again.",left:"Leaving is always a safe choice. Warn everyone, get out and call 999.",big:"The fire is too big now. Leave and call 999.",out:"The fire is out. "},
+how:["Water cooled the paper, so there wasn't enough heat to keep it burning.","Foam covered what was burning and kept oxygen away.","Carbon dioxide pushed the oxygen away from the fire.","The powder covered what was burning and kept oxygen away.","Wet chemical cooled it and left a layer on top that keeps oxygen away.","The blanket cut off the oxygen."],
+aft:["","","Now close the valve to take away the fuel, because leaking gas can explode.","Only powder made for metals works here. An ABC powder extinguisher doesn't.","Now switch off the electricity.","Now turn off the stove and let the pan cool."],
+bad:{hot:"The flames got smaller, but the paper is still hot, so it lights again. CO₂ isn't for Class A.",float:"Kerosene floats on water, so the water spreads it and the fire gets bigger.",oilonly:"This is made for cooking oil, not for liquids such as kerosene. The fire keeps burning.",leak:"The gas keeps leaking and burning. This isn't for Class C.",mgw:"It contains water. Burning magnesium reacts with water and makes hydrogen, which burns too.",mgc:"Magnesium keeps burning in carbon dioxide, so the fire gets bigger.",mgb:"Burning magnesium is hot enough to damage the blanket. Use dry powder.",shock:"Danger! It contains water, and water conducts electricity. You could get an electric shock.",live:"Don't reach over an appliance that's still plugged in. Use CO₂ or dry powder.",boil:"It contains water. Water sinks under the hot oil, boils at once and throws burning oil out.",gasb:"The gas keeps leaking under the blanket. This isn't for Class C."},
+meh:"This is on the list for Class F, but the oil is still very hot and can light again. Wet chemical works best. Turn off the stove.",
+hGrid:"What works on each fire",key:"✓ works, ✗ doesn't work or is dangerous, ! on the list, but the oil can light again.",all:"Show all the answers",hide:"Show only what I've tried",
+hKind:"Read the label",kT:"Type",kL:"Label",kH:"How it stops the fire",C:["Red","Cream","Black","Blue","Yellow","No label"],H:["Cools, takes away heat","Covers, keeps oxygen away","Pushes oxygen away, so leave a small room after using it","Covers, keeps oxygen away","Cools and covers","Keeps oxygen away"],
+tip:"The whole cylinder is often red, so look for the colour and the name on its label.",tri:["Fuel","Oxygen","Heat"],
+check:"Check yourself",note:"This is a model for practice. Some real extinguishers are empty in less than a minute. Use one only on a small fire, with a way out behind you, and never light a fire to practise.",
+Q:[["A television that's plugged in catches fire. Which extinguisher is right?",["Water","Foam","Carbon dioxide"],2,"Water and foam conduct electricity. Carbon dioxide doesn't, and it leaves nothing behind."],["Why do you aim at the base of a fire?",["That's where the material is burning","It's the coolest part","The flames would blow the spray away"],0,"The spray has to reach the material that is burning, or the flames come back."],["Burning sodium in a laboratory: what do you use?",["Water","Dry powder","Carbon dioxide"],1,"Metal fires are Class D, and only dry powder made for metals is right."]],yes:"Correct. ",no:"Not this one. "},
+ms:{title:"Makmal alat pemadam kebakaran",p1:"1. Pilih kebakaran",p2:"2. Pilih alat yang hendak digunakan",dist:"Jarak",pin:"Tarik pin",aim:"Halakan",sq:"Picit pemicu",rel:"Lepaskan",sweep:"Gerak kiri kanan",cover:"Tutup api",again:"Mula semula",leave:"Keluar dan hubungi 999",
+F:["Kertas","Kerosin","Gas memasak","Magnesium","Komputer","Minyak masak"],
+K:["Air","Buih","CO₂","Serbuk kering","Kimia basah","Selimut kebakaran"],k:["Air","Buih","CO₂","Serbuk","Kimia","Selimut"],
+st:["Kelas A, bahan pepejal mudah terbakar selain logam. Kertas di dalam bakul sampah terbakar.","Kelas B, cecair mudah terbakar. Kerosin yang tertumpah terbakar.","Kelas C, gas. Gas yang bocor dari silinder LPG terbakar.","Kelas D, logam. Magnesium terbakar di atas meja makmal.","Kelas E, peralatan elektrik. Sebuah komputer terbakar dan palamnya masih terpasang.","Kelas F, lemak dan minyak masak. Minyak di dalam kuali terbakar."],
+r:["Kelas","Jarak","Dihalakan ke","Baki kandungan"],at:["Pangkal api","Terlalu tinggi"],none:"–",
+m:{start:"Yang manakah sesuai untuk kebakaran ini? Pilih di atas.",ready:"Berdiri 2 hingga 3 m dari api dan tarik pin.",pinned:"Pin sudah ditarik. Halakan muncung ke pangkal api, kemudian picit pemicu.",locked:"Pemicu tidak boleh dipicit. Tarik pin dahulu.",close:"Terlalu dekat. Haba boleh mencederakan anda, jadi undur ke jarak 2 hingga 3 m.",far:"Terlalu jauh. Semburan jatuh sebelum sampai ke api. Bergerak ke jarak 2 hingga 3 m.",high:"Anda menyembur nyalaan, bukan bahan yang terbakar. Halakan lebih rendah, ke pangkal api.",still:"Hanya bahagian tengah yang padam. Gerakkan muncung ke kiri dan kanan.",work:"Api semakin kecil. Teruskan sehingga api padam.",back:"Api membesar semula. Picit semula dan teruskan sehingga padam.",try:"Sedang menyembur. Lihat apa yang berlaku pada api.",bready:"Pegang selimut di hadapan anda untuk melindungi tangan, kemudian tutup api.",empty:"Alat pemadam sudah kosong dan api masih menyala. Keluar dan hubungi 999, atau mula semula.",left:"Keluar ialah pilihan yang sentiasa selamat. Beri amaran kepada semua orang, keluar dan hubungi 999.",big:"Api sudah terlalu besar. Keluar dan hubungi 999.",out:"Api sudah padam. "},
+how:["Air menyejukkan kertas, jadi haba tidak cukup untuk terus membakar.","Buih menutup bahan yang terbakar dan menghalang oksigen.","Karbon dioksida menyingkirkan oksigen dari api.","Serbuk menutup bahan yang terbakar dan menghalang oksigen.","Kimia basah menyejukkannya dan membentuk lapisan yang menghalang oksigen.","Selimut memutuskan bekalan oksigen."],
+aft:["","","Sekarang tutup injap untuk menyingkirkan bahan api, kerana gas yang bocor boleh meletup.","Hanya serbuk khas untuk logam berkesan di sini. Alat pemadam ABC tidak sesuai.","Sekarang matikan bekalan elektrik.","Sekarang tutup dapur dan biarkan kuali sejuk."],
+bad:{hot:"Nyalaan mengecil, tetapi kertas masih panas, jadi api menyala semula. CO₂ bukan untuk Kelas A.",float:"Kerosin terapung di atas air, jadi air menyebarkannya dan api menjadi lebih besar.",oilonly:"Alat ini dibuat untuk minyak masak, bukan cecair seperti kerosin. Api terus menyala.",leak:"Gas terus bocor dan terbakar. Alat ini bukan untuk Kelas C.",mgw:"Alat ini mengandungi air. Magnesium yang terbakar bertindak balas dengan air dan menghasilkan hidrogen, yang turut terbakar.",mgc:"Magnesium terus terbakar dalam karbon dioksida, jadi api menjadi lebih besar.",mgb:"Magnesium yang terbakar cukup panas untuk merosakkan selimut. Gunakan serbuk kering.",shock:"Bahaya! Alat ini mengandungi air, dan air mengalirkan elektrik. Anda boleh terkena renjatan elektrik.",live:"Jangan hulurkan tangan ke atas peralatan yang palamnya masih terpasang. Gunakan CO₂ atau serbuk kering.",boil:"Alat ini mengandungi air. Air tenggelam di bawah minyak panas, mendidih serta-merta dan memercikkan minyak yang terbakar.",gasb:"Gas terus bocor di bawah selimut. Alat ini bukan untuk Kelas C."},
+meh:"Alat ini tersenarai untuk Kelas F, tetapi minyak masih sangat panas dan boleh menyala semula. Kimia basah paling sesuai. Tutup dapur.",
+hGrid:"Alat yang sesuai bagi setiap kebakaran",key:"✓ sesuai, ✗ tidak sesuai atau berbahaya, ! tersenarai, tetapi minyak boleh menyala semula.",all:"Tunjuk semua jawapan",hide:"Tunjuk yang saya sudah cuba sahaja",
+hKind:"Baca labelnya",kT:"Jenis",kL:"Label",kH:"Cara memadamkan api",C:["Merah","Krim","Hitam","Biru","Kuning","Tiada label"],H:["Menyejukkan, menyingkirkan haba","Menutup, menghalang oksigen","Menyingkirkan oksigen, jadi keluar dari bilik kecil selepas menggunakannya","Menutup, menghalang oksigen","Menyejukkan dan menutup","Menghalang oksigen"],
+tip:"Silindernya selalunya berwarna merah, jadi lihat warna dan nama pada label.",tri:["Bahan api","Oksigen","Haba"],
+check:"Uji diri anda",note:"Ini ialah model untuk latihan. Sesetengah alat pemadam sebenar habis dalam masa kurang daripada seminit. Gunakannya untuk api kecil sahaja, dengan jalan keluar di belakang anda, dan jangan sekali-kali menyalakan api untuk berlatih.",
+Q:[["Televisyen yang palamnya terpasang terbakar. Alat pemadam yang manakah sesuai?",["Air","Buih","Karbon dioksida"],2,"Air dan buih mengalirkan elektrik. Karbon dioksida tidak, dan tidak meninggalkan sisa."],["Mengapakah anda perlu menghalakan muncung ke pangkal api?",["Di situlah bahan sedang terbakar","Itu bahagian yang paling sejuk","Nyalaan akan meniup semburan"],0,"Semburan perlu sampai ke bahan yang terbakar. Jika tidak, api menyala semula."],["Natrium terbakar di makmal. Apakah yang anda gunakan?",["Air","Serbuk kering","Karbon dioksida"],1,"Kebakaran logam ialah Kelas D. Hanya serbuk kering khas untuk logam yang sesuai."]],yes:"Betul. ",no:"Bukan yang ini. "},
+zh:{title:"灭火器实验室",p1:"1. 选一种火",p2:"2. 选用什么灭火",dist:"距离",pin:"拔出安全销",aim:"瞄准",sq:"压下手柄",rel:"松开",sweep:"左右扫射",cover:"盖住火",again:"重新开始",leave:"离开并拨打 999",
+F:["纸张","煤油","煮食气体","镁","电脑","食用油"],
+K:["水","泡沫","CO₂","干粉","湿化学","灭火毯"],k:["水","泡沫","CO₂","干粉","湿化学","灭火毯"],
+st:["A 类：可燃固体（金属除外）。一桶废纸着火了。","B 类：可燃液体。洒出来的煤油着火了。","C 类：气体。LPG 气瓶漏出的气体着火了。","D 类：金属。镁在实验桌上燃烧。","E 类：电器。一台电脑着火了，插头还插着。","F 类：食用油和脂肪。平底锅里的油着火了。"],
+r:["火灾类别","距离","瞄准","剩余"],at:["火的底部","太高了"],none:"–",
+m:{start:"哪一种适合这种火？在上面选。",ready:"站在离火 2 至 3 m 的地方，拔出安全销。",pinned:"安全销拔出来了。瞄准火的底部，再压下手柄。",locked:"手柄压不下去。先拔出安全销。",close:"太近了，热力会灼伤你。退到 2 至 3 m。",far:"太远了，喷出来的东西到不了火那里。走到 2 至 3 m。",high:"你喷的是火焰，不是正在燃烧的物质。瞄准低一点，对着底部。",still:"只有中间的火在熄灭。要左右扫射，才能喷到全部。",work:"有效。继续左右扫射，直到火熄灭。",back:"火又变大了。再压下手柄，直到火熄灭。",try:"正在喷。看看火有什么变化。",bready:"把灭火毯举在身前保护双手，然后盖住火。",empty:"灭火器用完了，火还在烧。离开并拨打 999，或重新开始。",left:"离开永远是安全的选择。提醒大家，离开现场，拨打 999。",big:"火已经太大了。离开并拨打 999。",out:"火灭了。"},
+how:["水让纸降温，热量不够，纸就烧不下去。","泡沫盖住燃烧的物质，隔开氧气。","二氧化碳把火周围的氧气赶走。","干粉盖住燃烧的物质，隔开氧气。","湿化学剂降温，并在表面形成一层，隔开氧气。","灭火毯切断了氧气。"],
+aft:["","","现在关上阀门，切断燃料，因为漏出的气体可能会爆炸。","这里只有金属专用的干粉有效，ABC 灭火器不行。","现在关掉电源。","现在关掉炉火，让锅子冷却。"],
+bad:{hot:"火焰变小了，但纸还很热，所以又烧起来。CO₂ 不适合 A 类火。",float:"煤油浮在水面上，水会让它散开，火就更大。",oilonly:"这是为食用油而设的，不适合煤油这类液体。火还在烧。",leak:"气体还在漏，还在烧。这不适合 C 类火。",mgw:"它含有水。燃烧的镁会和水反应，产生氢气，而氢气也会燃烧。",mgc:"镁在二氧化碳里还能继续燃烧，所以火更大。",mgb:"燃烧的镁温度很高，会损坏灭火毯。要用干粉。",shock:"危险！它含有水，水会导电，你可能会触电。",live:"电器还插着电，不要把手伸过去。用 CO₂ 或干粉。",boil:"它含有水。水会沉到热油下面，马上沸腾，把燃烧的油溅出来。",gasb:"气体还在毯子下面漏出来。这不适合 C 类火。"},
+meh:"它列在 F 类的适用名单里，但油还很热，可能再烧起来。湿化学灭火器最合适。记得关掉炉火。",
+hGrid:"每种火适合用什么",key:"✓ 适合，✗ 不适合或有危险，! 在名单里，但油可能再烧起来。",all:"显示全部答案",hide:"只显示我试过的",
+hKind:"看清标签",kT:"种类",kL:"标签",kH:"怎样灭火",C:["红色","奶油色","黑色","蓝色","黄色","没有标签"],H:["降温，带走热","覆盖，隔开氧气","赶走氧气，所以在小房间用完后要离开","覆盖，隔开氧气","降温并覆盖","隔开氧气"],
+tip:"整个瓶身通常都是红色的，所以要看标签的颜色和名称。",tri:["燃料","氧气","热"],
+check:"考考自己",note:"这是练习用的模型。有些真的灭火器不到一分钟就会用完。只能用来扑灭小火，背后要有出口，千万不要为了练习而点火。",
+Q:[["插着电的电视机着火了，哪一种灭火器合适？",["水","泡沫","二氧化碳"],2,"水和泡沫会导电。二氧化碳不会，也不留下残渣。"],["为什么要瞄准火的底部？",["物质就在那里燃烧","那里最凉","火焰会把喷出来的东西吹走"],0,"一定要喷到正在燃烧的物质，不然火会再烧起来。"],["实验室里的钠着火了，要用什么？",["水","干粉","二氧化碳"],1,"金属火是 D 类，只有金属专用的干粉合适。"]],yes:"答对了。",no:"不是这个。"}};
+// What each tool does to each fire: ok, meh (listed, not the best), or how it goes wrong and why.
+// Fires A to F, then water, foam, carbon dioxide, dry powder, wet chemical and the blanket.
+const R=[["ok","ok","weak hot","ok","ok","ok"],["grow float","ok","ok","ok","weak oilonly","ok"],["weak leak","weak leak","ok","ok","weak leak","weak gasb"],["grow mgw","grow mgw","grow mgc","ok","grow mgw","weak mgb"],["shock shock","shock shock","ok","ok","shock shock","weak live"],["grow boil","grow boil","meh","meh","ok","ok"]];
+// Which sides of the fire triangle each one takes away: 0 fuel, 1 oxygen, 2 heat.
+const OFF=[[2],[1],[1],[1],[1,2],[1]],BAND=["#d8232a","#f3e3b8","#1c1c22","#2166c4","#f4c20d",""],BL=5,FIRE=55;
+const new1=()=>({pin:false,d:4,aim:60,sq:false,sw:false,fire:FIRE,left:100,run:0,lay:0,end:"",why:"",hit:false});
+// f: which fire. k: what they picked, -1 for nothing yet. found: what they have seen for themselves. all: every answer shown.
+let S={lang:"en",f:0,k:-1,...new1(),found:{},all:false,ans:[null,null,null]};
+// Inside the portal: its page has the title, the language and the Day / Night choice.
+const at=new URLSearchParams(location.search),root=document.documentElement;
+if(T[at.get("lang")])S.lang=at.get("lang");
+if(at.has("embed")){root.classList.add("embed");try{const top=parent.document.documentElement,follow=()=>root.dataset.theme=top.dataset.theme||"light";follow();new MutationObserver(follow).observe(top,{attributes:true,attributeFilter:["data-theme"]})}catch{}}
+// The same key as the other simulations, so a student picks the language once.
+try{const l=localStorage.getItem("neutral-lang");if(T[l])S.lang=l}catch{}
+const o=n=>n.toFixed(1),kind=()=>S.k<0?["",""]:R[S.f][S.k].split(" ");
+let G={};
+function size(){
+ const W=Math.max(280,Math.round($("box").clientWidth||360)),wide=W>640,Z=wide?1.35:1,k=wide?92:(W-128)/5,H=wide?330:296;
+ G={W,wide,Z,k,H,y:H-42,x:wide?W/2+2.3*k:W-64};
+ $("scene").setAttribute("viewBox",`0 0 ${W} ${H}`);$("scene").setAttribute("height",H);
+}
+// What is burning, drawn from the floor up, and how high its fire starts.
+const UP=[34,3,64,47,45,49],WOOD="#a9774a";
+const BENCH=h=>`<path d="M-44 ${-h}H44v6H-44ZM-38 ${-h+6}h6V0h-6ZM32 ${-h+6}h6V0h-6Z" fill="${WOOD}"/>`;
+const THING=[
+ `<path d="M-14 -36l8 -8 7 7 9 -6 5 9Z" fill="#fff" stroke="#8a8298"/><path d="M-20 -36H20L15 0H-15Z" fill="#7f8ea3"/><path d="M-12 -30l3 25M0 -30v25M12 -30l-3 25" stroke="#5f6d82" stroke-width="2"/>`,
+ `<ellipse cx="0" cy="-1" rx="38" ry="5" fill="#c9a24a"/><path d="M30 -3h24v-30h-24ZM36 -33v-6h10v6" fill="#3a78b5"/><path d="M34 -24h16v11h-16Z" fill="#fff"/>`,
+ `<path d="M-19 -4V-42Q-19 -52 -8 -52H8Q19 -52 19 -42V-4Q19 0 14 0H-14Q-19 0 -19 -4Z" fill="#2f8f5b"/><path d="M-11 -52v-9M11 -52v-9M-13 -61H13" stroke="#2f8f5b" stroke-width="3" fill="none"/><path d="M-4 -52h8v-8h-8Z" fill="#b9a26a"/><path d="M-19 -30H19v11H-19Z" fill="#fff" opacity=".85"/>`,
+ BENCH(38)+`<path d="M-24 -38v-5H24v5Z" fill="#d9d5e2" stroke="#8a8298"/><path d="M-15 -44q7 -6 14 0t15 -1" stroke="#8d93a3" stroke-width="3.5" fill="none"/>`,
+ BENCH(34)+`<path d="M-26 -74H26v32H-26ZM-5 -42H5v5H-5ZM-13 -38h26v4h-26Z" fill="#3b3a4a"/><path d="M-22 -70H22v24H-22Z" fill="#8fb8ff"/><path d="M26 -52q20 4 17 26t12 24" stroke="#3b3a4a" stroke-width="2.5" fill="none"/>`,
+ `<path d="M-34 -38H34V0H-34Z" fill="#c9ccd6"/><path d="M-24 -28H24V-8H-24Z" fill="#6d7286"/><path d="M-24 -38v-4H24v4" fill="#3b3a4a"/><path d="M-26 -52H26L21 -42H-21ZM26 -52h26v5H25Z" fill="#33323f"/>`];
+const HUE=[["#ef5f17","#ffab1f","#fff0a8"],["#ef5f17","#ffab1f","#fff0a8"],["#3d7bea","#ff9a2a","#fff0a8"],["#b9cdff","#eef3ff","#ffffff"],["#ef5f17","#ffab1f","#fff0a8"],["#e2480f","#ff9a1f","#fff0a8"]];
+const FL="M-24 0C-36 -18 -18 -28 -21 -46C-9 -40 -7 -52 0 -66C6 -50 10 -45 17 -50C15 -34 34 -22 24 0Q0 7 -24 0Z";
+function back(){
+ const t=T[S.lang],{W,Z,k,x,y}=G;let g=`<path d="M${o(x-3*k)} ${y}h${o(k)}v7h${o(-k)}Z" style="fill:var(--good)"/><path class="ax" d="M10 ${y}H${W-10}"/>`;
+ for(let m=1;m<=5;m++)g+=`<path class="ax" d="M${o(x-m*k)} ${y}v7"/><text x="${o(x-m*k)}" y="${y+23}" text-anchor="middle"${m===2||m===3?' style="fill:var(--good);font-weight:800"':""}>${m} m</text>`;
+ $("back").innerHTML=g+`<g transform="translate(${o(x)} ${y}) scale(${Z})">${THING[S.f]}</g>`;
+ $("fl").innerHTML=HUE[S.f].map((c,i)=>`<g transform="scale(${[1,.68,.36][i]})"><path class="flick" d="${FL}" fill="${c}"${S.f===3&&!i?' stroke="#7f9be0" stroke-width="1.5"':""}/></g>`).join("");
+ $("sceneT").textContent=t.title+": "+t.st[S.f];
+}
+// An extinguisher, or the blanket in its case, as big as its button or the hand that holds it.
+const CAN=i=>i===BL?`<path d="M-10 -34H10V0H-10Z" fill="#d8232a"/><path d="M-7 -29H7V-15H-7Z" fill="#fff"/><path d="M-5 0v5M5 0v5" stroke="#d8232a" stroke-width="3"/>`
+ :`<path d="M-8 -26Q-8 -31 -3 -32V-36H3V-32Q8 -31 8 -26V3H-8Z" fill="#d8232a" stroke="#8f1218" stroke-width=".8"/><path d="M-8 -22H8V-8H-8Z" fill="${BAND[i]}" stroke="#fff" stroke-width="1"/><path d="M-6 -39H7M-4 -36H8" stroke="#77758a" stroke-width="2.4" stroke-linecap="round"/>`;
+const BODY=arm=>`<path d="M-7 -44L-10 -1M3 -44L6 -1" stroke="#3a4663" stroke-width="8" stroke-linecap="round"/><path d="M-12 0h9M4 0h10" stroke="#1f1b2e" stroke-width="5" stroke-linecap="round"/><path d="M-12 -76Q-3 -82 7 -76L9 -38H-14Z" fill="#fff" stroke="#8a8298" stroke-width="1.2"/><circle cx="-2" cy="-91" r="10" fill="#d49a6a"/><path d="M-12 -91Q-13 -103 -1 -103Q8 -102 8 -95Q0 -99 -6 -95L-8 -88Z" fill="#2b2233"/><path d="M1 -94h8v5H1Z" fill="#bfe0ff" stroke="#33323f"/>${arm}`;
+// What comes out: its colour, how big each bit is and how see-through.
+const JET=[["#4aa3ea",2.6,.9],["#e6e2d2",5,.95],["#c4ccd9",8,.55],["#ded3a0",7,.6],["#e0c65c",4,.75]];
+const sway=()=>S.sw&&S.sq?Math.sin(S.run*5)*26*G.Z:0;
+function jet(nx,ny){
+ const{Z,k,x,y}=G,far=S.d>3,ex=far?nx+2.4*k:x+sway(),ey=far?y-3:y-UP[S.f]*Z-S.aim/100*78*Z,[c,r,op]=JET[S.k];let g="";
+ const n=26,mx=(nx+ex)/2,my=Math.min(ny,ey)-(far?6:10);
+ for(let i=0;i<n;i++){const q=((i/n)+S.run*1.7)%1,p=1-q,w=(i*37%11-5)/5*q*9*Z;g+=`<circle cx="${o(p*p*nx+2*p*q*mx+q*q*ex)}" cy="${o(p*p*ny+2*p*q*my+q*q*ey+w)}" r="${o((.5+q)*r*Z*.8)}" fill="${c}"${S.k===1?' stroke="#8a8298" stroke-width=".6"':""} opacity="${op}"/>`}
+ return g+(far?"":[-1,0,1].map(i=>`<circle cx="${o(ex+i*9*Z)}" cy="${o(ey+3)}" r="${o(r*1.5*Z)}" fill="${c}" opacity="${op}"/>`).join(""));
+}
+const TW=w=>[...w].reduce((n,c)=>n+(c>"⺀"?12.5:7.4),0);
+// The fire triangle. A side fades as it is taken away.
+function tri(){
+ const t=T[S.lang],hit=S.hit||S.end==="out",f=S.end==="out"?1:Math.max(0,1-S.fire/FIRE),off=i=>hit&&S.k>=0&&/ok|meh/.test(kind()[0])&&OFF[S.k].includes(i),c=["var(--good)","var(--blue)","var(--bad)"],P=["M27 78H93","M23 71L56 17","M97 71L64 17"];
+ return P.map((d,i)=>`<path d="${d}" style="stroke:${c[i]}" stroke-width="7" stroke-linecap="round"${off(i)?` stroke-dasharray="2 11" opacity="${o(Math.max(.3,1-f*.7))}"`:""}/>`).join("")
+ +[[60,98,"middle"],[31,34,"end"],[90,34,"start"]].map(([x,y,a],i)=>{const w=t.tri[i];return`<text class="k" x="${x}" y="${y}" text-anchor="${a}" style="fill:${c[i]}${off(i)?";text-decoration:line-through":""}">${w}</text>`}).join("");
+}
+function draw(){
+ const t=T[S.lang],{W,Z,k,x,y}=G,by=y-UP[S.f]*Z,bl=S.k===BL,[kd,why]=kind();let g=`<g transform="translate(${o(G.wide?x-5*k-60:8+Math.max(0,TW(t.tri[1])-30))} 6)">${tri()}</g>`;
+ // Smoke once it is out, and what the extinguisher leaves behind
+ if(S.end==="out"){g+=[[-9,-14,7],[4,-28,9],[-4,-46,12]].map(([a,b,r])=>`<circle cx="${o(x+a*Z)}" cy="${o(by+b*Z)}" r="${r*Z}" style="fill:var(--soft)" opacity=".22"/>`).join("");if(!bl&&S.k!==2)g+=`<ellipse cx="${o(x)}" cy="${o(by)}" rx="${o(27*Z)}" ry="${o(5*Z)}" fill="${JET[S.k][0]}" stroke="#8a8298" stroke-width=".6"/>`}
+ const lay=bl&&why!=="live"?S.lay:0,px=x-(bl?1.5-.42*lay:S.d)*k,gone=S.end==="left";
+ if(lay>.5||(bl&&S.end==="out"))g+=`<path d="M${o(x-34*Z)} ${o(by+12*Z)}Q${o(x-30*Z)} ${o(by-16*Z)} ${o(x)} ${o(by-17*Z)}T${o(x+34*Z)} ${o(by+12*Z)}Z" fill="#e8e4d6" stroke="#8a8298" stroke-width="1.5"/>${S.fire>0?[-15,25].map(a=>`<g transform="translate(${o(x+a*Z)} ${o(by-6*Z)}) scale(${o(.45*Z)})"><path d="${FL}" fill="${HUE[S.f][0]}"/><path transform="scale(.6)" d="${FL}" fill="${HUE[S.f][1]}"/></g>`).join(""):""}`;
+ if(!gone){
+  const nz=[22,-58],arm=S.k<0?`<path d="M-2 -70L-6 -44" stroke="#d3cfe0" stroke-width="7" stroke-linecap="round"/>`
+  :bl?`<path d="M0 -70L20 -74" stroke="#d3cfe0" stroke-width="7" stroke-linecap="round"/>${lay>.5?"":`<path d="M20 -84Q25 -56 20 -22H28Q33 -56 28 -84Z" fill="#e8e4d6" stroke="#8a8298" stroke-width="1.2"/>`}`
+  :`<g transform="translate(13 -10)">${CAN(S.k)}${S.pin?"":`<circle cx="11" cy="-38" r="3" fill="none" stroke="#e0a800" stroke-width="1.8"/>`}</g><path d="M16 -46Q30 -44 14 -60L22 -58" fill="none" stroke="#33323f" stroke-width="3"/><path d="M0 -70L14 -59M-4 -68L8 -47" stroke="#d3cfe0" stroke-width="7" stroke-linecap="round"/><path d="M20 -60l10 2v3l-10 1Z" fill="#33323f"/>`;
+  if(S.sq&&S.k>=0&&!bl)g+=jet(px+30*Z,y-56*Z);
+  g+=`<g transform="translate(${o(px)} ${y}) scale(${Z})">${BODY(arm)}</g>`;
+  if(S.end==="shock")g+=`<path d="M${o(px+30*Z)} ${o(y-56*Z)}l${o((x-px-30*Z)*.3)} -14l-6 16l${o((x-px-30*Z)*.35)} -12l-6 16L${o(x-20*Z)} ${o(by-14*Z)}" fill="none" stroke="#f0b400" stroke-width="4" stroke-linejoin="round"/>`;
+ }
+ $("live").innerHTML=g;
+ $("fl").setAttribute("transform",`translate(${o(x)} ${o(by)}) scale(${(Math.max(.001,S.fire/100*1.55*(lay>.5?0:1))*Z).toFixed(3)})`);$("fl").setAttribute("visibility",S.fire>0&&lay<=.5?"visible":"hidden");
+ // Words and numbers
+ const V=["ABCDEF"[S.f],bl||S.k<0?t.none:S.d.toFixed(1)+" m",bl||S.k<0?t.none:t.at[S.aim<=20?0:1],bl||S.k<0?t.none:Math.ceil(S.left)+"%"];
+ V.forEach((w,i)=>{const e=$("r"+i);if(e.textContent!==w)e.textContent=w});
+ const m=say(t);if($("msg").textContent!==m)$("msg").textContent=m;
+ $("s-d").value=S.d;$("o-d").textContent=S.d.toFixed(1)+" m";$("s-d").setAttribute("aria-valuetext",S.d.toFixed(1)+" m");
+ $("s-a").value=S.aim;$("o-a").textContent=t.at[S.aim<=20?0:1];$("s-a").setAttribute("aria-valuetext",t.at[S.aim<=20?0:1]);
+ $("sqt").textContent=S.sq?t.rel:t.sq;for(const[i,q]of[["pin",S.pin],["sq",S.sq],["sw",S.sw]])$(i).setAttribute("aria-pressed",q);
+ $("pass").hidden=bl;$("cover").hidden=!bl;
+ const stop=!!S.end||S.k<0;for(const i of["pin","sq","sw","s-d","s-a","cover"])$(i).disabled=stop||(i==="pin"&&S.pin)||(i==="cover"&&S.lay>0);$("leave").disabled=S.end==="left"||S.end==="out";
+}
+function say(t){
+ const[kd,why]=kind(),m=t.m,sp=S.lang==="zh"?"":" ";
+ if(S.end==="left")return m.left;
+ if(S.end==="out")return m.out+(kd==="meh"?t.meh:t.how[S.k]+(t.aft[S.f]?sp+t.aft[S.f]:""));
+ if(S.end==="empty")return m.empty;
+ if(S.end==="big")return t.bad[why]+sp+m.big;
+ if(S.end)return t.bad[why];
+ if(S.k<0)return m.start;
+ return S.why==="bad"?t.bad[why]:m[S.why||(S.k===BL?"bready":S.pin?"pinned":"ready")];
+}
+// Works out dt seconds of what is going on. Nothing moves unless they are spraying, covering or have let go too soon.
+function step(dt){
+ const[kd]=kind(),good=kd==="ok"||kd==="meh",found=()=>{if(!S.found[S.f+"-"+S.k]){S.found[S.f+"-"+S.k]=1;grid()}};
+ if(S.end)return false;
+ if(S.k===BL){if(!S.lay)return false;S.lay=Math.min(1,S.lay+dt/.9);if(S.lay<1)return true;found();S.fire=good?0:S.fire;S.end=good?"out":"weak";return false}
+ if(!S.sq){if(S.fire<FIRE&&S.fire>0){S.fire=Math.min(FIRE,S.fire+dt*4);if(S.why!=="bad")S.why="back";return S.fire<FIRE}return false}
+ S.run+=dt;S.left=Math.max(0,S.left-dt*5);S.hit=false;
+ if(S.d<2)S.why="close";else if(S.d>3)S.why="far";
+ else if(S.aim>20)S.why="high";
+ else{S.hit=true;
+  if(good){if(S.sw||S.fire>30)S.fire=Math.max(S.sw?0:30,S.fire-dt*11);S.why=S.sw?"work":S.fire<=30?"still":"try";if(S.fire<=0){S.end="out";S.sq=false;found()}}
+  else{S.bad=(S.bad||0)+dt;if(S.why!=="bad")S.why="try";
+   if(kd==="shock"){if(S.bad>.7){S.end="shock";S.sq=false;found()}}
+   else if(kd==="grow"){S.fire=Math.min(100,S.fire+dt*22);if(S.fire>=100){S.end="big";S.sq=false;found()}}
+   else{S.fire=Math.max(38,S.fire-dt*9);if(S.bad>2.5){S.why="bad";found()}}}}
+ if(S.left<=0&&!S.end){S.end="empty";S.sq=false}
+ return !S.end;
+}
+let on=false,was=0;
+function tick(ts){if(!on)return;const dt=Math.min(Math.max(ts-was,0),100)/1000;was=ts;on=step(dt);draw();if(on)requestAnimationFrame(tick)}
+const go1=()=>{if(!on){on=true;was=performance.now();requestAnimationFrame(tick)}};
+const mark=(f,k)=>{const r=R[f][k];return r==="ok"?["y","✓"]:r==="meh"?["m","!"]:["n","✗"]};
+function grid(){
+ const t=T[S.lang];
+ $("gh").innerHTML=`<tr><th></th>${t.k.map(x=>`<th scope="col">${x}</th>`).join("")}</tr>`;
+ $("gb").innerHTML=t.F.map((x,f)=>`<tr class="${f===S.f?"on":""}"><td><b>${"ABCDEF"[f]}</b> ${x}</td>${t.k.map((_,k)=>{const[c,m]=mark(f,k),s=S.all||S.found[f+"-"+k];return`<td class="${s?c:""}">${s?m:""}</td>`}).join("")}</tr>`).join("");
+ $("all").textContent=S.all?t.hide:t.all;
+}
+function pick(){
+ const t=T[S.lang];
+ $("fires").innerHTML=t.F.map((x,i)=>`<button id="f-${i}" aria-pressed="${S.f===i}"><b>${"ABCDEF"[i]}</b>${x}</button>`).join("");
+ $("tools").innerHTML=t.K.map((x,i)=>`<button id="k-${i}" aria-pressed="${S.k===i}"><svg viewBox="-12 -42 24 48" aria-hidden="true">${CAN(i)}</svg><span>${x}</span></button>`).join("");
+ $("story").textContent=t.st[S.f];
+}
+function quiz(){
+ const t=T[S.lang];
+ $("qs").innerHTML=t.Q.map((q,k)=>`<div><p>${q[0]}</p>${q[1].map((x,n)=>`<button id="q${k}-${n}" class="${S.ans[k]===n?(n===q[2]?"y":"n"):""}">${x}</button>`).join("")}<p class="why" aria-live="polite">${S.ans[k]===null?"":S.ans[k]===q[2]?t.yes+q[3]:t.no}</p></div>`).join("");
+}
+function words(){
+ const t=T[S.lang];root.lang=S.lang;
+ document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+ for(const l of["en","ms","zh"])$("l-"+l).setAttribute("aria-pressed",l===S.lang);
+ $("read").innerHTML=t.r.map((x,i)=>`<div><dt>${x}</dt><dd id="r${i}"></dd></div>`).join("");
+ $("kb").innerHTML=t.K.map((x,i)=>`<tr><td>${x}</td><td>${BAND[i]?`<u style="background:${BAND[i]}"></u>`:""}${t.C[i]}</td><td>${t.H[i]}</td></tr>`).join("");
+ pick();grid();quiz();size();back();draw();
+}
+const fresh=()=>{on=false;Object.assign(S,new1(),{bad:0})};
+$("fires").onclick=e=>{const b=e.target.closest("button");if(!b)return;fresh();S.f=+b.id.slice(2);S.k=-1;pick();grid();back();draw();$(b.id).focus()};
+// Another tool on the same fire starts that fire again.
+$("tools").onclick=e=>{const b=e.target.closest("button");if(!b)return;fresh();S.k=+b.id.slice(2);pick();draw();$(b.id).focus()};
+$("again").onclick=()=>{fresh();draw()};
+$("leave").onclick=()=>{on=false;S.sq=false;S.end="left";draw()};
+$("pin").onclick=()=>{S.pin=true;S.why="";draw()};
+$("sq").onclick=()=>{if(!S.pin){S.why="locked";return draw()}S.sq=!S.sq;if(S.sq&&S.why!=="bad")S.why="try";if(!S.sq&&S.why!=="bad")S.why="";go1();draw()};
+$("sw").onclick=()=>{S.sw=!S.sw;draw()};
+$("cover").onclick=()=>{S.lay=.01;go1();draw()};
+$("s-d").oninput=e=>{S.d=+e.target.value;draw()};$("s-a").oninput=e=>{S.aim=+e.target.value;draw()};
+$("all").onclick=()=>{S.all=!S.all;grid()};
+$("qs").onclick=e=>{const b=e.target.closest("button");if(!b)return;const[k,n]=b.id.slice(1).split("-").map(Number);S.ans[k]=n;quiz();$(b.id).focus()};
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&S.sq){on=false;S.sq=false;draw()}});
+for(const l of["en","ms","zh"])$("l-"+l).onclick=()=>{S.lang=l;try{localStorage.setItem("neutral-lang",l)}catch{}words()};
+const seen=new ResizeObserver(()=>{if(Math.round($("box").clientWidth)!==G.W){size();back();draw()}});
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+const go=d=>{if(d&&T[d.lang]&&d.found)S={...S,...d,sq:false};words();seen.observe($("box"))};
+h?.ready?h.ready(go):go(h?.data);
+}
+</script>
+</body>
+</html>

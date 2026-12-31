@@ -11,6 +11,8 @@ export type OwnSimulation = {
   grade: string;
   /** Later forms that revise it. Their page names the form its chapter is from. */
   alsoFor?: string[];
+  /** Other forms that teach it as a topic of their own, with their own chapter. */
+  alsoIn?: { grade: string; chapter: string; topicCode: string }[];
   subject: string;
   chapter: string;
   topicCode: string;
@@ -20,6 +22,19 @@ export type OwnSimulation = {
 };
 
 export const OWN_SIMULATIONS: OwnSimulation[] = [
+  {
+    id: "fire-extinguisher",
+    title: "Fire extinguisher lab",
+    description: "Pick a fire and an extinguisher, then pull, aim, squeeze and sweep. See which ones work on each class of fire.",
+    grade: "Form 4",
+    subject: "Science",
+    chapter: "Chapter 1: Safety Measures in the Laboratory",
+    topicCode: "1.3",
+    // The 2027 syllabus, which Form 1 follows from 2027.
+    alsoIn: [{ grade: "Form 1", chapter: "Chapter 1: Introduction to Science", topicCode: "1.2" }],
+    file: "/simulations/fire-extinguisher.html",
+    thumbnail: "/simulations/fire-extinguisher.webp",
+  },
   {
     id: "neutralisation",
     title: "Neutralisation lab",
@@ -58,17 +73,16 @@ export const OWN_SIMULATIONS: OwnSimulation[] = [
 ];
 
 /**
- * The ones a student may open: their grade's, and any a later form revises, in
- * one of their subjects. A Form 5 student sees "Form 4 Chapter 5: Waves", as
+ * The ones a student may open: their grade's, any their grade teaches under a
+ * chapter of its own, and any a later form revises, in one of their subjects. A Form 5 student sees "Form 4 Chapter 5: Waves", as
  * their own Chapter 5 is another one.
  */
 export function ownSimulationsFor(grade: string | null | undefined, subjects: string[]): OwnSimulation[] {
   if (!grade) return [];
-  return OWN_SIMULATIONS.filter((s) => subjects.includes(s.subject)).flatMap((s) =>
-    s.grade === grade
-      ? [s]
-      : s.alsoFor?.includes(grade)
-        ? [{ ...s, chapter: `${s.grade} ${s.chapter}` }]
-        : [],
-  );
+  return OWN_SIMULATIONS.filter((s) => subjects.includes(s.subject)).flatMap((s) => {
+    if (s.grade === grade) return [s];
+    const own = s.alsoIn?.find((a) => a.grade === grade);
+    if (own) return [{ ...s, ...own }];
+    return s.alsoFor?.includes(grade) ? [{ ...s, chapter: `${s.grade} ${s.chapter}` }] : [];
+  });
 }
